@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/8643",
+  "input_hash": "09cfc32af88ea2c2925e711b0cd5cf25a1e4a9411b487e449340f47e22395939",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-17T01:05:01.285Z",
+  "issues": [
+    "The PR only updates existing ObsoleteReason texts. It does not obsolete the codeunit or the procedure, so both obsoletions are dropped.",
+    "This is a documentation-only change, so the kind is other, not obsoletion."
+  ],
+  "applied": [
+    "kind other",
+    "dropped 2 obsoletion(s)"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.027739,
+    "changes_in_call": 6
+  }
+}

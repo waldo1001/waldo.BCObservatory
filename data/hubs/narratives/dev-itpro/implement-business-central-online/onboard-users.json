@@ -1,0 +1,24 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/onboard-users",
+  "input_hash": "faf8fa4d0475142ef5e037f1351979de0d944e12776a0fd213446b0c4f190495",
+  "summary": "Onboarding of new Business Central users: tools partners use to help customers become productive, including the Welcome banner, checklist, teaching tips, in-app tours, SignupContext trials, onboarding telemetry, and recommended apps. It answers how to build and customize these experiences.",
+  "overview": "This section describes the frameworks partners can use to help customers learn Business Central and reach productive use faster. The \"Onboarding experiences\" page gives the overview of the options: welcome banner, onboarding checklist, teaching tips, in-app tours and signup context.\n\nThe other pages each cover one tool. The Welcome banner page explains what new users see in CRONUS evaluation companies and in non-evaluation companies such as My Company. The checklist page covers guided experience items, assisted setup, manual setup and tours. Teaching tips and tours are written with AL properties such as AboutTitle and AboutText. The SignupContext page shows how to tailor unmanaged trials using prospect information from partner websites. Telemetry and Recommended Apps cover measuring progress and curating marketplace apps.\n\nStart with the \"Onboarding experiences\" overview, then pick the page for the tool you want to build. Use the SignupContext page if you are shaping trials, and the telemetry page when you want to measure whether companies complete key processes.",
+  "key_points": [
+    "The SignupContext parameter tailors trial onboarding to prospect information from partner websites, and applies to unmanaged trials, trial provisioning, EULA acceptance and checklist customization.",
+    "The Welcome banner appears for new users in CRONUS evaluation companies and in non-evaluation companies like My Company, with different purposes and customization options.",
+    "The checklist (2021 release wave 1) is built from guided experience items: assisted setup wizards, manual setup, tours and learning resources.",
+    "Page and control teaching tips use AL properties such as AboutTitle and AboutText (2022 release wave 1); guidance covers tours, FactBox tips, report tips and rich text formatting.",
+    "Onboarding telemetry signals automatically when companies complete sales invoices, purchase invoices, customer payments and vendor payments.",
+    "Partners can extend onboarding telemetry with custom signals based on their own criteria.",
+    "The Recommended Apps extension lets partners curate marketplace app lists per customer or business type with methods InsertApp, GetApp, UpdateApp, RefreshImage, DeleteApp and DeleteAllApps."
+  ],
+  "members_used": 7,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-17T01:07:19.153Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.015179000000000002
+  }
+}

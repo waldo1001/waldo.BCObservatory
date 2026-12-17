@@ -18,7 +18,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:12:06.512Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: d3f5ebd2085d13f1c888a6eaf3ee79252cf2508c
@@ -103,7 +103,7 @@ Source Type`) together, using the identical numeric ID in both.
 
 See sample: [`extend-price-source-type-must-sync-document-subset-enum.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/extend-price-source-type-must-sync-document-subset-enum.good.al).
 
-For designing a pricing feature end to end, start from [plan a custom pricing rule](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-a-custom-pricing-rule.md).
+For designing a pricing feature end to end, start from [plan a custom pricing rule](../feature-design/plan-a-custom-pricing-rule.md).
 
 ## Anti Pattern
 

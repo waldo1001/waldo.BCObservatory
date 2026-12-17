@@ -3,11 +3,10 @@
   "input_hash": "68e85a1eb4ee6ac1bf32d46f77b5e7fa0d619923c1163b6283c3e71f1a1d861d",
   "verdict": "fix",
   "by": "opus",
-  "at": "2026-10-08T01:55:37.092Z",
+  "at": "2026-12-17T01:04:23.419Z",
   "issues": [
-    "The summary, key points, features and both quotes match the post. Both quotes appear word for word in the English section.",
-    "The 'administration' system has no support in the post. The post is about AL development tooling in VS Code, so I dropped it.",
-    "The 'Enforces' wording in a key point slightly overstates the tool, since it validates on command rather than blocking publishing. Left as is because it is minor."
+    "Summary, key points, features and both quotes are supported and verbatim.",
+    "Administration system is not supported; this is a developer tooling post about a VS Code extension."
   ],
   "applied": [
     "dropped 1 system(s)"
@@ -17,7 +16,7 @@
   "llm": {
     "model": "claude-opus-5-5",
     "cached": false,
-    "cost_usd": 0.045132,
+    "cost_usd": 0.062046,
     "posts_in_call": 4
   }
 }

@@ -2,7 +2,7 @@
 id: topic/dev-itpro/administration/understand-business-central-online
 type: topic
 title: Understand Business Central online
-summary: "Business Central online is covered here: infrastructure (tenants, environments, companies), environment types, update cycles, version numbers, operation limits, country/region and language availability, trials and subscriptions, support, and partner reseller and delegated admin access. It answers questions on how the online service is structured, run and supported."
+summary: "Business Central online administration background: country and language availability, infrastructure and tenants, update cycles, version numbers, operation limits, trials and subscriptions, reseller setup, delegated admin access, and technical support. It answers questions about how the online service is structured, operated and sold."
 tier: official
 language: en
 system: administration
@@ -12,19 +12,12 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: beb3b405914b64cd6002dfac2884acb0342d776a7c4f74cae7ee63a9b65ee858
+  input_hash: a9181d84b9f88d3d80e70a265c7da4ef81f489952578d20563ca4460e9c2293f
 evidence:
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/demo-environment-extend-enhancements
-    title: Add enhancements to Business Central demo environments
-    date: "2026-06-24"
-    commit: null
-    t: null
-    quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/compliance/apptest-countries-and-translations
     title: Country/Regional Availability and Supported Languages
@@ -54,44 +47,16 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/demo-environment
-    title: Prepare demonstration environments for Business Central
-    date: "2026-06-24"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/preview-environments
-    title: Prepare for Major Updates with Preview Environments
-    date: "2026-12-10"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/test-environment
-    title: Preparing test environments of Business Central
-    date: "2021-04-01"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/environment-types
-    title: Production and Sandbox Environments
-    date: "2024-11-12"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/demo-environment-mdx
-    title: Set up Microsoft 365 and Business Central demo environments with MDX
-    date: "2026-06-24"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/technical-support
     title: Technical support overview
     date: "2026-01-21"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/customer-signup
+    title: Trials and sign-ups for Business Central online
+    date: "2023-11-29"
     commit: null
     t: null
     quote: null
@@ -117,13 +82,6 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/demo-environment-trial
-    title: Use trial and sandbox demo environments
-    date: "2026-06-24"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/version-numbers
     title: Version Numbers in Business Central
     date: "2026-08-31"
@@ -137,6 +95,7 @@ links:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/get-started-online
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/operational-limits-online
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/technical-support
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/customer-signup
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/trials-subscriptions
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/tenant-environment-topology
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/update-rollout-timeline
@@ -148,81 +107,74 @@ links:
     - object/page/2500
     - object/page/3563
     - object/page/9882
-    - object/page/20350
   features: []
   topics:
     - topic/dev-itpro/administration
-    - topic/dev-itpro/administration/understand-business-central-online/environment-types
   localizations: []
   videos:
-    - video/-uAvdZAWWwI
     - video/9PWBpwv4LhQ
+    - video/b-ixzwDS41c
+    - video/kAwI0EGSyls
     - video/n9HaH2dZUaU
     - video/qTZ3g75n9lk
-    - video/qwEnuR0vgYo
+    - video/uv2NsSD5P7U
+    - video/wPEZ3U5j4zw
   posts:
     - post/demiliani-com/12734
     - post/demiliani-com/15895
-    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5505178199606845450--d540e2e7c5
-    - post/yzhums-com/64939
-    - post/yzhums-com/67492
     - post/yzhums-com/69332
-    - post/yzhums-com/70075
+    - post/yzhums-com/75216
+    - post/yzhums-com/75794
   guidelines: []
 learn_toc_path:
   - Administration
   - Understand Business Central online
 toc_file: dev-itpro/TOC.md
 parent: topic/dev-itpro/administration
-children:
-  - topic/dev-itpro/administration/understand-business-central-online/environment-types
+children: []
 coverage:
-  learn: 16
-  code: 7
-  video: 5
-  blog: 7
+  learn: 10
+  code: 6
+  video: 7
+  blog: 5
   guideline: 0
 bc_forms:
   - 9
   - 1801
   - 1803
   - 2500
-  - 2502
   - 3563
   - 9882
-  - 20350
-member_hash: 58ece3d44923935bcfb162150b4bf60526573f71601eee2219f16e019b8de5b4
+member_hash: 1f93094cfa02872be72cf1e08e78f57026df9c5d6061b3149050b938801fcd77
 narrative: generated
 ---
 
 # Understand Business Central online
 
-> Business Central online is covered here: infrastructure (tenants, environments, companies), environment types, update cycles, version numbers, operation limits, country/region and language availability, trials and subscriptions, support, and partner reseller and delegated admin access. It answers questions on how the online service is structured, run and supported.
+> Business Central online administration background: country and language availability, infrastructure and tenants, update cycles, version numbers, operation limits, trials and subscriptions, reseller setup, delegated admin access, and technical support. It answers questions about how the online service is structured, operated and sold.
 
 Path: [Administration](../administration.md) > Understand Business Central online · tier official · system administration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section explains how Business Central online works from an administrator's or partner's point of view. It starts with the infrastructure page, which describes how Microsoft Entra tenants, environments and companies relate to each other and to licensing. The Environment types subtopic builds on that with production, sandbox, preview, test and demo environments.
-Operating topics follow: update cycles (preview, update, grace and enforced periods), version numbering mapped to release waves, and operation limits that protect service availability. Country/region availability and supported languages help when planning a deployment.
-Commercial and support pages cover trials and subscriptions, getting started as a reseller, delegated admin access through GDAP, and technical support. Start with the infrastructure page, then Environment types and Update cycles. Partners can move on to the reseller and delegated access pages.
+This section explains what Business Central online is and how it runs. It covers the tenant, environment and company structure and its link to Microsoft Entra ID. It also covers how updates roll out, how version numbers map to release waves, and which operational limits apply to connections, data, database operations, reports and web service requests.
+
+A second group of pages targets partners and customers who buy or resell the service. These cover free and tailored trials, converting trials to paid subscriptions, getting started as a reseller through the Cloud Solution Provider model, delegated admin access with GDAP, and technical support contacts and escalation.
+
+Start with the infrastructure page to learn the tenant and environment model. Then read update cycles and operation limits for day-to-day administration. Use the availability page to check country, language and Azure geography questions. Use the reseller, trial and delegated admin pages for onboarding and partner access.
 
 ## Key points
 
-- Infrastructure: environments belong to a Microsoft Entra tenant, an environment can hold multiple companies, and environments can be transferred between tenants.
-- Environment types subtopic (7 pages) covers production, sandbox, preview, test and demo environments, trial and partner test environments, and quotas.
-- Update cycles describe major and minor updates with preview, update, grace and enforced periods. Admins can configure maintenance windows and reschedule updates in the admin center.
+- Infrastructure: environments belong to a Microsoft Entra tenant, one environment can hold multiple companies, and environments can be transferred between tenants.
+- Update cycles include preview, update, grace and enforced periods. Admins set maintenance windows and reschedule updates in the admin center, and test extensions in sandboxes.
 - Version numbers use the major.minor.build.revision format, with platform and application versions mapped to release waves (versions 24 to 28 are listed).
 - Operation limits cover client connections, file and database size, search and SQL command timeouts, background sessions, and OData and SOAP requests.
-- Country/region page lists availability, supported languages, localization providers, and Azure geography mapping for environment deployment.
-- Trials and subscriptions cover free trial signup, extending trials, purchasing, data migration, removing licenses and canceling.
-- Partners: delegated admin uses GDAP relationships and the Dynamics 365 Business Central Administrator role, with limitations such as job queues. Reseller setup covers Microsoft AI Cloud Partner Program enrollment, CSP and the indirect reseller model.
+- Country/region availability lists supported languages, localization providers (Microsoft or partners), and the Azure geography for each deployment.
+- Delegated admin access for resellers uses GDAP relationships and the Dynamics 365 Business Central Administrator role, with least-privilege recommendations and limits such as job queue limitations.
+- Trials: free trials, tailored trials via CSP partners, trial extension and expiration, conversion to paid subscriptions, and canceling subscriptions.
+- Technical support covers support contacts, break-fix issues, performance problems, data corruption and escalation.
 
-## Subtopics
-
-- [Environment types](understand-business-central-online/environment-types.md) (7 pages)
-
-## More Learn pages
+## Learn pages
 
 - [Country/Regional Availability and Supported Languages](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/compliance/apptest-countries-and-translations): Learn where Business Central is available, which languages are supported, and how partners deliver localized solutions through Microsoft commercial marketplace.
 - [Delegated admin access to Business Central online](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/delegated-admin): Learn how to help customers easily manage their Business Central online and get the technical support they need as their reselling partner.
@@ -251,6 +203,7 @@ Commercial and support pages cover trials and subscriptions, getting started as 
   - Limit: Maximum nested sessions depth is 14 before an excessive recursion error occurs.
   - Limit: Report default maximum execution time is 6 hours; absolute maximum is 12 hours.
 - [Technical support overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/technical-support): Learn about how to support your Business Central customers, online and on-premises, troubleshoot issues, and when to escalate problems to Microsoft.
+- [Trials and sign-ups for Business Central online](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/customer-signup): Learn how to let prospects try out a Business Central trial, and how you can configure and extend their trial experience.
 - [Trials and subscriptions](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/trials-subscriptions): Learn how it works with trials and subscriptions for Business Central online, and how the admin can cancel subscriptions.
   - Organizations can sign up for a free Business Central trial to explore the experience.
   - A 30-day trial is available without sample data, allowing users to add their own business data for evaluation.
@@ -293,16 +246,16 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Dynamics 365 Business Central: announcing Italy North availability.](../../../posts/demiliani-com/12734.md) (community post): "Italy North (Milan) hosting for Italian Business Central tenants starts with version 27.3"
 - [Dynamics 365 Business Central on Italy North Datacenter: here we are!](../../../posts/demiliani-com/15895.md) (community post): "Dynamics 365 Business Central is now available on the Italy North datacenter"
-- [Business Central 29.0 Is Generally Available: What Cloud Customers and Partners Need to Do.](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5505178199606845450--d540e2e7c5.md) (community post): "New Business Central cloud environments now start with version 29.0"
-- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (June, 2025)](../../../posts/yzhums-com/64939.md) (community post): "cumulative updates released for Business Central across multiple versions BC26 CU02"
-- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (September, 2025)](../../../posts/yzhums-com/67492.md) (community post): "BC27 (2025 release wave 2) is in public preview"
 - [Can Dynamics 365 Business Central Online (SaaS) be used in Mainland China? (Is BC accessible from Mainland China?)](../../../posts/yzhums-com/69332.md) (community post): "Business Central Online (SaaS) is not officially available for purchase in Mainland China"
-- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (January, 2026)](../../../posts/yzhums-com/70075.md) (community post): "BC27 update 27.3 uses platform 27.0.44534.0 in the cloud"
-- [Transfer Environments](../../../videos/-uAvdZAWWwI.md) (video): "environment transfers between Entra tenants; Transfer scheduling; Pending transfer cancellation"
+- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (August, 2026)](../../../posts/yzhums-com/75216.md) (community post): "cumulative updates for Business Central are out: 28.4 (BC28 CU04)"
+- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (September, 2026)](../../../posts/yzhums-com/75794.md) (community post): "cumulative updates for September 2026: BC29 is in public preview"
 - [What's New: Resource Governance for Business Central Online (2023 release wave 2)](../../../videos/9PWBpwv4LhQ.md) (video): "What's New: Resource Governance for Business Central Online"
+- [What's New: Customer-Managed Encryption Key (2025 release wave 1)](../../../videos/b-ixzwDS41c.md) (video): "Customer-Managed Encryption Key; key vault; azure setup; data governance"
+- [What's new: Governance & Administration (2024 release wave 1)](../../../videos/kAwI0EGSyls.md) (video): "environment transfer; tenant consolidation; deleted environment recovery"
 - [What's New: Cloud for Sovereignty (2026 release wave 1)](../../../videos/n9HaH2dZUaU.md) (video): "cloud sovereignty; data protection; access controls; encryption; compliance"
 - [20261207 - Inside the Engine Room Demystifying Business Central Online Infrastructure](../../../videos/qTZ3g75n9lk.md) (video): "cloud infrastructure; azure regions; data centers; availability zones; security"
-- [Business Central 29.0 Is GA: New Environment](../../../videos/qwEnuR0vgYo.md) (video): "Version 29.0 General Availability; Environment Creation Wizard; Localization Selection in Environment Setup"
+- [What's New: Flexible Update Management (2024 release wave 2)](../../../videos/uv2NsSD5P7U.md) (video): "update management; major versions; minor updates; grace period; enforced updates"
+- [What's New: Flexible Update Management (2025 release wave 1)](../../../videos/wPEZ3U5j4zw.md) (video): "flexible update management; Five-month update period with fixed end date"
 
 ## Business Central pages and reports
 
@@ -314,8 +267,5 @@ The pages, reports and queries this hub's Learn pages name (ms.search.form, API 
 - [Page 2500 "Extension Management"](../../../objects/page/2500.md)
 - [Page 3563 "Allowed Languages"](../../../objects/page/3563.md) · on [Table 3563 "Allowed Language"](../../../objects/table/3563.md)
 - [Page 9882 "Report Res. Govern. Settings"](../../../objects/page/9882.md) · captioned "Report Limits and Settings"
-- [Page 20350 "Connectivity Apps"](../../../objects/page/20350.md) · on [Table 20350 "Connectivity App"](../../../objects/table/20350.md) · via [Environment types](understand-business-central-online/environment-types.md)
-
-Learn also names 1 object with no object page: page/2502.
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

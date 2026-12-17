@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/14658",
+  "input_hash": "a139fa3a98f19b189aa2f973c5529873a65cb32e6db6e812df7c7e8649f911fa",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-17T01:04:51.432Z",
+  "issues": [
+    "Key point about improving transparency is not supported by the description",
+    "Replaced it with the stated scope: only newly created invoice lines, no Sales or schema change"
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.019004,
+    "changes_in_call": 6
+  }
+}

@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-16T00:57:08.049Z"
+  at: "2026-12-17T00:56:36.544Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 49c6aed47cd8d6b092ca8124430c1208d0af9407cd26bae99498d988a5df672f
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/cb915c85a53ebd68574fea523c9b30919d55f24b/src/System%20Application/App/AI/src/Azure%20OpenAI/Chat%20Completion/Tools/AOAIFunction.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/System%20Application/App/AI/src/Azure%20OpenAI/Chat%20Completion/Tools/AOAIFunction.Interface.al
     title: src/System Application/App/AI/src/Azure OpenAI/Chat Completion/Tools/AOAIFunction.Interface.al (releases/29.x)
     date: null
-    commit: cb915c85a53ebd68574fea523c9b30919d55f24b
+    commit: fd7800f4221d4716ae7eeb5e342a4fab101b5de6
     t: null
     quote: null
 links:
@@ -81,7 +81,7 @@ relations:
 
 > Interface "AOAI Function" in System Application (System.AI). 3 public procedures. Introduced in BC24, still in BC30.
 
-System Application · System.AI · BC24-30 · [source at cb915c85](https://github.com/microsoft/BCApps/blob/cb915c85a53ebd68574fea523c9b30919d55f24b/src/System%20Application/App/AI/src/Azure%20OpenAI/Chat%20Completion/Tools/AOAIFunction.Interface.al) · facts from BC29
+System Application · System.AI · BC24-30 · [source at fd7800f4](https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/System%20Application/App/AI/src/Azure%20OpenAI/Chat%20Completion/Tools/AOAIFunction.Interface.al) · facts from BC29
 
 ## Properties
 

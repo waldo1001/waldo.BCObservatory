@@ -1,0 +1,25 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/prepare-business-central/setup-with-configuration-packages",
+  "input_hash": "18ebba2653d955200a8008bc80454a80a2198065a560c4522c730a9476ba65d1",
+  "summary": "Configuration packages in Business Central: how to set up, apply, design, and troubleshoot them for new company setup and data migration. Answers questions about Excel vs RapidStart files, Apply Package and Apply Data, permissions, related tables, and best practices.",
+  "overview": "Configuration packages let you reuse tested setup data when creating new Business Central companies. They suit resellers onboarding several customers with similar needs, copying data between companies, and migrating customer data from Excel or RapidStart files. Packages can work with configuration templates, questionnaires, and a configuration worksheet.\n\nThe section has five pages. Start with \"Set Up Company Configuration Packages\" for the concepts, then \"Apply Company Configuration Packages\" for the steps of importing and applying data. \"Configuration Package Best Practices\" covers design: small reusable packages, field validation, related table order, and performance. The FAQ answers common questions on file types, permissions, and dependencies. The troubleshooting page helps diagnose problems at each stage, and is meant for use in sandbox environments.",
+  "key_points": [
+    "Configuration packages set up new companies with best practices, copy data between companies, and migrate customer data.",
+    "Data can be imported from Excel or RapidStart (.rapidstart) files, with table and field mapping.",
+    "Related tools include configuration templates, questionnaires, and the configuration worksheet.",
+    "Best practices: keep packages small and reusable, validate fields, sequence related tables, use data template defaults, and plan for performance (dimensions as columns, delayed insert).",
+    "Use Get Related Tables to include dependent tables and avoid data issues.",
+    "The FAQ covers Package Data review, Apply Package, Apply Data, Database Data, and Edit in Excel.",
+    "Troubleshooting covers definition, export, workbook editing, import, validation, and apply stages, including Direct Read, Direct Insert, and Direct Modify permissions.",
+    "Troubleshoot in a sandbox to protect business data; guidance applies to version 17.2 and later."
+  ],
+  "members_used": 5,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-17T01:06:56.922Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.013021000000000001
+  }
+}

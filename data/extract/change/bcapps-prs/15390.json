@@ -9,11 +9,10 @@
   ],
   "summary": "Integration events were added to India TDS and Tax Engine to enable document-level TDS rounding logic, allowing partners to implement consistent rounding through separate extensions without affecting standard calculations.",
   "key_points": [
-    "Adds integration events to TDS and Tax Engine codeunits for document-level rounding",
-    "Enables partners to implement document-wise rounding through separate extensions",
-    "Standard calculation and posting logic remains unchanged",
-    "Without subscribers, behavior stays the same as before",
-    "Ensures component amounts, Total TDS, and posting amounts remain consistent"
+    "Adds integration events to India TDS and Tax Engine objects (codeunits, TDS Entry table, statistics pages, factbox)",
+    "Lets partners implement document-wise TDS rounding in a separate extension",
+    "Standard calculation and posting logic is unchanged",
+    "Without subscribers, behavior stays the same as before"
   ],
   "change_kind": "feature",
   "behavior_change": false,

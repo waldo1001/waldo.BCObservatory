@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -50,7 +50,8 @@ links:
     - topic/dev-itpro/business-central-on-premises/administration/configuring-user-authentication
   localizations: []
   videos: []
-  posts: []
+  posts:
+    - post/yzhums-com/67043
   guidelines: []
 learn_toc_path:
   - Business Central on-premises
@@ -64,7 +65,7 @@ coverage:
   learn: 3
   code: 0
   video: 0
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: 1bdd7b5764f5d203925f8e39e765010c4995ac790224de2707107b47b7f681d3
@@ -125,5 +126,11 @@ Start with the introduction to see which protocol fits your version. Then follow
   - Access token lifetime should be limited to 10 minutes for security reasons
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [Dynamics 365 Business Central: Quickly find the Tenant ID, Azure AD Instance, and Tenant Scope from the domain (tenant) name without signing in](../../../../../posts/yzhums-com/67043.md) (community post): "tenant's ID, Azure AD instance, and tenant scope using Microsoft's Where's My Tenant"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

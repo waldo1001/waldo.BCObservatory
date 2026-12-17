@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.749Z"
   flags: []
 generated:
-  at: "2026-12-09T01:05:00.590Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -377,11 +377,8 @@ links:
   videos:
     - video/efoFM5uiCxg
   posts:
-    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c
     - post/thinkaboutit-be/8428
     - post/yzhums-com/71559
-    - post/yzhums-com/74800
-    - post/yzhums-com/75894
   guidelines: []
   changes:
     - change/bcapps/9400
@@ -399,7 +396,7 @@ coverage:
   learn: 34
   code: 92
   video: 1
-  blog: 5
+  blog: 2
   guideline: 0
 bc_forms:
   - 1
@@ -561,11 +558,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#9400 Route early preview feedback to the correct OCV area](../../../changes/bcapps/9400.md) (code change): "Early Access Preview feedback now routes to the correct OCV feedback area"
 - [#9716 Expose AppService location and EUDB membership on Environment Information for internal consumption](../../../changes/bcapps/9716.md) (code change): "Environment Information now exposes App Service location and EU Data Boundary membership"
-- [Manage Database Index Usage in Business Central.](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c.md) (community post): "Administrators can view index details (name, size, usage statistics, enabled status)"
 - [Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta](../../../posts/thinkaboutit-be/8428.md) (community post): "capture the failure details from the Operations log, reproduce the error in a sandbox"
-- [Business Central 2026 release wave 1 (BC28): New Early Access Preview Features page (1965, List)](../../../posts/yzhums-com/71559.md) (community post): "New optional features are initially disabled and can be individually enabled by administrators"
-- [Does Dynamics 365 Business Central support browser-based translation (e.g., Microsoft Translator in Edge browser)?](../../../posts/yzhums-com/74800.md) (community post): "Business Central supports multiple languages through installed language packs available on Marketplace"
-- [Business Central 2026 release wave 2 (BC29): Administrators can turn SIFT (SumIndexField Technology) indexes on/off](../../../posts/yzhums-com/75894.md) (community post): "administrators to turn SIFT indexes on and off directly"
+- [Business Central 2026 release wave 1 (BC28): New Early Access Preview Features page (1965, List)](../../../posts/yzhums-com/71559.md) (community post): "Early Access Preview: New Features page shows new features with detailed descriptions"
 - [What's New: Get Notified of Issues with Job Queues (2024 release wave 2)](../../../videos/efoFM5uiCxg.md) (video): "Job queue notifications; background processing; in-product notifications; business events"
 
 ## Business Central pages and reports

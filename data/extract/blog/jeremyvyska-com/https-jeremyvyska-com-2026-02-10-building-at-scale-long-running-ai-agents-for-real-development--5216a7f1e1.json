@@ -5,7 +5,7 @@
   "source": "jeremyvyska-com",
   "published_at": "2026-02-10T05:36:12.000Z",
   "words": 2017,
-  "summary": "This post documents a proven three-phase workflow (Building, Reviewing, Improving) for orchestrating AI-driven development of a complex 38-application Business Central ecosystem using long-running agentic AI, achieving 700+ AL files across 19 production applications in approximately 2 hours using strategic model selection and dependency management.",
+  "summary": "Describes how the author used Claude Code in long-running agentic mode to build a 38-app Business Central ecosystem (19 production apps plus 19 test app shells, over 700 AL files) with a Building, Reviewing, Improving workflow. It covers choosing models by task type, JSON progress tracking, PowerShell dependency scripts, pattern-based review across nine categories, and model gravity. The first building pass took about two hours.",
   "key_points": [
     "Strategic model selection uses richer thinking models (Opus 4.5/4.6) for planning and instruction creation, faster models (Sonnet/Haiku) for mechanical implementation, enabling cost-effective parallel execution",
     "Three-phase workflow: Building generates implementation from detailed specifications, Reviewing detects patterns across 9 quality dimensions (naming, data model, logic, performance, security, error handling, extensibility, UX, sustainability), Improving applies fixes systematically",
@@ -15,8 +15,7 @@
   ],
   "systems": [
     "development",
-    "copilot",
-    "integration"
+    "copilot"
   ],
   "topics": [
     "ai agents",

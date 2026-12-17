@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-16T00:57:08.049Z"
+  at: "2026-12-17T00:56:36.544Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 0deb49c95807e1311e479b83ecb320e5b21390435ac15e78956525fc8afd2bff
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/cb915c85a53ebd68574fea523c9b30919d55f24b/src/Apps/CZ/CoreLocalizationPack/app/Src/Interfaces/EETCashRegisterCZL.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/Apps/CZ/CoreLocalizationPack/app/Src/Interfaces/EETCashRegisterCZL.Interface.al
     title: src/Apps/CZ/CoreLocalizationPack/app/Src/Interfaces/EETCashRegisterCZL.Interface.al (releases/29.x)
     date: null
-    commit: cb915c85a53ebd68574fea523c9b30919d55f24b
+    commit: fd7800f4221d4716ae7eeb5e342a4fab101b5de6
     t: null
     quote: null
 links:
@@ -74,7 +74,7 @@ relations:
 
 > Interface "EET Cash Register CZL" (CZ) in the CZ country layer (Microsoft.Finance). 3 public procedures. Introduced in BC29, still in BC30.
 
-CZ country layer · Microsoft.Finance · BC29-30 · [source at cb915c85](https://github.com/microsoft/BCApps/blob/cb915c85a53ebd68574fea523c9b30919d55f24b/src/Apps/CZ/CoreLocalizationPack/app/Src/Interfaces/EETCashRegisterCZL.Interface.al) · facts from BC29
+CZ country layer · Microsoft.Finance · BC29-30 · [source at fd7800f4](https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/Apps/CZ/CoreLocalizationPack/app/Src/Interfaces/EETCashRegisterCZL.Interface.al) · facts from BC29
 
 An object of the [CZ localization](../../localizations/cz.md), not part of W1.
 

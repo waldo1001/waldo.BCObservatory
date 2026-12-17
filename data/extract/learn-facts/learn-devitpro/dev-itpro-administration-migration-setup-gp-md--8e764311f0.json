@@ -2,46 +2,46 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/migration-setup-gp.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-setup-gp",
   "title": "Set Up Dynamics GP Cloud Migration to Business Central",
-  "blob": "011a2033b4f409b71fd9591e62eba96efcf8bff5",
+  "blob": "05600c5af1f9c933045ecb57c5c3a0274f304c7b",
   "rule": 1,
   "prompt_version": 1,
   "facts": [
     {
       "kind": "prerequisite",
-      "text": "SUPER permission set required in Business Central; review Dynamics GP cloud migration prerequisites."
+      "text": "Review Cloud migration prerequisites for Dynamics GP and ensure environments meet requirements before starting setup."
     },
     {
-      "kind": "prerequisite",
-      "text": "Delegated administrators must receive approval from licensed user with Essentials or Premium license and SUPER permission set."
+      "kind": "permission",
+      "text": "Must have the SUPER permission set in Business Central to run cloud migration setup."
     },
     {
       "kind": "fact",
-      "text": "Dynamics GP migration retains existing Business Central permissions rather than auto-assigning read-only permission set."
+      "text": "Delegated administrators running cloud migration setup must receive approval from a licensed user with Essentials or Premium license and SUPER permission set."
     },
     {
       "kind": "step",
-      "text": "Run assisted setup from company not being migrated; setup prevents selecting current company for migration."
+      "text": "Sign in to Business Central online environment you want to migrate data to, search for and open Cloud Migration Setup assisted setup."
     },
     {
       "kind": "step",
-      "text": "Complete Cloud Migration Setup, select product as Dynamics GP, fill SQL connection info, select companies, finish setup."
+      "text": "Switch on I accept warning and privacy notice, set Product to Dynamics GP, then select Next."
+    },
+    {
+      "kind": "step",
+      "text": "Fill in SQL database connection information and integration runtime details on SQL Configuration page."
     },
     {
       "kind": "fact",
       "text": "Storage capacity is 80 GB plus allowances per licensed Essentials or Premium user and any storage capacity licenses."
-    },
-    {
-      "kind": "fact",
-      "text": "Rerunning setup allows adding tenants to existing runtime service using existing integration runtime name."
     }
   ],
-  "dropped": 0,
+  "dropped": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004616,
-      "pages_in_call": 12
+      "cost_usd": 0.004344,
+      "pages_in_call": 7
     }
   ]
 }

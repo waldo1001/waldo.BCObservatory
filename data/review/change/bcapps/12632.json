@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/12632",
+  "input_hash": "c476a467ae4801be821c823afe0c873dc6476b31d1f802600203ea4ab47d46e0",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-17T01:05:01.285Z",
+  "issues": [
+    "The PR obsoletes 15 OnPrem procedures across four objects, not eight.",
+    "WriteDocumentToText writes the root without indentation to match OuterXml. The page said it keeps indentation.",
+    "The note that no DotNet XML references remain applies to Warehouse/ADCS and ADCSTests under CLEAN30."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.027739,
+    "changes_in_call": 6
+  }
+}

@@ -18,7 +18,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:12:42.341Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: bf3f866e3a6f748237c5f31488432f0ef9b4f7dd
@@ -126,7 +126,7 @@ both calls, in the correct order, in one step.
 
 See sample: [`new-price-source-must-add-candidate-and-trigger-recalculation.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/new-price-source-must-add-candidate-and-trigger-recalculation.good.al).
 
-For designing a pricing feature end to end, start from [plan a custom pricing rule](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-a-custom-pricing-rule.md).
+For designing a pricing feature end to end, start from [plan a custom pricing rule](../feature-design/plan-a-custom-pricing-rule.md).
 
 ## Anti Pattern
 

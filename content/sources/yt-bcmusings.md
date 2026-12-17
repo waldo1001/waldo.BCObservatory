@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-16T00:14:19.473Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 14e5459a56eee836f1f930537a7eeaac7dbdff76436964b77997538650c5bd23
@@ -32,14 +32,12 @@ links:
     - feature/573323
     - feature/573353
     - feature/573355
-    - feature/573362
     - feature/573366
     - feature/573371
     - feature/573374
     - feature/573380
     - feature/573384
     - feature/573624
-    - feature/576789
     - feature/577820
     - feature/579980
   topics: []
@@ -134,8 +132,6 @@ footprint:
       weight: 1
     - id: feature/573355
       weight: 1
-    - id: feature/573362
-      weight: 1
     - id: feature/573366
       weight: 1
     - id: feature/573371
@@ -147,6 +143,8 @@ footprint:
     - id: feature/573384
       weight: 1
     - id: feature/573624
+      weight: 1
+    - id: feature/577820
       weight: 1
 first_item: "2025-07-28"
 last_item: "2026-03-10"
@@ -185,7 +183,6 @@ Items per quarter, oldest first:
 
 ## Roadmap features it demonstrates
 
-- [Enable Microsoft Copilot chat experience](../features/573362.md): Copilot and agents, generally available, GA 2026-10, 1 video
 - [Fill forms faster with Autofill - Auto paste](../features/579980.md): Copilot and agents, in preview, GA 2027-04, 1 video
 - [Improve purchase order matching in Payables Agent](../features/573380.md): Copilot and agents, generally available, GA 2026-10, 1 video
 - [Manually upload 1099 forms to the IRIS](../features/573624.md): USA, in preview, GA 2027-01, 1 video
@@ -194,7 +191,6 @@ Items per quarter, oldest first:
 - [Run multiple financial reports and get a single PDF output](../features/573323.md): Reporting and data analysis, generally available, GA 2026-10, 1 video
 - [Set up and explore subcontracting more easily](../features/573353.md): Supply Chain Management, generally available, GA 2026-10, 1 video
 - [Show recently searched in Tell Me](../features/573371.md): User experiences, generally available, GA 2026-10, 1 video
-- [Unlock more Business Central data with MCP server enhancements](../features/576789.md): Copilot and agents, generally available, GA 2026-06, 1 video
 - [Use AI resources for your Copilot extensions](../features/577820.md): Copilot and agents, in preview, GA 2027-04, 1 video
 - [Use formulas to calculate emissions in purchase documents](../features/573374.md): Sustainability Management, generally available, GA 2026-10, 1 video
 - [Use inventory put-aways and picks for subcontracting](../features/573355.md): Supply Chain Management, generally available, GA 2026-10, 1 video

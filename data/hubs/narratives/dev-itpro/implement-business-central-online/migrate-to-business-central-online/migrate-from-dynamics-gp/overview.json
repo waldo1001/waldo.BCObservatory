@@ -1,25 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/overview",
-  "input_hash": "a87e3aef819767889c506f2bab5b627c4e6b76f2f3de0a7b67262d07384eb676",
-  "summary": "Overview of migrating Dynamics GP on-premises data to Business Central online. It covers the end-to-end migration process, which GP data is migrated, how to manage migration runs in the Cloud Migration Management page, and how daily GP work maps to Business Central.",
-  "overview": "This section introduces the migration of Dynamics GP data to Business Central online. The main overview page describes the full process: assessment, preparation, setup, data replication, upgrade, validation, and completion. It also mentions Azure Data Factory integration.\n\nThe data migration page explains what moves across: fiscal periods (converted to accounting periods), chart of accounts with segment mapping, dimensions and shortcut dimensions, statistical accounts, customer and vendor master records with outstanding transactions, inventory items, checkbook data, and historical snapshots. These are configured on the GP Company Migration Configuration page.\n\nOnce migration is running, the Cloud Migration Management page is the central place to monitor runs, view replication statistics, trigger data replication and upgrade, and manage the runtime service key. A video compares daily work in GP and Business Central (receivables, payables, cash receipts, dimensions, journals, reporting) for users who are changing systems. Start with the migration overview, then read the data migration page before configuring.",
+  "input_hash": "213ab1b374aab94364479c073f2b1f36be3a3ffab0cbfde3408d120496d4964e",
+  "summary": "Dynamics GP migration to Business Central online: the roadmap, how cloud migration works with Azure Data Factory, what data is migrated, how to manage runs in Business Central, and how GP work processes compare. It answers planning, scope and monitoring questions for GP users moving to the cloud.",
+  "overview": "This section introduces moving from Dynamics GP on-premises to Business Central online. The roadmap page lays out the phases: assessment, configuration, data migration, validation and go-live. The how-it-works page explains the technical side, where data is replicated from on-premises SQL Server and transformed using Azure Data Factory components and an integration runtime.\n\nThe data migration page describes what comes across: fiscal periods, chart of accounts, customer and vendor master records with outstanding transactions, inventory items, checkbook data and historical snapshots. These are configured on the GP Company Migration Configuration page. The management page covers the Cloud Migration Management page, used to monitor runs and trigger actions.\n\nStart with the roadmap, then read how migration works and what data is migrated. Use the management page while running the migration. The video comparing GP and Business Central work processes helps end users learn the new system.",
   "key_points": [
-    "The migration process runs through assessment, preparation, setup, data replication, upgrade, validation, and completion.",
-    "Azure Data Factory is part of the migration integration.",
-    "GP fiscal periods are converted to Business Central accounting periods.",
-    "The chart of accounts is migrated with segment mapping, plus dimensions, shortcut dimensions, and statistical accounts.",
-    "Customer and vendor master records come with outstanding transactions; inventory items, checkbook data, and historical snapshots are also covered.",
-    "Migration is configured on the GP Company Migration Configuration page.",
-    "The Cloud Migration Management page tracks migration runs and replication statistics, and runs data replication and upgrade.",
-    "The Cloud Migration Management page also handles runtime service key management."
+    "The roadmap covers assessment, configuration, data migration, validation and go-live phases.",
+    "Migration uses data replication and transformation through Azure Data Factory components and an integration runtime, from on-premises SQL Server.",
+    "Migrated data includes fiscal periods (converted to accounting periods), chart of accounts, customer and vendor master records with outstanding transactions, inventory items, checkbook data and historical snapshots.",
+    "Chart of accounts segments map to dimensions, including shortcut dimensions and statistical accounts.",
+    "The GP Company Migration Configuration page controls what is migrated per company.",
+    "The Cloud Migration Management page tracks migration runs and replication statistics, runs data replication and upgrade, and manages the runtime service key.",
+    "A video compares GP and Business Central work for receivables, payables, cash receipts, dimensions, journals and reporting."
   ],
-  "members_used": 4,
+  "members_used": 5,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-12-08T01:05:14.080Z",
+  "at": "2026-12-17T01:06:42.116Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.012657
+    "cost_usd": 0.016014
   }
 }

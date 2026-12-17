@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.020Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -109,16 +109,16 @@ links:
   localizations: []
   videos:
     - video/564XMP2IyLM
-    - video/b-ixzwDS41c
   posts:
     - post/olofsimren-com/3564
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-79-change-log-deletion-on-one-field--e06c352acf
-    - post/yzhums-com/63913
+    - post/thinkaboutit-be/8077
     - post/yzhums-com/69818
     - post/yzhums-com/71047
     - post/yzhums-com/76760
   guidelines: []
   changes:
+    - change/bcapps/10991
     - change/bcapps/12152
     - change/bcapps/12429
 learn_toc_path:
@@ -131,7 +131,7 @@ children: []
 coverage:
   learn: 8
   code: 18
-  video: 2
+  video: 1
   blog: 6
   guideline: 0
 bc_forms:
@@ -203,16 +203,16 @@ For compliance and operations, see Responding to requests about users' personal 
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#10991 [Main]Cannot Rename User Due to Financial Report Audit Log Permissions - Copy](../../../../changes/bcapps/10991.md) (code change): "ensuring audit records reflect the new user name instead of keeping obsolete references"
 - [#12152 [MCP] Clear environment description after environment copy](../../../../changes/bcapps/12152.md) (code change): "Clear environment description after environment copy"
 - [#12429 Skip enabling incomplete existing retention policies on install/upgrade](../../../../changes/bcapps/12429.md) (code change): "Skip enabling incomplete retention policies during install and upgrade"
 - [Record Deletion Tool for Business Central in AppSource](../../../../posts/olofsimren-com/3564.md) (community post): "Allows cleanup of test transactions in a company."
 - [BC Friday Tips #79 Change Log Deletion on One Field](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-79-change-log-deletion-on-one-field--e06c352acf.md) (community post): "Enable deletion logging on only one field in the primary key"
-- [Dynamics 365 Business Central: How to easily check who created an environment, company and record and when](../../../../posts/yzhums-com/63913.md) (community post): "Every table has four system audit fields created and modified, at and by"
+- [Quick Tip: Reading the Capacity Page in the Business Central Admin Center](../../../../posts/thinkaboutit-be/8077.md) (community post): "Understanding the two separate limits helps prevent creation failures"
 - [Business Central 2026 release wave 1 (BC28): Storing Document Attachments outside the database (No customization) – See benefits of external storage support for document attachments](../../../../posts/yzhums-com/69818.md) (community post): "storing attachments in SharePoint, Azure, or SFTP instead of the database"
 - [Business Central 2026 release wave 1 (BC28): Show avatars for record creators and modifiers in lists (Created / Updated by) – Display data audit fields without customization](../../../../posts/yzhums-com/71047.md) (community post): "visual avatars in list pages to display which user or agent created or modified records"
-- [Dynamics 365 Business Central: How to import Change Log Setup (Table/Field) using Configuration Packages](../../../../posts/yzhums-com/76760.md) (community post): "The change log records direct user changes to data in the tables and fields"
-- [Use Retention Policies to Avoid Unnecessary Database Growth](../../../../videos/564XMP2IyLM.md) (video): "Retention Policies; Default Retention Policies; Filtered Retention Policies"
-- [What's New: Customer-Managed Encryption Key (2025 release wave 1)](../../../../videos/b-ixzwDS41c.md) (video): "Customer-Managed Encryption Key (CMK); Purge Protection on Key Vaults"
+- [Dynamics 365 Business Central: How to import Change Log Setup (Table/Field) using Configuration Packages](../../../../posts/yzhums-com/76760.md) (community post): "The change log records direct user changes to data in the tables and fields you choose to track"
+- [Use Retention Policies to Avoid Unnecessary Database Growth](../../../../videos/564XMP2IyLM.md) (video): "retention policies; database growth; data archiving; automated deletion; data governance"
 
 ## Business Central pages and reports
 

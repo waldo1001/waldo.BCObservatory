@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.200Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -60,7 +60,6 @@ links:
   videos: []
   posts:
     - post/aardvarklabs-blog/2523
-    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72
     - post/yzhums-com/68731
   guidelines: []
 learn_toc_path:
@@ -75,7 +74,7 @@ coverage:
   learn: 4
   code: 0
   video: 0
-  blog: 3
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: 8b015f2762d8fcd39a462fec3dc0a0cb94bc1955747bf63ec1f60e80132c978f
@@ -120,7 +119,6 @@ If you prefer not to write AL, the client-based page explains how to create prof
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Step-by-Step Guide to Page Customizations for Business Central in AL](../../../../../posts/aardvarklabs-blog/2523.md) (community post): "Page customizations in Business Central allow developers to tailor page layouts; profile object"
-- [Business Central v29: Use System Audit Fields in Analysis Mode and Profiles](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72.md) (community post): "System audit fields like System Created At now accessible in Analysis Mode and Profiles"
 - [Dynamics 365 Business Central: How to get current Profile (Role) info (Profile ID, Display Name, Source, Role Center ID, etc.) via AL](../../../../../posts/yzhums-com/68731.md) (community post): "retrieve current user profile information including Profile ID"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

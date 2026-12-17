@@ -2,7 +2,7 @@
 id: topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise
 type: topic
 title: Migrate from Business Central on-premises
-summary: "Migration of Business Central on-premises data to Business Central online: the process and phases, preparation, cloud migration setup, data replication, data upgrade, and the final completion steps. It answers how to plan, run, monitor and finish a cloud migration."
+summary: "Migrating Business Central on-premises data to Business Central online: overview, preparation, cloud migration setup, data replication, data upgrade, and completion steps. It answers how to plan, run, monitor and finish a cloud migration."
 tier: official
 language: en
 review:
@@ -11,11 +11,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 3b0551abdb712c0ed6f8ec261ea4c0afec3ea9401a3e350dbd2554b169668629
+  input_hash: 89d6a9272c105beec9385ee38f4cfc69fb06fdb7eb7167e99832d46ffea73e2c
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-align-table-definitions
@@ -139,7 +139,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-data-replication-run
     title: Run and Manage Cloud Migration Data Replication
-    date: "2026-11-17"
+    date: "2026-12-15"
     commit: null
     t: null
     quote: null
@@ -198,28 +198,28 @@ narrative: generated
 
 # Migrate from Business Central on-premises
 
-> Migration of Business Central on-premises data to Business Central online: the process and phases, preparation, cloud migration setup, data replication, data upgrade, and the final completion steps. It answers how to plan, run, monitor and finish a cloud migration.
+> Migrating Business Central on-premises data to Business Central online: overview, preparation, cloud migration setup, data replication, data upgrade, and completion steps. It answers how to plan, run, monitor and finish a cloud migration.
 
 Path: [Implement Business Central online](../../implement-business-central-online.md) > [Migrate to Business Central online](../migrate-to-business-central-online.md) > Migrate from Business Central on-premises · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers moving data from a Business Central on-premises database to a Business Central online tenant. It follows a five-phase roadmap. The pages are grouped by phase: Overview, Prepare, Set up cloud migration, Replicate data, Upgrade data, and a closing page on completing the migration.
+This section covers moving data from Business Central on-premises to Business Central online. It follows a phased roadmap, and the subtopics match the phases: Overview, Prepare, Set up cloud migration, Replicate data, and Upgrade data. The section's own page covers the final phase.
 
-Start with the Overview to understand the process, its components, and how runs are managed on the Cloud Migration Management page. It also covers the Business Central 14 Reimplementation tool for a clean start. Then work through Prepare (planning, SQL table definitions, data cleaning, compressed size estimates, performance, and risks of migrating companies into live tenants). After that, use the setup guide to connect the database and tenant.
+Start with the Overview for the migration process, its components, the five-phase roadmap and the Cloud Migration Management page. The Overview also describes the Business Central 14 Reimplementation tool for a clean start. Then work through Prepare (planning, SQL table definitions, data cleanup, compressed size estimates, performance, risks of migrating into live tenants) before running the setup guide.
 
-Replication and data upgrade are run and monitored from the migration pages. The final page, Complete Cloud Migration to Business Central Online, covers the last phase: record links and notes, disabling cloud migration, API data upgrade, users and permissions, user mappings, integrations such as Dynamics 365 Sales, and validation.
+After setup, replication copies the data and the data upgrade runs from the Cloud Migration Management page. The page "Complete Cloud Migration to Business Central Online" finishes the work. It covers record links and notes, disabling cloud migration, API data upgrade, users and permissions, user mappings, reconfiguring integrations, and validation.
 
 ## Key points
 
 - The migration follows a five-phase roadmap, and runs are managed on the Cloud Migration Management page.
-- The Business Central 14 Reimplementation tool supports a clean start instead of a full data migration.
-- Preparation covers planning, matching SQL table definitions, cleaning data, estimating compressed size, and improving performance.
-- Migrating companies into live tenants carries risks that the Prepare pages describe.
-- The setup guide configures the connection and company selection. You can also change how tables replicate, map tables, and keep permissions.
-- Replication can be run, monitored, paused, abandoned, diagnosed, and rerun.
-- Data upgrade runs from the Cloud Migration Management page. API data upgrade can be skipped to avoid long-running upgrades.
-- Completion steps: migrate record links and notes, disable cloud migration, run API data upgrade, set up users and permissions, define user mappings, reconfigure integrations, and validate.
+- The Business Central 14 Reimplementation tool offers a clean start instead of a full data migration.
+- Preparation covers matching SQL table definitions, cleaning data, estimating compressed size, and improving performance.
+- Migrating companies into live tenants carries risks that are described in the Prepare pages.
+- Setup uses a guide to connect the on-premises database to the online tenant, choose companies, change table replication, map tables, and keep permissions.
+- Replication uses a pipeline with separate large and small table flows and change tracking. You can run, monitor, pause, abandon or rerun it.
+- Skipping API data upgrade can avoid long-running upgrades. The API data upgrade can be run later, during completion.
+- Completion steps include migrating record links and notes, disabling cloud migration, setting up users and permissions, defining user mappings, reconfiguring integrations such as Dynamics 365 Sales, and validating.
 
 ## Subtopics
 

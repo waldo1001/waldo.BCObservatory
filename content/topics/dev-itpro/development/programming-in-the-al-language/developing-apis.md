@@ -2,21 +2,21 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/developing-apis
 type: topic
 title: Developing APIs
-summary: "Developing APIs in AL for Business Central: API page and API query types, building custom REST/OData v4 endpoints, Connect app basics, filters, request tips, troubleshooting, performance and web service telemetry. It answers how to build, call, tune and diagnose web service APIs."
+summary: Developing APIs in Business Central covers building custom REST/OData v4 APIs in AL with API pages (read-write) and API queries (read-only joins). It also covers calling, filtering, troubleshooting, performance tuning and telemetry for web services. It answers how-to, configuration and diagnostics questions.
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:41.991Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 61f6e59b51ebed8eb69ce1f11ddfd1d8bb53fcf74b483d876c08b7b0cfc3cedb
+  input_hash: 098e709ed2b50cce63183440fed7141971bd11b64509d42217a9c6a998967792
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-api-pagetype
@@ -110,7 +110,6 @@ links:
     - video/Rh1AFX9A1x4
   posts:
     - post/aardvarklabs-blog/2565
-    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2501623073598492643--ce507d65a8
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-66-api-v2-app--9c066fb579
     - post/thinkaboutit-be/7061
     - post/yzhums-com/63801
@@ -134,7 +133,7 @@ coverage:
   learn: 10
   code: 0
   video: 2
-  blog: 5
+  blog: 4
   guideline: 0
 bc_forms: []
 member_hash: 198bbaa7e4c9ee4e788121e511fb23fa78de1ec0a3f9625833096531ab5a506e
@@ -143,28 +142,28 @@ narrative: generated
 
 # Developing APIs
 
-> Developing APIs in AL for Business Central: API page and API query types, building custom REST/OData v4 endpoints, Connect app basics, filters, request tips, troubleshooting, performance and web service telemetry. It answers how to build, call, tune and diagnose web service APIs.
+> Developing APIs in Business Central covers building custom REST/OData v4 APIs in AL with API pages (read-write) and API queries (read-only joins). It also covers calling, filtering, troubleshooting, performance tuning and telemetry for web services. It answers how-to, configuration and diagnostics questions.
 
-Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Developing APIs · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Developing APIs · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers building and consuming REST APIs in Business Central with AL. API pages give versioned, OData v4 enabled, webhook-capable endpoints with create, read, update and delete operations. API queries join data from several sources and expose it as read-only endpoints. Both use properties such as APIPublisher, APIGroup and APIVersion.
+This section explains how to expose Business Central data to external systems through REST web services. Two AL object types do the work: the API page type, which supports create, read, update and delete, versioning and webhooks, and the API query type, which joins data from several sources and exposes it read-only. Both are configured with properties such as APIPublisher, APIGroup and APIVersion.
 
-Start with "Develop APIs with Pages and Queries" for the overview, then "API page type" and "API query type" for the object types. "Developing a custom API" is a walkthrough for API pages: key fields, SystemId, entity names, relationships through parts and navigation properties, and moving away from the deprecated ODataEDMType complex types. "Get started developing Connect apps" covers authentication (Microsoft Entra ID with OAuth 2.0, or basic authentication with a web service access key) and exploring endpoints with Insomnia.
+Start with "Develop APIs with Pages and Queries" for the overview, then "Developing a custom API" for a walkthrough of an API page, including keys, captions, parts and navigation properties. "Get started developing Connect apps" shows how to set up authentication and explore endpoints with Insomnia.
 
-The remaining pages support day-to-day work with the APIs: tips on GET requests, Accept-Language, OData $batch and the Data-Access-Intent header; filter expressions; error and status code troubleshooting; performance patterns and anti-patterns; and web service telemetry for SOAP, OData and API traffic.
+The remaining pages support day-to-day work with the APIs: tips on headers and batch requests, filter expressions, error and status code troubleshooting, performance patterns and anti-patterns, and web service telemetry for monitoring usage and failures.
 
 ## Key points
 
-- API page type creates versioned, OData v4 enabled REST endpoints with webhook support and CRUD; InsertAllowed and ModifyAllowed properties control writes.
-- API query type joins data from different sources and exposes it read-only, using APIPublisher, APIGroup and version properties.
-- The custom API walkthrough covers API v2.0 pages, ODataKeyFields, SystemId, EntityName, EntityCaption and EntitySetCaption, and parts and navigation properties for relationships.
-- Connect apps make point-to-point connections to partner solutions over REST APIs; authentication uses Microsoft Entra ID with OAuth 2.0 or basic authentication with a web service access key. The getting started guide refers to 2022 release wave 1.
-- API tips cover GET requests, Accept-Language for localization, transactional OData $batch with Isolation: snapshot, and the Data-Access-Intent header with ReadOnly. The tips page refers to 2020 release wave 2 (version 17.1).
-- Filtering follows Microsoft REST API guidelines, with property-based and range-based filter expressions.
-- Troubleshooting maps AL runtime exceptions to OData error codes and HTTP status codes, using the AL debugger and telemetry.
-- Performance depends on both the server endpoint and the consumer; guidance lists patterns, anti-patterns and Power BI considerations.
+- API page type creates versioned OData v4 REST endpoints with CRUD and webhook support; InsertAllowed and ModifyAllowed control permitted operations.
+- API query type joins data from different sources and exposes it as a read-only API, using APIPublisher, APIGroup and version properties.
+- The custom API walkthrough covers APIVersion, APIPublisher, APIGroup, ODataKeyFields, SystemId, EntityName and captions, using parts and navigation properties for relationships (API v2.0), and moving away from deprecated ODataEDMType complex types.
+- Connect apps use REST APIs with Microsoft Entra ID (OAuth 2.0) or basic authentication with a web service access key; Insomnia can be used to explore endpoints.
+- API tips include the Accept-Language header, OData $batch requests, transactional batches with Isolation: snapshot, and the Data-Access-Intent header set to ReadOnly.
+- Filtering follows Microsoft REST API guidelines for property-based and range-based filters.
+- Troubleshooting maps AL runtime exceptions to OData error codes and HTTP status codes, and can use the AL debugger and telemetry.
+- Performance guidance covers anti-patterns and patterns for OData, API and SOAP; telemetry tracks incoming requests, access key usage and web service publish failures.
 
 ## Learn pages
 
@@ -192,7 +191,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9725 [Master] - Slice 626127: [Excise Tax][VENDOR] Multiple Excise Taxes per Item](../../../../changes/bcapps/9725.md) (code change): "Item Excise Tax API page (7417)"
 - [#156 18 AL/BC patterns: style, data-modeling, web-services, appsource, breaking-changes, performance, testing](../../../../changes/bcquality/156.md) (code change): "2 web-services articles: keep consumer-provided key fields editable on insert"
 - [Business Central 2027 release wave 1: Preparing for OData Endpoint Removal](../../../../posts/aardvarklabs-blog/2565.md) (community post): "create custom 2.0 APIs, or copy pages to custom objects"
-- [How I Recreated the Extension Upload Experience in Business Central](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2501623073598492643--ce507d65a8.md) (community post): "calling the Business Central admin center API from AL"
 - [BC Friday Tips #66 API v2 app](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-66-api-v2-app--9c066fb579.md) (community post): "The app holds the standard API V2 objects used by Business Central"
 - [Quick Tip: Say Goodbye to OData on Microsoft Pages in Business Central 2027 Wave 1 (version 30.0)](../../../../posts/thinkaboutit-be/7061.md) (community post): "Developers must audit current integrations, migrate to custom extensions or query objects"
 - [Dynamics 365 Business Central Blog Series: REST API web services (APIs)](../../../../posts/yzhums-com/63801.md) (community post): "OAuth 2.0 authentication is required for API access as Basic Auth was removed"

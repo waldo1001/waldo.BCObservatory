@@ -2,7 +2,7 @@
 id: source/thinkaboutit-be
 type: source
 title: think about IT - Steven Renders
-summary: "think about IT - Steven Renders (Steven Renders): 74 posts in the knowledge base, 2025-07-31 to 2026-12-03, mostly about development, copilot, reporting."
+summary: "think about IT - Steven Renders (Steven Renders): 75 posts in the knowledge base, 2025-07-31 to 2026-12-16, mostly about copilot, development, reporting."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-04T00:17:10.168Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 99c7fa9efd5d26cb28c61573d32b1cf5f3e690c7734ce656e5742453af2ae66e
+  input_hash: 61d4ccedc60febc4154f99a1cb5ea2f5fcce9c7f2b8359a2ad3a28e5252344f7
 evidence:
   - kind: blog
     url: https://thinkaboutit.be
@@ -107,6 +107,7 @@ links:
     - post/thinkaboutit-be/8418
     - post/thinkaboutit-be/8428
     - post/thinkaboutit-be/8442
+    - post/thinkaboutit-be/8456
   guidelines: []
 source_id: thinkaboutit-be
 kind: blog
@@ -114,15 +115,15 @@ url: https://thinkaboutit.be
 author: Steven Renders
 mvp: false
 full_text: false
-item_count: 74
+item_count: 75
 footprint:
   systems:
+    - id: copilot
+      weight: 55
     - id: development
       weight: 55
-    - id: copilot
-      weight: 54
     - id: reporting
-      weight: 45
+      weight: 46
     - id: platform
       weight: 25
     - id: administration
@@ -134,11 +135,11 @@ footprint:
       weight: 15
     - id: power bi
       weight: 11
+    - id: reporting
+      weight: 9
     - id: code generation
       weight: 8
     - id: release wave 2
-      weight: 8
-    - id: reporting
       weight: 8
     - id: agents
       weight: 7
@@ -169,20 +170,20 @@ footprint:
       weight: 1
     - id: page Copilot & Agent Capabilities
       weight: 1
+    - id: page Custom Report Layouts
+      weight: 1
     - id: page Data Administration
       weight: 1
     - id: page Data Administration Guide
       weight: 1
-    - id: page External File Accounts
-      weight: 1
   features: []
 first_item: "2025-07-31"
-last_item: "2026-12-03"
+last_item: "2026-12-16"
 ---
 
 # think about IT - Steven Renders
 
-> think about IT - Steven Renders (Steven Renders): 74 posts in the knowledge base, 2025-07-31 to 2026-12-03, mostly about development, copilot, reporting.
+> think about IT - Steven Renders (Steven Renders): 75 posts in the knowledge base, 2025-07-31 to 2026-12-16, mostly about copilot, development, reporting.
 
 [https://thinkaboutit.be](https://thinkaboutit.be) · blog · tier community
 
@@ -190,18 +191,18 @@ last_item: "2026-12-03"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (55) | al development (15) | page Customer Ledger Entries (2) |
-| copilot (54) | power bi (11) | codeunit Rest Api Helper (1) |
-| reporting (45) | code generation (8) | codeunit Sales Posting Helper (1) |
-| platform (25) | release wave 2 (8) | codeunit Sales Posting Helper Test (1) |
-| administration (24) | reporting (8) | codeunit Semantic Data Search (1) |
+| copilot (55) | al development (15) | page Customer Ledger Entries (2) |
+| development (55) | power bi (11) | codeunit Rest Api Helper (1) |
+| reporting (46) | reporting (9) | codeunit Sales Posting Helper (1) |
+| platform (25) | code generation (8) | codeunit Sales Posting Helper Test (1) |
+| administration (24) | release wave 2 (8) | codeunit Semantic Data Search (1) |
 | integration (22) | agents (7) | other Power BI Monitor (1) |
 |  | analytics (6) | other TableExtension 7244 (1) |
 |  | copilot (6) | page Copilot & agent capabilities (1) |
 |  | github copilot (6) | page Copilot & Agent Capabilities (1) |
-|  | admin center (5) | page Data Administration (1) |
+|  | admin center (5) | page Custom Report Layouts (1) |
+|  |  | page Data Administration (1) |
 |  |  | page Data Administration Guide (1) |
-|  |  | page External File Accounts (1) |
 
 ## Flight path
 
@@ -212,10 +213,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ************* 13
 - 2026-Q2: ************ 12
 - 2026-Q3: ************* 13
-- 2026-Q4: **************** 16
+- 2026-Q4: ***************** 17
 
 ## Most recent
 
+- [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.2?](../posts/thinkaboutit-be/8456.md) (2026-12-16)
 - [Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)](../posts/thinkaboutit-be/8442.md) (2026-12-03)
 - [Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta](../posts/thinkaboutit-be/8428.md) (2026-11-30)
 - [Business Central 29: What’s New in Page Scripting?](../posts/thinkaboutit-be/8418.md) (2026-11-24)
@@ -235,6 +237,5 @@ Items per quarter, oldest first:
 - [Quick Tip: Business Central Release Plans Are Going Away. Where Do You Look Now?](../posts/thinkaboutit-be/8211.md) (2026-09-29)
 - [Quick Tip: What’s in Business Central Update 28.5?](../posts/thinkaboutit-be/8204.md) (2026-09-28)
 - [Choosing a Language Model for AL Development in VS Code](../posts/thinkaboutit-be/8185.md) (2026-09-23)
-- [Plan, Custom Agents, and Session Target: What Actually Changed in Copilot Chat](../posts/thinkaboutit-be/8170.md) (2026-09-17)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:23:35.052Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -52,6 +52,7 @@ links:
     - post/yzhums-com/41471
     - post/yzhums-com/67392
     - post/yzhums-com/68765
+    - post/yzhums-com/77070
   guidelines: []
 learn_toc_path:
   - Development
@@ -65,7 +66,7 @@ coverage:
   learn: 2
   code: 0
   video: 5
-  blog: 4
+  blog: 5
   guideline: 0
 bc_forms: []
 member_hash: 7e97fad0e013b2deeb8cd08b179415b8f5c9bdbfcac1548d59040e65dca47512
@@ -129,6 +130,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to check whether the current page/report is standard or customized](../../../../../posts/yzhums-com/41471.md) (community post): "The AL profiler (VS Code since BC19, in-client since BC20) lists active apps"
 - [Business Central 2025 wave 2 (BC27): View SQL call information in performance profiles](../../../../../posts/yzhums-com/67392.md) (community post): "Performance profiles now show the SQL calls made during profiling"
 - [Dynamics 365 Business Central Blog Series: Performance Profiler](../../../../../posts/yzhums-com/68765.md) (community post): "snapshot debugger in BC19 through in-client profiling enhancements"
+- [Business Central 2026 release wave 2 (BC29): Match Production Database Configuration](../../../../../posts/yzhums-com/77070.md) (community post): "enables more accurate performance testing using the Performance Toolkit by providing the same Azure performance tier"
 - [What's New: Analyze Performance Issues with Scheduled Profiles (2024 release wave 2)](../../../../../videos/0qt0Zy9ZsRo.md) (video): "Analyze Performance Issues with Scheduled Profiles in-client profiler"
 - [Business Central Under the Hood episode 12: Evolving AL for Performance](../../../../../videos/1xdpUmeun-s.md) (video): "Sampling profiler tool"
 - [Snapshot Debugging vs AL Profiler in Business Central — When to Use Each](../../../../../videos/B8PLDeZ73Y4.md) (video): "Performance Profiler; Scheduled Profiler"

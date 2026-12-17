@@ -6,7 +6,7 @@
   "systems_joined": [
     "inventory"
   ],
-  "summary": "Quality Management exposes public rule engine facade for automatic inspection creation through the generation rule engine without opening dialogs or raising errors.",
+  "summary": "Codeunit 20404 \"Qlty. Inspection - Create\" gets two public procedures that let extensions create or reuse inspections through the generation rule engine with automatic semantics. No page is opened, and no error is raised when no rule matches.",
   "key_points": [
     "Adds two public procedures for creating inspections through the rule engine automatically",
     "Accepts up to four record variants to match the app's automatic creation paths",

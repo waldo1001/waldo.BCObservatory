@@ -6,12 +6,11 @@
   "systems_joined": [
     "manufacturing"
   ],
-  "summary": "Unposted receipt invoices can now be deleted from subcontracting work in process without being blocked.",
+  "summary": "Fixes a Subcontracting bug in 29.x where an unposted invoice for a subcontracting receipt could not be deleted while work in process remained at the subcontractor.",
   "key_points": [
-    "Fixes deletion blocking issue for unposted receipt invoices",
-    "Allows cleanup of WIP records at subcontractors",
-    "Updates transfer management logic",
-    "Includes test coverage for the scenario"
+    "Unposted receipt invoices can be deleted even when WIP is still at the subcontractor",
+    "Small change in Subc. Transfer Management",
+    "Test added for the scenario"
   ],
   "change_kind": "fix",
   "behavior_change": true,

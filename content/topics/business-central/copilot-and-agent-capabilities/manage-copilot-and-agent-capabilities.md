@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -70,6 +70,7 @@ links:
   localizations: []
   videos:
     - video/DRUr4byy8xQ
+    - video/U1dAdtUjidc
   posts:
     - post/bertverbeek-nl/1263
     - post/demiliani-com/13755
@@ -102,7 +103,7 @@ children: []
 coverage:
   learn: 5
   code: 3
-  video: 1
+  video: 2
   blog: 11
   guideline: 0
 bc_forms:
@@ -171,6 +172,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 1 (BC28): Copilot and agent data movement across geographies](../../../posts/yzhums-com/74703.md) (community post): "controls for managing Copilot and agent data movement across Azure geographies"
 - [Dynamics 365 Business Central: How to turn off feedback on AI-generated content](../../../posts/yzhums-com/76396.md) (community post): "Administrators can disable Copilot feedback controls in Business Central"
 - [Getting Started With Agents: Agent Access Control - Permissions and Profiles (2025)](../../../videos/DRUr4byy8xQ.md) (video): "Agent access control; permissions; profiles; Sales Order Agent"
+- [What's New: Admin Center MCP Server (2026 release wave 1)](../../../videos/U1dAdtUjidc.md) (video): "Admin Center MCP Server; Environment management; extension management"
 
 ## Business Central pages and reports
 

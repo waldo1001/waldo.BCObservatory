@@ -1,0 +1,25 @@
+{
+  "hub_id": "topic/dev-itpro/administration/administer-business-central/environment-types",
+  "input_hash": "16f35db6f8c0ac975b5cc54e0a7cef7339316f10f51bb0448bdec2e188b0bb80",
+  "summary": "Business Central environment types: production, sandbox, preview, test and demo environments. It answers which type to use for a purpose, how quotas apply, how to try upcoming major updates, and how to set up trial or demo environments.",
+  "overview": "Business Central online offers several environment types for different purposes. Production and sandbox environments are the base: partner sandboxes give a cost-effective option for nonproduction work, with full premium functionality, and environment and storage quotas depend on licenses.\n\nPreview environments are sandbox environments on preview versions, marked (Preview) in the admin center. They let you review new features, validate extensions and prepare for major updates during the public preview (March/September) or early access preview periods. Test environments can be created as 30-day trials via Partner Center, or as dedicated environments for resellers and partners who test or demonstrate functionality.\n\nStart with the Production and Sandbox Environments page to understand the basics and quotas. Then use the preview and test pages for update readiness and trials. The Demo environments subtopic covers choosing between MDX, prospect trial and sandbox setups, and enhancing them with Contoso Coffee data and connections.",
+  "key_points": [
+    "Production and sandbox environments differ in use; partner sandboxes are a cost-effective option for nonproduction scenarios with full premium functionality.",
+    "Environment quota and storage quota are based on licenses.",
+    "Preview environments are sandboxes on preview versions, marked (Preview) in the admin center.",
+    "Use preview environments to test new features, validate extensions and prepare for updates during public preview (March/September) or early access preview.",
+    "Preview topics cover automatic updates, environment transfer and feedback submission.",
+    "Test environments can be 30-day trials created via Partner Center, or dedicated partner or reseller environments.",
+    "Demo environments subtopic compares MDX, prospect trial and sandbox setups and how to set up each.",
+    "Demos can be enhanced with Contoso Coffee data, connectivity apps, and Dynamics 365 Sales, Field Service and Dataverse connections."
+  ],
+  "members_used": 3,
+  "subtopics_used": 1,
+  "prompt_version": 1,
+  "at": "2026-12-17T01:07:03.210Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.011659
+  }
+}

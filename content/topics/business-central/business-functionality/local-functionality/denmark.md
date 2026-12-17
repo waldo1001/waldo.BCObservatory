@@ -2,21 +2,21 @@
 id: topic/business-central/business-functionality/local-functionality/denmark
 type: topic
 title: Denmark
-summary: "Denmark local functionality in Business Central covers Danish compliance: auditing and SAF-T export, VAT reporting, banking and payments with FIK, OIOUBL electronic invoicing, and payroll data definitions. It answers questions about setting up and using these Danish-specific features."
+summary: "Denmark local functionality in Business Central: compliance with the Danish bookkeeping act, audit exports (Regnskab Basis, SAF-T), VAT reporting, Danish banking and FIK payments, OIOUBL e-invoicing, and payroll import. It answers setup and usage questions for Danish-specific features."
 tier: official
 language: en
 system: localization
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-24T00:54:42.712Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-16T01:07:55.971Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: fdde939fd476f2cfa8bae483c742e42c789cc9cdff66c8d0ab85d782bb46e062
+  input_hash: ff50e8ce66985e1febf40cf3c6d0b9df796006a89e8dfce2819d98501bd53481
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/how-to-create-electronic-documents-by-using-oioubl
@@ -179,27 +179,27 @@ narrative: generated
 
 # Denmark
 
-> Denmark local functionality in Business Central covers Danish compliance: auditing and SAF-T export, VAT reporting, banking and payments with FIK, OIOUBL electronic invoicing, and payroll data definitions. It answers questions about setting up and using these Danish-specific features.
+> Denmark local functionality in Business Central: compliance with the Danish bookkeeping act, audit exports (Regnskab Basis, SAF-T), VAT reporting, Danish banking and FIK payments, OIOUBL e-invoicing, and payroll import. It answers setup and usage questions for Danish-specific features.
 
-Path: [Business functionality](../../business-functionality.md) > [Local functionality](../local-functionality.md) > Denmark · tier official · system localization · narrative reviewed (checked by Opus)
+Path: [Business functionality](../../business-functionality.md) > [Local functionality](../local-functionality.md) > Denmark · tier official · system localization · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section describes what Business Central adds for Denmark. The landing page frames it around compliance with the Danish bookkeeping act, including 5-year data retention and mandatory digital vouchers, and points to the main feature areas.
+The Denmark section describes the features Business Central adds for Danish businesses. The landing page frames them around the Danish bookkeeping act, which includes 5-year data retention and mandatory digital vouchers. It lists the main areas: auditing with SAF-T export, the Standard Chart of Accounts, VAT reconciliation, banking with FIK details, and OIOUBL invoicing. The page is tagged to 2026 release wave 2.
 
-Four subtopics cover the areas in detail: Auditing (Regnskab Basis CSV export, SAF-T export and import, Danish standard chart of accounts), VAT (VAT Reconciliation Report, VAT registration number format for Intrastat, VAT-VIES and EC Sales List), Banking & payments (Payments and Reconciliations (DK) extension and FIK transaction text values), and Electronic invoicing (OIOUBL setup, customers, profiles, XML export). A separate page covers the Payroll Data Definitions (DK) extension.
+Four subtopics cover the main areas: Auditing, VAT, Banking & payments, and Electronic invoicing. A separate page covers the Payroll Data Definitions (DK) extension, which imports payroll transactions from Danish payroll service providers by mapping transaction types to general ledger accounts through data exchange definitions.
 
-Start with the Denmark local functionality page for the overview, then go to the subtopic that matches your task. For audit exports, check the standard chart of accounts and GL account mapping first.
+Start with the landing page for the compliance context. Then go to the subtopic that matches your task. For audits, set up the Danish standard chart of accounts mapping first, because both audit exports rely on it.
 
 ## Key points
 
-- The landing page lists compliance with the bookkeeping act, 5-year data retention and mandatory digital vouchers, and is tagged 2026 release wave 2.
-- Auditing covers Regnskab Basis CSV export and SAF-T export and import, and needs the Danish standard chart of accounts for GL account mapping.
-- VAT covers the VAT Reconciliation Report, VAT registration number formatting for Intrastat, and VAT-VIES reporting with the EC Sales List.
-- Banking uses the Payments and Reconciliations (DK) extension with supported bank file formats, plus FIK transaction text values in the payment reconciliation journal.
-- Electronic invoicing uses the OIOUBL format for the Danish public sector, with extension setup, customers and profiles, and XML document creation and export.
-- Payroll Data Definitions (DK) imports payroll transactions from Danish payroll service providers using data exchange definitions.
-- The payroll extension maps transaction types to general ledger accounts and uses a payroll trans. import format.
+- Landing page ties the features to the Danish bookkeeping act: 5-year data retention and mandatory digital vouchers.
+- Auditing: Regnskab Basis CSV export and SAF-T export in DK 1.0 or DK 2.1, both based on the Danish standard chart of accounts mapping.
+- VAT: VAT Reconciliation Report, VAT registration number formatting for Intrastat, and VAT-VIES reporting with the EC Sales List.
+- Banking: the Payments and Reconciliations (DK) extension with supported bank file formats, plus FIK transaction text values in the payment reconciliation journal.
+- Electronic invoicing: OIOUBL extension setup, customers and profiles, and creating and exporting OIOUBL XML documents for the Danish public sector.
+- Payroll Data Definitions (DK) imports payroll transactions using data exchange definitions and the payroll trans. import format.
+- Payroll import maps transaction types to general ledger accounts and works with Danish payroll service providers.
 
 ## Subtopics
 

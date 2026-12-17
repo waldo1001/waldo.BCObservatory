@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/14855",
+  "input_hash": "db75b5aa7f6594485e663c63ca436e2a4c4e3e4f5c7d37230ab9db0231789f55",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-17T01:04:42.591Z",
+  "issues": [
+    "The summary only mentions lines without matching criteria. It leaves out the second case the PR fixes: lines whose mapping is not the table's coupling mapping (for example, Service Line, where several mappings share one table).",
+    "The key points are supported. Three of the four new tests (T171, T173, T174) fail without the fix, so 'three regression tests' holds.",
+    "The PR says GetIntegrationTableMappingForCoupling is 'now internal' so Start() can use it. That widens access rather than narrowing it, so there is no breaking impact."
+  ],
+  "applied": [
+    "summary rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.032462,
+    "changes_in_call": 2
+  }
+}

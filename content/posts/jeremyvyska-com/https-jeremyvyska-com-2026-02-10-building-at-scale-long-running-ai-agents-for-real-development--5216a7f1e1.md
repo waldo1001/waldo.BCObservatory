@@ -2,7 +2,7 @@
 id: post/jeremyvyska-com/https-jeremyvyska-com-2026-02-10-building-at-scale-long-running-ai-agents-for-real-development--5216a7f1e1
 type: post
 title: "Building at Scale: Long-Running AI Agents for Real Development"
-summary: This post documents a proven three-phase workflow (Building, Reviewing, Improving) for orchestrating AI-driven development of a complex 38-application Business Central ecosystem using long-running agentic AI, achieving 700+ AL files across 19 production applications in approximately 2 hours using strategic model selection and dependency management.
+summary: Describes how the author used Claude Code in long-running agentic mode to build a 38-app Business Central ecosystem (19 production apps plus 19 test app shells, over 700 AL files) with a Building, Reviewing, Improving workflow. It covers choosing models by task type, JSON progress tracking, PowerShell dependency scripts, pattern-based review across nine categories, and model gravity. The first building pass took about two hours.
 tier: community
 language: en
 tags:
@@ -15,16 +15,16 @@ tags:
   - long-running tasks
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-17T01:04:27.736Z"
   flags: []
 generated:
-  at: "2026-12-17T00:14:24.836Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
-  input_hash: 2dcf46c049057f958556c605ef3b7148ee975e050575640ff6069261293707b3
+  input_hash: 0a23878410390158f96da8b4bd585382a0e2f4fb69682437b4049d2897273d8f
 evidence:
   - kind: blog
     url: https://jeremyvyska.com/2026/02/10/building-at-scale-long-running-ai-agents-for-real-development/
@@ -64,25 +64,24 @@ code_objects_mentioned: []
 systems:
   - development
   - copilot
-  - integration
 versions_mentioned: []
 preview:
   embeddable: true
   frame_url: null
-  image: null
+  image: https://jeremyvyska.com/img/blog/2026-02-glenn-carstens-peters-RLw-UC03Gwc-unsplash.jpg
   image_alt: null
   image_w: null
   image_h: null
   site_name: null
-  favicon: null
-  probed_at: "2026-11-30T00:39:14.088Z"
+  favicon: https://jeremyvyska.com/img/tab-icon.svg
+  probed_at: "2026-12-17T01:00:29.272Z"
 ---
 
 # Building at Scale: Long-Running AI Agents for Real Development
 
-[Read the post](https://jeremyvyska.com/2026/02/10/building-at-scale-long-running-ai-agents-for-real-development/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2026-02-10 · 2017 words · tier community · **unreviewed** (model text not yet checked)
+[Read the post](https://jeremyvyska.com/2026/02/10/building-at-scale-long-running-ai-agents-for-real-development/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2026-02-10 · 2017 words · tier community · reviewed (checked by Opus)
 
-> This post documents a proven three-phase workflow (Building, Reviewing, Improving) for orchestrating AI-driven development of a complex 38-application Business Central ecosystem using long-running agentic AI, achieving 700+ AL files across 19 production applications in approximately 2 hours using strategic model selection and dependency management.
+> Describes how the author used Claude Code in long-running agentic mode to build a 38-app Business Central ecosystem (19 production apps plus 19 test app shells, over 700 AL files) with a Building, Reviewing, Improving workflow. It covers choosing models by task type, JSON progress tracking, PowerShell dependency scripts, pattern-based review across nine categories, and model gravity. The first building pass took about two hours.
 
 ## Key points
 

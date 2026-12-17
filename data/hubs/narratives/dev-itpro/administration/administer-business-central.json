@@ -1,0 +1,25 @@
+{
+  "hub_id": "topic/dev-itpro/administration/administer-business-central",
+  "input_hash": "fdc86717dd5ca9e8c768cbe0d0aca96bf428d46a6cdcb3258af2c368d24c9003",
+  "summary": "Administering Business Central online: environment types, deploying and upgrading per-tenant extensions and Marketplace apps, enabling upcoming features, optional features that became mandatory, recommended apps, and app key vaults. It answers how-to and which-option questions for administrators.",
+  "overview": "This section covers the routine administration tasks for Business Central online environments. The Environment types subtopic explains production, sandbox, preview, test and demo environments, how quotas apply, and how to try upcoming major updates or set up trial and demo environments.\n\nThe own pages deal with extensions and features. They describe deploying per-tenant extensions through the Admin Center or the Extension Management page, upgrading Marketplace apps by uninstalling and reinstalling them, and resolving naming conflicts when a per-tenant extension clashes with another extension. Other pages cover Feature Management for enabling upcoming features early, the list of optional features that became mandatory from 2023 release wave 1 through 2026 release wave 2, the Recommended Apps extension for partners, and App Key Vaults for Marketplace apps.\n\nStart with Environment types to pick the right environment, then use the extension deployment and upgrade pages for the task at hand. Check the mandatory features page before a major update to see what will be enforced.",
+  "key_points": [
+    "Environment types: production, sandbox, preview, test and demo, with guidance on which to use and how quotas apply.",
+    "Per-tenant extension .app files can be uploaded and scheduled for installation in production through the Admin Center or Extension Management page; apps must be unique and versions managed.",
+    "Feature Management lets admins enable upcoming features early on sandbox and production, with a temporary 'Try it out' session, scheduled data updates, and notes on dependent and irreversible features.",
+    "Optional features eventually become mandatory; a page lists them per release wave from 2023 wave 1 to 2026 wave 2, including versions 28 and 29.",
+    "Upgrading Marketplace apps in production means uninstalling and reinstalling, with attention to dependencies and data retention options.",
+    "Conflicting per-tenant extensions require removing conflicting object or field names, uninstalling, and reinstalling; data export and RapidStart can preserve data.",
+    "App Key Vaults let Marketplace apps read secrets from Azure Key Vaults via the ISV key vault Reader application, the AllowedBusinessCentralAppIds secret, and role-based access control.",
+    "The Recommended Apps extension gives partners methods such as InsertApp, GetApp, UpdateApp, RefreshImage, DeleteApp and DeleteAllApps to curate app lists."
+  ],
+  "members_used": 7,
+  "subtopics_used": 1,
+  "prompt_version": 1,
+  "at": "2026-12-17T01:07:12.837Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.017053000000000002
+  }
+}

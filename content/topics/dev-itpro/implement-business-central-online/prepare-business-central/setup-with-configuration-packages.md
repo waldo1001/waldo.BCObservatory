@@ -2,20 +2,21 @@
 id: topic/dev-itpro/implement-business-central-online/prepare-business-central/setup-with-configuration-packages
 type: topic
 title: Setup with configuration packages
-summary: "Learn section Implement Business Central online > Prepare Business Central > Setup with configuration packages: 5 Microsoft Learn pages. Index of what Learn documents here, linked to Learn."
+summary: "Configuration packages in Business Central: how to set up, apply, design, and troubleshoot them for new company setup and data migration. Answers questions about Excel vs RapidStart files, Apply Package and Apply Data, permissions, related tables, and best practices."
 tier: official
 language: en
 system: administration
 review:
-  state: derived
+  state: unreviewed
   by: null
   at: null
   flags: []
 generated:
-  at: "2026-12-16T01:07:55.971Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
-  prompts: {}
-  input_hash: dde6c75be8a1a208844d08478a09d7a7855d6103949ba1e77dcda87935bc8aa3
+  prompts:
+    hub-topic: 1
+  input_hash: 18ebba2653d955200a8008bc80454a80a2198065a560c4522c730a9476ba65d1
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/apply-company-configuration-packages
@@ -74,8 +75,11 @@ links:
   topics:
     - topic/dev-itpro/implement-business-central-online/prepare-business-central
   localizations: []
-  videos: []
-  posts: []
+  videos:
+    - video/3uVf6BEXt1w
+  posts:
+    - post/yzhums-com/77109
+    - post/yzhums-com/77475
   guidelines: []
 learn_toc_path:
   - Implement Business Central online
@@ -87,8 +91,8 @@ children: []
 coverage:
   learn: 5
   code: 10
-  video: 0
-  blog: 0
+  video: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 1340
@@ -102,14 +106,31 @@ bc_forms:
   - 8620
   - 8632
 member_hash: dde6c75be8a1a208844d08478a09d7a7855d6103949ba1e77dcda87935bc8aa3
-narrative: none
+narrative: generated
 ---
 
 # Setup with configuration packages
 
-> Learn section Implement Business Central online > Prepare Business Central > Setup with configuration packages: 5 Microsoft Learn pages. Index of what Learn documents here, linked to Learn.
+> Configuration packages in Business Central: how to set up, apply, design, and troubleshoot them for new company setup and data migration. Answers questions about Excel vs RapidStart files, Apply Package and Apply Data, permissions, related tables, and best practices.
 
-Path: [Implement Business Central online](../../implement-business-central-online.md) > [Prepare Business Central](../prepare-business-central.md) > Setup with configuration packages · tier official · system administration · no narrative yet
+Path: [Implement Business Central online](../../implement-business-central-online.md) > [Prepare Business Central](../prepare-business-central.md) > Setup with configuration packages · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+
+## Overview
+
+Configuration packages let you reuse tested setup data when creating new Business Central companies. They suit resellers onboarding several customers with similar needs, copying data between companies, and migrating customer data from Excel or RapidStart files. Packages can work with configuration templates, questionnaires, and a configuration worksheet.
+
+The section has five pages. Start with "Set Up Company Configuration Packages" for the concepts, then "Apply Company Configuration Packages" for the steps of importing and applying data. "Configuration Package Best Practices" covers design: small reusable packages, field validation, related table order, and performance. The FAQ answers common questions on file types, permissions, and dependencies. The troubleshooting page helps diagnose problems at each stage, and is meant for use in sandbox environments.
+
+## Key points
+
+- Configuration packages set up new companies with best practices, copy data between companies, and migrate customer data.
+- Data can be imported from Excel or RapidStart (.rapidstart) files, with table and field mapping.
+- Related tools include configuration templates, questionnaires, and the configuration worksheet.
+- Best practices: keep packages small and reusable, validate fields, sequence related tables, use data template defaults, and plan for performance (dimensions as columns, delayed insert).
+- Use Get Related Tables to include dependent tables and avoid data issues.
+- The FAQ covers Package Data review, Apply Package, Apply Data, Database Data, and Edit in Excel.
+- Troubleshooting covers definition, export, workbook editing, import, validation, and apply stages, including Direct Read, Direct Insert, and Direct Modify permissions.
+- Troubleshoot in a sandbox to protect business data; guidance applies to version 17.2 and later.
 
 ## Learn pages
 
@@ -159,6 +180,14 @@ Path: [Implement Business Central online](../../implement-business-central-onlin
   - Status: Configuration-package telemetry events available version 17.2 and later for export, import, and apply stages.
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [Dynamics 365 Business Central Blog Series: Configuration Packages](../../../../posts/yzhums-com/77109.md) (community post): "Configuration Packages. This is an index page that links to yzhums articles on Business Central Configuration Packages"
+- [Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365](../../../../posts/yzhums-com/77475.md) (community post): "Start from Settings, Assisted setup, Enter company details"
+- [Why Onboarding Experiences are Important](../../../../videos/3uVf6BEXt1w.md) (video): "Template-based setup approach; In-product learning and intuitive guidance"
 
 ## Business Central pages and reports
 

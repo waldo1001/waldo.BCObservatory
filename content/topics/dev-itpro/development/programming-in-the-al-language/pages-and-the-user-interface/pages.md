@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -289,27 +289,24 @@ links:
   topics:
     - topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface
   localizations: []
-  videos:
-    - video/jqVt0hYDfz0
+  videos: []
   posts:
     - post/aardvarklabs-blog/1756
     - post/aardvarklabs-blog/2063
     - post/aardvarklabs-blog/2936
     - post/aardvarklabs-blog/3837
     - post/demiliani-com/12439
-    - post/demiliani-com/12498
     - post/demiliani-com/12623
+    - post/gerardorenteria-blog/14993
     - post/yzhums-com/25134
     - post/yzhums-com/63922
     - post/yzhums-com/65156
     - post/yzhums-com/65320
     - post/yzhums-com/66542
     - post/yzhums-com/67761
-    - post/yzhums-com/69722
     - post/yzhums-com/71582
     - post/yzhums-com/74335
     - post/yzhums-com/74858
-    - post/yzhums-com/75746
     - post/yzhums-com/75931
   guidelines: []
   changes:
@@ -333,8 +330,8 @@ children: []
 coverage:
   learn: 33
   code: 0
-  video: 1
-  blog: 19
+  video: 0
+  blog: 17
   guideline: 0
 bc_forms: []
 member_hash: 181f7afb514c5280b30dcfe6b295f39a7433117d6ea6eddd11fd76cbbb17916a
@@ -439,20 +436,17 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Integrating Analysis Views in Business Central Extensions](../../../../../posts/aardvarklabs-blog/2936.md) (community post): "AL runtime 17.0 adds an analysisviews section to pages and page extensions"
 - [Background Page Tasks in Business Central Explained](../../../../../posts/aardvarklabs-blog/3837.md) (community post): "OnPageBackgroundTaskCompleted fires for any completed page background task"
 - [Dynamics 365 Business Central: controlling the Summary system part.](../../../../../posts/demiliani-com/12439.md) (community post): "configure on card and document pages. The Summary FactBox uses AI"
-- [Dynamics 365 Business Central: introducing the new MaskedType enum field-level property.](../../../../../posts/demiliani-com/12498.md) (community post): "MaskedType enum property for table fields. Setting it to Concealed hides the field"
 - [Dynamics 365 Business Central: previewing PDF files in web client using the new ExtendedDataType = Document.](../../../../../posts/demiliani-com/12623.md) (community post): "New Document ExtendedDataType available in v27 for Media and MediaSet fields"
+- [🧭 Page Explorer for Business Central: everything a page hides, in plain sight](../../../../../posts/gerardorenteria-blog/14993.md) (community post): "It uses the native Page Summary Provider codeunit to parse page metadata"
 - [Dynamics 365 Business Central: How to note the records that the user has selected on the Subpage/Lines (Page.SetSelectionFilter in part)](../../../../../posts/yzhums-com/25134.md) (community post): "Page.SetSelectionFilter gets user-selected records and applies a 'marked only' filter"
 - [Dynamics 365 Business Central: How to use Page.SetSelectionFilter Method in temporary records](../../../../../posts/yzhums-com/63922.md) (community post): "Page.SetSelectionFilter marks user-selected records but doesn't work directly with temporary records"
 - [Dynamics 365 Business Central: How to change Zero (0) of Flowfield field to Dash (-) on the page](../../../../../posts/yzhums-com/65156.md) (community post): "BlankZero property set to true hides zero values and displays them as blank or dash"
 - [Dynamics 365 Business Central: About the size of the value displayed on the card/document page (textbox too small to read?)](../../../../../posts/yzhums-com/65320.md) (community post): "Text fields in Business Central support up to 2048 characters but may appear truncated on small textbox areas"
 - [Dynamics 365 Business Central: What does the category (Lists, Tasks, Administration, Archive……) mean when searching from Tell Me? (Usage Category)](../../../../../posts/yzhums-com/66542.md) (community post): "UsageCategory property in AL determines how pages, reports, and queries appear"
 - [Business Central 2025 wave 2 (BC27): ‘Concealed’ text field type for sensitive data (New field-level property: MaskType)](../../../../../posts/yzhums-com/67761.md) (community post): "MaskType is a new enum property with values None and Concealed"
-- [Dynamics 365 Business Central: Quickly check the current filters used on the current page via Page Inspection](../../../../../posts/yzhums-com/69722.md) (community post): "Page Inspection in Business Central allows you to quickly view all current filters"
 - [Dynamics 365 Business Central: How to show or hide subform fields based on a value in the main page](../../../../../posts/yzhums-com/71582.md) (community post): "dynamically show or hide subform fields based on a value"
 - [Dynamics 365 Business Central: Make the same column editable or non-editable based on different conditions on the list page (Dynamic Editable Control for the Same Column)](../../../../../posts/yzhums-com/74335.md) (community post): "Make a column editable or non-editable on a list page based on row-specific conditions"
 - [Dynamics 365 Business Central: How to hide the header and footer on a worksheet page to display more lines](../../../../../posts/yzhums-com/74858.md) (community post): "Boolean variables control the visibility state of header and footer groups dynamically"
-- [Business Central 2026 release wave 2 (BC29): Preview images directly in web client](../../../../../posts/yzhums-com/75746.md) (community post): "Extensions must opt in by calling File.ViewFromStream (online) or File.View"
 - [Business Central 2026 release wave 2 (BC29): ToolTip and ToolTipML properties are now available on pages](../../../../../posts/yzhums-com/75931.md) (community post): "ToolTip and ToolTipML properties are now available at the page object level in BC29"
-- [What's Cooking in Business Central: Delivering Analysis Views in AL Extensions](../../../../../videos/jqVt0hYDfz0.md) (video): "page extension; profile customization; personalization"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

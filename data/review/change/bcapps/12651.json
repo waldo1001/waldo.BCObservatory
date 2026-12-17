@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/12651",
+  "input_hash": "33b5fe3b4f2182e42e78ab1e04f4c3387423e5394ac31184534e07a33bac1f0b",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-17T01:04:42.591Z",
+  "issues": [
+    "'Eliminating external dependencies' overstates the change. The PR removes the report's use of the XML DOM Management codeunit and DotNet XML, nothing more.",
+    "The key points and flags are supported. The PR confirms the output keeps the same encoding (UTF-8 with BOM), indentation and line endings, and states there are no public API changes and no obsoletions."
+  ],
+  "applied": [
+    "summary rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.032462,
+    "changes_in_call": 2
+  }
+}

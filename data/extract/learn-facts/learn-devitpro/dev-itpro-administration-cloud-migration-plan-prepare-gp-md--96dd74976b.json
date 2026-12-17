@@ -2,37 +2,41 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/cloud-migration-plan-prepare-gp.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/cloud-migration-plan-prepare-gp",
   "title": "Plan Dynamics GP Cloud Migration to Business Central",
-  "blob": "0a313025ab868ca7584098a0fb0e84a643ebbad4",
+  "blob": "3efc5b24f5862306e96fb88652d9113592cac75f",
   "rule": 1,
   "prompt_version": 1,
   "facts": [
     {
       "kind": "fact",
-      "text": "Migration assessment tool provides insight into readiness and detects potential migration issues."
-    },
-    {
-      "kind": "fact",
-      "text": "Data migrated determined on per-company basis, can migrate all companies or only specific ones."
-    },
-    {
-      "kind": "fact",
-      "text": "More companies replicated in single operation means longer migration time."
-    },
-    {
-      "kind": "fact",
-      "text": "Most migrations can run from on-premises production database with minimal downtime for end users."
-    },
-    {
-      "kind": "fact",
-      "text": "Large migrations benefit from running from backup of on-premises database to improve speeds and minimize downtime."
+      "text": "Use the cloud migration assessment tool at bcmigrationassessments.com to understand readiness and detect potential issues."
     },
     {
       "kind": "prerequisite",
-      "text": "Keep Dynamics GP source version and Business Central online version unchanged during cloud migration setup."
+      "text": "Review and clean source data before configuring cloud migration to resolve issues upfront."
     },
     {
       "kind": "fact",
-      "text": "Schedule online environment updates for date after cloud migration completes."
+      "text": "More companies migrated in a single operation means longer migration time, so determine which companies to migrate upfront."
+    },
+    {
+      "kind": "step",
+      "text": "Create a full backup of GP system and company databases, then restore to a SQL Server instance meeting prerequisites."
+    },
+    {
+      "kind": "step",
+      "text": "Complete preparation steps on the backup on-premises database and address any issues."
+    },
+    {
+      "kind": "step",
+      "text": "Complete cloud migration setup including choosing companies and configuring GP data, turning off Run migration after replication for test replication."
+    },
+    {
+      "kind": "step",
+      "text": "Stop users from entering data in on-premises environment before taking final backups."
+    },
+    {
+      "kind": "fact",
+      "text": "Keep Dynamics GP source version and Business Central online version unchanged during cloud migration setup."
     }
   ],
   "dropped": 0,
@@ -40,8 +44,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.00502,
-      "pages_in_call": 11
+      "cost_usd": 0.004344,
+      "pages_in_call": 7
     }
   ]
 }

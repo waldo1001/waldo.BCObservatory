@@ -1,0 +1,24 @@
+{
+  "hub_id": "topic/dev-itpro/administration/administer-business-central/environment-types/demo-environments",
+  "input_hash": "74534cf79b57bc8770d1ec3aa231619580f8dfabac751de7718c925540ecbf2f",
+  "summary": "Demo environments for Business Central: how to choose between MDX, prospect trial and sandbox setups, how to set each one up, and how to enhance them with Contoso Coffee demo data, connectivity apps, and Dynamics 365 Sales, Field Service and Dataverse connections.",
+  "overview": "This section helps partners and resellers prepare environments for showing Business Central. It compares three approaches (an MDX demo environment, a prospect trial, and a sandbox environment) so you can pick one based on your demo goals, how much control you need, and your timeline.\n\nEach approach has its own page. One covers MDX (Microsoft Demo Experience), which gives repeatable demos of Business Central with Microsoft 365 apps and services in independent Azure tenants. Another covers trial and sandbox options: signing a prospect up for a trial, extending it, or setting up a sandbox in an existing tenant using partner sandbox licenses. A further page covers enhancements, such as Contoso Coffee demo data, connectivity apps and integrations.\n\nStart with the comparison page to choose an approach, then go to the setup page for that approach. Use the enhancements page afterwards to make the demo richer.",
+  "key_points": [
+    "Three demo approaches are compared: MDX demo environment, prospect trial, and sandbox environment.",
+    "MDX sets up repeatable demos with Business Central and Microsoft 365 apps in independent Azure tenants, aimed at partners and resellers.",
+    "MDX setup topics include the premium user experience, Contoso Coffee Demo Data, connectivity apps, Dynamics 365 Sales Professional integration, Microsoft Edge profiles and performance optimization.",
+    "Trials let you show prospects Business Central in their own organization, with prospect trial signup and trial extension.",
+    "Sandbox environments suit isolated demo scenarios inside existing tenants and use partner sandbox licenses.",
+    "Demo environments can be enhanced with Contoso Coffee demo data, Dynamics 365 Sales and Field Service integrations, and Dataverse connections.",
+    "The enhancements page also mentions sandbox environment and environment reset."
+  ],
+  "members_used": 4,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-17T01:06:48.427Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.012219
+  }
+}

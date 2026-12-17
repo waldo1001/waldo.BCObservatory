@@ -2,7 +2,7 @@
 id: topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/replicate-data
 type: topic
 title: Replicate data
-summary: "Replicating Dynamics GP data to Business Central online: how the replication pipeline works, how to run and manage replication runs, and how to validate migrated data. It answers questions about running, monitoring, pausing, rerunning and troubleshooting replication, and about checking results for discrepancies."
+summary: Data replication in the Dynamics GP to Business Central online migration. It covers how replication works, how to run and manage it (diagnostic runs, monitoring, pausing, abandoning, rerunning), and how to validate migrated GP data afterward.
 tier: official
 language: en
 review:
@@ -11,11 +11,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 35928595e30e908dd47f5a148cba53d566708e625572222310f864cfd4af9986
+  input_hash: 9a0cbd4b5b38c74fe383a6d0d30a02eaed59723ccf3ddbf7a73ba042703fbec8
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-data-replication
@@ -34,7 +34,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-data-replication-run
     title: Run and Manage Cloud Migration Data Replication
-    date: "2026-11-17"
+    date: "2026-12-15"
     commit: null
     t: null
     quote: null
@@ -72,28 +72,28 @@ narrative: generated
 
 # Replicate data
 
-> Replicating Dynamics GP data to Business Central online: how the replication pipeline works, how to run and manage replication runs, and how to validate migrated data. It answers questions about running, monitoring, pausing, rerunning and troubleshooting replication, and about checking results for discrepancies.
+> Data replication in the Dynamics GP to Business Central online migration. It covers how replication works, how to run and manage it (diagnostic runs, monitoring, pausing, abandoning, rerunning), and how to validate migrated GP data afterward.
 
 Path: [Implement Business Central online](../../../implement-business-central-online.md) > [Migrate to Business Central online](../../migrate-to-business-central-online.md) > [Migrate from Dynamics GP](../migrate-from-dynamics-gp.md) > Replicate data · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers the replication stage of a Dynamics GP cloud migration, after setup is done. It has three pages: one explains how replication works, one explains how to run and manage it, and one explains how to validate the result.
+This section covers the replication step of a cloud migration from Dynamics GP, after setup is done. One page explains the replication pipeline: large table and small table flows, Azure Blob Storage, the self-hosted integration runtime, company initialization, and change tracking for later runs.
 
-Start with the Cloud Migration Data Replication Overview. It describes the replication pipeline, the large table and small table flows, the use of Azure blob storage and a self-hosted integration runtime, company initialization, and change tracking for later runs. Then use the page on running and managing replication for the practical steps: diagnostics runs, starting replication, monitoring the migration log, pausing, abandoning and rerunning.
+A second page covers the practical work: running a diagnostic run, running data replication, watching the migration log, and controlling the migration by pausing, abandoning, or rerunning it. This applies to on-premises and to Dynamics GP/SL databases.
 
-After data has moved, the Dynamics GP Migration Validation Overview shows how to compare replicated source data with migrated data. Validation covers entities such as G/L accounts, customers, vendors and items. It can run automatically during data upgrade or manually afterward. Review the results and fix data issues before you use Business Central.
+The third page covers validation. It compares replicated source data with migrated data for entities such as G/L accounts, customers, vendors, and items. Start with the overview to understand the flow, then use the run and manage page to execute it, and finish with validation before using Business Central.
 
 ## Key points
 
-- Replication copies on-premises data to Business Central online after migration setup is complete.
-- The pipeline uses a large table flow and a small table flow, with Azure blob storage and a self-hosted integration runtime.
-- Company initialization and change tracking support the first run and later runs.
-- A diagnostics run can be done before the actual data replication.
-- Progress is monitored through the migration log; a migration can be paused, abandoned, or rerun.
-- Validation compares replicated source data with migrated data for G/L accounts, customers, vendors, and items.
+- Replication copies on-premises data to Business Central online using a pipeline with large table and small table flows.
+- Components named include Azure Blob Storage and the self-hosted integration runtime.
+- Company initialization and change tracking are part of how subsequent runs work.
+- A diagnostic run can be executed before the full data replication.
+- Progress is monitored in the migration log; a migration can be paused, abandoned, or rerun.
 - Validation runs automatically during data upgrade or manually after migration.
-- Validation results give a summary and detailed error investigation, with test suppression and 1099 vendor validation available.
+- Validation covers entities like G/L accounts, customers, vendors, and items, and includes 1099 vendor validation.
+- Validation results can be reviewed in a summary and investigated in detail, and validation tests can be suppressed.
 
 ## Learn pages
 
@@ -117,13 +117,14 @@ After data has moved, the Dynamics GP Migration Validation Overview shows how to
   - Validation errors can optionally cause data upgrade to fail; controlled by Validation Errors Should Fail Migration.
   - In the observatory: [Page 40063 "Cloud Migration Management"](../../../../../objects/page/40063.md), [Page 40065 "Migration Validation Errors"](../../../../../objects/page/40065.md), [Page 40067 "Migration Validation Results"](../../../../../objects/page/40067.md)
 - [Run and Manage Cloud Migration Data Replication](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-data-replication-run): Learn how to run and monitor cloud migration data replication from an on-premises database to Business Central online and resolve replication errors.
-  - Prerequisite: Cloud migration must be set up before running data replication.
-  - Prerequisite: User must have SUPER permission set in online environment.
-  - Step: Before replication, run a diagnostic run to identify and fix issues without migrating data.
-  - Step: Open Cloud Migration Management page and select Run data replication to start replicating data.
-  - Generally only changed data is replicated on reruns; this makes subsequent replications faster than initial migration.
-  - Pause migration or Abandon migration cannot stop in-progress replication; must wait for completion first.
-  - Migrated data remains in online database after pausing or abandoning migration.
+  - Prerequisite: Complete cloud migration setup for Business Central on-premises, Dynamics GP, or Dynamics SL.
+  - Permissions: You must have the SUPER permission set in the online environment.
+  - Step: Open Cloud Migration Management page and select Create diagnostic run to identify and fix issues before replication.
+  - Step: Open Cloud Migration Management page, select Run data replication, then select Yes to start replicating data.
+  - Monitor replication progress on Cloud Migration Management page by checking Migration Log list and status fields.
+  - When rerunning data replication, only data changed since the last replication is replicated.
+  - Cannot use Pause migration or Abandon migration to stop in-progress replication; must wait for all in-progress migrations to finish.
+  - Pause or Abandon migration disables cloud migration; must run cloud migration setup again to migrate later.
   - In the observatory: [Page 40063 "Cloud Migration Management"](../../../../../objects/page/40063.md)
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.

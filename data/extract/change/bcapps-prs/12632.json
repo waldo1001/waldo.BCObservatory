@@ -8,11 +8,11 @@
   ],
   "summary": "Warehouse ADCS migrates from DotNet XML to native AL XML types; XML output to handheld clients remains identical.",
   "key_points": [
-    "ADCS Communication, Management, and all Miniform codeunits use native XmlDocument and XmlElement",
-    "Custom WriteDocumentToText method preserves exact output format including declaration and indentation",
-    "Eight OnPrem procedures obsoleted with native overloads provided for version 30.0",
-    "Whitespace handling and error texts unchanged",
-    "No DotNet XML references remain in CLEAN30 builds"
+    "ADCS Communication, ADCS Management, ADCS WS, Miniform Header and the miniform codeunits use native XmlDocument, XmlElement and XmlNode",
+    "New internal WriteDocumentToText reproduces the old OuterXml output: no indentation, original declaration only when present",
+    "OnPrem procedures that used DotNet XML get native overloads; the DotNet versions are obsolete with tag 30.0",
+    "Whitespace-only nodes are stripped from requests, and empty-element form and error texts are unchanged",
+    "With CLEAN30, Warehouse/ADCS and ADCSTests no longer reference XML DOM Management or DotNet XML"
   ],
   "change_kind": "refactor",
   "behavior_change": false,

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -63,10 +63,13 @@ links:
     - post/duiliotacconi-com/2238
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-10-october-2026-cumulative-updates-for-dynamics-365-business-central--a64e9af8be
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4709432878034654173--026fc9bd1f
+    - post/thinkaboutit-be/8111
     - post/yzhums-com/75896
     - post/yzhums-com/76495
     - post/yzhums-com/76505
+    - post/yzhums-com/76631
     - post/yzhums-com/77038
+    - post/yzhums-com/77877
   guidelines: []
 learn_toc_path:
   - Business Central on-premises
@@ -79,7 +82,7 @@ coverage:
   learn: 4
   code: 0
   video: 1
-  blog: 7
+  blog: 10
   guideline: 0
 bc_forms: []
 member_hash: bb19bc24266d3770671d62d35bcd52382bc7b9188b90751e4908b857e79e74cb
@@ -125,10 +128,13 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [About Online Upgrades to Dynamics 365 Business Central 2026 Wave 2 (v29)](../../../../posts/duiliotacconi-com/2238.md) (community post): "Dynamics 365 Business Central 2026 Wave 2 online upgrades take significantly longer"
 - [October 2026 Cumulative Updates for Dynamics 365 Business Central](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-10-october-2026-cumulative-updates-for-dynamics-365-business-central--a64e9af8be.md) (community post): "Business Central 2026 Wave 2 release with version 29.0 for online customers"
 - [How to Install Microsoft Dynamics 365 Business Central 29 On-Premises](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4709432878034654173--026fc9bd1f.md) (community post): "Business Central 29 (2026 release wave 2) on-premises in a test or demonstration"
+- [Quick Tip: You Can Now Create a Business Central 29.0 (Preview) Sandbox](../../../../posts/thinkaboutit-be/8111.md) (community post): "Business Central 2026 release wave 2 (version 29.0) is now available as a preview sandbox"
 - [Business Central 2026 release wave 2 (BC29): New system flow fields (SystemCreatedByUserName, SystemCreatedByFullName, SystemModifiedByUserName, and SystemModifiedByFullName)](../../../../posts/yzhums-com/75896.md) (community post): "Business Central 2026 release wave 2 (BC29) introduces four new system FlowFields"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (October, 2026)](../../../../posts/yzhums-com/76495.md) (community post): "Cumulative Update October 2026 for Dynamics 365 Business Central release wave 2 version 29.0 is now available"
 - [Business Central 2026 release wave 2 (BC29): Faster data loading with improved data model for table extensions (all fields on an AL table are stored in the same table)](../../../../posts/yzhums-com/76505.md) (community post): "In BC29 the companion table is gone. Fields from table extensions are stored in the base table itself"
+- [Major update of Dynamics 365 Business Central 2026 release wave 2 (BC29) is available for existing customers](../../../../posts/yzhums-com/76631.md) (community post): "Dynamics 365 Business Central 2026 release wave 2 (BC29) is generally available"
 - [Business Central 2026 release wave 2 (BC29): Custom Report Layouts are now deprecated and have been removed](../../../../posts/yzhums-com/77038.md) (community post): "Custom Report Layouts are now deprecated and have been removed"
+- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2026)](../../../../posts/yzhums-com/77877.md) (community post): "December 2026 cumulative updates for Business Central: 29.2, 28.8 and 27.14"
 - [What's new: Server and Database (2026 release wave 2)](../../../../videos/Sh3ySQSTw-o.md) (video): "What's new: Server and Database (2026 release wave 2)"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

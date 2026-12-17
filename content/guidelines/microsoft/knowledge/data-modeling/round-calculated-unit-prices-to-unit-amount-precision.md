@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:12:46.395Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: efd28e38b2a94c88faccf64454bfedc62df283b9
@@ -114,7 +114,7 @@ Prefer adjusting the standard result to replacing it. Let the price calculation 
 
 See sample: [`round-calculated-unit-prices-to-unit-amount-precision.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/round-calculated-unit-prices-to-unit-amount-precision.good.al).
 
-For designing a pricing feature end to end, start from [plan a custom pricing rule](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-a-custom-pricing-rule.md).
+For designing a pricing feature end to end, start from [plan a custom pricing rule](../feature-design/plan-a-custom-pricing-rule.md).
 
 ## Anti Pattern
 

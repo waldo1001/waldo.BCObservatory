@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/10076",
+  "input_hash": "bfd6e865c7cb458176382aa6dc4ae96d5239a986d68d0dedab18ad70a542e722",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-17T01:04:51.432Z",
+  "issues": [
+    "Summary and key points match the description and the changed files"
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.019004,
+    "changes_in_call": 6
+  }
+}

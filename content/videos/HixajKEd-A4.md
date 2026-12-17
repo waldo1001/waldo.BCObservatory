@@ -20,7 +20,7 @@ review:
   at: "2026-10-07T22:43:23.094Z"
   flags: []
 generated:
-  at: "2026-10-07T22:43:23.131Z"
+  at: "2026-12-17T01:01:31.714Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -79,7 +79,8 @@ evidence:
 links:
   learn: []
   objects: []
-  features: []
+  features:
+    - feature/574127
   topics: []
   localizations: []
   videos: []
@@ -111,25 +112,33 @@ chapters:
     title: Conclusion
 features:
   - name: Match Production Configuration
-    status: ga
+    status: preview
     t: 7
     verified: true
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "574127"
   - name: Match Production Configuration Button
-    status: unclear
+    status: preview
     t: 43
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "574127"
   - name: Operation Tracking for Configuration Matching
-    status: unclear
+    status: preview
     t: 69
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "574127"
   - name: Admin Center APIs for Configuration Matching
-    status: unclear
+    status: preview
     t: 119
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "574127"
 objects_mentioned: []
 quotes:
   - t: 7
@@ -187,10 +196,12 @@ It shows the new "match production configuration" button in the admin center for
 
 | Feature | Status | At | Evidence |
 |---|---|---|---|
-| Match Production Configuration | generally available | [0:07](https://www.youtube.com/watch?v=HixajKEd-A4&t=7s) | "A new feature we're shipping in 2026 release wave two." ([0:07](https://www.youtube.com/watch?v=HixajKEd-A4&t=7s)) |
-| Match Production Configuration Button | status not stated, demoed | [0:43](https://www.youtube.com/watch?v=HixajKEd-A4&t=43s) |  |
-| Operation Tracking for Configuration Matching | status not stated | [1:09](https://www.youtube.com/watch?v=HixajKEd-A4&t=69s) |  |
-| Admin Center APIs for Configuration Matching | status not stated | [1:59](https://www.youtube.com/watch?v=HixajKEd-A4&t=119s) |  |
+| Match Production Configuration | preview (roadmap [Match sandbox database configuration to production](../features/574127.md)) | [0:07](https://www.youtube.com/watch?v=HixajKEd-A4&t=7s) | "A new feature we're shipping in 2026 release wave two." ([0:07](https://www.youtube.com/watch?v=HixajKEd-A4&t=7s)) |
+| Match Production Configuration Button | preview (roadmap [Match sandbox database configuration to production](../features/574127.md)), demoed | [0:43](https://www.youtube.com/watch?v=HixajKEd-A4&t=43s) |  |
+| Operation Tracking for Configuration Matching | preview (roadmap [Match sandbox database configuration to production](../features/574127.md)) | [1:09](https://www.youtube.com/watch?v=HixajKEd-A4&t=69s) |  |
+| Admin Center APIs for Configuration Matching | preview (roadmap [Match sandbox database configuration to production](../features/574127.md)) | [1:59](https://www.youtube.com/watch?v=HixajKEd-A4&t=119s) |  |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## Quotes
 

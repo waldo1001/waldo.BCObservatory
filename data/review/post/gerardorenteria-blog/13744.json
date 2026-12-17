@@ -1,23 +1,21 @@
 {
   "item_id": "blog/gerardorenteria-blog/13744",
-  "input_hash": "cbad3a07ab2afbd3586566e38aaf6c3be56c9ea01fd162460411a02cf6041aec",
+  "input_hash": "4b1790d168f2258a499924852b9f0db34237f85d7b8fb236ba4224f208583a7d",
   "verdict": "fix",
   "by": "opus",
-  "at": "2026-10-20T08:48:00.337Z",
+  "at": "2026-12-17T01:04:18.754Z",
   "issues": [
-    "Key points got the supported range wrong: the post lists only v26 to v29 as still updated, and v25 and older as no longer updated.",
-    "The no-longer-updated range runs down to v13, not v14.",
-    "Summary and quotes match the post."
+    "Summary said the index starts at v14, but the post also lists v13 (2018 wave 2)"
   ],
   "applied": [
-    "key points rewritten"
+    "summary rewritten"
   ],
   "rejected_edits": [],
   "prompt_version": 1,
   "llm": {
     "model": "claude-opus-5-5",
     "cached": false,
-    "cost_usd": 0.065536,
+    "cost_usd": 0.044571,
     "posts_in_call": 4
   }
 }

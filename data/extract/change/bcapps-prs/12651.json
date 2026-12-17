@@ -6,7 +6,7 @@
   "systems_joined": [
     "finance"
   ],
-  "summary": "Replaced XML DOM Management and DotNet XML usage with native AL XmlDocument and XmlElement APIs in the SEPA ISO20022 FR payment report, eliminating external dependencies.",
+  "summary": "Report 10848 SEPA ISO20022 FR now builds the pain.001.001.02 credit transfer file with native AL XmlDocument and XmlElement instead of DotNet XML and the XML DOM Management codeunit. The output format stays the same, and there are no public API changes.",
   "key_points": [
     "Migrated report 10848 from DotNet XmlDocument/XmlNode to native AL equivalents",
     "Used XmlDocument.ReadFrom for creation and WriteTo for file output",

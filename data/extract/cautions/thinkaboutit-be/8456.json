@@ -1,0 +1,28 @@
+{
+  "item_id": "blog/thinkaboutit-be/8456",
+  "page_id": "post/thinkaboutit-be/8456",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "warning",
+      "quote": "the Custom Report Layouts page is now explicitly marked as obsolete, including a notification when opening the page.",
+      "objects": [
+        {
+          "type": "page",
+          "name": "Custom Report Layouts"
+        }
+      ],
+      "events": [],
+      "versions": [
+        "29.2"
+      ]
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004845,
+    "posts_in_call": 4
+  }
+}

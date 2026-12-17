@@ -2,21 +2,21 @@
 id: topic/business-central/business-functionality/local-functionality/denmark/auditing
 type: topic
 title: Auditing
-summary: Auditing for the Danish localization of Business Central covers exporting accounting data for authorities and auditors. It answers questions about Regnskab Basis CSV export, SAF-T export and import, and the Danish standard chart of accounts needed for GL account mapping.
+summary: "Danish auditing in Business Central: exporting accounting data for audits and tax reporting. Covers Regnskab Basis CSV export, SAF-T export in DK 1.0 or DK 2.1, and the Danish standard chart of accounts mapping that both exports rely on."
 tier: official
 language: en
 system: localization
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-24T00:56:29.576Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-16T01:07:55.971Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: a36a846ffadeb681e5f49ac53dd703d66ad8d0939e1d07bc45632dc728491c2a
+  input_hash: d860adb86f9d2a9c808082c56c92ddf661c86e75dc82c82696375832693fda8e
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/how-to-use-regnskabbasis-export
@@ -83,34 +83,34 @@ narrative: generated
 
 # Auditing
 
-> Auditing for the Danish localization of Business Central covers exporting accounting data for authorities and auditors. It answers questions about Regnskab Basis CSV export, SAF-T export and import, and the Danish standard chart of accounts needed for GL account mapping.
+> Danish auditing in Business Central: exporting accounting data for audits and tax reporting. Covers Regnskab Basis CSV export, SAF-T export in DK 1.0 or DK 2.1, and the Danish standard chart of accounts mapping that both exports rely on.
 
-Path: [Business functionality](../../../business-functionality.md) > [Local functionality](../../local-functionality.md) > [Denmark](../denmark.md) > Auditing · tier official · system localization · narrative reviewed (checked by Opus)
+Path: [Business functionality](../../../business-functionality.md) > [Local functionality](../../local-functionality.md) > [Denmark](../denmark.md) > Auditing · tier official · system localization · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section describes the audit-related functions in the Danish version of Business Central. Two pages cover the export formats: Regnskab Basis CSV files for Danish bookkeeping requirements, and the Standard Audit File for Tax (SAF-T) in XML or ZIP format. Both use the Audit File Export app.
+This section describes the Danish local functionality for handing accounting data to auditors and tax authorities. There are two export routes: Regnskab Basis CSV files, produced with the Audit File Export app, and the Standard Audit File for Tax (SAF-T) in versions DK 1.0 or DK 2.1.
 
-The third page covers the standard chart of accounts in Denmark. Both exports depend on it, because GL accounts are mapped to standard accounts. The page also mentions VAT posting setup for SAF-T.
+Both exports depend on the Danish standard chart of accounts. G/L accounts must be mapped to it, and the SAF-T export also needs VAT posting setup mapped to tax codes. Start with the standard chart of accounts page, then move to the export page for the format you need.
 
-Start with the standard chart of accounts page to set up the mapping. Then use the Regnskab Basis or SAF-T page, depending on which file you need to produce.
+The SAF-T export runs data validation checks before export, covering VAT posting, G/L accounts, source codes and bank account information. The Regnskab Basis export works by period and calculates the income statement and balance sheet.
 
 ## Key points
 
 - Regnskab Basis export produces CSV files that follow Danish bookkeeping requirements, using the Audit File Export app.
 - Regnskab Basis export is period-based and includes income statement and balance sheet calculation.
-- SAF-T files can be exported and imported in the Danish localization, in XML or ZIP format.
-- The SAF-T export includes Denmark-specific fields and is meant for tax authority compliance.
-- The Danish standard chart of accounts is required for GL accounts and is used for mapping.
-- The standard chart of accounts page references Standard Account 2025.
-- VAT posting setup is part of preparing for SAF-T reporting.
-- Both exports rely on GL account mapping to the standard chart of accounts.
+- SAF-T export is available in versions DK 1.0 and DK 2.1.
+- SAF-T export validates VAT posting, G/L accounts, source codes and bank account information.
+- SAF-T export covers CVR number export and tax code mapping.
+- The Danish standard chart of accounts (Standard Account 2025) is required, and G/L accounts are mapped to it.
+- VAT posting setup for SAF-T is described on the standard chart of accounts page.
 
 ## Learn pages
 
 - [Export accounting data to Regnskab Basis in Denmark](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/how-to-use-regnskabbasis-export): This article describes how to upload a comma-separated values (CSV) file that contains accounting data to Regnskab Basis in Denmark.
   - In the observatory: [Page 13687 "RB Accounting File"](../../../../../objects/page/13687.md)
 - [Export files in the SAF-T audit file format in Denmark](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/how-to-use-saft-audit-files-export): This article explains how to export all required data according to the SAF-T format in Denmark.
+  - In the observatory: [Page 472 "VAT Posting Setup"](../../../../../objects/page/472.md)
 - [Standard chart of accounts in Denmark](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/how-to-set-up-standard-coa): This article explains how to set up a standard chart of accounts in Denmark.
   - In the observatory: [Page 16 "Chart of Accounts"](../../../../../objects/page/16.md)
 

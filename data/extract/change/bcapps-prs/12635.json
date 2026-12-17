@@ -8,11 +8,11 @@
   ],
   "summary": "Belgian INTERVAT VAT reports migrate from DotNet XML to native AL types; output files remain byte-identical.",
   "key_points": [
-    "INTERVAT Helper, Representative, and three VAT reports use native XmlDocument and XmlElement",
-    "Five public DotNet procedures obsoleted with native overloads for version 30.0",
-    "Output files byte-identical including declaration, attributes, prefixes, indentation, and empty-element form",
-    "New test codeunit validates XML output",
-    "Known quirk preserved: nested IntraClient elements after CorrectingPeriod (documented for future fix)"
+    "INTERVAT Helper, Representative and three BE VAT reports move to native XmlDocument and XmlElement",
+    "Five public DotNet procedures marked obsolete with tag 30.0; XmlElement overloads added for AddElementDeclarant, AddElementPeriod and AddRepresentativeElement",
+    "Files sent to the authorities stay byte-identical, including the declaration, attribute order, prefixes and indentation",
+    "New test codeunit checks the XML output",
+    "Kept quirk: IntraClient elements after a client with CorrectingPeriod stay nested, flagged for a later fix"
   ],
   "change_kind": "refactor",
   "behavior_change": false,

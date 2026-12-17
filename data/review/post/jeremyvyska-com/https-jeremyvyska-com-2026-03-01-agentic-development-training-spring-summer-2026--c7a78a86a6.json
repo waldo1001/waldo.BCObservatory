@@ -1,0 +1,24 @@
+{
+  "item_id": "blog/jeremyvyska-com/https://jeremyvyska.com/2026/03/01/agentic-development-training-spring-summer-2026/",
+  "input_hash": "f73972badcca14405b82c89a7f2c00116ebe1fc0b9d4a18087fe6fc4a46e8c09",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-17T01:04:27.736Z",
+  "issues": [
+    "Summary says the program has three phases; the post has only two: online individual levels from March to May, then BC TechDays workshops in June.",
+    "The administration system is not supported by the post.",
+    "The versions field lists seasons rather than product versions, but this field cannot be edited here."
+  ],
+  "applied": [
+    "summary rewritten",
+    "dropped 1 system(s)"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.053238,
+    "posts_in_call": 4
+  }
+}

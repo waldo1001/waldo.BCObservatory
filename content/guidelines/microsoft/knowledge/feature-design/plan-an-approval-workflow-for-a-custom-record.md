@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:14:51.297Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: d11eba31437bb23afdc9d41da6566e652b246b10
@@ -148,14 +148,14 @@ Plan one decision per row, in this order:
 | Approval entry details | Amount, document number or other values approvers see or limits use; the approval limit check for the custom table | `OnPopulateApprovalEntryArgument` on `"Approvals Mgmt."` (check `RecRef.Number`); `OnSufficientApproverElseCase` for Approver Chain and First Qualified Approver; `OnBeforeApprovalEntryInsert` for extension fields | [fill the approval entry argument](fill-the-approval-entry-argument-for-a-custom-record.md) |
 | Table relation | Link the table to `Approval Entry` so the workflow engine follows the record | `OnAddWorkflowTableRelationsToLibrary` on codeunit `"Workflow Event Handling"` and `"Workflow Setup".InsertTableRelation` | [walkthrough](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-walkthrough-workflow-events-responses) |
 | Rename and delete | Approval entries follow a renamed record and go away with a deleted one | Raise `OnRenameRecordInApprovalRequest` and `OnDeleteRecordInApprovalRequest` on `"Approvals Mgmt."` from the table triggers | [owner deletes dependents](../data-modeling/owning-table-must-delete-dependents-in-ondelete.md), [delete with trigger](../data-modeling/delete-master-data-with-trigger.md) |
-| Workflow template | Whether to ship a ready, disabled template users can enable, in new and existing companies | `OnAfterInitWorkflowTemplates` on `"Workflow Setup"`, guarded by `Workflow.Get(GetWorkflowTemplateCode(...))`, then `InsertWorkflowTemplate`, `InsertDocApprovalWorkflowSteps` and `MarkWorkflowAsTemplate`; category through `OnAddWorkflowCategoriesToLibrary` | [ship a workflow template](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/ship-a-workflow-template-for-a-custom-record-approval.md) |
+| Workflow template | Whether to ship a ready, disabled template users can enable, in new and existing companies | `OnAfterInitWorkflowTemplates` on `"Workflow Setup"`, guarded by `Workflow.Get(GetWorkflowTemplateCode(...))`, then `InsertWorkflowTemplate`, `InsertDocApprovalWorkflowSteps` and `MarkWorkflowAsTemplate`; category through `OnAddWorkflowCategoriesToLibrary` | [ship a workflow template](ship-a-workflow-template-for-a-custom-record-approval.md) |
 | Page actions | Send, Cancel and Approval entries actions, shown from the record's approval state | `"Approvals Mgmt."` `HasOpenApprovalEntries`, `CanCancelApprovalForRecord`, `HasOpenApprovalEntriesForCurrentUser` | [action groups](../ui/promoted-action-groups.md) |
 | Permissions | Requesters, approvers and workflow administrators | Permission sets for the new objects | [included sets](../security/compose-permission-sets-with-included-sets.md), [no wildcards](../security/permission-set-avoid-wildcard-grants.md) |
 | Tests | Enable a workflow, send, approve, reject, cancel, and check the status each time | `"Library - Workflow"` (codeunit 131101) | [library fixtures](../testing/use-library-codeunits-for-test-fixtures.md), [permission tests](../testing/permission-tests-must-lower-the-execution-context.md) |
 
 Register events, responses and table relations only through these library events. Business Central removes and recreates the workflow libraries on upgrade, and only records added through the extension points come back.
 
-When the custom record is itself new, plan it first with [plan a new business entity end to end](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-a-new-business-entity-end-to-end.md).
+When the custom record is itself new, plan it first with [plan a new business entity end to end](plan-a-new-business-entity-end-to-end.md).
 
 ## Anti Pattern
 

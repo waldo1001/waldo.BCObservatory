@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/12703",
+  "input_hash": "019a1aef302ab34ee39c1fa645a90c986b72b004223ccebc080c3e4adf43fd6f",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-17T01:04:57.293Z",
+  "issues": [
+    "Page matches the description: two redundant BE layer files removed, BE view inherits W1."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022439,
+    "changes_in_call": 6
+  }
+}

@@ -2,7 +2,7 @@
 id: topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/set-up-cloud-migration
 type: topic
 title: Set up cloud migration
-summary: "Set up cloud migration from Dynamics GP to Business Central online: the Cloud Migration Setup assisted setup, SQL connection and integration runtime, company selection, GP migration settings, and user permission handling. It answers questions about preparing and configuring a GP migration before data is replicated."
+summary: Setting up cloud migration from Dynamics GP to Business Central online. It covers the Cloud Migration Setup guide, SQL connection and integration runtime, per-company GP migration settings, and how user permissions are handled during migration.
 tier: official
 language: en
 review:
@@ -11,11 +11,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: a4b0de84909bd5ff3cbc61de96cc2c7c161332529af053c8625a33a0b03dbfa4
+  input_hash: f2e09734fb0e351d78d80a5998000cfd3f5c7cbe7b2c95b15451ecfcc443e14d
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-setup-overview
@@ -41,7 +41,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-setup-gp
     title: Set Up Dynamics GP Cloud Migration to Business Central
-    date: "2026-11-17"
+    date: "2026-12-15"
     commit: null
     t: null
     quote: null
@@ -80,26 +80,26 @@ narrative: generated
 
 # Set up cloud migration
 
-> Set up cloud migration from Dynamics GP to Business Central online: the Cloud Migration Setup assisted setup, SQL connection and integration runtime, company selection, GP migration settings, and user permission handling. It answers questions about preparing and configuring a GP migration before data is replicated.
+> Setting up cloud migration from Dynamics GP to Business Central online. It covers the Cloud Migration Setup guide, SQL connection and integration runtime, per-company GP migration settings, and how user permissions are handled during migration.
 
 Path: [Implement Business Central online](../../../implement-business-central-online.md) > [Migrate to Business Central online](../../migrate-to-business-central-online.md) > [Migrate from Dynamics GP](../migrate-from-dynamics-gp.md) > Set up cloud migration · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers the configuration steps that come before data moves when migrating from Dynamics GP to Business Central online. Cloud Migration Setup creates the connection and pipelines between the on-premises and online tenant databases, creates the selected companies, and prepares the environment for replication. It does not migrate business data itself.
+This section describes how to prepare a Dynamics GP to Business Central online migration. Cloud Migration Setup creates the connection and pipeline between the on-premises and online tenant databases, creates the selected companies, and prepares the environment for replication. It does not migrate business data itself.
 
-The pages fit together in order. Start with the overview of Cloud Migration Setup, then follow the GP-specific setup guide, which walks administrators through the assisted setup, SQL database connection, integration runtime and company selection. Next, use the company migration configuration page to set global and per-company options such as dimensions, modules, and posting behavior. Finally, review the page on user permissions to decide whether to keep original permissions after migration.
+The pages fit together in order. Start with the setup overview and the GP-specific setup page, which walk through the Cloud Migration Setup assisted setup guide: SQL database connection, integration runtime, company selection, and delegated administrator approval. Then use the company configuration page to choose global and per-company settings. Finally, review the permissions page to decide whether users keep their original permissions after migration.
 
 ## Key points
 
-- Cloud Migration Setup connects on-premises and online tenant databases, sets up the preparation and replication pipelines, and runs compatibility checks, but does not migrate business data.
-- The GP setup guide covers the assisted setup, SQL database connection, integration runtime configuration, and company selection.
-- The setup guide also mentions delegated administrator approval and Automatic Validation.
-- Global and per-company GP settings include dimensions, modules to migrate, master data only migration, and disabling auto posting.
-- Other GP options cover inactive records, discontinued items, and recurring sales and purchasing lines.
+- The Cloud Migration Setup assisted setup guide configures the SQL database connection and integration runtime.
+- Setup creates the selected companies and the preparation and replication pipelines, and runs compatibility checks, but does not migrate business data.
+- A delegated administrator approval workflow is part of the setup.
+- GP company settings cover dimensions, modules to migrate, master-data-only migration, and disabling auto posting.
+- Other GP settings cover inactive records, discontinued items, recurring sales and purchasing lines, and historical transactions.
 - By default, migration removes system-scope permission sets from non-SUPER users and assigns the INTELLIGENT CLOUD permission set.
-- Administrators can keep original permissions through Cloud Migration Management page settings or a custom extension using the OnBeforeResetUsersToIntelligentCloudPermissions event.
-- The permissions page references Business Central 14.
+- Administrators can retain original permissions through Cloud Migration Management page settings or a custom extension.
+- The OnBeforeResetUsersToIntelligentCloudPermissions event is available for custom permission handling.
 
 ## Learn pages
 
@@ -129,13 +129,13 @@ The pages fit together in order. Start with the overview of Cloud Migration Setu
   - Changing permission retention setting before setup doesn't restore permissions already removed.
   - In the observatory: [Codeunit 6060 "Hybrid Deployment"](../../../../../objects/codeunit/6060.md), [Page 40063 "Cloud Migration Management"](../../../../../objects/page/40063.md)
 - [Set Up Dynamics GP Cloud Migration to Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-setup-gp): Learn how to connect Dynamics GP to Business Central online, select companies, configure migration options, and obtain delegated administrator consent.
-  - Prerequisite: SUPER permission set required in Business Central; review Dynamics GP cloud migration prerequisites.
-  - Prerequisite: Delegated administrators must receive approval from licensed user with Essentials or Premium license and SUPER permission set.
-  - Dynamics GP migration retains existing Business Central permissions rather than auto-assigning read-only permission set.
-  - Step: Run assisted setup from company not being migrated; setup prevents selecting current company for migration.
-  - Step: Complete Cloud Migration Setup, select product as Dynamics GP, fill SQL connection info, select companies, finish setup.
+  - Prerequisite: Review Cloud migration prerequisites for Dynamics GP and ensure environments meet requirements before starting setup.
+  - Permissions: Must have the SUPER permission set in Business Central to run cloud migration setup.
+  - Delegated administrators running cloud migration setup must receive approval from a licensed user with Essentials or Premium license and SUPER permission set.
+  - Step: Sign in to Business Central online environment you want to migrate data to, search for and open Cloud Migration Setup assisted setup.
+  - Step: Switch on I accept warning and privacy notice, set Product to Dynamics GP, then select Next.
+  - Step: Fill in SQL database connection information and integration runtime details on SQL Configuration page.
   - Storage capacity is 80 GB plus allowances per licensed Essentials or Premium user and any storage capacity licenses.
-  - Rerunning setup allows adding tenants to existing runtime service using existing integration runtime name.
   - In the observatory: [Page 40063 "Cloud Migration Management"](../../../../../objects/page/40063.md)
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.

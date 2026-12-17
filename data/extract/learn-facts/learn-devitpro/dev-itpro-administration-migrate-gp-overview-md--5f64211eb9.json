@@ -2,41 +2,33 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/migrate-gp-overview.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-gp-overview",
   "title": "Dynamics GP Migration to Business Central Online",
-  "blob": "9ae35b2b13cd39eebed2ca63ba9819a74ff2da34",
+  "blob": "8a8b4d48e0a54cdf4ddd4cc76cd57773f4ee1c02",
   "rule": 1,
   "prompt_version": 1,
   "facts": [
     {
-      "kind": "fact",
-      "text": "Azure Data Factory is managed cloud service that migrates large raw data volumes across data sources and controls integration projects."
+      "kind": "status",
+      "text": "Migrating from Dynamics GP on-premises to Business Central online supports full end-to-end migration including assessment, configuration, and go-live."
     },
     {
       "kind": "fact",
-      "text": "Self-hosted integration runtime installed on-premises network for SQL Server; Azure Integration Runtime used for Azure SQL Database."
+      "text": "Migrated data includes system and company setup, master data for accounts and items, transactional data, classes, vendor 1099, and historical data."
     },
     {
       "kind": "fact",
-      "text": "Data includes system setup, master data, transactional data, classes, vendor 1099, and historical data."
+      "text": "Company data migrated is configurable as part of cloud migration setup."
     },
     {
       "kind": "fact",
-      "text": "Data replicates table by table with success and failure tracked per table; failures captured without stopping process."
-    },
-    {
-      "kind": "step",
-      "text": "Complete migration assessment using cloud migration assessment tool before starting process."
-    },
-    {
-      "kind": "step",
-      "text": "After data replication, configure Dynamics GP company migration settings and review automatic transformation setting."
+      "text": "Keep GP as operative environment until migration completes to avoid data being overwritten by rerunning migration."
     },
     {
       "kind": "fact",
-      "text": "Dynamics GP migration retains existing BC user permissions; does not automatically assign Intelligent Cloud permission set."
+      "text": "Avoid entering data in target online companies during migration as rerunning migration can overwrite it."
     },
     {
-      "kind": "fact",
-      "text": "Avoid entering data in online companies during migration; entered data can be overwritten by rerunning migration."
+      "kind": "prerequisite",
+      "text": "Typically test migration in a sandbox environment before running final migration in production."
     }
   ],
   "dropped": 0,
@@ -44,8 +36,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005948,
-      "pages_in_call": 9
+      "cost_usd": 0.004344,
+      "pages_in_call": 7
     }
   ]
 }

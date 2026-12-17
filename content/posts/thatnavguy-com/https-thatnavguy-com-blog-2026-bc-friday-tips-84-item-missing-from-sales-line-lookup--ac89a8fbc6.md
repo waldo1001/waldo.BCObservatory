@@ -18,7 +18,7 @@ review:
   at: "2026-10-16T01:16:52.043Z"
   flags: []
 generated:
-  at: "2026-11-16T00:19:27.268Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -127,7 +127,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-16T00:53:06.517Z"
+  probed_at: "2026-12-17T01:00:27.007Z"
 ---
 
 # BC Friday Tips #84 Why Is Your Item Missing from the Sales Line Lookup?

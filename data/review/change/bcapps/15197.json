@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15197",
+  "input_hash": "2e83ccb453f417b7e0185907965d9a4595aea451287b5a8197c81efc0beee762",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-17T01:04:51.432Z",
+  "issues": [
+    "Accurate: internal event made an integration event with the signature unchanged"
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.019004,
+    "changes_in_call": 6
+  }
+}

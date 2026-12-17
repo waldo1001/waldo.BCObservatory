@@ -6,7 +6,7 @@
   "systems_joined": [
     "integration"
   ],
-  "summary": "E-document import with version 2.0 now properly stores file format when importing from files, fixing failures in XRechnung, ZUGFeRD and PEPPOL BIS 3.0 DE formats, and correctly sets draft format for XRechnung services.",
+  "summary": "With Import Process Version 2.0, \"New from file\" and \"Replace Source Document\" now store the file name and a file format derived from its extension, so the e-document can be structured instead of failing. In the DE app, choosing XRechnung, ZUGFeRD or PEPPOL BIS 3.0 DE as Document Format now also sets the Draft Format.",
   "key_points": [
     "Files imported via 'New from file' and 'Replace Source Document' now store format based on file extension",
     "XRechnung document format now automatically sets corresponding draft format",

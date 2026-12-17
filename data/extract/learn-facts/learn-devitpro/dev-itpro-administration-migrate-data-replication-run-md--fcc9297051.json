@@ -2,37 +2,41 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/migrate-data-replication-run.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-data-replication-run",
   "title": "Run and Manage Cloud Migration Data Replication",
-  "blob": "66f7aadbd859719b6ede235fd714eeacc5d87a98",
+  "blob": "3b0e8162bac464a0501fde343debdcea564a3fcb",
   "rule": 1,
   "prompt_version": 1,
   "facts": [
     {
       "kind": "prerequisite",
-      "text": "Cloud migration must be set up before running data replication."
+      "text": "Complete cloud migration setup for Business Central on-premises, Dynamics GP, or Dynamics SL."
     },
     {
-      "kind": "prerequisite",
-      "text": "User must have SUPER permission set in online environment."
-    },
-    {
-      "kind": "step",
-      "text": "Before replication, run a diagnostic run to identify and fix issues without migrating data."
+      "kind": "permission",
+      "text": "You must have the SUPER permission set in the online environment."
     },
     {
       "kind": "step",
-      "text": "Open Cloud Migration Management page and select Run data replication to start replicating data."
+      "text": "Open Cloud Migration Management page and select Create diagnostic run to identify and fix issues before replication."
+    },
+    {
+      "kind": "step",
+      "text": "Open Cloud Migration Management page, select Run data replication, then select Yes to start replicating data."
     },
     {
       "kind": "fact",
-      "text": "Generally only changed data is replicated on reruns; this makes subsequent replications faster than initial migration."
+      "text": "Monitor replication progress on Cloud Migration Management page by checking Migration Log list and status fields."
     },
     {
       "kind": "fact",
-      "text": "Pause migration or Abandon migration cannot stop in-progress replication; must wait for completion first."
+      "text": "When rerunning data replication, only data changed since the last replication is replicated."
     },
     {
       "kind": "fact",
-      "text": "Migrated data remains in online database after pausing or abandoning migration."
+      "text": "Cannot use Pause migration or Abandon migration to stop in-progress replication; must wait for all in-progress migrations to finish."
+    },
+    {
+      "kind": "fact",
+      "text": "Pause or Abandon migration disables cloud migration; must run cloud migration setup again to migrate later."
     }
   ],
   "dropped": 0,
@@ -40,8 +44,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005948,
-      "pages_in_call": 9
+      "cost_usd": 0.004344,
+      "pages_in_call": 7
     }
   ]
 }

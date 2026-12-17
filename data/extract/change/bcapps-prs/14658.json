@@ -8,11 +8,11 @@
   ],
   "summary": "Purchase Invoice 'Get Order Lines' now preserves the VAT product posting group from the purchase order line instead of defaulting to the item configuration, preventing silent loss of deliberate VAT overrides.",
   "key_points": [
-    "VAT product posting group from purchase order line is preserved on new invoice lines",
-    "Validation occurs before unit cost copy, preventing VAT-inclusive cost rebasing",
-    "Improves transparency when order lines have intentional VAT group overrides",
-    "Existing matched order lines remain unchanged",
-    "Missing VAT setup is now properly rejected instead of silently defaulting"
+    "New invoice lines from Get Order Lines keep the VAT product posting group of the purchase order line",
+    "The VAT group is validated before the direct unit cost is copied, so VAT-inclusive order costs are not rebased",
+    "Missing VAT setup for the order's VAT group now rejects the import instead of silently defaulting",
+    "Matched Order Lines on existing invoice lines are unchanged",
+    "Only newly created purchase invoice lines are affected; no Sales or schema change"
   ],
   "change_kind": "fix",
   "behavior_change": true,

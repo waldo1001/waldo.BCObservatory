@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-16T00:57:08.049Z"
+  at: "2026-12-17T00:56:36.544Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 562a9c0a2ef226298cd8af3522074a658cee522f6ca935ba68a3c65b61b7d22a
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/cb915c85a53ebd68574fea523c9b30919d55f24b/src/Apps/W1/CompanyHub/app/src/Setup/CompanyHub.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/Apps/W1/CompanyHub/app/src/Setup/CompanyHub.Profile.al
     title: src/Apps/W1/CompanyHub/app/src/Setup/CompanyHub.Profile.al (releases/29.x)
     date: null
-    commit: cb915c85a53ebd68574fea523c9b30919d55f24b
+    commit: fd7800f4221d4716ae7eeb5e342a4fab101b5de6
     t: null
     quote: null
 links:
@@ -76,7 +76,7 @@ relations:
 
 > Profile "CompanyHub" in CompanyHub (Mirosoft.Integration.CompanyHub). Introduced in BC29, still in BC30.
 
-CompanyHub · Mirosoft.Integration.CompanyHub · captioned "Company Hub" · BC29-30 · [source at cb915c85](https://github.com/microsoft/BCApps/blob/cb915c85a53ebd68574fea523c9b30919d55f24b/src/Apps/W1/CompanyHub/app/src/Setup/CompanyHub.Profile.al) · facts from BC29
+CompanyHub · Mirosoft.Integration.CompanyHub · captioned "Company Hub" · BC29-30 · [source at fd7800f4](https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/Apps/W1/CompanyHub/app/src/Setup/CompanyHub.Profile.al) · facts from BC29
 
 ## Properties
 

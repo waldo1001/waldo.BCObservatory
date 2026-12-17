@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: edd07398767903bf2fc94f34ef0b09ff192bc35ad817a8916f5df292c1ac4ce0
@@ -42,10 +42,9 @@ links:
   localizations: []
   videos:
     - video/22duXC6j_No
-    - video/FzsedSHN6iA
   posts:
     - post/aardvarklabs-blog/3998
-    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1170961607735589786--c4e7aa9368
+    - post/thinkaboutit-be/8313
   guidelines: []
   changes:
     - change/bcapps/11319
@@ -60,7 +59,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 2
+  video: 1
   blog: 2
   guideline: 0
 bc_forms: []
@@ -86,8 +85,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11319 [MCP] Allow setting default configuration from card](../../../../changes/bcapps/11319.md) (code change): "Allow setting default configuration from card"
 - [#9569 Enforce permissions when reviewing orphaned extension data](../../../../changes/bcapps/9569.md) (code change): "Permission checks now consistently apply when marking orphaned extension data"
 - [Mastering Business Central API for App Management](../../../../posts/aardvarklabs-blog/3998.md) (community post): "automating extension management in Business Central using the Administration API"
-- [Managing Apps in the Business Central Admin Center](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1170961607735589786--c4e7aa9368.md) (community post): "view, upload, install, update, or uninstall apps depending on their type"
+- [Business Central 29: Manage Per-Tenant Extensions from the Admin Center](../../../../posts/thinkaboutit-be/8313.md) (community post): "PTEs can now be deployed through the Admin Center with scheduling options"
 - [Manage all your Apps And Updates in Admin Center for Business Central](../../../../videos/22duXC6j_No.md) (video): "All apps view with update actions; Action required status for dependent apps; Installation scheduling"
-- [What happens if you install all the apps in Business Central?](../../../../videos/FzsedSHN6iA.md) (video): "app installation; appsource; dependency resolution; installation duration"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

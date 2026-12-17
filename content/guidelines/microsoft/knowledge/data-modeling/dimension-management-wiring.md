@@ -20,7 +20,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:12:06.258Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: de0d9d5bf751a9e0e1d11681ceb554e6203eeb20
@@ -94,7 +94,7 @@ For a document table, when the field that attaches the document to a master reco
 
 See sample: [`dimension-management-wiring.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/dimension-management-wiring.good.al).
 
-For designing dimensions for a feature end to end, start from [plan the dimension sources of a custom document](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-the-dimension-sources-of-a-custom-document.md).
+For designing dimensions for a feature end to end, start from [plan the dimension sources of a custom document](../feature-design/plan-the-dimension-sources-of-a-custom-document.md).
 
 ## Anti Pattern
 

@@ -12,7 +12,7 @@ review:
   at: "2026-12-15T01:01:34.467Z"
   flags: []
 generated:
-  at: "2026-12-16T01:07:55.971Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -314,8 +314,9 @@ links:
   features: []
   topics:
     - topic/dev-itpro/administration/understand-business-central-online
+    - topic/dev-itpro/administration/administer-business-central
     - topic/dev-itpro/administration/admin-center
-    - topic/dev-itpro/administration/entitlements-and-permissions
+    - topic/dev-itpro/administration/licenses-and-permissions
     - topic/dev-itpro/administration/monitor-and-analyze-telemetry
     - topic/dev-itpro/administration/manage-technical-support
     - topic/dev-itpro/administration/automation-api
@@ -334,14 +335,15 @@ toc_file: dev-itpro/TOC.md
 parent: null
 children:
   - topic/dev-itpro/administration/understand-business-central-online
+  - topic/dev-itpro/administration/administer-business-central
   - topic/dev-itpro/administration/admin-center
-  - topic/dev-itpro/administration/entitlements-and-permissions
+  - topic/dev-itpro/administration/licenses-and-permissions
   - topic/dev-itpro/administration/monitor-and-analyze-telemetry
   - topic/dev-itpro/administration/manage-technical-support
   - topic/dev-itpro/administration/automation-api
   - topic/dev-itpro/administration/cloud-migration-api
 coverage:
-  learn: 214
+  learn: 215
   code: 9
   video: 0
   blog: 4
@@ -357,7 +359,7 @@ bc_forms:
   - 4751
   - 9882
   - 20350
-member_hash: 1e003083181ab773fd76b591ac3638c3366c470509a9f59c207c21dce6f7c720
+member_hash: 1a4776b48b36f65cf54193322231146a6b2799b3ff3087f85fad20571ede5462
 narrative: generated
 ---
 
@@ -388,9 +390,10 @@ Start with "Understand Business Central online" if you are new to the service. G
 
 ## Subtopics
 
-- [Understand Business Central online](administration/understand-business-central-online.md) (16 pages)
+- [Understand Business Central online](administration/understand-business-central-online.md) (10 pages)
+- [Administer Business Central](administration/administer-business-central.md) (14 pages)
 - [Admin center](administration/admin-center.md) (31 pages)
-- [Entitlements and permissions](administration/entitlements-and-permissions.md) (10 pages)
+- [Licenses and permissions](administration/licenses-and-permissions.md) (3 pages)
 - [Monitor and analyze telemetry](administration/monitor-and-analyze-telemetry.md) (70 pages)
 - [Manage technical support](administration/manage-technical-support.md) (5 pages)
 - [Automation API](administration/automation-api.md) (55 pages)
@@ -428,10 +431,10 @@ The pages, reports and queries this hub's Learn pages name (ms.search.form, API 
 - [Page 1803 "Assisted Company Setup Wizard"](../../objects/page/1803.md) · captioned "Company Setup" · on [Table 8627 "Config. Setup"](../../objects/table/8627.md) · via [Understand Business Central online](administration/understand-business-central-online.md)
 - [Page 2500 "Extension Management"](../../objects/page/2500.md) · via [Understand Business Central online](administration/understand-business-central-online.md)
 - [Page 3563 "Allowed Languages"](../../objects/page/3563.md) · on [Table 3563 "Allowed Language"](../../objects/table/3563.md) · via [Understand Business Central online](administration/understand-business-central-online.md)
-- [Page 4750 "Recommended Apps List"](../../objects/page/4750.md) · captioned "Recommended Apps" · on [Table 4750 "Recommended Apps"](../../objects/table/4750.md) · via [Entitlements and permissions](administration/entitlements-and-permissions.md)
-- [Page 4751 "Recommended App Card"](../../objects/page/4751.md) · on [Table 4750 "Recommended Apps"](../../objects/table/4750.md) · via [Entitlements and permissions](administration/entitlements-and-permissions.md)
+- [Page 4750 "Recommended Apps List"](../../objects/page/4750.md) · captioned "Recommended Apps" · on [Table 4750 "Recommended Apps"](../../objects/table/4750.md) · via [Administer Business Central](administration/administer-business-central.md)
+- [Page 4751 "Recommended App Card"](../../objects/page/4751.md) · on [Table 4750 "Recommended Apps"](../../objects/table/4750.md) · via [Administer Business Central](administration/administer-business-central.md)
 - [Page 9882 "Report Res. Govern. Settings"](../../objects/page/9882.md) · captioned "Report Limits and Settings" · via [Understand Business Central online](administration/understand-business-central-online.md)
-- [Page 20350 "Connectivity Apps"](../../objects/page/20350.md) · on [Table 20350 "Connectivity App"](../../objects/table/20350.md) · via [Understand Business Central online](administration/understand-business-central-online.md)
+- [Page 20350 "Connectivity Apps"](../../objects/page/20350.md) · on [Table 20350 "Connectivity App"](../../objects/table/20350.md) · via [Administer Business Central](administration/administer-business-central.md)
 
 Learn also names 1 object with no object page: page/2502.
 

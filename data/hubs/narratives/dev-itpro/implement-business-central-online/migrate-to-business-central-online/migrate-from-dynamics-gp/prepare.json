@@ -1,25 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/prepare",
-  "input_hash": "8405bb2af01d29e77206c7fde92d99f7ea2f20ad1bb1da5ab717e1f738b9b316",
-  "summary": "Preparation for migrating Dynamics GP to Business Central online: prerequisites for the destination tenant, source environment and SQL Server, plus planning of readiness, company and data scope, and a low-downtime strategy. It answers what must be in place before starting a GP cloud migration.",
-  "overview": "This section covers the work to do before running a cloud migration from Dynamics GP to Business Central online. It has two pages: one on prerequisites and one on planning.\n\nThe prerequisites page lists what the destination tenant, permissions, migration apps, source environment, SQL Server databases and integration runtime need. The planning page covers assessing readiness, choosing which companies and data to migrate, and setting a strategy that keeps downtime low.\n\nStart with the planning page to decide scope and approach. Then use the prerequisites page as a checklist to confirm the tenant, permissions and source setup before you configure the migration.",
+  "input_hash": "702a8f9e9a2bf12619097f07414fc7b1277ce42542c79a57d68ca2199378918b",
+  "summary": "Preparation for migrating Dynamics GP to Business Central online. It covers the prerequisites (tenant, permissions, apps, source system, integration runtime) and planning steps (strategy, assessment and diagnostic tools, choosing companies and timing). It answers what must be in place before starting a GP cloud migration.",
+  "overview": "This section is the first step when moving a Dynamics GP on-premises environment to Business Central online. It has two pages: one on prerequisites and one on planning the migration.\n\nThe prerequisites page lists what the destination tenant and the source system need, including the SUPER permission set, the migration apps, and a self-hosted integration runtime. The planning page covers building a migration strategy, running the assessment and diagnostic tools, reviewing source data, and deciding which companies to migrate and when.\n\nStart with the planning page to set scope and timing, then use the prerequisites page to confirm the tenant, apps and source system are ready before cloud migration setup.",
   "key_points": [
-    "Two pages: prerequisites and planning for a Dynamics GP to Business Central online migration.",
-    "Prerequisites include destination tenant requirements, the SUPER permission set and the Intelligent Cloud permission set.",
-    "Migration apps and setup named include the Intelligent Cloud Base app and Cloud Migration Setup.",
-    "Source requirements cover environment specifications and SQL Server database requirements, including SQL Server authentication.",
-    "A self-hosted integration runtime must be set up for the migration.",
-    "Planning uses a migration assessment tool to check readiness.",
-    "Planning decides which companies and data to migrate through company migration configuration.",
-    "The strategy aims to minimize downtime and touches replication, data upgrade, data validation and Azure Data Lake copy."
+    "The destination tenant user needs the SUPER permission set.",
+    "Migration apps named in the prerequisites: Intelligent Cloud Base, Dynamics GP Intelligent Cloud, Dynamics GP Intelligent Cloud US, and Dynamics GP History SmartLists.",
+    "A self-hosted integration runtime is part of the prerequisites.",
+    "Planning starts with a migration strategy and a review of source data.",
+    "A migration assessment tool and a migration diagnostic tool are used during planning.",
+    "Decide which companies to migrate and when.",
+    "Planning pages mention cloud migration setup, replication, data upgrade and Azure data lake copy as stages or concepts."
   ],
   "members_used": 2,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-12-08T01:05:15.636Z",
+  "at": "2026-12-17T01:06:41.399Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.009627
+    "cost_usd": 0.012657999999999999
   }
 }

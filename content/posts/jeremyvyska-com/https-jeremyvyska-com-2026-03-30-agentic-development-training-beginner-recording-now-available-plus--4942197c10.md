@@ -13,16 +13,16 @@ tags:
   - workflows
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-17T01:04:27.736Z"
   flags: []
 generated:
-  at: "2026-12-17T00:16:17.340Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
-  input_hash: b21c9bd2b6c1a338ad5ee90312ca508bda6121ba75256e0e1c9c6e66f74b6759
+  input_hash: ed30f4a98dbcfe468f92322ed6d5c7429ea12e0495a23095377bc431401ebd9b
 evidence:
   - kind: blog
     url: https://jeremyvyska.com/2026/03/30/agentic-development-training-beginner-recording-now-available-plus-whats-coming-next/
@@ -75,18 +75,18 @@ versions_mentioned: []
 preview:
   embeddable: true
   frame_url: null
-  image: null
+  image: https://jeremyvyska.com/img/blog/2026-03-david-schultz-SrewPUfo2c0-unsplash-scaled.jpg
   image_alt: null
   image_w: null
   image_h: null
   site_name: null
-  favicon: null
-  probed_at: "2026-11-30T00:39:14.088Z"
+  favicon: https://jeremyvyska.com/img/tab-icon.svg
+  probed_at: "2026-12-17T01:00:26.934Z"
 ---
 
 # Agentic Development Training: Beginner Recording Now Available — Plus What’s Coming Next
 
-[Read the post](https://jeremyvyska.com/2026/03/30/agentic-development-training-beginner-recording-now-available-plus-whats-coming-next/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2026-03-30 · 581 words · tier community · **unreviewed** (model text not yet checked)
+[Read the post](https://jeremyvyska.com/2026/03/30/agentic-development-training-beginner-recording-now-available-plus-whats-coming-next/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2026-03-30 · 581 words · tier community · reviewed (checked by Opus)
 
 > Training series on agentic development for Business Central with beginner recording now available and intermediate and expert live sessions scheduled for April and May. The beginner level covers core agentic concepts and building automated BC development workflows, while intermediate and expert levels follow with live Q&A across multiple time zones.
 

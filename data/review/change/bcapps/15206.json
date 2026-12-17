@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/15206",
+  "input_hash": "1eed76069b4f07c061dfb826c2c2ce9898e3213e213c297614b22499f9d5d1f3",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-17T01:04:57.293Z",
+  "issues": [
+    "Key point misnames the page: page 4302 (Agent AI Consumption) is moved onto the Agent Task Consumption virtual table; it is not a page called Agent Task Consumption.",
+    "Quota point concerns the notification mapping, not a display.",
+    "Removal of the entry-count column and footer fields is worth noting."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022439,
+    "changes_in_call": 6
+  }
+}

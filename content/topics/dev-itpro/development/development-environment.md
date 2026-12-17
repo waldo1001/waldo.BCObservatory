@@ -12,7 +12,7 @@ review:
   at: "2026-12-08T01:06:00.550Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -321,7 +321,6 @@ links:
     - post/yzhums-com/76570
   guidelines: []
   changes:
-    - change/bcapps/10212
     - change/bcapps/6857
 learn_toc_path:
   - Development
@@ -397,7 +396,6 @@ For daily work, "Working with apps" covers app identity, runtime version, packag
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10212 Add SetReferenceType method to SignedXml and SignedXmlImpl (#10139)](../../../changes/bcapps/10212.md) (code change): "SetReferenceType method is added to the SignedXml codeunit to allow callers"
 - [#6857 [BC Idea][TableInformation] : Enhance Indexes List Part with SIFT details, visual indicators, and improved index management #6856](../../../changes/bcapps/6857.md) (code change): "Indexes List Part page gains SIFT details, visual indicators, and improved index management"
 - [Be careful with Visual Studio Code extensions…](../../../posts/demiliani-com/13761.md) (community post): "Be careful with Visual Studio Code extensions"
 - [Business Central on Linux? Here, hold my beer!](../../../posts/sshadows-dk/https-sshadows-dk-blog-business-central-on-linux--f313e38282.md) (community post): "Running Business Central on Linux via Wine required implementing missing Windows APIs"

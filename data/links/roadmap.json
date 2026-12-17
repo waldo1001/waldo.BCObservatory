@@ -37063,17 +37063,24 @@
     "video/H_PHi8pe53w": {
       "kind": "video",
       "key": "video/H_PHi8pe53w",
-      "hash": "a690138468bf3d504bc92233fb9a13eaf1d8df776eb6b894759851ea33cbdcf7",
+      "hash": "3c705eee7e8f556e4bfaa6a02f1a2db9f21a6571c2d2361bac1a432ee462802e",
       "video_id": "H_PHi8pe53w",
       "title": "Business Central 29 0 Default Implementations in AL Interfaces",
-      "at": "2026-11-21T00:52:13.094Z",
+      "at": "2026-12-17T01:00:38.373Z",
       "matches": [
         {
           "feature": 0,
           "name": "Default implementation for AL interfaces",
           "t": 254,
           "roadmap_id": "573352",
-          "quote": "method bodies with default implementations, allowing existing implementations"
+          "quote": "AL interfaces can now have method bodies with default implementations"
+        },
+        {
+          "feature": 1,
+          "name": "Required pending attribute for AL interface methods",
+          "t": 532,
+          "roadmap_id": "573352",
+          "quote": "can be added to interface methods to signal that implementations should eventually"
         }
       ]
     },
@@ -37310,17 +37317,31 @@
     "video/Hct_HE0KzEc": {
       "kind": "video",
       "key": "video/Hct_HE0KzEc",
-      "hash": "83510d1b12a26bf9a1f655089efe7d9a1d78986564d296c6f91e44271f618269",
+      "hash": "92f57be52a454799313e8cb5ec4217aa8dfb1232c1f1018cb4565715c09c66d7",
       "video_id": "Hct_HE0KzEc",
       "title": "Episode 516: Business Central Is Transforming Business Management: Insights from Mike Morton",
-      "at": "2026-11-21T00:52:13.236Z",
+      "at": "2026-12-17T01:00:40.286Z",
       "matches": [
         {
           "feature": 0,
           "name": "Expense Agent",
           "t": 184,
           "roadmap_id": "573265",
-          "quote": "Users can snap receipts with their phone and the system processes them automatically"
+          "quote": "An AI agent for handling expense processing that will be available this year. Users can snap receipts with their phone"
+        },
+        {
+          "feature": 1,
+          "name": "Natural Language Invoice Processing",
+          "t": 610,
+          "roadmap_id": "576776",
+          "quote": "Users can upload an invoice and the system automatically processes it"
+        },
+        {
+          "feature": 3,
+          "name": "UI Evolution with AI-Enabled Workflows",
+          "t": 610,
+          "roadmap_id": "573362",
+          "quote": "natural language with traditional UI, reducing time spent in data entry"
         }
       ]
     },
@@ -37336,10 +37357,10 @@
     "video/Hdp4KbbGpQA": {
       "kind": "video",
       "key": "video/Hdp4KbbGpQA",
-      "hash": "ed2989ba4e47bb98c6d2d4abf219a2c35dda4d220698f81adde055d4e85063d0",
+      "hash": "db2627e42986d7550033136cfd13b5e19cf9107f52ddd2634427508a066bf526",
       "video_id": "Hdp4KbbGpQA",
       "title": "Business Central Under the Hood episode 15: BC-Bench: How we evaluate AI on AL tasks",
-      "at": "2026-11-21T00:52:14.748Z",
+      "at": "2026-12-17T01:00:41.045Z",
       "matches": []
     },
     "video/HI7VcPzR2OE": {
@@ -37354,11 +37375,40 @@
     "video/HixajKEd-A4": {
       "kind": "video",
       "key": "video/HixajKEd-A4",
-      "hash": "7bf8c4d49602ea07d2a0d1f400db744b06f674b965d04e3148690214a9f59aa5",
+      "hash": "ee3197493b5dcae2e28ac21db53f36198017765aff3328abc26554ace124653a",
       "video_id": "HixajKEd-A4",
       "title": "What's new: Match Production Database Configuration (2026 release wave 2)",
-      "at": "2026-11-21T00:52:14.855Z",
-      "matches": []
+      "at": "2026-12-17T01:00:40.312Z",
+      "matches": [
+        {
+          "feature": 0,
+          "name": "Match Production Configuration",
+          "t": 7,
+          "roadmap_id": "574127",
+          "quote": "temporarily match the configuration of a sandbox database to that of a typical production"
+        },
+        {
+          "feature": 1,
+          "name": "Match Production Configuration Button",
+          "t": 43,
+          "roadmap_id": "574127",
+          "quote": "new button in the admin center for sandbox environments labeled match production configuration"
+        },
+        {
+          "feature": 2,
+          "name": "Operation Tracking for Configuration Matching",
+          "t": 69,
+          "roadmap_id": "574127",
+          "quote": "track the match production configuration operation in the admin center"
+        },
+        {
+          "feature": 3,
+          "name": "Admin Center APIs for Configuration Matching",
+          "t": 119,
+          "roadmap_id": "574127",
+          "quote": "match production configuration operation is supported through admin center APIs"
+        }
+      ]
     },
     "video/HjsOuhThGKk": {
       "kind": "video",
@@ -37647,10 +37697,10 @@
     "video/HYqjpyHZ84Q": {
       "kind": "video",
       "key": "video/HYqjpyHZ84Q",
-      "hash": "50ed281b82b119ddcc553f1dafe96a92128942d050908756ccae303be5781a2e",
+      "hash": "f86cbc61584aeec621e0b97b388ac44274e8701de2423e2d4d81b6d2c2136171",
       "video_id": "HYqjpyHZ84Q",
       "title": "AL-Go for Github March Office Hour",
-      "at": "2026-11-21T00:52:13.747Z",
+      "at": "2026-12-17T01:00:40.727Z",
       "matches": []
     },
     "video/i-MTLNYwA9o": {
@@ -37733,10 +37783,10 @@
     "video/IAacWsvav1E": {
       "kind": "video",
       "key": "video/IAacWsvav1E",
-      "hash": "5e0f4b69e6d247f12289ea708e739cc7a34f99f0e114fa9e66298b047ff8d9f0",
+      "hash": "c16510166e903e32d727c0b9d7e9358e1d65ed2266deb92f7370a48496cd9abe",
       "video_id": "IAacWsvav1E",
       "title": "What's New: Enhanced Index Management (2026 release wave 1)",
-      "at": "2026-11-22T00:53:50.588Z",
+      "at": "2026-12-17T01:00:39.037Z",
       "matches": [
         {
           "feature": 2,
@@ -37750,17 +37800,24 @@
     "video/IDYhxt-8ImI": {
       "kind": "video",
       "key": "video/IDYhxt-8ImI",
-      "hash": "6aa27ab1780c7a489948048501b01b02b40cb68a4f2cca77ba0d918e9ed9019f",
+      "hash": "ba769eb7ec4432c940041d68777912ee3f1b1c20f87900c3cf65d5f89ac79f7e",
       "video_id": "IDYhxt-8ImI",
       "title": "20260629 - AI Enabled Delivery for Consultants",
-      "at": "2026-11-22T00:53:52.533Z",
+      "at": "2026-12-17T01:00:43.933Z",
       "matches": [
         {
           "feature": 22,
           "name": "Model Context Protocol (MCP)",
           "t": 2245,
           "roadmap_id": "573312",
-          "quote": "Model Context Protocol (MCP) is a standard way for AI agents to interact with Business Central APIs"
+          "quote": "MCP is a standard way for AI agents to interact with Business Central APIs without requiring direct integrations"
+        },
+        {
+          "feature": 23,
+          "name": "Copilot Studio agents for Business Central",
+          "t": 2302,
+          "roadmap_id": "576789",
+          "quote": "Copilot Studio allows building AI agents that can query Business Central data using MCP"
         }
       ]
     },
@@ -37776,10 +37833,10 @@
     "video/IIdtxatSw7A": {
       "kind": "video",
       "key": "video/IIdtxatSw7A",
-      "hash": "f14f5007733fe2fa161e05540c5deaa044ce2e3c0ec3d1063bb7d7a83d9aa8ab",
+      "hash": "f8d3585c4b4e0c0154ee172e29a745bef3a8053c23fd4011acd332a6119c19a3",
       "video_id": "IIdtxatSw7A",
       "title": "Business Central Under the Hood episode 10: Hackers Are at the Gate! Business Central & Security.",
-      "at": "2026-11-22T00:53:51.099Z",
+      "at": "2026-12-17T01:00:47.198Z",
       "matches": []
     },
     "video/ijaOx9sSfkw": {
@@ -37950,10 +38007,10 @@
     "video/Jbo2DOCd7Pw": {
       "kind": "video",
       "key": "video/Jbo2DOCd7Pw",
-      "hash": "e77bf167f98b544ce4518943f4445eca254d225710bcea9dae51b61361d14949",
+      "hash": "de1870fafc27b0ee3bff002e2bf0145aa029645a7cb0c4fdab2befccdae05cc8",
       "video_id": "Jbo2DOCd7Pw",
       "title": "What's New: Integration with Dynamics 365 Field Service (2025 release wave 1)",
-      "at": "2026-11-22T00:53:58.172Z",
+      "at": "2026-12-17T01:00:47.458Z",
       "matches": []
     },
     "video/jdevJbGgB-k": {
@@ -37994,20 +38051,63 @@
     "video/JI5KlMxrtoA": {
       "kind": "video",
       "key": "video/JI5KlMxrtoA",
-      "hash": "da134a9d6c5f39cc4d9bd0f1afc998d49fe10e5d059eb3a3ae1f9da0ddc63e8d",
+      "hash": "f4a09134e3d5d3e5a6adaecf4139a8869aeccb1c3762f559142ad41bc0e8ae6c",
       "video_id": "JI5KlMxrtoA",
       "title": "How Good Can AL Code Get? — A Live ISO 5055 Review",
-      "at": "2026-11-22T00:53:55.929Z",
+      "at": "2026-12-17T01:00:47.212Z",
       "matches": []
     },
     "video/JI9OpaBx0nk": {
       "kind": "video",
       "key": "video/JI9OpaBx0nk",
-      "hash": "9e416b2da9e1724e9e6ee4c0a5cd9f0d2bc75f26a9156d5b20f8039c127c9b92",
+      "hash": "a857513fe5e00429a38ba38d582d99a881e610f57312504d3a54bad678631dcf",
       "video_id": "JI9OpaBx0nk",
       "title": "Introducing: How to Mock Outbound Http Calls for Easier Testing (2025 release wave 1)",
-      "at": "2026-11-22T00:53:57.378Z",
-      "matches": []
+      "at": "2026-12-17T01:00:47.545Z",
+      "matches": [
+        {
+          "feature": 0,
+          "name": "HTTP client Handler",
+          "t": 85,
+          "roadmap_id": "573333",
+          "quote": "new test Handler that intercepts outbound HTTP requests"
+        },
+        {
+          "feature": 1,
+          "name": "HTTP client Handler attribute",
+          "t": 146,
+          "roadmap_id": "573333",
+          "quote": "attribute used to mark a procedure as an HTTP client Handler"
+        },
+        {
+          "feature": 2,
+          "name": "Handler functions attribute",
+          "t": 164,
+          "roadmap_id": "573333",
+          "quote": "attribute used to attach an HTTP client Handler to a test method"
+        },
+        {
+          "feature": 4,
+          "name": "Fall-through mechanism",
+          "t": 316,
+          "roadmap_id": "573333",
+          "quote": "decide in the Handler whether to mock a response"
+        },
+        {
+          "feature": 5,
+          "name": "Test HTTP request policy",
+          "t": 500,
+          "roadmap_id": "573334",
+          "quote": "new property that can be added to test codeunits"
+        },
+        {
+          "feature": 8,
+          "name": "Block outbound requests policy",
+          "t": 608,
+          "roadmap_id": "573334",
+          "quote": "prevent automated CI/CD pipelines from hitting actual endpoints"
+        }
+      ]
     },
     "video/jJxBswIy_Xw": {
       "kind": "video",
@@ -38021,10 +38121,10 @@
     "video/JKsLjwSh0SQ": {
       "kind": "video",
       "key": "video/JKsLjwSh0SQ",
-      "hash": "3905a721940263b7df55b342cecf758f014d75d206bacced228c4d3c2f48a945",
+      "hash": "bd604cb1e0454fcb2d57c26969d17254e29561fecdbf72395f3fda50dfd62397",
       "video_id": "JKsLjwSh0SQ",
       "title": "What's New in AL: Dependency Publishing (2024 release wave 2)",
-      "at": "2026-11-22T00:53:57.395Z",
+      "at": "2026-12-17T01:00:46.497Z",
       "matches": []
     },
     "video/JoGW2xlIq0I": {
@@ -38178,57 +38278,64 @@
     "video/K8nFVw5M-Po": {
       "kind": "video",
       "key": "video/K8nFVw5M-Po",
-      "hash": "0f9d7850b53618296c55288444c141c57c0dda507a957e3c06f13657bc0078ed",
+      "hash": "3e6ed7e78d8e53d2db08a2d2a5dac0c2490fe62bc5f245b57e5afdb93c7f7bc9",
       "video_id": "K8nFVw5M-Po",
       "title": "Business Central Under the Hood Special Edition: The Future of AL with Vibe Coding",
-      "at": "2026-11-22T00:54:02.455Z",
+      "at": "2026-12-17T01:00:52.114Z",
       "matches": [
         {
           "feature": 2,
           "name": "Automatic ID Range Resolution",
           "t": 186,
           "roadmap_id": "573346",
-          "quote": "Agent automatically reads app.json to determine correct ID ranges for creating new objects"
+          "quote": "Agent automatically reads app.json to determine correct ID ranges"
         },
         {
           "feature": 7,
           "name": "Business Central Product Knowledge Integration",
           "t": 830,
           "roadmap_id": "573338",
-          "quote": "AI agent has training data that includes Business Central knowledge such as core tables"
+          "quote": "AI agent has training data that includes Business Central knowledge"
         },
         {
-          "feature": 9,
-          "name": "Agent Code Generation",
-          "t": 1009,
-          "roadmap_id": "573338",
-          "quote": "The agent can generate complete AL code including tables, pages, codeunits, and permissions specifications"
+          "feature": 14,
+          "name": "Model Context Protocol Integration",
+          "t": 1553,
+          "roadmap_id": "573312",
+          "quote": "MCP is an open-source standard that exposes tools and capabilities to AI agents"
         },
         {
-          "feature": 18,
-          "name": "Chat Configuration and Custom Instructions",
-          "t": 1773,
-          "roadmap_id": "573348",
-          "quote": "Users can configure chat instructions, prompt files, and coding guidelines in the configuration to provide context"
+          "feature": 15,
+          "name": "Business Central Documentation MCP Server",
+          "t": 1614,
+          "roadmap_id": "573312",
+          "quote": "MCP server is available that provides agents access to Business Central documentation"
+        },
+        {
+          "feature": 17,
+          "name": "Custom MCP Servers",
+          "t": 1751,
+          "roadmap_id": "573312",
+          "quote": "Users can add their own MCP servers for company-specific documentation"
         }
       ]
     },
     "video/KA1vHd1hITY": {
       "kind": "video",
       "key": "video/KA1vHd1hITY",
-      "hash": "faa26983fb14542f2523c78467d55d1a0c8e7a45b2b97f4a560fcdb75fdd43b7",
+      "hash": "5f6444cf9c6dec839760360ee0ee4deeed25bcb22f95093268bb59bf1320652b",
       "video_id": "KA1vHd1hITY",
       "title": "How to Install Business Central 29 On-Premises | Full Setup",
-      "at": "2026-11-22T00:54:02.300Z",
+      "at": "2026-12-17T01:00:53.566Z",
       "matches": []
     },
     "video/KAC_ukH-C7I": {
       "kind": "video",
       "key": "video/KAC_ukH-C7I",
-      "hash": "346e60bbf6501dd16ff0124f37cab0ccb3f666c1802a62b2897cc8e188829334",
+      "hash": "110c1613a66d454287f911f7ae6bf9d43f987c82f5d092d47c57cec3cf29528d",
       "video_id": "KAC_ukH-C7I",
       "title": "The ReSKILL program - Explained",
-      "at": "2026-11-22T00:54:02.664Z",
+      "at": "2026-12-17T01:00:53.498Z",
       "matches": []
     },
     "video/kAFdLxb2ghc": {
@@ -38360,10 +38467,10 @@
     "video/KbXzMR4n4h8": {
       "kind": "video",
       "key": "video/KbXzMR4n4h8",
-      "hash": "64a67b0d98a603f48c9a8d1ea6579325fdf72cb322d3711092fdca1174676fa3",
+      "hash": "18d8f8efb2e874091c08b96c09d258434e22d7fbbe168de8b7044a04d679aafe",
       "video_id": "KbXzMR4n4h8",
       "title": "What's New: Commerce Capabilities of Business Central Apps (2024 release wave 1)",
-      "at": "2026-11-23T00:53:33.784Z",
+      "at": "2026-12-17T01:00:59.520Z",
       "matches": []
     },
     "video/kCTYPb5t5XQ": {
@@ -38549,19 +38656,19 @@
     "video/KN-X4gBu8nE": {
       "kind": "video",
       "key": "video/KN-X4gBu8nE",
-      "hash": "65618a4938ef470bb98700a08eb2588d692aee4c8235d693fb2d3b407b82691f",
+      "hash": "06f766021009726a3d7195905aed04a99fbe8af0e6b261ec499432df51074b6c",
       "video_id": "KN-X4gBu8nE",
       "title": "20261123  -  GitHub for Azure DevOps users",
-      "at": "2026-11-26T01:00:32.932Z",
+      "at": "2026-12-17T01:00:53.305Z",
       "matches": []
     },
     "video/KNy2KujjheU": {
       "kind": "video",
       "key": "video/KNy2KujjheU",
-      "hash": "4ae77efc54e0e262e0bf60142f135b14969f52e4cdecabb47b9d5beae60b0cfd",
+      "hash": "6c099d6e3f5a122164f756251620c2e0561feddaabe21de669ce038ee0e56467",
       "video_id": "KNy2KujjheU",
       "title": "What's new: Database Export Enhancements (2026 release wave 2)",
-      "at": "2026-11-22T00:54:04.423Z",
+      "at": "2026-12-17T01:00:53.194Z",
       "matches": []
     },
     "video/KnyS6ZKI_2c": {
@@ -38694,10 +38801,10 @@
     "video/KQRT25igPTk": {
       "kind": "video",
       "key": "video/KQRT25igPTk",
-      "hash": "0770e17d11567327648b6eac607671c69c3c654a1936792e768430fab748beca",
+      "hash": "b54cdba8e52459e37ac7b095c83c5796b1eca3767d441fd8ed15c9e691811366",
       "video_id": "KQRT25igPTk",
       "title": "Guidelines for Using the Welcome Banner",
-      "at": "2026-11-22T00:54:05.361Z",
+      "at": "2026-12-17T01:00:54.425Z",
       "matches": []
     },
     "video/kuKwjRyNcoE": {
@@ -38721,10 +38828,10 @@
     "video/KYsrBoHVA70": {
       "kind": "video",
       "key": "video/KYsrBoHVA70",
-      "hash": "720eba89aad51ff4c5df8b1147ee757d5d4e8422740bf559f0f9ef83ee79378f",
+      "hash": "8fea99c4d2363b18c3fd81fd553daf3541eb01d3857844fc4f3e6b5ee95a85a6",
       "video_id": "KYsrBoHVA70",
       "title": "What's New: Business Central Mobile Apps Featuring Brand New Barcode Scanning Capabilities (2023)",
-      "at": "2026-11-22T00:54:05.834Z",
+      "at": "2026-12-17T01:00:59.897Z",
       "matches": []
     },
     "video/LaA6UNdkvso": {

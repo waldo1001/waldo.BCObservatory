@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:15:48.880Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 7324e89455b31fc0b3ecb55993ba8d53771038ce
@@ -32,7 +32,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/projects/time-sheet-posting-runs-in-res-jnl-post-line.md
     title: "microsoft/BCQuality: Time sheet posting runs in Res. Jnl.-Post Line"
     date: "2026-12-08"
-    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
+    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
     t: null
     quote: null
 links:
@@ -202,4 +202,4 @@ See sample: [`time-sheet-posting-runs-in-res-jnl-post-line.bad.al`](https://gith
 
 ---
 
-From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

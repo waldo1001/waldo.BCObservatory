@@ -3,7 +3,7 @@
 > Microsoft's BCQuality knowledge base for AL (microsoft/BCQuality, MIT): each rule and review skill as a page with its own text,
 > its good and bad examples, the objects and Learn pages it names and the pull requests that changed it. Frontmatter: schemas/frontmatter.guideline.json.
 
-609 rules and review skills, by domain.
+624 rules and review skills, by domain.
 
 ## performance
 
@@ -481,6 +481,23 @@
 - [Warehouse requests decide which source documents reach warehouse documents](microsoft/knowledge/warehouse/warehouse-requests-decide-which-source-documents-reach-warehouse-documents.md): Warehouse shipments, receipts and inventory picks and put-aways never search sales, purchase or transfer lines directly. (microsoft)
 - [Warehouse shipment and receipt posting commits per source document](microsoft/knowledge/warehouse/warehouse-shipment-and-receipt-posting-commits-per-source-document.md): One warehouse shipment or receipt can hold lines from several source documents, for example several sales orders. (microsoft)
 
+## feature-design
+
+- [A custom record in an approval workflow must handle the status responses](microsoft/knowledge/feature-design/custom-approval-records-must-handle-status-responses.md): The standard approval workflow responses change the status of the record being approved. (microsoft)
+- [Fill the approval entry argument for a custom record, and handle its approval limit](microsoft/knowledge/feature-design/fill-the-approval-entry-argument-for-a-custom-record.md): When the Create Approval Requests response runs, "Approvals Mgmt." (codeunit 1535) first builds a template record, ApprovalEntryArgument, in PopulateApprovalEntryArgument. (microsoft)
+- [Plan a change to a shipped feature](microsoft/knowledge/feature-design/plan-a-change-to-a-shipped-feature.md): Requests such as "replace the Priority option with a Priority Level code", "split the address field", "add a status value" or "change what the integration event passes" change a feature that customers already run. (microsoft)
+- [Plan a custom document with posting](microsoft/knowledge/feature-design/plan-a-custom-document-with-posting.md): Requests such as "service visit reports that are posted", "equipment rental orders" or "quality inspection documents with a posted history" add a document of their own: a header and lines, a status, numbering, and a posting routine that turns the open document into posted records and, often,… (microsoft)
+- [Plan a custom field across a business process](microsoft/knowledge/feature-design/plan-a-custom-field-across-a-process.md): Requests such as "add a delivery route and show it on the posted shipment" or "carry the cost center reference to the ledger" add a field to one record and expect it on many others. (microsoft)
+- [Plan a custom pricing rule](microsoft/knowledge/feature-design/plan-a-custom-pricing-rule.md): Requests such as "channel prices", "prices agreed with the parent company" or "show which agreement set the price" change how Business Central prices document lines. (microsoft)
+- [Plan a data import or migration feature](microsoft/knowledge/feature-design/plan-a-data-import-or-migration-feature.md): Requests such as "import the supplier price file every morning", "load our legacy customers" or "let the partner portal create orders" bring outside data into Business Central. (microsoft)
+- [Plan a new business entity end to end before building it](microsoft/knowledge/feature-design/plan-a-new-business-entity-end-to-end.md): A feature that adds a new kind of record, such as maintenance contracts or delivery zones, touches far more than one table. (microsoft)
+- [Plan a printable document and its delivery](microsoft/knowledge/feature-design/plan-a-printable-document-and-its-delivery.md): Requests such as "print a delivery note for our rental orders", "add the batch number to the invoice" or "email the inspection certificate to the customer" decide more than a report object. (microsoft)
+- [Plan an approval workflow for a custom record before building it](microsoft/knowledge/feature-design/plan-an-approval-workflow-for-a-custom-record.md): A request such as "contracts must be approved before release" reuses the standard workflow engine: approval entries, approver setup, notifications and the Requests to Approve page. (microsoft)
+- [Plan API exposure and background synchronization before building it](microsoft/knowledge/feature-design/plan-api-exposure-and-background-sync.md): Requests such as "expose contracts to our portal" or "sync orders to the warehouse system every night" combine two concerns. (microsoft)
+- [Plan G/L account determination and posting for a finance feature](microsoft/knowledge/feature-design/plan-gl-account-determination-for-a-finance-feature.md): A feature that creates financial effects, such as fees, accruals, commissions or settlement differences, must decide which G/L accounts it posts to and how it posts. (microsoft)
+- [Plan the dimension sources of a custom document](microsoft/knowledge/feature-design/plan-the-dimension-sources-of-a-custom-document.md): A custom document often needs a Dimension Set ID built from several records: a customer, an item, a custom master and a contract. (microsoft)
+- [Ship a workflow template for a custom record approval through Workflow Setup](microsoft/knowledge/feature-design/ship-a-workflow-template-for-a-custom-record-approval.md): "Workflow Setup" (codeunit 1502) builds the workflow templates users pick on the Workflow Templates page. (microsoft)
+
 ## error-handling
 
 - [A bare call to a \[TryFunction\] propagates its error; it is not a swallowed failure](microsoft/knowledge/error-handling/bare-tryfunction-call-propagates-errors.md): A bare call to a \[TryFunction\] procedure propagates errors like any ordinary method call. (microsoft)
@@ -689,6 +706,7 @@
 - [AL e-documents review](microsoft/skills/review/al-e-documents-review.md): Reviews AL extensions of the E-Document Core app (formats, services and import) against BCQuality guidance. (microsoft)
 - [AL error handling review](microsoft/skills/review/al-error-handling-review.md): Reviews AL source changes against error-handling guidance from BCQuality. (microsoft)
 - [AL events review](microsoft/skills/review/al-events-review.md): Reviews AL source changes against events-and-subscribers guidance from BCQuality. (microsoft)
+- [AL feature design (experimental)](microsoft/skills/development/al-feature-design.md): Turns a Business Central feature request into a knowledge-grounded design (objects, data flow, event subscriptions, lifecycle steps and tests) before any code is written. (microsoft)
 - [AL finance extensions review](microsoft/skills/review/al-finance-extensions-review.md): Reviews AL extensions of finance, payment, reminder and fixed asset processes against BCQuality guidance. (microsoft)
 - [AL Finance review](microsoft/skills/review/al-finance-review.md): Reviews financial journal posting, ledger corrections, applications, VAT handling, and posting-linked dimensions against BCQuality Finance guidance. (microsoft)
 - [AL interfaces review](microsoft/skills/review/al-interfaces-review.md): Reviews AL source changes against interface and enum-with-implementation guidance from BCQuality. (microsoft)

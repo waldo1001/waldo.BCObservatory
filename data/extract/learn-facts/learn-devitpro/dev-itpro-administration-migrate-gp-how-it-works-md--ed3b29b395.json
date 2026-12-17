@@ -1,0 +1,39 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/administration/migrate-gp-how-it-works.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-gp-how-it-works",
+  "title": "How Dynamics GP Cloud Migration Works",
+  "blob": "be592c7d22961ffbfa121bbf48d559ab4476d58d",
+  "rule": 1,
+  "prompt_version": 1,
+  "facts": [
+    {
+      "kind": "fact",
+      "text": "Azure Data Factory is a managed cloud service that migrates data between on-premises and online and controls data integration projects."
+    },
+    {
+      "kind": "fact",
+      "text": "Pipelines are groupings of activities in Azure Data Factory that copy, move, transform data, and orchestrate flow."
+    },
+    {
+      "kind": "fact",
+      "text": "Data is replicated table by table with successes and failures tracked for each table."
+    },
+    {
+      "kind": "fact",
+      "text": "Tables fail to replicate if they cannot be found or the schema does not match between cloud and on-premises tables."
+    },
+    {
+      "kind": "fact",
+      "text": "Data upgrade transforms replicated GP data into Business Central data after replication completes."
+    }
+  ],
+  "dropped": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.004344,
+      "pages_in_call": 7
+    }
+  ]
+}

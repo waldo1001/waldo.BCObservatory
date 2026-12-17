@@ -15,10 +15,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-17T00:59:11.696Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 958ccdb622f135342c50745690964a1bf3f0f1dc4410a0233d2a604b1fb6a497
+  input_hash: 525407f09bf8790ddab5032c5d8778626248c4b4955e009b91ea92bc414877cb
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/RecommendedApps/app
@@ -41,8 +41,8 @@ links:
     - object/permissionset/4753
   features: []
   topics:
-    - topic/dev-itpro/administration/onboard-your-customers
-    - topic/dev-itpro/administration/prepare-business-central
+    - topic/dev-itpro/administration/entitlements-and-permissions
+    - topic/dev-itpro/implement-business-central-online/prepare-business-central
   localizations: []
   videos: []
   posts: []
@@ -75,8 +75,8 @@ First-party app · folder `src/Apps/W1/RecommendedApps/app` · namespace `System
 
 The topic hubs whose Learn pages name this app's pages and reports (a table counts through the pages on it), by the number of the app's objects they document.
 
-- [Onboard your customers](../topics/dev-itpro/administration/onboard-your-customers.md) (Administration): 3 objects
-- [Prepare Business Central](../topics/dev-itpro/administration/prepare-business-central.md) (Administration): 3 objects
+- [Entitlements and permissions](../topics/dev-itpro/administration/entitlements-and-permissions.md) (Administration): 3 objects
+- [Prepare Business Central](../topics/dev-itpro/implement-business-central-online/prepare-business-central.md) (Implement Business Central online): 3 objects
 
 ## Objects
 

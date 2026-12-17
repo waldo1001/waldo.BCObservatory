@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.256Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -65,12 +65,9 @@ links:
   videos: []
   posts:
     - post/thedynamicsexplorer-com/37042
-    - post/yzhums-com/22035
     - post/yzhums-com/61951
-    - post/yzhums-com/65999
-    - post/yzhums-com/71200
-    - post/yzhums-com/72087
     - post/yzhums-com/73365
+    - post/yzhums-com/77046
   guidelines: []
   changes:
     - change/bcapps/10449
@@ -93,7 +90,7 @@ coverage:
   learn: 2
   code: 21
   video: 0
-  blog: 7
+  blog: 4
   guideline: 0
 bc_forms:
   - 119
@@ -161,20 +158,17 @@ Then use "Define granular permissions" when the standard permission sets are not
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#10449 Remove permission set ref and move the Page Inspector changes to BCApps](../../../../../changes/bcapps/10449.md) (code change): "Removes references to the soon-to-be-obsoleted table from three permission sets"
-- [#10579 [Bug 638696] Add teaching tip to Effective Permissions page 9852](../../../../../changes/bcapps/10579.md) (code change): "teaching tip to the Effective Permissions page to explain what effective permissions are"
-- [#10991 [Main]Cannot Rename User Due to Financial Report Audit Log Permissions - Copy](../../../../../changes/bcapps/10991.md) (code change): "User Management now correctly updates Financial Report Audit Log"
+- [#10579 [Bug 638696] Add teaching tip to Effective Permissions page 9852](../../../../../changes/bcapps/10579.md) (code change): "teaching tip was added to the Effective Permissions page"
+- [#10991 [Main]Cannot Rename User Due to Financial Report Audit Log Permissions - Copy](../../../../../changes/bcapps/10991.md) (code change): "User Management now correctly updates Financial Report Audit Log entries when a user is renamed"
 - [#11561 [Permissions] Fix read-only error in obsolete permission cleanup](../../../../../changes/bcapps/11561.md) (code change): "Remove Obsolete Permissions action now deletes only from the Tenant Permission table"
 - [#13435 Adding Work Type read permissions](../../../../../changes/bcapps/13435.md) (code change): "Added missing Work Type read permissions to Time Sheets"
 - [#14288 Grant report layout override permissions for non-SUPER users](../../../../../changes/bcapps/14288.md) (code change): "Grant report layout override permissions for non-SUPER users"
 - [#9599 Add event subscriber for OpenPermissionSetPage](../../../../../changes/bcapps/9599.md) (code change): "enables programmatic opening of the permission set details card based on client signals"
 - [#9692 Fix effective permission filtering](../../../../../changes/bcapps/9692.md) (code change): "Permission buffer population prioritizes exact object IDs over wildcard object ID 0"
-- [Dynamics 365 Business Central – Why when I create new users do they get full access by default](../../../../../posts/thedynamicsexplorer-com/37042.md) (community post): "New users get default permissions from their security groups and from the licence they are assigned"
-- [Dynamics 365 Business Central: Do users really need permissions for Temporary Tables? (Permissions and temporary tables)](../../../../../posts/yzhums-com/22035.md) (community post): "Temporary tables do not require Table Data permissions"
+- [Dynamics 365 Business Central – Why when I create new users do they get full access by default](../../../../../posts/thedynamicsexplorer-com/37042.md) (community post): "New users in Business Central automatically receive full access"
 - [Dynamics 365 Business Central: How to disable/hide Power Automate action group for all users](../../../../../posts/yzhums-com/61951.md) (community post): "can be hidden per user via permission 9630 Allow Action Automate"
-- [Dynamics 365 Business Central: Remove obsolete permissions from all permission sets](../../../../../posts/yzhums-com/65999.md) (community post): "Permission sets contain permissions for specific database objects and must be assigned to users"
-- [Business Central 2026 release wave 1 (BC28): Audit user and group permissions across apps (new Permissions Overview page)](../../../../../posts/yzhums-com/71200.md) (community post): "Administrators can filter permissions by object, scope, extension, or permission set"
-- [Dynamics 365 Business Central: How to easily prevent users from adding or modifying Links and Notes (Making Links and Notes Read-Only)](../../../../../posts/yzhums-com/72087.md) (community post): "Excluding Insert, Modify, and Delete permissions on RecordLinks makes Links and Notes read-only"
 - [Dynamics 365 Business Central: Why can’t a Super User create a new Company](../../../../../posts/yzhums-com/73365.md) (community post): "Only users with the SUPER permission set can create a new company"
+- [Dynamics 365 Business Central: How to easily check users and their licenses (User Details)](../../../../../posts/yzhums-com/77046.md) (community post): "quick way to view all users and their assigned licenses in Business Central"
 
 ## Business Central pages and reports
 

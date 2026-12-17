@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -233,7 +233,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Obsoleted and “no longer invoked” events in v26 Business Central](../../../../posts/waldo-be/317951.md) (community post): "82 obsoleted events from the legacy invoice posting system"
 - [Dynamics 365 Business Central: Save a document as a Word attachment (Attach as Word) – Customization](../../../../posts/yzhums-com/63559.md) (community post): "Event subscribers can hook into OnBeforeSaveReportAsPDF and OnBeforeSaveAttachment to modify the standard behavior"
 - [Dynamics 365 Business Central: How to automatically archive sales orders via AL (For example, Archive on Order Release)](../../../../posts/yzhums-com/69356.md) (community post): "subscribing to the release event and calling the ArchiveManagement codeunit"
-- [Dynamics 365 Business Central: How to set Company Badge (System Indicator) via AL Code – Automatically set Company Badge](../../../../posts/yzhums-com/72250.md) (community post): "subscribe to the GetSystemIndicator business event to set company badges programmatically"
+- [Dynamics 365 Business Central: How to set Company Badge (System Indicator) via AL Code – Automatically set Company Badge](../../../../posts/yzhums-com/72250.md) (community post): "subscribe to the GetSystemIndicator business event to set company badges"
 - [Dynamics 365 Business Central: How to display a custom Application Version (e.g., from W1 28.0 to YUN ZHU 28.0)](../../../../posts/yzhums-com/72288.md) (community post): "Subscribe to the GetApplicationVersion event in codeunit"
 - [Dynamics 365 Business Central: How to flow/pass custom field values from Sales Order to Production Order](../../../../posts/yzhums-com/74172.md) (community post): "Subscribe to standard events without modifying core codeunit logic"
 - [Dynamics 365 Business Central: How to add a setup to the Manual Setup (1875, List) page](../../../../posts/yzhums-com/74973.md) (community post): "Subscribe to the OnRegisterManualSetup event to add new"

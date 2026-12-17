@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-14T00:16:23.065Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 81935287fd4e9667d27cb4831407b580c8edfd54
@@ -31,7 +31,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/manufacturing/carry-assembly-fields-through-assembly-posting.md
     title: "microsoft/BCQuality: Carry assembly fields through assembly posting"
     date: "2026-12-10"
-    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
+    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
     t: null
     quote: null
 links:
@@ -160,4 +160,4 @@ See sample: [`carry-assembly-fields-through-assembly-posting.bad.al`](https://gi
 
 ---
 
-From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

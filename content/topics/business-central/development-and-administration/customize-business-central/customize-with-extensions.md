@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.781Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -296,9 +296,14 @@ links:
   localizations: []
   videos:
     - video/4dCUyKyoWn8
+    - video/FzsedSHN6iA
   posts:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88
+    - post/yzhums-com/12967
+    - post/yzhums-com/62936
     - post/yzhums-com/65781
+    - post/yzhums-com/72906
+    - post/yzhums-com/74800
   guidelines: []
   changes:
     - change/bcapps/9326
@@ -313,8 +318,8 @@ children: []
 coverage:
   learn: 26
   code: 61
-  video: 1
-  blog: 2
+  video: 2
+  blog: 6
   guideline: 0
 bc_forms:
   - 30
@@ -503,9 +508,14 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#9326 [FI] Delocalize Depreciation Differences into a first-party extension](../../../../changes/bcapps/9326.md) (code change): "New extension app DepreciationDifferencesFI provides depreciation differences functionality with table extensions, page extensions"
 - [#9953 Rename AppSource UI text to Marketplace](../../../../changes/bcapps/9953.md) (code change): "User-facing text that references AppSource has been updated to use Marketplace"
-- [BC Friday Tips #87 Check for Microsoft Apps on AppSource](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88.md) (community post): "Microsoft apps for Business Central are distributed across multiple separate applications"
+- [BC Friday Tips #87 Check for Microsoft Apps on AppSource](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88.md) (community post): "check AppSource for available Microsoft apps that may provide the needed functionality"
+- [Dynamics 365 Business Central: How to add a new menu to the Role Center](../../../../posts/yzhums-com/12967.md) (community post): "Role Centers are extended using AL page extensions targeting the Sections area"
+- [Dynamics 365 Business Central: How to show more than 999+ in Cue on Role Centers (Show actual numbers instead of 999+)](../../../../posts/yzhums-com/62936.md) (community post): "Implementation requires adding a Decimal variable to the page"
 - [Business Central 2025 wave 1 (BC26.3): Chat with Copilot to learn how to use installed add-on apps](../../../../posts/yzhums-com/65781.md) (community post): "Copilot can now answer questions about ISV add-on apps installed in Business Central"
+- [Dynamics 365 Business Central: Newly added standard extensions missing in upgraded environments (Uninstalled apps will now remain uninstalled)](../../../../posts/yzhums-com/72906.md) (community post): "newly added standard extensions like External Storage for Document Attachments"
+- [Does Dynamics 365 Business Central support browser-based translation (e.g., Microsoft Translator in Edge browser)?](../../../../posts/yzhums-com/74800.md) (community post): "Business Central supports multiple languages through installed language packs available on Marketplace"
 - [Running Business Central with 400+ Apps Installed!](../../../../videos/4dCUyKyoWn8.md) (video): "table extensions; app conflicts; compilation cache; field visibility"
+- [What happens if you install all the apps in Business Central?](../../../../videos/FzsedSHN6iA.md) (video): "app installation; appsource; dependency resolution; extension behavior"
 
 ## Business Central pages and reports
 

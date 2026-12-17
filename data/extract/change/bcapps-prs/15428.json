@@ -8,10 +8,10 @@
   ],
   "summary": "The Quantity field is now available in Production BOM lines for use in manufacturing, though hidden by default.",
   "key_points": [
-    "Quantity field added to Production BOM Line table",
-    "Field visible property set to false by default",
-    "Developers can enable visibility as needed in customizations",
-    "Resolves issue AB#665301"
+    "Quantity field added to the Production BOM Lines page",
+    "Field is hidden by default and can be added to the page by users",
+    "Small related change in the Production BOM Line table",
+    "Resolves AB#665301"
   ],
   "change_kind": "feature",
   "behavior_change": false,

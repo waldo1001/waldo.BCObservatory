@@ -20,7 +20,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-14T00:16:23.065Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: a233e54e3256f964deca760b3925db229d67f226
@@ -29,7 +29,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/xmlport/xmlport-run-import-argument-must-match-direction.md
     title: "microsoft/BCQuality: The `Import` argument of `Xmlport.Run` must match the XMLport's `Direction`"
     date: "2026-12-10"
-    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
+    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
     t: null
     quote: null
 links:
@@ -103,4 +103,4 @@ See sample: [`xmlport-run-import-argument-must-match-direction.bad.al`](https://
 
 ---
 
-From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

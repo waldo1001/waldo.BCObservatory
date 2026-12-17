@@ -1,0 +1,20 @@
+{
+  "item_id": "change/bcapps-prs/15401",
+  "input_hash": "250634fc618aa45057cfd049c75189979aacbdf2778ac941c60f60617907f806",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-17T01:04:51.432Z",
+  "issues": [
+    "Accuracy claim is supported by the eval table, though the GPT-6 chat figures come from a single run",
+    "Key Vault override already existed (added in #13303); this PR only adds new values and changes the fallback"
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.019004,
+    "changes_in_call": 6
+  }
+}

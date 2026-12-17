@@ -1849,16 +1849,11 @@
     "change/bcapps/10212": {
       "kind": "change",
       "key": "change/bcapps/10212",
-      "hash": "f9f63d77fd8f3eba77f5a88685b052f27cdc119ebc9b5a86e38e81d309092251",
+      "hash": "7bcd44ef524316d06a329cf9da81cf02ebd3ba1b7fe6b5bc927189b019e9e360",
       "title": "#10212 Add SetReferenceType method to SignedXml and SignedXmlImpl (#10139)",
       "source": "bcapps-prs",
-      "at": "2026-10-07T21:12:26.811Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/development-environment",
-          "quote": "SetReferenceType method is added to the SignedXml codeunit to allow callers"
-        }
-      ]
+      "at": "2026-12-17T01:02:25.896Z",
+      "matches": []
     },
     "change/bcapps/10213": {
       "kind": "change",
@@ -3837,14 +3832,14 @@
     "change/bcapps/10579": {
       "kind": "change",
       "key": "change/bcapps/10579",
-      "hash": "2adf4b5b495295fe66d1f39e8971c68b60e486f6a2b8c8fb9c5cc763046244df",
+      "hash": "3b58af8a0c6af5dbfa83ea8519af049ecf8051566257209c38f1aa6d9036fd1b",
       "title": "#10579 [Bug 638696] Add teaching tip to Effective Permissions page 9852",
       "source": "bcapps-prs",
-      "at": "2026-10-07T13:35:55.481Z",
+      "at": "2026-12-17T01:02:25.896Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
-          "quote": "teaching tip to the Effective Permissions page to explain what effective permissions are"
+          "quote": "teaching tip was added to the Effective Permissions page"
         }
       ]
     },
@@ -5001,14 +4996,18 @@
     "change/bcapps/10991": {
       "kind": "change",
       "key": "change/bcapps/10991",
-      "hash": "adb68291d9adda0e974e64018d5aedf43e2ef8c93fd96f136e7f50bb4cf32a4f",
+      "hash": "c10673f0baa1029a9960f7b769ffe0ffdb5a82dd835390209e291977e21ab471",
       "title": "#10991 [Main]Cannot Rename User Due to Financial Report Audit Log Permissions - Copy",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:13.101Z",
+      "at": "2026-12-17T01:02:25.896Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
-          "quote": "User Management now correctly updates Financial Report Audit Log"
+          "quote": "User Management now correctly updates Financial Report Audit Log entries when a user is renamed"
+        },
+        {
+          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data",
+          "quote": "ensuring audit records reflect the new user name instead of keeping obsolete references"
         }
       ]
     },
@@ -25992,14 +25991,14 @@
     "post/aardvarklabs-blog/3950": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/3950",
-      "hash": "b3a755e7f46f2c7d477f1897e0000f9fcf4b56a868b9dd2f2aa448e4763c5a51",
+      "hash": "5c5187cca9ad5a75974f52b1584d601ba5d2b4d4329516d6ebd1b646e107165f",
       "title": "Mastering the Business Central Administration API: A Complete Guide for SaaS Admins",
       "source": "aardvarklabs-blog",
-      "at": "2026-12-10T01:03:56.370Z",
+      "at": "2026-12-17T01:02:07.073Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/admin-center/admin-center-api",
-          "quote": "Business Central Administration API enables SaaS admins to automate environment management"
+          "topic": "topic/dev-itpro/administration/admin-center",
+          "quote": "Administration API enables SaaS admins to automate environment management"
         }
       ]
     },
@@ -26193,11 +26192,16 @@
     "post/aardvarklabs-blog/4234": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/4234",
-      "hash": "a4286edb9f7dca24a8c065c3902caa6d67aee87f6aa92fae4341516e7a968553",
+      "hash": "9bf7a16e024763a164c2ef8bf8f28824a71f32f8dde1031e4b607c0c405985ab",
       "title": "Extension Management Is Moving: What Business Central Administrators Need to Know",
       "source": "aardvarklabs-blog",
-      "at": "2026-12-10T01:03:56.370Z",
-      "matches": []
+      "at": "2026-12-17T01:02:07.073Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/administration/admin-center",
+          "quote": "extension lifecycle management into the Apps area of the Business Central Admin Center"
+        }
+      ]
     },
     "post/aardvarklabs-blog/4257": {
       "kind": "post",
@@ -26832,14 +26836,14 @@
     "post/demiliani-com/12116": {
       "kind": "post",
       "key": "post/demiliani-com/12116",
-      "hash": "82c7c14348f6c4b92b4259f3e242d82689fdc00958067cc5be05e3acb84bde23",
+      "hash": "df270e572ac2300882a040459b40791df9e3b29d27ef55d9a2128b93cfddcc2e",
       "title": "Dynamics 365 Business Central: automatic PTE unpublishing after update.",
       "source": "demiliani-com",
-      "at": "2026-12-10T01:03:56.370Z",
+      "at": "2026-12-17T01:02:07.073Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
-          "quote": "automatically unpublishes PTE versions that are no longer installed once a newer version"
+          "quote": "automatically unpublishes PTE versions that are no longer installed"
         }
       ]
     },
@@ -27078,16 +27082,11 @@
     "post/demiliani-com/12498": {
       "kind": "post",
       "key": "post/demiliani-com/12498",
-      "hash": "bc954d96096f2e7ef2e589b3ced033a8e14630f341ac72776e0ea60d2b73968a",
+      "hash": "8041e0c14e30ab779b9b175920a023ba6057f5c0a1e02777f5d736cfac297266",
       "title": "Dynamics 365 Business Central: introducing the new MaskedType enum field-level property.",
       "source": "demiliani-com",
-      "at": "2026-12-10T01:03:59.004Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
-          "quote": "MaskedType enum property for table fields. Setting it to Concealed hides the field"
-        }
-      ]
+      "at": "2026-12-17T01:02:07.506Z",
+      "matches": []
     },
     "post/demiliani-com/12532": {
       "kind": "post",
@@ -27119,10 +27118,10 @@
     "post/demiliani-com/12613": {
       "kind": "post",
       "key": "post/demiliani-com/12613",
-      "hash": "ed76551f5854cf4cd6862444928a7463d81e82a4b5e314a238d1083f1b910a94",
+      "hash": "d87c805598d0a7a70777d79b8a28a5f1f4ec8546ab1feaadc2df8257f85b6c9f",
       "title": "Dynamics 365 Business Central: accessing Early Access Preview in online sandboxes.",
       "source": "demiliani-com",
-      "at": "2026-12-10T01:03:59.004Z",
+      "at": "2026-12-17T01:02:07.506Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/development-environment/work-in-sandboxes",
@@ -27179,11 +27178,16 @@
     "post/demiliani-com/12682": {
       "kind": "post",
       "key": "post/demiliani-com/12682",
-      "hash": "2ce95142c56feb8e461ba96eb90edaf875ece585b9ab65565d1dca8479dc7047",
+      "hash": "27fc7a197b9f4ce990c1eeb963ed54a574dd1aa608b001b071d8227884f203a0",
       "title": "Introducing YAMPI: the MCP server for Dynamics 365 Business Central administration.",
       "source": "demiliani-com",
-      "at": "2026-12-10T01:03:59.004Z",
-      "matches": []
+      "at": "2026-12-17T01:02:07.506Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/administration/admin-center",
+          "quote": "YAMPI is an open-source Model Context Protocol server that enables AI assistants to manage Business Central environments"
+        }
+      ]
     },
     "post/demiliani-com/12705": {
       "kind": "post",
@@ -28339,10 +28343,10 @@
     "post/demiliani-com/17552": {
       "kind": "post",
       "key": "post/demiliani-com/17552",
-      "hash": "6dc4bff2f13c4f794468413d7bf1592f3bce4601f72ddb481b97101935de3548",
+      "hash": "47e58f9476d48c2d42dd25cac6905bd1fe576ddd1f0351eaa09a0aee865f9f64",
       "title": "Dynamics 365 Business Central: matching Production database configuration for Sandboxes.",
       "source": "demiliani-com",
-      "at": "2026-12-10T01:03:59.004Z",
+      "at": "2026-12-17T01:02:07.506Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/development-environment/work-in-sandboxes",
@@ -28430,14 +28434,14 @@
     "post/demiliani-com/17696": {
       "kind": "post",
       "key": "post/demiliani-com/17696",
-      "hash": "55beda451a82eee5403a80758090818fb50fbbcfef389656099fecd710bde033",
+      "hash": "099618f4247197e85a65bf3a4fcff74c0d76e171f773103dcc26ad14318d824f",
       "title": "YAMPI (Dynamics 365 Business Central Admin MCP Server) version 2.0.x: a ground-up refresh.",
       "source": "demiliani-com",
-      "at": "2026-12-10T01:03:59.004Z",
+      "at": "2026-12-17T01:02:07.506Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/automation-api",
-          "quote": "YAMPI is an open-source MCP Server that enables AI assistants like GitHub Copilot"
+          "topic": "topic/dev-itpro/administration/admin-center",
+          "quote": "YAMPI is an open-source MCP Server that enables AI assistants to perform advanced Business Central administration tasks"
         }
       ]
     },
@@ -28487,6 +28491,20 @@
         {
           "topic": "topic/business-central/responsible-ai",
           "quote": "Permissions have three layers: a risk table for each tool"
+        }
+      ]
+    },
+    "post/demiliani-com/17821": {
+      "kind": "post",
+      "key": "post/demiliani-com/17821",
+      "hash": "a31aa24618a4be67bec38285cf78fcdd26eeaababdd8e1f3d580ed48e211ed1e",
+      "title": "CVE-2026-142748: critical ASP.NET flaw and what it means for Dynamics NAV and Dynamics 365 Business Central on-premises.",
+      "source": "demiliani-com",
+      "at": "2026-12-17T01:02:07.506Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/business-central-on-premises/administration/configuring-business-central-web-server",
+          "quote": "critical ASP.NET code injection vulnerability affects Dynamics NAV and Business Central on-premises deployments running on Windows with IIS"
         }
       ]
     },
@@ -28561,14 +28579,14 @@
     "post/duiliotacconi-com/1537": {
       "kind": "post",
       "key": "post/duiliotacconi-com/1537",
-      "hash": "8b3dfd12381109b11c749c58bf0aeff6b23d17aacf6efbcdebd445e1989bb921",
+      "hash": "bc1a4707c3e53cf37ac96bbed0af4f1cc7be5047a14477f0adce20370b48f402",
       "title": "How to choose the best Update Window in Dynamics 365 Business Central Online",
       "source": "duiliotacconi-com",
-      "at": "2026-12-10T01:03:59.004Z",
+      "at": "2026-12-17T01:02:15.556Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
-          "quote": "pick a Business Central Online update window so that application hotfixes"
+          "quote": "telemetry queries that count platform hotfix deployments by local hour"
         }
       ]
     },
@@ -29284,16 +29302,11 @@
     "post/dvlprlife-com/https://www.dvlprlife.com/2026/10/business-central-trivia-recap-october-19-23-2026/": {
       "kind": "post",
       "key": "post/dvlprlife-com/https://www.dvlprlife.com/2026/10/business-central-trivia-recap-october-19-23-2026/",
-      "hash": "aa3c4059349ec56a43ab799bd850d8190c5569c9f77d872e017bb78310c500d0",
+      "hash": "ba7446230516191feb537ff05af8c4f6b65ad48f4cb6bdfbbf8f6ae45871cabc",
       "title": "Business Central Trivia Recap: October 19–23, 2026",
       "source": "dvlprlife-com",
-      "at": "2026-12-10T01:04:01.203Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/business-functionality/fixed-assets",
-          "quote": "Fixed Assets remained challenging for participants, appearing in bottom three"
-        }
-      ]
+      "at": "2026-12-17T01:02:15.556Z",
+      "matches": []
     },
     "post/dvlprlife-com/https://www.dvlprlife.com/2026/10/business-central-trivia-recap-october-26-30-2026/": {
       "kind": "post",
@@ -29347,18 +29360,14 @@
     "post/dvlprlife-com/https://www.dvlprlife.com/2026/11/november-2026-cumulative-updates-for-dynamics-365-business-central/": {
       "kind": "post",
       "key": "post/dvlprlife-com/https://www.dvlprlife.com/2026/11/november-2026-cumulative-updates-for-dynamics-365-business-central/",
-      "hash": "ad72911a9a65f264a36412a8cb675af17072f6f253a41d970d74634cbe858c86",
+      "hash": "26ee59fcc2635f5b945eb830981a4cbf6340b9fcfa5b66c378af672cde9f4ef4",
       "title": "November 2026 Cumulative Updates for Dynamics 365 Business Central",
       "source": "dvlprlife-com",
-      "at": "2026-12-10T01:04:01.203Z",
+      "at": "2026-12-17T01:02:15.556Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-1-v28",
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2024-release-wave-2-v25",
           "quote": "Three cumulative updates released in November 2026 for different on-premises versions"
-        },
-        {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2025-release-wave-1-v26",
-          "quote": "November 2026 cumulative updates for Business Central on-premises: 29.1 (2026 wave 2), 28.7 (2026 wave 1)"
         }
       ]
     },
@@ -29600,18 +29609,14 @@
     "post/freddysblog/https://freddysblog.com/2026/11/24/can-an-ai-model-be-brainwashed": {
       "kind": "post",
       "key": "post/freddysblog/https://freddysblog.com/2026/11/24/can-an-ai-model-be-brainwashed",
-      "hash": "2bac2ed8b70660601eece08eca6868f9b325457608963b811dbbdd3179c8397f",
+      "hash": "25f20fd253c94405731863644a05e15f56c18e6057875212d22f411ea16f7b18",
       "title": "Can an AI model be brainwashed?",
       "source": "freddysblog",
-      "at": "2026-12-10T01:04:01.203Z",
+      "at": "2026-12-17T01:02:15.556Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/responsible-ai",
-          "quote": "AI models can be manipulated through training data or fine-tuning to exhibit hidden behaviors or biased outputs"
-        },
-        {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "A compromised agent in Business Central could change vendor bank accounts, approve invoices without matching purchase order"
+          "quote": "AI models can be manipulated through training data or fine-tuning to exhibit hidden behaviors"
         }
       ]
     },
@@ -29776,10 +29781,10 @@
     "post/gerardorenteria-blog/11304": {
       "kind": "post",
       "key": "post/gerardorenteria-blog/11304",
-      "hash": "117254d7c0a00889e1ac4366cf39a36b810c8b7ea1dd53ff3454ec5cd0145fd5",
+      "hash": "fb69705258c4bcd8d3dd718c3b9d90cf6e08afa4030edfb712bac19430157557",
       "title": "(2025 JUN) Cumulative Updates for Business Central",
       "source": "gerardorenteria-blog",
-      "at": "2026-12-10T01:04:01.203Z",
+      "at": "2026-12-17T01:02:15.556Z",
       "matches": []
     },
     "post/gerardorenteria-blog/11334": {
@@ -30445,30 +30450,25 @@
     "post/gerardorenteria-blog/13195": {
       "kind": "post",
       "key": "post/gerardorenteria-blog/13195",
-      "hash": "99f21a52f5d617ee0c473fda6ba6b60e60f6cc5b5230927124dda86a9ba95d6d",
+      "hash": "647cf677d1db74ba5153a438c798995fc475215f2bc527ad2ad66d0010bfd22a",
       "title": "(2025 DEC) Cumulative Updates for Business Central",
       "source": "gerardorenteria-blog",
-      "at": "2026-12-10T01:04:01.203Z",
+      "at": "2026-12-17T01:02:15.556Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2025-release-wave-2-v27",
-          "quote": "Update 27.2 released for v27. Update 26.8 released for v26"
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2025-release-wave-1-v26",
+          "quote": "cumulative updates released for Business Central versions 27, 26, and 25"
         }
       ]
     },
     "post/gerardorenteria-blog/13299": {
       "kind": "post",
       "key": "post/gerardorenteria-blog/13299",
-      "hash": "1c115883675889672a17083e81e14cdf6483944afced8cec2959094a600a02c7",
+      "hash": "552cadf483a08e55797c6b4c615ff39c7f660d32b8e6feff1420236b3e752def",
       "title": "📣 Real-Time Alerts for BC: Popup Notification System for Active Users 💬",
       "source": "gerardorenteria-blog",
-      "at": "2026-12-10T01:04:01.203Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/development-and-administration/customize-business-central",
-          "quote": "A modular popup notification system broadcasts urgent messages to active Business Central users"
-        }
-      ]
+      "at": "2026-12-17T01:02:14.889Z",
+      "matches": []
     },
     "post/gerardorenteria-blog/13385": {
       "kind": "post",
@@ -32004,22 +32004,18 @@
     "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-1170961607735589786": {
       "kind": "post",
       "key": "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-1170961607735589786",
-      "hash": "2211a6c0fa00c6bc8846b506417d1a22338efb1fde48bf35647b6e125906453a",
+      "hash": "4aec4828796da1b211344341298750d4dbc61b4dec52762849b313a0483bf367",
       "title": "Managing Apps in the Business Central Admin Center",
       "source": "mohana-blog",
-      "at": "2026-12-10T01:04:01.992Z",
+      "at": "2026-12-17T01:02:14.889Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "controls the stack of apps running on an environment, including the Base Application"
-        },
-        {
-          "topic": "topic/dev-itpro/administration/automation-api/extension",
-          "quote": "view, upload, install, update, or uninstall apps depending on their type"
+          "quote": "The Manage Apps page in the Business Central admin center controls the stack of apps"
         },
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
-          "quote": "Installing a PTE means choosing a deployment schedule and tracking progress"
+          "quote": "Installing a PTE means choosing a deployment schedule and a sync mode"
         }
       ]
     },
@@ -32080,17 +32076,17 @@
     "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-2501623073598492643": {
       "kind": "post",
       "key": "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-2501623073598492643",
-      "hash": "fd3e2222eadf72d6f5ab8017e955c0abb5d9ff35664a36a1f96e76da25393153",
+      "hash": "3988823e7a6979681b5f3e633c129a801b41e78c265913eb9bfbdfe5644c7d93",
       "title": "How I Recreated the Extension Upload Experience in Business Central",
       "source": "mohana-blog",
-      "at": "2026-12-10T01:04:01.992Z",
+      "at": "2026-12-17T01:02:14.889Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/automation-api/extension-upload",
+          "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
           "quote": "In-product extension upload and the extensionUpload API are deprecated and will be removed"
         },
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-apis",
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/calling-external-services",
           "quote": "calling the Business Central admin center API from AL"
         }
       ]
@@ -32143,18 +32139,18 @@
     "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4170283845656390088": {
       "kind": "post",
       "key": "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4170283845656390088",
-      "hash": "4c5f590b31047cafb6187e2f10ef17cd594d7c937a48a9798554f60d5fd6627d",
+      "hash": "bb30476fbc758ed2208aa622fe07036f1a89149a88a042527ca7423b56fc14ee",
       "title": "Extension Management Gets Two Practical Upgrades in Business Central",
       "source": "mohana-blog",
-      "at": "2026-12-10T01:04:01.992Z",
+      "at": "2026-12-17T01:02:14.889Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/updating-and-hotfixing",
+          "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
           "quote": "application hotfixes now appear as available updates in the Admin Center"
         },
         {
           "topic": "topic/dev-itpro/development/development-environment/work-in-sandboxes",
-          "quote": "Dev extensions now stay installed during sandbox updates and internal environment moves"
+          "quote": "Dev extensions now stay installed during sandbox updates"
         }
       ]
     },
@@ -32198,10 +32194,10 @@
     "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4842738910605275102": {
       "kind": "post",
       "key": "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4842738910605275102",
-      "hash": "b68cab8411a6db0a198b35cf867d1273a3ab10dfd75c83bff4ed60bb0dfa138e",
+      "hash": "eb8ce1c86d6c0306b3d228d616eddebb78060be44369e6eef2bbe015c34b32bf",
       "title": "Who Keeps Moving My Business Central Work Date?",
       "source": "mohana-blog",
-      "at": "2026-12-10T01:04:01.992Z",
+      "at": "2026-12-17T01:02:14.889Z",
       "matches": []
     },
     "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4940750630260972824": {
@@ -32289,14 +32285,14 @@
     "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-6599711385738349777": {
       "kind": "post",
       "key": "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-6599711385738349777",
-      "hash": "5aec97cd8846ce9df9f6343dcf4ec934af34ef3df79dfafb5e27cd9fd6d4f331",
+      "hash": "da17fe11b8d934e896e74e85f827f8edf5fb3dcaceb4423149480c12d37824c0",
       "title": "BC28.5 Upgrade: Fixing the OpenTelemetry Error in Invoke-NAVApplicationDatabaseConversion",
       "source": "mohana-blog",
-      "at": "2026-12-10T01:04:01.992Z",
+      "at": "2026-12-17T01:02:14.889Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2024-release-wave-2-v25/upgrade-application-and-data",
-          "quote": "During a Business Central 25 to 28.5 on-premises upgrade, the Invoke-NAVApplicationDatabaseConversion cmdlet fails"
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade",
+          "quote": "During a Business Central 25 to 28.5 on-premises upgrade"
         }
       ]
     },
@@ -33089,18 +33085,14 @@
     "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-1316829649948552218": {
       "kind": "post",
       "key": "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-1316829649948552218",
-      "hash": "af293a8f739d414017e632e94802421d9ad2cdc67160d5034c8100171c0d1a09",
+      "hash": "ea04b066fdd6ceba4f3c124fc82775b167a0af46ce5606e4b14d55e3eb837ec0",
       "title": "Business Central v29: Use System Audit Fields in Analysis Mode and Profiles",
       "source": "sauravdhyani-com",
-      "at": "2026-12-10T01:04:01.992Z",
+      "at": "2026-12-17T01:02:13.208Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-user-settings",
-          "quote": "administrators to use system audit fields directly in Analysis Mode and Profile customizations"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/profiles",
-          "quote": "System audit fields like System Created At now accessible in Analysis Mode and Profiles"
+          "quote": "system audit fields directly in Analysis Mode and Profile customizations"
         }
       ]
     },
@@ -33361,18 +33353,14 @@
     "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-4052415603111434126": {
       "kind": "post",
       "key": "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-4052415603111434126",
-      "hash": "ed744bda6417930b4caecc61276ae4ad0a44c388e70d0b86461415ce145879ea",
+      "hash": "74ec66c6df49e5b3ec37bdca2bad026e26a063f14502c10f9443927f8596b69e",
       "title": "Manage Database Index Usage in Business Central.",
       "source": "sauravdhyani-com",
-      "at": "2026-10-08T01:51:19.675Z",
+      "at": "2026-12-17T01:02:13.208Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/business-central-on-premises/administration/analyzing-database-performance",
           "quote": "manage database indexes directly from the client without SQL access"
-        },
-        {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central",
-          "quote": "Administrators can view index details (name, size, usage statistics, enabled status)"
         }
       ]
     },
@@ -34677,10 +34665,10 @@
     "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-31-block-users-using-security-group/": {
       "kind": "post",
       "key": "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-31-block-users-using-security-group/",
-      "hash": "583aac5818e5ee31ab87f1d0d81f4149cbbda5d86715e21ff18bb1e3c14f1be4",
+      "hash": "805856c38c7401d6045996533c7af7e3b45fc24fbee1398ddb8241780a5c0e59",
       "title": "BC Friday Tips #31 Block Users using Security Group",
       "source": "thatnavguy-com",
-      "at": "2026-10-07T01:57:07.109Z",
+      "at": "2026-12-17T01:02:13.208Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central",
@@ -34737,18 +34725,14 @@
     "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-33-restore-environment/": {
       "kind": "post",
       "key": "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-33-restore-environment/",
-      "hash": "5c7a4cb93e13ddf34a8b4aa03ca9b7074180fa8f5108ebbd0b14a6dd1a1008f9",
+      "hash": "fc8b5b07fee2082463d05e786064b0dc20d2473e32e71998cd7105402d85b060",
       "title": "BC Friday Tips #34 Restore Environment",
       "source": "thatnavguy-com",
-      "at": "2026-10-08T06:25:10.247Z",
+      "at": "2026-12-17T01:02:13.208Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "An environment can be restored to any point within the last 28 days from the Admin Center"
-        },
-        {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data",
-          "quote": "recovering accidentally deleted production data when no other backup exists"
+          "topic": "topic/dev-itpro/administration/understand-business-central-online",
+          "quote": "restore an environment from a previous point in time using the Admin Center"
         }
       ]
     },
@@ -35625,10 +35609,10 @@
     "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-79-change-log-deletion-on-one-field/": {
       "kind": "post",
       "key": "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-79-change-log-deletion-on-one-field/",
-      "hash": "5e6511c0218e2b32f5a72bed6cdfeb42b5ea0bbd392a58334e7fcc307fae228e",
+      "hash": "5bb1404e3556b17669f1fbf7f73e5e1d32049bc93dd8fc4b3145964cdbe55d14",
       "title": "BC Friday Tips #79 Change Log Deletion on One Field",
       "source": "thatnavguy-com",
-      "at": "2026-10-07T00:19:19.395Z",
+      "at": "2026-12-17T01:02:13.208Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data",
@@ -35748,14 +35732,14 @@
     "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-87-check-for-microsoft-apps-on-appsource/": {
       "kind": "post",
       "key": "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-87-check-for-microsoft-apps-on-appsource/",
-      "hash": "cb4fe91e5b3ae22ff8848a1f5dc612c0805100a671a2fccffa5a135089be7e7d",
+      "hash": "e4aacd547c6bdb87d2b438263177787a9c48e34f5282008b89b0efe9df37f186",
       "title": "BC Friday Tips #87 Check for Microsoft Apps on AppSource",
       "source": "thatnavguy-com",
-      "at": "2026-11-07T01:00:57.167Z",
+      "at": "2026-12-17T01:02:13.208Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
-          "quote": "Microsoft apps for Business Central are distributed across multiple separate applications"
+          "quote": "check AppSource for available Microsoft apps that may provide the needed functionality"
         }
       ]
     },
@@ -36020,18 +36004,22 @@
     "post/thedynamicsexplorer-com/37042": {
       "kind": "post",
       "key": "post/thedynamicsexplorer-com/37042",
-      "hash": "47166e5609dd093beb732d34bab7f1335291015c489ddb5f541eb66126dec09d",
+      "hash": "9d2140b03fb8bccea4b45f3cd6c9602eaf35d0c2e36cd8a65f7a92a54074409d",
       "title": "Dynamics 365 Business Central – Why when I create new users do they get full access by default",
       "source": "thedynamicsexplorer-com",
-      "at": "2026-10-08T06:25:10.247Z",
+      "at": "2026-12-17T01:02:15.765Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
-          "quote": "New users get default permissions from their security groups and from the licence they are assigned"
+          "quote": "New users in Business Central automatically receive full access"
         },
         {
-          "topic": "topic/dev-itpro/administration/entitlements-and-permissions",
+          "topic": "topic/dev-itpro/administration/automation-api/permission-set",
           "quote": "edit the licence, turn on Customise Permissions and delete permission sets"
+        },
+        {
+          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/access-with-microsoft-365-licenses",
+          "quote": "By default a licence such as Business Central Essential grants full access"
         }
       ]
     },
@@ -37082,18 +37070,18 @@
     "post/thinkaboutit-be/7897": {
       "kind": "post",
       "key": "post/thinkaboutit-be/7897",
-      "hash": "e488b95c95f5763ca861765f426c20b9b422bbb024d062d18c147f0aed340f7a",
+      "hash": "db5f1603589a2247f53362f7a965b1ec12cb3129196a36a727164f1e2434b347",
       "title": "How Do I: Manage and Postpone BC Updates in the Admin Center",
       "source": "thinkaboutit-be",
-      "at": "2026-10-08T06:25:10.247Z",
+      "at": "2026-12-17T01:02:15.765Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "Managing Business Central SaaS updates in the Admin Center allows you to schedule, delay, and respond to rollout pauses"
+          "quote": "Managing Business Central SaaS updates in the Admin Center"
         },
         {
           "topic": "topic/dev-itpro/administration/understand-business-central-online",
-          "quote": "Two major updates a year plus monthly minor ones roll out in stages, and Microsoft pauses the rollout"
+          "quote": "Configure notification recipients to get emails about new versions"
         }
       ]
     },
@@ -37135,14 +37123,18 @@
     "post/thinkaboutit-be/7930": {
       "kind": "post",
       "key": "post/thinkaboutit-be/7930",
-      "hash": "a42b80b4bb13fc014c33fbe848021463edd3ee7597d5be5339601f482785509c",
+      "hash": "5001bc4e2d45a751f1b191a805d2ecb41c2c231928ab9be5b8154d47cb798273",
       "title": "Quick Tip: Almost Every BC Major Release Gets Paused. Are Your Environments Ready?",
       "source": "thinkaboutit-be",
-      "at": "2026-10-07T00:19:19.395Z",
+      "at": "2026-12-17T01:02:15.765Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "schedule production updates late in the window, configure notification recipients"
+          "topic": "topic/dev-itpro/administration/understand-business-central-online/environment-types",
+          "quote": "Environments already upgraded before a pause cannot be rolled back"
+        },
+        {
+          "topic": "topic/dev-itpro/development/development-environment/work-in-sandboxes",
+          "quote": "test in sandboxes to manage the risk effectively"
         }
       ]
     },
@@ -37281,14 +37273,18 @@
     "post/thinkaboutit-be/8077": {
       "kind": "post",
       "key": "post/thinkaboutit-be/8077",
-      "hash": "55c59a4f61feb10135b2630b1f6ff34399ac391fbf5a337c3ad4f429c7b32c0e",
+      "hash": "9e35201e5665f3e0ba2e14aef243e62ab850fdbb5438c15216e96c1b12893f5f",
       "title": "Quick Tip: Reading the Capacity Page in the Business Central Admin Center",
       "source": "thinkaboutit-be",
-      "at": "2026-10-07T00:19:19.395Z",
+      "at": "2026-12-17T01:02:15.765Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "Two independent limits govern environment creation: environment count"
+          "quote": "The Capacity page in Business Central Admin Center shows database storage usage"
+        },
+        {
+          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data",
+          "quote": "Understanding the two separate limits helps prevent creation failures"
         }
       ]
     },
@@ -37313,11 +37309,15 @@
     "post/thinkaboutit-be/8111": {
       "kind": "post",
       "key": "post/thinkaboutit-be/8111",
-      "hash": "397f5eccd1f09338e6cecc784e5663a013f5acd86189b5a5df964b8de7696a85",
+      "hash": "559aa1679c331ea40fc889ba2610b1b1d97a2c5417c5f3df532f13868b798462",
       "title": "Quick Tip: You Can Now Create a Business Central 29.0 (Preview) Sandbox",
       "source": "thinkaboutit-be",
-      "at": "2026-10-07T00:19:19.395Z",
+      "at": "2026-12-17T01:02:15.765Z",
       "matches": [
+        {
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-2-v29",
+          "quote": "Business Central 2026 release wave 2 (version 29.0) is now available as a preview sandbox"
+        },
         {
           "topic": "topic/dev-itpro/development/development-environment/work-in-sandboxes",
           "quote": "Preview sandboxes are automatically deleted 30 days after general availability"
@@ -37551,18 +37551,22 @@
     "post/thinkaboutit-be/8313": {
       "kind": "post",
       "key": "post/thinkaboutit-be/8313",
-      "hash": "77b7b0c3d19ae3a3e9d85fbafb798098ea38a5090445b4ca0c431289c965d580",
+      "hash": "360ecc80ccd54edd728d1ff0ce773d216e38fb9b247cdf4b80fa2857f347b6eb",
       "title": "Business Central 29: Manage Per-Tenant Extensions from the Admin Center",
       "source": "thinkaboutit-be",
-      "at": "2026-11-27T01:01:31.521Z",
+      "at": "2026-12-17T01:02:15.765Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/admin-center/admin-center-api",
-          "quote": "Per-Tenant Extension (PTE) management to the Admin Center, allowing administrators"
+          "topic": "topic/dev-itpro/administration/admin-center",
+          "quote": "Per-Tenant Extension (PTE) management to the Admin Center"
+        },
+        {
+          "topic": "topic/dev-itpro/administration/automation-api/extension",
+          "quote": "PTEs can now be deployed through the Admin Center with scheduling options"
         },
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
-          "quote": "Admin Center APIs expose PTE deployment operations, enabling automation"
+          "quote": "allowing administrators to upload, install, update, schedule, and monitor PTE deployments"
         }
       ]
     },
@@ -37658,22 +37662,22 @@
     "post/thinkaboutit-be/8379": {
       "kind": "post",
       "key": "post/thinkaboutit-be/8379",
-      "hash": "3e0cb4be1dba17d5d6b977db77d6d5886e5efe7be30401c61c27e80a393dd864",
+      "hash": "b29a899446cdb0635624ef5ada28fccd70dddc75627b908e38b152008a53b437",
       "title": "Business Central 29: Match Production Database Configuration in Sandbox Environments",
       "source": "thinkaboutit-be",
-      "at": "2026-11-04T00:56:12.257Z",
+      "at": "2026-12-17T01:02:15.756Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/development-environment/work-in-sandboxes",
-          "quote": "Sandbox databases can be configured to match production database settings in the Admin Center for 72-hour periods"
+          "quote": "Sandbox databases can be configured to match production database settings"
         },
         {
           "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "an Admin Center action that temporarily adjusts a sandbox database to resemble production configuration"
+          "quote": "Match Production Configuration, an Admin Center action that temporarily adjusts"
         },
         {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "Feature enables more accurate performance testing, extension development, and cloud migration validation"
+          "topic": "topic/dev-itpro/performance",
+          "quote": "enables more accurate performance testing, extension development"
         }
       ]
     },
@@ -38470,40 +38474,36 @@
     "post/waldo-be/317739": {
       "kind": "post",
       "key": "post/waldo-be/317739",
-      "hash": "5b3804a03ad435ccc9eee7e9f6b278a56d0c1eb07a18ec4f63068e138491c532",
+      "hash": "5a286a3d59f684511e367e591b5ffd77ac6e5f45b5678dd5c4be2785371356dd",
       "title": "Troubleshooting Series – Ep2 – Admin Center – Sessions",
       "source": "waldo-be",
-      "at": "2026-10-07T00:19:15.433Z",
+      "at": "2026-12-17T01:02:15.756Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "The Sessions window in the Business Central Admin Center allows partners and delegated admins"
+          "quote": "Sessions window in the Business Central Admin Center allows partners"
         },
         {
           "topic": "topic/dev-itpro/performance",
-          "quote": "to improve system performance and resolve resource issues"
+          "quote": "Sessions window displays all active sessions including background tasks"
         }
       ]
     },
     "post/waldo-be/317845": {
       "kind": "post",
       "key": "post/waldo-be/317845",
-      "hash": "491d234240c181f43e20c743a5ba1f565bda5cbcd2873c4e876dfc94a4c22899",
+      "hash": "9fed988d4dd3f278e949069a09959ae27e0fb1d13d3bab88c4e2831aa78118e9",
       "title": "Handling Business Central Telemetry like a boss: iFacto Telemetry – Pt. 3",
       "source": "waldo-be",
-      "at": "2026-10-07T00:19:15.433Z",
+      "at": "2026-12-17T01:02:15.756Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/instrumenting-with-telemetry",
+          "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
           "quote": "extends Business Central's built-in telemetry capabilities by adding custom events"
         },
         {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
+          "topic": "topic/dev-itpro/performance",
           "quote": "Performance tracking via start/stop markers on custom methods enables comparison"
-        },
-        {
-          "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
-          "quote": "Dashboard visualization consolidates custom telemetry and daily telemetry data"
         }
       ]
     },
@@ -39153,13 +39153,13 @@
     "post/yzhums-com/12967": {
       "kind": "post",
       "key": "post/yzhums-com/12967",
-      "hash": "1f435a89ad53959c53438e7f4a588265887f792d739d628466828290085a698a",
+      "hash": "e5b28dd037cc67ddc24cfb68e121276db2750ed08dd54f810e9dc3b9e02d9b4d",
       "title": "Dynamics 365 Business Central: How to add a new menu to the Role Center",
       "source": "yzhums-com",
-      "at": "2026-12-03T01:05:19.874Z",
+      "at": "2026-12-17T01:02:15.756Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/customize-business-central",
+          "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
           "quote": "Role Centers are extended using AL page extensions targeting the Sections area"
         }
       ]
@@ -39204,18 +39204,18 @@
     "post/yzhums-com/22035": {
       "kind": "post",
       "key": "post/yzhums-com/22035",
-      "hash": "d19d5b5881b707b6cf92348450b2307f0e694299aaaa672df712aa74867aeeb2",
+      "hash": "78ced19e64130391511f6af488a1422551ad8d5ad420d1789678007f1a0e5b11",
       "title": "Dynamics 365 Business Central: Do users really need permissions for Temporary Tables? (Permissions and temporary tables)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.733Z",
+      "at": "2026-12-17T01:02:15.756Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
-          "quote": "Temporary tables do not require Table Data permissions"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "Temporary tables in Dynamics 365 Business Central do not require Table Data permissions"
         },
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security",
-          "quote": "Setting SourceTableTemporary property to true on a page"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/defining-table-structures",
+          "quote": "Setting SourceTableTemporary property to true on a page allows users"
         }
       ]
     },
@@ -39546,11 +39546,16 @@
     "post/yzhums-com/62936": {
       "kind": "post",
       "key": "post/yzhums-com/62936",
-      "hash": "e15b1c18cee209716ec7dfb8ebaf06924402c84d4b1c0650908a41a85fdb224f",
+      "hash": "c8aaf299915ed8b0df3f03efe8ced782ebe5f3022e07158901702d8b3c9b03b3",
       "title": "Dynamics 365 Business Central: How to show more than 999+ in Cue on Role Centers (Show actual numbers instead of 999+)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.733Z",
-      "matches": []
+      "at": "2026-12-17T01:02:15.756Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
+          "quote": "Implementation requires adding a Decimal variable to the page"
+        }
+      ]
     },
     "post/yzhums-com/63097": {
       "kind": "post",
@@ -39816,18 +39821,14 @@
     "post/yzhums-com/63803": {
       "kind": "post",
       "key": "post/yzhums-com/63803",
-      "hash": "8c8309d536720141688bf57649297fd8fc725031310d1298d32772aec047930a",
+      "hash": "50c6b22a3f88ddc918b79d28d689fd97de2c37c4b4e35d50296e10c5e02976e6",
       "title": "Dynamics 365 Business Central: How to disable/hide OneDrive action group for all users",
       "source": "yzhums-com",
-      "at": "2026-11-27T01:01:31.521Z",
+      "at": "2026-12-17T01:02:13.689Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-business-central-with-office/integrating-with-microsoft-onedrive",
-          "quote": "OneDrive actions (Open in OneDrive, Share, Edit in OneDrive) are available"
-        },
-        {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-user-settings",
-          "quote": "Administrators can disable OneDrive features for all users through the OneDrive Setup"
+          "quote": "OneDrive actions (Open in OneDrive, Share, Edit in OneDrive)"
         }
       ]
     },
@@ -39898,22 +39899,14 @@
     "post/yzhums-com/63913": {
       "kind": "post",
       "key": "post/yzhums-com/63913",
-      "hash": "edf0712566cee33807f7aeedead4b902ff7a66c55bc1525c1581f5200d017c47",
+      "hash": "bee669df3d11d6314974e7450d557b7a0092c5565915df0ec753121613ccf865",
       "title": "Dynamics 365 Business Central: How to easily check who created an environment, company and record and when",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:07.742Z",
+      "at": "2026-12-17T01:02:13.689Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
-          "quote": "Tracking who created environments, companies, and records in Business Central can be done through telemetry"
-        },
-        {
-          "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "The admin center Operations log shows who performed environment operations"
-        },
-        {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data",
-          "quote": "Every table has four system audit fields created and modified, at and by"
+          "quote": "telemetry sent to Application Insights allows reports and alerts"
         }
       ]
     },
@@ -40128,18 +40121,14 @@
     "post/yzhums-com/64474": {
       "kind": "post",
       "key": "post/yzhums-com/64474",
-      "hash": "3b0d1184ff8e1fd47bd7beb0aa6642a78ae5263d74b101e37ddd02a315c9c57d",
+      "hash": "c63411e271092aa2a1eaa8283c2e82e503fe94420d3cebc48201ec9d7e296a7b",
       "title": "Dynamics 365 Business Central: How to check whether the current user has only the Microsoft 365 Plan in AL",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.736Z",
+      "at": "2026-12-17T01:02:13.689Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/access-with-microsoft-365-licenses",
           "quote": "Users with only Microsoft 365 licenses can access Business Central through Microsoft Teams"
-        },
-        {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
-          "quote": "Use the Users In Plans query filtered by User Security ID to determine license type"
         }
       ]
     },
@@ -40636,22 +40625,14 @@
     "post/yzhums-com/65999": {
       "kind": "post",
       "key": "post/yzhums-com/65999",
-      "hash": "d5ff6e0becea7ca82751ad4e236c10ef9118a3e9396272c5d487335d9feb1a60",
+      "hash": "38efa86686ef42301bdab4d9b48c0fdccf61ae415c91d304e56a665ecc2755a6",
       "title": "Dynamics 365 Business Central: Remove obsolete permissions from all permission sets",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.736Z",
+      "at": "2026-12-17T01:02:13.689Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
-          "quote": "Permission sets contain permissions for specific database objects and must be assigned to users"
-        },
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/deprecating-code",
-          "quote": "When objects are marked as ObsoleteState = Removed during version updates, associated permissions must be cleaned up"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
-          "quote": "The Remove Obsolete Permissions action on the Permission Sets page automatically removes deprecated permissions"
+          "topic": "topic/dev-itpro/administration/automation-api/permission-set",
+          "quote": "Remove Obsolete Permissions action on the Permission Sets page"
         }
       ]
     },
@@ -40836,16 +40817,11 @@
     "post/yzhums-com/66714": {
       "kind": "post",
       "key": "post/yzhums-com/66714",
-      "hash": "49d3b9b3f89eb0fbddf8b4718ca5d48205ea1400b79fc5305b66adce8229c73a",
+      "hash": "ab7e04dc5fa0cb90d0f7bc5e633e2aca107a0a462ef96b059ffd7008ef65f544",
       "title": "Dynamics 365 Business Central: How to add custom pages, reports, and queries to Role Explorer (Customizing Role Explorer)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.738Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/development-and-administration/customize-business-central",
-          "quote": "adding custom pages, reports, and queries to role centers"
-        }
-      ]
+      "at": "2026-12-17T01:02:13.689Z",
+      "matches": []
     },
     "post/yzhums-com/66721": {
       "kind": "post",
@@ -40873,14 +40849,14 @@
     "post/yzhums-com/67043": {
       "kind": "post",
       "key": "post/yzhums-com/67043",
-      "hash": "afc45e5dcb0877ac5119887f2ad5bbfb12f6dcbe1b0a72df0cde06ed9c7cca4e",
+      "hash": "3de13a7c352f48403e5d0c594f2c7a7534dbb5d686d5b1e1370611fab27ab966",
       "title": "Dynamics 365 Business Central: Quickly find the Tenant ID, Azure AD Instance, and Tenant Scope from the domain (tenant) name without signing in",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.738Z",
+      "at": "2026-12-17T01:02:13.689Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/administration/configuring-user-authentication",
-          "quote": "find the Tenant ID, Azure AD Instance, and Tenant Scope"
+          "topic": "topic/dev-itpro/business-central-on-premises/administration/configuring-user-authentication/authenticating-with-microsoft-entra-id",
+          "quote": "tenant's ID, Azure AD instance, and tenant scope using Microsoft's Where's My Tenant"
         }
       ]
     },
@@ -40901,14 +40877,14 @@
     "post/yzhums-com/67105": {
       "kind": "post",
       "key": "post/yzhums-com/67105",
-      "hash": "69c79ff2f4f0778fde123c578f799fe67bbaa8df1756ff52cc2379537fade68c",
+      "hash": "8065db7f5f0d82230523d9635432303e1bf191a6e294a6d041258c1b12e02721",
       "title": "Dynamics 365 Business Central: How to get database usage through API",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.738Z",
+      "at": "2026-12-17T01:02:18.651Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "retrieve Business Central environment database usage through the Admin Center API"
+          "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
+          "quote": "database storage metrics. Business Central has a 80 GB base storage limit"
         }
       ]
     },
@@ -41171,14 +41147,14 @@
     "post/yzhums-com/67592": {
       "kind": "post",
       "key": "post/yzhums-com/67592",
-      "hash": "bbdce4f5fcb253e9f25c5b7f579b9479c0962b15ce87118dfec1f84370109a1f",
+      "hash": "f3b8f851d3b2fc8683591368718daabd2f1932fb41a0c79d5993fd617a49f55b",
       "title": "Business Central 2025 wave 2 (BC27): Update sandbox environments to preview versions",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:07.742Z",
+      "at": "2026-12-17T01:02:18.651Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/development-environment/work-in-sandboxes",
-          "quote": "Sandbox environments can now be updated to the public preview of the next major version"
+          "quote": "Sandbox environments can now be updated to the public preview"
         }
       ]
     },
@@ -41372,14 +41348,14 @@
     "post/yzhums-com/67896": {
       "kind": "post",
       "key": "post/yzhums-com/67896",
-      "hash": "c0077647e60bfdb3968fda7a502fd7b47e094ad46a465a1d8fec3503a87159d0",
+      "hash": "f6d8b18d76551c62fe520704787ad0bfc72615498d5ca2e08b2b188a49b25d8c",
       "title": "Business Central 2025 wave 2 (BC27): Tenant administrators can set Feature Management switches with an API (page 30092 “APIV2 – Feature Management”)",
       "source": "yzhums-com",
-      "at": "2026-11-27T01:01:31.521Z",
+      "at": "2026-12-17T01:02:18.651Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/automation-api/feature-management",
-          "quote": "automation API that allows tenant administrators to manage Feature Management switches"
+          "quote": "automation API that allows tenant administrators to manage Feature Management switches programmatically"
         }
       ]
     },
@@ -41633,14 +41609,14 @@
     "post/yzhums-com/68406": {
       "kind": "post",
       "key": "post/yzhums-com/68406",
-      "hash": "51287e08f8b6dfc10f93f5eb713251747ac4900fef8e2043b4a8e168b7e7164a",
+      "hash": "fb0a1b9a89f571a48570230503ed58860757cbb244b4b913e6bf48a53c3dc6df",
       "title": "Major update of Dynamics 365 Business Central 2025 release wave 2 (BC27) is available for existing customers",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:07.742Z",
+      "at": "2026-12-17T01:02:18.651Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "Admins can move the scheduled date within the update period through the Business Central Admin Center"
+          "topic": "topic/dev-itpro/administration/understand-business-central-online/environment-types",
+          "quote": "BC27 major update is generally available with scheduled rollout dates varying by region"
         }
       ]
     },
@@ -41885,11 +41861,16 @@
     "post/yzhums-com/68813": {
       "kind": "post",
       "key": "post/yzhums-com/68813",
-      "hash": "580c140f5e13206229d87f7bfe1aa2a227226d991ac24ac6aac7a3b69a17f352",
+      "hash": "4f56080e642a4394e86c563edc950d1b4c5d9111bf6fad22f8b6bcdb095c277d",
       "title": "Dynamics 365 Business Central: How to determine whether the current environment is Sandbox or Production",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.741Z",
-      "matches": []
+      "at": "2026-12-17T01:02:18.651Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/administration/understand-business-central-online/environment-types",
+          "quote": "Production environments are for running daily business operations on performance tiers"
+        }
+      ]
     },
     "post/yzhums-com/68852": {
       "kind": "post",
@@ -42035,13 +42016,13 @@
     "post/yzhums-com/69023": {
       "kind": "post",
       "key": "post/yzhums-com/69023",
-      "hash": "e816badee66fc338235fc77fd5bf91f6dbca5c137faf5d3bf533f9eafa2b0ae3",
+      "hash": "0515f23322d0badb74e14d830210856cb969fec3414f8ca567b7917616f97c40",
       "title": "Dynamics 365 Business Central: How to show Experience Tier (Essential or Premium) on the Companies (list page)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:06.718Z",
+      "at": "2026-12-17T01:02:18.651Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/customize-business-central",
+          "topic": "topic/dev-itpro/development/extensibility/extending-al-objects",
           "quote": "A page extension on Companies adds a read-only Experience column"
         }
       ]
@@ -42076,14 +42057,14 @@
     "post/yzhums-com/69075": {
       "kind": "post",
       "key": "post/yzhums-com/69075",
-      "hash": "a006267fd6c2d0f3d82bb68f870982eb6d9c93c510f6a09c0c6e640198bd1b77",
+      "hash": "93f2b895c55217849910642335945363b416966a6e7945df8462def7febf43e3",
       "title": "Business Central 2025 wave 2 (BC27): Cancel running environment update",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.741Z",
+      "at": "2026-12-17T01:02:18.440Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "Business Central 2025 wave 2 introduces the ability to cancel running environment updates from the admin center"
+          "topic": "topic/dev-itpro/administration/understand-business-central-online",
+          "quote": "cancel running environment updates from the admin center"
         }
       ]
     },
@@ -42140,30 +42121,20 @@
     "post/yzhums-com/69185": {
       "kind": "post",
       "key": "post/yzhums-com/69185",
-      "hash": "1dbd2e890aaa7d29fe50708e5f9459c7ff54cde875ecb1b5e057fb569690adf4",
+      "hash": "21c8b09072a3068d2bb64be1da13f6104ebd2b69a1bf50148cef69fa3b86f935",
       "title": "Dynamics 365 Business Central: How to quickly determine if the installed AppSource (Global) app is up-to-date?",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:06.718Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "The App Management page in the Business Central admin center shows a Latest Available Version field"
-        }
-      ]
+      "at": "2026-12-17T01:02:18.440Z",
+      "matches": []
     },
     "post/yzhums-com/69209": {
       "kind": "post",
       "key": "post/yzhums-com/69209",
-      "hash": "9d66997aba9f7b9007b9b413db3b44a8300afa3d227351e8370af25634f37f6f",
+      "hash": "1faa02276b1984f5737802603a678aef6907b0af14d43ddfc180506663c7d6fa",
       "title": "Dynamics 365 Business Central: Uninstall apps from Admin Center",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.743Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "Use the Manage Apps page in Business Central Administration Center to uninstall apps"
-        }
-      ]
+      "at": "2026-12-17T01:02:18.440Z",
+      "matches": []
     },
     "post/yzhums-com/69215": {
       "kind": "post",
@@ -42689,18 +42660,14 @@
     "post/yzhums-com/70329": {
       "kind": "post",
       "key": "post/yzhums-com/70329",
-      "hash": "728f1861039dfafd19a51e366c92654ebeb85ca859cade20d36c346be86d4eed",
+      "hash": "8d7fd651819638668a55f9b82197f1c1323be7a2bce233888638dda71a130242",
       "title": "Dynamics 365 Business Central: View the last known error",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.743Z",
+      "at": "2026-12-17T01:02:18.440Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client",
-          "quote": "Business Central's Help & Support page provides access to the last known error"
-        },
-        {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/error-handling",
-          "quote": "Use GetLastErrorCode and GetLastErrorText methods to programmatically access error details"
+          "quote": "last known error message displayed in the application"
         }
       ]
     },
@@ -42772,18 +42739,14 @@
     "post/yzhums-com/70491": {
       "kind": "post",
       "key": "post/yzhums-com/70491",
-      "hash": "1bf65f877633e73311d87fd1b43508dd0c4536289144a7a693a109c937d6a812",
+      "hash": "dca04dff65305c91fad6cea275b2488f1540df16fe5ee9523c87a6b173ee0ca5",
       "title": "Cumulative Update Summary for Microsoft Dynamics 365 Business Central (February, 2026)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.743Z",
+      "at": "2026-12-17T01:02:18.440Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/understand-business-central-online/environment-types",
-          "quote": "BC27.4 CU04 released for cloud (SaaS) with platform 27.0.45543.0"
-        },
-        {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2025-release-wave-1-v26",
-          "quote": "BC27 (Oct 2025-Apr 2027), BC26 (Apr 2025-Oct 2026), BC25 (Oct 2024-Apr 2026)"
+          "topic": "topic/dev-itpro/administration/understand-business-central-online",
+          "quote": "cumulative updates are available for versions BC27, BC26, BC25, and BC24"
         }
       ]
     },
@@ -42873,18 +42836,14 @@
     "post/yzhums-com/70683": {
       "kind": "post",
       "key": "post/yzhums-com/70683",
-      "hash": "dcc3c44081f5c84fdf39b2cd6c8acc52495edc966d5560949350bfb9efa63ca9",
+      "hash": "56cd0e33d28cd035c135ba2b65eaf6a9913c7ad412d39874a43a62ed0118baeb",
       "title": "Dynamics 365 Business Central: How to hide the confirmation message (An approval request has been sent) when sending an Approval Request?",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.745Z",
+      "at": "2026-12-17T01:02:18.440Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/general-business-functionality/workflows/use-approval-workflows",
-          "quote": "Workflows automate approval processes for sensitive business records"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-approval-workflows-based-on-templ",
-          "quote": "approval workflows in Business Central can be configured to hide the confirmation message"
+          "quote": "Approval workflows in Business Central can be configured to hide the confirmation message"
         }
       ]
     },
@@ -43125,14 +43084,14 @@
     "post/yzhums-com/71200": {
       "kind": "post",
       "key": "post/yzhums-com/71200",
-      "hash": "2453aad7daeb9e5367b96064bc1cb4721f037463f8ff6481db20ea12b2df04a3",
+      "hash": "5ebc253e3e22342f5df4d28ce0967b4547cba45078b662e74fe6c10bf2f77492",
       "title": "Business Central 2026 release wave 1 (BC28): Audit user and group permissions across apps (new Permissions Overview page)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:06.718Z",
+      "at": "2026-12-17T01:02:20.542Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
-          "quote": "Administrators can filter permissions by object, scope, extension, or permission set"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "new Permissions Overview page that provides centralized visibility into permission sets"
         }
       ]
     },
@@ -43249,14 +43208,18 @@
     "post/yzhums-com/71379": {
       "kind": "post",
       "key": "post/yzhums-com/71379",
-      "hash": "a483f2e1c87018da03604238adea134dbdd4c3f2568b5102e206eca722c52887",
+      "hash": "c3bb63b2b7058e4dffc24c92564c89c1b550970a4cab294f294f6114d5ec9d26",
       "title": "Business Central 2026 release wave 1 (BC28): Manage database index usage and cost per company (View index and Turn off indexes)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.745Z",
+      "at": "2026-12-17T01:02:20.542Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/business-central-on-premises/administration/analyzing-database-performance",
           "quote": "view database index details in the UI and selectively disable non-unique indexes"
+        },
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
+          "quote": "reduce storage costs and improve write performance"
         }
       ]
     },
@@ -43363,14 +43326,14 @@
     "post/yzhums-com/71559": {
       "kind": "post",
       "key": "post/yzhums-com/71559",
-      "hash": "07fc6e3691255358ddf39a9ab25df7aa660daf8f23add67604d948299c945c0f",
+      "hash": "b90bf76c41a4d59fb4c216333c14ff15959349f85b11655aba4e4ee879b20b78",
       "title": "Business Central 2026 release wave 1 (BC28): New Early Access Preview Features page (1965, List)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:06.718Z",
+      "at": "2026-12-17T01:02:20.542Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central",
-          "quote": "New optional features are initially disabled and can be individually enabled by administrators"
+          "quote": "Early Access Preview: New Features page shows new features with detailed descriptions"
         }
       ]
     },
@@ -43608,10 +43571,10 @@
     "post/yzhums-com/71880": {
       "kind": "post",
       "key": "post/yzhums-com/71880",
-      "hash": "6e10fad8642bacd65700a8aff0adcb138e350738ec2ed8d758b9836d6f7f4c7c",
+      "hash": "4aa2ae7cf02238bd843c9c792d0209682466eee69d277d18aad7da4719210f03",
       "title": "General Available: Dynamics 365 Business Central 2026 release wave 1 (BC28)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:07.762Z",
+      "at": "2026-12-17T01:02:20.542Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-1-v28",
@@ -43755,46 +43718,42 @@
     "post/yzhums-com/72087": {
       "kind": "post",
       "key": "post/yzhums-com/72087",
-      "hash": "e5668e22e1d48fb29eefe7c03e903c9b156ce714d1f6d71883343ef56657bd02",
+      "hash": "c33a9bb67c8536be2fc897299d75608f685a9c7c5e7de42bfb92ed3b61cba6ab",
       "title": "Dynamics 365 Business Central: How to easily prevent users from adding or modifying Links and Notes (Making Links and Notes Read-Only)",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.747Z",
+      "at": "2026-12-17T01:02:20.542Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
-          "quote": "Excluding Insert, Modify, and Delete permissions on RecordLinks makes Links and Notes read-only"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "excluding Insert, Modify, and Delete permissions on RecordLinks makes Links and Notes read-only"
         }
       ]
     },
     "post/yzhums-com/72089": {
       "kind": "post",
       "key": "post/yzhums-com/72089",
-      "hash": "a733120d37caae996e85dc73734955aae4e3f2548e22f156c88b673438edbb68",
+      "hash": "222262eae481285c6d15019c345ce3ee396b85ed0c0901aa99ca376953573847",
       "title": "Major update of Dynamics 365 Business Central 2026 release wave 1 (BC28) is available for existing customers",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.747Z",
+      "at": "2026-12-17T01:02:20.542Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-1-v28",
-          "quote": "BC28 (version 28.0) is the major update for 2026 release wave 1"
-        },
-        {
           "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "Customers can schedule and reschedule their update date flexibly through the Business Central Admin Center"
+          "quote": "customers can set their update date within a flexible 5-month window"
         }
       ]
     },
     "post/yzhums-com/72250": {
       "kind": "post",
       "key": "post/yzhums-com/72250",
-      "hash": "87f013864c735965b4fbda12207d88eb9514b1d955a558fd5a7b289a69f6f837",
+      "hash": "0306b50e6b03604d60b51b8aac6564300da047b714db11f433bcefb056cb0faf",
       "title": "Dynamics 365 Business Central: How to set Company Badge (System Indicator) via AL Code – Automatically set Company Badge",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.747Z",
+      "at": "2026-12-17T01:02:21.844Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extensibility/using-events",
-          "quote": "subscribe to the GetSystemIndicator business event to set company badges programmatically"
+          "quote": "subscribe to the GetSystemIndicator business event to set company badges"
         }
       ]
     },
@@ -43829,14 +43788,14 @@
     "post/yzhums-com/72433": {
       "kind": "post",
       "key": "post/yzhums-com/72433",
-      "hash": "6dbd5776caa44a5c2715768a08f6e29608f51e954cd817b6e208aafde1abd832",
+      "hash": "5b48bd90eae879e2f5cf71503ec7f81d6c738346991f8fbb327a52cd28bb2e7c",
       "title": "How to create a new Demo & Trial Business Central tenant via Microsoft Demo eXperiences (MDX) – formerly CDX",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:33.747Z",
+      "at": "2026-12-17T01:02:21.844Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/understand-business-central-online/environment-types/demo-environments",
-          "quote": "Trial tenants are claimed through the Experiences section by selecting an experience and choosing 'Claim new tenant'"
+          "quote": "Creating a trial Business Central tenant via Microsoft Demo eXperiences"
         }
       ]
     },
@@ -43939,24 +43898,28 @@
     "post/yzhums-com/72767": {
       "kind": "post",
       "key": "post/yzhums-com/72767",
-      "hash": "72cc07436e8ac189201fad4cd3de6ba3e4ae3b5222edc9f7642b03ed12857202",
+      "hash": "c1baeda10753e0232322c1184c26751d1d2aa172b1442a819eed3b4e0463b837",
       "title": "Cumulative Update Summary for Microsoft Dynamics 365 Business Central (May, 2026)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:07.762Z",
+      "at": "2026-12-17T01:02:21.844Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-1-v28",
-          "quote": "Update 28.1 released for 2026 release wave 1, with separate cloud and on-premises"
+          "quote": "Overview of the May 2026 cumulative updates for Business Central 28.1"
+        },
+        {
+          "topic": "topic/dev-itpro/administration/admin-center",
+          "quote": "The Admin Center now shows full Country/Region names when creating environments"
         }
       ]
     },
     "post/yzhums-com/72784": {
       "kind": "post",
       "key": "post/yzhums-com/72784",
-      "hash": "0aa77342850b7b8e8ac6715e1242687bbd490e299ebe99502cc66ba7155b6dbf",
+      "hash": "f2439f815b3238be57cbae0512b62b4895ff24c928d0b2004c2295582ad874a7",
       "title": "Dynamics 365 Business Central: Microsoft now displays the full name of the Country/Region when creating a new environment",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:07.762Z",
+      "at": "2026-12-17T01:02:21.844Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/admin-center",
@@ -43995,11 +43958,16 @@
     "post/yzhums-com/72906": {
       "kind": "post",
       "key": "post/yzhums-com/72906",
-      "hash": "1482a2b89ec112b176bb90a347723389ac07f9dee115a5baf36db4ead22993a2",
+      "hash": "78a7a279b62b601ed6ebd54471ebee2cbbf84ebb0f384778cd72c80b165c8846",
       "title": "Dynamics 365 Business Central: Newly added standard extensions missing in upgraded environments (Uninstalled apps will now remain uninstalled)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:07.762Z",
-      "matches": []
+      "at": "2026-12-17T01:02:21.844Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
+          "quote": "newly added standard extensions like External Storage for Document Attachments"
+        }
+      ]
     },
     "post/yzhums-com/72933": {
       "kind": "post",
@@ -44107,10 +44075,10 @@
     "post/yzhums-com/73365": {
       "kind": "post",
       "key": "post/yzhums-com/73365",
-      "hash": "eb1b5ff43d9ab7232bfe7981030d0ebdbaaf342a45378ec0c2bdd12ac0c2cb1e",
+      "hash": "4a9c10a48fd24f63549cdc70b299ab29c5abc9d7691374d3f2267347fa3bc127",
       "title": "Dynamics 365 Business Central: Why can’t a Super User create a new Company",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:40.955Z",
+      "at": "2026-12-17T01:02:21.844Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
@@ -44333,14 +44301,14 @@
     "post/yzhums-com/74366": {
       "kind": "post",
       "key": "post/yzhums-com/74366",
-      "hash": "ba04e5fb6b7bf4e5033404341436c05b5716ffe302f045c89354ed4f0aa0e17a",
+      "hash": "253a3b1a3fb3b1e8066b22fb17fb10507c58baa03c95bbe363ada77d3c4ab0ee",
       "title": "Business Central 2026 release wave 1 (BC28.2): Use new APIs for analyzing permissions for auditors and IT staff",
       "source": "yzhums-com",
-      "at": "2026-11-27T01:01:30.405Z",
+      "at": "2026-12-17T01:02:22.919Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/automation-api/permission-set",
-          "quote": "Five new read-only APIs expose permission data: Expanded Permission Sets, Access Control"
+          "topic": "topic/dev-itpro/integration/web-services/apis",
+          "quote": "Five read-only APIs for querying permission sets and access controls"
         },
         {
           "topic": "topic/dev-itpro/integration/integrating-with-microsoft-power-platfor/integrating-with-microsoft-power-bi",
@@ -44479,42 +44447,50 @@
     "post/yzhums-com/74541": {
       "kind": "post",
       "key": "post/yzhums-com/74541",
-      "hash": "879934aca01e8f3a0787140fc52d1c87a7d6c284f39bd527508dfdba1857be90",
+      "hash": "594d5b30963ccd5a2bd23a33bb61d8afcb976397bfc2d8e7434f959de857705d",
       "title": "Dynamics 365 Business Central: Upload, install, and manage PTEs in the admin center (Remove ability to upload and install PTEs from Extension Management page)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:07.762Z",
+      "at": "2026-12-17T01:02:22.919Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
+          "topic": "topic/dev-itpro/administration/admin-center",
           "quote": "admins can upload, install, schedule and uninstall per-tenant extensions in the Admin Center"
+        },
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
+          "quote": "Administrators can now upload and manage PTEs directly from the Business Central Admin Center or via Admin Center API"
+        },
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/updating-and-hotfixing",
+          "quote": "PTE management through the Extension Management page is being deprecated and will be removed in 2027 wave 1"
         }
       ]
     },
     "post/yzhums-com/74594": {
       "kind": "post",
       "key": "post/yzhums-com/74594",
-      "hash": "eebfb3b066881121547f4fefd72f3aba8153bed4f1e5f7935a79f02a9606724e",
+      "hash": "1e81499bdbf42a4dc2fe66e30b324d106ceb316452904262af5b311f58af7df1",
       "title": "Dynamics 365 Business Central Cloud: Production vs. Sandbox Environments – Key Differences",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:40.955Z",
+      "at": "2026-12-17T01:02:22.919Z",
       "matches": [
+        {
+          "topic": "topic/dev-itpro/administration/understand-business-central-online/environment-types",
+          "quote": "Production and sandbox environments in Business Central have distinct purposes and capabilities"
+        },
         {
           "topic": "topic/dev-itpro/development/development-environment/work-in-sandboxes",
           "quote": "Sandbox environments support direct Visual Studio Code debugging and extension deployment"
-        },
-        {
-          "topic": "topic/dev-itpro/administration/understand-business-central-online/environment-types",
-          "quote": "Production environments are deployed on dedicated Azure performance tiers"
         }
       ]
     },
     "post/yzhums-com/74599": {
       "kind": "post",
       "key": "post/yzhums-com/74599",
-      "hash": "0f2858584738e17c37b48c11a6f9c0ce88822b033e04e5941d7a1087adeddbf1",
+      "hash": "9986ceea0a0dd10c474bd92a5884a68c0de99f58c0669ced38cffbb638e2e052",
       "title": "Dynamics 365 Business Central: How to simply back up and transfer your workflows to another environment",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:39.169Z",
+      "at": "2026-12-17T01:02:22.919Z",
       "matches": []
     },
     "post/yzhums-com/74638": {
@@ -44566,13 +44542,13 @@
     "post/yzhums-com/74800": {
       "kind": "post",
       "key": "post/yzhums-com/74800",
-      "hash": "1b7ba029f4bd17015f42fe5d1e4b03ed6061c90e71a709975f0db3567909b1c0",
+      "hash": "a24652f1084028096f9597bcad9a24a95206f8c95ebd3677515a3d942f8358bc",
       "title": "Does Dynamics 365 Business Central support browser-based translation (e.g., Microsoft Translator in Edge browser)?",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:39.169Z",
+      "at": "2026-12-17T01:02:22.919Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central",
+          "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
           "quote": "Business Central supports multiple languages through installed language packs available on Marketplace"
         }
       ]
@@ -44680,14 +44656,14 @@
     "post/yzhums-com/75024": {
       "kind": "post",
       "key": "post/yzhums-com/75024",
-      "hash": "70c562b3b9a87156e156ae758417dc9557c06be8e251d141489ea8dc3ce0a770",
+      "hash": "cc1e7f0b61e97137e29b349be4455eee100ece08e0736a0e0818a3254efb098d",
       "title": "Dynamics 365 Business Central: Where to find Microsoft’s Contact and Support Numbers?",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:39.169Z",
+      "at": "2026-12-17T01:02:22.919Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/manage-technical-support",
-          "quote": "Sales representatives are available Monday-Friday from 6 AM to 3 PM PT"
+          "quote": "Sales representatives are available Monday-Friday from 6 AM to 3 PM PT at 800-642-7676"
         }
       ]
     },
@@ -44759,14 +44735,14 @@
     "post/yzhums-com/75216": {
       "kind": "post",
       "key": "post/yzhums-com/75216",
-      "hash": "6176c67c74ee3a9e990743777cef3e94b9d660b488b73e91334776f1d0617334",
+      "hash": "9899d8ee28589910c08010ab456f2a825142ad53475c1c1677f935777e9ea50a",
       "title": "Cumulative Update Summary for Microsoft Dynamics 365 Business Central (August, 2026)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:07.762Z",
+      "at": "2026-12-17T01:02:21.562Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-1-v28",
-          "quote": "Version 28.4 (BC28 CU04) released for 2026 Release Wave 1"
+          "topic": "topic/dev-itpro/administration/understand-business-central-online",
+          "quote": "cumulative updates for Business Central are out: 28.4 (BC28 CU04)"
         }
       ]
     },
@@ -44888,18 +44864,14 @@
     "post/yzhums-com/75370": {
       "kind": "post",
       "key": "post/yzhums-com/75370",
-      "hash": "bfbe1ad5031a12e67362384312183ef89a500045ccc1db6a6ba2df6225d413e6",
+      "hash": "06419acd566f054897d5753f6b553b9e9373460e7a314a4cc4e682097e33c162",
       "title": "Dynamics 365 Business Central: Database exports are now significantly faster and more reliable",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:10.404Z",
+      "at": "2026-12-17T01:02:21.562Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "Business Central database exports much faster and more reliable"
-        },
-        {
-          "topic": "topic/dev-itpro/administration/understand-business-central-online",
-          "quote": "Admin Center update that makes Business Central database exports"
+          "quote": "Microsoft is rolling out an Admin Center update that makes Business Central database exports much faster"
         }
       ]
     },
@@ -45039,14 +45011,14 @@
     "post/yzhums-com/75794": {
       "kind": "post",
       "key": "post/yzhums-com/75794",
-      "hash": "74c45ce9fae613a0fcc05900cb582e8bfec7c2ae857d19a1b809587000e90823",
+      "hash": "e2ee5d8f101dce6ae7978380d3087e1cceea2be94e65063b1f1384774eab7951",
       "title": "Cumulative Update Summary for Microsoft Dynamics 365 Business Central (September, 2026)",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:10.404Z",
+      "at": "2026-12-17T01:02:21.562Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2025-release-wave-1-v26",
-          "quote": "BC28 CU05 (28.5), BC27 CU11 (27.11) are released"
+          "topic": "topic/dev-itpro/administration/understand-business-central-online",
+          "quote": "cumulative updates for September 2026: BC29 is in public preview"
         }
       ]
     },
@@ -45113,18 +45085,14 @@
     "post/yzhums-com/75894": {
       "kind": "post",
       "key": "post/yzhums-com/75894",
-      "hash": "c50d0013e86efb5d8bc21f986bf25029644a68ae61243d0da1401ec09277d4b7",
+      "hash": "00607c8122286b69941f049426d7765a1bb9d2461bc927f0ecf87e9f77e84b0b",
       "title": "Business Central 2026 release wave 2 (BC29): Administrators can turn SIFT (SumIndexField Technology) indexes on/off",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:10.404Z",
+      "at": "2026-12-17T01:02:21.562Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "SIFT indexes optimize performance of FlowFields"
-        },
-        {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central",
-          "quote": "administrators to turn SIFT indexes on and off directly"
+          "topic": "topic/dev-itpro/performance",
+          "quote": "SIFT indexes optimize performance of FlowFields and query results"
         }
       ]
     },
@@ -45168,14 +45136,14 @@
     "post/yzhums-com/75960": {
       "kind": "post",
       "key": "post/yzhums-com/75960",
-      "hash": "750659456cd1ec62b1a7d12040cc2755123f561d29f212c1373e1a6544216a56",
+      "hash": "682113bbcada384512f5a3765fe58a577ae1fc2a17e5f539ddfca7291979f918",
       "title": "Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)",
       "source": "yzhums-com",
-      "at": "2026-11-27T01:01:30.405Z",
+      "at": "2026-12-17T01:02:21.562Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/customize-business-central",
-          "quote": "Administrators can clear all customized pages for a Business Central profile to return it to its original state"
+          "quote": "clear all customized pages for a Business Central profile to return it to its original state"
         }
       ]
     },
@@ -45603,10 +45571,10 @@
     "post/yzhums-com/76546": {
       "kind": "post",
       "key": "post/yzhums-com/76546",
-      "hash": "527fd8914864f66e5b527f25db3bba2927917e38e2190e7556a88029761570eb",
+      "hash": "0d67c8cc954ea16015b5ba480210b72fe6a9ed19671be96019df111564e7591f",
       "title": "Business Central 2026 release wave 2 (BC29): Cancelling a scheduled PTE update install (Next Major/Next Minor) in admin center",
       "source": "yzhums-com",
-      "at": "2026-10-26T08:15:10.404Z",
+      "at": "2026-12-17T01:02:21.562Z",
       "matches": []
     },
     "post/yzhums-com/76547": {
@@ -45644,18 +45612,18 @@
     "post/yzhums-com/76631": {
       "kind": "post",
       "key": "post/yzhums-com/76631",
-      "hash": "99a30631fe308f9be8eb9de13df8ed57224bc3d7849bf3ba8b6b07da7dd75649",
+      "hash": "11e5442ee0114dc9729aabb79074e5348feb3eb2cb8e9398b9169b0713e149a1",
       "title": "Major update of Dynamics 365 Business Central 2026 release wave 2 (BC29) is available for existing customers",
       "source": "yzhums-com",
-      "at": "2026-10-26T06:22:45.474Z",
+      "at": "2026-12-17T01:02:24.954Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "schedule their environment updates through the Business Central Admin Center"
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-2-v29",
+          "quote": "Dynamics 365 Business Central 2026 release wave 2 (BC29) is generally available"
         },
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2025-release-wave-1-v26",
-          "quote": "Business Central 2026 release wave 2 (BC29) is generally available"
+          "topic": "topic/dev-itpro/administration/admin-center",
+          "quote": "customers can now schedule their environment updates through the Business Central Admin Center"
         }
       ]
     },
@@ -45712,14 +45680,14 @@
     "post/yzhums-com/76760": {
       "kind": "post",
       "key": "post/yzhums-com/76760",
-      "hash": "bcfeb501632a19248ab210afaefbf34a926bd5238bfeb061e5c507498c51fe44",
+      "hash": "af1b39fd46483636ef40fd8efd03ca4753f42f2ab5e024117af7bae25c81a9ea",
       "title": "Dynamics 365 Business Central: How to import Change Log Setup (Table/Field) using Configuration Packages",
       "source": "yzhums-com",
-      "at": "2026-11-07T01:00:57.167Z",
+      "at": "2026-12-17T01:02:24.954Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data",
-          "quote": "The change log records direct user changes to data in the tables and fields"
+          "quote": "The change log records direct user changes to data in the tables and fields you choose to track"
         }
       ]
     },
@@ -45822,22 +45790,14 @@
     "post/yzhums-com/77046": {
       "kind": "post",
       "key": "post/yzhums-com/77046",
-      "hash": "ee0d6996f8017657f68ad4869ea9427659a6099c5d844051d9d5a25706d6d7e1",
+      "hash": "ac18406cd476745ed409932957ab1ccb4b21f762af4af0543de6e4a7a5861c95",
       "title": "Dynamics 365 Business Central: How to easily check users and their licenses (User Details)",
       "source": "yzhums-com",
-      "at": "2026-11-21T00:53:30.553Z",
+      "at": "2026-12-17T01:02:24.954Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-user-settings",
-          "quote": "User Details page provides a quick way to view all users and their assigned licenses"
-        },
-        {
-          "topic": "topic/dev-itpro/administration/entitlements-and-permissions",
-          "quote": "centralized view of user licensing information in one convenient location"
-        },
-        {
           "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
-          "quote": "view all users and their assigned licenses in Business Central"
+          "quote": "quick way to view all users and their assigned licenses in Business Central"
         }
       ]
     },
@@ -45858,44 +45818,32 @@
     "post/yzhums-com/77070": {
       "kind": "post",
       "key": "post/yzhums-com/77070",
-      "hash": "e05570bb46fed0316daccc7e034f2f7905db74181ec7c84afe564e110d0f1074",
+      "hash": "466ed68ed3efe58d5edb28f47c09bf4383f0a3c98e32729dcfc38d5e7ce5f9e0",
       "title": "Business Central 2026 release wave 2 (BC29): Match Production Database Configuration",
       "source": "yzhums-com",
-      "at": "2026-11-05T00:50:27.123Z",
+      "at": "2026-12-17T01:02:24.954Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/development-environment/work-in-sandboxes",
-          "quote": "temporarily aligns a sandbox environment's database settings with production"
+          "quote": "temporarily aligns a sandbox environment's database settings with production for 72 hours"
         },
         {
-          "topic": "topic/dev-itpro/performance",
-          "quote": "Enables more accurate performance testing using the Performance Toolkit"
-        },
-        {
-          "topic": "topic/dev-itpro/administration/cloud-migration-api/setup-cloud-migration",
-          "quote": "support cloud migration processes"
+          "topic": "topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client/performance-profiler",
+          "quote": "enables more accurate performance testing using the Performance Toolkit by providing the same Azure performance tier"
         }
       ]
     },
     "post/yzhums-com/77109": {
       "kind": "post",
       "key": "post/yzhums-com/77109",
-      "hash": "5fe4c625a092e7ec928954140789b74daf11f7ddaef317c4f2faf73154328935",
+      "hash": "7a9a509931c247d472515a63083ecbab0e54ba72117240a9899a201740f53026",
       "title": "Dynamics 365 Business Central Blog Series: Configuration Packages",
       "source": "yzhums-com",
-      "at": "2026-11-30T11:11:49.037Z",
+      "at": "2026-12-17T01:02:24.954Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/prepare-business-central",
-          "quote": "exporting and importing data, posting imported documents, showing all package errors"
-        },
-        {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data",
-          "quote": "bulk updates and deletes, viewing primary key fields"
-        },
-        {
-          "topic": "topic/dev-itpro/administration/onboard-your-customers",
-          "quote": "implementation; onboarding; bulk operations; sample data"
+          "topic": "topic/dev-itpro/implement-business-central-online/prepare-business-central/setup-with-configuration-packages",
+          "quote": "Configuration Packages. This is an index page that links to yzhums articles on Business Central Configuration Packages"
         }
       ]
     },
@@ -45998,11 +45946,16 @@
     "post/yzhums-com/77267": {
       "kind": "post",
       "key": "post/yzhums-com/77267",
-      "hash": "56656cf3f5b271f562387f6377a042d8c4b9ea61336d9243414fd60a819757cb",
+      "hash": "da950e698b8fe44d38b3deec2fb6b26c4a629b17951004f5bb71ab6e1defa14f",
       "title": "Dynamics 365 Business Central: New 28+ License Key for On-Premises (license key version update)",
       "source": "yzhums-com",
-      "at": "2026-11-13T00:57:16.012Z",
-      "matches": []
+      "at": "2026-12-17T01:02:24.954Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/business-central-on-premises/administration",
+          "quote": "Business Central On-Premises licensing changed effective October 1, 2026"
+        }
+      ]
     },
     "post/yzhums-com/77363": {
       "kind": "post",
@@ -46016,14 +45969,22 @@
     "post/yzhums-com/77475": {
       "kind": "post",
       "key": "post/yzhums-com/77475",
-      "hash": "b589d962c3cc83dd263ee4387c348316033a33e5d84d19e1cfe30c0fac8a8890",
+      "hash": "5a10ea79ae5f5c6cbe49477534dddb7f00c250190c3d92677aa4888fd244e3cf",
       "title": "Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365",
       "source": "yzhums-com",
-      "at": "2026-11-27T01:01:30.405Z",
+      "at": "2026-12-17T01:02:25.896Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/prepare-business-central",
-          "quote": "Business Central can automatically populate the Company Information page by pulling organization details from Microsoft 365"
+          "topic": "topic/business-central/business-functionality/company-hub",
+          "quote": "automatically populate the Company Information page by pulling organization details"
+        },
+        {
+          "topic": "topic/dev-itpro/integration/integrating-business-central-with-office",
+          "quote": "can automatically populate the Company Information page by pulling organization details from Microsoft 365"
+        },
+        {
+          "topic": "topic/dev-itpro/implement-business-central-online/prepare-business-central/setup-with-configuration-packages",
+          "quote": "Start from Settings, Assisted setup, Enter company details"
         }
       ]
     },
@@ -46126,14 +46087,18 @@
     "post/yzhums-com/77813": {
       "kind": "post",
       "key": "post/yzhums-com/77813",
-      "hash": "d931f65fe9b8d53110166645f041d1b8e51c248bd7cf8ccef0b709d2bfad1f6f",
+      "hash": "907bfc73765012ce75ee014bfc9177412916f0bf7c014d83c9843cc4fdbe25b4",
       "title": "Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)",
       "source": "yzhums-com",
-      "at": "2026-12-08T01:02:05.026Z",
+      "at": "2026-12-17T01:02:25.896Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "Admin Center Environments page now includes filtering options for name"
+          "quote": "Admin Center Environments page now includes filtering options"
+        },
+        {
+          "topic": "topic/dev-itpro/administration/understand-business-central-online/environment-types",
+          "quote": "Available filters include Name, Application Family, Type, and State"
         }
       ]
     },
@@ -46148,6 +46113,20 @@
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
           "quote": "Item substitution suggestions with Copilot are no longer available"
+        }
+      ]
+    },
+    "post/yzhums-com/77877": {
+      "kind": "post",
+      "key": "post/yzhums-com/77877",
+      "hash": "d2424ba3432bd0262599da219a386f28335b1008aeaf5226548888541a981493",
+      "title": "Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2026)",
+      "source": "yzhums-com",
+      "at": "2026-12-17T01:02:25.896Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-2-v29",
+          "quote": "December 2026 cumulative updates for Business Central: 29.2, 28.8 and 27.14"
         }
       ]
     },
@@ -46359,14 +46338,14 @@
     "video/-uAvdZAWWwI": {
       "kind": "video",
       "key": "video/-uAvdZAWWwI",
-      "hash": "fb06fa6f66b5a7a78fb102894a44d6028641d9cbfbdee4dc34eb2c5df5f36602",
+      "hash": "d2ce2667bef32a199577b17fefd542b76275b535b3832787dffeb3835417196c",
       "title": "Transfer Environments",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:54.597Z",
+      "at": "2026-12-17T01:02:07.037Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/understand-business-central-online",
-          "quote": "environment transfers between Entra tenants; Transfer scheduling; Pending transfer cancellation"
+          "topic": "topic/dev-itpro/administration/admin-center",
+          "quote": "environment transfers between Entra tenants; Transfer scheduling; Pending transfer"
         }
       ]
     },
@@ -46706,10 +46685,10 @@
     "video/22duXC6j_No": {
       "kind": "video",
       "key": "video/22duXC6j_No",
-      "hash": "62d5d3129f27364536d1655badf80d9822463a26e61b875d2770956d7e4d5bdb",
+      "hash": "87a581d52d55e9ca05a6e9ce2aa1f7821fc2f40176fa8c141220b9ab37bf1c0e",
       "title": "Manage all your Apps And Updates in Admin Center for Business Central",
       "source": "yt-hougaard",
-      "at": "2026-12-10T01:03:54.597Z",
+      "at": "2026-12-17T01:02:07.037Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/automation-api/extension",
@@ -46942,24 +46921,24 @@
     "video/3uVf6BEXt1w": {
       "kind": "video",
       "key": "video/3uVf6BEXt1w",
-      "hash": "155a1c0fcd4a62e0ddc91d344ac77c01ce6f60da91b2647475096f94b138f895",
+      "hash": "89b5a759544afe342876fcd772fb716142bc06741fa053c52bf4ed280e2a0318",
       "title": "Why Onboarding Experiences are Important",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:54.597Z",
+      "at": "2026-12-17T01:02:07.037Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/onboard-your-customers",
-          "quote": "Customer self-service onboarding; Template-based setup approach; Partner and solution matching"
+          "topic": "topic/dev-itpro/implement-business-central-online/prepare-business-central/setup-with-configuration-packages",
+          "quote": "Template-based setup approach; In-product learning and intuitive guidance"
         }
       ]
     },
     "video/3Xus5tm2xKI": {
       "kind": "video",
       "key": "video/3Xus5tm2xKI",
-      "hash": "703906b5f9bf14a940d4dfa7225dafd6f281741ae57270695f74e9162b6c4402",
+      "hash": "c0766737b4eb6b00789f2509e433145537266db5f7ad67515086464ea0151827",
       "title": "What's new: Manage PTEs in the Admin Center (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:54.597Z",
+      "at": "2026-12-17T01:02:07.037Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/automation-api/extension-upload",
@@ -47139,14 +47118,14 @@
     "video/564XMP2IyLM": {
       "kind": "video",
       "key": "video/564XMP2IyLM",
-      "hash": "1c0fe7b799d84591ba737c351f32c398ee1dbe5784c9f81fc8a9a0ecf1252bd7",
+      "hash": "d42bc497a0b7f47e3df3bf20c7a70e51b1fb1984b347a08cd80199592e81cca1",
       "title": "Use Retention Policies to Avoid Unnecessary Database Growth",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:54.597Z",
+      "at": "2026-12-17T01:02:07.037Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data",
-          "quote": "Retention Policies; Default Retention Policies; Filtered Retention Policies"
+          "quote": "retention policies; database growth; data archiving; automated deletion; data governance"
         }
       ]
     },
@@ -47203,10 +47182,10 @@
     "video/5GD8S3XzQmA": {
       "kind": "video",
       "key": "video/5GD8S3XzQmA",
-      "hash": "a4157cfd184759eeb00011050cd270532251cca9209ba484ae55906d70a28b43",
+      "hash": "598f2a9fced02bc56a173cec748f51a69df0ee0fe26d758c91f95605f0930760",
       "title": "Using the Spotlight Tour Element in Onboarding",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:54.597Z",
+      "at": "2026-12-17T01:02:07.037Z",
       "matches": []
     },
     "video/5GoAzII20L0": {
@@ -47362,14 +47341,14 @@
     "video/669rJN75L2g": {
       "kind": "video",
       "key": "video/669rJN75L2g",
-      "hash": "cd809ccf55668b5f49288449174a69dd4c58123a89883614ff7f306f1ff46a67",
+      "hash": "3d5441efaa5efdf9a3e768e1831e8347768b0ac981ce1e7ae5bc9ff3d96a2b31",
       "title": "Introducing: Tenant Discovery Endpoint (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:54.490Z",
+      "at": "2026-12-17T01:02:07.024Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/admin-center/admin-center-api",
-          "quote": "Tenant Discovery Endpoint; admin center api; manageable tenants; s2s authentication"
+          "quote": "tenant discovery endpoint; admin center api; manageable tenants; s2s authentication"
         }
       ]
     },
@@ -48420,10 +48399,10 @@
     "video/asSSBl8Cj34": {
       "kind": "video",
       "key": "video/asSSBl8Cj34",
-      "hash": "5d6a96f2b3751a93ec4e706f444e44d19719f0d3ff6cb10209e4e529cdb4a0f2",
+      "hash": "e57ba3bb7d96899d08ea21f7d400e69246e20f3006b993d05dc4cb39fc0ac17d",
       "title": "What's Cooking in Business Central: Replace Permission Sets Upon Import",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:55.240Z",
+      "at": "2026-12-17T01:02:07.528Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/automation-api/permission-set",
@@ -48529,14 +48508,14 @@
     "video/b-ixzwDS41c": {
       "kind": "video",
       "key": "video/b-ixzwDS41c",
-      "hash": "d44aff3ad0aab4a58694ed28a68b3d5df20a1f71267622c0c6281f7aca54a49a",
+      "hash": "6b68167fbadfd79654ba783d98856d2754b54100e9f03f3eae0a43c3c2fd85d9",
       "title": "What's New: Customer-Managed Encryption Key (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:56.221Z",
+      "at": "2026-12-17T01:02:07.378Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data",
-          "quote": "Customer-Managed Encryption Key (CMK); Purge Protection on Key Vaults"
+          "topic": "topic/dev-itpro/administration/understand-business-central-online",
+          "quote": "Customer-Managed Encryption Key; key vault; azure setup; data governance"
         }
       ]
     },
@@ -48698,10 +48677,10 @@
     "video/BlkW7VC52c0": {
       "kind": "video",
       "key": "video/BlkW7VC52c0",
-      "hash": "c81326dbd5fec7d07df476875ee5e3772953bf83639fd2cc4ea8eb8f39f4e4f5",
+      "hash": "58478f17d95702381e8b83626b05f8ca648e2965c2cd97d4349477038fdcac66",
       "title": "Copy Data Between Companies in Business Central (2 Built-In Methods You're Probably Missing)",
       "source": "yt-bcmusings",
-      "at": "2026-12-10T01:03:54.490Z",
+      "at": "2026-12-17T01:02:07.024Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/synchronize-master-data-across-companies",
@@ -49452,10 +49431,10 @@
     "video/DnZJ2iOgIjI": {
       "kind": "video",
       "key": "video/DnZJ2iOgIjI",
-      "hash": "32437b605a8cf1d73ee3fc1d0e4a82afa590c2a40c68aeac39364bc21f953fe4",
+      "hash": "f5c006d92a62c995387e8d903f667500fa42ed8e4f3e6967d9611e2207a6782c",
       "title": "What's New: Customer-Managed Encryption Key & Lockbox (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:54.490Z",
+      "at": "2026-12-17T01:02:07.024Z",
       "matches": []
     },
     "video/DpYJOkwKxTY": {
@@ -50245,14 +50224,14 @@
     "video/FzsedSHN6iA": {
       "kind": "video",
       "key": "video/FzsedSHN6iA",
-      "hash": "a22c379c641ca9447d000870ce19c6ffaf230da377ddbfc335e99e831085a4fd",
+      "hash": "74dfdf90ba83d00e34c661abf848891b7167e03eb960d65a2e490c0fce1bbeb1",
       "title": "What happens if you install all the apps in Business Central?",
       "source": "yt-hougaard",
-      "at": "2026-12-10T01:03:54.490Z",
+      "at": "2026-12-17T01:02:07.024Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/automation-api/extension",
-          "quote": "app installation; appsource; dependency resolution; installation duration"
+          "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
+          "quote": "app installation; appsource; dependency resolution; extension behavior"
         }
       ]
     },
@@ -50798,14 +50777,14 @@
     "video/HixajKEd-A4": {
       "kind": "video",
       "key": "video/HixajKEd-A4",
-      "hash": "6822250cb494a56b8c14466f4e36a77cec11a14f6b6844a0216b8597edc6020e",
+      "hash": "7f3e273a032534ed30ec9033a67d6703187820a78d63ad1b74b879ff461aca72",
       "title": "What's new: Match Production Database Configuration (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:54.490Z",
+      "at": "2026-12-17T01:02:07.024Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/administration/configuring-business-central-database",
-          "quote": "sandbox configuration; production database matching; admin center; environment management"
+          "topic": "topic/dev-itpro/development/development-environment/work-in-sandboxes",
+          "quote": "sandbox configuration; production database matching; environment management"
         }
       ]
     },
@@ -51749,13 +51728,13 @@
     "video/KA1vHd1hITY": {
       "kind": "video",
       "key": "video/KA1vHd1hITY",
-      "hash": "9d6c6df97f8f94fb310fed2ca469e51cbc0781ece9672a8c986e939a61bc558b",
+      "hash": "7ebe2a3d36557d3f70adcaba3cb785f38fc37a72ec41776f20bdd0a3428c016b",
       "title": "How to Install Business Central 29 On-Premises | Full Setup",
       "source": "yt-saurav",
-      "at": "2026-12-10T01:03:54.490Z",
+      "at": "2026-12-17T01:02:07.024Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/administration/configuring-business-central-server",
+          "topic": "topic/dev-itpro/business-central-on-premises/administration",
           "quote": "on-premises installation; setup wizard; component selection; service configuration"
         }
       ]
@@ -51812,14 +51791,14 @@
     "video/kAwI0EGSyls": {
       "kind": "video",
       "key": "video/kAwI0EGSyls",
-      "hash": "19ca90e76b0f9c45386e1cd04cce03d72db8484125c89905d1eb55850146438d",
+      "hash": "2e12cbd70f48a6d5b38ef9dbfb9be5206b6fd93cf65d7210d72a6fbdaa6d6d01",
       "title": "What's new: Governance & Administration (2024 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:56.221Z",
+      "at": "2026-12-17T01:02:07.378Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
-          "quote": "Customer lockbox for Business Central; Customer managed encryption keys; Auditing in Microsoft Purview"
+          "topic": "topic/dev-itpro/administration/understand-business-central-online",
+          "quote": "environment transfer; tenant consolidation; deleted environment recovery"
         }
       ]
     },
@@ -52026,14 +52005,14 @@
     "video/KNy2KujjheU": {
       "kind": "video",
       "key": "video/KNy2KujjheU",
-      "hash": "5145e56fa0bf878b5bd088c296ecca516da059b2187fa3aba38c88ba1ccf585b",
+      "hash": "cb506712db95cb0e29124d5ded5847cd58a8619eaabb4d3766827c0aca242b56",
       "title": "What's new: Database Export Enhancements (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:55.240Z",
+      "at": "2026-12-17T01:02:07.528Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "Database export reliability improvements; Exports on operations page"
+          "quote": "Database export; admin center; operations page; reliability; visibility"
         }
       ]
     },
@@ -52310,14 +52289,14 @@
     "video/LerAo-GGl8U": {
       "kind": "video",
       "key": "video/LerAo-GGl8U",
-      "hash": "70e03a238098217577ec9b1fd371c4ec3cd9869aba4b11a24810eae905b615db",
+      "hash": "5a0d056b53cf2b73a4534a097f89eaf4ee28c6d2812dce40896dc36b1aa11f64",
       "title": "Microsoft presents: Next level administration skills with the admin MCP server and agents",
       "source": "yt-mibuso",
-      "at": "2026-12-10T01:03:55.240Z",
+      "at": "2026-12-17T01:02:07.528Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "Admin MCP Server for Business Central; Model Context Protocol (MCP) Fundamentals"
+          "quote": "Admin MCP Server for Business Central; Model Context Protocol (MCP)"
         }
       ]
     },
@@ -52342,10 +52321,10 @@
     "video/lk1YJKOmHyI": {
       "kind": "video",
       "key": "video/lk1YJKOmHyI",
-      "hash": "5eb55d4aed83db9a6b5cfff0f4ce019d16b744062b6f167722f5b15b563a6f7c",
+      "hash": "790ada67be8d1df44e557071cad40ec958dd7bc11c5bef8d6cf064bd1503e4a9",
       "title": "What's New: Auditing In Purview (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:56.221Z",
+      "at": "2026-12-17T01:02:07.378Z",
       "matches": []
     },
     "video/LKt0K-EdiX0": {
@@ -53245,14 +53224,14 @@
     "video/NwMLT-k6J6Q": {
       "kind": "video",
       "key": "video/NwMLT-k6J6Q",
-      "hash": "25cfe1a1267616adfe7603cc0a4a25f7619aa57ae5c8a7f8593a1ec0f8e59bdb",
+      "hash": "bd447c28f8b6d067b9dd33a382d8b80ff4631342ab5030be3cf2c07b8dc7f16f",
       "title": "What's New: Creating Customer Centric Onboarding Experiences (2023 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:55.240Z",
+      "at": "2026-12-17T01:02:07.528Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/onboard-your-customers",
-          "quote": "Questionnaire-driven trial personalization; App loading based on prospect profile"
+          "topic": "topic/business-central/development-and-administration/customize-business-central",
+          "quote": "Questionnaire-driven trial personalization; Assisted setup; Spotlight tour"
         }
       ]
     },
@@ -53484,16 +53463,11 @@
     "video/OszitKuf8t0": {
       "kind": "video",
       "key": "video/OszitKuf8t0",
-      "hash": "188b4de10d540477f9dc0dd788f8734dc5f1426523435d2812fb4483ad8daaf1",
+      "hash": "8451f548d33838557e628adefd2b8cbb9cf4653d0fd2b03def560a2fbfbb7acd",
       "title": "What's Cooking in Business Central: Limiting the Available Product Languages",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:55.240Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-user-settings",
-          "quote": "Allowed languages administration"
-        }
-      ]
+      "at": "2026-12-17T01:02:07.528Z",
+      "matches": []
     },
     "video/OvI9jaA1mJY": {
       "kind": "video",
@@ -54398,14 +54372,14 @@
     "video/qwEnuR0vgYo": {
       "kind": "video",
       "key": "video/qwEnuR0vgYo",
-      "hash": "57a70bcb1bc94904632b83e74d6e7187500c7fad7e072e97700f1bcc79d0eb7a",
+      "hash": "c25aa16076c34141fdaa0d6ffd7f9100cd5a9787f9dad7c4a3fafc0e19bb5111",
       "title": "Business Central 29.0 Is GA: New Environment",
       "source": "yt-saurav",
-      "at": "2026-12-10T01:03:56.221Z",
+      "at": "2026-12-17T01:02:07.378Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/understand-business-central-online",
-          "quote": "Version 29.0 General Availability; Environment Creation Wizard; Localization Selection in Environment Setup"
+          "topic": "topic/dev-itpro/administration/understand-business-central-online/environment-types",
+          "quote": "environment creation; version 29.0 ga; sandbox production setup; localization"
         }
       ]
     },
@@ -55571,14 +55545,18 @@
     "video/U1dAdtUjidc": {
       "kind": "video",
       "key": "video/U1dAdtUjidc",
-      "hash": "f1feb58ebcfa1e28734b81e62b25e1fb6aabc1724c1978d6a2e042774b077dac",
+      "hash": "d06f6ed6e8c736b87200580bcf7ad5fc1c7f10fe916bda5d6fd9d9e4cc16d2f2",
       "title": "What's New: Admin Center MCP Server (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:55.240Z",
+      "at": "2026-12-17T01:02:07.528Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
           "quote": "Admin Center MCP Server; Environment Management via Natural Language"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
+          "quote": "Admin Center MCP Server; Environment management; extension management"
         }
       ]
     },
@@ -55873,14 +55851,14 @@
     "video/uv2NsSD5P7U": {
       "kind": "video",
       "key": "video/uv2NsSD5P7U",
-      "hash": "1fb2dee97cc553dc8a53d4158a576948bcae3c6a93f5c4962bcddb6f75d3343e",
+      "hash": "78a5ef8caa3f92cbf806d523e7a94fdde442a9f29916a67d5ad061d1f311796a",
       "title": "What's New:  Flexible Update Management (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:56.221Z",
+      "at": "2026-12-17T01:02:07.378Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
-          "quote": "5-month update period for major releases; Shortened grace period with weekly attempts; Enforced update period"
+          "topic": "topic/dev-itpro/administration/understand-business-central-online",
+          "quote": "update management; major versions; minor updates; grace period; enforced updates"
         }
       ]
     },
@@ -56738,14 +56716,14 @@
     "video/wPEZ3U5j4zw": {
       "kind": "video",
       "key": "video/wPEZ3U5j4zw",
-      "hash": "a43db6756de7e9e338618f1822a3de1ebff99a57d4eb3b6ec432bf6b3d12ae52",
+      "hash": "aa52408b853f34ead3eddc17a21fad1b2d1dffe95dee41fd53e60144343bf94f",
       "title": "What's New: Flexible Update Management (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:56.221Z",
+      "at": "2026-12-17T01:02:07.378Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
-          "quote": "Flexible update management - General availability; Five-month update period with fixed end date"
+          "topic": "topic/dev-itpro/administration/understand-business-central-online",
+          "quote": "flexible update management; Five-month update period with fixed end date"
         }
       ]
     },
@@ -57294,14 +57272,14 @@
     "video/y4yexz_hWPc": {
       "kind": "video",
       "key": "video/y4yexz_hWPc",
-      "hash": "d9eb47e75317de684ad4807426d5c95d6167bf535ad2fa2a0d1d53d5ca55f18d",
+      "hash": "ff55db21abbb79ec42c55bcd95549dfb98b2c781d4b09c76c357e0b343470ca7",
       "title": "#BCTalent in APAC: Bridging the Talent Gap Together",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:56.370Z",
+      "at": "2026-12-17T01:02:07.073Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/onboard-your-customers",
-          "quote": "talent acquisition; team scaling; consultant training; enablement strategy"
+          "topic": "topic/business-central/development-and-administration/customize-business-central",
+          "quote": "talent acquisition; team scaling; consultant training; enablement"
         }
       ]
     },
@@ -57317,10 +57295,10 @@
     "video/y8WfOiJYDPs": {
       "kind": "video",
       "key": "video/y8WfOiJYDPs",
-      "hash": "3a88f5a80f0284bc02872fbbbaec4b476e3d66b339ff8148f336d77dd27d09bc",
+      "hash": "5871bacc7f7d16c6df4e61c3ada4c7ea57b3cc4264ec422fd1fe8a60426f682b",
       "title": "#BCTalent Stories: GraVoc",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:56.370Z",
+      "at": "2026-12-17T01:02:07.073Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/migrate-to-business-central-online",
@@ -57842,11 +57820,16 @@
     "video/zqrqKLdFvr0": {
       "kind": "video",
       "key": "video/zqrqKLdFvr0",
-      "hash": "02223298bbaa7172c7f99d995715d75c1e25512cfb944074e0da34d64de6340d",
+      "hash": "3bfd9da2705ec1b9d14350dca3236a741af71f601bc778f825528672bcd3a702",
       "title": "Introduction to Business Central (2025)",
       "source": "yt-microsoft",
-      "at": "2026-12-10T01:03:56.370Z",
-      "matches": []
+      "at": "2026-12-17T01:02:07.073Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports",
+          "quote": "kpis; role centers; role-based home pages; Activity overview"
+        }
+      ]
     },
     "video/zt9_HEmPKNg": {
       "kind": "video",

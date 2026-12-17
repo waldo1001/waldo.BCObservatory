@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:21:46.099Z"
   flags: []
 generated:
-  at: "2026-10-25T17:55:54.196Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -89,6 +89,7 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/dvlprlife-com/https-www-dvlprlife-com-2026-11-november-2026-cumulative-updates-for-dynamics-365-business-central--702bed97e1
     - post/gerardorenteria-blog/10921
   guidelines: []
 learn_toc_path:
@@ -103,7 +104,7 @@ coverage:
   learn: 8
   code: 0
   video: 0
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: d0afa03f42cfe1c8a88b9d1c99b55f1825ab3abee5c7029d5d0ae8e1c268f1d9
@@ -151,6 +152,7 @@ The subtopic "Upgrade application and data" holds the step-by-step paths for unm
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [November 2026 Cumulative Updates for Dynamics 365 Business Central](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-11-november-2026-cumulative-updates-for-dynamics-365-business-central--702bed97e1.md) (community post): "Three cumulative updates released in November 2026 for different on-premises versions"
 - [(2025 MAY) Cumulative Updates for Business Central](../../../../posts/gerardorenteria-blog/10921.md) (community post): "Cumulative updates for Business Central replace previously released updates across multiple versions"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

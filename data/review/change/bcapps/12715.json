@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/12715",
+  "input_hash": "dba8b94735f3f60cbdd85f4f1dafb3b096aa7238f286e748168d597d9e9f1077",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-17T01:04:57.293Z",
+  "issues": [
+    "Key point calls the files exact copies; the description only says they are compiler-token equivalent to W1."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022439,
+    "changes_in_call": 6
+  }
+}

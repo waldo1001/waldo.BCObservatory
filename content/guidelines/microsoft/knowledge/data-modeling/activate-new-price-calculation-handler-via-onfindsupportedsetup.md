@@ -18,7 +18,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:12:05.954Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 7278253390eca671a7f9925b92a26b37aaf90a4d
@@ -125,7 +125,7 @@ Calculation Setup"` row; `FindSetup` resolves that before it ever checks
 
 See sample: [`activate-new-price-calculation-handler-via-onfindsupportedsetup.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/data-modeling/activate-new-price-calculation-handler-via-onfindsupportedsetup.good.al).
 
-For designing a pricing feature end to end, start from [plan a custom pricing rule](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-a-custom-pricing-rule.md).
+For designing a pricing feature end to end, start from [plan a custom pricing rule](../feature-design/plan-a-custom-pricing-rule.md).
 
 ## Anti Pattern
 

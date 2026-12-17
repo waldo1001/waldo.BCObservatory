@@ -2,7 +2,7 @@
 id: source/yzhums-com
 type: source
 title: Dynamics 365 Lab - Yun Zhu
-summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 419 posts in the knowledge base, 2025-04-28 to 2026-12-12, mostly about development, administration, platform."
+summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 420 posts in the knowledge base, 2025-04-28 to 2026-12-15, mostly about development, administration, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T00:16:07.874Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: a79415e83750fc3bc0a6db8b8ccb9b65db5f2d6c370ac45b8435718c77a898dd
+  input_hash: 35c63d90c128e8067b81fd3dace9f010cbaef01376916f2e5310710ad23e2c97
 evidence:
   - kind: blog
     url: https://yzhums.com
@@ -452,6 +452,7 @@ links:
     - post/yzhums-com/77838
     - post/yzhums-com/70625
     - post/yzhums-com/77877
+    - post/yzhums-com/77891
   guidelines: []
 source_id: yzhums-com
 kind: blog
@@ -459,7 +460,7 @@ url: https://yzhums.com
 author: Yun Zhu
 mvp: true
 full_text: false
-item_count: 419
+item_count: 420
 footprint:
   systems:
     - id: development
@@ -522,12 +523,12 @@ footprint:
       weight: 5
   features: []
 first_item: "2025-04-28"
-last_item: "2026-12-12"
+last_item: "2026-12-15"
 ---
 
 # Dynamics 365 Lab - Yun Zhu
 
-> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 419 posts in the knowledge base, 2025-04-28 to 2026-12-12, mostly about development, administration, platform.
+> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 420 posts in the knowledge base, 2025-04-28 to 2026-12-15, mostly about development, administration, platform.
 
 [https://yzhums.com](https://yzhums.com) · blog · tier community
 
@@ -558,10 +559,11 @@ Items per quarter, oldest first:
 - 2026-Q1: **************************************** 68
 - 2026-Q2: **************************************** 54
 - 2026-Q3: **************************************** 71
-- 2026-Q4: **************************************** 49
+- 2026-Q4: **************************************** 50
 
 ## Most recent
 
+- [Dynamics 365 Business Central 2026 wave 2 (BC29.2): Use approval workflows with Fixed Asset Journals](../posts/yzhums-com/77891.md) (2026-12-15)
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2026)](../posts/yzhums-com/77877.md) (2026-12-12)
 - [Dynamics 365 Business Central: How to check whether a field is a Normal field via AL (IsNormalField)](../posts/yzhums-com/70625.md) (2026-12-11)
 - [Dynamics 365 Business Central: Item substitution suggestions with Copilot are no longer available (Starting December 2, 2026)](../posts/yzhums-com/77838.md) (2026-12-09)
@@ -581,6 +583,5 @@ Items per quarter, oldest first:
 - [Business Central 2027 wave 1 (BC30): Remove ability to expose a Microsoft page as an OData endpoint (Disable OData web services on Microsoft UI pages)](../posts/yzhums-com/77505.md) (2026-11-18)
 - [Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365](../posts/yzhums-com/77475.md) (2026-11-17)
 - [Business Central 2026 release wave 2 (BC29.1): Use batch totals for payment journals](../posts/yzhums-com/77363.md) (2026-11-13)
-- [Business Central 2026 release wave 2 (BC29.1): Data mirroring to Microsoft Fabric (No APIs or OData Needed)](../posts/yzhums-com/77184.md) (2026-11-12)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

@@ -2,7 +2,7 @@
 id: topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise/replicate-data
 type: topic
 title: Replicate data
-summary: Data replication in cloud migration from Business Central on-premises to Business Central online. It answers questions about how the replication pipeline works, how to run a replication, and how to monitor, pause, abandon, diagnose or rerun a migration.
+summary: Data replication for cloud migration from Business Central on-premises (and Dynamics GP/SL) to Business Central online. It answers how replication works (pipeline, large and small table flows, change tracking) and how to run, monitor, pause, abandon, or rerun it.
 tier: official
 language: en
 review:
@@ -11,11 +11,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 76ffe67af4be45d9c64c0f02613763dc34aaf1ffb9666c4c0b2282b0b20e3fcd
+  input_hash: 42e71c2097f2c938cfafd95a1039b8416aaa6bf6ae7e848d2a75808ed7960ddf
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-data-replication
@@ -27,7 +27,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-data-replication-run
     title: Run and Manage Cloud Migration Data Replication
-    date: "2026-11-17"
+    date: "2026-12-15"
     commit: null
     t: null
     quote: null
@@ -64,28 +64,28 @@ narrative: generated
 
 # Replicate data
 
-> Data replication in cloud migration from Business Central on-premises to Business Central online. It answers questions about how the replication pipeline works, how to run a replication, and how to monitor, pause, abandon, diagnose or rerun a migration.
+> Data replication for cloud migration from Business Central on-premises (and Dynamics GP/SL) to Business Central online. It answers how replication works (pipeline, large and small table flows, change tracking) and how to run, monitor, pause, abandon, or rerun it.
 
 Path: [Implement Business Central online](../../../implement-business-central-online.md) > [Migrate to Business Central online](../../migrate-to-business-central-online.md) > [Migrate from Business Central on-premises](../migrate-from-business-central-on-premise.md) > Replicate data · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers the replication step of a cloud migration, after setup is done. It has two pages: one explains how replication works, the other explains how to run and manage it.
+This section covers the data replication step of a cloud migration, after the migration has been set up. It has two pages: an overview of how replication works, and a task-oriented page on running and managing it.
 
-The overview page describes the replication pipeline and the table-based copying flows, which include a large table flow and a small table flow. It also mentions Azure blob storage, the self-hosted integration runtime, company initialization, and change tracking for later runs.
+The overview explains the replication pipeline, the table-based copying flows for large and small tables, the use of Azure Blob Storage and a self-hosted integration runtime, company initialization, and change tracking that applies to subsequent runs.
 
-The second page is the practical guide. It covers running data replication, doing a diagnostics run, watching progress in the migration log, pausing or abandoning a migration, and rerunning replication. Read the overview first to understand the flow, then use the run and manage page for the hands-on work and for troubleshooting.
+The run and manage page covers the practical steps: diagnostic runs, running replication, monitoring progress in the migration log, troubleshooting, and controlling the migration lifecycle. Start with the overview to understand the flow, then use the run and manage page when you are ready to execute.
 
 ## Key points
 
-- Replication copies on-premises data to Business Central online after cloud migration setup is complete.
-- The pipeline uses table-based copying flows, with separate large table and small table flows.
-- Azure blob storage and the self-hosted integration runtime are part of the replication architecture.
-- Company initialization is part of the process, and change tracking supports subsequent runs.
-- A diagnostics run can be used to check the migration before or during replication.
+- Replication copies on-premises data to Business Central online after cloud migration setup is done.
+- The overview describes separate large table and small table flows.
+- Azure Blob Storage and a self-hosted integration runtime are part of the replication pipeline.
+- Company initialization is part of the process, and change tracking is used for subsequent runs.
+- A diagnostic run can be executed before the actual data replication.
 - Progress is monitored through the migration log.
-- A migration can be paused or abandoned, and data replication can be rerun.
-- The run and manage page also covers troubleshooting.
+- The migration lifecycle can be controlled: pause migration, abandon migration, or rerun data replication.
+- The run and manage page also applies to migrations from Dynamics GP/SL databases.
 
 ## Learn pages
 
@@ -99,13 +99,14 @@ The second page is the practical guide. It covers running data replication, doin
   - If change tracking retention period expires, the entire table is fully replicated again.
   - In the observatory: [Page 40015 "Hybrid Companies List"](../../../../../objects/page/40015.md), [Page 40063 "Cloud Migration Management"](../../../../../objects/page/40063.md)
 - [Run and Manage Cloud Migration Data Replication](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-data-replication-run): Learn how to run and monitor cloud migration data replication from an on-premises database to Business Central online and resolve replication errors.
-  - Prerequisite: Cloud migration must be set up before running data replication.
-  - Prerequisite: User must have SUPER permission set in online environment.
-  - Step: Before replication, run a diagnostic run to identify and fix issues without migrating data.
-  - Step: Open Cloud Migration Management page and select Run data replication to start replicating data.
-  - Generally only changed data is replicated on reruns; this makes subsequent replications faster than initial migration.
-  - Pause migration or Abandon migration cannot stop in-progress replication; must wait for completion first.
-  - Migrated data remains in online database after pausing or abandoning migration.
+  - Prerequisite: Complete cloud migration setup for Business Central on-premises, Dynamics GP, or Dynamics SL.
+  - Permissions: You must have the SUPER permission set in the online environment.
+  - Step: Open Cloud Migration Management page and select Create diagnostic run to identify and fix issues before replication.
+  - Step: Open Cloud Migration Management page, select Run data replication, then select Yes to start replicating data.
+  - Monitor replication progress on Cloud Migration Management page by checking Migration Log list and status fields.
+  - When rerunning data replication, only data changed since the last replication is replicated.
+  - Cannot use Pause migration or Abandon migration to stop in-progress replication; must wait for all in-progress migrations to finish.
+  - Pause or Abandon migration disables cloud migration; must run cloud migration setup again to migrate later.
   - In the observatory: [Page 40063 "Cloud Migration Management"](../../../../../objects/page/40063.md)
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.

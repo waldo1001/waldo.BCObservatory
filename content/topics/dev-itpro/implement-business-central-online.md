@@ -2,20 +2,20 @@
 id: topic/dev-itpro/implement-business-central-online
 type: topic
 title: Implement Business Central online
-summary: "Implementing Business Central online: planning guides for the implementation lifecycle, business process mapping, and migration of on-premises data. It answers how to plan and scope a project, which process areas to configure, and which migration path to use."
+summary: "Implementing Business Central online: planning guides, the Success by Design lifecycle, initial setup and add-in deployment, user onboarding tools, and migration of on-premises data to the cloud. It answers how to plan, scope, prepare, onboard and migrate."
 tier: official
 language: en
 review:
-  state: reviewed
-  by: opus
-  at: "2026-12-14T00:44:17.021Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-16T01:07:55.971Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: fdb3803b40dd8f220cdffdd8a08a03fbd633adc0664bb28e265870d26e7aa7c7
+  input_hash: 1f0c3c92fc8057dc4f19eab135a6d992230cf668b985015081af6b543a46eb02
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-align-table-definitions
@@ -132,7 +132,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-finish-gp
     title: Complete Dynamics GP Migration to Business Central
-    date: "2026-11-17"
+    date: "2026-12-15"
     commit: null
     t: null
     quote: null
@@ -154,6 +154,13 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuration-packages-faq
     title: Configuration Package FAQ for Business Central
     date: "2026-12-14"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/onboarding-signupcontext
+    title: Create customer-centric onboarding experiences with the SignupContext parameter.
+    date: "2025-01-30"
     commit: null
     t: null
     quote: null
@@ -186,13 +193,6 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-deploy-tenant-customization
-    title: Deploying a tenant customization
-    date: "2025-01-08"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-gp-configure-companies
     title: Dynamics GP Company Migration Configuration
     date: "2026-11-17"
@@ -216,7 +216,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-gp-overview
     title: Dynamics GP Migration to Business Central Online
-    date: "2026-11-17"
+    date: "2026-12-15"
     commit: null
     t: null
     quote: null
@@ -256,13 +256,6 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/feature-management
-    title: Enabling Upcoming Features Ahead of Time
-    date: "2026-10-23"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/cloud-migration-estimate-compressed-data-size
     title: Estimate Compressed Data Size for Business Central Online
     date: "2026-11-17"
@@ -284,15 +277,22 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-manage
-    title: Manage Business Central Cloud Migration
-    date: "2026-11-17"
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/onboarding-checklist
+    title: Get Users Started with the Checklist
+    date: "2025-01-30"
     commit: null
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-manage-gp
-    title: Manage Dynamics GP Cloud Migration in Business Central
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-gp-how-it-works
+    title: How Dynamics GP Cloud Migration Works
+    date: "2026-12-15"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-manage
+    title: Manage Business Central Cloud Migration
     date: "2026-11-17"
     commit: null
     t: null
@@ -302,7 +302,6 @@ links:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/business-processes
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/apply-guidance
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/overview
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/customer-signup
   objects:
     - object/page/1340
     - object/page/1480
@@ -321,6 +320,7 @@ links:
   features: []
   topics:
     - topic/dev-itpro/implement-business-central-online/prepare-business-central
+    - topic/dev-itpro/implement-business-central-online/onboard-users
     - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online
   localizations: []
   videos: []
@@ -332,6 +332,7 @@ toc_file: dev-itpro/TOC.md
 parent: null
 children:
   - topic/dev-itpro/implement-business-central-online/prepare-business-central
+  - topic/dev-itpro/implement-business-central-online/onboard-users
   - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online
 coverage:
   learn: 67
@@ -355,45 +356,44 @@ bc_forms:
   - 8615
   - 8620
   - 8632
-member_hash: 7de4c0a7a9e2ca87b67292e2fb892db4d77497a7a67d01c2dab36b359750468d
+member_hash: 89a12f1ef60bbcc0460e9c1af1a418dd6911f0d0117c268a8e79e6084609e57f
 narrative: generated
 ---
 
 # Implement Business Central online
 
-> Implementing Business Central online: planning guides for the implementation lifecycle, business process mapping, and migration of on-premises data. It answers how to plan and scope a project, which process areas to configure, and which migration path to use.
+> Implementing Business Central online: planning guides, the Success by Design lifecycle, initial setup and add-in deployment, user onboarding tools, and migration of on-premises data to the cloud. It answers how to plan, scope, prepare, onboard and migrate.
 
-Path: Implement Business Central online · tier official · system none · narrative reviewed (checked by Opus)
+Path: Implement Business Central online · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers the work of taking Business Central online from planning to go-live. Three guides sit at the top level: an implementation lifecycle guide built on the Success by Design framework, a business process planning guide, and an implementation and migration guide that ties planning, data migration, testing and go-live preparation together.
+This section is for practitioners and partners who plan and run a Business Central online implementation, whether it is a new setup, a replacement of another application, or a migration of an existing solution. Three own guides frame the work: a business process planning guide, an implementation and migration guide, and an implementation lifecycle guide.
 
-The lifecycle guide is the best starting point for the overall journey. It runs through the stages Discover, Initiate, Implement, Prepare and Operate. The process planning guide helps you decide scope. It maps Dynamics 365 catalog processes to functional areas such as finance, purchasing, sales, inventory, manufacturing, projects and service management, and it helps you define acceptance criteria. The implementation and migration guide links to business process setup and administrative tasks.
+The lifecycle guide uses the Success by Design framework with the stages Discover, Initiate, Implement, Prepare, and Operate. The process planning guide maps Dynamics 365 catalog processes to functional areas and helps define scope and acceptance criteria. The implementation and migration guide ties planning, data migration, testing, and go-live preparation together.
 
-The subtopic Migrate to Business Central online (47 pages) goes deeper on moving on-premises data. It covers the supported source systems, custom SQL migrations, how the cloud migration tool is set up and run, an FAQ, and troubleshooting. Use it once you have chosen a migration path during planning.
+Three subtopics cover the detail. Prepare Business Central covers setup tasks, configuration packages, and Excel and Outlook add-in deployment. Onboard users covers the Welcome banner, checklists, teaching tips, and tours. Migrate to Business Central online covers moving data from on-premises systems and custom SQL sources. Start with the lifecycle guide, then move to the subtopic that matches your current stage.
 
 ## Key points
 
-- The Implementation Lifecycle Guide uses the Success by Design framework with the stages Discover, Initiate, Implement, Prepare and Operate.
-- The Business Process Planning Guide maps Dynamics 365 catalog processes to Business Central areas: finance, purchasing, sales, inventory, manufacturing, projects and service management.
-- The process planning guide supports scope and acceptance criteria definition, gap analysis, end-to-end scenarios and data migration planning.
-- The Implementation and Migration Guide covers environment planning, user permissions, testing strategy and go-live preparation.
-- Supported migration sources are Business Central, Dynamics NAV, GP, SL and C5, and custom SQL migrations are also covered.
-- The migration subtopic explains how the cloud migration tool is set up and run, and it includes an FAQ and troubleshooting for common problems.
-- Start with the lifecycle guide for the overall plan, then use the process planning guide for scope and the migration subtopic for data moves.
+- The Implementation Lifecycle Guide structures work with Success by Design: Discover, Initiate, Implement, Prepare, Operate.
+- The Business Process Planning Guide maps Dynamics 365 catalog processes to finance, purchasing, sales, inventory, manufacturing, projects, and service management, and supports scope, acceptance criteria, and gap analysis.
+- The Implementation and Migration Guide covers environment planning, user permissions, testing strategy, data migration, and go-live preparation.
+- Prepare Business Central covers setup tasks, configuration packages, Excel and Outlook add-in deployment, network preparation for the Excel Add-In, and the Recommended Apps extension.
+- Onboard users covers the Welcome banner, checklist, teaching tips, in-app tours, SignupContext trials, onboarding telemetry, and recommended apps.
+- Migrate to Business Central online covers migration from Business Central, Dynamics NAV, GP, SL, C5, and custom SQL sources, including running, monitoring, and troubleshooting a cloud migration.
 
 ## Subtopics
 
-- [Prepare Business Central](implement-business-central-online/prepare-business-central.md) (16 pages)
-- [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md) (47 pages)
+- [Prepare Business Central](implement-business-central-online/prepare-business-central.md) (10 pages)
+- [Onboard users](implement-business-central-online/onboard-users.md) (7 pages)
+- [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md) (48 pages)
 
 ## More Learn pages
 
 - [Business Central Business Process Planning Guide](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/business-processes): Map Dynamics 365 business processes to Business Central capabilities, assess standard functionality, and define the setup and tests your implementation needs.
 - [Business Central Implementation and Migration Guide](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/apply-guidance): Plan your Business Central implementation or migration, connect your business processes, prepare for go-live, and find guidance to operate your solution.
 - [Business Central Implementation Lifecycle Guide](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/implement/overview): Plan a Business Central implementation or migration, define project responsibilities, test your processes, and prepare your users and support team for go-live.
-- [Trials and sign-ups for Business Central online](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/customer-signup): Learn how to let prospects try out a Business Central trial, and how you can configure and extend their trial experience.
 
 ## Business Central pages and reports
 

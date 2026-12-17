@@ -8,11 +8,11 @@
   ],
   "summary": "Agent consumption tracking adopts the platform's V2 APIs for summaries and quotas, replacing temporary raw-log readers while preserving V1 fallback and existing public signatures.",
   "key_points": [
-    "Uptakes platform V2 consumption summaries and quota APIs instead of raw-log readers",
-    "Uses Agent Utilities to calculate consumed Copilot credits with generation awareness",
-    "Moves Agent Task Consumption page to access-controlled virtual table with Credit Source",
-    "Skips quota percentage display when external quota is unavailable to avoid false warnings",
-    "Delegates row access enforcement to platform instead of building AL filters"
+    "Replaces temporary raw-log readers with platform V2 consumption summaries and quota APIs, keeping V1 fallback and public signatures",
+    "Task credit totals delegated to generation-aware Agent Utilities.GetConsumedCopilotCredits",
+    "Page 4302 now reads the access-controlled Agent Task Consumption virtual table, shows Credit Source and drops entry-count fields",
+    "Notification skips quota percentage when external quota is unavailable to avoid false warnings",
+    "Platform enforces row access instead of an AL GUID filter; no-agent-access error kept for non-administrators"
   ],
   "change_kind": "refactor",
   "behavior_change": true,

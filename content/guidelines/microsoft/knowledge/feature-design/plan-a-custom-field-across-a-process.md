@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:13:46.571Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: dec297e9e1e77a382619f396fc4ce2852bfaffea
@@ -117,11 +117,11 @@ Then settle the rows every field shares, whatever the process:
 | Header to lines | Existing lines and lines added later | [propagate header fields](../sales-purchase/propagate-sales-and-purchase-header-fields-to-lines.md) |
 | Copy document | Whether the field flows back, and recalculated lines | [recalculate drops line fields](../sales-purchase/copy-document-recalculate-lines-drops-custom-line-fields.md), [full path of a sales field](../sales-purchase/plan-the-full-path-of-a-custom-sales-field.md) |
 | Archive and restore | Archive tables mirror the field; restore revalidates it | [restore revalidates](../sales-purchase/restore-archived-sales-document-revalidates-custom-fields.md), [mirror sales fields](../sales-purchase/mirror-sales-fields-on-every-transferfields-target.md) |
-| Price list lines | Fields of the applied price line, worksheets and copied lines | [plan a custom pricing rule](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-a-custom-pricing-rule.md), [OnAfterSetPrice](../pricing/copy-applied-price-list-line-fields-in-onaftersetprice.md), [worksheet and copy lines](../pricing/price-worksheet-and-copy-lines-carry-custom-fields-by-field-number.md) |
+| Price list lines | Fields of the applied price line, worksheets and copied lines | [plan a custom pricing rule](plan-a-custom-pricing-rule.md), [OnAfterSetPrice](../pricing/copy-applied-price-list-line-fields-in-onaftersetprice.md), [worksheet and copy lines](../pricing/price-worksheet-and-copy-lines-carry-custom-fields-by-field-number.md) |
 | Checks before posting | Where a required value is enforced | [validate before posting or release](../sales-purchase/validate-sales-and-purchase-documents-before-posting-or-release.md) |
 | After-posting hook | One rule per posting routine: commit, preview and parameters | [choose the after-posting hook](../sales-purchase/choose-the-after-posting-hook-per-posting-routine.md), [OnAfterPostSalesDoc](../sales-purchase/onafterpostsalesdoc-runs-after-the-posting-commit.md), [OnAfterPostPurchaseDoc](../sales-purchase/onafterpostpurchasedoc-has-no-previewmode-parameter.md) |
 | Posted entries | Fill entries during posting, never by modifying them afterwards | [do not modify posted ledger entries](../finance/do-not-modify-or-delete-posted-ledger-entries.md) |
-| API exposure | Whether the field appears on an API page, and in which version | [plan API exposure](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-api-exposure-and-background-sync.md), [version by adding](../web-services/version-apis-by-adding-not-mutating-published-versions.md) |
+| API exposure | Whether the field appears on an API page, and in which version | [plan API exposure](plan-api-exposure-and-background-sync.md), [version by adding](../web-services/version-apis-by-adding-not-mutating-published-versions.md) |
 | Upgrade back-fill | Existing rows and posted history keep blank unless upgrade code fills them | [InitValue does not back-fill](../upgrade/initvalue-does-not-update-existing-rows.md), [DataTransfer](../upgrade/datatransfer-for-bulk-init.md), [DataTransfer skips triggers](../upgrade/datatransfer-skips-triggers-and-subscribers.md), [upgrade tags](../upgrade/use-upgrade-tags-not-version-checks.md) |
 | Privacy | Classification on every table that holds the field | [classification on sensitive fields](../privacy/data-classification-required-on-pii-fields.md) |
 | Tests | Post through each chosen entry point and read the value back from every target | [library fixtures](../testing/use-library-codeunits-for-test-fixtures.md) |

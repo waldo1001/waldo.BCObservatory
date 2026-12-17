@@ -7,11 +7,11 @@
   "words": 302,
   "summary": "Business Central 2026 release wave 2 update 29.2 brings the Expense Agent capabilities to general availability, including AI-driven approvals and automatic expense reports, plus Fixed Asset Journal approval workflows and several platform hotfixes.",
   "key_points": [
-    "Expense Agent features like AI-driven approvals, automatic trip-based expense reports, VAT reporting and duplicate detection are now generally available",
-    "Fixed Asset Journal approval workflows are now generally available; previously unavailable",
-    "Auto Paste feature enables efficient field population from clipboard content in public preview",
-    "Custom Report Layouts page marked obsolete with notification to migrate to newer Report Layouts functionality",
-    "Platform includes AI model updates to GPT-5.6 and fixes for Word report printing, SharePoint uploads and web client connection recovery"
+    "Several Expense Agent capabilities are now generally available: AI-driven approvals, automatic expense reports per trip, VAT reporting and improved duplicate detection",
+    "New Expense Agent preview capabilities include credit card feeds, alternative approvers and expenses without receipts; a mobile app is due later in the month",
+    "Approval workflows for Fixed Asset Journals are now generally available, and Auto Paste fills fields from the clipboard in public preview",
+    "The Custom Report Layouts page is now marked obsolete and shows a notification, so legacy layouts should move to Report Layouts",
+    "Notable hotfixes cover Word report margins in the Job Queue, SharePoint uploads through the legacy REST API, web client connection recovery, email attachment cleanup and a move to GPT-5.6"
   ],
   "systems": [
     "finance",

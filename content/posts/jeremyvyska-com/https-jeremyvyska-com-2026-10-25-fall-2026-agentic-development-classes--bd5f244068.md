@@ -2,7 +2,7 @@
 id: post/jeremyvyska-com/https-jeremyvyska-com-2026-10-25-fall-2026-agentic-development-classes--bd5f244068
 type: post
 title: "Fall 2026 Agentic Development Classes: Copilot Refresh, Claude Code, and BCQuality"
-summary: Three standalone fall 2026 agentic development classes teach VS Code GitHub Copilot updates for AL development, Claude Code for Business Central developers, and BCQuality for bringing quality standards into agentic workflows. Each class runs twice in its week with live and recording options for different team sizes.
+summary: "Announcement of three standalone fall 2026 agentic development classes for Business Central developers: a VS Code GitHub Copilot refresh for AL, Claude Code for BC developers, and BCQuality in practice. Each class ran twice in its week on Teams with recordings and team licences; the post is now kept for reference and live sign-up is closed."
 tier: community
 language: en
 tags:
@@ -15,16 +15,16 @@ tags:
   - mcp servers
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-17T01:04:18.754Z"
   flags: []
 generated:
-  at: "2026-12-17T00:13:24.244Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
-  input_hash: 96ce51098cbd2cb2224c36c723e3db4cba2a71276d1ff204929024ce9f9e8acf
+  input_hash: ba137c65d2d71d609f51588c6cfa69ca372e739edc05e60f20895e1ab18f01f8
 evidence:
   - kind: blog
     url: https://jeremyvyska.com/2026/10/25/fall-2026-agentic-development-classes/
@@ -73,26 +73,25 @@ code_objects_mentioned: []
 systems:
   - development
   - copilot
-  - platform
 versions_mentioned:
   - Fall 2026
 preview:
   embeddable: true
   frame_url: null
-  image: null
+  image: https://jeremyvyska.com/img/portrait.jpg
   image_alt: null
   image_w: null
   image_h: null
   site_name: null
-  favicon: null
-  probed_at: "2026-11-30T00:39:14.088Z"
+  favicon: https://jeremyvyska.com/img/tab-icon.svg
+  probed_at: "2026-12-17T01:00:21.613Z"
 ---
 
 # Fall 2026 Agentic Development Classes: Copilot Refresh, Claude Code, and BCQuality
 
-[Read the post](https://jeremyvyska.com/2026/10/25/fall-2026-agentic-development-classes/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2026-10-25 · 949 words · tier community · **unreviewed** (model text not yet checked)
+[Read the post](https://jeremyvyska.com/2026/10/25/fall-2026-agentic-development-classes/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2026-10-25 · 949 words · tier community · reviewed (checked by Opus)
 
-> Three standalone fall 2026 agentic development classes teach VS Code GitHub Copilot updates for AL development, Claude Code for Business Central developers, and BCQuality for bringing quality standards into agentic workflows. Each class runs twice in its week with live and recording options for different team sizes.
+> Announcement of three standalone fall 2026 agentic development classes for Business Central developers: a VS Code GitHub Copilot refresh for AL, Claude Code for BC developers, and BCQuality in practice. Each class ran twice in its week on Teams with recordings and team licences; the post is now kept for reference and live sign-up is closed.
 
 ## Key points
 

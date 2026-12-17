@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15390",
+  "input_hash": "f948b64f84f8075c55301889dbe521a3337e6d9f0edee2de4b9280a68e2fc428",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-17T01:04:57.293Z",
+  "issues": [
+    "Key point claiming the change ensures consistent component, Total TDS and posting amounts describes the goal of the separate PTE, not this PR, which only adds integration events.",
+    "Events were added across codeunits, the TDS Entry table and statistics page extensions, not only codeunits."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022439,
+    "changes_in_call": 6
+  }
+}

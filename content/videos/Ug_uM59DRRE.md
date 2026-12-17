@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:18:49.369Z"
   flags: []
 generated:
-  at: "2026-11-11T00:54:03.655Z"
+  at: "2026-12-17T01:01:31.714Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -78,11 +78,6 @@ links:
   posts: []
   guidelines: []
   related:
-    - to: https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/compliance-denmark
-      title: Compliance with the bookkeeping act in Denmark
-      label: possibly related
-      why: names Table 270 "Bank Account"
-      by: code
     - to: https://learn.microsoft.com/dynamics365/business-central/across-field-mapping-when-exporting-payment-files-using-bank-data-conversion-service
       title: Field mapping for exporting bank payment files | Microsoft Docs
       label: possibly related
@@ -323,7 +318,6 @@ Not found in BC28-30: interface "controls demo data module", codeunit "Contoso b
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
-- [Compliance with the bookkeeping act in Denmark](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/compliance-denmark) — possibly related: names Table 270 "Bank Account"
 - [Field mapping for exporting bank payment files | Microsoft Docs](https://learn.microsoft.com/dynamics365/business-central/across-field-mapping-when-exporting-payment-files-using-bank-data-conversion-service) — possibly related: names Table 270 "Bank Account"
 - [What's New: The Danish Bookkeeping Act (2024 release wave 1)](../videos/hcu7T3qLdDA.md) — possibly related: both name Table 270 "Bank Account"
 

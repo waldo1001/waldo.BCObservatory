@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T00:15:19.223Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 1938ee8155fe4169b1385804673f5313efd4c602
@@ -32,7 +32,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/sales-purchase/posting-checks-must-accept-credit-memos-the-system-creates.md
     title: "microsoft/BCQuality: Posting checks must accept credit memos the system creates"
     date: "2026-12-10"
-    commit: f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7
+    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
     t: null
     quote: null
 links:
@@ -131,4 +131,4 @@ See sample: [`posting-checks-must-accept-credit-memos-the-system-creates.bad.al`
 
 ---
 
-From microsoft/BCQuality at f42e458, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

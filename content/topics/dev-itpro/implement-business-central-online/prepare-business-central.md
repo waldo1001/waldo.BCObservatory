@@ -2,19 +2,20 @@
 id: topic/dev-itpro/implement-business-central-online/prepare-business-central
 type: topic
 title: Prepare Business Central
-summary: "Learn section Implement Business Central online > Prepare Business Central: 16 Microsoft Learn pages in 1 subtopics. Index of what Learn documents here, linked to Learn."
+summary: "Preparing Business Central for use: an overview of setup tasks, configuration packages, and deployment of the Excel and Outlook add-ins. It also covers network preparation for the Excel Add-In and the Recommended Apps extension for partners. It answers questions about initial setup workflow and add-in deployment."
 tier: official
 language: en
 review:
-  state: derived
+  state: unreviewed
   by: null
   at: null
   flags: []
 generated:
-  at: "2026-12-16T01:07:55.971Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
-  prompts: {}
-  input_hash: 1ecb89820d9aa68f58979e9ff3a6545f3f61fe95be4cad0b9f4666edbf5ccf16
+  prompts:
+    hub-topic: 1
+  input_hash: 31c2237d0ac4600856033a6a61538e9712521de18046a4c7db39062012eeebe4
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/apply-company-configuration-packages
@@ -45,30 +46,9 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-deploy-tenant-customization
-    title: Deploying a tenant customization
-    date: "2025-01-08"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/feature-management
-    title: Enabling Upcoming Features Ahead of Time
-    date: "2026-10-23"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/outlook-addins
     title: Get the Outlook add-ins for the business inbox
     date: "2021-08-31"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/feature-management-mandatory-features
-    title: Optional Features Now Mandatory
-    date: "2026-10-23"
     commit: null
     t: null
     quote: null
@@ -94,13 +74,6 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/setup-app-key-vault
-    title: Set up app key vaults for Business Central online
-    date: "2026-01-27"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/set-up-standard-company-configuration-packages
     title: Set Up Company Configuration Packages
     date: "2026-12-14"
@@ -114,33 +87,13 @@ evidence:
     commit: null
     t: null
     quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod
-    title: Upgrading Marketplace Apps in Production
-    date: "2026-11-30"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-pte-merge-conflict
-    title: Upgrading Per-Tenant Extensions that conflicts with other extensions
-    date: "2026-02-27"
-    commit: null
-    t: null
-    quote: null
 links:
   learn:
     - https://learn.microsoft.com/dynamics365/business-central/admin-deploy-excel-addin
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-deploy-tenant-customization
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/feature-management
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/outlook-addins
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/feature-management-mandatory-features
     - https://learn.microsoft.com/dynamics365/business-central/setup
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuring-network-for-addins
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/recommend-apps
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/setup-app-key-vault
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-pte-merge-conflict
   objects:
     - object/page/1340
     - object/page/1480
@@ -171,7 +124,7 @@ parent: topic/dev-itpro/implement-business-central-online
 children:
   - topic/dev-itpro/implement-business-central-online/prepare-business-central/setup-with-configuration-packages
 coverage:
-  learn: 16
+  learn: 10
   code: 13
   video: 0
   blog: 0
@@ -190,15 +143,33 @@ bc_forms:
   - 8615
   - 8620
   - 8632
-member_hash: 1ecb89820d9aa68f58979e9ff3a6545f3f61fe95be4cad0b9f4666edbf5ccf16
-narrative: none
+member_hash: 0aa0ded12ef0968d4647b9ae99a69fae322e2ff4a41d609782d1bd13b9ab7a4b
+narrative: generated
 ---
 
 # Prepare Business Central
 
-> Learn section Implement Business Central online > Prepare Business Central: 16 Microsoft Learn pages in 1 subtopics. Index of what Learn documents here, linked to Learn.
+> Preparing Business Central for use: an overview of setup tasks, configuration packages, and deployment of the Excel and Outlook add-ins. It also covers network preparation for the Excel Add-In and the Recommended Apps extension for partners. It answers questions about initial setup workflow and add-in deployment.
 
-Path: [Implement Business Central online](../implement-business-central-online.md) > Prepare Business Central · tier official · system none · no narrative yet
+Path: [Implement Business Central online](../implement-business-central-online.md) > Prepare Business Central · tier official · system none · narrative **unreviewed** (model text not yet checked)
+
+## Overview
+
+This section collects what an administrator or partner does after getting a Business Central environment and before users start working. The overview page lists the setup tasks: assisted setup guides, company configuration, general functionality such as base calendars and number series, business processes, email setup, the mobile app, and integration with other Microsoft products.
+
+Configuration packages are covered in a subtopic. It explains how to set up, apply, design and troubleshoot them for new company setup and data migration.
+
+The remaining pages deal with add-ins and apps. One covers deploying the Excel add-in (used by the Edit in Excel action), and another covers the network endpoints it needs. A third covers the Outlook add-ins, Contact Insights and Document Links. The last describes the Recommended Apps extension for partners. Start with the setup tasks overview, then go to the page for the feature you are deploying.
+
+## Key points
+
+- The setup tasks overview covers assisted setup guides, company configuration, base calendars, number series, email setup, the mobile app and Microsoft product integration.
+- Configuration packages support new company setup and data migration; the subtopic covers Excel vs RapidStart files, Apply Package and Apply Data, permissions and related tables.
+- The Excel add-in can be deployed through Centralized Deployment in the Microsoft 365 admin center or installed manually by individual users.
+- The Excel add-in page covers troubleshooting and known limitations, and mentions Excel for Windows and the July 2022 Update.
+- Network endpoints and device settings must be configured so users can work with Business Central data in Excel desktop.
+- The Outlook add-ins Contact Insights and Document Links can be deployed for online, on-premises and individual user scenarios.
+- The Recommended Apps extension lets partners curate marketplace app lists per customer or business type, using methods such as InsertApp, GetApp, UpdateApp, RefreshImage, DeleteApp and DeleteAllApps.
 
 ## Subtopics
 
@@ -208,32 +179,12 @@ Path: [Implement Business Central online](../implement-business-central-online.m
 
 - [Deploy the Business Central Add-in for Excel](https://learn.microsoft.com/dynamics365/business-central/admin-deploy-excel-addin): Learn how to deploy the Business Central Excel add-in centrally, install it for yourself, configure connections, and troubleshoot editing data.
   - In the observatory: [Page 21 "Customer Card"](../../../objects/page/21.md), [Page 22 "Customer List"](../../../objects/page/22.md), [Page 301 "Ship-to Address List"](../../../objects/page/301.md), [Page 42 "Sales Order"](../../../objects/page/42.md), [Page 48 "Sales Orders"](../../../objects/page/48.md), [Table 18 "Customer"](../../../objects/table/18.md)
-- [Deploying a tenant customization](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-deploy-tenant-customization): Overview of how you deploy an .app package with a tenant customization to Dynamics 365 Business Central.
-- [Enabling Upcoming Features Ahead of Time](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/feature-management): Learn how to enable select features ahead of time as the administrator of Business Central online or on-premises.
-  - Optional features can be enabled ahead of time on sandbox and production environments before becoming mandatory.
-  - Status: Generally available features are ready for use and follow standard support lifecycle rules.
-  - Step: Navigate to Feature Management page, choose Edit List if needed, then set Enabled for field to All users.
-  - Step: Use Try it out link to test a feature in a new browser session without enabling it for all users.
-  - Permissions: Assign FEATURE MGT. - ADMIN permission set to allow users to enable optional features.
-  - Some features require other features to be enabled first and show prerequisites indented in the list.
-  - Limit: Optional features cannot be enabled for single users; enabled features apply to all users in the environment.
-  - Irreversible features permanently affect Business Central capabilities and cannot be disabled after enabling.
-  - In the observatory: [Page 2610 "Feature Management"](../../../objects/page/2610.md)
 - [Get the Outlook add-ins for the business inbox](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/outlook-addins): Learn about the technical aspects of the Outlook add-ins so that users can use Outlook as their business inbox and manage Business Central data in Outlook.
   - Contact Insight add-in provides information from Business Central about contacts in Outlook emails and calendar appointments.
   - Add-in enables users to create and send Business Central documents like sales quotes and invoices to contacts from Outlook.
   - Document Links add-in provides direct link from email to actual business document in Business Central.
   - For online, admin configures Microsoft 365 tenant using centralized deployment or automatic deployment.
   - For on-premises, configure server instance then deploy add-ins from Business Central client and Microsoft 365 admin center.
-- [Optional Features Now Mandatory](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/feature-management-mandatory-features): Learn about the features that were optional but are now mandatory.
-  - Status: Advanced Tell Me preview status moved from mandatory in version 29 to version 30
-  - Status: Semantic similarity search preview status moved from mandatory in version 29 to version 30
-  - Status: Auto-save with every field change moved from mandatory in version 29 to version 30
-  - Status: Manual flushing method without pick, VAT settlements in Italy, financial report defaults, reminder communication texts, SOAP web services disable, sensitive data masking mandatory in version 29
-  - Status: Accelerated depreciation and new document report experience added and disabled by default in version 29
-  - Status: MCP server access is mandatory in version 28; listed in feature management but cannot be disabled
-  - Status: Multiple users posting warehouse entries, package tracking in physical inventory, 1099 forms, related table fields in analysis mode, HTTP certificate validation, screen estate optimization mandatory…
-  - Status: Analysis mode generally available as of version 23; enables analyzing data directly in list pages without switching applications
 - [Overview of tasks to set up Business Central](https://learn.microsoft.com/dynamics365/business-central/setup): Read an overview of the tasks necessary to set up, initialize, and configure Business Central to suit your needs.
 - [Preparing your network for the Excel Add-In](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configuring-network-for-addins): This article includes information that helps administrators configure advanced device and network settings for the Excel add-in for Business Central.
   - Excel add-in requires network access to four Microsoft services for functioning and synchronizing data with Business Central.
@@ -246,18 +197,6 @@ Path: [Implement Business Central online](../implement-business-central-online.m
   - Use Recommended Apps codeunit methods to insert, get, update, delete apps and refresh app logos.
   - Step: Deploy collection to customer tenants to display Recommended Apps page with install links.
   - In the observatory: [Codeunit 4750 "Recommended Apps"](../../../objects/codeunit/4750.md), [Table 4750 "Recommended Apps"](../../../objects/table/4750.md)
-- [Set up app key vaults for Business Central online](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/setup-app-key-vault): Learn how to set up Azure key vaults for Business Central online extensions. Follow step-by-step instructions to securely manage secrets for your Marketplace apps.
-  - Limit: App key vaults only supported with Marketplace apps on Business Central online, not with per-tenant extensions or dev extensions.
-  - Extensions can use up to two key vaults for storing secrets needed in Azure.
-  - Step: Create Azure key vault and add secrets through Azure portal, Azure CLI, or other methods.
-  - Step: Provision Dynamics 365 Business Central ISV key vault Reader application in Microsoft Entra tenant using Microsoft Graph PowerShell SDK modules.
-  - Step: Grant key vault reader application permission to read secrets using Access policies or Azure Role-Based Access Control.
-  - Step: Create AllowedBusinessCentralAppIds secret in key vault containing app IDs separated by comma or semicolon.
-  - Key vault URLs in app.json must belong to same Microsoft Entra tenant as the key vault itself.
-  - Limit: Link between Marketplace app and key vault registered on submission and cannot be removed as breaking change; access cannot be deregistered once established.
-- [Upgrading Marketplace Apps in Production](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod): Review options for updating Marketplace apps installed in Business Central production environments and find the administration center guidance.
-- [Upgrading Per-Tenant Extensions that conflicts with other extensions](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-pte-merge-conflict): This article describes how to upgrade a Per-Tenant Extension that contains table or a table field that conflicts with another extension in Dynamics 365 Business Central.
-  - In the observatory: [Page 2500 "Extension Management"](../../../objects/page/2500.md)
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
 

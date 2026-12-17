@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/12634",
+  "input_hash": "0bcc847fed6cff3833e5b5b8705edc88c3d5314412257672f32e8aef77ea1b36",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-17T01:05:01.285Z",
+  "issues": [
+    "The key point saying the procedures were obsoleted pending version 30.0 is misleading. They are marked obsolete now (Pending, tag 30.0, under not CLEAN30) and get native overloads.",
+    "The rest is supported."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.027739,
+    "changes_in_call": 6
+  }
+}

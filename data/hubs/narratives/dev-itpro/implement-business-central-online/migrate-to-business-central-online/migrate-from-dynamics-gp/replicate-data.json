@@ -1,25 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/replicate-data",
-  "input_hash": "35928595e30e908dd47f5a148cba53d566708e625572222310f864cfd4af9986",
-  "summary": "Replicating Dynamics GP data to Business Central online: how the replication pipeline works, how to run and manage replication runs, and how to validate migrated data. It answers questions about running, monitoring, pausing, rerunning and troubleshooting replication, and about checking results for discrepancies.",
-  "overview": "This section covers the replication stage of a Dynamics GP cloud migration, after setup is done. It has three pages: one explains how replication works, one explains how to run and manage it, and one explains how to validate the result.\n\nStart with the Cloud Migration Data Replication Overview. It describes the replication pipeline, the large table and small table flows, the use of Azure blob storage and a self-hosted integration runtime, company initialization, and change tracking for later runs. Then use the page on running and managing replication for the practical steps: diagnostics runs, starting replication, monitoring the migration log, pausing, abandoning and rerunning.\n\nAfter data has moved, the Dynamics GP Migration Validation Overview shows how to compare replicated source data with migrated data. Validation covers entities such as G/L accounts, customers, vendors and items. It can run automatically during data upgrade or manually afterward. Review the results and fix data issues before you use Business Central.",
+  "input_hash": "9a0cbd4b5b38c74fe383a6d0d30a02eaed59723ccf3ddbf7a73ba042703fbec8",
+  "summary": "Data replication in the Dynamics GP to Business Central online migration. It covers how replication works, how to run and manage it (diagnostic runs, monitoring, pausing, abandoning, rerunning), and how to validate migrated GP data afterward.",
+  "overview": "This section covers the replication step of a cloud migration from Dynamics GP, after setup is done. One page explains the replication pipeline: large table and small table flows, Azure Blob Storage, the self-hosted integration runtime, company initialization, and change tracking for later runs.\n\nA second page covers the practical work: running a diagnostic run, running data replication, watching the migration log, and controlling the migration by pausing, abandoning, or rerunning it. This applies to on-premises and to Dynamics GP/SL databases.\n\nThe third page covers validation. It compares replicated source data with migrated data for entities such as G/L accounts, customers, vendors, and items. Start with the overview to understand the flow, then use the run and manage page to execute it, and finish with validation before using Business Central.",
   "key_points": [
-    "Replication copies on-premises data to Business Central online after migration setup is complete.",
-    "The pipeline uses a large table flow and a small table flow, with Azure blob storage and a self-hosted integration runtime.",
-    "Company initialization and change tracking support the first run and later runs.",
-    "A diagnostics run can be done before the actual data replication.",
-    "Progress is monitored through the migration log; a migration can be paused, abandoned, or rerun.",
-    "Validation compares replicated source data with migrated data for G/L accounts, customers, vendors, and items.",
+    "Replication copies on-premises data to Business Central online using a pipeline with large table and small table flows.",
+    "Components named include Azure Blob Storage and the self-hosted integration runtime.",
+    "Company initialization and change tracking are part of how subsequent runs work.",
+    "A diagnostic run can be executed before the full data replication.",
+    "Progress is monitored in the migration log; a migration can be paused, abandoned, or rerun.",
     "Validation runs automatically during data upgrade or manually after migration.",
-    "Validation results give a summary and detailed error investigation, with test suppression and 1099 vendor validation available."
+    "Validation covers entities like G/L accounts, customers, vendors, and items, and includes 1099 vendor validation.",
+    "Validation results can be reviewed in a summary and investigated in detail, and validation tests can be suppressed."
   ],
   "members_used": 3,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-12-08T01:05:17.804Z",
+  "at": "2026-12-17T01:06:41.760Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.011225
+    "cost_usd": 0.013744
   }
 }

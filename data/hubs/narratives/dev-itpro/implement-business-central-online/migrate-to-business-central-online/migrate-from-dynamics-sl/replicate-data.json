@@ -1,25 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl/replicate-data",
-  "input_hash": "76ffe67af4be45d9c64c0f02613763dc34aaf1ffb9666c4c0b2282b0b20e3fcd",
-  "summary": "Data replication for migrating from Dynamics SL to Business Central online. It explains how the replication pipeline works and how to run, monitor, pause, abandon and rerun replication, including diagnostic runs and troubleshooting.",
-  "overview": "This section covers the replication step of a cloud migration from Dynamics SL, after setup is complete. It has two pages: one explains how replication works, and one explains how to run and manage it.\n\nThe overview page describes the replication pipeline, the table-based copying flows (a large table flow and a small table flow), the use of Azure Blob Storage and a self-hosted integration runtime, company initialization, and change tracking for later runs. The run and manage page covers the practical work: starting a diagnostics run, running replication, watching progress in the migration log, pausing or abandoning a migration, and rerunning replication.\n\nStart with the overview to understand the flows and components. Then use the run and manage page when you are ready to replicate or need to troubleshoot a run.",
+  "input_hash": "42e71c2097f2c938cfafd95a1039b8416aaa6bf6ae7e848d2a75808ed7960ddf",
+  "summary": "Data replication in the Dynamics SL cloud migration to Business Central online. It explains how replication works (pipeline, large and small table flows, company initialization, change tracking) and how to run, monitor, pause, abandon and rerun it.",
+  "overview": "This section covers the replication step of a migration from Dynamics SL to Business Central online, after the cloud migration setup is done. It has two pages: a conceptual overview and a how-to page for running and managing replication.\n\nThe overview describes the replication pipeline and how tables are copied, with separate flows for large and small tables. It mentions Azure Blob Storage and the self-hosted integration runtime, company initialization, and change tracking used for later runs. The second page covers the practical work: diagnostic runs, running replication, watching the migration log, and controlling the lifecycle.\n\nStart with the overview to understand what happens during a run. Then use the run and manage page when you are ready to execute, check progress or troubleshoot.",
   "key_points": [
-    "Replication moves on-premises data to Business Central online after cloud migration setup is done.",
-    "The overview describes the replication pipeline and table-based copying with separate large table and small table flows.",
-    "Azure Blob Storage and a self-hosted integration runtime are part of the replication components described.",
-    "Company initialization is covered, along with change tracking that applies to subsequent runs.",
-    "A diagnostics run can be done before the full data replication run.",
-    "Progress is monitored through the migration log.",
-    "A migration can be paused or abandoned, and data replication can be rerun.",
-    "The run and manage page includes troubleshooting guidance."
+    "Replication copies on-premises data to Business Central online after migration setup.",
+    "The overview covers the replication pipeline, large table flow and small table flow.",
+    "Azure Blob Storage and the self-hosted integration runtime are part of the replication description.",
+    "Company initialization and change tracking for subsequent runs are explained.",
+    "A diagnostic run can be executed before the real data replication.",
+    "Progress is monitored through the migration log, which also helps with troubleshooting.",
+    "The migration lifecycle can be controlled: pause, abandon, or rerun data replication.",
+    "The run and manage page applies to on-premises and Dynamics GP/SL source databases."
   ],
   "members_used": 2,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-12-08T01:05:21.976Z",
+  "at": "2026-12-17T01:06:41.679Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.009113
+    "cost_usd": 0.012352
   }
 }

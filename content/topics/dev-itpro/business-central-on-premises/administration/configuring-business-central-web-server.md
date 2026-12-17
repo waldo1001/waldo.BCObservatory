@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:57.323Z"
   flags: []
 generated:
-  at: "2026-10-24T00:57:10.969Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -42,7 +42,8 @@ links:
     - topic/dev-itpro/business-central-on-premises/administration
   localizations: []
   videos: []
-  posts: []
+  posts:
+    - post/demiliani-com/17821
   guidelines: []
 learn_toc_path:
   - Business Central on-premises
@@ -55,7 +56,7 @@ coverage:
   learn: 2
   code: 0
   video: 0
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: acc76712eee225834a20b824c8917fd3dc595d109b5cfa9d723aefae3d5e32db
@@ -100,5 +101,11 @@ The second page shows how to set up multiple web server instances in IIS with Po
 - [Set Up Multiple Business Central Web Server Instances using PowerShell](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/configure-multiple-web-server-instances): Learn how to use Windows PowerShell to set up more than one web server instance on Internet Information Service (IIS) for the Business Central web client.
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [CVE-2026-142748: critical ASP.NET flaw and what it means for Dynamics NAV and Dynamics 365 Business Central on-premises.](../../../../posts/demiliani-com/17821.md) (community post): "critical ASP.NET code injection vulnerability affects Dynamics NAV and Business Central on-premises deployments running on Windows with IIS"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

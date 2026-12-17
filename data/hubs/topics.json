@@ -1,5 +1,5 @@
 {
-  "hubs": 608,
+  "hubs": 610,
   "generated_by": "pipeline/link/toc.ts",
   "topics": [
     {
@@ -13349,29 +13349,29 @@
       "parent": null,
       "children": [
         "topic/dev-itpro/implement-business-central-online/prepare-business-central",
+        "topic/dev-itpro/implement-business-central-online/onboard-users",
         "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online"
       ],
       "members": [
         "docs/learn-devitpro/dev-itpro/implement/apply-guidance.md",
         "docs/learn-devitpro/dev-itpro/implement/overview.md",
         "docs/learn-devitpro/dev-itpro/implement/business-processes.md",
-        "docs/learn-devitpro/dev-itpro/administration/feature-management.md",
-        "docs/learn-devitpro/dev-itpro/administration/feature-management-mandatory-features.md",
         "docs/learn-devitpro/dev-itpro/administration/recommend-apps.md",
         "docs/learn-smb-docs/business-central/setup.md",
         "docs/learn-smb-docs/business-central/admin-deploy-excel-addin.md",
         "docs/learn-devitpro/dev-itpro/administration/outlook-addins.md",
         "docs/learn-devitpro/dev-itpro/administration/configuring-network-for-addins.md",
-        "docs/learn-devitpro/dev-itpro/administration/setup-app-key-vault.md",
-        "docs/learn-devitpro/dev-itpro/developer/devenv-deploy-tenant-customization.md",
-        "docs/learn-devitpro/dev-itpro/upgrade/upgrade-pte-merge-conflict.md",
-        "docs/learn-devitpro/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod.md",
         "docs/learn-devitpro/dev-itpro/administration/set-up-standard-company-configuration-packages.md",
         "docs/learn-devitpro/dev-itpro/administration/apply-company-configuration-packages.md",
         "docs/learn-devitpro/dev-itpro/administration/configuration-packages-best-practices.md",
         "docs/learn-devitpro/dev-itpro/administration/configuration-packages-faq.md",
         "docs/learn-devitpro/dev-itpro/administration/configuration-packages-troubleshooting.md",
-        "docs/learn-devitpro/dev-itpro/deployment/customer-signup.md",
+        "docs/learn-devitpro/dev-itpro/administration/onboarding-experiences.md",
+        "docs/learn-devitpro/dev-itpro/administration/onboarding-telemetry.md",
+        "docs/learn-devitpro/dev-itpro/administration/onboarding-welcome-banner.md",
+        "docs/learn-devitpro/dev-itpro/administration/onboarding-checklist.md",
+        "docs/learn-devitpro/dev-itpro/administration/onboarding-teaching-tips-tours.md",
+        "docs/learn-devitpro/dev-itpro/administration/onboarding-signupcontext.md",
         "docs/learn-devitpro/dev-itpro/administration/migrate-data.md",
         "docs/learn-devitpro/dev-itpro/administration/migrate-business-central-on-premises.md",
         "docs/learn-devitpro/dev-itpro/administration/migration-manage.md",
@@ -13396,6 +13396,7 @@
         "docs/learn-devitpro/dev-itpro/administration/migrate-nav.md",
         "docs/learn-devitpro/dev-itpro/administration/migrate-nav-customization-playbook.md",
         "docs/learn-devitpro/dev-itpro/administration/migrate-gp-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-how-it-works.md",
         "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp.md",
         "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp-videos.md",
         "docs/learn-devitpro/dev-itpro/administration/migration-manage-gp.md",
@@ -13421,7 +13422,7 @@
         "docs/learn-devitpro/dev-itpro/administration/migration-troubleshooting.md"
       ],
       "system": null,
-      "member_hash": "7de4c0a7a9e2ca87b67292e2fb892db4d77497a7a67d01c2dab36b359750468d"
+      "member_hash": "89a12f1ef60bbcc0460e9c1af1a418dd6911f0d0117c268a8e79e6084609e57f"
     },
     {
       "id": "topic/dev-itpro/implement-business-central-online/prepare-business-central",
@@ -13435,17 +13436,11 @@
         "topic/dev-itpro/implement-business-central-online/prepare-business-central/setup-with-configuration-packages"
       ],
       "members": [
-        "docs/learn-devitpro/dev-itpro/administration/feature-management.md",
-        "docs/learn-devitpro/dev-itpro/administration/feature-management-mandatory-features.md",
         "docs/learn-devitpro/dev-itpro/administration/recommend-apps.md",
         "docs/learn-smb-docs/business-central/setup.md",
         "docs/learn-smb-docs/business-central/admin-deploy-excel-addin.md",
         "docs/learn-devitpro/dev-itpro/administration/outlook-addins.md",
         "docs/learn-devitpro/dev-itpro/administration/configuring-network-for-addins.md",
-        "docs/learn-devitpro/dev-itpro/administration/setup-app-key-vault.md",
-        "docs/learn-devitpro/dev-itpro/developer/devenv-deploy-tenant-customization.md",
-        "docs/learn-devitpro/dev-itpro/upgrade/upgrade-pte-merge-conflict.md",
-        "docs/learn-devitpro/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod.md",
         "docs/learn-devitpro/dev-itpro/administration/set-up-standard-company-configuration-packages.md",
         "docs/learn-devitpro/dev-itpro/administration/apply-company-configuration-packages.md",
         "docs/learn-devitpro/dev-itpro/administration/configuration-packages-best-practices.md",
@@ -13453,7 +13448,7 @@
         "docs/learn-devitpro/dev-itpro/administration/configuration-packages-troubleshooting.md"
       ],
       "system": null,
-      "member_hash": "1ecb89820d9aa68f58979e9ff3a6545f3f61fe95be4cad0b9f4666edbf5ccf16"
+      "member_hash": "0aa0ded12ef0968d4647b9ae99a69fae322e2ff4a41d609782d1bd13b9ab7a4b"
     },
     {
       "id": "topic/dev-itpro/implement-business-central-online/prepare-business-central/setup-with-configuration-packages",
@@ -13474,6 +13469,27 @@
       ],
       "system": "administration",
       "member_hash": "dde6c75be8a1a208844d08478a09d7a7855d6103949ba1e77dcda87935bc8aa3"
+    },
+    {
+      "id": "topic/dev-itpro/implement-business-central-online/onboard-users",
+      "title": "Onboard users",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Implement Business Central online"
+      ],
+      "parent": "topic/dev-itpro/implement-business-central-online",
+      "children": [],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/onboarding-experiences.md",
+        "docs/learn-devitpro/dev-itpro/administration/onboarding-telemetry.md",
+        "docs/learn-devitpro/dev-itpro/administration/onboarding-welcome-banner.md",
+        "docs/learn-devitpro/dev-itpro/administration/onboarding-checklist.md",
+        "docs/learn-devitpro/dev-itpro/administration/onboarding-teaching-tips-tours.md",
+        "docs/learn-devitpro/dev-itpro/administration/onboarding-signupcontext.md",
+        "docs/learn-devitpro/dev-itpro/administration/recommend-apps.md"
+      ],
+      "system": null,
+      "member_hash": "c807159a2db057eed2bb708f11e263a6274eaf5b8945d81f1ed9b637b384c216"
     },
     {
       "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online",
@@ -13514,6 +13530,7 @@
         "docs/learn-devitpro/dev-itpro/administration/migrate-nav.md",
         "docs/learn-devitpro/dev-itpro/administration/migrate-nav-customization-playbook.md",
         "docs/learn-devitpro/dev-itpro/administration/migrate-gp-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-how-it-works.md",
         "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp.md",
         "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp-videos.md",
         "docs/learn-devitpro/dev-itpro/administration/migration-manage-gp.md",
@@ -13539,7 +13556,7 @@
         "docs/learn-devitpro/dev-itpro/administration/migration-troubleshooting.md"
       ],
       "system": null,
-      "member_hash": "3e681f12053ed41871ae21d7270263821d2e64f833d78433d94d1612da09caf7"
+      "member_hash": "bcf43ee6737135123925870af5fa294f896964a4c7c4372bbf5723ad6c088d10"
     },
     {
       "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise",
@@ -13715,6 +13732,7 @@
       ],
       "members": [
         "docs/learn-devitpro/dev-itpro/administration/migrate-gp-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-how-it-works.md",
         "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp.md",
         "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp-videos.md",
         "docs/learn-devitpro/dev-itpro/administration/migration-manage-gp.md",
@@ -13731,7 +13749,7 @@
         "docs/learn-devitpro/dev-itpro/administration/migration-finish-gp.md"
       ],
       "system": null,
-      "member_hash": "194e2f11f11c01c69a77d6adec2ece8f0a046e31253c78df1c253f2c9e08c7c5"
+      "member_hash": "837e4591327e1d812f1dd9fba372d6fddffe3e3360c9ec2717ecb842e7201c84"
     },
     {
       "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/overview",
@@ -13746,12 +13764,13 @@
       "children": [],
       "members": [
         "docs/learn-devitpro/dev-itpro/administration/migrate-gp-overview.md",
+        "docs/learn-devitpro/dev-itpro/administration/migrate-gp-how-it-works.md",
         "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp.md",
         "docs/learn-devitpro/dev-itpro/administration/migrate-dynamics-gp-videos.md",
         "docs/learn-devitpro/dev-itpro/administration/migration-manage-gp.md"
       ],
       "system": null,
-      "member_hash": "cf1d00c01d5e99160e4e4e3582e7742c5e52e2383ec569c2803cb3f72825fca5"
+      "member_hash": "e6807263910dc9e92ee18e9f26e5739858b9faef013c89ea1f9cb1107952d092"
     },
     {
       "id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp/prepare",
@@ -13926,8 +13945,9 @@
       "parent": null,
       "children": [
         "topic/dev-itpro/administration/understand-business-central-online",
+        "topic/dev-itpro/administration/administer-business-central",
         "topic/dev-itpro/administration/admin-center",
-        "topic/dev-itpro/administration/entitlements-and-permissions",
+        "topic/dev-itpro/administration/licenses-and-permissions",
         "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
         "topic/dev-itpro/administration/manage-technical-support",
         "topic/dev-itpro/administration/automation-api",
@@ -13935,15 +13955,23 @@
       ],
       "members": [
         "docs/learn-devitpro/dev-itpro/administration/tenant-administration.md",
+        "docs/learn-devitpro/dev-itpro/deployment/customer-signup.md",
+        "docs/learn-devitpro/dev-itpro/administration/trials-subscriptions.md",
+        "docs/learn-devitpro/dev-itpro/compliance/apptest-countries-and-translations.md",
         "docs/learn-devitpro/dev-itpro/administration/tenant-environment-topology.md",
         "docs/learn-devitpro/dev-itpro/administration/get-started-online.md",
-        "docs/learn-devitpro/dev-itpro/compliance/apptest-countries-and-translations.md",
         "docs/learn-devitpro/dev-itpro/administration/delegated-admin.md",
-        "docs/learn-devitpro/dev-itpro/administration/trials-subscriptions.md",
         "docs/learn-devitpro/dev-itpro/administration/update-rollout-timeline.md",
         "docs/learn-devitpro/dev-itpro/administration/version-numbers.md",
         "docs/learn-devitpro/dev-itpro/administration/operational-limits-online.md",
         "docs/learn-devitpro/dev-itpro/technical-support.md",
+        "docs/learn-devitpro/dev-itpro/administration/feature-management.md",
+        "docs/learn-devitpro/dev-itpro/administration/feature-management-mandatory-features.md",
+        "docs/learn-devitpro/dev-itpro/administration/recommend-apps.md",
+        "docs/learn-devitpro/dev-itpro/administration/setup-app-key-vault.md",
+        "docs/learn-devitpro/dev-itpro/developer/devenv-deploy-tenant-customization.md",
+        "docs/learn-devitpro/dev-itpro/upgrade/upgrade-pte-merge-conflict.md",
+        "docs/learn-devitpro/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod.md",
         "docs/learn-devitpro/dev-itpro/administration/environment-types.md",
         "docs/learn-devitpro/dev-itpro/administration/demo-environment.md",
         "docs/learn-devitpro/dev-itpro/administration/demo-environment-mdx.md",
@@ -13985,13 +14013,6 @@
         "docs/learn-devitpro/dev-itpro/deployment/licensing.md",
         "docs/learn-devitpro/dev-itpro/developer/devenv-entitlements-and-permissionsets-overview.md",
         "docs/learn-devitpro/dev-itpro/administration/administration-special-permission-sets.md",
-        "docs/learn-devitpro/dev-itpro/administration/onboarding-experiences.md",
-        "docs/learn-devitpro/dev-itpro/administration/onboarding-telemetry.md",
-        "docs/learn-devitpro/dev-itpro/administration/onboarding-welcome-banner.md",
-        "docs/learn-devitpro/dev-itpro/administration/onboarding-checklist.md",
-        "docs/learn-devitpro/dev-itpro/administration/onboarding-teaching-tips-tours.md",
-        "docs/learn-devitpro/dev-itpro/administration/onboarding-signupcontext.md",
-        "docs/learn-devitpro/dev-itpro/administration/recommend-apps.md",
         "docs/learn-devitpro/dev-itpro/administration/telemetry-overview.md",
         "docs/learn-devitpro/dev-itpro/administration/telemetry-available-telemetry.md",
         "docs/learn-devitpro/dev-itpro/administration/telemetry-enable-application-insights.md",
@@ -14150,7 +14171,7 @@
         "docs/learn-devitpro/dev-itpro/administration/cloudmigrationapi/api/dynamics_tablemapping_update.md"
       ],
       "system": "administration",
-      "member_hash": "1e003083181ab773fd76b591ac3638c3366c470509a9f59c207c21dce6f7c720"
+      "member_hash": "1a4776b48b36f65cf54193322231146a6b2799b3ff3087f85fad20571ede5462"
     },
     {
       "id": "topic/dev-itpro/administration/understand-business-central-online",
@@ -14160,19 +14181,41 @@
         "Administration"
       ],
       "parent": "topic/dev-itpro/administration",
-      "children": [
-        "topic/dev-itpro/administration/understand-business-central-online/environment-types"
-      ],
+      "children": [],
       "members": [
+        "docs/learn-devitpro/dev-itpro/deployment/customer-signup.md",
+        "docs/learn-devitpro/dev-itpro/administration/trials-subscriptions.md",
+        "docs/learn-devitpro/dev-itpro/compliance/apptest-countries-and-translations.md",
         "docs/learn-devitpro/dev-itpro/administration/tenant-environment-topology.md",
         "docs/learn-devitpro/dev-itpro/administration/get-started-online.md",
-        "docs/learn-devitpro/dev-itpro/compliance/apptest-countries-and-translations.md",
         "docs/learn-devitpro/dev-itpro/administration/delegated-admin.md",
-        "docs/learn-devitpro/dev-itpro/administration/trials-subscriptions.md",
         "docs/learn-devitpro/dev-itpro/administration/update-rollout-timeline.md",
         "docs/learn-devitpro/dev-itpro/administration/version-numbers.md",
         "docs/learn-devitpro/dev-itpro/administration/operational-limits-online.md",
-        "docs/learn-devitpro/dev-itpro/technical-support.md",
+        "docs/learn-devitpro/dev-itpro/technical-support.md"
+      ],
+      "system": "administration",
+      "member_hash": "1f93094cfa02872be72cf1e08e78f57026df9c5d6061b3149050b938801fcd77"
+    },
+    {
+      "id": "topic/dev-itpro/administration/administer-business-central",
+      "title": "Administer Business Central",
+      "toc": "dev-itpro/TOC.md",
+      "breadcrumb": [
+        "Administration"
+      ],
+      "parent": "topic/dev-itpro/administration",
+      "children": [
+        "topic/dev-itpro/administration/administer-business-central/environment-types"
+      ],
+      "members": [
+        "docs/learn-devitpro/dev-itpro/administration/feature-management.md",
+        "docs/learn-devitpro/dev-itpro/administration/feature-management-mandatory-features.md",
+        "docs/learn-devitpro/dev-itpro/administration/recommend-apps.md",
+        "docs/learn-devitpro/dev-itpro/administration/setup-app-key-vault.md",
+        "docs/learn-devitpro/dev-itpro/developer/devenv-deploy-tenant-customization.md",
+        "docs/learn-devitpro/dev-itpro/upgrade/upgrade-pte-merge-conflict.md",
+        "docs/learn-devitpro/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod.md",
         "docs/learn-devitpro/dev-itpro/administration/environment-types.md",
         "docs/learn-devitpro/dev-itpro/administration/demo-environment.md",
         "docs/learn-devitpro/dev-itpro/administration/demo-environment-mdx.md",
@@ -14182,19 +14225,19 @@
         "docs/learn-devitpro/dev-itpro/administration/preview-environments.md"
       ],
       "system": "administration",
-      "member_hash": "58ece3d44923935bcfb162150b4bf60526573f71601eee2219f16e019b8de5b4"
+      "member_hash": "b11b6d4b2e1ab4ab882c8415a5491cbd78c76ad778a4e74119e659954c8bc8bc"
     },
     {
-      "id": "topic/dev-itpro/administration/understand-business-central-online/environment-types",
+      "id": "topic/dev-itpro/administration/administer-business-central/environment-types",
       "title": "Environment types",
       "toc": "dev-itpro/TOC.md",
       "breadcrumb": [
         "Administration",
-        "Understand Business Central online"
+        "Administer Business Central"
       ],
-      "parent": "topic/dev-itpro/administration/understand-business-central-online",
+      "parent": "topic/dev-itpro/administration/administer-business-central",
       "children": [
-        "topic/dev-itpro/administration/understand-business-central-online/environment-types/demo-environments"
+        "topic/dev-itpro/administration/administer-business-central/environment-types/demo-environments"
       ],
       "members": [
         "docs/learn-devitpro/dev-itpro/administration/environment-types.md",
@@ -14209,15 +14252,15 @@
       "member_hash": "77b8910ccbd9095c34727e3a0b5b16e9250215ba2facec88b923e08941cde388"
     },
     {
-      "id": "topic/dev-itpro/administration/understand-business-central-online/environment-types/demo-environments",
+      "id": "topic/dev-itpro/administration/administer-business-central/environment-types/demo-environments",
       "title": "Demo environments",
       "toc": "dev-itpro/TOC.md",
       "breadcrumb": [
         "Administration",
-        "Understand Business Central online",
+        "Administer Business Central",
         "Environment types"
       ],
-      "parent": "topic/dev-itpro/administration/understand-business-central-online/environment-types",
+      "parent": "topic/dev-itpro/administration/administer-business-central/environment-types",
       "children": [],
       "members": [
         "docs/learn-devitpro/dev-itpro/administration/demo-environment.md",
@@ -14306,8 +14349,8 @@
       "member_hash": "bb0d1e64560b8effb8c0287e3daf60b34965af8a0a2835bf649ea71960b081bb"
     },
     {
-      "id": "topic/dev-itpro/administration/entitlements-and-permissions",
-      "title": "Entitlements and permissions",
+      "id": "topic/dev-itpro/administration/licenses-and-permissions",
+      "title": "Licenses and permissions",
       "toc": "dev-itpro/TOC.md",
       "breadcrumb": [
         "Administration"
@@ -14317,17 +14360,10 @@
       "members": [
         "docs/learn-devitpro/dev-itpro/deployment/licensing.md",
         "docs/learn-devitpro/dev-itpro/developer/devenv-entitlements-and-permissionsets-overview.md",
-        "docs/learn-devitpro/dev-itpro/administration/administration-special-permission-sets.md",
-        "docs/learn-devitpro/dev-itpro/administration/onboarding-experiences.md",
-        "docs/learn-devitpro/dev-itpro/administration/onboarding-telemetry.md",
-        "docs/learn-devitpro/dev-itpro/administration/onboarding-welcome-banner.md",
-        "docs/learn-devitpro/dev-itpro/administration/onboarding-checklist.md",
-        "docs/learn-devitpro/dev-itpro/administration/onboarding-teaching-tips-tours.md",
-        "docs/learn-devitpro/dev-itpro/administration/onboarding-signupcontext.md",
-        "docs/learn-devitpro/dev-itpro/administration/recommend-apps.md"
+        "docs/learn-devitpro/dev-itpro/administration/administration-special-permission-sets.md"
       ],
       "system": "administration",
-      "member_hash": "56da8cf58ea13fa4514fbd6f4f91d899f7437a8a00da169e9b9555a41f6ac6b4"
+      "member_hash": "92a2c846413dc9b61a9d662da08d828d1f735dc798d654dafdffd2807dfd21bc"
     },
     {
       "id": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",

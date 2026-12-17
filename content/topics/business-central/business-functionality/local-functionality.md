@@ -2,21 +2,21 @@
 id: topic/business-central/business-functionality/local-functionality
 type: topic
 title: Local functionality
-summary: "Local functionality in Business Central: country-specific features for 22 countries and regions, plus the localization strategy, guidelines for validated localization apps, and how to submit regulatory alerts. It answers setup, tax, banking, e-invoicing and compliance questions for a given country."
+summary: Local functionality in Business Central covers country-specific features for 22 countries and regions in Europe, North America and Asia Pacific, plus guidance on localization strategy, validated localization apps and regulatory alerts. It answers questions on country tax, banking, e-invoicing and compliance setup.
 tier: official
 language: en
 system: localization
 review:
   state: reviewed
   by: opus
-  at: "2026-12-01T01:09:04.620Z"
+  at: "2026-12-17T01:07:44.799Z"
   flags: []
 generated:
-  at: "2026-12-01T01:09:04.891Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 933375c96347b98c36c60b5fb29d571fa78d43d290c194d69d98592b6aefd774
+  input_hash: ea9f85e68c84268e77f326f931624d8978be351d83eef067ec817143cfd12011
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Russia/Absence-registration
@@ -874,28 +874,27 @@ narrative: generated
 
 # Local functionality
 
-> Local functionality in Business Central: country-specific features for 22 countries and regions, plus the localization strategy, guidelines for validated localization apps, and how to submit regulatory alerts. It answers setup, tax, banking, e-invoicing and compliance questions for a given country.
+> Local functionality in Business Central covers country-specific features for 22 countries and regions in Europe, North America and Asia Pacific, plus guidance on localization strategy, validated localization apps and regulatory alerts. It answers questions on country tax, banking, e-invoicing and compliance setup.
 
 Path: [Business functionality](../business-functionality.md) > Local functionality · tier official · system localization · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section covers the features Business Central adds for local legal, tax and banking requirements. Three own pages set the frame: an overview of local functionality and localization strategy across markets in Europe, North America and Asia Pacific, guidance for partners who build validated localization apps, and instructions for submitting regulatory alerts through Microsoft Dynamics Lifecycle Services.
+This section holds the country-specific parts of Business Central. Each country subtopic describes the features added for local law and practice, such as VAT and tax reporting, banking and payment formats, e-invoicing, audit exports and local finance or fixed asset rules. Size varies a lot: India (87 pages) and the Czech Republic (60) are large, while Sweden (6) is small.
 
-Most of the content sits in the country subtopics. Each one groups its pages by area, typically tax and VAT, banking and payments, core finance, e-invoicing and general features. Size varies a lot. India (87 pages) and Czech Republic (60) are the largest. Sweden (6) is the smallest.
+Three pages sit at the top level. One describes the localization strategy and the supported markets and languages. One sets out requirements for partners building validated localization apps. One explains how to submit regulatory alerts through Microsoft Dynamics Lifecycle Services when legislation changes.
 
-Start with the strategy page to see which markets and languages are supported. Then open your country subtopic and find the area you need, such as VAT reporting, payment files or electronic invoices. Partners building a localization should read the validated localization page. To notify Microsoft of a regulatory or legislation change, use the regulatory alert page.
+To start, read the strategy page to check regional availability, then go to the subtopic for your country. Partners building a localization should read the validated apps page. Anyone who sees a legal change that affects compliance can use the regulatory alerts page.
 
 ## Key points
 
 - Country subtopics: Australia, Austria, Belgium, Canada, Czech Republic, Denmark, Finland, France, Germany, Iceland, India, Italy, Mexico, Netherlands, New Zealand, Norway, Russia, Spain, Sweden, Switzerland, United Kingdom, United States.
-- Typical areas per country: VAT or GST reporting, banking and payment files, core finance reports, and general setup.
-- E-invoicing coverage includes Peppol PINT A-NZ (Australia, New Zealand), CFDI (Mexico), OIOUBL (Denmark), EHF (Norway), Factur-X and UBL 2.1 (France), and VERI*FACTU (Spain).
-- Tax reporting examples: ELSTER (Germany), Making Tax Digital for HMRC (UK), SII (Spain), DIOT (Mexico), SAF-T (Denmark, Norway), and IRS 1099 and 1096 forms (US).
-- India covers GST, TDS, TCS, the tax engine, gate entry and subcontracting. Czech Republic uses Core and Advanced Localization Pack extensions.
+- Common themes are VAT/GST and tax reporting, banking and payment files (SEPA, EFT and others), and e-invoicing formats such as Peppol PINT A-NZ, OIOUBL, EHF, CFDI and Factur-X.
+- Audit and statutory exports appear in several countries, for example SAF-T (Denmark, Norway), XAF (Netherlands) and SIE (Sweden).
 - Iceland's localization is based on the W1 Base App and is available from version 24.0.
-- Validated localization apps must meet business, functional and technical criteria. These include test automation, code coverage, data classification properties and setup guides, under Microsoft's pilot program.
-- Regulatory alerts are submitted through Microsoft Dynamics Lifecycle Services. They include an alert description, the law enforcement date and the filing deadline.
+- The Czech Republic uses Core and Advanced Localization Pack extensions; India covers GST, TDS, TCS and a tax engine.
+- The validated localization apps page lists requirements for partners: regulatory needs, national standards, local language, test automation and code coverage, data classification, and setup guides.
+- Regulatory alerts are submitted through Lifecycle Services and include a description, the law enforcement date and the filing deadline.
 
 ## Subtopics
 

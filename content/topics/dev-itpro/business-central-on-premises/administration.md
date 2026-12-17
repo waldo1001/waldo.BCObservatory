@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -310,8 +310,10 @@ links:
     - topic/dev-itpro/business-central-on-premises/administration/monitoring-business-central-server
     - topic/dev-itpro/business-central-on-premises/administration/analyzing-database-performance
   localizations: []
-  videos: []
-  posts: []
+  videos:
+    - video/KA1vHd1hITY
+  posts:
+    - post/yzhums-com/77267
   guidelines: []
 learn_toc_path:
   - Business Central on-premises
@@ -328,8 +330,8 @@ children:
 coverage:
   learn: 38
   code: 3
-  video: 0
-  blog: 0
+  video: 1
+  blog: 1
   guideline: 0
 bc_forms:
   - 8700
@@ -457,6 +459,13 @@ Start with the Administration Shell or Administration Center page to learn how i
   - The add-in enables the Edit in Excel action on list pages, allowing users to push changed data back to Business Central, unlike the basic Open in Excel action.
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [Dynamics 365 Business Central: New 28+ License Key for On-Premises (license key version update)](../../../posts/yzhums-com/77267.md) (community post): "Business Central On-Premises licensing changed effective October 1, 2026"
+- [How to Install Business Central 29 On-Premises \| Full Setup](../../../videos/KA1vHd1hITY.md) (video): "on-premises installation; setup wizard; component selection; service configuration"
 
 ## Business Central pages and reports
 

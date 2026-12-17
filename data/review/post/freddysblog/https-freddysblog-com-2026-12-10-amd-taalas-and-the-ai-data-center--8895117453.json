@@ -1,0 +1,22 @@
+{
+  "item_id": "blog/freddysblog/https://freddysblog.com/2026/12/10/amd-taalas-and-the-ai-data-center",
+  "input_hash": "c9825724a5c80d30b1ca898bb18f64092dd84a93a7de01ad0a0ff407026d03f5",
+  "verdict": "reject",
+  "by": "opus",
+  "at": "2026-12-17T01:04:29.406Z",
+  "issues": [
+    "The post is about AMD buying Taalas, specialized AI chips, small model routing and data center capacity. Business Central only appears as an example scenario, bank reconciliation.",
+    "The page itself says the post is not about Business Central, and it lists no systems, objects or features."
+  ],
+  "applied": [
+    "summary and key points withheld"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.043166,
+    "posts_in_call": 4
+  }
+}

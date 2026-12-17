@@ -20,7 +20,7 @@ review:
   at: "2026-10-08T01:54:57.106Z"
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -65,6 +65,11 @@ links:
       by: code
     - to: post/aardvarklabs-blog/3544
       title: New Features for Report Lifecycle Management in Business Central 28.1
+      label: possibly related
+      why: both name Page 9660 "Report Layouts"
+      by: code
+    - to: post/thinkaboutit-be/8456
+      title: "Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.2?"
       label: possibly related
       why: both name Page 9660 "Report Layouts"
       by: code
@@ -146,6 +151,7 @@ No source states these links: they share an object, a model read them, or a pers
 
 - [Let It Snow: How To Use Themable Layouts in Business Central (2024)](../../videos/9ZmmQEpPyB4.md) — possibly related: both name Page 9660 "Report Layouts"
 - [New Features for Report Lifecycle Management in Business Central 28.1](../../posts/aardvarklabs-blog/3544.md) — possibly related: both name Page 9660 "Report Layouts"
+- [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.2?](../../posts/thinkaboutit-be/8456.md) — possibly related: both name Page 9660 "Report Layouts"
 
 ## Heads up
 

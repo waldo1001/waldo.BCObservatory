@@ -2,7 +2,7 @@
 id: source/freddysblog
 type: source
 title: Freddys blog
-summary: "Freddys blog (Freddy Kristiansen): 14 posts in the knowledge base, 2026-08-04 to 2026-12-09, mostly about development, platform, copilot."
+summary: "Freddys blog (Freddy Kristiansen): 15 posts in the knowledge base, 2026-08-04 to 2026-12-10, mostly about development, platform, copilot."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 3f2c1d088d61a260776b6b171b8d3393770fd9ad5198f201e1d926d3cdca5b52
+  input_hash: 9db219ceaf3850673cc418cebfb9ef460cf2a2b0be3cacd406f475de9b4011de
 evidence:
   - kind: blog
     url: https://freddysblog.com
@@ -47,6 +47,7 @@ links:
     - post/freddysblog/https-freddysblog-com-2026-11-10-human-vs-ai--4beea4bfd7
     - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
     - post/freddysblog/https-freddysblog-com-2026-12-09-the-future-of-the-web-client--832755d3af
+    - post/freddysblog/https-freddysblog-com-2026-12-10-amd-taalas-and-the-ai-data-center--8895117453
   guidelines: []
 source_id: freddysblog
 kind: blog
@@ -54,7 +55,7 @@ url: https://freddysblog.com
 author: Freddy Kristiansen
 mvp: false
 full_text: false
-item_count: 14
+item_count: 15
 footprint:
   systems:
     - id: development
@@ -95,12 +96,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2026-08-04"
-last_item: "2026-12-09"
+last_item: "2026-12-10"
 ---
 
 # Freddys blog
 
-> Freddys blog (Freddy Kristiansen): 14 posts in the knowledge base, 2026-08-04 to 2026-12-09, mostly about development, platform, copilot.
+> Freddys blog (Freddy Kristiansen): 15 posts in the knowledge base, 2026-08-04 to 2026-12-10, mostly about development, platform, copilot.
 
 [https://freddysblog.com](https://freddysblog.com) · blog · tier community
 
@@ -124,10 +125,11 @@ last_item: "2026-12-09"
 Items per quarter, oldest first:
 
 - 2026-Q3: ********** 10
-- 2026-Q4: **** 4
+- 2026-Q4: ***** 5
 
 ## Most recent
 
+- [AMD bought Taalas. What if small models can do 90% of the work?](../posts/freddysblog/https-freddysblog-com-2026-12-10-amd-taalas-and-the-ai-data-center--8895117453.md) (2026-12-10)
 - [The future of the Web Client](../posts/freddysblog/https-freddysblog-com-2026-12-09-the-future-of-the-web-client--832755d3af.md) (2026-12-09)
 - [Can an AI model be brainwashed?](../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (2026-11-24)
 - [“Human” vs. AI](../posts/freddysblog/https-freddysblog-com-2026-11-10-human-vs-ai--4beea4bfd7.md) (2026-11-10)

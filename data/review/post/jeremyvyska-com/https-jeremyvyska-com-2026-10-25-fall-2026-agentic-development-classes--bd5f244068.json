@@ -1,0 +1,24 @@
+{
+  "item_id": "blog/jeremyvyska-com/https://jeremyvyska.com/2026/10/25/fall-2026-agentic-development-classes/",
+  "input_hash": "7f391b033554e294a47fa7f5ebcf968dab5ccd7e7d8ea72157dd4c1e414ada75",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-17T01:04:18.754Z",
+  "issues": [
+    "Post states the live classes are closed to sign-up and the page is kept for reference; summary omitted this",
+    "platform system not supported; classes concern developer tooling",
+    "Key points, features and quotes otherwise match the post"
+  ],
+  "applied": [
+    "summary rewritten",
+    "dropped 1 system(s)"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.044571,
+    "posts_in_call": 4
+  }
+}

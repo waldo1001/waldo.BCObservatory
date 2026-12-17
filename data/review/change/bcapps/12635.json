@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/12635",
+  "input_hash": "5d5b26c217d17085a15099f75d7492cd069dd30278517e116cf44415902f01d5",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-17T01:05:01.285Z",
+  "issues": [
+    "The description gives no native overload for AddProcessingInstruction. Only AddElementDeclarant, AddElementPeriod and AddRepresentativeElement get XmlElement overloads, so the key point is reworded.",
+    "The rest is supported."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.027739,
+    "changes_in_call": 6
+  }
+}

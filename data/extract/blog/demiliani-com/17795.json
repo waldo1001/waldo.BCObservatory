@@ -5,13 +5,13 @@
   "source": "demiliani-com",
   "published_at": "2026-12-15T13:45:12.000Z",
   "words": 3007,
-  "summary": "MCP Events is a new extension to the Model Context Protocol that enables Business Central and other systems to proactively notify AI assistants of events rather than requiring assistants to repeatedly poll for changes, using external business events as the ideal implementation mechanism.",
+  "summary": "MCP Events is a new Model Context Protocol extension that lets a system notify AI assistants when something happens, so they do not have to keep polling. The author proposes that the Business Central MCP server, which today only answers requests through API pages, should expose external business events as MCP events. Until Microsoft adds that, the post sketches a C# bridge that subscribes to these events and forwards signed webhook messages.",
   "key_points": [
-    "MCP Events lets business systems push event notifications to AI assistants instead of requiring repeated polling, reducing costs and latency",
-    "Three delivery methods exist: polling (assistant asks periodically), push (system keeps connection open), and webhook (system posts to web address)",
-    "Business Central's external business events map directly to MCP Events requirements and already have catalogs, subscriptions, permissions and stable names",
-    "Events include identifiers for duplicate detection, permissions tied to tools, and digitally signed webhook messages for security",
-    "A bridge service can bridge to MCP Events today using existing Business Central external business events until native support is added"
+    "MCP Events adds an event catalog, temporary subscriptions and delivery by poll, push or webhook. Each message carries an identifier so duplicates can be ignored, and webhook messages are signed",
+    "The Business Central MCP server currently exposes API pages as tools and is read-only by default; an administrator can grant write access through a named configuration",
+    "External business events already have a catalog, subscription endpoints, required permissions and stable names, so the author sees them as a closer match for MCP Events than record webhooks",
+    "The proposal adds an Events section to the MCP Server Configuration page, with Business Central handling renewal, signing and permissions",
+    "A do-it-yourself bridge registers with the external event subscription API, checks clientState, and sends HMAC-signed webhook messages to assistants"
   ],
   "systems": [
     "integration",
@@ -38,7 +38,6 @@
     "Event subscriptions",
     "Webhook delivery for events",
     "External business events",
-    "Event-driven AI assistants",
     "Digital message signing"
   ],
   "versions": [

@@ -12,21 +12,10 @@
     "Explains the codeunit is temporary and will be removed after legacy cleanup",
     "Documentation-only change with no functional impact"
   ],
-  "change_kind": "obsoletion",
+  "change_kind": "other",
   "behavior_change": false,
   "breaking": false,
-  "obsoletions": [
-    {
-      "object": "Subc. Feature Flag Handler",
-      "member": null,
-      "replacement": null
-    },
-    {
-      "object": "Subc. Feature Flag Handler",
-      "member": "IsSubcontractingEnabled",
-      "replacement": null
-    }
-  ],
+  "obsoletions": [],
   "systems": [
     "purchasing"
   ],

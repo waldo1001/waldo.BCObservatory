@@ -2,21 +2,21 @@
 id: topic/business-central/development-and-administration/synchronize-master-data-across-companies
 type: topic
 title: Synchronize master data across companies
-summary: "Master data synchronization across Business Central companies: how to set up a subsidiary to pull customer, vendor, item, and employee data from a source company, and how to monitor and troubleshoot the sync afterward. Use it for setup and ongoing management questions."
+summary: Master data synchronization across Business Central companies covers how to set up one-way sync from a source company to subsidiary companies and how to manage it afterwards. It answers questions about setup, table and field configuration, coupling, monitoring, and troubleshooting.
 tier: official
 language: en
 system: administration
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.257Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: d7cc4943da536cfdaa4f9e22cf0ac0c7fdf95f45254633bf6178764b9d10d424
+  input_hash: 45fac942f89726d99e2a4131af119a2c829fc85332cf2a6872e4bfe753709b0c
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/admin-sync-master-data
@@ -78,34 +78,34 @@ narrative: generated
 
 # Synchronize master data across companies
 
-> Master data synchronization across Business Central companies: how to set up a subsidiary to pull customer, vendor, item, and employee data from a source company, and how to monitor and troubleshoot the sync afterward. Use it for setup and ongoing management questions.
+> Master data synchronization across Business Central companies covers how to set up one-way sync from a source company to subsidiary companies and how to manage it afterwards. It answers questions about setup, table and field configuration, coupling, monitoring, and troubleshooting.
 
-Path: [Development and administration](../development-and-administration.md) > Synchronize master data across companies · tier official · system administration · narrative reviewed (checked by Opus)
+Path: [Development and administration](../development-and-administration.md) > Synchronize master data across companies · tier official · system administration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers keeping master data consistent across companies so that users do not enter the same customer, vendor, item, or employee records in several places. Subsidiary companies pull data from a source company. The synchronization is uni-directional.
+Master data synchronization lets subsidiary companies pull data from a source company. It is uni-directional and uses a pull model. It works within one environment or across environments, and you choose which tables and fields take part.
 
-The two pages follow the life of the feature. "Set up companies to synchronize master data" explains how to configure the connection. It covers synchronization within one environment or across environments, match-based coupling of existing records, table filtering, and job queue integration. "Manage master data synchronization" covers the work after setup: monitoring, change detection, and fixing problems.
+The section has two pages. "Set up companies to synchronize master data" covers the initial configuration: the source and subsidiary relationship, table filtering, field-level control, match-based coupling, job queue entry automation, and the first synchronization. "Manage master data synchronization" covers what happens after that: monitoring, change detection, overwriting local changes, full synchronization, schema updates, and coupling management.
 
-Start with the setup page if synchronization is not yet configured. Go to the management page if it is already running and you need to resync, overwrite local changes, update schemas, or fix couplings.
+Start with the setup page to configure companies and run the initial sync. Use the management page for ongoing operation and when synchronization needs fixing.
 
 ## Key points
 
-- Subsidiaries pull customer, vendor, item, and employee data from a source company.
-- Synchronization is uni-directional, from the source company to the subsidiary.
-- It works within the same environment and across environments.
-- Match-based coupling links existing records in the subsidiary to source records.
-- Table filtering limits which data is synchronized.
-- Job queue integration runs the synchronization.
-- Management tasks include change detection, overwriting local changes, and full synchronization.
-- Schema updates, coupling management, and synchronization monitoring are also covered.
+- Synchronization is uni-directional: subsidiary companies pull data from a source company.
+- Supports same-environment and cross-environment scenarios.
+- You can filter tables and control synchronization at field level.
+- Match-based coupling links records that already exist in both companies.
+- Job queue entries can automate the synchronization.
+- Management tools include change detection and synchronization monitoring.
+- You can overwrite local changes or run a full synchronization to correct differences.
+- Schema updates and coupling management are handled on the management page.
 
 ## Learn pages
 
 - [Manage master data synchronization](https://learn.microsoft.com/dynamics365/business-central/admin-sync-master-data): Learn how to manage master data synchronization.
 - [Set up companies to synchronize master data](https://learn.microsoft.com/dynamics365/business-central/admin-set-up-data-sync): Learn how to set up one or more companies to synchronize master data.
-  - In the observatory: [Codeunit 7245 "MDM Cross-Env Change Detector"](../../../objects/codeunit/7245.md)
+  - In the observatory: [Page 1565 "Privacy Notices"](../../../objects/page/1565.md), [Page 9802 "Permission Sets"](../../../objects/page/9802.md)
 
 ## Videos and posts
 

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.768Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -306,13 +306,11 @@ links:
     - topic/business-central/development-and-administration/customize-business-central/customize-with-extensions
   localizations: []
   videos:
+    - video/NwMLT-k6J6Q
     - video/XNfgf7tCeaw
+    - video/y4yexz_hWPc
   posts:
-    - post/gerardorenteria-blog/13299
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-d365-business-central-why-is-my-job-queue-tasks-cue-in-red--5ef8045384
-    - post/yzhums-com/12967
-    - post/yzhums-com/66714
-    - post/yzhums-com/69023
     - post/yzhums-com/69067
     - post/yzhums-com/75960
   guidelines: []
@@ -326,8 +324,8 @@ children:
 coverage:
   learn: 30
   code: 65
-  video: 1
-  blog: 7
+  video: 3
+  blog: 3
   guideline: 0
 bc_forms:
   - 1
@@ -495,14 +493,12 @@ The subtopic Customize with extensions covers installing, uninstalling and manag
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [📣 Real-Time Alerts for BC: Popup Notification System for Active Users 💬](../../../posts/gerardorenteria-blog/13299.md) (community post): "A modular popup notification system broadcasts urgent messages to active Business Central users"
 - [D365 Business Central: Why is my Job Queue Tasks Cue in Red?](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-d365-business-central-why-is-my-job-queue-tasks-cue-in-red--5ef8045384.md) (community post): "You can adjust this threshold through the Cue Setup page"
-- [Dynamics 365 Business Central: How to add a new menu to the Role Center](../../../posts/yzhums-com/12967.md) (community post): "Role Centers are extended using AL page extensions targeting the Sections area"
-- [Dynamics 365 Business Central: How to add custom pages, reports, and queries to Role Explorer (Customizing Role Explorer)](../../../posts/yzhums-com/66714.md) (community post): "adding custom pages, reports, and queries to role centers"
-- [Dynamics 365 Business Central: How to show Experience Tier (Essential or Premium) on the Companies (list page)](../../../posts/yzhums-com/69023.md) (community post): "A page extension on Companies adds a read-only Experience column"
 - [Dynamics 365 Business Central Blog Series: Customize the Role Center](../../../posts/yzhums-com/69067.md) (community post): "AL Role Center customization, the error caused by OnAction triggers"
-- [Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)](../../../posts/yzhums-com/75960.md) (community post): "Administrators can clear all customized pages for a Business Central profile to return it to its original state"
+- [Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)](../../../posts/yzhums-com/75960.md) (community post): "clear all customized pages for a Business Central profile to return it to its original state"
+- [What's New: Creating Customer Centric Onboarding Experiences (2023 release wave 2)](../../../videos/NwMLT-k6J6Q.md) (video): "Questionnaire-driven trial personalization; Assisted setup; Spotlight tour"
 - [Overview of Customer and Partner Onboarding Journeys](../../../videos/XNfgf7tCeaw.md) (video): "embedded buying experience; dynamic data loading for new company"
+- [#BCTalent in APAC: Bridging the Talent Gap Together](../../../videos/y4yexz_hWPc.md) (video): "talent acquisition; team scaling; consultant training; enablement"
 
 ## Business Central pages and reports
 

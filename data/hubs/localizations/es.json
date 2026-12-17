@@ -1,39 +1,39 @@
 {
   "country": "ES",
   "version": "29",
-  "input_hash": "50cd86b435dc30111f19a131d9c91da5c93a0fc33e0c123c6b1adc8f02845e49",
-  "summary": "Spain (ES) localization of Business Central 29. It covers Cartera (bills and payment orders), SII VAT reporting, Equivalence Charge, no-taxable VAT, CCC bank codes, AEB electronic payment exports, Intrastat, and local due date rules. It answers where Spanish tax, banking and document features sit in the code.",
-  "overview": "The Spanish layer replaces 144 W1 objects and adds 402 of its own. The largest block is Cartera, which handles receivable bills, bill groups, factoring, discounting and payment orders. It uses new codeunits, pages and enums, extra posting-group accounts, bill and situation fields on ledger entries, and events and procedures in Gen. Jnl.-Post Line, Sales-Post and Purch.-Post. Learn documents the Receivables and Payments Cartera modules.\n\nTax reporting is the second block. SII has its own codeunits (SII XML Creator, SII Management, upload jobs), many enums and setup and history pages. Other items: Equivalence Charge (EC %) fields on lines and VAT tables, no-taxable VAT entries, Report 340, 347 and 349 support, telematic VAT statements in text and XML, and operation codes. Learn also covers Factura-E, VERI*FACTU, corrective invoices and the self-responsible declaration.\n\nBanking and general features: CCC bank account fields on company, bank, customer and vendor bank accounts, AEB N34, N34.1, N19, N32, N58 and E-PAY exports, SEPA hooks, payment days and non-payment periods, a maximum due date on payment terms, period transaction numbers, income statement closing, and a G/L account equivalence tool. Service, Intrastat and cash flow have Spanish additions.",
+  "input_hash": "93cf855e4b25cfeae3b31ce8750fcceeb0c8dd6ac1a9bf4ce988e7feb9113b29",
+  "summary": "Spain (ES) localization of Business Central 29. It covers Cartera (bills and payment orders), the SII VAT reporting module, Equivalence Charge VAT, reports 340, 347 and 349, AEB electronic payments, CCC bank codes, due date limits, corrective invoices and Spanish Intrastat. It answers what Spain adds to the W1 posting, bank, VAT and document objects.",
+  "overview": "The Spanish layer is large: 547 objects, of which 402 are its own and the rest replace W1 objects. Its core is the Cartera module: codeunits in the 7000000 to 7000010 range such as CarteraManagement and Document-Post, bill group and payment order pages, and export codeunits for N19, N32, N58, N34 and N34.1. Cartera is wired into W1 through fields such as Bill No., Document Situation and Document Status on ledger entries, extra posting group accounts, and events in Gen. Jnl.-Post Line, Sales-Post and Purch.-Post.\n\nThe second block is tax reporting. SII is built from codeunits 10750 to 10759 plus SII sales, purchase and VAT subscriber codeunits, many enums for scheme codes and invoice types, and setup and history pages. Equivalence Charge (EC %) fields sit on sales and purchase lines, VAT Amount Line and VAT Entry. No Taxable entries feed the VAT Statement report. Operation codes on general product posting groups support report 340, delivery operation codes on VAT product posting groups support report 349, and G/L accounts get an Ignore in 347 Report flag. Learn also covers telematic VAT statements, Factura-E and VERI*FACTU.\n\nOther changes include CCC bank code fields on bank, customer, vendor and company records, payment terms with maximum due date days, payment days and non-payment periods, corrective invoice numbers on documents, period transaction numbers on G/L entries, a G/L accounts equivalence tool, and ES Intrastat extensions. Learn documents these on the Spain local functionality pages.",
   "key_points": [
-    "Cartera: bills, bill groups, factoring, discounting and payment orders, with posted and closed variants, analysis fact boxes and extra account fields on posting groups.",
-    "SII VAT reporting: XML creation, upload jobs, retry on communication errors, scheme code and invoice type enums, SII setup and history pages.",
-    "Equivalence Charge: EC % fields on sales and purchase lines, VAT Posting Setup, VAT Entry and VAT Amount Line.",
-    "Tax declarations: Report 340, 347 and 349 support, operation codes, delivery operation codes, no-taxable entries, telematic VAT statements in text and XML.",
-    "Bank formats: CCC fields with BuildCCC on bank, company, customer and vendor bank accounts; AEB N34, N34.1, N19, N32, N58, factoring exports.",
-    "Due dates: Max. No. of Days till Due Date on Payment Terms, payment days and non-payment periods on company, customer and vendor.",
-    "Accounting: period transaction numbers, Close Income Statement changes, Income Stmt. Bal. Acc., Ignore Discounts, G/L accounts equivalence tool.",
-    "Extensibility: new events in Gen. Jnl.-Post Line, Sales-Post, Purch.-Post, VAT Entry, Payment Terms and Bank Account."
+    "Cartera: bills, bill groups, factoring, discounting and payment orders, with Cartera posting accounts on customer, vendor and bank posting groups.",
+    "SII VAT reporting: XML creator, upload job codeunits, scheme code and invoice type enums, SII Setup and SII History pages.",
+    "Equivalence Charge: EC % fields on sales and purchase lines and VAT Amount Line, plus VAT % and EC % on VAT Entry and VAT Posting Setup.",
+    "Tax declarations 340, 347 and 349: operation codes for 340, delivery operation codes for 349 and an Ignore in 347 Report flag on G/L accounts. No Taxable entries feed the VAT Statement.",
+    "Electronic payments in AEB N34, N34.1, E-PAY and SEPA formats, with CCC bank code fields and Use For Electronic Payments on vendor bank accounts.",
+    "Due date rules: Max. No. of Days till Due Date on payment terms, payment days and non-payment periods on company, customer and vendor.",
+    "Corrective invoices (Corrected Invoice No.) and a setting to allow the same external document number across fiscal years.",
+    "Telematic VAT statement templates in text and XML formats, Factura-E and VERI*FACTU e-invoicing documented on Learn."
   ],
   "areas": [
     {
       "area": "Finance",
-      "what": "Adds the Cartera engine (CarteraManagement, document posting and move codeunits, status and type enums) and no-taxable VAT codeunits. Extends G/L posting with cartera events and procedures. Adds fields to VAT Entry, VAT Posting Setup, VAT Amount Line, G/L Account, journal lines and General Ledger Setup, plus changes to VAT Statement, Trial Balance and Close Income Statement.",
-      "why": "Learn explains that EC %, VAT cash accounting, period transaction numbers, Report 340/349 data and income statement closing are Spanish requirements.",
+      "what": "Adds Cartera management and posting, No Taxable handling, 349 declaration and due date adjustment, plus many events in Gen. Jnl.-Post Line. W1 tables gain fields for VAT cash regime, EC %, autodocuments, transaction numbers and SII types. VAT Statement, Trial Balance and Close Income Statement are extended.",
+      "why": "Learn describes Equivalence Charge as a Spanish tax tracked separately from VAT, and the close income statement and transaction number features as Spanish fiscal year requirements.",
       "objects": [
         "codeunit/12",
-        "codeunit/7000000",
         "table/254",
-        "table/325",
         "table/290",
-        "report/12",
-        "report/94",
-        "table/98"
+        "table/325",
+        "table/81",
+        "table/181",
+        "codeunit/7000000",
+        "codeunit/10740"
       ]
     },
     {
       "area": "Sales",
-      "what": "Adds receivable bills handling: bill groups, bill exports (N19, N32, N58, factoring), receivable document pages and fact boxes. W1 sales tables get bill, situation, bank and Pay-at fields, corrected invoice numbers and EC fields. Customer Posting Group gains bill accounts.",
-      "why": "Learn documents the Receivables Cartera module and corrective invoices.",
+      "what": "Adds bill handling to customer ledger entries, Cartera accounts on Customer Posting Group, CCC fields on customer bank accounts and corrective invoice fields on sales documents. Sales-Post gets events for creating Cartera bills and checking the corrected invoice. Adds bill group pages, fact boxes and export codeunits.",
+      "why": "Learn documents corrective invoices as legal corrections that keep the original invoice intact.",
       "objects": [
         "table/21",
         "table/92",
@@ -47,83 +47,83 @@
     },
     {
       "area": "Purchases",
-      "what": "Adds payment orders, posted and closed payment orders, N34 and N34.1 exports and payable document pages. Purchase tables get autoinvoice, corrected invoice, bill and bank fields, and Vendor Bank Account gets CCC and electronic payment fields.",
-      "why": "Learn documents the Payments Cartera module, AEB N34.1 and the option to repeat external document numbers across fiscal years.",
+      "what": "Adds the payment order side of Cartera, with posting group accounts, bill fields on vendor ledger entries, autoinvoice and autocredit memo fields, and corrected invoice checks in Purch.-Post. Includes payment order pages and the N34 and N34.1 export codeunits.",
+      "why": "Learn describes Payments Cartera as managing payment orders grouped by bank, due date, value and currency.",
       "objects": [
         "table/25",
-        "table/288",
-        "table/38",
         "table/93",
+        "table/38",
         "codeunit/90",
-        "codeunit/227",
+        "table/288",
         "codeunit/7000090",
+        "codeunit/7000060",
         "page/7000050"
       ]
     },
     {
       "area": "EServices",
-      "what": "Holds SII for VAT reporting: XML creation, document upload and job codeunits, scheme code, invoice type and ID type enums, setup, history and scheme code pages. Also holds electronic payment management and creation codeunits and the statistical codes page.",
-      "why": "Learn covers SII setup and invoice types, and electronic payments in AEB formats.",
+      "what": "Holds the SII module (XML creator, job management, upload and retry codeunits, scheme code and invoice type enums, setup and history pages) and electronic payment export codeunits. Also includes statistical codes.",
+      "why": "Learn describes SII as the Spanish VAT reporting module with batch submission and exemption codes, and AEB N34.1 as the electronic payment file format.",
       "objects": [
         "codeunit/10750",
         "codeunit/10756",
         "codeunit/10752",
-        "codeunit/10751",
         "page/10751",
         "page/10752",
         "codeunit/10701",
-        "codeunit/10721"
+        "codeunit/10721",
+        "enum/10700"
       ]
     },
     {
       "area": "Service",
-      "what": "Extends service documents and archives with Spanish fields, report layouts for order, invoice and credit memo, posted document update pages, and bill creation during service posting.",
+      "what": "Extends service documents with Spanish fields, Cartera bill creation, split payment and corrective handling. Adds Spanish service order, invoice and credit memo reports and update pages for posted documents.",
       "why": null,
       "objects": [
         "codeunit/5987",
+        "codeunit/10789",
         "codeunit/10763",
         "report/10792",
+        "report/10790",
         "tableextension/10790",
-        "codeunit/10768",
         "page/10768",
         "codeunit/5988"
       ]
     },
     {
       "area": "(no namespace)",
-      "what": "Holds the Cartera permission sets, a SII activities page extension and the Post Payment Order report. Upgrade and sandbox cleanup codeunits are plumbing.",
+      "what": "Holds Cartera permission sets, a Post Payment Order report and an SII cue page extension. The other objects are upgrade and sandbox cleanup plumbing.",
       "why": null,
       "objects": [
-        "permissionset/10700",
+        "permissionset/10707",
         "permissionset/10703",
         "permissionset/10705",
-        "permissionset/10706",
         "report/7000080",
         "pageextension/7000030"
       ]
     },
     {
       "area": "Foundation",
-      "what": "Adds CCC and NACE fields to Company Information, payment days and non-payment periods, Max. No. of Days till Due Date on Payment Terms, VAT registration digits on Country/Region and county on Post Code. Adds Category Code and a Cartera journal source code.",
-      "why": "Learn covers CCC codes, NACE codes and legal due date limits.",
+      "what": "Adds CCC bank code fields and CNAE description on Company Information. Payment Terms gain a maximum days to due date, installments and VAT distribution. Post Code and Country/Region get county and VAT registration digit fields, and Navigate can find Cartera documents.",
+      "why": "Learn explains the Max. No. of Days till Due Date field as enforcing legal payment delay limits, and CCC codes as 20-digit Spanish bank account identifiers.",
       "objects": [
         "table/79",
         "table/3",
         "table/9",
         "table/225",
+        "page/344",
         "table/7000009",
-        "table/242",
-        "page/344"
+        "table/242"
       ]
     },
     {
       "area": "Bank",
-      "what": "Extends Bank Account with CCC, e-pay file, discount credit and cartera fee fields, with BuildCCC procedures. Adds bill-related accounts to Bank Account Posting Group, bill settings on Payment Method, and SEPA hooks. Check report gets Spanish amount-to-text.",
-      "why": "Learn covers CCC bank setup and electronic payment export formats.",
+      "what": "Bank Account gets CCC fields, E-Pay export fields and Cartera discount and fee fields with total procedures. Payment Method gets bill settings, and posting groups get Cartera accounts. SEPA credit transfer XMLports and Check report are adapted, and a Bank - Risk report is added.",
+      "why": "Learn documents CCC codes and E-Pay export setup for Spanish electronic payments.",
       "objects": [
         "table/270",
-        "table/277",
         "table/289",
+        "table/277",
         "table/1207",
         "codeunit/1222",
         "report/1401",
@@ -133,27 +133,26 @@
     },
     {
       "area": "Inventory",
-      "what": "Adds Intrastat fields and management for Spain, shipment method code on item and ledger records, Cost Regulation % on Item, and Port/Airport on Transport Method.",
+      "what": "Extends Intrastat journal lines with place of receipt, statistical system and a second shipment method code, and adds Spanish Intrastat management and page extensions. Item, item ledger and item journal tables get shipment method and cost regulation fields.",
       "why": null,
       "objects": [
         "table/263",
         "codeunit/10790",
         "pageextension/10790",
         "pageextension/10791",
-        "table/259",
         "table/27",
-        "table/32"
+        "table/32",
+        "table/259"
       ]
     },
     {
       "area": "Microsoft",
-      "what": "Adds the G/L accounts equivalence tool tables, historic account tables, import/export xmlports, closing and schedule buffers and the ES Document Situation enum.",
+      "what": "Adds the G/L Accounts Equivalence Tool (historic and new account tables, setup, history), the Acc. Schedule Buffer, the income statement closing buffer, ES Document Situation enum and import/export XMLports.",
       "why": null,
       "objects": [
         "table/10720",
         "table/10721",
         "table/10722",
-        "table/10724",
         "xmlport/10720",
         "xmlport/10700",
         "table/10700",
@@ -162,7 +161,7 @@
     },
     {
       "area": "Security",
-      "what": "Changes the LOCAL and LOCAL READ permission sets and a few W1 sets, and adds SII extensions to the local sets.",
+      "what": "Extends the LOCAL and LOCAL READ permission sets and adds SII permission set extensions. Several W1 permission sets are also changed.",
       "why": null,
       "objects": [
         "permissionset/1001",
@@ -175,7 +174,7 @@
     },
     {
       "area": "CashFlow",
-      "what": "Cash flow worksheet suggestion splits sales and purchase invoices (for installments) and rounds amounts. A service variant adds an event.",
+      "what": "Suggest Worksheet Lines is extended with procedures for splitting sales and purchase invoices by installment and rounding. Service cash flow lines are handled by a Spanish codeunit and a report extension event.",
       "why": null,
       "objects": [
         "report/840",
@@ -185,7 +184,7 @@
     },
     {
       "area": "Utilities",
-      "what": "Copy Document Mgt. gets checks for cartera effects and ledger entry updates. Adds a Localization Management codeunit and SII data classification.",
+      "what": "Copy Document Mgt. gets Cartera checks and ledger entry updates. Adds a Localization Management codeunit and SII data classification evaluation data.",
       "why": null,
       "objects": [
         "codeunit/6620",
@@ -195,7 +194,7 @@
     },
     {
       "area": "HumanResources",
-      "what": "Employee gets First, Middle and Last Name fields with a procedure to update them from old fields.",
+      "what": "Employee gets First Name, Middle Name and Last Name fields with a procedure to update them from the older fields.",
       "why": null,
       "objects": [
         "table/5200",
@@ -204,7 +203,7 @@
     },
     {
       "area": "RoleCenters",
-      "what": "Cues for receivable and payable cartera documents on Small Business Owner Cue, and a SII activities cue.",
+      "what": "Cue tables get Cartera receivable and payable document counts and an SII activities cue is added.",
       "why": null,
       "objects": [
         "table/9060",
@@ -213,7 +212,7 @@
     },
     {
       "area": "AccountantPortal",
-      "what": "Adds SII cues to the accountant portal activities.",
+      "what": "Adds a page extension with SII activity cues for the accountant portal.",
       "why": null,
       "objects": [
         "pageextension/7000041"
@@ -221,7 +220,7 @@
     },
     {
       "area": "ExpenseAgent",
-      "what": "A Spanish subscriber codeunit for expense events.",
+      "what": "Adds a Spanish expense event subscriber codeunit.",
       "why": null,
       "objects": [
         "codeunit/6919"
@@ -229,7 +228,7 @@
     },
     {
       "area": "Integration",
-      "what": "Changes the CRM Synch. Helper codeunit.",
+      "what": "CRM Synch. Helper is changed by the Spanish layer.",
       "why": null,
       "objects": [
         "codeunit/5342"
@@ -246,25 +245,28 @@
   ],
   "learn_pages_used": 46,
   "prompt_version": 2,
-  "at": "2026-11-05T00:42:45.608Z",
+  "at": "2026-12-17T00:54:01.147Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.23589000000000002
+    "cost_usd": 0.237326
   },
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-11-05T00:43:05.545Z",
+    "at": "2026-12-17T00:54:50.806Z",
     "verdict": "fix",
     "issues": [
-      "The overview says the Spanish layer replaces 142 W1 objects. The replaced counts in the input add up to 144 (22 codeunits, 7 enums, 5 pages, 5 permission sets, 15 reports, 1 report extension, 87 tables, 2 xmlports). That is also what the total implies: 546 objects minus 402 added equals 144.",
-      "The overview says Cartera uses new tables. The input does list 55 added tables, but none of the tables shown are Cartera tables. What the input does show for Cartera is its own codeunits, pages and enums, so the wording now names those instead."
+      "The overview and key point 4 say No Taxable entries support reports 340, 347 and 349. The input does not link No Taxable entries to those reports. It only shows them used in the VAT Statement report (CalcLineNoTaxable, CalcLineFromNoTaxableEntry) and on VAT Entry and VAT Posting Setup (No Taxable Type).",
+      "The overview says report 347 is supported through 'G/L account and customer settings'. The only 347-specific setting in the input is Ignore in 347 Report on G/L Account. Nothing ties a customer field to 347; Not in AEAT is not linked to 347 in the input.",
+      "Small point: the codeunit range 7000000 to 7000010 skips 7000002 in the input. Saying 'codeunits in the 7000000 to 7000010 range' is accurate enough.",
+      "Everything else checks out: the object counts (547 total, 402 own, 145 replaced), Cartera, SII, EC, CCC, due dates, corrective invoices, period transaction numbers, the G/L equivalence tool, Intrastat, and the Learn coverage of AEB/E-PAY/SEPA, Factura-E and VERI*FACTU."
     ],
-    "input_hash": "50cd86b435dc30111f19a131d9c91da5c93a0fc33e0c123c6b1adc8f02845e49",
-    "cost_usd": 0.41271599999999997,
+    "input_hash": "93cf855e4b25cfeae3b31ce8750fcceeb0c8dd6ac1a9bf4ce988e7feb9113b29",
+    "cost_usd": 0.4281988,
     "applied": [
-      "overview"
+      "overview",
+      "key_points"
     ],
     "rejected_edits": []
   }

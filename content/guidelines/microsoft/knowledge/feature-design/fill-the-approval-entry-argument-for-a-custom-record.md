@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:13:25.865Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3ffa6ccc3af1759900b10227ccb7009bffdaeff1
@@ -113,7 +113,7 @@ For a custom record with an amount:
 - If the workflow uses Approver Chain or First Qualified Approver, subscribe to `OnSufficientApproverElseCase`. Check `ApprovalEntryArgument."Table ID"` and compare `Amount (LCY)` with the limit your design chooses. That can be an existing `User Setup` limit or a new field on `User Setup`, and it can honor an unlimited flag. Treat a user who is their own approver as sufficient, as the standard checks do.
 - To show an extra value on the approval entries, add it to `Approval Entry` and copy it from the argument in `OnBeforeApprovalEntryInsert`.
 
-Use `OnAfterPopulateApprovalEntryArgument` only to adjust values the standard sets, because it runs for every table. This row completes [plan an approval workflow for a custom record](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-an-approval-workflow-for-a-custom-record.md). The status responses are in [handle the status responses](custom-approval-records-must-handle-status-responses.md).
+Use `OnAfterPopulateApprovalEntryArgument` only to adjust values the standard sets, because it runs for every table. This row completes [plan an approval workflow for a custom record](plan-an-approval-workflow-for-a-custom-record.md). The status responses are in [handle the status responses](custom-approval-records-must-handle-status-responses.md).
 
 See sample: [`fill-the-approval-entry-argument-for-a-custom-record.good.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/fill-the-approval-entry-argument-for-a-custom-record.good.al).
 

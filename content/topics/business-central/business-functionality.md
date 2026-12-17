@@ -2,20 +2,20 @@
 id: topic/business-central/business-functionality
 type: topic
 title: Business functionality
-summary: "Business functionality in Business Central is the top-level section for what the product does by business area: finance, sales, purchasing, inventory, projects, fixed assets, manufacturing, warehouse, service, sustainability and more. It also covers local functionality, setup and design details. It answers where to find how-to, setup and how-it-works guidance for a given process."
+summary: "Business functionality in Business Central is the top-level section for what the product does by area: finance, sales, purchasing, inventory, projects, fixed assets, manufacturing, warehouse, service, sustainability, Shopify, local country features, setup and design details. It helps an agent find the right area for how-to, setup and how-it-works questions."
 tier: official
 language: en
 review:
   state: reviewed
   by: opus
-  at: "2026-12-12T01:08:55.830Z"
+  at: "2026-12-17T01:07:50.927Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: cf85f9c6d1995f92a69cac7ad7529d5dad56815d005474963fb06626b31d2e83
+  input_hash: e5345032b48b801af0f4020a16562f8bbfbba185a8b24c54ba0b066620fdbbb4
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/inventory-powerbi-abc-analysis
@@ -3849,24 +3849,28 @@ narrative: generated
 
 # Business functionality
 
-> Business functionality in Business Central is the top-level section for what the product does by business area: finance, sales, purchasing, inventory, projects, fixed assets, manufacturing, warehouse, service, sustainability and more. It also covers local functionality, setup and design details. It answers where to find how-to, setup and how-it-works guidance for a given process.
+> Business functionality in Business Central is the top-level section for what the product does by area: finance, sales, purchasing, inventory, projects, fixed assets, manufacturing, warehouse, service, sustainability, Shopify, local country features, setup and design details. It helps an agent find the right area for how-to, setup and how-it-works questions.
 
 Path: Business functionality · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section groups the functional areas of Business Central. One overview page lists the supported areas: finance and payments, sales and quotes, purchasing, inventory, projects, fixed assets, CRM, HR, manufacturing, assembly, warehouse and service management. Each area has its own subtopic with how-to and setup pages.\n\nThe subtopics fall into a few groups. Core transaction areas are Finance, Sales, Purchasing and Inventory. Operations areas are Project management, Fixed assets, Planning, Assembly management, Manufacturing, Warehouse management, Quality management and Service management. Relationship management covers contacts, segments, opportunities and the Dynamics 365 Sales integration, and Human resources covers employee records and absences. Cross-area features sit in General business functionality, such as posting, job queues, workflows, incoming documents and email. Specialized areas include Sustainability management, Online store with Shopify, Expense management (preview) and Company hub.\n\nFor configuration before use, go to Set up Business Central. For country-specific tax, banking and e-invoicing, go to Local functionality. For how calculations and posting work internally (supply planning, inventory costing, item tracking, dimensions), go to Design details. Start with the overview page, then pick the area that matches your process.
+This section starts with one overview page listing the business processes Business Central supports: finance and payments, sales and quotes, purchasing, inventory, projects, fixed assets, CRM, HR, manufacturing, assembly, warehouse and service management. The rest of the section is split into subtopics, one per area.
+
+Core process areas are Finance, Sales, Purchasing, Inventory, Project management, Fixed assets, Relationship management and Human resources. Supply and operations areas are Planning, Assembly management, Manufacturing, Warehouse management and Quality management. Service management covers service calls, orders and contracts and is available only with the Premium experience. Specialized areas include Sustainability management, the Shopify online store connector, Expense management (preview) and Company hub for working across multiple companies and environments. General business functionality covers cross-area features such as posting, job queues, workflows and email.
+
+For configuration, go to Set up Business Central. For country-specific tax, banking and e-invoicing, go to Local functionality. For calculation logic and posting behavior, go to Design details. Start with the overview page, then move to the subtopic for the area in question.
 
 ## Key points
 
-- Finance is the largest business-process area (258 pages): general ledger, dimensions, currencies, receivables, payables, bank reconciliation, VAT, cost accounting, cash flow, period closing, E-Documents and consolidation. Local functionality is larger overall at 603 pages.
-- Sales covers order-to-cash (quotes, orders, invoices, shipments, returns, prepayments) with subtopics for sales analytics and subscription billing.
-- Purchasing covers quotes, orders, invoices, receipts, returns, approvals and electronic documents, with a purchasing analytics subtopic.
-- Inventory, Planning, Assembly, Manufacturing and Warehouse management cover item setup, tracking, MPS/MRP planning, assembly orders, production orders and warehouse processes.
+- Finance is the largest core process area (258 pages): general ledger, dimensions, currencies, receivables, payables, bank reconciliation, VAT, cost accounting, cash flow, period closing, E-Documents and consolidation.
+- Sales covers the order-to-cash flow (quotes, orders, invoices, shipments, returns, prepayments) with subtopics on sales analytics and subscription billing; Purchasing covers the matching vendor flow with approvals and analytics.
+- Inventory, Planning, Assembly, Manufacturing and Warehouse management cover stock, supply planning, production orders, and inbound, outbound and internal warehouse processes.
 - Service management is available only with the Premium experience.
 - Quality management uses the Microsoft-published Quality Management extension for automatic, manual and scheduled inspections.
-- Expense management is in preview and includes an AI-powered Expense Agent; the Shopify connector syncs items, inventory, prices, customers, orders and payouts.
-- Local functionality covers 22 countries and regions, and Set up Business Central explains where to configure each area before use.
+- Expense management is marked preview and includes an AI-powered Expense Agent; the Shopify connector syncs items, inventory, prices, customers, orders and payouts.
+- Local functionality (603 pages) covers about 23 countries and regions, including tax, banking, e-invoicing and compliance.
+- Set up Business Central explains configuration before use; Design details explains internals such as inventory costing, supply planning, item tracking and dimension set entries.
 
 ## Subtopics
 

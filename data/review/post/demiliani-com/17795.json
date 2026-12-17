@@ -1,0 +1,25 @@
+{
+  "item_id": "blog/demiliani-com/17795",
+  "input_hash": "5f48ef3e9b1aa8740eb2d12cd3abbbdbc3f86caeedb1b07d6756c439b2112f22",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-17T01:04:29.406Z",
+  "issues": [
+    "The summary suggests Business Central can already push events to assistants. The post says the Business Central MCP server only answers requests today, and native MCP Events support is the author's proposal.",
+    "The key point about the bridge service was worded awkwardly, so the key points were rewritten.",
+    "The feature 'Event-driven AI assistants' is vague and does not name a product capability, so it was dropped."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten",
+    "dropped 1 feature(s)"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.043166,
+    "posts_in_call": 4
+  }
+}

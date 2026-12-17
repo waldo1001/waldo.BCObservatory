@@ -1,0 +1,24 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/prepare-business-central",
+  "input_hash": "31c2237d0ac4600856033a6a61538e9712521de18046a4c7db39062012eeebe4",
+  "summary": "Preparing Business Central for use: an overview of setup tasks, configuration packages, and deployment of the Excel and Outlook add-ins. It also covers network preparation for the Excel Add-In and the Recommended Apps extension for partners. It answers questions about initial setup workflow and add-in deployment.",
+  "overview": "This section collects what an administrator or partner does after getting a Business Central environment and before users start working. The overview page lists the setup tasks: assisted setup guides, company configuration, general functionality such as base calendars and number series, business processes, email setup, the mobile app, and integration with other Microsoft products.\n\nConfiguration packages are covered in a subtopic. It explains how to set up, apply, design and troubleshoot them for new company setup and data migration.\n\nThe remaining pages deal with add-ins and apps. One covers deploying the Excel add-in (used by the Edit in Excel action), and another covers the network endpoints it needs. A third covers the Outlook add-ins, Contact Insights and Document Links. The last describes the Recommended Apps extension for partners. Start with the setup tasks overview, then go to the page for the feature you are deploying.",
+  "key_points": [
+    "The setup tasks overview covers assisted setup guides, company configuration, base calendars, number series, email setup, the mobile app and Microsoft product integration.",
+    "Configuration packages support new company setup and data migration; the subtopic covers Excel vs RapidStart files, Apply Package and Apply Data, permissions and related tables.",
+    "The Excel add-in can be deployed through Centralized Deployment in the Microsoft 365 admin center or installed manually by individual users.",
+    "The Excel add-in page covers troubleshooting and known limitations, and mentions Excel for Windows and the July 2022 Update.",
+    "Network endpoints and device settings must be configured so users can work with Business Central data in Excel desktop.",
+    "The Outlook add-ins Contact Insights and Document Links can be deployed for online, on-premises and individual user scenarios.",
+    "The Recommended Apps extension lets partners curate marketplace app lists per customer or business type, using methods such as InsertApp, GetApp, UpdateApp, RefreshImage, DeleteApp and DeleteAllApps."
+  ],
+  "members_used": 5,
+  "subtopics_used": 1,
+  "prompt_version": 1,
+  "at": "2026-12-17T01:07:11.447Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.013656999999999999
+  }
+}

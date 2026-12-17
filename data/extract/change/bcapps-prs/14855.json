@@ -6,7 +6,7 @@
   "systems_joined": [
     "integration"
   ],
-  "summary": "Full sync review no longer reschedules match-based coupling for lines without matching criteria, preventing infinite job loops.",
+  "summary": "Starting the Dataverse full sync review no longer keeps scheduling match-based coupling, which created job queue entries and temporary mappings without end. Coupling is now scheduled only when the line's mapping is the table's coupling mapping and has matching fields. Other lines are skipped and can be started once criteria are set.",
   "key_points": [
     "Start() now only schedules coupling when line's mapping is the table's coupling mapping with matching fields",
     "Prevents job queue entry creation and temporary mapping proliferation",

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:24:41.849Z"
   flags: []
 generated:
-  at: "2026-10-26T06:43:56.210Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -150,6 +150,6 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Dynamics 365 Business Central: Where to find Microsoft’s Contact and Support Numbers?](../../../posts/yzhums-com/75024.md) (community post): "Sales representatives are available Monday-Friday from 6 AM to 3 PM PT"
+- [Dynamics 365 Business Central: Where to find Microsoft’s Contact and Support Numbers?](../../../posts/yzhums-com/75024.md) (community post): "Sales representatives are available Monday-Friday from 6 AM to 3 PM PT at 800-642-7676"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

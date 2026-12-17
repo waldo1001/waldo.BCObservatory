@@ -22,7 +22,7 @@ review:
   at: "2026-10-07T23:20:54.604Z"
   flags: []
 generated:
-  at: "2026-10-24T00:06:36.600Z"
+  at: "2026-12-17T01:01:31.714Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -74,7 +74,8 @@ evidence:
 links:
   learn: []
   objects: []
-  features: []
+  features:
+    - feature/576776
   topics: []
   localizations: []
   videos: []
@@ -122,10 +123,12 @@ features:
     verified: true
     status_source: video
   - name: Natural Language Invoice Processing
-    status: unclear
+    status: ga
     t: 610
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "576776"
   - name: AI-Enhanced Payables Processing
     status: unclear
     t: 336
@@ -198,10 +201,12 @@ The conversation then turns to practical AI adoption: start with simple tasks an
 | Feature | Status | At | Evidence |
 |---|---|---|---|
 | Expense Agent | announced | [3:04](https://www.youtube.com/watch?v=Hct_HE0KzEc&t=184s) | "And even at the conference it was announced that the expense agent will be available this year as well." ([3:04](https://www.youtube.com/watch?v=Hct_HE0KzEc&t=184s)) |
-| Natural Language Invoice Processing | status not stated | [10:10](https://www.youtube.com/watch?v=Hct_HE0KzEc&t=610s) |  |
+| Natural Language Invoice Processing | generally available (roadmap [Try Payables Agent for free without setting up email](../features/576776.md)) | [10:10](https://www.youtube.com/watch?v=Hct_HE0KzEc&t=610s) |  |
 | AI-Enhanced Payables Processing | status not stated | [5:36](https://www.youtube.com/watch?v=Hct_HE0KzEc&t=336s) |  |
 | UI Evolution with AI-Enabled Workflows | status not stated | [10:10](https://www.youtube.com/watch?v=Hct_HE0KzEc&t=610s) |  |
 | Interactions from External Tools | status not stated | [11:38](https://www.youtube.com/watch?v=Hct_HE0KzEc&t=698s) |  |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## Quotes
 

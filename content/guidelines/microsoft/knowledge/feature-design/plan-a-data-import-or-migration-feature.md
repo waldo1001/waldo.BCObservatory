@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:14:40.186Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 235dac8e45d88b02be349da6ff7f9e628dccbc34
@@ -80,7 +80,7 @@ Plan one decision per row and open the linked articles before designing that par
 
 | Decision | What to settle | Knowledge |
 | --- | --- | --- |
-| Mechanism | A file whose layout users adapt: data exchange definition. A fixed structured file: XMLport. Another system pushing records: API page. Setup and master data loaded by customers: configuration package | [data exchange definitions](../web-services/import-files-through-data-exchange-definitions.md), [XMLport Import argument](../xmlport/xmlport-run-import-argument-must-match-direction.md), [plan API exposure](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-api-exposure-and-background-sync.md), [configuration packages](../data-modeling/config-packages-insert-key-fields-first-then-validate-by-field-order.md) |
+| Mechanism | A file whose layout users adapt: data exchange definition. A fixed structured file: XMLport. Another system pushing records: API page. Setup and master data loaded by customers: configuration package | [data exchange definitions](../web-services/import-files-through-data-exchange-definitions.md), [XMLport Import argument](../xmlport/xmlport-run-import-argument-must-match-direction.md), [plan API exposure](plan-api-exposure-and-background-sync.md), [configuration packages](../data-modeling/config-packages-insert-key-fields-first-then-validate-by-field-order.md) |
 | One-time migration | A migration from a source system follows its own pipeline, not upgrade codeunits | [hybrid migration is not upgrade](../upgrade/hybrid-migration-codeunits-not-standard-upgrade.md) |
 | Reading the file | Streams instead of the `File` type; explicit encoding; culture-independent values; JSON nulls checked | [File type is OnPrem-only](../appsource/file-datatype-saas.md), [XMLport encoding](../xmlport/xmlport-text-encoding-defaults-to-msdos.md), [stream encoding](../web-services/set-text-encoding-on-streams-exchanged-externally.md), [standard format 9](../web-services/format-exchanged-values-with-standard-format-9.md), [JSON null](../web-services/check-json-null-before-converting-values.md) |
 | Staging | Map into a temporary record and insert the real records in own code; a persistent staging table need not fit a business table type; guard bulk helpers against the real table | [data exchange definitions](../web-services/import-files-through-data-exchange-definitions.md), [table types](../data-modeling/table-design-must-match-bc-table-type-conventions.md), [guard with IsTemporary](../security/guard-bulk-operations-with-istemporary.md) |

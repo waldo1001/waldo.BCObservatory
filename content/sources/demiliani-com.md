@@ -2,7 +2,7 @@
 id: source/demiliani-com
 type: source
 title: Stefano Demiliani
-summary: "Stefano Demiliani (MVP): 103 posts in the knowledge base, 2025-04-07 to 2026-12-10, mostly about development, platform, integration."
+summary: "Stefano Demiliani (MVP): 104 posts in the knowledge base, 2025-04-07 to 2026-12-15, mostly about development, platform, integration."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T00:15:19.223Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: fac2e54c38efc9c46775a093a913202fa806bab9538fc5a9918076f5ec9d610a
+  input_hash: 9b27afa0d8ed7579b926040045f8a7cd8605559693e092a457e23a35a6947327
 evidence:
   - kind: blog
     url: https://demiliani.com
@@ -136,6 +136,7 @@ links:
     - post/demiliani-com/17748
     - post/demiliani-com/17741
     - post/demiliani-com/17821
+    - post/demiliani-com/17795
   guidelines: []
 source_id: demiliani-com
 kind: blog
@@ -143,19 +144,19 @@ url: https://demiliani.com
 author: Stefano Demiliani
 mvp: true
 full_text: false
-item_count: 103
+item_count: 104
 footprint:
   systems:
     - id: development
       weight: 81
     - id: platform
-      weight: 79
+      weight: 80
     - id: integration
-      weight: 71
+      weight: 73
     - id: administration
       weight: 53
     - id: copilot
-      weight: 49
+      weight: 50
     - id: purchasing
       weight: 3
   topics:
@@ -165,9 +166,9 @@ footprint:
       weight: 13
     - id: al development
       weight: 11
-    - id: agents
-      weight: 7
     - id: ai agents
+      weight: 8
+    - id: agents
       weight: 7
     - id: on-premises
       weight: 7
@@ -206,12 +207,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2025-04-07"
-last_item: "2026-12-10"
+last_item: "2026-12-15"
 ---
 
 # Stefano Demiliani
 
-> Stefano Demiliani (MVP): 103 posts in the knowledge base, 2025-04-07 to 2026-12-10, mostly about development, platform, integration.
+> Stefano Demiliani (MVP): 104 posts in the knowledge base, 2025-04-07 to 2026-12-15, mostly about development, platform, integration.
 
 [https://demiliani.com](https://demiliani.com) · blog · tier community
 
@@ -220,10 +221,10 @@ last_item: "2026-12-10"
 | Systems | Topics | AL objects named |
 |---|---|---|
 | development (81) | security (14) | api API v2.0 (1) |
-| platform (79) | performance (13) | api Dynamics 365 Business Central connector (1) |
-| integration (71) | al development (11) | codeunit Agent (1) |
-| administration (53) | agents (7) | codeunit AOAI Chat Completion Params (1) |
-| copilot (49) | ai agents (7) | codeunit AOAI Chat Messages (1) |
+| platform (80) | performance (13) | api Dynamics 365 Business Central connector (1) |
+| integration (73) | al development (11) | codeunit Agent (1) |
+| administration (53) | ai agents (8) | codeunit AOAI Chat Completion Params (1) |
+| copilot (50) | agents (7) | codeunit AOAI Chat Messages (1) |
 | purchasing (3) | on-premises (7) | codeunit AOAI Operation Response (1) |
 |  | automation (6) | codeunit AOAI Token (1) |
 |  | azure logic apps (6) | codeunit AzureOpenAI (1) |
@@ -242,10 +243,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ************* 13
 - 2026-Q2: ************* 13
 - 2026-Q3: ***************** 17
-- 2026-Q4: **************** 16
+- 2026-Q4: ***************** 17
 
 ## Most recent
 
+- [MCP Events and the Business Central MCP server.](../posts/demiliani-com/17795.md) (2026-12-15)
 - [CVE-2026-142748: critical ASP.NET flaw and what it means for Dynamics NAV and Dynamics 365 Business Central on-premises.](../posts/demiliani-com/17821.md) (2026-12-10)
 - [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../posts/demiliani-com/17741.md) (2026-12-07)
 - [Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.](../posts/demiliani-com/17748.md) (2026-12-06)
@@ -265,6 +267,5 @@ Items per quarter, oldest first:
 - [Dynamics 365 Business Central: data mirroring to Microsoft Fabric announced.](../posts/demiliani-com/15981.md) (2026-09-30)
 - [Dynamics 365 Business Central: AL Query objects and the new ReadState property.](../posts/demiliani-com/15968.md) (2026-09-24)
 - [Dynamics 365 Business Central (and friends): where does your Copilot prompt go?](../posts/demiliani-com/15935.md) (2026-09-22)
-- [Azure Functions: rolling updates are now generally available on Flex consumption.](../posts/demiliani-com/15923.md) (2026-09-17)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

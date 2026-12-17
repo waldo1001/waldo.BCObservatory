@@ -1,0 +1,24 @@
+{
+  "item_id": "blog/jeremyvyska-com/https://jeremyvyska.com/2026/02/10/building-at-scale-long-running-ai-agents-for-real-development/",
+  "input_hash": "f67f858c4235a462943f0831d0cc8ec3491eb9053defb381c63a5be8fb62f14f",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-17T01:04:27.736Z",
+  "issues": [
+    "Summary suggests the whole 700+ file result took about two hours; the post says only the first building pass took that long.",
+    "The integration system is weakly supported; the post only mentions integration patterns between the generated apps.",
+    "Quote 1 joins two adjacent bullet lines from the post, which is acceptable."
+  ],
+  "applied": [
+    "summary rewritten",
+    "dropped 1 system(s)"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.053238,
+    "posts_in_call": 4
+  }
+}

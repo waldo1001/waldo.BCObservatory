@@ -1,0 +1,23 @@
+{
+  "hub_id": "topic/dev-itpro/administration/licenses-and-permissions",
+  "input_hash": "8cb0c77812fa15a7503e3f80ba3dbf9ed845e46b41b074eff8e36ede0276aa5a",
+  "summary": "Licenses and permissions in Business Central: license plans (Essentials, Premium, Team Member, External Accountant, device), entitlements, permission sets, and special permission sets such as SUPER and D365 BASIC. It answers questions about which license grants what access and how permissions are structured.",
+  "overview": "This section explains how access to Business Central is controlled. Licenses define what a user is entitled to do, while permissions and permission sets are assigned by administrators to refine that access.\n\nThe three pages fit together as follows. The licensing page describes the plans and how entitlements, user groups and device licenses work. The entitlements and permission sets overview explains how entitlements, permissions and permission sets differ, including upgrade considerations from versions prior to 18.0. The special permission sets page lists the built-in sets with their definitions and access levels.\n\nStart with the licensing page to understand the plans, then read the overview for the permission model, and use the special permission sets page as a reference when assigning or troubleshooting access.",
+  "key_points": [
+    "Licensing plans covered: Essentials, Premium, Team Member and External Accountant, plus device licenses.",
+    "Entitlements are license-based access; permissions are assigned by administrators; permission sets are logical groups of permissions.",
+    "Permission sets come in system and user-defined kinds and have scopes; AL object permissions are included in the overview.",
+    "The overview includes upgrade considerations from versions prior to 18.0.",
+    "Special permission sets documented: SUPER, SECURITY, LOGIN, D365 BASIC, SYSTEM APP - BASIC and SYSTEM APP - ADMIN.",
+    "The licensing page references changes in 2020 release wave 2, 2022 release wave 1, and versions 17.0 and 25.0."
+  ],
+  "members_used": 3,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-17T01:07:17.871Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.010439
+  }
+}

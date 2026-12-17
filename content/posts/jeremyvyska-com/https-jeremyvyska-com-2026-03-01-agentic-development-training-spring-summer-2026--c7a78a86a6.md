@@ -2,7 +2,7 @@
 id: post/jeremyvyska-com/https-jeremyvyska-com-2026-03-01-agentic-development-training-spring-summer-2026--c7a78a86a6
 type: post
 title: Agentic Development Training Spring/Summer 2026
-summary: "A spring 2026 training program transforms Business Central developers from beginner to expert in agentic development across three phases: individual mastery via online classes (March-May), organizational leadership at BC TechDays (June), and practical workflows for production use."
+summary: "Announces a 2026 Business Central agentic development training program in two phases: three online levels (Beginner, Intermediate, Expert) held live on Teams from March to May, then in-person BC TechDays workshops in June on rolling out agentic development across teams. The author argues that generic AI tools lack BC knowledge, so developers need workflows built for BC."
 tier: community
 language: en
 tags:
@@ -15,16 +15,16 @@ tags:
   - code generation
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-17T01:04:27.736Z"
   flags: []
 generated:
-  at: "2026-12-17T00:13:24.270Z"
+  at: "2026-12-17T00:11:31.754Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
-  input_hash: bec237b3abe2b6f87407e924d27c63fa7e9d944523406991d33c460c0c1e838e
+  input_hash: 3416eaae11ee42b4db5113f9a0028d8282897521984063803b44661ec1682d5e
 evidence:
   - kind: blog
     url: https://jeremyvyska.com/2026/03/01/agentic-development-training-spring-summer-2026/
@@ -64,27 +64,26 @@ code_objects_mentioned: []
 systems:
   - development
   - copilot
-  - administration
 versions_mentioned:
   - Spring 2026
   - Summer 2026
 preview:
   embeddable: true
   frame_url: null
-  image: null
+  image: https://jeremyvyska.com/img/blog/2026-03-ion-fet-C4G18Paw0d4-unsplash.jpg
   image_alt: null
   image_w: null
   image_h: null
   site_name: null
-  favicon: null
-  probed_at: "2026-11-30T00:39:14.088Z"
+  favicon: https://jeremyvyska.com/img/tab-icon.svg
+  probed_at: "2026-12-17T01:00:28.107Z"
 ---
 
 # Agentic Development Training Spring/Summer 2026
 
-[Read the post](https://jeremyvyska.com/2026/03/01/agentic-development-training-spring-summer-2026/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2026-03-01 · 880 words · tier community · **unreviewed** (model text not yet checked)
+[Read the post](https://jeremyvyska.com/2026/03/01/agentic-development-training-spring-summer-2026/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2026-03-01 · 880 words · tier community · reviewed (checked by Opus)
 
-> A spring 2026 training program transforms Business Central developers from beginner to expert in agentic development across three phases: individual mastery via online classes (March-May), organizational leadership at BC TechDays (June), and practical workflows for production use.
+> Announces a 2026 Business Central agentic development training program in two phases: three online levels (Beginner, Intermediate, Expert) held live on Teams from March to May, then in-person BC TechDays workshops in June on rolling out agentic development across teams. The author argues that generic AI tools lack BC knowledge, so developers need workflows built for BC.
 
 ## Key points
 

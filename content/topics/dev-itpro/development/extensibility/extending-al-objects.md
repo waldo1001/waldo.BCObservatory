@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -89,6 +89,7 @@ links:
     - post/yzhums-com/41471
     - post/yzhums-com/61818
     - post/yzhums-com/67949
+    - post/yzhums-com/69023
   guidelines: []
   changes:
     - change/bcapps/10067
@@ -108,7 +109,7 @@ coverage:
   learn: 7
   code: 0
   video: 1
-  blog: 5
+  blog: 6
   guideline: 0
 bc_forms: []
 member_hash: 9ebfd0c8a95564cad3895173960c88fe73af3e7b6e4de945b95a59be2bfcd58c
@@ -168,6 +169,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to check whether the current page/report is standard or customized](../../../../posts/yzhums-com/41471.md) (community post): "Page Inspection (Ctrl+Alt+F1) shows page and report IDs, and its Extensions tab lists extensions"
 - [Dynamics 365 Business Central: How to substitute a page for another page via AL](../../../../posts/yzhums-com/61818.md) (community post): "Page substitution in Dynamics 365 Business Central allows developers to redirect users to a different page"
 - [Business Central 2025 wave 2 (BC27): Editable fields in page customizations](../../../../posts/yzhums-com/67949.md) (community post): "page fields defined in page customizations can be made editable"
+- [Dynamics 365 Business Central: How to show Experience Tier (Essential or Premium) on the Companies (list page)](../../../../posts/yzhums-com/69023.md) (community post): "A page extension on Companies adds a read-only Experience column"
 - [Let's pass MB-820: Episode 19 - Extend ApplicationArea with custom areas](../../../../videos/uxYuoJP-uH8.md) (video): "Extend ApplicationArea with custom areas. application area extension; enable custom area function"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

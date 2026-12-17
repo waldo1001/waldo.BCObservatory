@@ -1,0 +1,20 @@
+{
+  "item_id": "change/bcapps-prs/14711",
+  "input_hash": "fb2720d499301f71bd5f64e1a0c46374c2f5f615b74d4eba28b60ae863bfeaf1",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-17T01:05:01.285Z",
+  "issues": [
+    "Summary and key points match the description: only the entries for the year being closed are now iterated, and a map of adhoc ID to Dimension Set ID is kept.",
+    "Performance kind is correct."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.027739,
+    "changes_in_call": 6
+  }
+}

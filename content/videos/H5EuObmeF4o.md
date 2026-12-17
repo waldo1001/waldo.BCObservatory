@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:22:41.011Z"
   flags: []
 generated:
-  at: "2026-12-16T01:02:23.034Z"
+  at: "2026-12-17T01:01:31.714Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -81,14 +81,12 @@ links:
     - feature/573323
     - feature/573353
     - feature/573355
-    - feature/573362
     - feature/573366
     - feature/573371
     - feature/573374
     - feature/573380
     - feature/573384
     - feature/573624
-    - feature/576789
     - feature/577820
     - feature/579980
   topics: []
@@ -157,12 +155,10 @@ features:
     verified: false
     status_source: video
   - name: MCP server for Business Central
-    status: ga
+    status: unclear
     t: 303
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "576789"
+    status_source: video
   - name: Advanced Tell Me search
     status: ga
     t: 345
@@ -231,12 +227,10 @@ features:
     verified: false
     status_source: video
   - name: Enhanced chat with Copilot - 20 languages
-    status: ga
+    status: unclear
     t: 906
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573362"
+    status_source: video
   - name: Payables agent in more countries
     status: unclear
     t: 940
@@ -445,7 +439,7 @@ The rest covers 20-language chat support, localization items, AL and page script
 | Feature | Status | At | Evidence |
 |---|---|---|---|
 | Enhanced sales order agent | status not stated | [4:48](https://www.youtube.com/watch?v=H5EuObmeF4o&t=288s) |  |
-| MCP server for Business Central | generally available (roadmap [Unlock more Business Central data with MCP server enhancements](../features/576789.md)) | [5:03](https://www.youtube.com/watch?v=H5EuObmeF4o&t=303s) |  |
+| MCP server for Business Central | status not stated | [5:03](https://www.youtube.com/watch?v=H5EuObmeF4o&t=303s) |  |
 | Advanced Tell Me search | generally available (roadmap [Show recently searched in Tell Me](../features/573371.md)), demoed | [5:45](https://www.youtube.com/watch?v=H5EuObmeF4o&t=345s) | "Feature management. And yes, advance. Tell me more. Tell me preview. Uh, let's turn it on here for all users." ([6:58](https://www.youtube.com/watch?v=H5EuObmeF4o&t=418s)) |
 | Autofill with Copilot field suggestions | preview (roadmap [Fill forms faster with Autofill - Auto paste](../features/579980.md)), demoed | [8:18](https://www.youtube.com/watch?v=H5EuObmeF4o&t=498s) |  |
 | Payables agent contextual invoice drafts | status not stated | [9:02](https://www.youtube.com/watch?v=H5EuObmeF4o&t=542s) |  |
@@ -457,7 +451,7 @@ The rest covers 20-language chat support, localization items, AL and page script
 | Copilot billing type configuration | preview (roadmap [Use AI resources for your Copilot extensions](../features/577820.md)), demoed | [12:15](https://www.youtube.com/watch?v=H5EuObmeF4o&t=735s) |  |
 | Azure resources for Copilot extensions | preview (roadmap [Use AI resources for your Copilot extensions](../features/577820.md)), demoed | [13:31](https://www.youtube.com/watch?v=H5EuObmeF4o&t=811s) |  |
 | Enhanced analysis assist with Copilot | status not stated, demoed | [14:04](https://www.youtube.com/watch?v=H5EuObmeF4o&t=844s) |  |
-| Enhanced chat with Copilot - 20 languages | generally available (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)) | [15:06](https://www.youtube.com/watch?v=H5EuObmeF4o&t=906s) |  |
+| Enhanced chat with Copilot - 20 languages | status not stated | [15:06](https://www.youtube.com/watch?v=H5EuObmeF4o&t=906s) |  |
 | Payables agent in more countries | status not stated | [15:40](https://www.youtube.com/watch?v=H5EuObmeF4o&t=940s) |  |
 | VAT enhancements for Checka | status not stated | [16:10](https://www.youtube.com/watch?v=H5EuObmeF4o&t=970s) |  |
 | Contoso coffee demo data for Checka | status not stated | [16:44](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1004s) |  |

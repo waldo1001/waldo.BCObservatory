@@ -7,11 +7,11 @@
   "words": 352,
   "summary": "Business Central 2026 release wave 2 (29.2) introduces approval workflow support for Fixed Asset Journals, enabling organizations to require approval before posting fixed asset transactions like acquisitions and disposals.",
   "key_points": [
-    "Fixed Asset Journals now support approval workflows, matching capabilities available for Sales Orders, Purchase Orders and General Journals",
-    "Organizations can apply the new FA Journal Batch Approval Workflow template to control fixed asset transactions before posting",
-    "Useful for companies requiring approvals on acquisitions, depreciation adjustments and disposals",
-    "Users follow the same approval process: Send Approval Request, then approve or reject before posting",
-    "Feature was not available in BC29.1; it requires the BC29.2 update"
+    "Approval workflows, already available for documents such as sales and purchase orders and general journals, now cover Fixed Asset Journals in BC29.2",
+    "Setup: open Workflows, choose New Workflow from Template, and pick the new FA Journal Batch Approval Workflow template",
+    "Useful when fixed asset acquisitions, depreciation adjustments or disposals need approval before posting",
+    "Once the workflow is enabled, users send an approval request for the journal batch, and it must be approved before posting",
+    "The feature is not available in BC29.1, so environments must be updated to BC29.2 to see it"
   ],
   "systems": [
     "finance",

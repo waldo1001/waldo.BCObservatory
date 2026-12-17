@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:28:15.797Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-17T01:07:50.929Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -51,8 +51,7 @@ links:
   localizations: []
   videos:
     - video/W003w36Isto
-  posts:
-    - post/yzhums-com/65999
+  posts: []
   guidelines: []
   changes:
     - change/bcapps/10046
@@ -71,7 +70,7 @@ coverage:
   learn: 3
   code: 0
   video: 1
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms: []
 member_hash: 9083582aa30905f2ff5abe6e301e6444474a2b6a405b4ba6c11f646d27f97ed1
@@ -115,7 +114,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12187 Restore parent table relations for Comment Line configuration imports](../../../../changes/bcapps/12187.md) (code change): "Restored twelve conditional table relations for Comment Line records during configuration"
 - [#13207 Skip missing and removed tables when loading record sets](../../../../changes/bcapps/13207.md) (code change): "Record Set Management now gracefully skips table references that have been removed"
 - [#9635 Obsolete MLLM Payables Agent rollout scaffold](../../../../changes/bcapps/9635.md) (code change): "MLLM processing is now the permanent behavior for the Payables Agent feature"
-- [Dynamics 365 Business Central: Remove obsolete permissions from all permission sets](../../../../posts/yzhums-com/65999.md) (community post): "When objects are marked as ObsoleteState = Removed during version updates, associated permissions must be cleaned up"
 - [What's New: Reporting (For Developers) (2025 release wave 1)](../../../../videos/W003w36Isto.md) (video): "Obsoleting reports developer documentation"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.
