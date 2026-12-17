@@ -6,7 +6,7 @@
   "title": "[FR] Remove XML DOM Management usage from SEPA ISO20022 FR report",
   "url": "https://github.com/microsoft/BCApps/pull/12651",
   "published_at": "2026-12-15T14:42:53Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -18,10 +18,27 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-17T00:14:12.029Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.00289
+    },
+    "linked": {
+      "at": "2026-12-17T00:14:12.508Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-17T00:14:12.514Z",
+      "path": "content/changes/bcapps/12651.md"
     }
   },
   "input_hash": "5945ae65660cca80706fb61ab3f417443c9fa7db:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 12651,
@@ -37,7 +54,7 @@
     "community_contribution": false,
     "title_key": "fr remove xml dom management usage from sepa iso20022 fr report"
   },
-  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/12651): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:20:23.076Z",
-  "output_hash": "54c364fadb08ae94649d6a92ebb42c965cdd45b4e7620142b87cd5b4983962ea"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "23f0b57f5d6a1cda75d301fdfcdeda552b6d495908d0b872a4ce687e5cd17440"
 }

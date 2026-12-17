@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-api-pagetype",
   "published_at": "2026-12-16T10:11:10.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-15T00:26:02.185Z",
+      "at": "2026-12-17T00:13:47.636Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 1,
-      "cost_usd": 0.004093
+      "cost_usd": 0.003798
     },
     "summarized": {
-      "at": "2026-10-15T00:26:02.186Z",
+      "at": "2026-12-17T00:13:47.637Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-15T00:26:02.187Z",
+      "at": "2026-12-17T00:13:47.638Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-15T00:26:02.189Z",
+      "at": "2026-12-17T00:13:47.639Z",
       "page": false
     }
   },
@@ -58,5 +58,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "1049bf73f5c36388eb1775991e8bfd1dd4bd218d"
+  "output_hash": "67c0493d8cb7fc689c4c78706304ccd524394480aaf4f6348f62800a07f076d4"
 }

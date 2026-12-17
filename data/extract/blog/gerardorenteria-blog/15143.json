@@ -15,7 +15,8 @@
   ],
   "systems": [
     "sales",
-    "development"
+    "development",
+    "administration"
   ],
   "topics": [
     "dimensions",
@@ -62,23 +63,24 @@
     "default dimensions",
     "dimension set modification",
     "custom dimension logic",
+    "dimension value inheritance",
     "dimension recalculation triggering",
     "dimension override rules"
   ],
   "versions": [],
   "language": "es",
-  "trimmed_for_policy": 0,
-  "prompt_version": 1,
-  "llm": {
-    "model": "claude-haiku-4-5-20251001",
-    "cached": false,
-    "cost_usd": 0.021843,
-    "posts_in_call": 1
-  },
   "quotes": [
     {
       "text": "La idea es sencilla: primero preparas en memoria lo que quieres cambiar, luego lo aplicas de golpe sobre el set real.",
       "why_it_matters": "Describes the two-step pattern (StageDim then CommitStagedDims) that avoids repeating logic across scenarios"
     }
-  ]
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": true,
+    "cost_usd": null,
+    "posts_in_call": 1
+  }
 }

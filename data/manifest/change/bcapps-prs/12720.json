@@ -6,10 +6,18 @@
   "title": "Remove duplicate RU layer files",
   "url": "https://github.com/microsoft/BCApps/pull/12720",
   "published_at": "2026-12-16T16:47:08Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:13:57.083Z",
+      "change_class": "code",
+      "files": 10,
+      "al": 10,
+      "objects": 0,
+      "unjoined": 10
     }
   },
   "input_hash": "7196ae995e036cc8a0ce6c4ec7ab5bf11754d88c:c1",
@@ -30,5 +38,8 @@
     ],
     "community_contribution": true,
     "title_key": "remove duplicate ru layer files"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "046494687646bda07769fe42729f9ad65e818e16e4620d6b6966b7392991f068"
 }

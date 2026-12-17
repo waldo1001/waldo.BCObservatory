@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "plan a printable document and its delivery",
+  "title": "Plan a printable document and its delivery",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-a-printable-document-and-its-delivery.md",
   "published_at": "2026-12-16T12:19:47.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:14:41.166Z",
+      "blob": "09766b23c1ee2097139a64b7ca28b370df4acd22",
+      "words": 717,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-17T00:14:44.350Z",
+      "path": "content/guidelines/microsoft/knowledge/feature-design/plan-a-printable-document-and-its-delivery.md"
     }
   },
   "input_hash": "09766b23c1ee2097139a64b7ca28b370df4acd22",
@@ -18,6 +28,61 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/feature-design/plan-a-printable-document-and-its-delivery.md"
-  }
+    "path": "microsoft/knowledge/feature-design/plan-a-printable-document-and-its-delivery.md",
+    "description": "Requests such as \"print a delivery note for our rental orders\", \"add the batch number to the invoice\" or \"email the inspection certificate to the customer\" decide more than a report object. The dataset is a contract that user-defined layouts bind to. The layout has to be declared and selected.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "feature-design",
+      "document-report",
+      "report-layout",
+      "report-selections",
+      "document-layouts",
+      "email",
+      "document-sending-profile",
+      "report-extension",
+      "e-documents",
+      "barcode"
+    ],
+    "ai_usage": null,
+    "words": 717,
+    "identifiers": [
+      "SetTableView"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "feature-design",
+      "keywords": [
+        "feature-design",
+        "document-report",
+        "report-layout",
+        "report-selections",
+        "document-layouts",
+        "email",
+        "document-sending-profile",
+        "report-extension",
+        "e-documents",
+        "barcode"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Requests such as \"print a delivery note for our rental orders\", \"add the batch number to the invoice\" or \"email the inspection certificate to the customer\" decide more than a report object. The dataset is a contract that user-defined layouts bind to. The layout has to be declared and selected."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "09766b23c1ee2097139a64b7ca28b370df4acd22"
 }

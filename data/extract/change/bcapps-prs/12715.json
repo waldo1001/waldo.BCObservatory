@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/12715",
+  "number": 12715,
+  "title": "Remove duplicate IT layer files",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [],
+  "summary": "Removed five duplicate IT layer source files that were compiler-token equivalent to their W1 counterparts, reducing maintenance overhead while preserving functionality through the materialized IT view.",
+  "key_points": [
+    "Deleted 5 redundant IT layer files from Finance, Inventory and Service modules",
+    "Files were exact copies of W1 sources, creating maintenance burden and drift risk",
+    "IT view inherits W1 sources after removal, maintaining compiler-token equivalence",
+    "Reduces codebase duplication across localization layers"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "inventory",
+    "service"
+  ],
+  "quote": "The IT layer contains country or region sources that are compiler-token equivalent to their W1 counterparts.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00289,
+    "changes_in_call": 2
+  }
+}

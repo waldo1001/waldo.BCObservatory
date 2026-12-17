@@ -2,19 +2,19 @@
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-api-pagetype.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-api-pagetype",
   "title": "API page type",
-  "blob": "eb3f197043b6ea9bd2cdd52379b8be7566f9c74d",
-  "summary": "API page type creates versioned, webhook-supported, OData v4 enabled REST web services for reliable integration services. Use this when developing custom APIs that require create, read, update, and delete operations.",
+  "blob": "1049bf73f5c36388eb1775991e8bfd1dd4bd218d",
+  "summary": "The API page type creates versioned, webhook-supported OData v4 REST web services for reliable integration services without displaying in the user interface. Use this for developing custom APIs with create, read, update, and delete operations.",
   "systems": [
     "integration",
-    "development",
-    "platform"
+    "development"
   ],
   "topics": [
     "api page type",
     "rest web services",
-    "odata v4",
+    "odata",
     "custom api",
-    "page object"
+    "integration services",
+    "al development"
   ],
   "objects": [
     {
@@ -23,14 +23,14 @@
     }
   ],
   "features": [
-    "OData v4 enabled REST web services",
+    "API versioning",
     "webhook support",
-    "versioning",
-    "create, read, update, delete operations",
-    "InsertAllowed property",
-    "ModifyAllowed property",
-    "DeleteAllowed property",
-    "ReadIsolation for committed data"
+    "OData v4",
+    "CRUD operations",
+    "InsertAllowed",
+    "ModifyAllowed",
+    "DeleteAllowed",
+    "ReadCommitted isolation"
   ],
   "versions": [],
   "parts": 1,
@@ -39,7 +39,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004093,
+      "cost_usd": 0.003798,
       "pages_in_call": 1
     }
   ]

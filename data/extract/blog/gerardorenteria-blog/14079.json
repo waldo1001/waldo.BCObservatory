@@ -4,14 +4,14 @@
   "title": "AL Language extension for Microsoft Dynamics 365 Business Central – versions",
   "source": "gerardorenteria-blog",
   "published_at": "2026-10-19T21:21:32.000Z",
-  "words": 9991,
-  "summary": "Bilingual summary page of the AL Language extension changelog. It lists entries from the early 2017 monthly updates (0.2.x) up to version 30.0 for Business Central 2027 release wave 1, and points to the official VS Code Marketplace changelog for the full text. Each version entry covers new language and compiler features, AppSourceCop rule changes and bug fixes.",
+  "words": 10020,
+  "summary": "This page archives the AL Language changelog for Visual Studio Code, covering versions from 0.2 through 30.0 and mapping them to Business Central release waves. It directs readers to the official Microsoft changelog for complete information.",
   "key_points": [
-    "Version 30.0 adds Markdown page fields, ModifyAll with up to five field and value pairs on Record and RecordRef, and the AL0720 check for multi-root workspaces.",
-    "Versions 18.x add snapshot debugging of AL tests through the MCP proxy, sharing public packaged resources between apps, ReadCommitted for queries and environment-wide symbol search.",
-    "Earlier versions add the HttpClientHandler for mocking HTTP in tests, YAML in JsonObject, packaged resources via NavApp, the ternary operator and the Document and Task extended data types.",
-    "Many entries list AppSourceCop rule updates and fixes for publishing, the formatter, the debugger and the language server.",
-    "The 17.0 and 18.0 entries note that agents in Business Central move to GPT-5.3-chat as their default model."
+    "AL Language versions 30.0 (2027 wave 1), 18.1, 18.0, 17.0, 16.4-16.0, 15.3-15.0, 14.3-14.0, 13.1, and earlier are documented",
+    "Recent additions include markdown page fields, multi-field ModifyAll, snapshot debugging for tests, and resource sharing between apps",
+    "Support for new ExtendedDataType values (Markdown, Task, Document) and MaskType property for field value hiding",
+    "Compiler enhancements include ternary operator, implicit Record/RecordRef conversion, and YAML support in JsonObject",
+    "AppSourceCop rules updated for table/field movement, namespace requirements, and removal of obsolete items"
   ],
   "systems": [
     "development",
@@ -20,45 +20,22 @@
   ],
   "topics": [
     "al language",
-    "compiler",
-    "visual studio code",
-    "extension",
     "changelog",
-    "bug fixes",
-    "copilot",
-    "testing"
+    "compiler",
+    "testing",
+    "resources",
+    "extensions"
   ],
-  "objects": [
-    {
-      "type": "other",
-      "name": "NavApp"
-    },
-    {
-      "type": "other",
-      "name": "JsonObject"
-    },
-    {
-      "type": "other",
-      "name": "Query"
-    },
-    {
-      "type": "other",
-      "name": "HttpClientHandler"
-    },
-    {
-      "type": "other",
-      "name": "RecordRef"
-    }
-  ],
+  "objects": [],
   "features": [
-    "markdown page fields",
-    "snapshot debugging",
-    "multi-field ModifyAll",
-    "document media type",
-    "ternary operator",
-    "resource packaging",
-    "yaml support",
-    "http mocking in tests"
+    "Markdown page fields",
+    "Multi-field ModifyAll",
+    "Snapshot debugging for AL tests",
+    "Shared packaged resources between apps",
+    "Ternary operator",
+    "Record/RecordRef implicit conversion",
+    "YAML support in JsonObject",
+    "MaskType property"
   ],
   "versions": [
     "30.0",
@@ -70,15 +47,19 @@
     "16.2",
     "16.1"
   ],
-  "language": "es",
+  "language": "en",
   "quotes": [
     {
-      "text": "Apps can now expose selected packaged resources to other apps.",
-      "why_it_matters": "Enables better code organization and reusability by allowing extensions to share resources across app boundaries"
+      "text": "This series was archived in December 2026 and is no longer updated.",
+      "why_it_matters": "Signals that this reference page no longer receives new updates, so developers should check official Microsoft sources for current information."
     },
     {
-      "text": "We have introduced a new handler type HttpClientHandler to allow mocking the response of HTTP requests in test codeunits.",
-      "why_it_matters": "Facilitates better testing practices by enabling developers to mock external HTTP dependencies in AL tests"
+      "text": "Apps can now expose selected packaged resources to other apps.",
+      "why_it_matters": "Enables better code reuse and modularity by allowing extensions to share resources across app boundaries."
+    },
+    {
+      "text": "AL queries can now use ReadState = ReadCommitted to read only committed data without guaranteeing that rows remain consistent throughout the transaction.",
+      "why_it_matters": "Provides performance flexibility for read operations that don't require serializability."
     }
   ],
   "trimmed_for_policy": 0,
@@ -86,7 +67,7 @@
   "llm": {
     "model": "claude-haiku-4-5-20251001",
     "cached": false,
-    "cost_usd": 0.024653,
-    "posts_in_call": 1
+    "cost_usd": 0.016667,
+    "posts_in_call": 2
   }
 }

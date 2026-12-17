@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "plan an approval workflow for a custom record",
+  "title": "Plan an approval workflow for a custom record before building it",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-an-approval-workflow-for-a-custom-record.md",
   "published_at": "2026-12-16T12:19:47.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:14:46.134Z",
+      "blob": "d11eba31437bb23afdc9d41da6566e652b246b10",
+      "words": 581,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-17T00:14:51.612Z",
+      "path": "content/guidelines/microsoft/knowledge/feature-design/plan-an-approval-workflow-for-a-custom-record.md"
     }
   },
   "input_hash": "d11eba31437bb23afdc9d41da6566e652b246b10",
@@ -18,6 +28,90 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/feature-design/plan-an-approval-workflow-for-a-custom-record.md"
-  }
+    "path": "microsoft/knowledge/feature-design/plan-an-approval-workflow-for-a-custom-record.md",
+    "description": "A request such as \"contracts must be approved before release\" reuses the standard workflow engine: approval entries, approver setup, notifications and the Requests to Approve page.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "feature-design",
+      "approval-workflow",
+      "workflow-event-handling",
+      "workflow-response-handling",
+      "approvals-mgmt",
+      "workflow-management",
+      "approval-entry",
+      "status",
+      "release",
+      "reopen"
+    ],
+    "ai_usage": null,
+    "words": 581,
+    "identifiers": [
+      "OnAddWorkflowEventsToLibrary",
+      "AddEventToLibrary",
+      "OnAddWorkflowEventPredecessorsToLibrary",
+      "AddEventPredecessor",
+      "HandleEvent",
+      "SetStatusToPendingApprovalCode",
+      "CreateApprovalRequestsCode",
+      "SendApprovalRequestForApprovalCode",
+      "ReleaseDocumentCode",
+      "OpenDocumentCode",
+      "CancelAllApprovalRequestsCode",
+      "OnAddWorkflowResponsePredecessorsToLibrary",
+      "AddResponsePredecessor",
+      "OnSetStatusToPendingApproval",
+      "OnReleaseDocument",
+      "OnOpenDocument",
+      "OnPopulateApprovalEntryArgument",
+      "OnSufficientApproverElseCase",
+      "OnBeforeApprovalEntryInsert",
+      "OnAddWorkflowTableRelationsToLibrary",
+      "OnRenameRecordInApprovalRequest",
+      "OnDeleteRecordInApprovalRequest",
+      "OnAfterInitWorkflowTemplates",
+      "InsertWorkflowTemplate",
+      "InsertDocApprovalWorkflowSteps",
+      "MarkWorkflowAsTemplate",
+      "OnAddWorkflowCategoriesToLibrary",
+      "HasOpenApprovalEntries",
+      "CanCancelApprovalForRecord",
+      "HasOpenApprovalEntriesForCurrentUser"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "feature-design",
+      "keywords": [
+        "feature-design",
+        "approval-workflow",
+        "workflow-event-handling",
+        "workflow-response-handling",
+        "approvals-mgmt",
+        "workflow-management",
+        "approval-entry",
+        "status",
+        "release",
+        "reopen"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "A request such as \"contracts must be approved before release\" reuses the standard workflow engine: approval entries, approver setup, notifications and the Requests to Approve page."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d11eba31437bb23afdc9d41da6566e652b246b10"
 }

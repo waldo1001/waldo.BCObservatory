@@ -1,0 +1,163 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12720,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12720",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-16T16:47:08Z",
+  "merge_commit_sha": "7196ae995e036cc8a0ce6c4ec7ab5bf11754d88c",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Integrations"
+  ],
+  "community_contribution": true,
+  "title": "Remove duplicate RU layer files",
+  "body_hash": "2f6a6e20c7a4180a3c9be4f96fc6a52df91cd49e9840b2dda4e4086fee8795d5",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/RU/BaseApp/Inventory/Tracking/ReservationManagement.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 2842,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Permissions/OnPrem/General Ledger/Bank Accounts/BankAccountsEdit.permissionset.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 91,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Permissions/OnPrem/General Ledger/GeneralLedgerEdit.PermissionSet.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 165,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Permissions/OnPrem/Inventory/InventoryPeriodic.PermissionSet.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 99,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Permissions/OnPrem/Inventory/Journals/ItemJournalsPost.PermissionSet.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 68,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Permissions/OnPrem/Purchase And Payables/Documents/PayablesDocumentsEdit.PermissionSet.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 186,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Permissions/OnPrem/Purchase And Payables/Journals/PayablesJournalsEdit.PermissionSet.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 104,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Permissions/OnPrem/Purchase And Payables/PayablesAdmin.PermissionSet.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 66,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Permissions/d365hredit.permissionset.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 28,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Sales/History/PostedReturnReceiptUpdate.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 143,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 10,
+    "additions": 0,
+    "deletions": 3792,
+    "al": 10
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "src/Layers/RU/BaseApp/Inventory/Tracking/ReservationManagement.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Permissions/OnPrem/General Ledger/Bank Accounts/BankAccountsEdit.permissionset.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Permissions/OnPrem/General Ledger/GeneralLedgerEdit.PermissionSet.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Permissions/OnPrem/Inventory/InventoryPeriodic.PermissionSet.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Permissions/OnPrem/Inventory/Journals/ItemJournalsPost.PermissionSet.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Permissions/OnPrem/Purchase And Payables/Documents/PayablesDocumentsEdit.PermissionSet.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Permissions/OnPrem/Purchase And Payables/Journals/PayablesJournalsEdit.PermissionSet.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Permissions/OnPrem/Purchase And Payables/PayablesAdmin.PermissionSet.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Permissions/d365hredit.permissionset.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Sales/History/PostedReturnReceiptUpdate.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

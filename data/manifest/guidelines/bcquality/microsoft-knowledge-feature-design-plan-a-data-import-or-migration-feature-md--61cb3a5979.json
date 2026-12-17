@@ -3,14 +3,24 @@
   "pillar": "guidelines",
   "source": "bcquality",
   "tier": "official",
-  "title": "plan a data import or migration feature",
+  "title": "Plan a data import or migration feature",
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-a-data-import-or-migration-feature.md",
   "published_at": "2026-12-16T12:19:47.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:14:30.354Z",
+      "blob": "235dac8e45d88b02be349da6ff7f9e628dccbc34",
+      "words": 727,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-17T00:14:40.209Z",
+      "path": "content/guidelines/microsoft/knowledge/feature-design/plan-a-data-import-or-migration-feature.md"
     }
   },
   "input_hash": "235dac8e45d88b02be349da6ff7f9e628dccbc34",
@@ -18,6 +28,61 @@
   "flags": [],
   "meta": {
     "repo": "microsoft/BCQuality",
-    "path": "microsoft/knowledge/feature-design/plan-a-data-import-or-migration-feature.md"
-  }
+    "path": "microsoft/knowledge/feature-design/plan-a-data-import-or-migration-feature.md",
+    "description": "Requests such as \"import the supplier price file every morning\", \"load our legacy customers\" or \"let the partner portal create orders\" bring outside data into Business Central.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "feature-design",
+      "data-import",
+      "data-migration",
+      "data-exchange",
+      "xmlport",
+      "configuration-package",
+      "staging-table",
+      "job-queue",
+      "retention-policy",
+      "error-collection"
+    ],
+    "ai_usage": null,
+    "words": 727,
+    "identifiers": [
+      "OnInsert"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "feature-design",
+      "keywords": [
+        "feature-design",
+        "data-import",
+        "data-migration",
+        "data-exchange",
+        "xmlport",
+        "configuration-package",
+        "staging-table",
+        "job-queue",
+        "retention-policy",
+        "error-collection"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "Requests such as \"import the supplier price file every morning\", \"load our legacy customers\" or \"let the partner portal create orders\" bring outside data into Business Central."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "235dac8e45d88b02be349da6ff7f9e628dccbc34"
 }

@@ -1,0 +1,40 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15427,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15427",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-16T18:04:27Z",
+  "merge_commit_sha": "5fbfd0f0b18127dd5ad125500ba8eb066aeb1923",
+  "author": "msft-sam",
+  "author_type": "User",
+  "labels": [
+    "AL: System Application",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Add Copilot Cowork to early access preview features",
+  "body_hash": "98b63c071cc003e4f06ed150c656b59f2fe79b215339b71543e9d80e9b962ea2",
+  "fixes_issues": [],
+  "work_items": [
+    665394
+  ],
+  "change_class": "non-code",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 16,
+    "deletions": 0,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

@@ -7,15 +7,21 @@
   "url": "https://jeremyvyska.com/2026/04/20/you-are-the-art-using-agents-to-be-a-better-speaker/",
   "published_at": "2026-04-20T20:29:57.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:15:14.907Z",
+      "path": "vault:posts/jeremyvyska-com/https-jeremyvyska-com-2026-04-20-you-are-the-art-using-agents-to-be-a-better-speaker--4ca7e23629.md",
+      "words": 1913
     }
   },
   "input_hash": null,
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-16T02:18:34.207Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "8cfc0f2f332d5ce1b0d1e468baca2ed8d65257c2457fa6b097cace5f89e9331b"
 }

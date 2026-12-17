@@ -70,6 +70,10 @@
       "name": "GDRGWorldCupScoresPart"
     },
     {
+      "type": "page",
+      "name": "GDRGRCWorldCup"
+    },
+    {
       "type": "other",
       "name": "GDRGWorldCupScoresViewer.ControlAddIn"
     }
@@ -86,14 +90,6 @@
   ],
   "versions": [],
   "language": "en",
-  "trimmed_for_policy": 0,
-  "prompt_version": 1,
-  "llm": {
-    "model": "claude-haiku-4-5-20251001",
-    "cached": false,
-    "cost_usd": 0.012879,
-    "posts_in_call": 1
-  },
   "quotes": [
     {
       "text": "The extension setup allows the source URL to be configured.",
@@ -107,5 +103,13 @@
       "text": "The leaderboard brings all predictions together into a general ranking that makes it easy to see who is leading.",
       "why_it_matters": "Describes how the extension creates social competition and user engagement through visible rankings"
     }
-  ]
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": true,
+    "cost_usd": null,
+    "posts_in_call": 1
+  }
 }

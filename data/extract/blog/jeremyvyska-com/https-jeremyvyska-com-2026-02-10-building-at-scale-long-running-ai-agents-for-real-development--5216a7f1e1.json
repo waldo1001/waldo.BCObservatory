@@ -1,0 +1,57 @@
+{
+  "item_id": "blog/jeremyvyska-com/https://jeremyvyska.com/2026/02/10/building-at-scale-long-running-ai-agents-for-real-development/",
+  "url": "https://jeremyvyska.com/2026/02/10/building-at-scale-long-running-ai-agents-for-real-development/",
+  "title": "Building at Scale: Long-Running AI Agents for Real Development",
+  "source": "jeremyvyska-com",
+  "published_at": "2026-02-10T05:36:12.000Z",
+  "words": 2017,
+  "summary": "This post documents a proven three-phase workflow (Building, Reviewing, Improving) for orchestrating AI-driven development of a complex 38-application Business Central ecosystem using long-running agentic AI, achieving 700+ AL files across 19 production applications in approximately 2 hours using strategic model selection and dependency management.",
+  "key_points": [
+    "Strategic model selection uses richer thinking models (Opus 4.5/4.6) for planning and instruction creation, faster models (Sonnet/Haiku) for mechanical implementation, enabling cost-effective parallel execution",
+    "Three-phase workflow: Building generates implementation from detailed specifications, Reviewing detects patterns across 9 quality dimensions (naming, data model, logic, performance, security, error handling, extensibility, UX, sustainability), Improving applies fixes systematically",
+    "Machine-readable progress tracking with JSON and dependency-aware task identification via PowerShell prevents model drift and wasted effort on blocked tasks",
+    "Pattern-based detection using grep searches scales better than line-by-line review and enables parallelizable, token-efficient quality assessment across 700+ files",
+    "Model gravity effect means even explicit instructions can be overridden by underlying model behaviors, requiring validation layers and multiple correction passes"
+  ],
+  "systems": [
+    "development",
+    "copilot",
+    "integration"
+  ],
+  "topics": [
+    "ai agents",
+    "al development",
+    "code generation",
+    "quality assurance",
+    "orchestration",
+    "agentic workflows",
+    "long-running tasks"
+  ],
+  "objects": [],
+  "features": [
+    "Long-running agentic orchestration",
+    "Strategic model selection for tasks",
+    "Machine-readable progress tracking",
+    "Dependency-aware task management",
+    "Pattern-based quality review",
+    "Parallel task execution",
+    "Category-based improvements",
+    "Instruction-driven development"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Use richer thinking models (Opus) for planning and instruction creation, use faster models (Sonnet, Haiku) for mechanical implementation.",
+      "why_it_matters": "Demonstrates cost-effective and time-efficient AI orchestration by matching model capability to task complexity."
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.016667,
+    "posts_in_call": 2
+  }
+}

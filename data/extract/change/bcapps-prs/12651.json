@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/12651",
+  "number": 12651,
+  "title": "[FR] Remove XML DOM Management usage from SEPA ISO20022 FR report",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Replaced XML DOM Management and DotNet XML usage with native AL XmlDocument and XmlElement APIs in the SEPA ISO20022 FR payment report, eliminating external dependencies.",
+  "key_points": [
+    "Migrated report 10848 from DotNet XmlDocument/XmlNode to native AL equivalents",
+    "Used XmlDocument.ReadFrom for creation and WriteTo for file output",
+    "Implemented local procedures for AddElement/AddAttribute with proper namespace handling",
+    "Removed System and System.Xml using directives",
+    "Report maintains identical output format, indentation and encoding"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00289,
+    "changes_in_call": 2
+  }
+}

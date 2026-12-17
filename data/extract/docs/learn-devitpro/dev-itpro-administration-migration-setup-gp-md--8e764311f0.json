@@ -2,18 +2,19 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/migration-setup-gp.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-setup-gp",
   "title": "Set Up Dynamics GP Cloud Migration to Business Central",
-  "blob": "011a2033b4f409b71fd9591e62eba96efcf8bff5",
-  "summary": "Dynamics GP Cloud Migration Setup guides administrators through configuring cloud migration components and SQL database connections to migrate data from Dynamics GP on-premises to Business Central online.",
+  "blob": "05600c5af1f9c933045ecb57c5c3a0274f304c7b",
+  "summary": "Configure cloud migration components and connections to migrate data from Dynamics GP on-premises to Business Central online using the Cloud Migration Setup assisted setup guide.",
   "systems": [
-    "administration",
-    "integration"
+    "integration",
+    "administration"
   ],
   "topics": [
     "cloud migration",
     "dynamics gp",
-    "setup guide",
     "data migration",
-    "sql configuration"
+    "setup",
+    "integration runtime",
+    "delegated administrators"
   ],
   "objects": [
     {
@@ -30,22 +31,22 @@
     },
     {
       "type": "page",
-      "name": "Delegated admin consent for cloud migration"
+      "name": "Cloud Migration Management"
     },
     {
       "type": "page",
-      "name": "Cloud Migration Management"
+      "name": "Delegated admin consent for cloud migration"
     }
   ],
   "features": [
-    "Cloud Migration Setup assisted setup",
+    "Cloud Migration Setup assisted setup guide",
     "SQL database connection configuration",
-    "Integration runtime configuration",
+    "Integration runtime setup",
     "Company selection for migration",
-    "Delegated administrator approval",
-    "Automatic Validation",
-    "Data transformation",
-    "Multi-tenant support"
+    "Delegated administrator approval workflow",
+    "Data protection during migration",
+    "Permission set management",
+    "Automatic validation"
   ],
   "versions": [],
   "parts": 1,
@@ -54,7 +55,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004865,
+      "cost_usd": 0.004878,
       "pages_in_call": 1
     }
   ]

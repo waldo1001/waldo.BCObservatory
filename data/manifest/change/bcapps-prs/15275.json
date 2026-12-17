@@ -6,10 +6,18 @@
   "title": "[Main] Allocation Accounts produce inconsistent results in purchase header and posted entries.",
   "url": "https://github.com/microsoft/BCApps/pull/15275",
   "published_at": "2026-12-16T16:47:08Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:14:48.082Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 2,
+      "objects": 1,
+      "unjoined": 1
     }
   },
   "input_hash": "3d8332778ca8ac10959a86cdc08f54273d35cd76:c1",
@@ -28,5 +36,8 @@
     ],
     "community_contribution": false,
     "title_key": "allocation accounts produce inconsistent results in purchase header and posted entries"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "0978cbf90a6b995ffb82ce88c9250d0ffcaebda8e98b013bf112a18eb235586f"
 }

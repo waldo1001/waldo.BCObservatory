@@ -6,7 +6,7 @@
   "title": "Add Copilot Cowork to early access preview features",
   "url": "https://github.com/microsoft/BCApps/pull/15427",
   "published_at": "2026-12-16T18:04:27Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
@@ -29,5 +29,8 @@
     ],
     "community_contribution": false,
     "title_key": "add copilot cowork to early access preview features"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-17T00:13:40.753Z",
+  "retry_after": null
 }

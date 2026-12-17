@@ -6,10 +6,35 @@
   "title": "Remove duplicate IT layer files",
   "url": "https://github.com/microsoft/BCApps/pull/12715",
   "published_at": "2026-12-16T16:47:08Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-17T00:13:54.356Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 5,
+      "objects": 0,
+      "unjoined": 5
+    },
+    "extracted": {
+      "at": "2026-12-17T00:14:12.028Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.00289
+    },
+    "linked": {
+      "at": "2026-12-17T00:14:12.280Z",
+      "objects": 0,
+      "unjoined": 5,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-17T00:14:12.284Z",
+      "path": "content/changes/bcapps/12715.md"
     }
   },
   "input_hash": "028896c80180695f4f1d1523e6628a6d317fdd0f:c1",
@@ -30,5 +55,8 @@
     ],
     "community_contribution": true,
     "title_key": "remove duplicate it layer files"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "b8134e71ebf80b877f2c03d7007a143533d284d5a0f8deccc35eec1a8341613c"
 }

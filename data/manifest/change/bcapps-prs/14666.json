@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "25c490ead26fae3574cc649914b4fca091af2be4:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 14666,
@@ -29,5 +29,7 @@
     ],
     "community_contribution": false,
     "title_key": "sales order agent verify requested units before creating quotes"
-  }
+  },
+  "last_error": "fetch failed",
+  "retry_after": "2026-12-17T02:14:31.497Z"
 }
