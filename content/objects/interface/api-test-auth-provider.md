@@ -19,7 +19,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T16:32:32.451Z"
+  at: "2026-12-17T17:15:05.090Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 53109123de293b271a2c6dfc6ca475b45ebfc947f30b5d7bf6d9568c211f09c4
@@ -84,4 +84,4 @@ Source: AL metadata extracted from the code (names, ids, signatures, properties)
 
 ## Ask your agent
 
-Test pages hold structure and links to the lines on GitHub; the bodies are on GitHub, never here (D10). Open the line link for the source of a test or a library helper. The call graph of bc-code-atlas covers the product code, not these test apps.
+Test pages hold structure and links to the lines on GitHub; the bodies are on GitHub, never here (D10). Open the line link for the source of a test or a library helper.
