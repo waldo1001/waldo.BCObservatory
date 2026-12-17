@@ -1,0 +1,39 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15299,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15299",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-16T18:04:27Z",
+  "merge_commit_sha": "3337b35a15ab47f3c6ddae510576d8cbc3e8dabf",
+  "author": "jehelles",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Assert the computed Balance/Budget (%) in the CZ Cost Type Balance/Budget test",
+  "body_hash": "77b8cf8cde74741f8e11cf5b17233198b8b4fbe696dcbc717f72f229f91bdd3d",
+  "fixes_issues": [],
+  "work_items": [
+    663707
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 1,
+    "deletions": 1,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

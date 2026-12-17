@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15158",
+  "number": 15158,
+  "title": "[29.x][Subcontracting] Cannot delete an unposted receipt invoice while WIP remains at the subcontractor",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "Unposted receipt invoices can now be deleted from subcontracting work in process without being blocked.",
+  "key_points": [
+    "Fixes deletion blocking issue for unposted receipt invoices",
+    "Allows cleanup of WIP records at subcontractors",
+    "Updates transfer management logic",
+    "Includes test coverage for the scenario"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004182,
+    "changes_in_call": 6
+  }
+}

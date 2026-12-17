@@ -4,14 +4,22 @@
   "title": "GIT",
   "source": "gerardorenteria-blog",
   "published_at": "2026-09-28T19:43:42.000Z",
-  "words": 92,
-  "summary": "Summary withheld: an Opus review found that the machine-written summary did not match the post. Read the original post.",
-  "key_points": [],
-  "systems": [],
+  "words": 121,
+  "summary": "This post provides links to Git release notes and documentation for versions 2.52 through 2.56, with a note that the series was archived in December 2026 and is no longer updated.",
+  "key_points": [
+    "Post documents Git version releases from 2.52 to 2.56 with links to official release notes and GitHub highlights",
+    "Series was archived in December 2026 and no longer receives updates",
+    "Provides reference links to Git download packages, Windows distribution, and official documentation"
+  ],
+  "systems": [
+    "development",
+    "integration"
+  ],
   "topics": [
     "git",
     "version control",
-    "source control"
+    "git releases",
+    "development tools"
   ],
   "objects": [],
   "features": [],
@@ -24,8 +32,8 @@
   "language": "en",
   "quotes": [
     {
-      "text": "In the following link you can read the changes related to the current version",
-      "why_it_matters": "Indicates the post serves as an index or reference guide directing readers to official release documentation rather than summarizing features directly"
+      "text": "Esta serie quedó archivada en diciembre de 2026 y ya no se actualiza.",
+      "why_it_matters": "Marks the end of the Git documentation series, indicating the content is no longer maintained"
     }
   ],
   "trimmed_for_policy": 0,
@@ -33,7 +41,7 @@
   "llm": {
     "model": "claude-haiku-4-5-20251001",
     "cached": false,
-    "cost_usd": 0.01407,
-    "posts_in_call": 2
+    "cost_usd": 0.005211,
+    "posts_in_call": 4
   }
 }

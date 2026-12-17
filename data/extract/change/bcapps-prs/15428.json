@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15428",
+  "number": 15428,
+  "title": "[Manufacturing] Quantity field is now available in Production BOM lines ",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "The Quantity field is now available in Production BOM lines for use in manufacturing, though hidden by default.",
+  "key_points": [
+    "Quantity field added to Production BOM Line table",
+    "Field visible property set to false by default",
+    "Developers can enable visibility as needed in customizations",
+    "Resolves issue AB#665301"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing"
+  ],
+  "quote": "The field now can be added, visible = false by default.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004182,
+    "changes_in_call": 6
+  }
+}

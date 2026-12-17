@@ -1,0 +1,39 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15437,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15437",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-16T18:04:46Z",
+  "merge_commit_sha": "7dbbecd13a6eb16ed374d47478e46833f893ef0f",
+  "author": "JesperSchulz",
+  "author_type": "User",
+  "labels": [
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Isolate electronic document formats in document sending tests",
+  "body_hash": "6a49dc81a518d1144b5eea1ff95b0dff52037917cf05582b67f5c819b07a12bb",
+  "fixes_issues": [],
+  "work_items": [
+    665366
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 28,
+    "deletions": 31,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

@@ -2,30 +2,30 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/migrate-gp-overview.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-gp-overview",
   "title": "Dynamics GP Migration to Business Central Online",
-  "blob": "9ae35b2b13cd39eebed2ca63ba9819a74ff2da34",
-  "summary": "Overview of migrating Dynamics GP on-premises data to Business Central online, covering the end-to-end migration process including assessment, preparation, setup, data replication, upgrade, validation, and completion phases.",
+  "blob": "8a8b4d48e0a54cdf4ddd4cc76cd57773f4ee1c02",
+  "summary": "Dynamics GP Migration to Business Central Online provides a roadmap for migrating from Dynamics GP on-premises to Business Central online, covering assessment, configuration, data migration, validation, and go-live phases.",
   "systems": [
+    "administration",
     "integration",
-    "administration"
+    "platform"
   ],
   "topics": [
-    "cloud migration",
-    "data migration",
+    "migration",
+    "cloud",
     "dynamics gp",
-    "azure data factory",
-    "business central online",
-    "on-premises"
+    "data transfer",
+    "implementation",
+    "cutover"
   ],
   "objects": [],
   "features": [
     "cloud migration setup",
     "data replication",
-    "data upgrade",
-    "data validation",
-    "migration assessment",
-    "Azure Data Factory integration",
-    "Integration Runtime",
-    "cloud migration management"
+    "data transformation",
+    "company migration configuration",
+    "migration validation",
+    "data protection",
+    "user access management"
   ],
   "versions": [],
   "parts": 1,
@@ -34,7 +34,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.00952,
+      "cost_usd": 0.003896,
       "pages_in_call": 1
     }
   ]

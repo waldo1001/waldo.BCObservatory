@@ -1,0 +1,44 @@
+{
+  "item_id": "change/bcapps-prs/12635",
+  "number": 12635,
+  "title": "Retire XML DOM Management from BE INTERVAT VAT reports",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Belgian INTERVAT VAT reports migrate from DotNet XML to native AL types; output files remain byte-identical.",
+  "key_points": [
+    "INTERVAT Helper, Representative, and three VAT reports use native XmlDocument and XmlElement",
+    "Five public DotNet procedures obsoleted with native overloads for version 30.0",
+    "Output files byte-identical including declaration, attributes, prefixes, indentation, and empty-element form",
+    "New test codeunit validates XML output",
+    "Known quirk preserved: nested IntraClient elements after CorrectingPeriod (documented for future fix)"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [
+    {
+      "object": "INTERVAT Helper",
+      "member": "AddElementDeclarant (×2), AddElementPeriod, AddProcessingInstruction",
+      "replacement": "XmlElement overloads"
+    },
+    {
+      "object": "Representative",
+      "member": "AddRepresentativeElement",
+      "replacement": "XmlElement overload"
+    }
+  ],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "The files sent to the Belgian authorities stay byte-identical.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004182,
+    "changes_in_call": 6
+  }
+}

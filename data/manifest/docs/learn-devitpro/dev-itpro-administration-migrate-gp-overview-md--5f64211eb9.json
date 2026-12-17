@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migrate-gp-overview",
   "published_at": "2026-12-16T10:15:07.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 2
     },
     "extracted": {
-      "at": "2026-11-19T00:19:58.743Z",
+      "at": "2026-12-17T00:13:23.508Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.00952
+      "cost_usd": 0.003896
     },
     "summarized": {
-      "at": "2026-11-19T00:19:58.744Z",
+      "at": "2026-12-17T00:13:23.509Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-19T00:19:58.744Z",
+      "at": "2026-12-17T00:13:23.510Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-19T00:19:58.745Z",
+      "at": "2026-12-17T00:13:23.511Z",
       "page": false
     }
   },
@@ -70,5 +70,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "8a8b4d48e0a54cdf4ddd4cc76cd57773f4ee1c02"
+  "output_hash": "86434ee34a4700634f7615c4e4cd7e6e78838042fc66858f85865c92a8b7e73b"
 }

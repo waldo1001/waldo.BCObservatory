@@ -6,7 +6,7 @@
   "title": "Migrate Questionnaire Management off XML DOM Management",
   "url": "https://github.com/microsoft/BCApps/pull/12634",
   "published_at": "2026-12-15T16:06:51Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -18,10 +18,27 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-17T00:13:19.526Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.004182
+    },
+    "linked": {
+      "at": "2026-12-17T00:13:20.279Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-17T00:13:20.290Z",
+      "path": "content/changes/bcapps/12634.md"
     }
   },
   "input_hash": "00fb501eb06e2757eb2f2e5c95c0edf4a07563bf:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 12634,
@@ -37,7 +54,7 @@
     "community_contribution": false,
     "title_key": "migrate questionnaire management off xml dom management"
   },
-  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/12634): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:20:03.838Z",
-  "output_hash": "76c02acf0ab54efd3809c339bbf633eec090d745979456d03a947b15df96de74"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "5819669f27a975ca7463d5046dbe2b14ce0051f57d4c2de3b04a737ccd790e0e"
 }

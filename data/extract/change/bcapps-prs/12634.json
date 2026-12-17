@@ -1,0 +1,43 @@
+{
+  "item_id": "change/bcapps-prs/12634",
+  "number": 12634,
+  "title": "Migrate Questionnaire Management off XML DOM Management",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "development"
+  ],
+  "summary": "Questionnaire management migrates from DotNet XML DOM to native AL XML types, maintaining existing behavior and format.",
+  "key_points": [
+    "Questionnaire export and import use native XmlDocument and XmlElement",
+    "XML/XSD reading for Excel export uses native types",
+    "Output format, encoding (UTF-16), and indentation remain unchanged",
+    "Two procedures obsoleted pending version 30.0; overloads provided for compatibility",
+    "Six file-import test cases cover UTF-8, UTF-16, and UTF-32 encodings"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [
+    {
+      "object": "Questionnaire Management",
+      "member": "GenerateQuestionnaireXMLDocument(DotNet XmlDocument; var Record \"Config. Questionnaire\")",
+      "replacement": "overload with var XmlDocument"
+    },
+    {
+      "object": "Questionnaire Management",
+      "member": "ImportQuestionnaireXMLDocument(DotNet XmlDocument)",
+      "replacement": "overload with XmlDocument"
+    }
+  ],
+  "systems": [
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004182,
+    "changes_in_call": 6
+  }
+}

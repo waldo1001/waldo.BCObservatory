@@ -7,7 +7,7 @@
   "url": "https://jeremyvyska.com/2026/03/01/agentic-development-training-spring-summer-2026/",
   "published_at": "2026-03-01T20:46:13.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -16,12 +16,30 @@
       "at": "2026-12-16T00:19:00.153Z",
       "path": "vault:posts/jeremyvyska-com/https-jeremyvyska-com-2026-03-01-agentic-development-training-spring-summer-2026--c7a78a86a6.md",
       "words": 880
+    },
+    "extracted": {
+      "at": "2026-12-17T00:13:24.242Z",
+      "prompt": "extract-post@1",
+      "quotes": 1,
+      "trimmed": 0,
+      "cost_usd": 0.005211
+    },
+    "summarized": {
+      "at": "2026-12-17T00:13:24.267Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-17T00:13:24.269Z"
+    },
+    "published": {
+      "at": "2026-12-17T00:13:24.274Z",
+      "path": "content/posts/jeremyvyska-com/https-jeremyvyska-com-2026-03-01-agentic-development-training-spring-summer-2026--c7a78a86a6.md"
     }
   },
   "input_hash": null,
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
-  "last_error": "LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2026/03/01/agentic-development-training-spring-summer-2026/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:19:18.698Z",
-  "output_hash": "341790ab590b5423c47c0aba50bdeeb6fae18c768df261ea74ecf7e718774dce"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "3416eaae11ee42b4db5113f9a0028d8282897521984063803b44661ec1682d5e"
 }

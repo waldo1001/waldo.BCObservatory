@@ -6,7 +6,7 @@
   "title": "Retire XML DOM Management: Warehouse ADCS (native XML)",
   "url": "https://github.com/microsoft/BCApps/pull/12632",
   "published_at": "2026-12-15T15:38:29Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -18,10 +18,27 @@
       "al": 14,
       "objects": 14,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-17T00:13:19.527Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.004182
+    },
+    "linked": {
+      "at": "2026-12-17T00:13:20.511Z",
+      "objects": 14,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-17T00:13:20.516Z",
+      "path": "content/changes/bcapps/12632.md"
     }
   },
   "input_hash": "7aff6bc993acd9526a8270024a3c7ae6f217cdc5:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 12632,
@@ -37,7 +54,7 @@
     "community_contribution": false,
     "title_key": "retire xml dom management warehouse adcs native xml"
   },
-  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/12632): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:20:20.091Z",
-  "output_hash": "ce7380567356b1343de846835358e0c8d346c1389e9aab301e2cdcdaf50c9c58"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "6b4ae54728b2a3bfd064d094eb863334cfcc51354021960912e5ae6b34b84322"
 }

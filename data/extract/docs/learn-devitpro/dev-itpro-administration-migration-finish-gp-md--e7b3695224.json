@@ -2,29 +2,29 @@
   "item_id": "docs/learn-devitpro/dev-itpro/administration/migration-finish-gp.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-finish-gp",
   "title": "Complete Dynamics GP Migration to Business Central",
-  "blob": "60f6e260226618224db552246d31a50aa2bf0d87",
-  "summary": "Complete Dynamics GP cloud migration to Business Central online by validating data, disabling cloud migration, and setting up users and permissions in the target environment.",
+  "blob": "208c03c6ef4df17a2f7005dec32df85b8e4d6d07",
+  "summary": "Completing Dynamics GP cloud migration to Business Central online involves validating migrated data, disabling cloud migration, setting up users and permissions, and going live. Use this after finishing replication, upgrading data, and testing.",
   "systems": [
     "administration",
     "integration"
   ],
   "topics": [
-    "cloud migration",
+    "migration",
     "dynamics gp",
-    "data migration",
-    "post-migration",
+    "cloud migration",
+    "data validation",
     "user setup",
     "permissions",
-    "validation"
+    "go-live"
   ],
   "objects": [
     {
       "type": "page",
-      "name": "Post Migration Checklist"
+      "name": "Cloud Migration Management"
     },
     {
       "type": "page",
-      "name": "Cloud Migration Management"
+      "name": "Post Migration Checklist"
     },
     {
       "type": "page",
@@ -32,13 +32,11 @@
     }
   ],
   "features": [
-    "Migration validation",
-    "Validation Status",
-    "Run All Validation",
-    "Disable Cloud Migration",
-    "Integration runtime",
-    "User account setup",
-    "Permission sets"
+    "validation status",
+    "disable cloud migration",
+    "user accounts and licenses",
+    "permission sets",
+    "integration runtime"
   ],
   "versions": [],
   "parts": 1,
@@ -47,7 +45,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.003878,
+      "cost_usd": 0.003726,
       "pages_in_call": 1
     }
   ]

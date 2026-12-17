@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-finish-gp",
   "published_at": "2026-12-16T10:15:07.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-19T00:21:11.152Z",
-      "blob": "60f6e260226618224db552246d31a50aa2bf0d87",
-      "words": 440,
+      "at": "2026-12-17T00:13:25.232Z",
+      "blob": "208c03c6ef4df17a2f7005dec32df85b8e4d6d07",
+      "words": 495,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-11-19T00:21:29.221Z",
+      "at": "2026-12-17T00:13:32.579Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 3,
-      "cost_usd": 0.003878
+      "cost_usd": 0.003726
     },
     "summarized": {
-      "at": "2026-11-19T00:21:29.221Z",
+      "at": "2026-12-17T00:13:32.581Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-11-19T00:21:29.222Z",
+      "at": "2026-12-17T00:13:32.581Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-11-19T00:21:40.427Z",
+      "at": "2026-12-17T00:13:32.582Z",
       "page": false
     }
   },
@@ -45,16 +45,16 @@
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/administration/migration-finish-gp.md",
     "description": "Learn how to validate Dynamics GP migration results, disable cloud migration, and set up Business Central online users and permissions before going live.",
-    "ms_date": "2026-11-17",
+    "ms_date": "2026-12-15",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
     "ai_usage": "ai-assisted",
-    "words": 440,
+    "words": 495,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "409148136616819c82d45ae57130d14ecedc85de4c84b8761af99f464cb2e11e"
+  "output_hash": "b2fcf12dfc282042c9d1ac3df5e493943aca4e61b82ef4636355afee5650a91a"
 }

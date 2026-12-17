@@ -7,7 +7,7 @@
   "url": "https://jeremyvyska.com/2026/10/25/fall-2026-agentic-development-classes/",
   "published_at": "2026-10-25T09:17:56.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -16,12 +16,30 @@
       "at": "2026-12-16T00:16:03.610Z",
       "path": "vault:posts/jeremyvyska-com/https-jeremyvyska-com-2026-10-25-fall-2026-agentic-development-classes--bd5f244068.md",
       "words": 949
+    },
+    "extracted": {
+      "at": "2026-12-17T00:13:24.239Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.005211
+    },
+    "summarized": {
+      "at": "2026-12-17T00:13:24.243Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-17T00:13:24.243Z"
+    },
+    "published": {
+      "at": "2026-12-17T00:13:24.249Z",
+      "path": "content/posts/jeremyvyska-com/https-jeremyvyska-com-2026-10-25-fall-2026-agentic-development-classes--bd5f244068.md"
     }
   },
   "input_hash": null,
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
-  "last_error": "LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2026/10/25/fall-2026-agentic-development-classes/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:16:36.690Z",
-  "output_hash": "fc8bc2fea04a594b4a543fad255fc70f38c57cd165a80618aea1c0d407eae0dd"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ba137c65d2d71d609f51588c6cfa69ca372e739edc05e60f20895e1ab18f01f8"
 }
