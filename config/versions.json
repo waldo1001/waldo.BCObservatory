@@ -96,7 +96,17 @@
    "layers_config": "src/Layers/.config/layers_config.json",
    "country_app": "Base Application",
    "countries": "all",
-   "docs": true
+   "docs": true,
+   "tests": {
+    "$comment": "D134: the W1 core's test and Test Library apps (data/code/<major>/tests), metadata only. `glob` = one folder per app (the * is the folder); apps are named by the name in their app.json, so BCApps and the sandbox history agree (Tests-ERM).",
+    "glob": "src/Layers/W1/Tests/*",
+    "apps": [
+     { "path": "src/System Application/Test" },
+     { "path": "src/System Application/Test Library" },
+     { "path": "src/Business Foundation/Test" },
+     { "path": "src/Business Foundation/Test Library" }
+    ]
+   }
   },
   "sandbox-history": {
    "$comment": "`path` lists candidate folders, most specific first; the first that exists wins (job.ts resolveApps). BC25+ keep the apps at the top level; w1-23 and w1-24 have BaseApp/Source/Base Application, BusinessFoundation/Source/Business Foundation and System Application/Source (lower case on w1-23), each next to a Test folder that must not be extracted.",
@@ -121,7 +131,18 @@
     "be",
     "nl"
    ],
-   "docs": false
+   "docs": false,
+   "tests": {
+    "$comment": "D134: the same apps as bcapps.tests, from the sandbox history's top-level folders (Tests-*, and the Test Library apps by their long names). Only BC28 reads this: it is the one snapshot major from the history.",
+    "glob": "Tests-*",
+    "apps": [
+     { "path": "Application Test Library" },
+     { "path": "System Application Test" },
+     { "path": "System Application Test Library" },
+     { "path": "Business Foundation Tests" },
+     { "path": "Business Foundation Test Libraries" }
+    ]
+   }
   }
  },
  "repos": {

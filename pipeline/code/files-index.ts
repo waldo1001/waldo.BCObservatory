@@ -12,7 +12,7 @@ import { resolve } from "node:path";
 import { exists, readJson, writeText } from "../lib/fsx.js";
 import { objectSystem } from "../lib/systems.js";
 import { objectPageKey, ownPageKey } from "../render/object.js";
-import { APPS } from "./diff.js";
+import { APPS, TESTS } from "./diff.js";
 import { objectKey } from "./extract.js";
 import { iterSnapshot, snapshotDir, type SnapshotManifest } from "./job.js";
 
@@ -27,7 +27,7 @@ const manifestOf = (dataDir: string, major: string, cc: string): SnapshotManifes
 };
 const countries = (dataDir: string, major: string) => {
   const dir = resolve(dataDir, "code", major);
-  return existsSync(dir) ? readdirSync(dir).filter((cc) => cc !== "w1" && cc !== APPS && manifestOf(dataDir, major, cc)).sort() : [];
+  return existsSync(dir) ? readdirSync(dir).filter((cc) => cc !== "w1" && cc !== APPS && cc !== TESTS && manifestOf(dataDir, major, cc)).sort() : [];
 };
 const inputsOf = (dataDir: string, major: string) =>
   [FILES_VERSION, ...["w1", APPS, ...countries(dataDir, major)].map((cc) => { const m = manifestOf(dataDir, major, cc); return m ? [cc, m.commit, m.extractor] : null; }).filter(Boolean)];

@@ -26,7 +26,7 @@ import { sha256 } from "../lib/text.js";
 import { objectKey, toolTipOf, type AlAction, type AlControl, type AlField, type AlObject, type AlProcedure } from "../code/extract.js";
 import { boundField, loadFieldDocs, type FieldDoc, type FieldDocs } from "../code/field-docs.js";
 import { isSkeleton, iterSnapshot, snapshotDir, type SnapshotManifest } from "../code/job.js";
-import { APPS, deprecations, type AlDiff, type ObjectDiff } from "../code/diff.js";
+import { APPS, TESTS, deprecations, type AlDiff, type ObjectDiff } from "../code/diff.js";
 import { callsIncoming, callsOutgoing, incoming, outgoing, readCalls, type CallEdge, type Calls, type RelEdge, type Relations } from "../code/relations.js";
 import { areaOf } from "../lib/systems.js";
 import { versionRanges } from "../lib/versions.js";
@@ -175,7 +175,7 @@ function countriesOf(dataDir: string): string[] {
   const set = new Set<string>();
   const root = resolve(dataDir, "code");
   if (!exists(root)) return [];
-  for (const m of readdirSync(root).filter((d) => /^\d+$/.test(d))) for (const cc of readdirSync(resolve(root, m))) if (cc !== "w1" && cc !== APPS) set.add(cc);
+  for (const m of readdirSync(root).filter((d) => /^\d+$/.test(d))) for (const cc of readdirSync(resolve(root, m))) if (cc !== "w1" && cc !== APPS && cc !== TESTS) set.add(cc);
   return [...set].sort();
 }
 
