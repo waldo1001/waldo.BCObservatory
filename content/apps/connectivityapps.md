@@ -15,10 +15,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-17T19:12:49.819Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 6113d15435b3f73b091570a103398f0fe052975993459d371357659805b8df68
+  input_hash: 7212b8406c3c5d727c3c3b2f3951aca612ac20e27b949bf32c71dc00af5e1327
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ConnectivityApps/app
@@ -61,7 +61,7 @@ links:
   features: []
   topics:
     - topic/business-central/development-and-administration/customize-business-central/customize-with-extensions
-    - topic/dev-itpro/administration/understand-business-central-online/environment-types/demo-environments
+    - topic/dev-itpro/administration/administer-business-central/environment-types/demo-environments
     - topic/business-central/business-functionality/finance/manage-payables/make-payments
     - topic/business-central/business-functionality/set-up-business-central/set-up-banking
   localizations: []
@@ -98,7 +98,7 @@ First-party app · folder `src/Apps/W1/ConnectivityApps/app` · BC29-30 · syste
 The topic hubs whose Learn pages name this app's pages and reports (a table counts through the pages on it), by the number of the app's objects they document.
 
 - [Customize with extensions](../topics/business-central/development-and-administration/customize-business-central/customize-with-extensions.md) (Development and administration > Customize Business Central): 3 objects
-- [Demo environments](../topics/dev-itpro/administration/understand-business-central-online/environment-types/demo-environments.md) (Administration > Understand Business Central online > Environment types): 2 objects
+- [Demo environments](../topics/dev-itpro/administration/administer-business-central/environment-types/demo-environments.md) (Administration > Administer Business Central > Environment types): 2 objects
 - [Make payments](../topics/business-central/business-functionality/finance/manage-payables/make-payments.md) (Business functionality > Finance > Manage payables): 2 objects
 - [Set up banking](../topics/business-central/business-functionality/set-up-business-central/set-up-banking.md) (Business functionality > Set up Business Central): 2 objects
 
