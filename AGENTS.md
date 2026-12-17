@@ -63,7 +63,7 @@ cross-referenced, agent-first knowledge base. This file is the entry point for h
   never edits the spec it builds or `CLAUDE.md` (the League quarantines a build that does): the spec's ship-time edits
   wait in `docs/built/<slug>.md` until the PR's review moves them into the spec. Do not build such a spec by hand while
   that branch or PR exists, and do not approve one while you are building it (`/sdd-build` checks). To take over,
-  follow `CLAUDE.md` "Taking over from the League". Skills: `bcobs-spec` (write), `sdd-draft` (issue to draft),
+  follow `CLAUDE.md` "Taking over from the League". Skills: `bcobs-issue` (handle an issue end to end by hand: verify, solution and acceptance criteria, blast radius, then the rest), `bcobs-spec` (write), `sdd-draft` (issue to draft),
   `sdd-build` (build, both modes), `sdd-review` (review a League or build PR, and apply a League build's spec edits).
 - Commit messages: conventional prefixes (`feat:`, `fix:`, `pipeline:`, `content:`, `infra:`, `docs:`). Nightly
   commits are `content: nightly <date> (<n> items)`.
