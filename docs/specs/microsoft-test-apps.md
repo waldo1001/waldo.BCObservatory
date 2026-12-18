@@ -479,8 +479,9 @@ extraction stays in the BCApps job item. The Pages tar is 790.5 MB (run 50238606
 Mini is OK: 1,320 community raw texts, 1,487,672 shingles, 37,842 files scanned (it needs `BCOBS_VAULT_DIR=$HOME/observatory/vault`).
 PR #71 fixed the 10 `validate:content` topic-link errors that `main` had from the nightly of 2026-12-17.
 
-**Not verified.** Whether bc-code-atlas holds test apps in another corpus (risk 7: the pages say nothing about atlas); the answer on
-issue #69 whether "data-driven tests" means the AI Test Toolkit (not asked).
+**Not verified.** Whether bc-code-atlas holds test apps in another corpus (risk 7: the pages say nothing about atlas); the answer of the
+reporter on issue #69 whether "data-driven tests" means the AI Test Toolkit (asked in the owner's comment of 2026-12-17, repeated
+in the follow-up of 2026-12-18; no answer yet).
 
 ## 13. Proposed edits to other files (applied, with the corrections of section 12)
 
