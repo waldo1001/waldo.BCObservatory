@@ -390,7 +390,7 @@ component that prints `app`); home counts and heatmap input; `CONTENT-NOTICE.md`
 
 ## 11. Definition of Done
 
-- [x] Section 5 tests 1 to 12 pass; `npm run typecheck && npm test && npm run validate:content` pass (validate:content with the 10 topic-link errors that main has too; `check:leak` not run: it needs the vault, only the Mini has it).
+- [x] Section 5 tests 1 to 12 pass; `npm run typecheck && npm test && npm run validate:content` pass (validate:content passes since PR #71; before it, main failed it with 10 topic-link errors; `check:leak` is OK on the Mini, see section 12).
 - [x] `data/code/{28,29,30}/tests/` exist, the BC30 object and `[Test]` counts match section 1 within 2%, and the collision
       count for BC28, BC29 and BC30 is written down.
 - [x] The isolation check of section 7 shows no changed product object page, diff or localization page.
@@ -400,7 +400,7 @@ component that prints `app`); home counts and heatmap input; `CONTENT-NOTICE.md`
       otherwise, written down), and both are recorded next to the 756.9 MB baseline.
 - [x] A test codeunit has its markdown twin and no HTML page; a Library codeunit has both.
 - [x] No procedure body and no source line is stored anywhere (a grep of `content/objects` test pages for `begin` and `end;`
-      finds none; `npm run check:leak` needs the vault and runs on the Mini only: not run here).
+      finds none; `npm run check:leak` is OK on the Mini, section 12).
 - [x] D134 appended to docs/DECISIONS.md; PLAN M66 marked shipped; HANDOFF entry moved from "Open specs" to "Where
       things stand"; section 12 "Built, deviations" inserted (this section kept as 13, marked applied) and status
       implemented in the frontmatter and the body. A League build leaves the spec alone and writes section 12 and the
@@ -472,8 +472,15 @@ owner's decisions after each report.
     `section: "tests"` finds nothing on a server older than 0.15.3. Operator step after the merge:
     `gh workflow run publish-mcp.yml --ref main` (D40); npm has 0.15.2 on 2026-12-17.
 
-**Not verified.** `npm run check:leak` (needs the vault); the Mini's peak heap (spec risk 5); the first nightly with the tests
-snapshot; whether bc-code-atlas holds test apps in another corpus (risk 7: the pages say nothing about atlas).
+**Verified after the merge (2026-12-18).** The nightly of 2026-12-18 (run 50190078792) extracted BC29 with the test apps (BCApps
+`194aaea`, 2,232 files, 0 parse errors) and reports 2,286 test objects and no collision. Its peak heap was 1,078 MB on the Mini,
+against 1,065 MB for the last nightly that extracted the same item before the tests (+1.2%): spec risk 5 is closed, the test
+extraction stays in the BCApps job item. The Pages tar is 790.5 MB (run 50238606131, headroom 109.5 MB). `npm run check:leak` on the
+Mini is OK: 1,320 community raw texts, 1,487,672 shingles, 37,842 files scanned (it needs `BCOBS_VAULT_DIR=$HOME/observatory/vault`).
+PR #71 fixed the 10 `validate:content` topic-link errors that `main` had from the nightly of 2026-12-17.
+
+**Not verified.** Whether bc-code-atlas holds test apps in another corpus (risk 7: the pages say nothing about atlas); the answer on
+issue #69 whether "data-driven tests" means the AI Test Toolkit (not asked).
 
 ## 13. Proposed edits to other files (applied, with the corrections of section 12)
 

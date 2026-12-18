@@ -31,17 +31,19 @@ questions in its section 12).
 
 ## Where things stand
 
-**Built 2026-12-17 on `build/microsoft-test-apps`, not merged yet (MCP 0.15.3; MCP needs its publish):**
+**Shipped 2026-12-17 (MCP 0.15.3, published):**
 - **Microsoft's test apps (D134, M66, issue #69).** A `tests` snapshot per major (BC28 to BC30), 2,286 object pages with
   `test_role`, Library procedures in the symbol index, test files in `files.json`, the "Test code" chip, HTML only for the 238
-  Library codeunits. Measured: Pages tar 790.0 MB (+33.1 MB), snapshots about 31 MB per major. Spec section 12 lists the
-  deviations. Operator steps, in order: (1) merge the PR; (2) `gh workflow run publish-mcp.yml --ref main` (D40) for MCP
-  0.15.3: the section keys `tests` and `other_procedures` are in `packages/mcp/src/sections.ts`, and a server older than
-  0.15.3 still reads test pages, only under the keys `tests_<n>` and `other_procedures_<n>`; (3) read the first nightly:
-  the run report's `code.pages.test_objects` is 2,286 and `test_collisions` is absent, and the Mini's peak heap against the
-  763 MB below (the test extraction adds about 250 MB on a developer Mac; spec risk 5: above 10%, make it its own job
-  item); (4) the first Pages run's step "Size budget" says about 790 MB. Not done: `npm run check:leak` (needs the vault, so
-  only the Mini can run it) and the ask on issue #69 whether "data-driven tests" means the AI Test Toolkit.
+  Library codeunits. Merged as PR #70, MCP 0.15.3 published (run 50132747266, D40). Spec section 12 lists the deviations.
+  Verified after the merge: the nightly of 2026-12-18 (run 50190078792) extracted BC29 with the test apps (BCApps `194aaea`,
+  2,232 files, 0 parse errors) and reports `code.pages.test_objects` 2,286, no `test_collisions`; its peak heap was 1,078 MB
+  against 1,065 MB for the last nightly that extracted the same item before the tests (+1.2%, spec risk 5 closed, no separate
+  job item); the Pages tar is 790.5 MB (run 50238606131); `npm run check:leak` on the Mini is OK (1,320 community raw
+  texts, 37,842 files scanned; run it there as `BCOBS_VAULT_DIR=$HOME/observatory/vault npm run check:leak`, the variable
+  comes from the env file the nightly sources). Not done: the ask on issue #69 whether "data-driven tests" means the AI
+  Test Toolkit, and whether bc-code-atlas holds the test apps in another corpus (spec risk 7). Known, not new: a Learn hub
+  that moves in a nightly leaves object and app pages naming the old hub until the next nightly (the nightly's own content check
+  reported such errors on 2026-12-15 and 2026-12-17, and `pr-validate` failed on `main` on 2026-12-17; PR #71 re-rendered the pages).
 
 **Shipped 2026-12-07 (plugin 0.12.0 and MCP 0.15.2; MCP needs its publish):**
 - **A Business Central side check goes to the Observatory first (D133, M65).** `bcobs-lookup` and the other bcobs skills
