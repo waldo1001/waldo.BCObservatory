@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14878",
+  "number": 14878,
+  "title": "Bank Rec. with Copilot: Don't fail match proposals when no unmatched lines remain",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Bank reconciliation with Copilot now gracefully handles the case where all statement lines are already matched before generating proposals, preventing a FindSet error and showing all-matched result instead.",
+  "key_points": [
+    "Early exit check added when no unmatched statement lines remain after filtering",
+    "Proposal page shows all-matched result instead of raising filter error",
+    "Usage telemetry still logged before the check",
+    "One guard on existing FindSet call in internal procedure",
+    "No signature, event, schema or permission changes"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004165,
+    "changes_in_call": 6
+  }
+}

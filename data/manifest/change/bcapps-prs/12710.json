@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/12710",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Remove duplicate ES layer files",
+  "url": "https://github.com/microsoft/BCApps/pull/12710",
+  "published_at": "2026-12-17T16:49:44Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    }
+  },
+  "input_hash": "e99d5ccab74bc18520ea040637584b25d5ecbe2f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 12710,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "e99d5ccab74bc18520ea040637584b25d5ecbe2f",
+    "author": "djukicmilica",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "remove duplicate es layer files"
+  }
+}

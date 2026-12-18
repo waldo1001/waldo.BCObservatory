@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15416",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 646955: Prevent project planning line number overflow during journal posting",
+  "url": "https://github.com/microsoft/BCApps/pull/15416",
+  "published_at": "2026-12-17T23:40:38Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    },
+    "fetched": {
+      "at": "2026-12-18T00:12:54.402Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-18T00:13:12.677Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.00321
+    },
+    "linked": {
+      "at": "2026-12-18T00:13:12.923Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-18T00:13:13.055Z",
+      "path": "content/changes/bcapps/15416.md"
+    }
+  },
+  "input_hash": "9a8fe62d59460c2d4b6a3aa7a2f6f056bef1f67c:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15416,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "9a8fe62d59460c2d4b6a3aa7a2f6f056bef1f67c",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 646955 prevent project planning line number overflow during journal posting"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "70dab5c31d41f6137f8103f8a5d2e82e1e34fd2fa56d7fcafaf7e33c5c53d36a"
+}

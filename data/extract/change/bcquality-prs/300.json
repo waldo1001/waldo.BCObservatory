@@ -1,0 +1,30 @@
+{
+  "item_id": "change/bcquality-prs/300",
+  "number": 300,
+  "title": "Complete the AL feature design maps and cross-domain links",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "Added 12 new feature-design maps with examples covering document posting, cross-process fields, approvals, pricing, migration, printing and finance scenarios. Cross-domain links restored now that referenced targets exist.",
+  "key_points": [
+    "12 feature-design maps added for common Business Central development scenarios",
+    "Each map includes bad and good code examples demonstrating patterns",
+    "Covers critical areas: custom approvals, document posting, field propagation, pricing rules, data migration, printing and GL account determination",
+    "Cross-domain links restored connecting feature designs to related data-modeling and finance knowledge",
+    "Improves guidance for AL developers building extensions"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development"
+  ],
+  "quote": "Add the 12 remaining feature-design maps/rules for document posting, cross-process fields, approvals, pricing, migration, printing, finance and shipped-feature changes.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00321,
+    "changes_in_call": 6
+  }
+}

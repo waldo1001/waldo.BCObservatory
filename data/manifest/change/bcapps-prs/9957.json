@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/9957",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main]- Description field in the contact history is showing the number of the original unregistered reminder instead of the registered reminder number when using the reminder automation setup.",
+  "url": "https://github.com/microsoft/BCApps/pull/9957",
+  "published_at": "2026-12-17T15:06:29Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    }
+  },
+  "input_hash": "0df5cd7b68b96380d52903cf1fa41e2e0db7aaef:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 9957,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "0df5cd7b68b96380d52903cf1fa41e2e0db7aaef",
+    "author": "DhavalMore88",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "description field in the contact history is showing the number of the original unregistered reminder instead of the registered reminder number when using the reminder automation setup"
+  }
+}

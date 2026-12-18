@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/15235",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Developer tools for the PA",
+  "url": "https://github.com/microsoft/BCApps/pull/15235",
+  "published_at": "2026-12-17T14:50:50Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    }
+  },
+  "input_hash": "692e020a96847090dd738ea9a3955ac201541f44:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15235,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "692e020a96847090dd738ea9a3955ac201541f44",
+    "author": "mynjj",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Build: scripts & configs",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "developer tools for the pa"
+  }
+}

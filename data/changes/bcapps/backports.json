@@ -1259,6 +1259,24 @@
       "title_key": "use platform packaged mock assembly probing paths"
     }
   ],
+  "13673": [
+    {
+      "number": 15293,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-17T12:29:25Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15293",
+      "title_key": "backport active expense approver routing and app navigation"
+    }
+  ],
+  "13674": [
+    {
+      "number": 15294,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-17T15:49:28Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15294",
+      "title_key": "backport expense interim approval controls and outcomes"
+    }
+  ],
   "13692": [
     {
       "number": 13693,
@@ -1727,6 +1745,15 @@
       "title_key": "allow customer identifier validation overrides in de e documents"
     }
   ],
+  "14878": [
+    {
+      "number": 15435,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-17T13:56:11Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15435",
+      "title_key": "bank rec with copilot don t fail match proposals when no unmatched lines remain"
+    }
+  ],
   "14884": [
     {
       "number": 14992,
@@ -1806,6 +1833,15 @@
       "merged_at": "2026-12-15T10:21:30Z",
       "url": "https://github.com/microsoft/BCApps/pull/15333",
       "title_key": "expense agent test handler warm up mirrors setup wizard add applydefaultsettings"
+    }
+  ],
+  "15500": [
+    {
+      "number": 15502,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-17T14:07:17Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15502",
+      "title_key": "yodlee harden session setup"
     }
   ],
   "unmatched": [
@@ -3733,6 +3769,48 @@
       "merged_at": "2026-12-16T13:39:35Z",
       "url": "https://github.com/microsoft/BCApps/pull/15205",
       "title_key": "decimal range error when reducing direct unit cost on a purchase line linked to a foreign currency project"
+    },
+    {
+      "number": 15377,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-17T08:24:05Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15377",
+      "title_key": "de do not require sell to e mail for zugferd and xrechnung resolve bt 49 like the export"
+    },
+    {
+      "number": 15398,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-17T08:25:58Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15398",
+      "title_key": "tds rounding mechanism required document wise not line wise"
+    },
+    {
+      "number": 15019,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-17T09:27:37Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15019",
+      "title_key": "bug 662930 expense agent enforce attestation statement rule violation"
+    },
+    {
+      "number": 15464,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-17T12:52:41Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15464",
+      "title_key": "validate logiq and signup integration urls stored in setup tables"
+    },
+    {
+      "number": 15470,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-17T13:36:56Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15470",
+      "title_key": "vat vies declaration xml summary report includes different uid numbers from different countries not well consolidated in the austrian version"
+    },
+    {
+      "number": 15400,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-17T13:38:43Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15400",
+      "title_key": "xrechnung zugferd g l account and fixed asset lines without unit of measure code e g posted sales prepayment invoice exported with empty unitcode br cl 23 on bt 130"
     }
   ]
 }

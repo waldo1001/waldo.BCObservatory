@@ -6,7 +6,7 @@
   "title": "Complete the AL feature design maps and cross-domain links",
   "url": "https://github.com/microsoft/BCQuality/pull/300",
   "published_at": "2026-12-16T12:19:48Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
@@ -18,6 +18,23 @@
       "al": 29,
       "objects": 0,
       "unjoined": 29
+    },
+    "extracted": {
+      "at": "2026-12-18T00:13:12.682Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.00321
+    },
+    "linked": {
+      "at": "2026-12-18T00:13:13.910Z",
+      "objects": 0,
+      "unjoined": 29,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-18T00:13:15.324Z",
+      "path": "content/changes/bcquality/300.md"
     }
   },
   "input_hash": "63d8cb1e909872e161bea39de2bd92a54fb92bd0:c1",
@@ -37,5 +54,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "287a93e2dd4a659c31adb5433b0a8c5ef83ba6794ebbef3cf827917d8684fdaa"
+  "output_hash": "9ea46f689eee59bcc07bf4426a600c86603eec025f6df0c0a8c0c9fd84ea73c4"
 }

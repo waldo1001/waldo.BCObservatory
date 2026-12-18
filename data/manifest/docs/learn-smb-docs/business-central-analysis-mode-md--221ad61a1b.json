@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Analyze list page and query data using data analysis",
   "url": "https://learn.microsoft.com/dynamics365/business-central/analysis-mode",
-  "published_at": "2026-10-01T12:49:26.000Z",
+  "published_at": "2026-12-17T09:44:19.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,39 +13,39 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:18.926Z",
-      "blob": "eed5a379211b01dd22bea01544ac2e2305c59ee6",
-      "words": 3631,
+      "at": "2026-12-18T00:12:53.070Z",
+      "blob": "457b1bdf0971d37e30c6ebbe15841720d593bb4d",
+      "words": 3672,
       "forms": 24
     },
     "extracted": {
-      "at": "2026-10-06T13:36:41.450Z",
+      "at": "2026-12-18T00:13:00.381Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 0,
-      "cost_usd": 0.016837
+      "objects": 1,
+      "cost_usd": 0.015197
     },
     "summarized": {
-      "at": "2026-10-06T13:36:41.500Z",
+      "at": "2026-12-18T00:13:00.382Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T13:36:41.500Z",
+      "at": "2026-12-18T00:13:00.383Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T13:36:41.501Z",
+      "at": "2026-12-18T00:13:00.383Z",
       "page": false
     }
   },
-  "input_hash": "eed5a379211b01dd22bea01544ac2e2305c59ee6",
+  "input_hash": "457b1bdf0971d37e30c6ebbe15841720d593bb4d",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/analysis-mode.md",
-    "description": "Learn how to use the analysis mode in Business Central to analyze data.",
-    "ms_date": "2026-09-18",
+    "description": "Learn how to analyze list and query data in Business Central, configure analysis views, and bookmark a view to reopen its updated configuration.",
+    "ms_date": "2026-12-16",
     "ms_topic": "how-to",
     "search_form": [
       {
@@ -170,12 +170,12 @@
       }
     ],
     "keywords": [],
-    "ai_usage": null,
-    "words": 3631,
+    "ai_usage": "ai-assisted",
+    "words": 3672,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "7a483e9f0a230e9a7bb464806d0c2af09b717fc1a6d267d687e963e310a68853"
+  "output_hash": "b51f7286220da8538665a06bc6d3a29568ec1f82d9200f643e512f59fa2eda16"
 }

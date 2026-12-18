@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/15352",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[master] Financial void of a check posted with an alternative customer/employee posting group posts to the posting group of the customer/employee card",
+  "url": "https://github.com/microsoft/BCApps/pull/15352",
+  "published_at": "2026-12-17T15:03:24Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    }
+  },
+  "input_hash": "dbf8728e1273b4c499f88b7c83da4535aa7f4360:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15352,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "dbf8728e1273b4c499f88b7c83da4535aa7f4360",
+    "author": "neeleshsinghal",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "master financial void of a check posted with an alternative customer employee posting group posts to the posting group of the customer employee card"
+  }
+}

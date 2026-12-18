@@ -1,0 +1,62 @@
+{
+  "id": "change/bcapps-prs/13214",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[E-Documents] ZUGFeRD: Events to override buyer and delivery values and to extend ApplicableHeaderTradeDelivery",
+  "url": "https://github.com/microsoft/BCApps/pull/13214",
+  "published_at": "2026-12-17T22:47:15Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    },
+    "fetched": {
+      "at": "2026-12-18T00:13:00.770Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-18T00:13:21.167Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.004165
+    },
+    "linked": {
+      "at": "2026-12-18T00:13:21.414Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-18T00:13:21.419Z",
+      "path": "content/changes/bcapps/13214.md"
+    }
+  },
+  "input_hash": "382ba592e5fdb525dd41177870a6981dbe66f722:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 13214,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "382ba592e5fdb525dd41177870a6981dbe66f722",
+    "author": "DanielGoehler",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: Integrations"
+    ],
+    "community_contribution": true,
+    "title_key": "e documents zugferd events to override buyer and delivery values and to extend applicableheadertradedelivery"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "a9b00a002f6c64168a7fd175d42b98a0323ada5d6d1e4e663b9fe4c3336dce70"
+}

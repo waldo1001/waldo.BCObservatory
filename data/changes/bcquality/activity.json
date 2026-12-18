@@ -1,6 +1,32 @@
 {
   "open": [
     {
+      "number": 322,
+      "title": "Clarify transaction boundaries and retry safety for upgrade tags",
+      "url": "https://github.com/microsoft/BCQuality/pull/322",
+      "base": "main",
+      "major": null,
+      "author": "JesperSchulz",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-17T15:29:16Z",
+      "updated_at": "2026-12-17T15:29:18Z",
+      "community_contribution": false
+    },
+    {
+      "number": 321,
+      "title": "Clarify DataClassification inheritance and AS0016 in privacy reviews",
+      "url": "https://github.com/microsoft/BCQuality/pull/321",
+      "base": "main",
+      "major": null,
+      "author": "JesperSchulz",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-17T14:44:03Z",
+      "updated_at": "2026-12-17T14:44:04Z",
+      "community_contribution": false
+    },
+    {
       "number": 319,
       "title": "Explain how overlapping retention filters can prevent expiry",
       "url": "https://github.com/microsoft/BCQuality/pull/319",
@@ -119,6 +145,15 @@
     }
   ],
   "issues": [
+    {
+      "number": 320,
+      "title": "Case action good example does not align with formatter or base code",
+      "url": "https://github.com/microsoft/BCQuality/issues/320",
+      "labels": [],
+      "author": "mjmatthiesen",
+      "created_at": "2026-12-17T14:41:01Z",
+      "comments": 0
+    },
     {
       "number": 271,
       "title": "Review fixtures: give the least-privilege API samples a stable SystemId key",

@@ -1,0 +1,88 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15416,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15416",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-17T23:40:38Z",
+  "merge_commit_sha": "9a8fe62d59460c2d4b6a3aa7a2f6f056bef1f67c",
+  "author": "ChethanT",
+  "author_type": "User",
+  "labels": [
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Bug 646955: Prevent project planning line number overflow during journal posting",
+  "body_hash": "04f6600fddb188b123b4767afb38a0ad1bd9c643f10f6c5301333f4872e9dddd",
+  "fixes_issues": [],
+  "work_items": [
+    646955
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/BaseApp/Projects/Project/Job/JobLinkUsage.Codeunit.al",
+      "status": "modified",
+      "additions": 21,
+      "deletions": 17,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Projects/Project/Posting/JobPostLine.Codeunit.al",
+      "status": "modified",
+      "additions": 58,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/Job/JobJournal.Codeunit.al",
+      "status": "modified",
+      "additions": 232,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 311,
+    "deletions": 21,
+    "al": 2
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Projects/Project/Job/JobLinkUsage.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/1026",
+        "type": "codeunit",
+        "id": 1026,
+        "name": "Job Link Usage",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/1026"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Projects/Project/Posting/JobPostLine.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/1001",
+        "type": "codeunit",
+        "id": 1001,
+        "name": "Job Post-Line",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/1001"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "projects"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

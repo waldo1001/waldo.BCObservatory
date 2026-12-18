@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15418",
+  "number": 15418,
+  "title": "[29.x]-Multiple Shipment Dates consolidated into one Invoice / E-Document result in the same date used for all lines in E-Document log files for XRECHNUNG and ZUGFeRD in the German version.",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "German e-document exporters now preserve the correct shipment date for each invoice line when multiple shipments are consolidated, fixing XRechnung and ZUGFeRD output to show line-specific delivery dates instead of repeating the last date.",
+  "key_points": [
+    "Resolves date loss when multiple shipments with different dates are consolidated into a single invoice",
+    "New GetLineShipmentDate procedure retrieves the actual shipment date for each invoice line",
+    "Links sales invoice lines to their source shipment records to recover original shipment dates",
+    "Service invoices bypass shipment lookups to avoid key interpretation errors",
+    "Line periods in XRechnung and BillingSpecifiedPeriod in ZUGFeRD now reflect individual shipment dates"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "integration"
+  ],
+  "quote": "Each line in the consolidated e-invoice keeps the date of its own shipment.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00321,
+    "changes_in_call": 6
+  }
+}

@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Save and personalize List Views",
   "url": "https://learn.microsoft.com/dynamics365/business-central/ui-views",
-  "published_at": "2026-10-01T12:49:26.000Z",
+  "published_at": "2026-12-17T09:44:19.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,48 +13,48 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:19.414Z",
-      "blob": "44bab3e87df3072c01f0e2a3ae705d967e6d9ae5",
-      "words": 543,
+      "at": "2026-12-18T00:12:53.098Z",
+      "blob": "d164859d6c5dd8efbadebc591aa70ee59dcbc3a3",
+      "words": 564,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T14:04:51.504Z",
+      "at": "2026-12-18T00:12:59.133Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.005133
+      "cost_usd": 0.003557
     },
     "summarized": {
-      "at": "2026-10-06T14:04:51.508Z",
+      "at": "2026-12-18T00:12:59.135Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T14:04:51.508Z",
+      "at": "2026-12-18T00:12:59.136Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T14:04:51.508Z",
+      "at": "2026-12-18T00:12:59.137Z",
       "page": false
     }
   },
-  "input_hash": "44bab3e87df3072c01f0e2a3ae705d967e6d9ae5",
+  "input_hash": "d164859d6c5dd8efbadebc591aa70ee59dcbc3a3",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/ui-views.md",
-    "description": "Learn how to create your own views for filtered lists and how to save, rename, and manage those views.",
-    "ms_date": "2026-09-18",
+    "description": "Learn how to save and personalize list views in Business Central, bookmark views on your Role Center, and use updated filters from a bookmark.",
+    "ms_date": "2026-12-16",
     "ms_topic": "how-to",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 543,
+    "ai_usage": "ai-assisted",
+    "words": 564,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "096a0edb2fa8e21532815bf5f153dbec10dd169660d1b47a755c0b432ce828c6"
+  "output_hash": "e2e503f1b32eff64de8f6c07423d0a04e4870ff409dda977a31cfe13450a3337"
 }

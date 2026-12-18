@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/15403",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Bug][E-Document] ZUGFeRD and Factur-X PDFs are read with Copilot instead of their embedded XML",
+  "url": "https://github.com/microsoft/BCApps/pull/15403",
+  "published_at": "2026-12-17T10:03:16Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    }
+  },
+  "input_hash": "7f29e67554cb9f645092524b93cea1f805105e74:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15403,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "7f29e67554cb9f645092524b93cea1f805105e74",
+    "author": "miljance",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "AL: Apps (W1)",
+      "From Fork",
+      "Team: Integrations"
+    ],
+    "community_contribution": true,
+    "title_key": "bug e document zugferd and factur x pdfs are read with copilot instead of their embedded xml"
+  }
+}

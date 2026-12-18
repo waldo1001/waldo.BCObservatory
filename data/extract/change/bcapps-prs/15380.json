@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15380",
+  "number": 15380,
+  "title": "Show readable troubleshooting report conversations",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Troubleshooting Session card now displays saved AI conversations as readable text with questions, answers, and sources instead of raw JSON escape sequences.",
+  "key_points": [
+    "Questions and answers shown as plain text with headings and line breaks",
+    "Sources displayed with app names, publishers, help URLs, and Session Trail events with local times",
+    "Legacy plain-text and v1/v2 JSON response envelopes all supported",
+    "Readable messages preserved when unreadable entries present, with JSON available for diagnostics",
+    "Storage, permissions, and telemetry unchanged"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "platform"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004165,
+    "changes_in_call": 6
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15332",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 660459: [BCApps Uptake] Sales Line Reserved Quantity sorting fails after BigInteger migration (SCM Orders IV 137156)",
+  "url": "https://github.com/microsoft/BCApps/pull/15332",
+  "published_at": "2026-12-17T11:30:42Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    }
+  },
+  "input_hash": "accb42134eedcff94956aeba3feb371716f76c00:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15332,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "accb42134eedcff94956aeba3feb371716f76c00",
+    "author": "BardurKnudsen",
+    "author_type": "User",
+    "labels": [
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 660459 bcapps uptake sales line reserved quantity sorting fails after biginteger migration scm orders iv 137156"
+  }
+}

@@ -1,16 +1,16 @@
 {
   "open": [
     {
-      "number": 2509,
-      "title": "Add onlyModifiedApps incremental builds mode",
-      "url": "https://github.com/microsoft/AL-Go/pull/2509",
+      "number": 2484,
+      "title": "Opt-in merge-queue baselines for PR validation",
+      "url": "https://github.com/microsoft/AL-Go/pull/2484",
       "base": "main",
       "major": null,
-      "author": "mazhelez",
+      "author": "aholstrup1",
       "labels": [],
       "draft": false,
-      "created_at": "2026-12-16T09:41:33Z",
-      "updated_at": "2026-12-16T18:28:24Z",
+      "created_at": "2026-12-02T08:26:40Z",
+      "updated_at": "2026-12-17T16:08:42Z",
       "community_contribution": false
     },
     {
@@ -23,7 +23,33 @@
       "labels": [],
       "draft": false,
       "created_at": "2026-12-16T15:33:35Z",
-      "updated_at": "2026-12-16T17:07:36Z",
+      "updated_at": "2026-12-17T11:47:56Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2385,
+      "title": "Issue 2336 - Option to fail deployment",
+      "url": "https://github.com/microsoft/AL-Go/pull/2385",
+      "base": "main",
+      "major": null,
+      "author": "thomasroennTRM",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-09-28T08:59:48Z",
+      "updated_at": "2026-12-17T05:32:00Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2509,
+      "title": "Add onlyModifiedApps incremental builds mode",
+      "url": "https://github.com/microsoft/AL-Go/pull/2509",
+      "base": "main",
+      "major": null,
+      "author": "mazhelez",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-16T09:41:33Z",
+      "updated_at": "2026-12-16T18:28:24Z",
       "community_contribution": false
     },
     {
@@ -53,19 +79,6 @@
       "community_contribution": false
     },
     {
-      "number": 2484,
-      "title": "Spike: opt-in merge-queue baselines for PR validation",
-      "url": "https://github.com/microsoft/AL-Go/pull/2484",
-      "base": "main",
-      "major": null,
-      "author": "aholstrup1",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-12-02T08:26:40Z",
-      "updated_at": "2026-12-15T12:27:08Z",
-      "community_contribution": false
-    },
-    {
       "number": 2505,
       "title": "Make release note links portable across repositories",
       "url": "https://github.com/microsoft/AL-Go/pull/2505",
@@ -89,19 +102,6 @@
       "draft": false,
       "created_at": "2026-11-10T16:21:10Z",
       "updated_at": "2026-12-14T08:51:42Z",
-      "community_contribution": false
-    },
-    {
-      "number": 2385,
-      "title": "Issue 2336 - Option to fail deployment",
-      "url": "https://github.com/microsoft/AL-Go/pull/2385",
-      "base": "main",
-      "major": null,
-      "author": "thomasroennTRM",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-09-28T08:59:48Z",
-      "updated_at": "2026-12-11T05:21:37Z",
       "community_contribution": false
     },
     {

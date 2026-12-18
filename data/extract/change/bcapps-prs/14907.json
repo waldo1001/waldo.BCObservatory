@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14907",
+  "number": 14907,
+  "title": "[Item Tracking] Address review feedback on tracking code change validation",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory",
+    "service"
+  ],
+  "summary": "Item tracking code change validation is refined to run expiration checks only in advanced mode, write change-log rows only on actual modification, and add a skip-validation flag to the existing event for compatibility with cross-period returns.",
+  "key_points": [
+    "OnAfterTestFirstApplyItemLedgerEntryTracking event now has SkipTrackingValidation parameter",
+    "Expiration date validation removed from unconditional field check and runs only in advanced validation",
+    "Change-log rows written only when tracking code actually changes, eliminating orphan rows on validation failure",
+    "Purchase document check now filters on outstanding quantity and includes Return Order check",
+    "Permission set ITEMTRACKINGCHANGE renamed to ItemTrackingChange with adjusted permissions"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": true,
+  "obsoletions": [],
+  "systems": [
+    "inventory"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004165,
+    "changes_in_call": 6
+  }
+}

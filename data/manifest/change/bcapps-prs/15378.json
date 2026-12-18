@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15378",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Expense Agent] Explain missing corporate card setup before import",
+  "url": "https://github.com/microsoft/BCApps/pull/15378",
+  "published_at": "2026-12-17T13:45:01Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    }
+  },
+  "input_hash": "0d617d72f62d6b2802fa529f803f9a2ab534a51c:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15378,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "0d617d72f62d6b2802fa529f803f9a2ab534a51c",
+    "author": "Alexander-Ya",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "expense agent explain missing corporate card setup before import"
+  }
+}

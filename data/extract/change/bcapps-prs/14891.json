@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14891",
+  "number": 14891,
+  "title": "Bank: Keep automatic matches when Apply Automatically runs again",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Automatic bank payment matching now deletes previous journal applications before building the candidate list, preventing the alternating all-then-nothing result when Apply Automatically runs multiple times.",
+  "key_points": [
+    "Previous journal applications deleted before candidates are built, not after",
+    "Rerun now starts from same state as first run and re-applies same matches",
+    "Entries applied in other journals stay excluded via Applies-to ID",
+    "Change applied to both W1 and CH codeunit copies",
+    "Four regression tests verify automatic matches, manual matches, and filtered lines are kept"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "Running Apply Automatically a second time on a payment reconciliation journal that already holds automatic matches removed every match and created none.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004165,
+    "changes_in_call": 6
+  }
+}

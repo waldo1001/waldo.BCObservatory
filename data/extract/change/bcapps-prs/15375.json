@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15375",
+  "number": 15375,
+  "title": "[29.X]-[BCMVP #86]Field not copied to Finance Charge Memo in Finnish Localization",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "Finnish localization fix ensures a field is properly copied to Finance Charge Memo, addressing a missing data transfer in reminder line handling.",
+  "key_points": [
+    "Field copy issue in Finnish localization for Finance Charge Memo",
+    "Affects Reminder Line table in FI layer",
+    "Test added to verify correct field copying behavior",
+    "Release 29.X backport"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "localization",
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004165,
+    "changes_in_call": 6
+  }
+}

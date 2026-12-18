@@ -2,8 +2,8 @@
   "item_id": "docs/learn-smb-docs/business-central/finance-set-up-prepayments.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/finance-set-up-prepayments",
   "title": "Set up prepayments",
-  "blob": "11905e5a1d412ab203509012aace32bfc958c2fc",
-  "summary": "Prepayments require upfront customer or vendor deposits against orders, with configurable percentages per item, customer, or vendor, automatic posting to prepayment accounts, and automatic sales order release when payments are applied.",
+  "blob": "7823d6c8fc8d748017f8bd20a89cb4eff44e8602",
+  "summary": "Set up prepayments to invoice and collect deposits from customers or remit deposits to vendors by configuring posting accounts, number series, and prepayment percentages in Business Central.",
   "systems": [
     "finance",
     "sales",
@@ -11,15 +11,21 @@
   ],
   "topics": [
     "prepayments",
+    "setup",
     "deposits",
-    "customer-setup",
-    "vendor-setup",
-    "invoicing"
+    "invoicing",
+    "posting accounts",
+    "number series",
+    "vat"
   ],
   "objects": [
     {
       "type": "page",
       "name": "General Posting Setup"
+    },
+    {
+      "type": "page",
+      "name": "G/L Account List"
     },
     {
       "type": "page",
@@ -44,16 +50,21 @@
     {
       "type": "page",
       "name": "Job Queue Entries"
+    },
+    {
+      "type": "page",
+      "name": "Customer Posting Groups"
     }
   ],
   "features": [
-    "prepayment percentage setup by item and customer",
-    "prepayment account configuration",
-    "number series for prepayment documents",
-    "prepayment invoice creation",
-    "automatic sales order release",
-    "prepayment validation on posting",
-    "prepayment percentage priority rules"
+    "Sales Prepayments Account",
+    "Purch. Prepayments Account",
+    "Posted Prepmt. Inv. Nos.",
+    "Posted Prepmt. Cr. Memo Nos.",
+    "Prepayment percentage",
+    "Invoice Rounding Account",
+    "Check Prepmt. when Posting",
+    "Prepmt. Auto Update Frequency"
   ],
   "versions": [],
   "parts": 1,
@@ -62,8 +73,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.006645,
-      "pages_in_call": 8
+      "cost_usd": 0.006618,
+      "pages_in_call": 1
     }
   ]
 }

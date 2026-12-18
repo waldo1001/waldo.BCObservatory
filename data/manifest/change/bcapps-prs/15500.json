@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/15500",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Yodlee] Harden session setup",
+  "url": "https://github.com/microsoft/BCApps/pull/15500",
+  "published_at": "2026-12-17T15:00:39Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    }
+  },
+  "input_hash": "ee7e4d540b35c9e2038ee3edc65b0e033bf5c340:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15500,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "ee7e4d540b35c9e2038ee3edc65b0e033bf5c340",
+    "author": "dcenic",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "yodlee harden session setup"
+  }
+}

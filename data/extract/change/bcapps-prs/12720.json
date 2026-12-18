@@ -1,0 +1,30 @@
+{
+  "item_id": "change/bcapps-prs/12720",
+  "number": 12720,
+  "title": "Remove duplicate RU layer files",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [],
+  "summary": "Removed 10 redundant RU localization layer files that duplicated W1 versions without variation, reducing maintenance overhead and drift risk while keeping the materialized RU view intact.",
+  "key_points": [
+    "Eliminated duplicate copies of RU layer files matching their W1 counterparts exactly",
+    "Materialized RU view continues to inherit W1 sources after removal",
+    "Reduces maintenance burden by eliminating redundant files",
+    "Prevents divergence between RU and W1 versions",
+    "Compiler-token equivalence maintained"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "localization"
+  ],
+  "quote": "The RU layer contains country or region sources that are compiler-token equivalent to their W1 counterparts.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00321,
+    "changes_in_call": 6
+  }
+}

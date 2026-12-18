@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/15327",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Prepare Azure AD test users before applying scenario permissions",
+  "url": "https://github.com/microsoft/BCApps/pull/15327",
+  "published_at": "2026-12-17T13:32:47Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    }
+  },
+  "input_hash": "cf95ae106ad7d97af7e4025d6e143f0982cfd1b0:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15327,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "cf95ae106ad7d97af7e4025d6e143f0982cfd1b0",
+    "author": "nhsejth",
+    "author_type": "User",
+    "labels": [
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "prepare azure ad test users before applying scenario permissions"
+  }
+}

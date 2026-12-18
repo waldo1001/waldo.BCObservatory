@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/12234",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Manufacturing internal new body layouts and obsolete current",
+  "url": "https://github.com/microsoft/BCApps/pull/12234",
+  "published_at": "2026-12-17T22:08:05Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    }
+  },
+  "input_hash": "b71a1895154987ca58a27162686d409e13db8b9a:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 12234,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "b71a1895154987ca58a27162686d409e13db8b9a",
+    "author": "MSlenejennum",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "manufacturing internal new body layouts and obsolete current"
+  }
+}

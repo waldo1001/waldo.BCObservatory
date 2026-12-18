@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "Set up prepayments",
   "url": "https://learn.microsoft.com/dynamics365/business-central/finance-set-up-prepayments",
-  "published_at": "2025-08-21T10:53:19.000Z",
+  "published_at": "2026-12-17T08:58:26.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,39 +13,39 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:31.721Z",
-      "blob": "11905e5a1d412ab203509012aace32bfc958c2fc",
-      "words": 1238,
+      "at": "2026-12-18T00:13:00.431Z",
+      "blob": "7823d6c8fc8d748017f8bd20a89cb4eff44e8602",
+      "words": 1338,
       "forms": 4
     },
     "extracted": {
-      "at": "2026-10-06T19:06:10.961Z",
+      "at": "2026-12-18T00:13:06.312Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 7,
-      "cost_usd": 0.006645
+      "objects": 9,
+      "cost_usd": 0.006618
     },
     "summarized": {
-      "at": "2026-10-06T19:06:12.808Z",
+      "at": "2026-12-18T00:13:06.313Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T19:06:12.809Z",
+      "at": "2026-12-18T00:13:06.314Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T19:06:12.818Z",
+      "at": "2026-12-18T00:13:06.315Z",
       "page": false
     }
   },
-  "input_hash": "11905e5a1d412ab203509012aace32bfc958c2fc",
+  "input_hash": "7823d6c8fc8d748017f8bd20a89cb4eff44e8602",
   "attempts": 0,
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/finance-set-up-prepayments.md",
     "description": "Learn how to configure Business Central so that you can use prepayments to invoice and collect deposits from customers and remit deposits to vendors.",
-    "ms_date": "2025-06-17",
+    "ms_date": "2026-12-16",
     "ms_topic": "how-to",
     "search_form": [
       {
@@ -70,12 +70,12 @@
       }
     ],
     "keywords": [],
-    "ai_usage": null,
-    "words": 1238,
+    "ai_usage": "ai-assisted",
+    "words": 1338,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "06985ba61e2363db84eac03ce794b14cfc6bbf9a2f44b5e0e5770d1030e0824e"
+  "output_hash": "ebfd2735af4c1ccde3d69f595fb54a237a8d2c1e57dc514b2013ebd5508b8ea4"
 }

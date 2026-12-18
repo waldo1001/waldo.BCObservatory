@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/15177",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[FI] Delocalize Finnish G/L Register into FI Core",
+  "url": "https://github.com/microsoft/BCApps/pull/15177",
+  "published_at": "2026-12-17T22:47:15Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    }
+  },
+  "input_hash": "ca597880f93e8b26e8368cf94835dd8d167d608c:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15177,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "ca597880f93e8b26e8368cf94835dd8d167d608c",
+    "author": "djukicmilica",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "fi delocalize finnish g l register into fi core"
+  }
+}

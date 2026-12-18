@@ -2,36 +2,46 @@
   "item_id": "docs/learn-smb-docs/business-central/analysis-mode.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/analysis-mode",
   "title": "Analyze list page and query data using data analysis",
-  "blob": "eed5a379211b01dd22bea01544ac2e2305c59ee6",
-  "summary": "Analyze list page and query data interactively using the data analysis feature with columns, filters, grouping, pivot mode, and multiple analysis views without running reports. Add fields from related tables, create date hierarchies, and bookmark analysis views to your Role Center.",
+  "blob": "457b1bdf0971d37e30c6ebbe15841720d593bb4d",
+  "summary": "Data analysis feature lets users analyze list page and query data interactively within Business Central using columns, filters, row groups, and pivot mode without changing underlying data or page layout.",
   "systems": [
-    "reporting",
-    "platform"
+    "reporting"
   ],
   "topics": [
     "data analysis",
     "analysis mode",
     "pivot tables",
+    "ad hoc analysis",
     "list pages",
     "queries",
-    "filtering",
-    "data visualization"
+    "data filtering",
+    "summarization"
   ],
-  "objects": [],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Customer Ledger Entries"
+    }
+  ],
   "features": [
-    "Analysis mode toggle",
+    "Analysis mode",
     "Columns pane",
-    "Analysis Filters pane",
-    "Row groups",
+    "Analysis filters",
     "Pivot mode",
+    "Row groups",
     "Date hierarchies",
-    "Summary statistics",
     "Related table fields",
-    "Analysis view bookmarking",
-    "Data export to Excel",
-    "Link sharing"
+    "Analysis views",
+    "Bookmarking analysis views",
+    "Export to Excel",
+    "Share analysis links",
+    "Analysis assist with Copilot"
   ],
   "versions": [
+    "version 22",
+    "version 23",
+    "version 26.2",
+    "2025 release wave 2",
     "2026 release wave 2"
   ],
   "parts": 1,
@@ -40,8 +50,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.016837,
-      "pages_in_call": 2
+      "cost_usd": 0.015197,
+      "pages_in_call": 1
     }
   ]
 }

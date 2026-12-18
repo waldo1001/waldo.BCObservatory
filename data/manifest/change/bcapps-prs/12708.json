@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/12708",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Remove duplicate DACH layer files",
+  "url": "https://github.com/microsoft/BCApps/pull/12708",
+  "published_at": "2026-12-17T20:38:53Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    }
+  },
+  "input_hash": "6df721aae762dd7a70a810496a6337ed0a2517d6:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 12708,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "6df721aae762dd7a70a810496a6337ed0a2517d6",
+    "author": "djukicmilica",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "Build: scripts & configs",
+      "From Fork",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "remove duplicate dach layer files"
+  }
+}

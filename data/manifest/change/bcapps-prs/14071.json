@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14071",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Expense tests] Re-enable Expense Capabilities API tests (bug 646560)",
+  "url": "https://github.com/microsoft/BCApps/pull/14071",
+  "published_at": "2026-12-17T12:43:04Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    }
+  },
+  "input_hash": "eafc2a17ac2cd776878d27e3403242cd341080e3:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14071,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "eafc2a17ac2cd776878d27e3403242cd341080e3",
+    "author": "t-prda",
+    "author_type": "User",
+    "labels": [
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": false,
+    "title_key": "expense tests re enable expense capabilities api tests bug 646560"
+  }
+}

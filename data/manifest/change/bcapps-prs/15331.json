@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/15331",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Skip production-order warning when Manufacturing Setup is missing",
+  "url": "https://github.com/microsoft/BCApps/pull/15331",
+  "published_at": "2026-12-17T16:32:54Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    }
+  },
+  "input_hash": "407132eeaa8fc84d38aebaccd4cdda22cd31d533:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15331,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "407132eeaa8fc84d38aebaccd4cdda22cd31d533",
+    "author": "ryantirkey",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: SCM"
+    ],
+    "community_contribution": true,
+    "title_key": "skip production order warning when manufacturing setup is missing"
+  }
+}

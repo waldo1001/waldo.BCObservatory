@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/13214",
+  "number": 13214,
+  "title": "[E-Documents] ZUGFeRD: Events to override buyer and delivery values and to extend ApplicableHeaderTradeDelivery",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "New integration events allow partners to override buyer, delivery, and agreement values in ZUGFeRD export before XML elements are created, enabling customization without patching the finished document.",
+  "key_points": [
+    "Three new integration events pass values before element creation for buyer, delivery, and agreement sections",
+    "Events receive source document as RecordRef and variable parameters for modification",
+    "Delivery element event allows appending despatch advice reference before adding to root",
+    "One event serves all four document types (Sales Invoice, Sales Cr.Memo, Service Invoice, Service Cr.Memo)",
+    "Exported XML unchanged when no subscribers present"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": "Partners need to adjust individual values of the ZUGFeRD export, e.g. the buyer order reference (BT-13) from \"Your Reference\"",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004165,
+    "changes_in_call": 6
+  }
+}

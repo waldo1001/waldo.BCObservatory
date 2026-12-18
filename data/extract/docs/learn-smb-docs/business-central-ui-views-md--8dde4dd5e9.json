@@ -2,30 +2,30 @@
   "item_id": "docs/learn-smb-docs/business-central/ui-views.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/ui-views",
   "title": "Save and personalize List Views",
-  "blob": "44bab3e87df3072c01f0e2a3ae705d967e6d9ae5",
-  "summary": "List views are saved filter configurations that can be personalized and reused across devices. Views can be renamed, removed, bookmarked on the Role Center, and managed through personalization.",
+  "blob": "d164859d6c5dd8efbadebc591aa70ee59dcbc3a3",
+  "summary": "List views allow users to save filtered views of lists with custom names and configurations, which persist across sessions and devices. Starting in 2026 release wave 2, saved views can be bookmarked on the Role Center for quick access.",
   "systems": [
+    "administration",
     "platform"
   ],
   "topics": [
     "list views",
-    "filtering",
+    "filters",
     "personalization",
-    "bookmarks",
     "role center",
-    "saved views"
+    "bookmarks"
   ],
   "objects": [],
   "features": [
-    "View saving",
-    "View filtering",
-    "View bookmarking",
-    "View renaming",
-    "View removal",
-    "View personalization"
+    "save list views",
+    "filter lists",
+    "bookmark views",
+    "rename views",
+    "remove views",
+    "manage multiple views"
   ],
   "versions": [
-    "2026 release wave 2"
+    "Business Central 2026 release wave 2"
   ],
   "parts": 1,
   "prompt_version": 1,
@@ -33,8 +33,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.005133,
-      "pages_in_call": 8
+      "cost_usd": 0.003557,
+      "pages_in_call": 1
     }
   ]
 }

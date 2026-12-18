@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15487",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Restore No. Series Copilot chat history before retrying invalid results",
+  "url": "https://github.com/microsoft/BCApps/pull/15487",
+  "published_at": "2026-12-17T17:00:35Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-18T00:12:27.894Z"
+    }
+  },
+  "input_hash": "f2c733681365deeea52ad79bbca84521655d81a9:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15487,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "f2c733681365deeea52ad79bbca84521655d81a9",
+    "author": "darjoo",
+    "author_type": "User",
+    "labels": [
+      "AL: Business Foundation",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "restore no series copilot chat history before retrying invalid results"
+  }
+}

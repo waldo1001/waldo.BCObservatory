@@ -6,7 +6,7 @@
   "title": "[29.x]-Multiple Shipment Dates consolidated into one Invoice / E-Document result in the same date used for all lines in E-Document log files for XRECHNUNG and ZUGFeRD in the German version.",
   "url": "https://github.com/microsoft/BCApps/pull/15418",
   "published_at": "2026-12-16T11:59:24Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
@@ -18,6 +18,23 @@
       "al": 2,
       "objects": 2,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-18T00:13:12.683Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.00321
+    },
+    "linked": {
+      "at": "2026-12-18T00:13:15.571Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "fd7800f4221d4716ae7eeb5e342a4fab101b5de6"
+    },
+    "published": {
+      "at": "2026-12-18T00:13:15.580Z",
+      "path": "content/changes/bcapps/15418.md"
     }
   },
   "input_hash": "1bfb32a6077ac8270789f4b48d0f059e810fd324:c1",
@@ -41,5 +58,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "75b745ee9ee2cd3829d019d986550768811b1e301df193c3953355eecfeb6576"
+  "output_hash": "fc8077e6fe5be272d9b415bc77535fc5a23a8dfdb8428d3fc096c22aae9c16c3"
 }
