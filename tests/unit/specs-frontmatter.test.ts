@@ -1,11 +1,11 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, readdirSync } from "node:fs";
-import { join } from "node:path";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { join, relative } from "node:path";
 import { ROOT } from "../../pipeline/lib/paths.js";
 
 /**
- * Spec frontmatter for waldo.Jarvis's League (docs/specs/*.md, `.league.json`): the scout reads a spec only through a
+ * Spec frontmatter for the daily run (docs/specs/*.md, `scripts/daily-status.ts`): the probe reads a spec only through a
  * YAML block with `---` on line 1, needs `issue:` (a number) and reads `status:` by its first word. The human `Status:`
  * line in the body stays in step: draft <-> proposed, implemented <-> implemented. Specs without frontmatter (the
  * implemented ones) are left alone; the specs still open in docs/HANDOFF.md must have it.
@@ -63,7 +63,7 @@ test("3: problems: missing or bad issue, unknown status, body line out of step",
   assert.match(p("---\nissue: 5\nstatus: draft\n---\n\nNo status line.\n")[0], /\(none\)/);
 });
 
-test("4: approved, in-progress and failed leave the body line alone (the owner and the League set those)", () => {
+test("4: approved, in-progress and failed leave the body line alone (no body wording is tied to them)", () => {
   for (const s of ["approved", "in-progress", "failed"]) assert.deepEqual(specHeadProblems(parseSpecHead(`---\nissue: 5\nstatus: ${s}\n---\n\nStatus: proposed.\n`), true), [], s);
 });
 
@@ -92,4 +92,24 @@ test("7: every spec listed under 'Open specs, not yet implemented' in HANDOFF ha
     if (problems.length) bad.push(`${path}: ${problems.join("; ")}`);
   }
   assert.deepEqual(bad, []);
+});
+
+test("8: no League entry point is left: .league.json is gone, and the skills, AGENTS.md and CLAUDE.md do not name its markers", () => {
+  // built from parts, so that this file never contains the markers as one string a grep would report
+  const markers = ["JARVIS" + "_OPERATOR", "league" + "/", "spec" + "-approved", "docs" + "/built"];
+  const files = [join(ROOT, "AGENTS.md"), join(ROOT, "CLAUDE.md")];
+  const walk = (dir: string) => {
+    for (const e of readdirSync(dir, { withFileTypes: true })) {
+      if (e.isDirectory()) walk(join(dir, e.name));
+      else files.push(join(dir, e.name));
+    }
+  };
+  walk(join(ROOT, ".claude/skills"));
+  const bad: string[] = [];
+  for (const f of files) {
+    const text = readFileSync(f, "utf8");
+    for (const m of markers) if (text.includes(m)) bad.push(`${relative(ROOT, f)}: ${m}`);
+  }
+  assert.deepEqual(bad, []);
+  assert.equal(existsSync(join(ROOT, ".league.json")), false, ".league.json still exists");
 });

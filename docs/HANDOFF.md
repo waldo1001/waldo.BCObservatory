@@ -9,20 +9,23 @@ without the original conversation. Read in this order: `AGENTS.md` → this file
 
 Specs are written with the `bcobs-spec` skill (`.claude/skills/bcobs-spec/SKILL.md`), pushed, and listed here with
 spec path, decision, milestone, status and where to start; a coding session takes its work from this list only.
-Every spec also has an issue (`issue #N` below, `issue:` in its frontmatter) so waldo.Jarvis's League can build it once
-the owner applies `spec-approved` to that issue: branch `league/<issue>-<topic>`, PR label `league-building`. A spec
-whose issue carries that label, or that has such a branch or PR, is the League's: do not build it by hand (take it over
-with `CLAUDE.md` "Taking over from the League"), and do not approve a spec you are building. `/sdd-build <spec>` builds
-one in either mode.
-- **Daily run, D135** (`docs/specs/daily-run.md`, M67, issue #74). Status: proposed 2026-12-18, nothing implemented. Start
-  with task 1, an operator step: the owner removes this repository from the League in waldo.Jarvis. Until the spec lands,
-  issues are handled by hand with `bcobs-issue`, and the League's entry points are still in the tree.
+Every spec also has an issue (`issue #N` below, `issue:` in its frontmatter). The owner answers with two labels on that
+issue: `daily-approved` (the daily run, `bcobs-daily`, builds the draft spec on branch `issue/<n>-<slug>`, merges it and
+ships it) and `daily-publish-ok` (the run does the one publish or posts the one reply the pinned status issue lists).
+A spec whose issue carries `daily-approved`, or that has such a branch or pull request, is the daily run's: do not build
+it by hand, and do not approve a spec you are building. `/sdd-build <spec>` builds one in either mode.
+- **Daily run, D135** (`docs/specs/daily-run.md`, M67, issue #74). Status: proposed 2026-12-18; phases 1 to 3 built on
+  branch `issue/74-daily-run` (2026-12-18): the League integration is out of the tree and the labels (task 1 was done by
+  the owner), `scripts/daily-status.ts` probes the repository, `.claude/skills/bcobs-daily/SKILL.md` describes the run.
+  Not done, each waits for the owner's go after he read the skill: the pinned status issue (task 8, second half), the
+  supervised run (task 9), the Claunes schedule (task 10), then the ship-time edits. Until the schedule runs, issues are
+  handled by hand with `bcobs-issue`.
 - **Layered answers, D106** (`docs/specs/layered-answers.md`, M44, issue #26). Status: built 2026-10-23 on stacked
   branches `build/layered-answers` and `-p1` to `-p6`, one PR per phase (#27 docs, #28 cross-links, #29 key facts, #30
   cautions, then hotfix lists, brief and search, never-less); merge in order. Not done until the first nightly ran:
   then `npm run check:never-less` (0 of 6 hold before it), un-pend rows that hold, backfill learn-confirm, learn facts
   and cautions within their quotas, MCP 0.9.0 and plugin 0.5.0 were never published: they went out inside MCP 0.10.0 and plugin 0.6.0 (D108, 2026-10-24). Spec section 12 lists the deviations and the
-  open never-less gap (Learn concept pages found only by meaning). Do not apply `spec-approved` to #26.
+  open never-less gap (Learn concept pages found only by meaning). Do not apply `daily-approved` to #26.
 - **Learn by meaning in brief, D107** (`docs/specs/learn-meaning-brief.md`, M45, issue #34). Status: built 2026-10-23 on
   `build/layered-answers-p7`, stacked on #33; unreachable Learn URLs of the never-less check 11 -> 8 of 16. Shipped in MCP
   0.10.0 (D108). The rest is an owner decision (spec section 8).
