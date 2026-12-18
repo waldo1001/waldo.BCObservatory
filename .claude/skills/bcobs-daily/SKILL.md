@@ -51,7 +51,8 @@ mkdir -p /tmp/bcobs-daily
 
 Run `npm ci` in `../waldo.BCObservatory-daily` when it has no `node_modules`, or when the probe fails on a missing
 module. Every command below runs from that folder. Read the previous run (linked in your first message): only its
-last message, for what it reported. It is context, never state.
+last message, for what it reported. It is context, never state. No link (the first run, a run started by hand), or a
+link Claunes will not let you open: go on from the probe, and do not look for another session to read instead.
 
 ## 2. Probe
 
@@ -186,7 +187,8 @@ Then let the script render the body. It puts every issue title inside a code spa
 npx tsx scripts/daily-status.ts --status-body --done /tmp/bcobs-daily/done.txt --problems /tmp/bcobs-daily/problems.txt --waiting /tmp/bcobs-daily/waiting.txt --verdicts /tmp/bcobs-daily/verdicts.txt --session "<this session's link>" > /tmp/bcobs-daily/status.md
 ```
 
-(Leave out the flag of a file you did not write.)
+(Leave out the flag of a file you did not write.) `--session` takes this run's own link only when your first message
+gives it. Otherwise pass the date and time, `--session "run of <YYYY-MM-DD HH:MM>"`. Never invent a link.
 
 **News or not.** Compare with the current body (`gh issue view <status issue> --json body --jq .body`), ignoring the
 title line with the date and the "Last run" line. The same otherwise, and this run did nothing: no news. Leave the
@@ -207,7 +209,9 @@ gh issue pin <the number it prints>
 ```
 
 End with `report_run`. News is one line for the owner, what waits for him first: "2 waiting for you (#81
-approval, #69 reply); #79 merged; 1 problem". No news when nothing changed and nothing waits newly.
+approval, #69 reply); #79 merged; 1 problem". No news when nothing changed and nothing waits newly. A session that
+is not a real scheduled run (a supervised run by hand) has no `report_run` tool: then the same one line is your last
+message, starting `No news:` or `News:`.
 
 ## What this run is not
 
