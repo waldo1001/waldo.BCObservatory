@@ -8,6 +8,7 @@
  *   --status-body          the body of the pinned status issue instead, rendered from the same probe, with
  *   --done <file>          lines for "Done since yesterday" (what this run finished; the run writes them)
  *   --problems <file>      lines for "Problems" (an item stopped after two failed attempts)
+ *   --waiting <file>       more lines for "Waiting for you" (a pull request by someone else that was reviewed)
  *   --verdicts <file>      lines `- #<n> : <text>` for issues verified without a spec (added to those already recorded)
  *   --session <text>       the link of this run's session
  *
@@ -200,12 +201,12 @@ const ACTION: Partial<Record<Step, string>> = {
   reply: "Apply `daily-publish-ok` to post it.",
 };
 
-/** The body of the pinned status issue. `done`, `problems` and `session` are the run's; everything else is the probe's. */
-export function renderStatus(o: { date: string; sha: string; items: Item[]; health: { open_issue: string[] }; verdicts?: Record<string, string>; done?: string[]; problems?: string[]; session?: string }): string {
+/** The body of the pinned status issue. `waiting`, `done`, `problems` and `session` are the run's; everything else is the probe's. */
+export function renderStatus(o: { date: string; sha: string; items: Item[]; health: { open_issue: string[] }; verdicts?: Record<string, string>; waiting?: string[]; done?: string[]; problems?: string[]; session?: string }): string {
   const line = (i: Item, tail: string) => `- #${i.issue} ${codeSpan(i.title)} : ${tail}`;
   const list = (rows: string[]) => (rows.length ? rows : ["- nothing"]).map((r) => (r.startsWith("- ") ? r : `- ${r}`)).join("\n");
   const open = o.items.filter((i) => i.next !== "done" || i.waits_for);
-  const waiting = open.filter((i) => i.waits_for === "owner").map((i) => line(i, `${i.why}. ${ACTION[i.next] ?? ""}`.trim()));
+  const waiting = [...open.filter((i) => i.waits_for === "owner").map((i) => line(i, `${i.why}. ${ACTION[i.next] ?? ""}`.trim())), ...(o.waiting ?? [])];
   const watching = open.filter((i) => i.waits_for !== "owner").map((i) => line(i, i.waits_for ? i.why : `next: ${i.next}; ${i.why}`));
   const problems = [...(o.problems ?? []), ...o.health.open_issue.map((t) => `${t}: no open issue yet`)];
   const verdicts = Object.entries(o.verdicts ?? {}).filter(([n]) => o.items.some((i) => String(i.issue) === n)).map(([n, text]) => `- #${n} : ${text}`);
@@ -357,7 +358,7 @@ function main(argv: string[]): void {
     const verdicts = { ...p.verdicts };
     for (const l of lines("--verdicts")) { const m = /^- #(\d+) : (.+)$/.exec(l); if (m) verdicts[m[1]] = m[2]; }
     const refused = p.cleanup.filter((c) => !c.safe && p.items.some((i) => i.issue === c.issue && i.next === "cleanup")).map((c) => `#${c.issue} : cleanup of \`${c.branch}\` refused: ${c.why}`);
-    process.stdout.write(renderStatus({ date: p.date, sha: p.probed_at_sha, items: p.items, health: p.health, verdicts, done: lines("--done"), problems: [...lines("--problems"), ...refused, ...p.errors.map((e) => `probe: ${e}`)], session: value("--session") }));
+    process.stdout.write(renderStatus({ date: p.date, sha: p.probed_at_sha, items: p.items, health: p.health, verdicts, waiting: lines("--waiting"), done: lines("--done"), problems: [...lines("--problems"), ...refused, ...p.errors.map((e) => `probe: ${e}`)], session: value("--session") }));
     return;
   }
   if (flag("--json")) { process.stdout.write(`${JSON.stringify(p, null, 1)}\n`); return; }

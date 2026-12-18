@@ -139,8 +139,9 @@ test("7: verdicts without a spec are carried by the status issue and read back",
   const verdicts = { "96": "refuted: `content/objects/table/18.md` has the field. Reply draft: Thanks, it is there.", "97": "question: closed since" };
   const raw: Raw = { ...emptyRaw(), issues: [{ number: 96, title: "t", state: "OPEN", author: "a", labels: [], comments: [] }], verdicts };
   // the verdict of an issue that is no longer an item (#97) is dropped; the one of #96 is carried
-  const body = renderStatus({ date: "2026-12-19", sha: "abc", items: itemsOf(raw), verdicts, health: { open_issue: ["Site size at or above 800 MB"] }, done: ["#79 : built, PR #83 merged"], problems: ["#80 : build failed twice"], session: "claunes://session/x" });
+  const body = renderStatus({ date: "2026-12-19", sha: "abc", items: itemsOf(raw), verdicts, health: { open_issue: ["Site size at or above 800 MB"] }, waiting: ["PR #88 by someone else: reviewed at abc1234, 1 finding"], done: ["#79 : built, PR #83 merged"], problems: ["#80 : build failed twice"], session: "claunes://session/x" });
   assert.deepEqual(parseVerdicts(body), { "96": "refuted: `content/objects/table/18.md` has the field. Reply draft: Thanks, it is there." });
+  assert.match(body, /## Waiting for you\n- #96 `t` : verified without a spec[^\n]*Apply `daily-publish-ok` to post it\.\n- PR #88 by someone else: reviewed at abc1234, 1 finding\n/);
   assert.match(body, /## Done since yesterday\n- #79 : built, PR #83 merged\n/);
   assert.match(body, /## Problems\n- #80 : build failed twice\n- Site size at or above 800 MB: no open issue yet\n/);
   assert.match(body, /Last run: claunes:\/\/session\/x\./);
