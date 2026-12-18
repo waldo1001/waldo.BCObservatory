@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join, relative } from "node:path";
 import { ROOT } from "../../pipeline/lib/paths.js";
+import { openSpecs, parseSpecHead, type SpecHead } from "../../scripts/lib/spec-head.js";
 
 /**
  * Spec frontmatter for the daily run (docs/specs/*.md, `scripts/daily-status.ts`): the probe reads a spec only through a
@@ -13,20 +14,6 @@ import { ROOT } from "../../pipeline/lib/paths.js";
 
 const STATUSES = ["draft", "approved", "in-progress", "implemented", "failed"];
 const BODY_STATUS: Record<string, string> = { draft: "proposed", implemented: "implemented" };
-
-export interface SpecHead { frontmatter: boolean; issue?: string; status?: string; bodyStatus?: string }
-
-/** `---` on line 1; bare scalars; a trailing ` # comment` is not part of the value; status is its first word. */
-export function parseSpecHead(text: string): SpecHead {
-  const bodyStatus = /^Status: (\w[\w-]*)/m.exec(text.replace(/^---\n[\s\S]*?\n---\n/, ""))?.[1].toLowerCase();
-  const m = /^---\n([\s\S]*?)\n---(?:\n|$)/.exec(text);
-  if (!m) return { frontmatter: false, bodyStatus };
-  const scalar = (key: string) => {
-    const v = new RegExp(`^${key}:[ \\t]*(.*)$`, "m").exec(m[1])?.[1].replace(/\s+#.*$/, "").trim();
-    return v === undefined || v === "" ? undefined : v;
-  };
-  return { frontmatter: true, issue: scalar("issue"), status: /^[a-z][a-z-]*/i.exec(scalar("status") ?? "")?.[0].toLowerCase(), bodyStatus };
-}
 
 /** What is wrong with a spec's head; empty when it is fine. A spec without frontmatter is only wrong when `required`. */
 export function specHeadProblems(h: SpecHead, required: boolean): string[] {
@@ -83,9 +70,9 @@ test("6: every committed spec that has frontmatter is valid", () => {
 });
 
 test("7: every spec listed under 'Open specs, not yet implemented' in HANDOFF has frontmatter", () => {
-  const handoff = readFileSync(join(ROOT, "docs/HANDOFF.md"), "utf8");
-  const open = /^## Open specs, not yet implemented\n([\s\S]*?)(?=^## )/m.exec(handoff)?.[1] ?? "";
-  const listed = [...open.matchAll(/^\*\*[^\n]*?\*\*\s*\(`(docs\/specs\/[a-z0-9-]+\.md)`/gm)].map((m) => m[1]);
+  const listed = openSpecs(readFileSync(join(ROOT, "docs/HANDOFF.md"), "utf8"));
+  // the entries are list items (`- **name** (...`): a pattern that misses that prefix lists nothing and checks nothing
+  assert.deepEqual(openSpecs("## Open specs, not yet implemented\n\n- **A, D1** (`docs/specs/a-b.md`, M1, issue #1). Text.\n**B** (`docs/specs/c.md`)\n\n## Where things stand\n- **C** (`docs/specs/d.md`)\n"), ["docs/specs/a-b.md", "docs/specs/c.md"]);
   const bad: string[] = [];
   for (const path of listed) {
     const problems = specHeadProblems(parseSpecHead(readFileSync(join(ROOT, path), "utf8")), true);
