@@ -6,14 +6,22 @@
   "title": "feedback Saf-T for No collected and merge to the main branch",
   "url": "https://github.com/microsoft/BCApps/pull/15078",
   "published_at": "2026-12-16T19:47:27Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-18T00:18:29.061Z",
+      "change_class": "code",
+      "files": 12,
+      "al": 5,
+      "objects": 5,
+      "unjoined": 0
     }
   },
   "input_hash": "7d06fc3b62662f1d005324391aafb653242dc73a:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 15078,
@@ -29,6 +37,7 @@
     "community_contribution": false,
     "title_key": "feedback saf t for no collected and merge to the main branch"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-17T02:12:50.725Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "6a18a1b27ed39ae6febdbbbdf3364f7cd962d7a96e66c4893c1505f914230e81"
 }

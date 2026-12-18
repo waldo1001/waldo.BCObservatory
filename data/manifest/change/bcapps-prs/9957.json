@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "0df5cd7b68b96380d52903cf1fa41e2e0db7aaef:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 9957,
@@ -30,5 +30,7 @@
     ],
     "community_contribution": true,
     "title_key": "description field in the contact history is showing the number of the original unregistered reminder instead of the registered reminder number when using the reminder automation setup"
-  }
+  },
+  "last_error": "fetch failed",
+  "retry_after": "2026-12-18T02:16:17.054Z"
 }

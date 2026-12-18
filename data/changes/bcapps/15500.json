@@ -1,0 +1,304 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15500,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15500",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-17T15:00:39Z",
+  "merge_commit_sha": "ee7e4d540b35c9e2038ee3edc65b0e033bf5c340",
+  "author": "dcenic",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[Yodlee] Harden session setup",
+  "body_hash": "cd6f8b56bd9471dda051894bc7299d4d6937033141052a204bb2422b996bc7ee",
+  "fixes_issues": [],
+  "work_items": [
+    665659
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/MSYodleeBankServiceSetup.Page.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 14,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/MSYodleeBankServiceSetup.Table.al",
+      "status": "modified",
+      "additions": 97,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/MSYodleeBankSession.Table.al",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 151,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/MSYodleeServiceMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 25,
+      "deletions": 11,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/MSYodleeServiceUpgrade.Codeunit.al",
+      "status": "modified",
+      "additions": 26,
+      "deletions": 9,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/Permissions/d365basicenvestnetyodleebankfeeds.permissionsetext.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/Permissions/d365basicisvenvestnetyodleebankfeeds.permissionsetext.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/Permissions/d365busfullaccessenvestnetyodleebankfeeds.permissionsetext.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/Permissions/d365buspremiumenvestnetyodleebankfeeds.permissionsetext.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/Permissions/d365fullaccessenvestnetyodleebankfeeds.permissionsetext.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/Permissions/d365readenvestnetyodleebankfeeds.permissionsetext.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/Permissions/d365teammemberenvestnetyodleebankfeeds.permissionsetext.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/Permissions/intelligentcloudenvestnetyodleebankfeeds.permissionsetext.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/YodleeInstall.Codeunit.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/test/src/MSYodleeBankServiceTests.Codeunit.al",
+      "status": "modified",
+      "additions": 67,
+      "deletions": 16,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 15,
+    "additions": 251,
+    "deletions": 210,
+    "al": 14
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/MSYodleeBankServiceSetup.Page.al",
+        "status": "modified",
+        "key": "page/1450",
+        "type": "page",
+        "id": 1450,
+        "name": "MS - Yodlee Bank Service Setup",
+        "app": "EnvestnetYodleeBankFeeds",
+        "cc": "ca",
+        "page": "page/1450-ca"
+      },
+      {
+        "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/MSYodleeBankServiceSetup.Table.al",
+        "status": "modified",
+        "key": "table/1450",
+        "type": "table",
+        "id": 1450,
+        "name": "MS - Yodlee Bank Service Setup",
+        "app": "EnvestnetYodleeBankFeeds",
+        "cc": "ca",
+        "page": "table/1450-ca"
+      },
+      {
+        "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/MSYodleeBankSession.Table.al",
+        "status": "modified",
+        "key": "table/1453",
+        "type": "table",
+        "id": 1453,
+        "name": "MS - Yodlee Bank Session",
+        "app": "EnvestnetYodleeBankFeeds",
+        "cc": "ca",
+        "page": "table/1453-ca"
+      },
+      {
+        "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/MSYodleeServiceMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/1450",
+        "type": "codeunit",
+        "id": 1450,
+        "name": "MS - Yodlee Service Mgt.",
+        "app": "EnvestnetYodleeBankFeeds",
+        "cc": "ca",
+        "page": "codeunit/1450-ca"
+      },
+      {
+        "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/MSYodleeServiceUpgrade.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/1452",
+        "type": "codeunit",
+        "id": 1452,
+        "name": "MS - Yodlee Service Upgrade",
+        "app": "EnvestnetYodleeBankFeeds",
+        "cc": "ca",
+        "page": "codeunit/1452-ca"
+      },
+      {
+        "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/Permissions/d365basicenvestnetyodleebankfeeds.permissionsetext.al",
+        "status": "modified",
+        "key": "permissionsetextension/48543",
+        "type": "permissionsetextension",
+        "id": 48543,
+        "name": "D365 BASIC - Envestnet Yodlee Bank Feeds",
+        "app": "EnvestnetYodleeBankFeeds",
+        "cc": "ca",
+        "page": "permissionsetextension/48543-ca"
+      },
+      {
+        "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/Permissions/d365basicisvenvestnetyodleebankfeeds.permissionsetext.al",
+        "status": "modified",
+        "key": "permissionsetextension/30000",
+        "type": "permissionsetextension",
+        "id": 30000,
+        "name": "D365 BASIC ISV - Envestnet Yodlee Bank Feeds",
+        "app": "EnvestnetYodleeBankFeeds",
+        "cc": "ca",
+        "page": "permissionsetextension/30000-ca"
+      },
+      {
+        "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/Permissions/d365busfullaccessenvestnetyodleebankfeeds.permissionsetext.al",
+        "status": "modified",
+        "key": "permissionsetextension/14538",
+        "type": "permissionsetextension",
+        "id": 14538,
+        "name": "D365 BUS FULL ACCESS - Envestnet Yodlee Bank Feeds",
+        "app": "EnvestnetYodleeBankFeeds",
+        "cc": "ca",
+        "page": "permissionsetextension/14538-ca"
+      },
+      {
+        "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/Permissions/d365buspremiumenvestnetyodleebankfeeds.permissionsetext.al",
+        "status": "modified",
+        "key": "permissionsetextension/12900",
+        "type": "permissionsetextension",
+        "id": 12900,
+        "name": "D365 BUS PREMIUM - Envestnet Yodlee Bank Feeds",
+        "app": "EnvestnetYodleeBankFeeds",
+        "cc": "ca",
+        "page": "permissionsetextension/12900-ca"
+      },
+      {
+        "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/Permissions/d365fullaccessenvestnetyodleebankfeeds.permissionsetext.al",
+        "status": "modified",
+        "key": "permissionsetextension/14867",
+        "type": "permissionsetextension",
+        "id": 14867,
+        "name": "D365 FULL ACCESS - Envestnet Yodlee Bank Feeds",
+        "app": "EnvestnetYodleeBankFeeds",
+        "cc": "ca",
+        "page": "permissionsetextension/14867-ca"
+      },
+      {
+        "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/Permissions/d365readenvestnetyodleebankfeeds.permissionsetext.al",
+        "status": "modified",
+        "key": "permissionsetextension/39041",
+        "type": "permissionsetextension",
+        "id": 39041,
+        "name": "D365 READ - Envestnet Yodlee Bank Feeds",
+        "app": "EnvestnetYodleeBankFeeds",
+        "cc": "ca",
+        "page": "permissionsetextension/39041-ca"
+      },
+      {
+        "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/Permissions/d365teammemberenvestnetyodleebankfeeds.permissionsetext.al",
+        "status": "modified",
+        "key": "permissionsetextension/19183",
+        "type": "permissionsetextension",
+        "id": 19183,
+        "name": "D365 TEAM MEMBER - Envestnet Yodlee Bank Feeds",
+        "app": "EnvestnetYodleeBankFeeds",
+        "cc": "ca",
+        "page": "permissionsetextension/19183-ca"
+      },
+      {
+        "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/Permissions/intelligentcloudenvestnetyodleebankfeeds.permissionsetext.al",
+        "status": "modified",
+        "key": "permissionsetextension/21619",
+        "type": "permissionsetextension",
+        "id": 21619,
+        "name": "INTELLIGENT CLOUD - Envestnet Yodlee Bank Feeds",
+        "app": "EnvestnetYodleeBankFeeds",
+        "cc": "ca",
+        "page": "permissionsetextension/21619-ca"
+      },
+      {
+        "path": "src/Apps/NA/EnvestnetYodleeBankFeeds/app/src/YodleeInstall.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/1454",
+        "type": "codeunit",
+        "id": 1454,
+        "name": "Yodlee Install",
+        "app": "EnvestnetYodleeBankFeeds",
+        "cc": "ca",
+        "page": "codeunit/1454-ca"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "EnvestnetYodleeBankFeeds"
+  ]
+}

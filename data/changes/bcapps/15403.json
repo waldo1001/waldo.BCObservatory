@@ -1,0 +1,210 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15403,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15403",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-17T10:03:16Z",
+  "merge_commit_sha": "7f29e67554cb9f645092524b93cea1f805105e74",
+  "author": "miljance",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "AL: Apps (W1)",
+    "From Fork",
+    "Team: Integrations"
+  ],
+  "community_contribution": true,
+  "title": "[Bug][E-Document] ZUGFeRD and Factur-X PDFs are read with Copilot instead of their embedded XML",
+  "body_hash": "4b3a96f9528aa41f4333447f0f1fbf7e941ef73f7555554a3bb9daaf157d2374",
+  "fixes_issues": [
+    15381
+  ],
+  "work_items": [
+    658120
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/ZUGFeRD/EDocumentZUGFeRDHandler.Codeunit.al",
+      "status": "modified",
+      "additions": 53,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/EDocDEStructImportTests.Codeunit.al",
+      "status": "modified",
+      "additions": 167,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/LibraryEDocDE.Codeunit.al",
+      "status": "modified",
+      "additions": 66,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/ZUGFeRDCustomSalesInvoice.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/ZUGFeRDXMLDocumentTests.Codeunit.al",
+      "status": "modified",
+      "additions": 332,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/FR/EDocument_FR/EReportingFR/app/src/Formats/FacturX/EDocumentFacturXHandler.Codeunit.al",
+      "status": "modified",
+      "additions": 53,
+      "deletions": 1,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/FR/EDocument_FR/EReportingFR/test/app.json",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/FR/EDocument_FR/EReportingFR/test/src/EDocFRStructImportTests.Codeunit.al",
+      "status": "modified",
+      "additions": 165,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/FR/EDocument_FR/EReportingFR/test/src/FacturXCIIXMLTests.Codeunit.al",
+      "status": "modified",
+      "additions": 290,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/EDocument/App/app.json",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/EDocument/App/docs/extensibility.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "src/Apps/W1/EDocument/App/src/Processing/EDocImport.Codeunit.al",
+      "status": "modified",
+      "additions": 68,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/EDocument/App/src/Processing/Import/ImportEDocumentProcess.Codeunit.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/EDocument/App/src/Processing/Import/docs/business-logic.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "docs"
+    },
+    {
+      "path": "src/Apps/W1/EDocument/App/src/Processing/Import/docs/extensibility.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "src/Apps/W1/EDocument/Test/src/Mock/EDocImplState.Codeunit.al",
+      "status": "modified",
+      "additions": 32,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/EDocument/Test/src/Processing/EDocProcessTest.Codeunit.al",
+      "status": "modified",
+      "additions": 347,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 17,
+    "additions": 1598,
+    "deletions": 5,
+    "al": 3
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/DE/EDocumentDE/app/src/ZUGFeRD/EDocumentZUGFeRDHandler.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/11041",
+        "type": "codeunit",
+        "id": 11041,
+        "name": "E-Document ZUGFeRD Handler",
+        "app": "EDocumentDE",
+        "cc": "de",
+        "page": "codeunit/11041-de"
+      },
+      {
+        "path": "src/Apps/W1/EDocument/App/src/Processing/EDocImport.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6140",
+        "type": "codeunit",
+        "id": 6140,
+        "name": "E-Doc. Import",
+        "app": "EDocument",
+        "cc": "w1",
+        "page": "codeunit/6140"
+      },
+      {
+        "path": "src/Apps/W1/EDocument/App/src/Processing/Import/ImportEDocumentProcess.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6104",
+        "type": "codeunit",
+        "id": 6104,
+        "name": "Import E-Document Process",
+        "app": "EDocument",
+        "cc": "w1",
+        "page": "codeunit/6104"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "integration"
+  ],
+  "apps": [
+    "EDocument",
+    "EDocumentDE"
+  ],
+  "issues": [
+    {
+      "number": 15381,
+      "title": "[Bug][E-Document] ZUGFeRD and Factur-X PDFs are read with Copilot instead of their embedded XML",
+      "state": "closed"
+    }
+  ]
+}

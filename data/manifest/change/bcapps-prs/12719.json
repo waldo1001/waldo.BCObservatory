@@ -6,14 +6,22 @@
   "title": "Remove duplicate NZ layer files",
   "url": "https://github.com/microsoft/BCApps/pull/12719",
   "published_at": "2026-12-16T13:44:20Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-18T00:18:32.443Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 2,
+      "objects": 0,
+      "unjoined": 2
     }
   },
   "input_hash": "3903113bae1472a7a4a5f258b7fbc6e93382f64a:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 12719,
@@ -31,6 +39,7 @@
     "community_contribution": true,
     "title_key": "remove duplicate nz layer files"
   },
-  "last_error": "fetch failed",
-  "retry_after": "2026-12-17T02:16:24.749Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "73f05d6f04e0bf07952276351fc483e4cbf4d023eaf7289099da98bfec7cca61"
 }

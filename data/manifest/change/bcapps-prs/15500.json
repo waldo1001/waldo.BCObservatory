@@ -6,10 +6,18 @@
   "title": "[Yodlee] Harden session setup",
   "url": "https://github.com/microsoft/BCApps/pull/15500",
   "published_at": "2026-12-17T15:00:39Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-18T00:12:27.894Z"
+    },
+    "fetched": {
+      "at": "2026-12-18T00:16:48.660Z",
+      "change_class": "code",
+      "files": 15,
+      "al": 14,
+      "objects": 14,
+      "unjoined": 0
     }
   },
   "input_hash": "ee7e4d540b35c9e2038ee3edc65b0e033bf5c340:c1",
@@ -28,5 +36,8 @@
     ],
     "community_contribution": false,
     "title_key": "yodlee harden session setup"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d592bb4e4617a1ccb9b286a2c869db1d9ccbfad93099e0837b6cc42c16ccc4c3"
 }

@@ -1,0 +1,40 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14666,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14666",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-16T16:47:08Z",
+  "merge_commit_sha": "25c490ead26fae3574cc649914b4fca091af2be4",
+  "author": "AleksandricMarko",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "[Sales Order Agent] Verify requested units before creating quotes",
+  "body_hash": "a359fdfba19444eb9f0e5ceccc51e4bd80b65e8cd477e69342395e36fa581aaf",
+  "fixes_issues": [],
+  "work_items": [
+    658978
+  ],
+  "change_class": "docs",
+  "files": [],
+  "totals": {
+    "files": 2,
+    "additions": 2,
+    "deletions": 2,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

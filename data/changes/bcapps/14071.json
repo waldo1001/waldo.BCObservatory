@@ -1,0 +1,42 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14071,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14071",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-17T12:43:04Z",
+  "merge_commit_sha": "eafc2a17ac2cd776878d27e3403242cd341080e3",
+  "author": "t-prda",
+  "author_type": "User",
+  "labels": [
+    "Ownership: Needs Review",
+    "Team: Other"
+  ],
+  "community_contribution": false,
+  "title": "[Expense tests] Re-enable Expense Capabilities API tests (bug 646560)",
+  "body_hash": "43d3450488b87efb0775b5fa1da3a93b40eed1b3e0434fefcf7dbe561c055e82",
+  "fixes_issues": [],
+  "work_items": [
+    646485,
+    646560,
+    665705
+  ],
+  "change_class": "non-code",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 0,
+    "deletions": 12,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

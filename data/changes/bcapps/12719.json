@@ -1,0 +1,67 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12719,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12719",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-16T13:44:20Z",
+  "merge_commit_sha": "3903113bae1472a7a4a5f258b7fbc6e93382f64a",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Integrations"
+  ],
+  "community_contribution": true,
+  "title": "Remove duplicate NZ layer files",
+  "body_hash": "db51219b2154c6d7c1bc8dddad6802e0833aa75e22c423b8367dcb087648b19e",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/NZ/BaseApp/OtherCapabilities/Email/BaseEmailScenario.EnumExt.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 69,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NZ/BaseApp/OtherCapabilities/Email/EmailScenarioMapping.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 74,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 0,
+    "deletions": 143,
+    "al": 2
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "src/Layers/NZ/BaseApp/OtherCapabilities/Email/BaseEmailScenario.EnumExt.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/NZ/BaseApp/OtherCapabilities/Email/EmailScenarioMapping.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

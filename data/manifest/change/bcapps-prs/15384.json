@@ -6,7 +6,7 @@
   "title": "[Main]-Test disabled after BCApps v30 uptake: Power BI Synchronizer Tests (4 methods) fail (aggregator pending/deployable count changed)",
   "url": "https://github.com/microsoft/BCApps/pull/15384",
   "published_at": "2026-12-16T13:29:23Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
@@ -33,5 +33,7 @@
     "title_key": "test disabled after bcapps v30 uptake power bi synchronizer tests 4 methods fail aggregator pending deployable count changed"
   },
   "last_error": "fetch failed",
-  "retry_after": "2026-12-17T02:16:20.434Z"
+  "retry_after": null,
+  "skip": "non-code",
+  "skipped_at": "2026-12-18T00:18:32.877Z"
 }

@@ -1,0 +1,39 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15327,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15327",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-17T13:32:47Z",
+  "merge_commit_sha": "cf95ae106ad7d97af7e4025d6e143f0982cfd1b0",
+  "author": "nhsejth",
+  "author_type": "User",
+  "labels": [
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Prepare Azure AD test users before applying scenario permissions",
+  "body_hash": "360204c5d38014dc470f7858ded557581579e5c4c9fefc950a43f86f5a352528",
+  "fixes_issues": [],
+  "work_items": [
+    661968
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 14,
+    "deletions": 6,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

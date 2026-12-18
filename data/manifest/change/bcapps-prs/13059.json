@@ -6,14 +6,22 @@
   "title": "[Bug]: [Subscription Billing] Create Billing Documents assigns the document no. to Usage Data Billing rows outside the billing line period",
   "url": "https://github.com/microsoft/BCApps/pull/13059",
   "published_at": "2026-12-16T16:38:59Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-18T00:18:31.421Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
     }
   },
   "input_hash": "fc83c9c328fb684661417a2d0a55f1171e4acf11:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 13059,
@@ -32,6 +40,7 @@
     "community_contribution": true,
     "title_key": "bug subscription billing create billing documents assigns the document no to usage data billing rows outside the billing line period"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-17T02:15:26.858Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4dcf5fbd80b2078a82bb7b8ed56e0196cb5b276b488040fda9adb915a925b8be"
 }

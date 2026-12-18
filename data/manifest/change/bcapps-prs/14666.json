@@ -6,7 +6,7 @@
   "title": "[Sales Order Agent] Verify requested units before creating quotes",
   "url": "https://github.com/microsoft/BCApps/pull/14666",
   "published_at": "2026-12-16T16:47:08Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
@@ -31,5 +31,7 @@
     "title_key": "sales order agent verify requested units before creating quotes"
   },
   "last_error": "fetch failed",
-  "retry_after": "2026-12-17T02:14:31.497Z"
+  "retry_after": null,
+  "skip": "non-code",
+  "skipped_at": "2026-12-18T00:18:29.963Z"
 }
