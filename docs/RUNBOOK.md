@@ -88,8 +88,8 @@ a `claude setup-token` token returns `unavailable:scope`.
   27.9 MB of markdown; the Pages tar grew 33.1 MB (756.9 to 790.0 MB). Only `library` objects have an HTML page. Read
   the step "Size budget" of the Pages run after a change here; the warning starts at 800 MB.
 - Memory: extraction of the test apps adds 247 to 269 MB heap per major (measured on a developer Mac, not on the Mini).
-  After the first nightly with it, compare the nightly's peak heap with the 763 MB in `docs/HANDOFF.md`; above 10%,
-  run the test extraction as its own job item (spec risk 5).
+  On the Mini, the nightly of 2026-12-18 peaked at 1,078 MB against 1,065 MB for the same extraction before the tests
+  (+1.2%); above +10% the test extraction would become its own job item (spec risk 5).
 - Files: `data/code/<major>/files.json` has entries for test files (`cc: "tests"`), so a pull request that touches a test
   lists its test page. Existing change records are not re-joined by this (the join commit does not move).
 
