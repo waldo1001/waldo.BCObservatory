@@ -1,0 +1,62 @@
+{
+  "item_id": "blog/yzhums-com/77915",
+  "url": "https://yzhums.com/77915/",
+  "title": "Dynamics 365 Business Central: How to create a Sales Order Kanban Board using Control Add-in (Drag & Drop)",
+  "source": "yzhums-com",
+  "published_at": "2026-12-16T00:40:47.000Z",
+  "words": 810,
+  "summary": "Learn how to build a Sales Order Kanban Board in Business Central using a Control Add-in with HTML5 Drag and Drop to visually manage orders by status while maintaining standard business logic. This approach enables dragging orders between Open, Released, and read-only Pending Approval and Pending Prepayment columns.",
+  "key_points": [
+    "Sales Orders are displayed in columns by status (Open, Released, Pending Approval, Pending Prepayment) with drag-and-drop functionality between appropriate columns",
+    "Dragging orders triggers standard Business Central business logic (like Codeunit 414 Release Sales Document) rather than directly updating fields",
+    "Implementation uses three components: Control Add-in definition, HTML/CSS/JavaScript frontend assets, and an AL page to handle data and events",
+    "Read-only columns prevent users from bypassing approval and prepayment processes that control status changes",
+    "Double-click opens the full Sales Order page for detailed editing, integrating the Kanban Board with standard workflows"
+  ],
+  "systems": [
+    "sales",
+    "development"
+  ],
+  "topics": [
+    "control add-in",
+    "kanban board",
+    "drag and drop",
+    "sales orders",
+    "user interface",
+    "javascript",
+    "business logic"
+  ],
+  "objects": [
+    {
+      "type": "codeunit",
+      "name": "Release Sales Document"
+    }
+  ],
+  "features": [
+    "Kanban Board display",
+    "Drag and Drop",
+    "Control Add-in",
+    "HTML5 Drag and Drop APIs",
+    "Sales Order status management",
+    "Double-click to open",
+    "Refresh Board action"
+  ],
+  "versions": [
+    "BC25.1"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "This is important because we should not bypass standard Business Central business logic when changing document statuses.",
+      "why_it_matters": "Emphasizes that custom UIs must invoke standard codeunits and procedures rather than directly modifying data, maintaining data integrity and compliance"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.006079,
+    "posts_in_call": 1
+  }
+}

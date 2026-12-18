@@ -1,0 +1,57 @@
+{
+  "item_id": "blog/thinkaboutit-be/8472",
+  "url": "https://thinkaboutit.be/2026/12/quick-tip-the-business-central-expense-agent-is-now-generally-available/",
+  "title": "Quick Tip: The Business Central Expense Agent is now generally available!",
+  "source": "thinkaboutit-be",
+  "published_at": "2026-12-17T08:41:36.000Z",
+  "words": 331,
+  "summary": "Microsoft announced the general availability of the Expense Agent for Business Central, now with travel request management, mobile apps, AI-powered policy enforcement, corporate credit card reconciliation, and advanced approval workflows. Employees need no Business Central license to submit expenses, while the agent uses Copilot Credits.",
+  "key_points": [
+    "Expense Agent covers full travel and expense lifecycle including requests, mobile capture, and policy enforcement",
+    "Mobile apps for iOS and Android support offline receipt capture without requiring BC licenses",
+    "AI interprets receipts and evaluates company policies in natural language to identify violations",
+    "Corporate credit card transactions match with existing expenses or generate missing entries",
+    "Agent uses Copilot Credits; partners should evaluate against third-party solutions"
+  ],
+  "systems": [
+    "copilot",
+    "finance",
+    "integration"
+  ],
+  "topics": [
+    "expense management",
+    "travel requests",
+    "ai automation",
+    "approval workflows",
+    "mobile apps",
+    "licensing"
+  ],
+  "objects": [],
+  "features": [
+    "Expense Agent",
+    "Travel Requests",
+    "Mobile expense apps",
+    "AI policy enforcement",
+    "Credit card reconciliation",
+    "Tax handling",
+    "Delegated approvers"
+  ],
+  "versions": [
+    "2026 Q4"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Employees do not need a Business Central license to submit their expenses through the mobile or web app.",
+      "why_it_matters": "Key licensing distinction that reduces implementation costs for organizations with many non-BC users."
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.007382,
+    "posts_in_call": 4
+  }
+}

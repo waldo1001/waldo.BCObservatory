@@ -7,7 +7,7 @@
   "url": "https://jeremyvyska.com/2025/10/22/introducing-nubimancy-where-fantasy-storytelling-meets-real-business-central-development/",
   "published_at": "2025-10-22T19:53:08.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -16,12 +16,30 @@
       "at": "2026-12-16T00:19:00.427Z",
       "path": "vault:posts/jeremyvyska-com/https-jeremyvyska-com-2025-10-22-introducing-nubimancy-where-fantasy-storytelling-meets-real-busines--aa3832556d.md",
       "words": 1398
+    },
+    "extracted": {
+      "at": "2026-12-18T00:13:30.406Z",
+      "prompt": "extract-post@1",
+      "quotes": 1,
+      "trimmed": 0,
+      "cost_usd": 0.007382
+    },
+    "summarized": {
+      "at": "2026-12-18T00:13:30.586Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-18T00:13:30.587Z"
+    },
+    "published": {
+      "at": "2026-12-18T00:13:30.599Z",
+      "path": "content/posts/jeremyvyska-com/https-jeremyvyska-com-2025-10-22-introducing-nubimancy-where-fantasy-storytelling-meets-real-busines--aa3832556d.md"
     }
   },
   "input_hash": null,
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
-  "last_error": "LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/10/22/introducing-nubimancy-where-fantasy-storytelling-meets-real-business-central-development/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:19:20.110Z",
-  "output_hash": "4ff9ec3f1e6b4b3f1b3f6f021ede8d7a85286fffa0834b96085a1f9a821f249a"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "0408d5fe75912200dc6c657a32ca2676453aaf63130348cfcc74ca98a5c0b481"
 }

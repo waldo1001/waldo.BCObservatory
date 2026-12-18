@@ -7,7 +7,7 @@
   "url": "https://jeremyvyska.com/2025/09/09/testing-github-copilot-knowledge-engineering-what-actually-works-and-what-doesnt/",
   "published_at": "2025-09-09T15:24:55.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -16,12 +16,30 @@
       "at": "2026-12-16T00:19:21.275Z",
       "path": "vault:posts/jeremyvyska-com/https-jeremyvyska-com-2025-09-09-testing-github-copilot-knowledge-engineering-what-actually-works-an--1633a81f24.md",
       "words": 2140
+    },
+    "extracted": {
+      "at": "2026-12-18T00:13:30.410Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.007382
+    },
+    "summarized": {
+      "at": "2026-12-18T00:13:30.618Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-18T00:13:30.619Z"
+    },
+    "published": {
+      "at": "2026-12-18T00:13:30.634Z",
+      "path": "content/posts/jeremyvyska-com/https-jeremyvyska-com-2025-09-09-testing-github-copilot-knowledge-engineering-what-actually-works-an--1633a81f24.md"
     }
   },
   "input_hash": null,
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
-  "last_error": "LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/09/09/testing-github-copilot-knowledge-engineering-what-actually-works-and-what-doesnt/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:19:40.202Z",
-  "output_hash": "690aa123e202432f0f3c5ca648b07ab737b8a26861299354b150f1d4c809b341"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "acd40dc87045bcceb09c84e041b875dbb29e5daa2bbfff1853e2dee890f7cae8"
 }

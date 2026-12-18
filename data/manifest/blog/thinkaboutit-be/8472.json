@@ -7,7 +7,7 @@
   "url": "https://thinkaboutit.be/2026/12/quick-tip-the-business-central-expense-agent-is-now-generally-available/",
   "published_at": "2026-12-17T08:41:36.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-18T00:12:27.894Z"
@@ -16,6 +16,24 @@
       "at": "2026-12-18T00:12:53.264Z",
       "path": "vault:posts/thinkaboutit-be/8472.md",
       "words": 331
+    },
+    "extracted": {
+      "at": "2026-12-18T00:13:30.404Z",
+      "prompt": "extract-post@1",
+      "quotes": 1,
+      "trimmed": 0,
+      "cost_usd": 0.007382
+    },
+    "summarized": {
+      "at": "2026-12-18T00:13:30.412Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-18T00:13:30.413Z"
+    },
+    "published": {
+      "at": "2026-12-18T00:13:30.584Z",
+      "path": "content/posts/thinkaboutit-be/8472.md"
     }
   },
   "input_hash": "2026-12-17T08:41:36.000Z",
@@ -23,5 +41,5 @@
   "flags": [],
   "last_error": null,
   "retry_after": null,
-  "output_hash": "4f40f8a23bbc42aa3947f95a9b5f028e4ef19a8576fd4b86335c41fa622e4435"
+  "output_hash": "077849cd19eeb6fdb9138db370bfda21aeb69bc1752e268542b011d4c7ee9006"
 }

@@ -6,7 +6,7 @@
   "title": "Show readable troubleshooting report conversations",
   "url": "https://github.com/microsoft/BCApps/pull/15380",
   "published_at": "2026-12-16T11:09:42Z",
-  "state": "extracted",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
@@ -25,6 +25,16 @@
       "kind": "feature",
       "behavior": true,
       "cost_usd": 0.004165
+    },
+    "linked": {
+      "at": "2026-12-18T00:13:29.385Z",
+      "objects": 1,
+      "unjoined": 1,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-18T00:13:29.393Z",
+      "path": "content/changes/bcapps/15380.md"
     }
   },
   "input_hash": "c126dc0ab47691cbe385c72a6e1a736c6e5b9040:c1",
@@ -47,5 +57,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "c3e0f83f9c05936487ae227312113a66e79f6a2eccb0526aedf2f0ede9b2d20c"
+  "output_hash": "5f05ff963815fbcbf3825c401228392bcedafbfa462065dff761fbc605ddc9d3"
 }

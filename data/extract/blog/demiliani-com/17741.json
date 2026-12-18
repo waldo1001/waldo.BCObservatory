@@ -4,63 +4,54 @@
   "title": "Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.",
   "source": "demiliani-com",
   "published_at": "2026-12-07T08:27:07.000Z",
-  "words": 1083,
-  "summary": "An introductory overview of a 9-part series demonstrating how AI agents enhance Business Central workflows through the fictional CronusConf conference. The series teaches practical agent design by showing when to use AI, how to set permissions and testing boundaries, and which existing agents to leverage versus building custom solutions.",
+  "words": 1082,
+  "summary": "This series hub introduces a nine-part book about building AI agents in Business Central through a fictional conference management scenario called CronusConf. It explains when to use copilots versus custom agents, how to integrate language models with BC data and tools, and best practices for testing business outcomes rather than just model responses.",
   "key_points": [
-    "AI agents work best when solving specific, measurable bottlenecks rather than attempting autonomous control over entire processes",
-    "Agents must have clear permission boundaries and require business outcome validation, not just fluent responses",
-    "Business Central includes built-in agents for finance and sales that offer starting points; custom agents suit specialized problems like room assignment"
+    "AI agents work best when solving specific bottlenecks with clear success metrics, not by giving chatbots access to everything",
+    "Set explicit boundaries for what data agents can read and which decisions require human approval before adding autonomy",
+    "Use existing BC agents (Payables, Sales) when available; build custom agents only for distinct problems like room assignment",
+    "Test that business outcomes are correct in BC and costs are reasonable, not just that replies sound fluent",
+    "Different tasks need different architectures: some need fixed workflows with one AI step, others need agents that choose tools dynamically"
   ],
   "systems": [
     "copilot",
     "integration",
-    "platform"
+    "development"
   ],
   "topics": [
     "ai agents",
     "copilot studio",
-    "business central agents",
+    "business central",
     "conference management",
-    "process automation",
-    "agent design patterns"
+    "workflow automation",
+    "agent design",
+    "testing ai",
+    "language models"
   ],
-  "objects": [
-    {
-      "type": "other",
-      "name": "Business Central Model Context Protocol (MCP) server"
-    },
-    {
-      "type": "other",
-      "name": "Azure Logic Apps Agent Loop"
-    },
-    {
-      "type": "other",
-      "name": "AI Development Toolkit"
-    }
-  ],
+  "objects": [],
   "features": [
-    "Copilot Studio agents",
-    "custom AL copilots",
+    "Copilot Studio",
+    "Business Central Model Context Protocol (MCP) server",
+    "AI Development Toolkit",
     "Payables Agent",
     "Sales Agent",
-    "attendee chatbot",
-    "organizer-facing agent",
-    ".NET Microsoft Agent Framework"
+    "Azure Logic Apps Agent Loop",
+    "Microsoft Agent Framework"
   ],
   "versions": [],
   "language": "en",
   "quotes": [
     {
       "text": "Start with a bottleneck you can measure. Pick a process where you know what takes time and what a good result looks like.",
-      "why_it_matters": "Provides foundational guidance for successful agent implementation by anchoring AI to concrete business problems rather than technology-first approaches"
+      "why_it_matters": "It establishes the foundational principle that successful AI implementations begin with identifying specific, measurable problems rather than broad access"
     }
   ],
   "trimmed_for_policy": 0,
   "prompt_version": 1,
   "llm": {
     "model": "claude-haiku-4-5-20251001",
-    "cached": true,
-    "cost_usd": null,
+    "cached": false,
+    "cost_usd": 0.006896,
     "posts_in_call": 1
   }
 }

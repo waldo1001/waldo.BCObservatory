@@ -1,0 +1,62 @@
+{
+  "item_id": "blog/yzhums-com/20603",
+  "url": "https://yzhums.com/20603/",
+  "title": "Dynamics 365 Business Central: 5 ways to check whether a string starts or ends with specific text in AL",
+  "source": "yzhums-com",
+  "published_at": "2026-12-17T01:03:22.000Z",
+  "words": 705,
+  "summary": "Five methods for checking whether strings start or end with specific text in AL code: StartsWith() and EndsWith() methods are simplest; CopyStr() with StrLen() and Substring() offer traditional alternatives; StrPos() works for position-based checks; Regex.IsMatch() handles complex patterns; SetFilter() applies to database records.",
+  "key_points": [
+    "StartsWith() and EndsWith() are the recommended standard methods for simple string checks",
+    "CopyStr() and StrLen() provide traditional string manipulation but require careful boundary checking",
+    "Regex.IsMatch() with patterns like ^text and text$ enables complex matching rules",
+    "StrPos() can be misleading for end-of-string checks when substrings repeat",
+    "SetFilter() with wildcards applies string matching to database records rather than text variables"
+  ],
+  "systems": [
+    "development"
+  ],
+  "topics": [
+    "al development",
+    "string methods",
+    "text processing",
+    "coding patterns",
+    "regular expressions"
+  ],
+  "objects": [
+    {
+      "type": "codeunit",
+      "name": "Regex"
+    }
+  ],
+  "features": [
+    "StartsWith method",
+    "EndsWith method",
+    "CopyStr method",
+    "StrLen method",
+    "Substring method",
+    "StrPos method",
+    "Regex.IsMatch method",
+    "SetFilter wildcard patterns"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "For simple string comparisons, I recommend using the standard StartsWith() and EndsWith() methods because they are easy to read and understand.",
+      "why_it_matters": "Provides clear guidance on best practice for the most common use case of string prefix/suffix checking"
+    },
+    {
+      "text": "When filtering database records, consider using SetFilter() instead.",
+      "why_it_matters": "Distinguishes between string variable checking and database filtering, ensuring developers use appropriate methods for each context"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.011595,
+    "posts_in_call": 2
+  }
+}

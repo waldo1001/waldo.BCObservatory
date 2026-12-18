@@ -1,0 +1,57 @@
+{
+  "item_id": "blog/jeremyvyska-com/https://jeremyvyska.com/2025/08/18/from-ai-skeptic-to-believer-in-5-days/",
+  "url": "https://jeremyvyska.com/2025/08/18/from-ai-skeptic-to-believer-in-5-days/",
+  "title": "From AI Skeptic to Believer in 90 Days",
+  "source": "jeremyvyska-com",
+  "published_at": "2025-08-18T14:35:17.000Z",
+  "words": 1536,
+  "summary": "Transitioning from AI skeptic to effective user requires shifting mindset from treating AI as a tool to treating it as a junior developer teammate, emphasizing methodology over tool capability. The post traces a 90-day transformation from initial skepticism through three breakthroughs: discovering Agentic mode at BC TechDays in May, successfully building a complete demonstration using only prompts over 5 days in June, and validating the teammate approach through Stanford research.",
+  "key_points": [
+    "\"AI as teammate\" mindset - delegating contextual business problems with constraints rather than requesting isolated code snippets - is the fundamental differentiator between skeptics and believers.",
+    "Agentic mode enables AI to work through entire problems systematically by understanding context, making decisions, and considering business requirements rather than just suggesting individual lines of code.",
+    "Methodology matters more than tool capability; GitHub Copilot's power was available to the author from the beginning but remained untapped until the teammate approach was adopted.",
+    "Stanford research validates that outperformers treat AI like a teammate; the mindset shift from tool to teammate is the critical factor in unlocking business transformation potential.",
+    "Individual breakthrough (5-day successful demonstration) became the foundation for organizational adoption; personal mastery enabled scaling infrastructure and team transformation over subsequent months."
+  ],
+  "systems": [
+    "copilot",
+    "development"
+  ],
+  "topics": [
+    "ai adoption",
+    "methodology",
+    "agentic mode",
+    "copilot mastery",
+    "team mindset",
+    "business central",
+    "technical transformation"
+  ],
+  "objects": [],
+  "features": [
+    "github copilot agentic mode",
+    "copilot chat with business context",
+    "ai-driven development delegation",
+    "prompt-based feature development",
+    "ai as thinking partner"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Outperformers treat AI like a teammate. Shifting your orientation from tool to teammate changes everything.",
+      "why_it_matters": "Provides validated research foundation for the teammate approach; organizations can reference Stanford research to justify methodology investment beyond tool procurement."
+    },
+    {
+      "text": "The gap between AI skeptics and AI believers often comes down to usage methodology, not tool capability.",
+      "why_it_matters": "Reframes adoption challenges as organizational and behavioral rather than technical; explains why widespread conference enthusiasm does not automatically translate to individual success without methodology change."
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.010365,
+    "posts_in_call": 4
+  }
+}

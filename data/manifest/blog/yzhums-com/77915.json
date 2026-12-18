@@ -7,15 +7,39 @@
   "url": "https://yzhums.com/77915/",
   "published_at": "2026-12-16T00:40:47.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
+    },
+    "fetched": {
+      "at": "2026-12-18T00:13:33.048Z",
+      "path": "vault:posts/yzhums-com/77915.md",
+      "words": 810
+    },
+    "extracted": {
+      "at": "2026-12-18T00:13:44.841Z",
+      "prompt": "extract-post@1",
+      "quotes": 1,
+      "trimmed": 0,
+      "cost_usd": 0.006079
+    },
+    "summarized": {
+      "at": "2026-12-18T00:13:44.842Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-18T00:13:44.843Z"
+    },
+    "published": {
+      "at": "2026-12-18T00:13:44.852Z",
+      "path": "content/posts/yzhums-com/77915.md"
     }
   },
   "input_hash": "2026-12-16T00:40:48.000Z",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
-  "last_error": "fetch failed",
-  "retry_after": "2026-12-17T02:12:05.947Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "79e25031fa36f4246ee7fc00b346038ae0069740a6c1876defaa277faf0cb3c1"
 }

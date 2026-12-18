@@ -1,0 +1,97 @@
+{
+  "item_id": "blog/duiliotacconi-com/2290",
+  "url": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/",
+  "title": "Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application",
+  "source": "duiliotacconi-com",
+  "published_at": "2026-12-17T15:02:12.000Z",
+  "words": 2160,
+  "summary": "Dynamics 365 Business Central 2026 Wave 2 (v29) introduces performance enhancements across the application, with particular focus on concurrent posting groundwork through a hidden \"Use Concurrent Posting\" feature in General Ledger Setup. The post catalogs dozens of optimizations already shipped, from set-based operations and reduced table locks to index management and memory improvements, while explaining how concurrent posting requires refactoring legacy posting routines to use the AL NumberSequence object instead of table locks.",
+  "key_points": [
+    "Concurrent posting is being prepared as groundwork for future releases via a hidden field (210) in General Ledger Setup that enables multi-batch journal posting while still using legacy locking in v29.",
+    "Performance improvements span system administration (truncate cleanup, index management, permission caching), finance (subscription billing, trial balance queries, aged receivable scans), supply chain (cost adjustments, deadlock fixes), and integrations.",
+    "Entry numbering will likely shift from LockTable+GetLastEntry to AL NumberSequence object under concurrent mode, allowing gaps in entry numbers and enabling parallel posting without blocking.",
+    "Setup requirements to enable concurrent posting include turning on concurrent inventory posting in Feature Management, configuring background posting via Job Queue in sales/purchase setup, and reviewing custom extensions for locking patterns that break with concurrent numbering.",
+    "Telemetry becomes critical to compare lock timeouts and deadlocks before/after enabling concurrent posting, requiring organizations to have telemetry already enabled before the feature becomes available."
+  ],
+  "systems": [
+    "platform",
+    "finance",
+    "inventory"
+  ],
+  "topics": [
+    "performance",
+    "concurrent posting",
+    "g/l entry",
+    "numbering",
+    "locking",
+    "v29",
+    "wave 2",
+    "optimization"
+  ],
+  "objects": [
+    {
+      "type": "codeunit",
+      "name": "Gen. Jnl.-Post Line"
+    },
+    {
+      "type": "table",
+      "name": "G/L Entry"
+    },
+    {
+      "type": "table",
+      "name": "VAT Entry"
+    },
+    {
+      "type": "table",
+      "name": "G/L Register"
+    },
+    {
+      "type": "table",
+      "name": "G/L Transaction"
+    },
+    {
+      "type": "table",
+      "name": "Item Ledger Entry"
+    },
+    {
+      "type": "table",
+      "name": "Warehouse Entry"
+    },
+    {
+      "type": "table",
+      "name": "Email Message Attachment"
+    },
+    {
+      "type": "page",
+      "name": "General Ledger Setup"
+    },
+    {
+      "type": "page",
+      "name": "Index Management"
+    }
+  ],
+  "features": [
+    "concurrent posting",
+    "g/l entry locking optimization",
+    "al numbersequence adoption",
+    "set-based operations",
+    "index management ui",
+    "truncate cleanup",
+    "permission caching",
+    "background job queue posting"
+  ],
+  "versions": [
+    "v29",
+    "2026 Wave 2"
+  ],
+  "language": "en",
+  "quotes": [],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.010365,
+    "posts_in_call": 4
+  }
+}

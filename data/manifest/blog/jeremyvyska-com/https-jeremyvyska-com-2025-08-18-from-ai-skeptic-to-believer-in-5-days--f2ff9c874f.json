@@ -7,7 +7,7 @@
   "url": "https://jeremyvyska.com/2025/08/18/from-ai-skeptic-to-believer-in-5-days/",
   "published_at": "2025-08-18T14:35:17.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -16,12 +16,30 @@
       "at": "2026-12-16T00:19:44.706Z",
       "path": "vault:posts/jeremyvyska-com/https-jeremyvyska-com-2025-08-18-from-ai-skeptic-to-believer-in-5-days--f2ff9c874f.md",
       "words": 1536
+    },
+    "extracted": {
+      "at": "2026-12-18T00:13:32.883Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.010365
+    },
+    "summarized": {
+      "at": "2026-12-18T00:13:32.987Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-18T00:13:32.988Z"
+    },
+    "published": {
+      "at": "2026-12-18T00:13:33.021Z",
+      "path": "content/posts/jeremyvyska-com/https-jeremyvyska-com-2025-08-18-from-ai-skeptic-to-believer-in-5-days--f2ff9c874f.md"
     }
   },
   "input_hash": null,
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
-  "last_error": "LLM call failed after 3 attempts (blog/jeremyvyska-com/https://jeremyvyska.com/2025/08/18/from-ai-skeptic-to-believer-in-5-days/): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:20:03.502Z",
-  "output_hash": "074000805d826a2d0d5c118615a9a88c11bb0d7a37d8df7580b6eb394a18380a"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "6675a01045006997b5b189dc8f2de3fe546a45fbd00180300d99ac2a9f85b5ec"
 }

@@ -7,32 +7,32 @@
   "url": "https://demiliani.com/2026/12/07/copilots-agents-for-bc-1-the-cronusconf-chronicles-the-whole-story-in-8-agents/",
   "published_at": "2026-12-07T08:27:07.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-08T00:12:59.335Z"
     },
     "fetched": {
-      "at": "2026-12-15T00:17:13.525Z",
+      "at": "2026-12-18T00:13:45.845Z",
       "path": "vault:posts/demiliani-com/17741.md",
-      "words": 1083
+      "words": 1082
     },
     "extracted": {
-      "at": "2026-12-15T00:17:13.542Z",
+      "at": "2026-12-18T00:13:59.584Z",
       "prompt": "extract-post@1",
       "quotes": 1,
       "trimmed": 0,
-      "cost_usd": null
+      "cost_usd": 0.006896
     },
     "summarized": {
-      "at": "2026-12-15T00:17:13.544Z",
+      "at": "2026-12-18T00:14:05.299Z",
       "from": "extract-post"
     },
     "linked": {
-      "at": "2026-12-15T00:17:13.545Z"
+      "at": "2026-12-18T00:14:05.301Z"
     },
     "published": {
-      "at": "2026-12-15T00:17:13.560Z",
+      "at": "2026-12-18T00:14:05.314Z",
       "path": "content/posts/demiliani-com/17741.md"
     }
   },
@@ -41,7 +41,7 @@
   "flags": [],
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6a8db1489abd4e2f8ac777a878e027e676739cbff2f8c19ab311460872ca2897",
+  "output_hash": "35f2b5b2419420bf4e57e315ce1cc0d9fefe0a66a8a05ffe186a91fc7d51c107",
   "review": {
     "state": "reviewed",
     "by": "opus",

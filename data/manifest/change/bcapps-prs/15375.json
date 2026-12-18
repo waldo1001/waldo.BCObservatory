@@ -6,7 +6,7 @@
   "title": "[29.X]-[BCMVP #86]Field not copied to Finance Charge Memo in Finnish Localization",
   "url": "https://github.com/microsoft/BCApps/pull/15375",
   "published_at": "2026-12-16T11:24:13Z",
-  "state": "extracted",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
@@ -25,6 +25,16 @@
       "kind": "fix",
       "behavior": true,
       "cost_usd": 0.004165
+    },
+    "linked": {
+      "at": "2026-12-18T00:13:29.100Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "fd7800f4221d4716ae7eeb5e342a4fab101b5de6"
+    },
+    "published": {
+      "at": "2026-12-18T00:13:29.103Z",
+      "path": "content/changes/bcapps/15375.md"
     }
   },
   "input_hash": "6a9de8cfab677a6adf418222e3d3fa34cade7c43:c1",
@@ -46,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "0249a18417f928413388e38d815366b79cc3054d6cad36d5b7d6e4c5a4f4fdb4"
+  "output_hash": "c3eeb12a74bc2618d60aea2ed9ec7d9cc12add44d7b578bbce4efd1a028d14de"
 }

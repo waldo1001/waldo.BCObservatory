@@ -1,0 +1,57 @@
+{
+  "item_id": "blog/jeremyvyska-com/https://jeremyvyska.com/2025/07/25/creating-and-maintaining-a-shared-knowledge-source/",
+  "url": "https://jeremyvyska.com/2025/07/25/creating-and-maintaining-a-shared-knowledge-source/",
+  "title": "Creating and Maintaining a Shared Knowledge Source",
+  "source": "jeremyvyska-com",
+  "published_at": "2025-07-25T10:00:00.000Z",
+  "words": 3401,
+  "summary": "Strategy for creating a centralized knowledge base across multiple Copilot tools and AI platforms by storing content in GitHub, ingesting into Azure AI services, and using MCPs and GitHub Actions to automate synchronization and keep knowledge current across GitHub Copilot, Copilot Notebooks, Copilot Studio, and Azure AI Foundry.",
+  "key_points": [
+    "Centralize foundational knowledge in a GitHub repository with organized markdown, JSON, YAML, and notebook files as the single source of truth",
+    "Azure AI Search indexes blob storage content to provide grounded knowledge across Copilot Studio and Azure AI Foundry",
+    "GitHub Actions automates syncing knowledge files from GitHub repo to Azure Blob Storage, eliminating manual uploads",
+    "Model Context Protocol (MCP) tools in VSCode enable building, maintaining, and deploying infrastructure with Copilot guidance",
+    "Semantic metadata in frontmatter improves retrieval accuracy across all tools and supports better grounding for AI agents"
+  ],
+  "systems": [
+    "copilot",
+    "integration",
+    "platform"
+  ],
+  "topics": [
+    "knowledge management",
+    "ai grounding",
+    "azure infrastructure",
+    "github copilot",
+    "mcp tools",
+    "automation",
+    "semantic search"
+  ],
+  "objects": [],
+  "features": [
+    "GitHub Copilot context",
+    "Copilot Notebooks grounding",
+    "Copilot Studio knowledge connection",
+    "Azure AI Foundry ingestion",
+    "Azure Blob Storage content repository",
+    "Azure AI Search indexing",
+    "GitHub Actions workflows",
+    "MCP Azure tools"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Having MCPs installed is like having had your Junior Dev take a class in a topic before they come work for you.",
+      "why_it_matters": "Explains the practical value of MCPs for enhancing Copilot capabilities and automation potential"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.011595,
+    "posts_in_call": 2
+  }
+}

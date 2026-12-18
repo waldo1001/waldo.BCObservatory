@@ -7,7 +7,7 @@
   "url": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/",
   "published_at": "2026-12-17T15:02:12.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-18T00:12:27.894Z"
@@ -16,6 +16,24 @@
       "at": "2026-12-18T00:12:53.418Z",
       "path": "vault:posts/duiliotacconi-com/2290.md",
       "words": 2160
+    },
+    "extracted": {
+      "at": "2026-12-18T00:13:32.880Z",
+      "prompt": "extract-post@1",
+      "quotes": 0,
+      "trimmed": 0,
+      "cost_usd": 0.010365
+    },
+    "summarized": {
+      "at": "2026-12-18T00:13:32.884Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-18T00:13:32.885Z"
+    },
+    "published": {
+      "at": "2026-12-18T00:13:32.900Z",
+      "path": "content/posts/duiliotacconi-com/2290.md"
     }
   },
   "input_hash": "2026-12-17T15:03:13.000Z",
@@ -23,5 +41,5 @@
   "flags": [],
   "last_error": null,
   "retry_after": null,
-  "output_hash": "b21c4a02b7a7f762b5da54ba46a6bf2627e4e08969541c2f6dc9b51ab6761e76"
+  "output_hash": "bb7f2ce7ff799b8b1922784d850e9c812b88aebdb5237d835b350c74a7ff51bc"
 }
