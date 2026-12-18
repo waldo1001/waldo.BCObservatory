@@ -40,8 +40,8 @@ questions in its section 12).
   against 1,065 MB for the last nightly that extracted the same item before the tests (+1.2%, spec risk 5 closed, no separate
   job item); the Pages tar is 790.5 MB (run 50238606131); `npm run check:leak` on the Mini is OK (1,320 community raw
   texts, 37,842 files scanned; run it there as `BCOBS_VAULT_DIR=$HOME/observatory/vault npm run check:leak`, the variable
-  comes from the env file the nightly sources). Not done: the ask on issue #69 whether "data-driven tests" means the AI
-  Test Toolkit, and whether bc-code-atlas holds the test apps in another corpus (spec risk 7). Known, not new: a Learn hub
+  comes from the env file the nightly sources). Open: the reporter's answer on issue #69 whether "data-driven tests" means the AI
+  Test Toolkit (asked on 2026-12-17, follow-up on 2026-12-18 that the pages are live; no answer yet), and whether bc-code-atlas holds the test apps in another corpus (spec risk 7). Known, not new: a Learn hub
   that moves in a nightly leaves object and app pages naming the old hub until the next nightly (the nightly's own content check
   reported such errors on 2026-12-15 and 2026-12-17, and `pr-validate` failed on `main` on 2026-12-17; PR #71 re-rendered the pages).
 
