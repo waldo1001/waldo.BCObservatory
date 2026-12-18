@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:56:36.544Z"
+  at: "2026-12-18T00:56:46.694Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: a4e40884c709fb2e34581d0243867f1428a72b35989528e02f5f4f890eacee04
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/System%20Application/App/ControlAddIns/src/CustomerExperienceSurvey.ControlAddIn.al
+    url: https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/System%20Application/App/ControlAddIns/src/CustomerExperienceSurvey.ControlAddIn.al
     title: src/System Application/App/ControlAddIns/src/CustomerExperienceSurvey.ControlAddIn.al (releases/29.x)
     date: null
-    commit: fd7800f4221d4716ae7eeb5e342a4fab101b5de6
+    commit: 194aaea836aeda93b83a145df699a301ed7038f1
     t: null
     quote: null
 links:
@@ -86,7 +86,7 @@ relations:
 
 > Control add-in "CustomerExperienceSurvey" in System Application (System.Feedback). 1 public procedures. Present since at least BC23, still in BC30, changed in BC24, BC27. Obsolete (Pending since 27.0).
 
-System Application · System.Feedback · BC23-30 · [source at fd7800f4](https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/System%20Application/App/ControlAddIns/src/CustomerExperienceSurvey.ControlAddIn.al) · facts from BC29
+System Application · System.Feedback · BC23-30 · [source at 194aaea8](https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/System%20Application/App/ControlAddIns/src/CustomerExperienceSurvey.ControlAddIn.al) · facts from BC29
 
 ## Properties
 

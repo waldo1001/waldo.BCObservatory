@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:21:22.410Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -55,6 +55,7 @@ links:
     - post/thinkaboutit-be/7846
     - post/yzhums-com/61561
     - post/yzhums-com/65156
+    - post/yzhums-com/75894
   guidelines: []
   changes:
     - change/bcquality/198
@@ -70,7 +71,7 @@ coverage:
   learn: 3
   code: 0
   video: 0
-  blog: 4
+  blog: 5
   guideline: 0
 bc_forms: []
 member_hash: fe61db885bb95f25bb8854d322aa17292fec5a821b950638783a42e1191c684c
@@ -115,5 +116,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Quick Tip: CalcFields vs SetAutoCalcFields in AL](../../../../../posts/thinkaboutit-be/7846.md) (community post): "FlowFields in Business Central are not stored in the database and must be calculated"
 - [Dynamics 365 Business Central: How to calculate the total (sum) of a column in a table (Four ways)](../../../../../posts/yzhums-com/61561.md) (community post): "FlowFields defined with CalcFormula show totals on pages without extra code"
 - [Dynamics 365 Business Central: How to change Zero (0) of Flowfield field to Dash (-) on the page](../../../../../posts/yzhums-com/65156.md) (community post): "FlowFields calculate and display results based on CalcFormula"
+- [Business Central 2026 release wave 2 (BC29): Administrators can turn SIFT (SumIndexField Technology) indexes on/off](../../../../../posts/yzhums-com/75894.md) (community post): "SIFT indexes optimize performance of FlowFields and query results"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

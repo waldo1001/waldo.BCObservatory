@@ -18,7 +18,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:11:31.754Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 7278253390eca671a7f9925b92a26b37aaf90a4d
@@ -43,6 +43,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/300
     - change/bcquality/175
   related:
     - to: object/interface/price-calculation
@@ -184,6 +185,7 @@ use the default implementation."
 
 ## Changed by
 
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 - [#175 9 AL/BC patterns: document distribution, price calculation & barcode extensibility](../../../../changes/bcquality/175.md), 2026-09-30
 
 ---

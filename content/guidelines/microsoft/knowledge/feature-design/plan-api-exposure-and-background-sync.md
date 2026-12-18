@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:16:51.994Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: dc5856808dc65e50215aec10f6e40d3d6b7917ef
@@ -45,7 +45,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/293
 repo_path: microsoft/knowledge/feature-design/plan-api-exposure-and-background-sync.md
 layer: microsoft
 kind: rule
@@ -113,6 +114,10 @@ Design the API page and a codeunit that calls the external service from the post
 ## Names
 
 - [ErrorInfo.SystemId(\[Guid\]) Method](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/methods-auto/errorinfo/errorinfo-systemid-method) (names SystemId)
+
+## Changed by
+
+- [#293 Add an experimental AL feature design skill](../../../../changes/bcquality/293.md), 2026-12-16
 
 ---
 

@@ -2,21 +2,21 @@
 id: topic/business-central/business-functionality/finance
 type: topic
 title: Finance
-summary: Finance in Business Central covers accounting and bookkeeping, the general ledger, dimensions, currencies, receivables, payables, bank reconciliation, VAT, withholding and excise tax, cost accounting, inventory costs, cash flow, period closing, analytics, E-Documents and consolidation. It answers setup and how-to questions for financial work.
+summary: Finance in Business Central covers general ledger and accounting, period closing, currencies, dimensions, receivables, payables, bank reconciliation, VAT, withholding and excise tax, costs, cash flow, analytics, E-Documents and consolidation. It answers setup and how-to questions for day-to-day bookkeeping, period-end work and financial reporting.
 tier: official
 language: en
 system: finance
 review:
   state: reviewed
   by: opus
-  at: "2026-12-10T01:08:26.472Z"
+  at: "2026-12-18T01:07:23.554Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 10a42e33d702f4ab360c02dd2c931df75bb8a6d01b33331c0f910ddadd364ff9
+  input_hash: 3f49851635f54f27dddbed51b962791c7fd56eae49db7162a4d5b3dc95bee5cb
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/finance-about-calculating-standard-cost
@@ -1436,24 +1436,28 @@ narrative: generated
 
 # Finance
 
-> Finance in Business Central covers accounting and bookkeeping, the general ledger, dimensions, currencies, receivables, payables, bank reconciliation, VAT, withholding and excise tax, cost accounting, inventory costs, cash flow, period closing, analytics, E-Documents and consolidation. It answers setup and how-to questions for financial work.
+> Finance in Business Central covers general ledger and accounting, period closing, currencies, dimensions, receivables, payables, bank reconciliation, VAT, withholding and excise tax, costs, cash flow, analytics, E-Documents and consolidation. It answers setup and how-to questions for day-to-day bookkeeping, period-end work and financial reporting.
 
 Path: [Business functionality](../business-functionality.md) > Finance · tier official · system finance · narrative reviewed (checked by Opus)
 
 ## Overview
 
-Finance starts with overview pages: Financial management, Accounting and bookkeeping, and Accountant experiences. These introduce the chart of accounts, posting groups, payment terms and methods, dimensions, the Accountant Role Center and the Company Hub for working across companies.\n\nThe subtopics split the work by task. Core ledger setup sits in the chart of accounts and G/L, dimensions and currencies topics. Daily cash work is in receivables, payables, prepayments and bank reconciliation. Tax work is in VAT and in the section's own pages on withholding and excise tax. Accounting for costs covers cost types, cost centers and cost objects. Inventory costs cover costing methods, cost adjustment and reconciliation with the general ledger. Cash flow, financial analytics, closing years and periods, E-Documents and multi-site organizations cover forecasting, reporting, period-end, electronic documents and consolidation.\n\nTo begin, read Financial management and Accounting and bookkeeping for the overall picture. Then go to the subtopic that matches your task. Use the section's own tax pages for vendor and employee withholding tax and excise tax.
+Finance in Business Central starts with the core ledger: the chart of accounts, posting groups, dimensions and currencies. Around that core are the transaction cycles for customers (receivables), vendors (payables), bank accounts and prepayments. Period closing, VAT, cost accounting, inventory costs, cash flow forecasting and E-Documents each have their own subtopic.
+
+The hub's own pages give the entry points. "Financial management" gives an overview of the capabilities. "Accounting and bookkeeping" covers the basic setup, such as payment terms, payment methods and posting groups. "Accountant experiences" describes the Accountant Role Center, inviting external accountants and the Company Hub. Smaller pages cover tax topics: withholding tax for vendors and employees, viewing withholding tax entries, and excise tax registration.
+
+Start with the overview and the accounting and bookkeeping pages, then go to the subtopic that matches the task. Financial analytics is the biggest subtopic, with 129 pages. Multi-site and international organizations covers consolidation and intercompany transactions across legal entities.
 
 ## Key points
 
-- Own pages cover the Accountant Role Center, with external accountant invitations and the Company Hub for multiple companies.
-- Vendor withholding tax is calculated on purchase invoices and orders from vendor, item and G/L account setup, once minimum thresholds are met.
-- Employee withholding tax is set up with posting groups, a Gross or Net calculation base, thresholds accumulated over a period, and expense category settings.
-- Withholding tax entries for vendors and employees can be reviewed on the Withholding Tax Entries page, showing base amount, tax amount, posting groups and party type.
-- Excise tax registration tracks tax on goods such as fuel, alcohol and tobacco without creating G/L entries.
-- Financial analytics is the largest subtopic (129 pages): Power BI finance app, financial reporting, standard reports and consolidation.
-- Receivables and payables topics cover payments, reconciliation, tolerances, SEPA Direct Debit, blocking and late payment prediction.
-- Closing years and periods covers fiscal year setup, posting date controls, pre-closing checks and year-end steps.
+- The Accountant Role Center gives access to financial pages and reports. External accountants can be invited by email, and the Company Hub helps manage work across several companies.
+- Core ledger setup covers the chart of accounts, posting groups, dimensions, currencies and exchange rates, with journal posting, allocations, deferrals, budgets and reversals.
+- Vendor withholding tax is calculated on purchase invoices and orders from the vendor, item and G/L account setup. It applies when a minimum threshold is met, and the withholding tax liable toggle and a business posting group control it.
+- Employee withholding tax is set up with posting groups, a Gross or Net calculation base, thresholds that accumulate over a period, and expense category settings.
+- The Withholding Tax Entries page shows vendor and employee entries with base amount, tax amount, posting groups and party type.
+- Excise tax registration for goods such as fuel, alcohol and tobacco tracks tax amounts without creating G/L entries. Multiple tax types can be assigned.
+- Receivables, payables and bank reconciliation cover payment application, tolerances, SEPA Direct Debit, collections and Copilot assistance in bank reconciliation.
+- VAT, E-Documents, cost accounting, inventory costing, cash flow forecasting and period closing each have their own subtopic with setup and how-to pages.
 
 ## Subtopics
 

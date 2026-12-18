@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -80,8 +80,11 @@ links:
     - topic/dev-itpro/administration/administer-business-central
     - topic/dev-itpro/administration/administer-business-central/environment-types/demo-environments
   localizations: []
-  videos: []
-  posts: []
+  videos:
+    - video/HixajKEd-A4
+    - video/qwEnuR0vgYo
+  posts:
+    - post/yzhums-com/68813
   guidelines: []
 learn_toc_path:
   - Administration
@@ -94,8 +97,8 @@ children:
 coverage:
   learn: 7
   code: 2
-  video: 0
-  blog: 0
+  video: 2
+  blog: 1
   guideline: 0
 bc_forms:
   - 2500
@@ -163,6 +166,14 @@ Start with the Production and Sandbox Environments page to understand the basics
   - In the observatory: [Codeunit 1886 "Environment Cleanup"](../../../../objects/codeunit/1886.md), [Codeunit 8912 "Environment Cleanup Subs"](../../../../objects/codeunit/8912.md)
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [Dynamics 365 Business Central: How to determine whether the current environment is Sandbox or Production](../../../../posts/yzhums-com/68813.md) (community post): "Determining whether a Business Central environment is Sandbox or Production"
+- [What's new: Match Production Database Configuration (2026 release wave 2)](../../../../videos/HixajKEd-A4.md) (video): "sandbox configuration; production database matching; environment management"
+- [Business Central 29.0 Is GA: New Environment](../../../../videos/qwEnuR0vgYo.md) (video): "environment creation; sandbox production setup; localization; upgrade scheduling"
 
 ## Business Central pages and reports
 

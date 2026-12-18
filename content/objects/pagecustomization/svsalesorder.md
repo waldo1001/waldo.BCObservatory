@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:56:36.544Z"
+  at: "2026-12-18T00:56:46.694Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 4bce011e31b1eead95d4cc5906ec100949fe1e2ebf13dc18659b5bf286a27bbb
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/Apps/W1/AgentSamples/app/SalesValidation/Profile/SVSalesOrder.PageCust.al
+    url: https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Apps/W1/AgentSamples/app/SalesValidation/Profile/SVSalesOrder.PageCust.al
     title: src/Apps/W1/AgentSamples/app/SalesValidation/Profile/SVSalesOrder.PageCust.al (releases/29.x)
     date: null
-    commit: fd7800f4221d4716ae7eeb5e342a4fab101b5de6
+    commit: 194aaea836aeda93b83a145df699a301ed7038f1
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Page customization "SVSalesOrder" in AgentSamples (System.Agents.Designer.AgentSamples.SalesValidation). Introduced in BC29, still in BC30.
 
-AgentSamples · System.Agents.Designer.AgentSamples.SalesValidation · BC29-30 · [source at fd7800f4](https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/Apps/W1/AgentSamples/app/SalesValidation/Profile/SVSalesOrder.PageCust.al) · facts from BC29
+AgentSamples · System.Agents.Designer.AgentSamples.SalesValidation · BC29-30 · [source at 194aaea8](https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Apps/W1/AgentSamples/app/SalesValidation/Profile/SVSalesOrder.PageCust.al) · facts from BC29
 
 ## Across versions
 

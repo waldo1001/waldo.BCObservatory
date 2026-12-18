@@ -2,20 +2,20 @@
 id: topic/dev-itpro/what-s-new-and-planned
 type: topic
 title: What's new and planned
-summary: "What's new and planned in Business Central: release notes by update, from the current 2026 release wave 2 (29.0, 29.1) back to 15.2. It answers which update introduced or changed a feature, hotfix, localization, telemetry item, deprecation or upgrade note, and how releases are planned."
+summary: What's new and planned in Business Central covers release notes for the 2026 release wave 2 updates (29.0, 29.1, 29.2) and an archive of earlier updates from 15.2 to 28.5. It answers which update introduced or changed a feature, hotfix, localization, deprecation or upgrade path.
 tier: official
 language: en
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-25T01:06:07.610Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: e38a01c3239bd2eec9a0fa5692518a3d95c7883244d9f3481d9db63fb2edfe53
+  input_hash: 3a3a923d73320c6d7b223242d46f2606223e0b897de5bebe2afc9b7852efc7cd
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-15-2
@@ -330,27 +330,28 @@ narrative: generated
 
 # What's new and planned
 
-> What's new and planned in Business Central: release notes by update, from the current 2026 release wave 2 (29.0, 29.1) back to 15.2. It answers which update introduced or changed a feature, hotfix, localization, telemetry item, deprecation or upgrade note, and how releases are planned.
+> What's new and planned in Business Central covers release notes for the 2026 release wave 2 updates (29.0, 29.1, 29.2) and an archive of earlier updates from 15.2 to 28.5. It answers which update introduced or changed a feature, hotfix, localization, deprecation or upgrade path.
 
-Path: What's new and planned · tier official · system none · narrative reviewed (checked by Opus)
+Path: What's new and planned · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section tracks what has shipped and what is coming in Business Central. The landing page explains the six-month release cycle, the monthly minor updates and regulatory updates. It also says that feature planning has moved to the Microsoft Copilot Roadmap, where you can follow feature tracking and rollout progress.
+This section tracks how Business Central changes over time. The top page explains the release model: a major update every six months, monthly minor updates, regulatory updates and critical improvements. It also points to the Microsoft Copilot Roadmap and to update management. It lists the current updates: 2026 release wave 2 (29.0, 29.1, 29.2) and 2026 release wave 1 (28.5).
 
-Two pages cover the 2026 release wave 2 updates. Update 29.0 lists new and updated features across Copilot agents, AL development, e-documents, ecommerce, expense management, finance, governance, reporting, supply chain and sustainability. Update 29.1 adds localization items, e-documents, expense and payables agents, finance capabilities and Copilot integration. It also covers hotfixes and upgrade paths.
+Each current update has its own page. 29.0 covers Copilot agents, AL development, e-documents, ecommerce, expense management, finance, governance, reporting, supply chain and sustainability, in both general availability and public preview. 29.1 adds localization items, e-documents, Expense and Payables agent work, finance features and hotfix and upgrade information. 29.2 adds Auto paste, Expense Agent enhancements, SAF-T support and fixed asset journal approvals.
 
-For older versions, use the subtopic "Updates for earlier major versions". It holds 72 pages of release notes from 15.2 (2019 release wave 2) through 28.5 (2026 release wave 1), plus the What's New pages for 26.0, 27.0 preview and 28.0 preview. Start on the landing page for the current picture. Then open the page for the version you are checking.
+Start with the overview page to find the update you need. Then open its page. For anything older, use the subtopic "Updates for earlier major versions". It holds 72 pages of release notes from 15.2 (2019 release wave 2) through 28.5 (2026 release wave 1). It also holds the What's New pages for 26.0, 27.0 preview and 28.0 preview.
 
 ## Key points
 
-- Business Central follows a six-month release cycle with monthly minor updates and regulatory updates.
-- Feature planning has moved to the Microsoft Copilot Roadmap, which shows feature tracking and rollout progress.
-- Update 29.0 (2026 release wave 2) covers Copilot agents, AL development, e-documents, ecommerce, expense management, finance, governance, reporting, supply chain and sustainability, with both general availability and public preview items.
-- 29.0 items include the Microsoft Copilot chat experience, purchase order matching in Payables Agent, agent permissions management, the agent task pane, the AL index control and AL interface default implementations.
-- Update 29.1 adds localization items: Austria SAF-T, Iceland SAF-T, the French localization extension, Germany euBP with audit files export, Czechia EET integration and the Belgium non-deductible VAT framework. It also covers hotfixes and upgrade paths.
-- The archive of earlier updates covers 15.2 (2019 release wave 2) through 28.5 (2026 release wave 1) in 72 pages, plus the What's New pages for 26.0, 27.0 preview and 28.0 preview.
-- Use the archive to find which update introduced or changed a feature, hotfix, localization, telemetry item, deprecation or upgrade note.
+- Release model: a six-month major release cycle, monthly minor updates, regulatory updates and critical improvements.
+- Current updates covered: 2026 release wave 2 (29.0, 29.1, 29.2) and 2026 release wave 1 (28.5).
+- 29.0 includes the Copilot chat experience, purchase order matching in Payables Agent, agent permissions management, the agent task pane, the AL index control and AL interface default implementations.
+- 29.1 includes SAF-T audit files for Austria and Iceland, a French localization extension, Germany euBP audit file export, Czechia EET integration and a Belgium non-deductible VAT framework.
+- 29.2 includes Auto paste for Copilot-assisted form filling, Expense Agent enhancements (such as mileage calculation), and approvals for fixed asset journals with an interim approver.
+- Release notes mention both general availability and public preview capabilities.
+- The archive of earlier updates has 72 pages, from 15.2 (2019 release wave 2) to 28.5 (2026 release wave 1), and covers features, hotfixes, localizations, telemetry, deprecations and upgrade notes.
+- The Microsoft Copilot Roadmap and update management are referenced for planning adoption.
 
 ## Subtopics
 

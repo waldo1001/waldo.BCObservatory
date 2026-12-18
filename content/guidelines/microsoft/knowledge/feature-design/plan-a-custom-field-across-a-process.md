@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:11:31.754Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: dec297e9e1e77a382619f396fc4ce2852bfaffea
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/300
 repo_path: microsoft/knowledge/feature-design/plan-a-custom-field-across-a-process.md
 layer: microsoft
 kind: rule
@@ -136,6 +137,10 @@ Plan only the source table and the one target the requester named, then fill the
 
 - [Sales-Post](https://github.com/microsoft/BCApps/blob/e98908c676e733b5519c84e3cb2eca62ae7aeb03/src/Layers/W1/BaseApp/Sales/Posting/SalesPost.Codeunit.al).
 - [Copy Document Mgt.](https://github.com/microsoft/BCApps/blob/e98908c676e733b5519c84e3cb2eca62ae7aeb03/src/Layers/W1/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al).
+
+## Changed by
+
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 
 ---
 

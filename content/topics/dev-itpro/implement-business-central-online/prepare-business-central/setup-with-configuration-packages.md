@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -78,8 +78,8 @@ links:
   videos:
     - video/3uVf6BEXt1w
   posts:
+    - post/yzhums-com/76760
     - post/yzhums-com/77109
-    - post/yzhums-com/77475
   guidelines: []
 learn_toc_path:
   - Implement Business Central online
@@ -185,8 +185,8 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [Dynamics 365 Business Central: How to import Change Log Setup (Table/Field) using Configuration Packages](../../../../posts/yzhums-com/76760.md) (community post): "import Change Log Setup configuration using Configuration Packages"
 - [Dynamics 365 Business Central Blog Series: Configuration Packages](../../../../posts/yzhums-com/77109.md) (community post): "Configuration Packages. This is an index page that links to yzhums articles on Business Central Configuration Packages"
-- [Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365](../../../../posts/yzhums-com/77475.md) (community post): "Start from Settings, Assisted setup, Enter company details"
 - [Why Onboarding Experiences are Important](../../../../videos/3uVf6BEXt1w.md) (video): "Template-based setup approach; In-product learning and intuitive guidance"
 
 ## Business Central pages and reports

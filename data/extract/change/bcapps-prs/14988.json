@@ -8,11 +8,10 @@
   ],
   "summary": "XRechnung and ZUGFeRD export codeunits are fixed to properly handle G/L account and fixed asset lines without Unit of Measure Code, preventing empty unitCode exports that violate BR-CL-23 validation rules.",
   "key_points": [
-    "XRechnung and ZUGFeRD export codeunits updated to handle lines without Unit of Measure Code",
-    "Addresses BR-CL-23 compliance issue on BT-130 elements with empty unitCode",
-    "Specifically targets scenarios like posted sales prepayment invoices",
-    "Test cases added to cover XRechnung and ZUGFeRD XML document exports",
-    "Fix ensures compliance with European e-invoice standards"
+    "XRechnung and ZUGFeRD export codeunits now handle G/L account and fixed asset lines that have no Unit of Measure Code",
+    "Prevents an empty unitCode on BT-130 that triggered BR-CL-23 validation errors",
+    "Typical case is a posted sales prepayment invoice",
+    "New tests added for both XRechnung and ZUGFeRD XML exports"
   ],
   "change_kind": "fix",
   "behavior_change": true,

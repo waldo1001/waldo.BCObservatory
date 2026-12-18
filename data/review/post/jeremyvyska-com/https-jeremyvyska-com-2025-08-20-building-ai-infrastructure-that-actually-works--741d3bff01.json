@@ -1,0 +1,20 @@
+{
+  "item_id": "blog/jeremyvyska-com/https://jeremyvyska.com/2025/08/20/building-ai-infrastructure-that-actually-works/",
+  "input_hash": "3171918532f0af4f1f8fa2bae139906cd5f974e03242169af42a238798cabee5",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-18T01:04:58.479Z",
+  "issues": [
+    "Summary and key points match the post: MCP via the Azure DevOps MCP, the Copilot Bootstrap with git submodules and a VS Code init task, and the three-week team adoption.",
+    "Features and systems are supported. The missing quotes are acceptable."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.06443,
+    "posts_in_call": 4
+  }
+}

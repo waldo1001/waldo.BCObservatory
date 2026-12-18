@@ -1,0 +1,26 @@
+{
+  "item_id": "blog/yzhums-com/77915",
+  "page_id": "post/yzhums-com/77915",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "gotcha",
+      "quote": "This is important because we should not bypass standard Business Central business logic when changing document statuses.",
+      "objects": [
+        {
+          "type": "codeunit",
+          "name": "Release Sales Document"
+        }
+      ],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005195,
+    "posts_in_call": 4
+  }
+}

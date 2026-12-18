@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/12708",
+  "input_hash": "4755e5c4af3aa27244779b38e2e6a3bb2a6938c6607872b7db516ac3f9a94074",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-18T01:05:21.247Z",
+  "issues": [
+    "Matches the file list and description: five redundant DACH files removed, view-exclusion metadata updated (snapshot json added), and the view is still equivalent to W1."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022673,
+    "changes_in_call": 6
+  }
+}

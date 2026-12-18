@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:13:03.187Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: a6bf12bd8d736470deb4eae02c9939ca1bc94058
@@ -43,7 +43,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/300
   related:
     - to: object/codeunit/1521
       title: codeunit 1521 "Workflow Response Handling"
@@ -119,6 +120,10 @@ See sample: [`custom-approval-records-must-handle-status-responses.bad.al`](http
 
 - [codeunit 1521 "Workflow Response Handling"](../../../../objects/codeunit/1521.md) (possibly related: a code span names it)
 - [codeunit 1535 "Approvals Mgmt."](../../../../objects/codeunit/1535.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 
 ---
 

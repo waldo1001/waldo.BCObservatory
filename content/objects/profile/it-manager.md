@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:56:36.544Z"
+  at: "2026-12-18T00:56:46.694Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 6e57bd803020bd2500ea29dc90e913e06ea0f2188bda6b9251712858e7ad0942
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/Layers/W1/BaseApp/RoleCenters/ITManager.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Layers/W1/BaseApp/RoleCenters/ITManager.Profile.al
     title: src/Layers/W1/BaseApp/RoleCenters/ITManager.Profile.al (releases/29.x)
     date: null
-    commit: fd7800f4221d4716ae7eeb5e342a4fab101b5de6
+    commit: 194aaea836aeda93b83a145df699a301ed7038f1
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Profile "IT MANAGER" in Base Application (Microsoft.RoleCenters). Present since at least BC23, still in BC30.
 
-Base Application · Microsoft.RoleCenters · captioned "IT Manager" · BC23-30 · [source at fd7800f4](https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/Layers/W1/BaseApp/RoleCenters/ITManager.Profile.al) · facts from BC29
+Base Application · Microsoft.RoleCenters · captioned "IT Manager" · BC23-30 · [source at 194aaea8](https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Layers/W1/BaseApp/RoleCenters/ITManager.Profile.al) · facts from BC29
 
 ## Properties
 

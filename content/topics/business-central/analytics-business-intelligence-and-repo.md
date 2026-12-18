@@ -2,21 +2,21 @@
 id: topic/business-central/analytics-business-intelligence-and-repo
 type: topic
 title: Analytics, business intelligence, and reporting
-summary: "Analytics, business intelligence, and reporting in Business Central: financial reports, KPIs, Power BI, ad-hoc data analysis, daily report use, built-in reports, report development, and exporting data to external BI tools. It helps answer which tool or report fits an analysis need and how to set it up."
+summary: "Analytics, business intelligence, and reporting in Business Central: financial reports, KPIs, Power BI, ad-hoc analysis, built-in reports, daily report use, report development, and export to external BI tools. It helps answer which tool or report fits a task and how to set it up."
 tier: official
 language: en
 system: reporting
 review:
-  state: reviewed
-  by: opus
-  at: "2026-12-04T01:08:28.377Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-04T01:08:31.569Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: e74beb8801f08b124cfbbbfa66b5df7b149670538db2b36fba68387664f8de6f
+  input_hash: daf7799d013366c8e90427d41c111d1932db4af340b5e3ad7b387b1560547257
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/payables-reports
@@ -70,7 +70,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/analysis-mode
     title: Analyze list page and query data using data analysis
-    date: "2026-09-18"
+    date: "2026-12-16"
     commit: null
     t: null
     quote: null
@@ -966,23 +966,27 @@ narrative: generated
 
 # Analytics, business intelligence, and reporting
 
-> Analytics, business intelligence, and reporting in Business Central: financial reports, KPIs, Power BI, ad-hoc data analysis, daily report use, built-in reports, report development, and exporting data to external BI tools. It helps answer which tool or report fits an analysis need and how to set it up.
+> Analytics, business intelligence, and reporting in Business Central: financial reports, KPIs, Power BI, ad-hoc analysis, built-in reports, daily report use, report development, and export to external BI tools. It helps answer which tool or report fits a task and how to set it up.
 
-Path: Analytics, business intelligence, and reporting · tier official · system reporting · narrative reviewed (checked by Opus)
+Path: Analytics, business intelligence, and reporting · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section covers how Business Central data is reported on and analyzed. The overview page introduces the built-in reporting capabilities, financial reports, KPIs, Power BI apps, ad-hoc analysis and reports for different roles. A second page covers analytics content tailored to functional areas.
+This section groups everything about getting information out of Business Central. Two own pages give an overview: one covers the built-in reporting capabilities (financial reports, KPIs, Power BI apps, data analysis on list pages, Open in Excel, Report Explorer) and one points to analytics content for different functional areas.
+
+The subtopics split by task. Use KPIs, dashboards, and financial reports for financial statements and Power BI apps. Use Ad-hoc data analysis for filtering, data analysis mode and Excel work. Use Use reports in daily work for running, printing, scheduling and managing reports. Built-in reports lists what exists per area. Develop reports is for developers building datasets and layouts. Analyze data in business intelligence tools covers export to Fabric, Power BI, data warehouses and data lakes.
+
+Start with the overview page to see the options, then move to the subtopic that matches your role: business user, report consumer, developer, or data engineer.
 
 ## Key points
 
 - Financial reports are built from row and column definitions and account categories; KPIs track business goals.
 - Power BI can be used with Business Central data, including Power BI apps.
-- Ad-hoc analysis methods include sorting, searching, filtering, saved list views, Open in Excel, and data analysis mode on lists and queries.
-- Daily report work covers finding, previewing, printing and scheduling reports, saved settings, layouts, default printers, the Report Inbox and bookmarks.
+- Ad-hoc analysis options include sorting, searching, filtering, saved list views, data analysis mode, and Open in Excel.
 - Report datasets can be exported to Excel or XML for analysis.
-- The Report Explorer and built-in reports span finance, fixed assets, sales, purchasing, projects, assembly, manufacturing and service.
-- Report developers work with report objects, datasets and layouts (Word, Excel, RDLC, external), plus themes, header/footer layouts, fonts and performance.
+- Daily report work covers previewing, printing, scheduling, saved settings, layouts, default printers, the Report Inbox, and bookmarks.
+- Built-in reports are organized by area (finance, fixed assets, sales, purchasing, projects, assembly, manufacturing, service); Report Explorer helps find them.
+- Developers build report objects with datasets and layouts (Word, Excel, RDLC, external), and can set layouts, themes, header/footer layouts and fonts.
 - External BI routes include export to Microsoft Fabric, data warehouses and data lakes, the v2.0 API, and mirroring online data into Fabric OneLake (preview).
 
 ## Subtopics

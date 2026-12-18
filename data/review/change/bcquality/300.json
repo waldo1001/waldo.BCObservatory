@@ -1,0 +1,24 @@
+{
+  "item_id": "change/bcquality-prs/300",
+  "input_hash": "ef23effac72e8945f53149bec661381e46f169a8b062bf0977905ddf389d15a9",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-18T01:05:27.024Z",
+  "issues": [
+    "Key point claiming each map includes bad and good examples is wrong; only 4 of the 12 new rules ship .bad.al/.good.al files.",
+    "Summary omits shipped-feature changes and the using-bcquality.md doc update.",
+    "'Improves guidance' key point is filler."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.028157,
+    "changes_in_call": 6
+  }
+}

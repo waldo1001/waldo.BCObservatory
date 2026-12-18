@@ -2,7 +2,7 @@
 id: topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/using-query-objects
 type: topic
 title: Using Query objects
-summary: "Query objects in AL for Business Central: defining dataitems and columns, joining tables, filtering, aggregating, extracting date parts, reading results in code, and analyzing query data in the client. It answers how-to questions on building and using queries instead of nested record loops."
+summary: "Query objects in AL: how to define dataitems and columns, link and join tables, filter, aggregate, extract date parts, read column values, and analyze query data in the client. Answers questions on building, tuning and exposing queries, including API queries."
 tier: official
 language: en
 system: reporting
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 219d0e035886c47d3e267587ec3cdced315e3c8df60b69a7630e116a26d45100
+  input_hash: 5dabaafa5325517c51b17d1b52a3829757f773f1844ae760df8a1ec2400b15b2
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-accessing-columns
@@ -35,7 +35,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/analysis-mode
     title: Analyze list page and query data using data analysis
-    date: "2026-09-18"
+    date: "2026-12-16"
     commit: null
     t: null
     quote: null
@@ -174,32 +174,34 @@ narrative: generated
 
 # Using Query objects
 
-> Query objects in AL for Business Central: defining dataitems and columns, joining tables, filtering, aggregating, extracting date parts, reading results in code, and analyzing query data in the client. It answers how-to questions on building and using queries instead of nested record loops.
+> Query objects in AL: how to define dataitems and columns, link and join tables, filter, aggregate, extract date parts, read column values, and analyze query data in the client. Answers questions on building, tuning and exposing queries, including API queries.
 
 Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Tables and data](../tables-and-data.md) > Using Query objects · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Query objects retrieve and combine data from one or more tables into rows and columns. They come in two kinds: normal queries, used for client display and analysis, and API queries, which expose read-only web service endpoints. The section starts with the overview pages "Query Objects in Business Central" and "Query object", which cover the structure and discoverability properties such as UsageCategory, AboutTitle, AboutText and ContextSensitiveHelpPage.
-The other pages cover one task each. Data item links and joins combine tables with DataItemLink and SqlJoinType. Filtering restricts results. Aggregation uses the Method property for sum, average, min, max and count with grouping. A separate page covers Day, Month and Year methods for date columns. In code, you open and read a query and then take column values from the current row. A comparison page shows queries replacing nested record loops.
-For users rather than developers, the data analysis page explains how to analyze list page and query data interactively, with no report needed. A practical order is: read the overview, build joins and filters, add aggregation, then read the dataset in AL or analyze it in the client.
+Query objects retrieve and combine data from one or more tables into rows and columns. Normal queries feed client display and analysis. API queries expose read-only web service endpoints. The section starts with the Query object pages, which cover the basic structure, discoverability properties such as UsageCategory, and the two query types.
+
+The other pages each cover one part of query design. Data item links and joins (DataItemLink, SqlJoinType) define how tables combine. Filtering covers DataItemTableFilter, ColumnFilter, filter rows, and SetFilter/SetRange. Aggregation uses the Method property for sum, average, min, max and count with grouping. The date page covers Day, Month and Year methods. The column access page shows how to read values from the current row after opening a query.
+
+For a practical start, read "Using Queries Instead of Record Variables". It compares nested record loops with a query for item ledger data. For end users, the data analysis page explains how to analyze list page and query data in analysis mode without changing the underlying data.
 
 ## Key points
 
-- Two query types: normal queries for client display and analysis, and API queries for read-only web service endpoints.
-- Joins use the DataItemLink and SqlJoinType properties, with inner, left outer, right outer, full outer and cross joins.
-- Filtering works through the DataItemTableFilter property, the ColumnFilter property, filter rows, and the SetFilter and SetRange methods.
-- Aggregation uses the column Method property (Sum, Average, Min, Max, Count) across grouped records.
-- Day, Month and Year methods extract date parts from Date and DateTime fields. The page mentions versions 26 and 27 and UTC conversion for DateTime.
+- Query objects can be normal (client display and analysis) or API (read-only web service endpoints).
+- DataItemLink and SqlJoinType set how tables combine: InnerJoin, LeftOuterJoin, RightOuterJoin, FullOuterJoin, and cross joins.
+- Filtering options: DataItemTableFilter, ColumnFilter, filter rows, and SetFilter/SetRange at runtime.
+- The Method property on columns gives Sum, Average, Min, Max and Count, with grouping across records.
+- Day, Month and Year methods pull date parts from Date and DateTime fields. The page lists versions 26 and 27 and mentions UTC conversion.
 - After opening and reading a query, column values come from the current active row.
-- Queries can replace nested record loops for reading and summarizing data from several tables. The page covers TopNumberOfRows and performance.
-- The data analysis feature offers a columns pane, filters, row groups, pivot mode, date hierarchies and bookmarks to the Role Center. It is listed under 2026 release wave 2.
+- Queries can replace nested record loops for reading and summarizing multi-table data. The page also shows TopNumberOfRows and InnerJoin.
+- Data analysis mode offers a columns pane, analysis filters, row groups, pivot mode and date hierarchies. It does not change the data or the page layout.
 
 ## Learn pages
 
 - [Accessing Columns of a Query Dataset](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-accessing-columns)
 - [Aggregating data in query objects](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-totals-grouping): Do calculations on the fields of a column and return the calculated value in the dataset. Know the Dynamics NAV Total methods for running queries.
-- [Analyze list page and query data using data analysis](https://learn.microsoft.com/dynamics365/business-central/analysis-mode): Learn how to use the analysis mode in Business Central to analyze data.
+- [Analyze list page and query data using data analysis](https://learn.microsoft.com/dynamics365/business-central/analysis-mode): Learn how to analyze list and query data in Business Central, configure analysis views, and bookmark a view to reopen its updated configuration.
 - [Filtering in Query objects](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-filters): Specify filters in a query to restrict the data in the resulting dataset. A filter applies conditions on fields in a table associated with the query.
 - [Query Data Item Links and Joins in Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-links-joins): Link and join data items in Business Central AL queries, compare five join types, and understand their datasets with SQL examples.
 - [Query object](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-query-object): Description of the AL query object.

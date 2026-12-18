@@ -21,7 +21,7 @@ review:
   at: "2026-10-07T22:48:51.255Z"
   flags: []
 generated:
-  at: "2026-12-17T01:01:31.714Z"
+  at: "2026-12-18T01:01:44.504Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -80,8 +80,7 @@ evidence:
 links:
   learn: []
   objects: []
-  features:
-    - feature/573316
+  features: []
   topics: []
   localizations: []
   videos: []
@@ -131,12 +130,10 @@ features:
     verified: false
     status_source: video
   - name: Runtime Index Toggle Capability in Client
-    status: ga
+    status: unclear
     t: 179
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573316"
+    status_source: video
   - name: Per-Company Selective Index Activation
     status: unclear
     t: 344
@@ -215,11 +212,9 @@ It also demos turning indexes on and off at runtime, which resembles the C/SIDE 
 |---|---|---|
 | Table Data Information Management Page with Index Drilldown | status not stated, demoed | [1:22](https://www.youtube.com/watch?v=IAacWsvav1E&t=82s) |
 | Index Field and Coverage Information Display | status not stated, demoed | [2:23](https://www.youtube.com/watch?v=IAacWsvav1E&t=143s) |
-| Runtime Index Toggle Capability in Client | generally available (roadmap [Administrators can turn SIFT indexes on/off](../features/573316.md)), demoed | [2:59](https://www.youtube.com/watch?v=IAacWsvav1E&t=179s) |
+| Runtime Index Toggle Capability in Client | status not stated, demoed | [2:59](https://www.youtube.com/watch?v=IAacWsvav1E&t=179s) |
 | Per-Company Selective Index Activation | status not stated, demoed | [5:44](https://www.youtube.com/watch?v=IAacWsvav1E&t=344s) |
 | Index Lifecycle Telemetry Events | status not stated | [6:54](https://www.youtube.com/watch?v=IAacWsvav1E&t=414s) |
-
-A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

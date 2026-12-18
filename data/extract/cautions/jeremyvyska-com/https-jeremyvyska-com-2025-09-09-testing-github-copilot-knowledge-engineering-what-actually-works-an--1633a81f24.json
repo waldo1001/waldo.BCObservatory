@@ -1,0 +1,28 @@
+{
+  "item_id": "blog/jeremyvyska-com/https://jeremyvyska.com/2025/09/09/testing-github-copilot-knowledge-engineering-what-actually-works-and-what-doesnt/",
+  "page_id": "post/jeremyvyska-com/https-jeremyvyska-com-2025-09-09-testing-github-copilot-knowledge-engineering-what-actually-works-an--1633a81f24",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "gotcha",
+      "quote": "Generic knowledge created noise that confused optimization decisions.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "warning",
+      "quote": "Tier 1 (Generic Programming) was worse than no knowledge at all. About half the optimizations actually hurt performance.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005535,
+    "posts_in_call": 4
+  }
+}

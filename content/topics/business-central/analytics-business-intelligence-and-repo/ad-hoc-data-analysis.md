@@ -2,21 +2,21 @@
 id: topic/business-central/analytics-business-intelligence-and-repo/ad-hoc-data-analysis
 type: topic
 title: Ad-hoc data analysis
-summary: "Ad-hoc data analysis in Business Central covers ways to explore data beyond standard reports: sorting, searching, filtering, saved list views, Excel export and editing, the data analysis mode on lists and queries, and report dataset export. It answers how-to questions about each method."
+summary: "Ad-hoc data analysis in Business Central covers ways to explore data beyond standard reports: sorting, searching, filtering, saved list views, data analysis mode, Excel export and editing, and report dataset export to Excel or XML. It answers how-to questions about analyzing list, query and report data."
 tier: official
 language: en
 system: reporting
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.047Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 9c76ee25d54aafb74ffe79c5687eaed17a4ad0dddc49882bcb2034eff75be6ea
+  input_hash: 97e21a43a1fb6b243b29fd562d392f327af51b56d7dc08bd25298c9dfed55349
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/reports-adhoc-analysis
@@ -35,7 +35,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/analysis-mode
     title: Analyze list page and query data using data analysis
-    date: "2026-09-18"
+    date: "2026-12-16"
     commit: null
     t: null
     quote: null
@@ -49,7 +49,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/ui-views
     title: Save and personalize List Views
-    date: "2026-09-18"
+    date: "2026-12-16"
     commit: null
     t: null
     quote: null
@@ -174,35 +174,36 @@ narrative: generated
 
 # Ad-hoc data analysis
 
-> Ad-hoc data analysis in Business Central covers ways to explore data beyond standard reports: sorting, searching, filtering, saved list views, Excel export and editing, the data analysis mode on lists and queries, and report dataset export. It answers how-to questions about each method.
+> Ad-hoc data analysis in Business Central covers ways to explore data beyond standard reports: sorting, searching, filtering, saved list views, data analysis mode, Excel export and editing, and report dataset export to Excel or XML. It answers how-to questions about analyzing list, query and report data.
 
-Path: [Analytics, business intelligence, and reporting](../analytics-business-intelligence-and-repo.md) > Ad-hoc data analysis · tier official · system reporting · narrative reviewed (checked by Opus)
+Path: [Analytics, business intelligence, and reporting](../analytics-business-intelligence-and-repo.md) > Ad-hoc data analysis · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Ad-hoc data analysis is the set of tools for looking at Business Central data without building or running a standard report. The methods range from simple (sort, search, filter) to interactive (data analysis mode with columns, grouping, and pivot) to external (Open in Excel, Edit in Excel, Copilot in Excel).
+Ad-hoc data analysis is the set of tools in Business Central for looking at data without building a report. The section starts with an overview page that lists the methods: sorting and filtering, list views, View and Edit in Excel, data analysis mode, and report data analysis. A second page groups these by functional area and links to general guidance.
 
-The pages fit together as a progression. Start with the overview page, "Ad Hoc Data Analysis in Business Central", which introduces each method. Then go to the page on sorting, searching, and filtering for the basics, followed by saved list views for reusing filter setups. The data analysis page covers analysis on list pages and queries, and the Excel page covers exporting or editing data there.
+The detail pages go from basic to advanced. Sorting, searching and filtering covers operators and filter tokens. Saved list views keep a filtered list across sessions and devices. Data analysis mode lets users work with columns, analysis filters, row groups and pivot mode on list pages and queries without changing the data or the page layout. Excel pages cover opening or editing lists in Excel, and exporting report datasets to Excel or XML.
 
-Developers and advanced users have a separate page on exporting report datasets to Excel or XML, which helps with diagnosing issues while creating or changing reports. The "by functional area" page is a hub that links to general analysis guidance and analytics resources.
+Start with the overview page, then learn sorting and filtering, since the other tools build on them. Move to data analysis mode for pivot-style work. Developers and advanced users checking report output should go to the report dataset page.
 
 ## Key points
 
-- Sorting and filtering supports ascending and descending sort, modern word-matching search, legacy exact-match search, and filter operators (>, <, =, <>, |, .., &, *, ?).
-- Filter tokens such as %me, %user, %mycustomers, %myitems, and %myvendors are available for filters.
-- List views are saved filter configurations that can be renamed, removed, personalized, and bookmarked on the Role Center.
-- Data analysis mode on list pages and queries offers a Columns pane, an Analysis Filters pane, row groups, pivot mode, and date hierarchies, without running a report.
-- In data analysis you can add fields from related tables and bookmark analysis views to your Role Center.
-- Open in Excel and Edit in Excel export lists; Edit in Excel can publish changes back, and Copilot in Excel can help with data cleaning and preparation.
-- Report datasets can be exported to Excel (data only) or XML, with a Report Metadata worksheet in Excel, to inspect data and diagnose report issues.
+- Sorting, search and filtering work in lists, reports and XMLports. Filter operators include >, <, =, <>, |, .., &, * and ?.
+- Filter tokens such as %me, %user, %mycustomers, %myitems and %myvendors are supported.
+- Search comes in a modern form (word matching) and a legacy form (exact matching).
+- List views save filtered lists under custom names. They persist across sessions and devices, and can be renamed or removed.
+- Starting in 2026 release wave 2, saved list views can be bookmarked on the Role Center.
+- Data analysis mode gives a columns pane, analysis filters, row groups, pivot mode and date hierarchies. It does not change underlying data or page layout.
+- Open in Excel and Edit in Excel export lists. Edit in Excel can publish changes back, and Copilot in Excel can help with data preparation and analysis.
+- Report datasets can be exported as data-only Excel or as XML. The Excel export includes a Report Metadata worksheet, which helps developers diagnose report issues.
 
 ## Learn pages
 
 - [Ad Hoc Data Analysis in Business Central](https://learn.microsoft.com/dynamics365/business-central/reports-adhoc-analysis): Find ways to analyze Business Central data beyond standard reports, including list filters, saved views, analysis mode, and exports to Excel.
 - [Ad-Hoc Data Analysis by Functional Area](https://learn.microsoft.com/dynamics365/business-central/ad-hoc-data-analysis-by-functional-area): Find guidance for analyzing Business Central data by functional area, including finance, sales, purchasing, inventory, sustainability, and auditing.
-- [Analyze list page and query data using data analysis](https://learn.microsoft.com/dynamics365/business-central/analysis-mode): Learn how to use the analysis mode in Business Central to analyze data.
+- [Analyze list page and query data using data analysis](https://learn.microsoft.com/dynamics365/business-central/analysis-mode): Learn how to analyze list and query data in Business Central, configure analysis views, and bookmark a view to reopen its updated configuration.
 - [Analyze Report Datasets with Excel and XML](https://learn.microsoft.com/dynamics365/business-central/report-analyze-excel): Learn how to export Business Central report datasets to Excel or XML, inspect raw report data, and give users permission to export datasets.
-- [Save and personalize List Views](https://learn.microsoft.com/dynamics365/business-central/ui-views): Learn how to create your own views for filtered lists and how to save, rename, and manage those views.
+- [Save and personalize List Views](https://learn.microsoft.com/dynamics365/business-central/ui-views): Learn how to save and personalize list views in Business Central, bookmark views on your Role Center, and use updated filters from a bookmark.
 - [Sort, search, and filter data in lists, reports, or XMLports](https://learn.microsoft.com/dynamics365/business-central/ui-enter-criteria-filters): Learn to work efficiently in lists by searching across your data, sorting columns, and refining results using filter symbols and keyboard shortcuts.
   - In the observatory: [Page 48 "Sales Orders"](../../../objects/page/48.md)
 - [View and Edit Business Central Data in Excel](https://learn.microsoft.com/dynamics365/business-central/across-work-with-excel): Learn when to open Business Central lists in Excel for analysis and when to use the Excel add-in to edit records and publish your changes.

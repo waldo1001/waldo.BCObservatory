@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:16:51.779Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 748d6fe6218b37e2f6d4129cf13341ccaba43232
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/293
 repo_path: microsoft/knowledge/feature-design/plan-a-new-business-entity-end-to-end.md
 layer: microsoft
 kind: rule
@@ -106,6 +107,10 @@ Design only the table and its page because the request names nothing else. Numbe
 
 - [Identify functional table types and characteristics (training)](https://learn.microsoft.com/en-us/training/modules/identify-table-types/).
 - [Work with master data: setup tables, No. Series and Blocked patterns (training)](https://learn.microsoft.com/en-us/training/modules/work-with-master-data-business-central/).
+
+## Changed by
+
+- [#293 Add an experimental AL feature design skill](../../../../changes/bcquality/293.md), 2026-12-16
 
 ---
 

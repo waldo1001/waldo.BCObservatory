@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:11:31.754Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: c3d40527d8bfe21cdb561e4004f691da9c98299dd05c51735d04b6c54defae17
@@ -135,7 +135,7 @@ footprint:
     - id: platform
       weight: 25
     - id: sales
-      weight: 22
+      weight: 23
   topics:
     - id: feature requests
       weight: 15
@@ -202,7 +202,7 @@ last_item: "2026-11-15"
 | finance (30) | localization (12) | other Item Ledger Entry (2) |
 | copilot (26) | user experience (10) | other Value Entry (2) |
 | platform (25) | copilot (9) | table Vendor Ledger Entries (2) |
-| sales (22) | cumulative updates (9) | codeunit 1255 (1) |
+| sales (23) | cumulative updates (9) | codeunit 1255 (1) |
 |  | hotfixes (9) | codeunit 415 (1) |
 |  | on-premises (8) | codeunit 90 (1) |
 |  | community ideas (7) | codeunit CLBlameMgmt (1) |

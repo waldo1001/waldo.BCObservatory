@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.203Z"
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -59,8 +59,7 @@ links:
   videos:
     - video/NE7NIjpkX3c
     - video/UQmuMPRlHek
-  posts:
-    - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
+  posts: []
   guidelines: []
 learn_toc_path:
   - Responsible AI
@@ -71,7 +70,7 @@ coverage:
   learn: 4
   code: 0
   video: 2
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms: []
 member_hash: f00a53dec064a6cf7d94c56f8e42b2ead38b97d66a09f079b7acc323527b9ceb
@@ -113,7 +112,6 @@ Start with the note that matches the feature you build or use.
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Can an AI model be brainwashed?](../../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (community post): "AI models can be manipulated through training data or fine-tuning to exhibit hidden behaviors"
 - [What's New: Prepare Your Copilot Extension - Practical Considerations (2025 release wave 1)](../../videos/NE7NIjpkX3c.md) (video): "hallucinations; fabrications; Hallucinations and Fabrications Management"
 - [What's New: Setting Up Copilot in Business Central - Tips for Admins (2024 release wave 2)](../../videos/UQmuMPRlHek.md) (video): "data privacy; Data privacy - no AI model training"
 

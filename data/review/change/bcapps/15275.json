@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/15275",
+  "input_hash": "649b5cc94362110c253b8499b0d2f0131cec43df7590a12b046988cd49d3f7ca",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-18T01:05:21.247Z",
+  "issues": [
+    "The description is only the bug title. Nothing given supports 'purchase orders' specifically or 'improved calculation logic'.",
+    "Key points about refined logic and validating the purchase workflow are guesses."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022673,
+    "changes_in_call": 6
+  }
+}

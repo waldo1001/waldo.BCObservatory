@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -60,7 +60,8 @@ links:
     - topic/dev-itpro/administration/administer-business-central/environment-types
   localizations: []
   videos: []
-  posts: []
+  posts:
+    - post/yzhums-com/72433
   guidelines: []
 learn_toc_path:
   - Administration
@@ -74,7 +75,7 @@ coverage:
   learn: 4
   code: 2
   video: 0
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 2500
@@ -142,6 +143,12 @@ Start with the comparison page to choose an approach, then go to the setup page 
   - Partners can request dedicated partner sandbox licenses starting February 2022 to set up more sandbox environments.
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [How to create a new Demo & Trial Business Central tenant via Microsoft Demo eXperiences (MDX) – formerly CDX](../../../../../posts/yzhums-com/72433.md) (community post): "Creating a trial Business Central tenant via Microsoft Demo eXperiences"
 
 ## Business Central pages and reports
 

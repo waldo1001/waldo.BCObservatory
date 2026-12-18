@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.256Z"
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -66,14 +66,11 @@ links:
   posts:
     - post/thedynamicsexplorer-com/37042
     - post/yzhums-com/61951
+    - post/yzhums-com/71200
     - post/yzhums-com/73365
-    - post/yzhums-com/77046
   guidelines: []
   changes:
     - change/bcapps/10449
-    - change/bcapps/10579
-    - change/bcapps/10991
-    - change/bcapps/11561
     - change/bcapps/13435
     - change/bcapps/14288
     - change/bcapps/9599
@@ -158,17 +155,14 @@ Then use "Define granular permissions" when the standard permission sets are not
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#10449 Remove permission set ref and move the Page Inspector changes to BCApps](../../../../../changes/bcapps/10449.md) (code change): "Removes references to the soon-to-be-obsoleted table from three permission sets"
-- [#10579 [Bug 638696] Add teaching tip to Effective Permissions page 9852](../../../../../changes/bcapps/10579.md) (code change): "teaching tip was added to the Effective Permissions page"
-- [#10991 [Main]Cannot Rename User Due to Financial Report Audit Log Permissions - Copy](../../../../../changes/bcapps/10991.md) (code change): "User Management now correctly updates Financial Report Audit Log entries when a user is renamed"
-- [#11561 [Permissions] Fix read-only error in obsolete permission cleanup](../../../../../changes/bcapps/11561.md) (code change): "Remove Obsolete Permissions action now deletes only from the Tenant Permission table"
 - [#13435 Adding Work Type read permissions](../../../../../changes/bcapps/13435.md) (code change): "Added missing Work Type read permissions to Time Sheets"
 - [#14288 Grant report layout override permissions for non-SUPER users](../../../../../changes/bcapps/14288.md) (code change): "Grant report layout override permissions for non-SUPER users"
 - [#9599 Add event subscriber for OpenPermissionSetPage](../../../../../changes/bcapps/9599.md) (code change): "enables programmatic opening of the permission set details card based on client signals"
 - [#9692 Fix effective permission filtering](../../../../../changes/bcapps/9692.md) (code change): "Permission buffer population prioritizes exact object IDs over wildcard object ID 0"
-- [Dynamics 365 Business Central – Why when I create new users do they get full access by default](../../../../../posts/thedynamicsexplorer-com/37042.md) (community post): "New users in Business Central automatically receive full access"
+- [Dynamics 365 Business Central – Why when I create new users do they get full access by default](../../../../../posts/thedynamicsexplorer-com/37042.md) (community post): "edit the licence, turn on Customise Permissions and delete permission sets"
 - [Dynamics 365 Business Central: How to disable/hide Power Automate action group for all users](../../../../../posts/yzhums-com/61951.md) (community post): "can be hidden per user via permission 9630 Allow Action Automate"
-- [Dynamics 365 Business Central: Why can’t a Super User create a new Company](../../../../../posts/yzhums-com/73365.md) (community post): "Only users with the SUPER permission set can create a new company"
-- [Dynamics 365 Business Central: How to easily check users and their licenses (User Details)](../../../../../posts/yzhums-com/77046.md) (community post): "quick way to view all users and their assigned licenses in Business Central"
+- [Business Central 2026 release wave 1 (BC28): Audit user and group permissions across apps (new Permissions Overview page)](../../../../../posts/yzhums-com/71200.md) (community post): "centralized visibility into permission sets across all installed apps and extensions"
+- [Dynamics 365 Business Central: Why can’t a Super User create a new Company](../../../../../posts/yzhums-com/73365.md) (community post): "Only users with the SUPER permission set can create a new company in Business Central"
 
 ## Business Central pages and reports
 

@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/12234",
+  "input_hash": "787fc145ad16b43360e7a3846891bbc9e2aa8cb2277114279a99547ba1c20bdc",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-18T01:05:21.247Z",
+  "issues": [
+    "Key point 5 about layout modernization is filler that nothing in the PR supports, so it is removed. The other points are accurate."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022673,
+    "changes_in_call": 6
+  }
+}

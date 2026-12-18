@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:56:36.544Z"
+  at: "2026-12-18T00:56:46.694Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: bce8a9dec097aa31131e928adbd3c4ea393a2fe57a5b3365c186d10c7d4ce794
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/Layers/W1/BaseApp/Modules/System/DotNetAliases/dotnet.al
+    url: https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Layers/W1/BaseApp/Modules/System/DotNetAliases/dotnet.al
     title: src/Layers/W1/BaseApp/Modules/System/DotNetAliases/dotnet.al (releases/29.x)
     date: null
-    commit: fd7800f4221d4716ae7eeb5e342a4fab101b5de6
+    commit: 194aaea836aeda93b83a145df699a301ed7038f1
     t: null
     quote: null
 links:
@@ -83,7 +83,7 @@ relations:
 
 > DotNet "" in Base Application. Present since at least BC23, still in BC30.
 
-Base Application · BC23-30 · [source at fd7800f4](https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/Layers/W1/BaseApp/Modules/System/DotNetAliases/dotnet.al) · facts from BC29
+Base Application · BC23-30 · [source at 194aaea8](https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Layers/W1/BaseApp/Modules/System/DotNetAliases/dotnet.al) · facts from BC29
 
 ## Across versions
 

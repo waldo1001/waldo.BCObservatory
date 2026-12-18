@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -126,6 +126,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcapps/10212
     - change/bcapps/12320
 learn_toc_path:
   - Development
@@ -191,6 +192,7 @@ Other pages cover the AL Profiler for finding performance hot spots, signing app
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#10212 Add SetReferenceType method to SignedXml and SignedXmlImpl (#10139)](../../../../changes/bcapps/10212.md) (code change): "SetReferenceType method is added to the SignedXml codeunit"
 - [#12320 Fix 409 conflict in APIV2 Company Info E2E description test](../../../../changes/bcapps/12320.md) (code change): "Fixed 409 conflict errors in APIV2 Company Info E2E tests"
 - [What's New: Developer Tools (2024 release wave 1)](../../../../videos/tzeO0mc8RJo.md) (video): "object extensions; al language; al tool; pipelines; co-pilot; tooltips; secret text"
 

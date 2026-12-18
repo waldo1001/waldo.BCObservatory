@@ -6,13 +6,11 @@
   "systems_joined": [
     "finance"
   ],
-  "summary": "Fixed allocation accounts in purchase orders to produce consistent results between header and posted entries through improved calculation logic and comprehensive test coverage across localized versions.",
+  "summary": "Fixes allocation accounts producing inconsistent results between the purchase header and the posted entries. The Purchase Alloc. Acc. Mgt. codeunit is changed in the W1 and ES layers, and end-to-end tests are added.",
   "key_points": [
-    "Corrects inconsistent allocation account calculations in purchase headers versus posted entries",
-    "Updated purchase allocation management codeunit with refined logic",
-    "Added extensive end-to-end tests covering Italian, Dutch, Norwegian and W1 versions",
-    "Tests validate consistency across the purchase workflow",
-    "Applied to both ES and W1 layers with localized test variants"
+    "Addresses inconsistent allocation account results between purchase header and posted entries",
+    "Codeunit 2679 Purchase Alloc. Acc. Mgt. changed in W1 and ES layers",
+    "New end-to-end allocation account purchase tests added in W1, IT, NL and NO test layers"
   ],
   "change_kind": "fix",
   "behavior_change": true,

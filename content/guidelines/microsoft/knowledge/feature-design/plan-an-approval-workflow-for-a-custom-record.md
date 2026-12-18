@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:11:31.754Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: d11eba31437bb23afdc9d41da6566e652b246b10
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/300
   related:
     - to: object/codeunit/1520
       title: codeunit 1520 "Workflow Event Handling"
@@ -174,6 +175,10 @@ Insert rows into the workflow event, response or table relation tables from inst
 - [codeunit 1502 "Workflow Setup"](../../../../objects/codeunit/1502.md) (possibly related: a code span names it)
 - [codeunit 1535 "Approvals Mgmt."](../../../../objects/codeunit/1535.md) (possibly related: a code span names it)
 - [table 454 "Approval Entry"](../../../../objects/table/454.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 
 ---
 

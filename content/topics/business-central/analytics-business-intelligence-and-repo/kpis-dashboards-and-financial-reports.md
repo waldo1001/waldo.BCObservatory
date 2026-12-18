@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.910Z"
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -362,7 +362,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Business Central 2026 release wave 1 (BC28): Get item insights with advanced KPIs and Summary (new Item Statistics page)](../../../posts/yzhums-com/71758.md) (community post): "new Item Statistics page that provides financial and performance metrics"
 - [What's Cooking in Business Central: Financial Report Scheduling](../../../videos/9g1vwaXmy2s.md) (video): "financial report scheduling; recurring schedules; export to excel"
-- [Introduction to Business Central (2025)](../../../videos/zqrqKLdFvr0.md) (video): "kpis; role centers; role-based home pages; Activity overview"
+- [Introduction to Business Central (2025)](../../../videos/zqrqKLdFvr0.md) (video): "kpis; role centers; role-based home pages; Activity overview with operational KPIs"
 
 ## Business Central pages and reports
 

@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:22:41.011Z"
   flags: []
 generated:
-  at: "2026-12-17T01:01:31.714Z"
+  at: "2026-12-18T01:01:44.504Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -78,14 +78,10 @@ links:
   learn: []
   objects: []
   features:
-    - feature/573323
-    - feature/573353
     - feature/573355
     - feature/573366
-    - feature/573371
     - feature/573374
     - feature/573380
-    - feature/573384
     - feature/573624
     - feature/577820
     - feature/579980
@@ -160,12 +156,10 @@ features:
     verified: false
     status_source: video
   - name: Advanced Tell Me search
-    status: ga
+    status: preview
     t: 345
     verified: true
-    status_source: roadmap
-    roadmap_ids:
-      - "573371"
+    status_source: video
   - name: Autofill with Copilot field suggestions
     status: preview
     t: 498
@@ -269,12 +263,10 @@ features:
     verified: false
     status_source: video
   - name: Enhanced page scripting tool
-    status: ga
+    status: unclear
     t: 1130
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573384"
+    status_source: video
   - name: Truncate table data using new methods
     status: unclear
     t: 1173
@@ -316,12 +308,10 @@ features:
     verified: false
     status_source: video
   - name: Enhanced financial reports
-    status: ga
+    status: unclear
     t: 1553
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573323"
+    status_source: video
   - name: Purchasing analytics improvements
     status: unclear
     t: 1600
@@ -363,7 +353,6 @@ features:
     verified: false
     status_source: roadmap
     roadmap_ids:
-      - "573353"
       - "573355"
   - name: Resizable copilot help panes
     status: ga
@@ -440,7 +429,7 @@ The rest covers 20-language chat support, localization items, AL and page script
 |---|---|---|---|
 | Enhanced sales order agent | status not stated | [4:48](https://www.youtube.com/watch?v=H5EuObmeF4o&t=288s) |  |
 | MCP server for Business Central | status not stated | [5:03](https://www.youtube.com/watch?v=H5EuObmeF4o&t=303s) |  |
-| Advanced Tell Me search | generally available (roadmap [Show recently searched in Tell Me](../features/573371.md)), demoed | [5:45](https://www.youtube.com/watch?v=H5EuObmeF4o&t=345s) | "Feature management. And yes, advance. Tell me more. Tell me preview. Uh, let's turn it on here for all users." ([6:58](https://www.youtube.com/watch?v=H5EuObmeF4o&t=418s)) |
+| Advanced Tell Me search | preview, demoed | [5:45](https://www.youtube.com/watch?v=H5EuObmeF4o&t=345s) | "Feature management. And yes, advance. Tell me more. Tell me preview. Uh, let's turn it on here for all users." ([6:58](https://www.youtube.com/watch?v=H5EuObmeF4o&t=418s)) |
 | Autofill with Copilot field suggestions | preview (roadmap [Fill forms faster with Autofill - Auto paste](../features/579980.md)), demoed | [8:18](https://www.youtube.com/watch?v=H5EuObmeF4o&t=498s) |  |
 | Payables agent contextual invoice drafts | status not stated | [9:02](https://www.youtube.com/watch?v=H5EuObmeF4o&t=542s) |  |
 | Agent task instructions enhancement | status not stated | [9:13](https://www.youtube.com/watch?v=H5EuObmeF4o&t=553s) |  |
@@ -459,7 +448,7 @@ The rest covers 20-language chat support, localization items, AL and page script
 | Cancel build and publish from Visual Studio | status not stated | [16:57](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1017s) |  |
 | Extend copilot auto field using AL | status not stated | [17:43](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1063s) |  |
 | Hide copilot summaries | status not stated, demoed | [18:00](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1080s) |  |
-| Enhanced page scripting tool | generally available (roadmap [Page Scripting enters General Availability](../features/573384.md)) | [18:50](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1130s) |  |
+| Enhanced page scripting tool | status not stated | [18:50](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1130s) |  |
 | Truncate table data using new methods | status not stated | [19:33](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1173s) |  |
 | View SQL core per information in performance profiles | status not stated | [20:27](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1227s) |  |
 | Create multiple fixed asset cards | status not stated | [21:08](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1268s) |  |
@@ -468,7 +457,7 @@ The rest covers 20-language chat support, localization items, AL and page script
 | Accounts payable role center | status not stated | [22:51](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1371s) |  |
 | Automate environment management with power platform connector | status not stated | [23:30](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1410s) |  |
 | Migrate record links and notes with cloud migration tooling | status not stated | [24:06](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1446s) |  |
-| Enhanced financial reports | generally available (roadmap [Run multiple financial reports and get a single PDF output](../features/573323.md)) | [25:53](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1553s) |  |
+| Enhanced financial reports | status not stated | [25:53](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1553s) |  |
 | Purchasing analytics improvements | status not stated | [26:40](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1600s) |  |
 | Enhanced PowerBI sales app and modernized reports | status not stated | [26:51](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1611s) |  |
 | Personalization of supply chain pages | status not stated | [27:09](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1629s) |  |
@@ -476,7 +465,7 @@ The rest covers 20-language chat support, localization items, AL and page script
 | Configure default consumption calculation | status not stated | [27:46](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1666s) |  |
 | Quality management extension | status not stated | [28:23](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1703s) |  |
 | Concurrent inventory posting with line sorting | status not stated | [29:13](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1753s) |  |
-| Subcontracting capabilities in production | generally available (roadmap [Set up and explore subcontracting more easily](../features/573353.md), [Use inventory put-aways and picks for subcontracting](../features/573355.md)) | [29:58](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1798s) |  |
+| Subcontracting capabilities in production | generally available (roadmap [Use inventory put-aways and picks for subcontracting](../features/573355.md)) | [29:58](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1798s) |  |
 | Resizable copilot help panes | generally available (roadmap [Review content generated by agents directly on pages](../features/573366.md)) | [31:43](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1903s) |  |
 
 A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.

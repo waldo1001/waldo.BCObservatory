@@ -5528,172 +5528,184 @@
       }
     },
     "topic/dev-itpro/administration/admin-center": {
-      "post/aardvarklabs-blog/3950@5c5187cca9ad5a75": {
+      "post/aardvarklabs-blog/3950@632cf0eee806753b": {
         "verdict": "keep",
-        "reason": "A guide to authenticating with and calling the Admin Center (Administration) API, which is this section's subtopic.",
-        "at": "2026-12-17T01:03:46.467Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/4234@9bf7a16e024763a1": {
-        "verdict": "keep",
-        "reason": "Explains how app and extension management moves to the Admin Center's Apps page.",
-        "at": "2026-12-17T01:03:46.467Z",
-        "v": 2
-      },
-      "post/demiliani-com/12682@27fc7a197b9f4ce9": {
-        "verdict": "keep",
-        "reason": "An MCP server that automates environment, app and update administration through the Admin Center API.",
-        "at": "2026-12-17T01:03:46.467Z",
+        "reason": "Covers authentication and calls to the Admin Center API, a documented subtopic.",
+        "at": "2026-12-18T01:04:13.080Z",
         "v": 2
       },
       "post/demiliani-com/14163@452b00377fe0a22e": {
         "verdict": "keep",
-        "reason": "Covers uploading and scheduling per-tenant extensions (PTEs) on the Admin Center's Manage Apps page, plus Admin Center API version 2.29.",
-        "at": "2026-12-17T01:03:46.467Z",
+        "reason": "Explains managing per-tenant extensions on the admin center's Manage Apps page and the matching Admin Center API.",
+        "at": "2026-12-18T01:04:13.080Z",
         "v": 2
       },
-      "post/demiliani-com/17696@099618f4247197e8": {
+      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-1170961607735589786@9dff37e6f6354813": {
         "verdict": "keep",
-        "reason": "The YAMPI 2.0 tool automates Admin Center tasks, including PTE deployment through Admin Center API version 2.29.",
-        "at": "2026-12-17T01:03:46.467Z",
-        "v": 2
-      },
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-1170961607735589786@4aec4828796da1b2": {
-        "verdict": "keep",
-        "reason": "Directly explains the Admin Center's Manage Apps page.",
-        "at": "2026-12-17T01:03:46.467Z",
+        "reason": "Walks through the admin center Manage Apps page: installing, updating and uninstalling apps.",
+        "at": "2026-12-18T01:04:13.080Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-85-schedule-pte-extension-updates/@7c75a9d4d16eb464": {
         "verdict": "keep",
-        "reason": "Shows how to schedule PTE updates for the update window from the Admin Center.",
-        "at": "2026-12-17T01:03:46.467Z",
+        "reason": "Shows how to schedule per-tenant extension updates for the update window in the admin center.",
+        "at": "2026-12-18T01:04:13.080Z",
         "v": 2
       },
-      "post/thinkaboutit-be/7897@db5f1603589a2247": {
+      "post/thinkaboutit-be/7897@d830560ce189eb67": {
         "verdict": "keep",
-        "reason": "Covers update windows, postponing updates and notification recipients in the Admin Center.",
-        "at": "2026-12-17T01:03:46.467Z",
+        "reason": "Covers update windows, postponing updates and notification recipients in the admin center.",
+        "at": "2026-12-18T01:04:13.080Z",
         "v": 2
       },
-      "post/thinkaboutit-be/8077@9e35201e5665f3e0": {
+      "post/thinkaboutit-be/7930@ca4882fa30bfeddb": {
         "verdict": "keep",
-        "reason": "Explains how to read the Admin Center's Capacity page.",
-        "at": "2026-12-17T01:03:46.467Z",
+        "reason": "Advises on update scheduling and notification recipients, both admin center environment update settings.",
+        "at": "2026-12-18T01:04:13.080Z",
         "v": 2
       },
-      "post/thinkaboutit-be/8313@360ecc80ccd54edd": {
+      "post/thinkaboutit-be/8077@0551cce490fc3dc9": {
         "verdict": "keep",
-        "reason": "Covers PTE management and the related APIs in the Admin Center.",
-        "at": "2026-12-17T01:03:46.467Z",
+        "reason": "Explains the Capacity page in the admin center.",
+        "at": "2026-12-18T01:04:13.080Z",
         "v": 2
       },
-      "post/thinkaboutit-be/8379@b29a899446cdb063": {
+      "post/thinkaboutit-be/8313@b6413029bde4e931": {
         "verdict": "keep",
-        "reason": "Match Production Configuration is an Admin Center action that can also be automated through the Admin Center API.",
-        "at": "2026-12-17T01:03:46.467Z",
+        "reason": "Covers per-tenant extension deployment and scheduling from the admin center and its APIs.",
+        "at": "2026-12-18T01:04:13.080Z",
         "v": 2
       },
-      "post/waldo-be/317739@5a286a3d59f68451": {
+      "post/thinkaboutit-be/8379@b8bab3a9dccf3787": {
         "verdict": "keep",
-        "reason": "Covers the Admin Center's Sessions window for viewing and cancelling sessions.",
-        "at": "2026-12-17T01:03:46.467Z",
+        "reason": "Describes an admin center sandbox action that can also be automated through the Admin Center API.",
+        "at": "2026-12-18T01:04:13.080Z",
         "v": 2
       },
-      "post/yzhums-com/72089@222262eae481285c": {
+      "post/waldo-be/317739@1cd390e9c6c48232": {
         "verdict": "keep",
-        "reason": "Explains how to schedule the major update through the Admin Center.",
-        "at": "2026-12-17T01:03:46.467Z",
+        "reason": "Covers the admin center Sessions window and cancelling sessions.",
+        "at": "2026-12-18T01:04:13.080Z",
         "v": 2
       },
-      "post/yzhums-com/72767@c1baeda10753e023": {
-        "verdict": "drop",
-        "reason": "Its subject is a summary of cumulative updates and lifecycle dates; the Admin Center gets only one passing mention.",
-        "at": "2026-12-17T01:03:46.467Z",
-        "v": 2
-      },
-      "post/yzhums-com/72784@f2439f815b3238be": {
+      "post/yzhums-com/68406@765eb19158c64741": {
         "verdict": "keep",
-        "reason": "Covers the country/region selection when creating environments in the Admin center.",
-        "at": "2026-12-17T01:03:48.229Z",
+        "reason": "Shows rescheduling a major update in the admin center and the environment operation log.",
+        "at": "2026-12-18T01:04:13.080Z",
         "v": 2
       },
-      "post/yzhums-com/74541@594d5b30963ccd5a": {
+      "post/yzhums-com/69209@fa8cc8bdd14826be": {
         "verdict": "keep",
-        "reason": "Covers uploading and managing PTEs in the Admin center and through the Admin Center API.",
-        "at": "2026-12-17T01:03:48.229Z",
+        "reason": "Shows uninstalling apps from the admin center's Manage Apps page.",
+        "at": "2026-12-18T01:04:13.080Z",
+        "v": 2
+      },
+      "post/yzhums-com/72784@dd45e1e2c332e8a9": {
+        "verdict": "keep",
+        "reason": "Covers choosing the country/region when creating an environment in the admin center.",
+        "at": "2026-12-18T01:04:13.080Z",
+        "v": 2
+      },
+      "post/yzhums-com/74541@4d13a795d01f82ce": {
+        "verdict": "keep",
+        "reason": "Covers uploading and managing per-tenant extensions in the admin center and Admin Center API 2.29.",
+        "at": "2026-12-18T01:04:13.080Z",
         "v": 2
       },
       "post/yzhums-com/75111@fb38532c7c9e0da0": {
         "verdict": "keep",
-        "reason": "Explains how to get from the Business Central Admin center to the Power Platform admin center from an environment.",
-        "at": "2026-12-17T01:03:48.229Z",
+        "reason": "Describes going from the admin center's environment support action to the Power Platform admin center.",
+        "at": "2026-12-18T01:04:13.080Z",
         "v": 2
       },
-      "post/yzhums-com/75370@06419acd566f0548": {
+      "post/yzhums-com/75370@f8987f8ff7065fc8": {
         "verdict": "keep",
-        "reason": "Covers database exports from the Admin center and the API change to Operations endpoints.",
-        "at": "2026-12-17T01:03:48.229Z",
+        "reason": "Covers database exports in the admin center, the Operations page and the change to the Admin Center API.",
+        "at": "2026-12-18T01:04:13.900Z",
         "v": 2
       },
       "post/yzhums-com/76443@f113289c5090059b": {
         "verdict": "drop",
-        "reason": "A general release announcement with no Admin center content.",
-        "at": "2026-12-17T01:03:48.229Z",
+        "reason": "A general release announcement for BC29, not about using the admin center.",
+        "at": "2026-12-18T01:04:13.900Z",
         "v": 2
       },
-      "post/yzhums-com/76631@11e5442ee0114dc9": {
+      "post/yzhums-com/76546@4425d474a12a60fb": {
         "verdict": "keep",
-        "reason": "Covers scheduling environment updates in the Admin center.",
-        "at": "2026-12-17T01:03:48.229Z",
+        "reason": "Shows how to cancel a scheduled PTE install from the admin center.",
+        "at": "2026-12-18T01:04:13.900Z",
         "v": 2
       },
       "post/yzhums-com/76863@aa822ad18d30c433": {
         "verdict": "keep",
-        "reason": "Covers creating preview sandbox environments from the Admin center.",
-        "at": "2026-12-17T01:03:48.229Z",
+        "reason": "Covers creating Early Access Preview sandboxes from the admin center.",
+        "at": "2026-12-18T01:04:13.900Z",
         "v": 2
       },
-      "post/yzhums-com/77813@907bfc73765012ce": {
+      "post/yzhums-com/77813@6f4203f65b88ad70": {
         "verdict": "keep",
-        "reason": "Covers the new filters on the Admin center Environments page.",
-        "at": "2026-12-17T01:03:48.229Z",
+        "reason": "Covers the new filters on the admin center Environments page.",
+        "at": "2026-12-18T01:04:13.900Z",
         "v": 2
       },
       "video/_6bYqpKzL8s@169d0e70353523c7": {
         "verdict": "keep",
-        "reason": "Shows how to schedule a sandbox update to the preview version from the Admin center.",
-        "at": "2026-12-17T01:03:48.229Z",
+        "reason": "Shows how to schedule a sandbox update to a preview version from the admin center.",
+        "at": "2026-12-18T01:04:13.900Z",
         "v": 2
       },
       "video/_nmA6xJXKiY@b3e5939f2b6ac790": {
         "verdict": "keep",
-        "reason": "Covers PTE management and uninstalling apps in the Admin center and the Admin Center API.",
-        "at": "2026-12-17T01:03:48.229Z",
+        "reason": "Covers managing PTEs in the admin center and through the Admin Center API.",
+        "at": "2026-12-18T01:04:13.900Z",
         "v": 2
       },
-      "video/-uAvdZAWWwI@d2ce2667bef32a19": {
+      "video/-uAvdZAWWwI@71b7ed389ed34441": {
         "verdict": "keep",
-        "reason": "Covers environment transfers between tenants, an Admin center operation.",
-        "at": "2026-12-17T01:03:48.229Z",
+        "reason": "Covers environment transfers and the environment operations page in the admin center.",
+        "at": "2026-12-18T01:04:13.900Z",
         "v": 2
       },
-      "video/KNy2KujjheU@cb506712db95cb0e": {
+      "video/kAwI0EGSyls@c49c73f69cd6a4f8": {
         "verdict": "keep",
-        "reason": "Covers database export changes in the Admin center and the API deprecation.",
-        "at": "2026-12-17T01:03:48.229Z",
+        "reason": "Covers admin center features: environment transfer, recovering deleted environments and partner access controls.",
+        "at": "2026-12-18T01:04:13.900Z",
+        "v": 2
+      },
+      "video/KNy2KujjheU@d79bf9d585b0f92b": {
+        "verdict": "keep",
+        "reason": "Covers database export changes in the admin center and the API deprecation.",
+        "at": "2026-12-18T01:04:13.900Z",
         "v": 2
       },
       "video/qYW5wo0fKgA@6f9dd36dc1dd07ca": {
         "verdict": "keep",
-        "reason": "Covers creating Early Access Preview sandboxes in the Admin center.",
-        "at": "2026-12-17T01:03:48.229Z",
+        "reason": "Shows how to create Early Access Preview sandboxes in the admin center.",
+        "at": "2026-12-18T01:04:13.900Z",
         "v": 2
       },
       "video/TBBlYpwbAFk@9e8ea598aa1531d6": {
         "verdict": "keep",
-        "reason": "Covers the partner access setting for each environment on the Admin center environment details page.",
-        "at": "2026-12-17T01:03:48.229Z",
+        "reason": "Covers the partner access setting on the environment details page in the admin center.",
+        "at": "2026-12-18T01:04:13.900Z",
+        "v": 2
+      },
+      "video/U1dAdtUjidc@fe90da256814909e": {
+        "verdict": "keep",
+        "reason": "An MCP server built on the Admin Center API that automates environment management.",
+        "at": "2026-12-18T01:04:13.900Z",
+        "v": 2
+      },
+      "video/uv2NsSD5P7U@e7cf657e2154044c": {
+        "verdict": "keep",
+        "reason": "Covers update management settings and update-scheduling API changes in the admin center.",
+        "at": "2026-12-18T01:04:13.900Z",
+        "v": 2
+      },
+      "video/wPEZ3U5j4zw@7a6601201b48c101": {
+        "verdict": "keep",
+        "reason": "Covers update settings in the admin center, including choosing a target version, and the related API.",
+        "at": "2026-12-18T01:04:13.900Z",
         "v": 2
       }
     },
@@ -5818,26 +5830,6 @@
         "verdict": "drop",
         "reason": "About matching sandbox database settings to production for performance testing, not setting up cloud migration through the API.",
         "at": "2026-11-30T15:07:13.651Z",
-        "v": 2
-      }
-    },
-    "topic/dev-itpro/administration/entitlements-and-permissions": {
-      "post/thedynamicsexplorer-com/37042@47166e5609dd093b": {
-        "verdict": "keep",
-        "reason": "It explains how license configuration sets the default permissions new users get, which is the core subject of entitlements and permissions.",
-        "at": "2026-11-30T15:06:13.808Z",
-        "v": 2
-      },
-      "post/yzhums-com/16503@06a4594c068b16fe": {
-        "verdict": "keep",
-        "reason": "It covers checking when a Business Central license subscription expires, which is part of licensing; the sibling Admin center section is about the Business Central admin center, not Microsoft 365 billing.",
-        "at": "2026-11-30T15:06:13.808Z",
-        "v": 2
-      },
-      "post/yzhums-com/77046@ee0d6996f8017657": {
-        "verdict": "keep",
-        "reason": "It shows how to see users and the licenses assigned to them, which relates directly to licensing and permissions administration.",
-        "at": "2026-11-30T15:06:13.808Z",
         "v": 2
       }
     },
@@ -6128,76 +6120,6 @@
         "verdict": "drop",
         "reason": "A customer success story about using Business Central for bookings; it doesn't explain anything this section documents.",
         "at": "2026-12-17T01:03:56.561Z",
-        "v": 2
-      }
-    },
-    "topic/dev-itpro/administration/understand-business-central-online/environment-types": {
-      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-5505178199606845450@e34041abc646a537": {
-        "verdict": "drop",
-        "reason": "About planning the version 29 upgrade, not about the environment types themselves.",
-        "at": "2026-10-26T06:33:59.134Z",
-        "v": 2
-      },
-      "post/yzhums-com/67492@bca6abad2f1289d6": {
-        "verdict": "drop",
-        "reason": "A cumulative update summary; it only mentions environment management in passing.",
-        "at": "2026-10-26T06:33:59.134Z",
-        "v": 2
-      },
-      "post/yzhums-com/68406@7991135c406d59e7": {
-        "verdict": "drop",
-        "reason": "About scheduling the major update in the admin center, which is update management rather than environment types.",
-        "at": "2026-10-26T06:33:59.134Z",
-        "v": 2
-      },
-      "post/yzhums-com/70075@14d3e851d9723b1b": {
-        "verdict": "drop",
-        "reason": "A cumulative update and lifecycle summary, not about environment types.",
-        "at": "2026-10-26T06:33:59.134Z",
-        "v": 2
-      },
-      "post/yzhums-com/70491@1bf65f877633e733": {
-        "verdict": "drop",
-        "reason": "A cumulative update and build-number summary, not about environment types.",
-        "at": "2026-10-26T06:33:59.134Z",
-        "v": 2
-      },
-      "post/yzhums-com/70933@25b631702c11815c": {
-        "verdict": "keep",
-        "reason": "Explains preview sandbox environments and their limits, such as not being convertible to production, which is a property of a sandbox environment type.",
-        "at": "2026-10-26T06:33:59.134Z",
-        "v": 2
-      },
-      "post/yzhums-com/74594@eebfb3b066881121": {
-        "verdict": "keep",
-        "reason": "Directly compares production and sandbox environments, which is what this section documents.",
-        "at": "2026-10-26T06:33:59.134Z",
-        "v": 2
-      },
-      "video/_6bYqpKzL8s@169d0e70353523c7": {
-        "verdict": "keep",
-        "reason": "Shows preview sandbox environments and their limitations, a variant of the sandbox environment type.",
-        "at": "2026-10-26T06:33:59.134Z",
-        "v": 2
-      },
-      "video/q7ZokiKuhcw@7138f2a4d7842a94": {
-        "verdict": "drop",
-        "reason": "Its subject is company badges for identifying companies; environment type comes up only as a badge shape.",
-        "at": "2026-10-26T06:33:59.134Z",
-        "v": 2
-      }
-    },
-    "topic/dev-itpro/administration/understand-business-central-online/environment-types/demo-environments": {
-      "post/thinkaboutit-be/7443@f5b05f35d408ceaa": {
-        "verdict": "keep",
-        "reason": "It explains how a Business Central trial environment with the Cronus demo company is created, used and removed, which overlaps with what demo environments cover.",
-        "at": "2026-12-05T01:02:06.167Z",
-        "v": 2
-      },
-      "post/yzhums-com/72433@6dbd5776caa44a5c": {
-        "verdict": "keep",
-        "reason": "It shows how to create demo and trial Business Central tenants through MDX, which is directly about demo environments.",
-        "at": "2026-12-05T01:02:06.167Z",
         "v": 2
       }
     },
@@ -6886,88 +6808,100 @@
       }
     },
     "topic/dev-itpro/development/development-environment/work-in-sandboxes": {
-      "post/demiliani-com/12482@aab33521aaa79b76": {
-        "verdict": "keep",
-        "reason": "Explains how to update sandbox environments to preview versions for testing extensions.",
-        "at": "2026-12-10T01:05:21.905Z",
-        "v": 2
-      },
-      "post/demiliani-com/12613@ed76551f5854cf4c": {
-        "verdict": "keep",
-        "reason": "Covers early access preview sandboxes that partners use to test the next release.",
-        "at": "2026-12-10T01:05:21.905Z",
-        "v": 2
-      },
-      "post/demiliani-com/17552@6dc4bff2f13c4f79": {
-        "verdict": "keep",
-        "reason": "Explains a sandbox feature that temporarily matches the production database setup for testing.",
-        "at": "2026-12-10T01:05:21.905Z",
-        "v": 2
-      },
-      "post/gerardorenteria-blog/15213@fffc4f0168b68199": {
-        "verdict": "keep",
-        "reason": "A tool that cleans up and anonymizes data in copied environments, which is how sandboxes are usually prepared from production.",
-        "at": "2026-12-10T01:05:21.905Z",
-        "v": 2
-      },
-      "post/kauffmann-nl/8459@bd32ee5a9c254f22": {
+      "post/thinkaboutit-be/8077@0551cce490fc3dc9": {
         "verdict": "drop",
-        "reason": "The subject is installing the Agent Designer app, not working in sandboxes.",
-        "at": "2026-12-10T01:05:21.905Z",
+        "reason": "About admin center capacity and storage limits, an administration topic rather than working in sandboxes for development.",
+        "at": "2026-12-18T01:04:12.110Z",
         "v": 2
       },
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4170283845656390088@4c5f590b31047caf": {
+      "post/thinkaboutit-be/8111@77b0b12a763b2471": {
         "verdict": "keep",
-        "reason": "Explains that dev extensions now stay installed when sandboxes are updated, which matters directly for sandbox development.",
-        "at": "2026-12-10T01:05:21.905Z",
+        "reason": "Covers creating preview sandboxes for testing extensions before upgrade, which is part of sandbox use.",
+        "at": "2026-12-18T01:04:12.110Z",
         "v": 2
       },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/bcdb-restore-write-a-cloud-export-into-a-container/@1cadd61fd4a256a0": {
+      "post/thinkaboutit-be/8379@b8bab3a9dccf3787": {
         "verdict": "keep",
-        "reason": "A tool that restores cloud data into Docker container sandboxes used for development.",
-        "at": "2026-12-10T01:05:21.905Z",
+        "reason": "A sandbox feature for more accurate testing of extension performance during development.",
+        "at": "2026-12-18T01:04:12.110Z",
         "v": 2
       },
-      "post/thinkaboutit-be/8111@397f5eccd1f09338": {
+      "post/yzhums-com/67592@e0815c24845b33c2": {
         "verdict": "keep",
-        "reason": "Covers creating version 29.0 preview sandboxes and their limits.",
-        "at": "2026-12-10T01:05:21.905Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8379@3e0cb4be1dba17d5": {
-        "verdict": "keep",
-        "reason": "Explains matching production database settings in sandboxes for extension performance testing.",
-        "at": "2026-12-10T01:05:21.905Z",
-        "v": 2
-      },
-      "post/yzhums-com/67592@bbdce4f5fcb253e9": {
-        "verdict": "keep",
-        "reason": "Explains updating sandboxes to preview versions and what is required first.",
-        "at": "2026-12-10T01:05:21.905Z",
+        "reason": "Updating sandbox environments to preview versions to test extensions, which is part of working in sandboxes.",
+        "at": "2026-12-18T01:04:12.110Z",
         "v": 2
       },
       "post/yzhums-com/68438@a65235e0585ea4c3": {
         "verdict": "keep",
-        "reason": "Covers Early Access Preview sandbox environments for partners.",
-        "at": "2026-12-10T01:05:21.905Z",
+        "reason": "Early Access Preview sandbox environments that partners use for development testing.",
+        "at": "2026-12-18T01:04:12.110Z",
         "v": 2
       },
-      "post/yzhums-com/74594@eebfb3b066881121": {
+      "post/yzhums-com/74594@b5b8e2a5d04b6b58": {
         "verdict": "keep",
-        "reason": "Explains how sandboxes differ from production, including debugging and extension deployment.",
-        "at": "2026-12-10T01:05:21.905Z",
+        "reason": "Explains sandbox capabilities such as VS Code debugging and extension deployment compared with production.",
+        "at": "2026-12-18T01:04:12.110Z",
         "v": 2
       },
-      "post/yzhums-com/77070@e05570bb46fed031": {
+      "post/yzhums-com/77070@f8d909bc5e186f64": {
         "verdict": "keep",
-        "reason": "Explains the sandbox feature that matches production database settings for performance testing.",
-        "at": "2026-12-10T01:05:21.905Z",
+        "reason": "Covers matching a sandbox's database configuration to production for performance testing.",
+        "at": "2026-12-18T01:04:12.110Z",
         "v": 2
       },
       "video/qYW5wo0fKgA@6f9dd36dc1dd07ca": {
         "verdict": "keep",
         "reason": "Shows how to create and use Early Access Preview sandbox environments.",
-        "at": "2026-12-10T01:05:21.905Z",
+        "at": "2026-12-18T01:04:12.110Z",
+        "v": 2
+      },
+      "post/demiliani-com/12482@aab33521aaa79b76": {
+        "verdict": "keep",
+        "reason": "Updating sandboxes to preview versions to test extensions is about using sandbox environments for development.",
+        "at": "2026-12-18T01:04:16.811Z",
+        "v": 2
+      },
+      "post/demiliani-com/12613@896918ce39de8546": {
+        "verdict": "keep",
+        "reason": "Early access preview sandboxes for testing upcoming releases are a sandbox type relevant to development work.",
+        "at": "2026-12-18T01:04:16.811Z",
+        "v": 2
+      },
+      "post/demiliani-com/17552@ba9674a4dc68a78e": {
+        "verdict": "keep",
+        "reason": "A sandbox feature for realistic performance testing relates to working in sandboxes, though admin-oriented.",
+        "at": "2026-12-18T01:04:16.811Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/15213@fffc4f0168b68199": {
+        "verdict": "keep",
+        "reason": "Uses the environment-copy cleanup events that fire when creating sandbox copies, extending sandbox setup.",
+        "at": "2026-12-18T01:04:16.811Z",
+        "v": 2
+      },
+      "post/kauffmann-nl/8459@bd32ee5a9c254f22": {
+        "verdict": "drop",
+        "reason": "Subject is installing the Agent Designer app; the sandbox is only incidental.",
+        "at": "2026-12-18T01:04:16.811Z",
+        "v": 2
+      },
+      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4170283845656390088@13066a928526ed00": {
+        "verdict": "keep",
+        "reason": "Dev extensions persisting through sandbox updates directly affects developing in sandboxes.",
+        "at": "2026-12-18T01:04:16.811Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/bcdb-restore-write-a-cloud-export-into-a-container/@1cadd61fd4a256a0": {
+        "verdict": "keep",
+        "reason": "Tool restores cloud data into Docker container sandboxes, working with container-based development environments.",
+        "at": "2026-12-18T01:04:16.811Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7930@ca4882fa30bfeddb": {
+        "verdict": "drop",
+        "reason": "About major release rollout pauses and update scheduling; sandbox testing is only a passing recommendation.",
+        "at": "2026-12-18T01:04:16.811Z",
         "v": 2
       }
     },
@@ -10588,52 +10522,64 @@
       }
     },
     "topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client/performance-profiler": {
-      "post/duiliotacconi-com/1694@8bc3718f037619c5": {
+      "post/duiliotacconi-com/1694@37458d24b3400b11": {
         "verdict": "keep",
-        "reason": "Covers SQL statement collection shown in the in-client Performance Profiler and importing profiles into it.",
-        "at": "2026-10-26T08:18:26.292Z",
+        "reason": "Covers SQL statement collection in in-client and scheduled performance profiles, which is a profiler feature.",
+        "at": "2026-12-18T01:04:11.963Z",
         "v": 2
       },
-      "post/yzhums-com/41471@6e8418b7aba2d775": {
+      "post/yzhums-com/41471@c7a4cdc68acd9159": {
         "verdict": "keep",
-        "reason": "Uses the in-client profiler's active app list and call tree to find which custom code runs, a practical use of this tool.",
-        "at": "2026-10-26T08:18:26.292Z",
+        "reason": "Describes using the in-client AL profiler's active apps list and call tree to find custom code that runs.",
+        "at": "2026-12-18T01:04:11.963Z",
         "v": 2
       },
-      "post/yzhums-com/67392@cc381d61e505ae38": {
+      "post/yzhums-com/67392@058a56087100a706": {
         "verdict": "keep",
-        "reason": "Covers SQL call visibility in the in-client profiler and the scheduled profiles overview.",
-        "at": "2026-10-26T08:18:26.292Z",
+        "reason": "Covers SQL call information in the in-client profiler and in the scheduled profiles overview.",
+        "at": "2026-12-18T01:04:11.963Z",
         "v": 2
       },
-      "post/yzhums-com/68765@0966df8884ab3da6": {
+      "post/yzhums-com/68765@203e835e6027b1df": {
         "verdict": "keep",
-        "reason": "Blog series on how the in-client Performance Profiler has changed across releases: sampling intervals, schedules and SQL calls.",
-        "at": "2026-10-26T08:18:26.292Z",
+        "reason": "Blog series on how the in-client performance profiler has changed, including sampling intervals, schedules and SQL calls.",
+        "at": "2026-12-18T01:04:11.963Z",
         "v": 2
       },
-      "video/0qt0Zy9ZsRo@5c97f66947819da7": {
-        "verdict": "keep",
-        "reason": "Demonstrates in-client profiler scheduled profiles and the Performance Profiles page.",
-        "at": "2026-10-26T08:18:26.292Z",
-        "v": 2
-      },
-      "video/B8PLDeZ73Y4@3beab67a4c30a3e3": {
-        "verdict": "keep",
-        "reason": "Compares the AL/Performance Profiler and scheduled profiler with snapshot debugging and explains when to use each.",
-        "at": "2026-10-26T08:18:26.292Z",
-        "v": 2
-      },
-      "video/UFLo2XGGS14@9ca37da61d82c657": {
+      "post/yzhums-com/77070@f8d909bc5e186f64": {
         "verdict": "drop",
-        "reason": "Its subject is MCP-based agentic development tooling in VS Code, not the in-client Performance Profiler.",
-        "at": "2026-10-26T08:18:26.292Z",
+        "reason": "About sandbox database configuration and the Performance Toolkit, not the Performance Profiler.",
+        "at": "2026-12-18T01:04:11.963Z",
         "v": 2
       },
-      "video/ZKq0hc04f-s@0021c479cf5ded0d": {
+      "video/0qt0Zy9ZsRo@53c6f4e4b683e0d0": {
         "verdict": "keep",
-        "reason": "Demonstrates capturing SQL calls in the in-client profiler and in schedule profiles.",
-        "at": "2026-10-26T08:18:26.292Z",
+        "reason": "Shows scheduled profiles and call tree analysis in the in-client performance profiler.",
+        "at": "2026-12-18T01:04:11.963Z",
+        "v": 2
+      },
+      "video/1xdpUmeun-s@45bb85301e74c2d0": {
+        "verdict": "keep",
+        "reason": "Mainly about AL runtime performance, but one of the topics it shows is the sampling profiler tool.",
+        "at": "2026-12-18T01:04:11.963Z",
+        "v": 2
+      },
+      "video/B8PLDeZ73Y4@e5e121fea36ee36d": {
+        "verdict": "keep",
+        "reason": "Compares snapshot debugging with the AL profiler, including the Performance Profiler and scheduled profiler.",
+        "at": "2026-12-18T01:04:11.963Z",
+        "v": 2
+      },
+      "video/M1S2_bgLd3Q@f03840388c935358": {
+        "verdict": "keep",
+        "reason": "Includes SQL call information in performance profiles as one of the features shown.",
+        "at": "2026-12-18T01:04:11.963Z",
+        "v": 2
+      },
+      "video/ZKq0hc04f-s@3772465afb70de9e": {
+        "verdict": "keep",
+        "reason": "Shows SQL call capture in the in-client performance profiler and in scheduled profiles.",
+        "at": "2026-12-18T01:04:11.963Z",
         "v": 2
       }
     },
@@ -10954,170 +10900,134 @@
     "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al": {
       "post/aardvarklabs-blog/3060@495bc3969b0bf6e5": {
         "verdict": "drop",
-        "reason": "About using Copilot Chat to draft requirements and designs, not about building agents in AL.",
-        "at": "2026-11-30T15:05:23.301Z",
+        "reason": "About AI-assisted requirements and design work, not about building Business Central agents in AL.",
+        "at": "2026-12-18T01:04:13.183Z",
         "v": 2
       },
       "post/bertverbeek-nl/1272@5592e82161ab5c60": {
         "verdict": "keep",
-        "reason": "Covers creating and registering agents in AL code with IAgentFactory, IAgentMetadata and setup pages.",
-        "at": "2026-11-30T15:05:23.301Z",
+        "reason": "Shows how to create and register agents in AL code with IAgentFactory, IAgentMetadata and setup pages.",
+        "at": "2026-12-18T01:04:13.183Z",
+        "v": 2
+      },
+      "post/demiliani-com/12644@6b928145814d24eb": {
+        "verdict": "keep",
+        "reason": "Covers debugging agent sessions from VS Code, a developer tool for agents built in AL.",
+        "at": "2026-12-18T01:04:13.183Z",
+        "v": 2
+      },
+      "post/demiliani-com/13512@d4de53ff1d4f62bf": {
+        "verdict": "drop",
+        "reason": "The MCP server is for AI coding assistants doing AL dev tasks, not for building Business Central agents in AL.",
+        "at": "2026-12-18T01:04:13.183Z",
         "v": 2
       },
       "post/demiliani-com/13814@b321b022dd9d092d": {
         "verdict": "keep",
-        "reason": "Covers new Agent codeunit methods (SetModelId, GetModelId) for choosing an agent's model from AL.",
-        "at": "2026-11-30T15:05:23.301Z",
+        "reason": "Covers Agent codeunit methods like SetModelId, used to set an agent's model from AL code.",
+        "at": "2026-12-18T01:04:13.183Z",
         "v": 2
       },
       "post/demiliani-com/13982@a0a946e5701b63bc": {
         "verdict": "drop",
-        "reason": "General opinion piece on the costs of AI-assisted coding, not on building agents in AL.",
-        "at": "2026-11-30T15:05:23.301Z",
+        "reason": "General essay on the costs of AI coding help, unrelated to coding agents in AL.",
+        "at": "2026-12-18T01:04:13.183Z",
         "v": 2
       },
       "post/demiliani-com/17529@02197b3ab0ee6596": {
         "verdict": "keep",
-        "reason": "Book announcement that includes custom agent design with AL among its chapters.",
-        "at": "2026-11-30T15:05:23.301Z",
+        "reason": "The book includes chapters on designing custom agents and building AI in AL, which fits this section.",
+        "at": "2026-12-18T01:04:13.183Z",
         "v": 2
       },
       "post/dvlprlife-com/https://www.dvlprlife.com/2026/08/enhance-your-al-development-with-the-al-mcp-server/@9a731a62b40514dc": {
         "verdict": "drop",
-        "reason": "About the AL MCP server for AI coding assistants, not about building Business Central agents.",
-        "at": "2026-11-30T15:05:23.301Z",
+        "reason": "About an MCP server that lets GitHub Copilot build AL projects, not about building Business Central agents.",
+        "at": "2026-12-18T01:04:13.183Z",
+        "v": 2
+      },
+      "post/freddysblog/https://freddysblog.com/2026/08/15/the-engineering-stairway-to-heaven@b352ad4f17b984cc": {
+        "verdict": "drop",
+        "reason": "General essay on AI engineering practice, not about coding Business Central agents in AL.",
+        "at": "2026-12-18T01:04:13.183Z",
         "v": 2
       },
       "post/katson-com/4756@fe746a1e7d77237d": {
         "verdict": "drop",
-        "reason": "A method for developing extensions with AI coding agents, not for building agents in AL.",
-        "at": "2026-11-30T15:05:23.301Z",
+        "reason": "A method for building extensions with AI coding assistants; the agents are the dev tools, not the Business Central agent feature.",
+        "at": "2026-12-18T01:04:13.183Z",
+        "v": 2
+      },
+      "post/katson-com/5556@11460e7b730c7b8f": {
+        "verdict": "drop",
+        "reason": "About building copilots with PromptDialog and System.AI, which other copilot docs cover, not agents.",
+        "at": "2026-12-18T01:04:13.183Z",
+        "v": 2
+      },
+      "post/kauffmann-nl/8436@dcacce7d8104b983": {
+        "verdict": "keep",
+        "reason": "Covers turning a designed agent into AL code using the Agent template, which is what this section documents.",
+        "at": "2026-12-18T01:04:23.910Z",
         "v": 2
       },
       "post/kine-cz/https://blog.kine.cz/posts/bcdevelopmentserie-02/@6693f9aeca20750b": {
         "verdict": "drop",
-        "reason": "General guidance on using AI tools for BC development, not on building agents in AL.",
-        "at": "2026-11-30T15:05:23.301Z",
+        "reason": "About using AI tools to help write BC code, not about building Business Central agents in AL.",
+        "at": "2026-12-18T01:04:23.910Z",
         "v": 2
       },
       "post/kine-cz/https://blog.kine.cz/posts/bcdevelopmentserie-02b/@a9590d7030e3dc3d": {
         "verdict": "drop",
-        "reason": "About quality risks in AI-generated AL code, not about building agents in AL.",
-        "at": "2026-11-30T15:05:23.301Z",
+        "reason": "About checking the quality of AI-generated AL code, not about coding BC agents.",
+        "at": "2026-12-18T01:04:23.910Z",
         "v": 2
       },
       "post/nataliekarolak-com/3995@86d3d7fd9a3178df": {
         "verdict": "drop",
-        "reason": "Broad BC 28 developer roundup whose agent mention is about AI coding agents and BC-Bench, not the agent SDK.",
-        "at": "2026-11-30T15:05:23.301Z",
+        "reason": "A BC 28 developer roundup whose 'AL coding agents' means AI coding assistants measured by BC-Bench, not agents built in AL.",
+        "at": "2026-12-18T01:04:23.910Z",
         "v": 2
       },
       "post/olofsimren-com/3653@e7fefac5ccde599a": {
         "verdict": "drop",
-        "reason": "Vibe-coding case study of an audit extension; the subject is AI-assisted coding, not building agents.",
-        "at": "2026-11-30T15:05:23.301Z",
+        "reason": "A vibe-coded audit extension; its subject is AI-assisted development, not Business Central agents.",
+        "at": "2026-12-18T01:04:23.910Z",
         "v": 2
       },
       "post/sshadows-dk/https://sshadows.dk/blog/al-lsp-for-agents/@a85ba20998c1c74a": {
         "verdict": "drop",
-        "reason": "Language-server tooling for AI coding assistants, not for building agents in AL.",
-        "at": "2026-11-30T15:05:23.301Z",
+        "reason": "Language-server tools for AI coding assistants, not for building BC agents in AL.",
+        "at": "2026-12-18T01:04:23.910Z",
         "v": 2
       },
       "post/stefanmaron-com/https://stefanmaron.com/posts/al-development-claude-code-multi-agent-workflow/@b67dc43eb2f9705d": {
         "verdict": "drop",
-        "reason": "Multi-agent workflow with Claude Code for AL development, not about building agents in BC.",
-        "at": "2026-11-30T15:05:23.301Z",
+        "reason": "A multi-agent Claude Code workflow for writing AL, not about coding Business Central agents.",
+        "at": "2026-12-18T01:04:23.910Z",
         "v": 2
       },
       "post/stefanmaron-com/https://stefanmaron.com/posts/bc-code-atlas-grounded-search-for-agents/@2a63431a53ddd0cd": {
         "verdict": "drop",
-        "reason": "MCP server that gives coding assistants BC source search, not about building agents in AL.",
-        "at": "2026-11-30T15:05:23.301Z",
+        "reason": "An MCP source-search tool for AI coding assistants, unrelated to building BC agents.",
+        "at": "2026-12-18T01:04:23.910Z",
         "v": 2
       },
       "post/stefanmaron-com/https://stefanmaron.com/posts/claude-code-dev-container-al/@9d6f8403875c1881": {
         "verdict": "drop",
-        "reason": "About a Claude Code dev container for writing AL, not about building Business Central agents in AL.",
-        "at": "2026-11-30T15:05:23.646Z",
+        "reason": "A dev container setup for Claude Code, with nothing on Business Central agents.",
+        "at": "2026-12-18T01:04:23.910Z",
         "v": 2
       },
       "post/stefanmaron-com/https://stefanmaron.com/posts/claude-code-standalone-docker-sandbox/@d26fec2dbf7f1670": {
         "verdict": "drop",
-        "reason": "Sandboxing Claude Code in Docker is about AI coding assistants, not about coding BC agents.",
-        "at": "2026-11-30T15:05:23.646Z",
+        "reason": "Docker sandboxing for Claude Code, not about agents built in AL.",
+        "at": "2026-12-18T01:04:23.910Z",
         "v": 2
       },
       "post/vjeko-com/https://vjeko.com/2026/06/07/from-beep-to-empty-seat-the-six-levels-of-self-driving-code/@6ae9e0614597ffbc": {
         "verdict": "drop",
-        "reason": "General essay on autonomy levels of agentic coding, not BC agent development.",
-        "at": "2026-11-30T15:05:23.646Z",
-        "v": 2
-      },
-      "post/vjeko-com/https://vjeko.com/2026/07/22/what-youre-actually-saying-when-you-say-ai-doesnt-work/@17cb200d6d4e65cf": {
-        "verdict": "drop",
-        "reason": "Discusses AI-assisted engineering discipline, not building BC agents in AL.",
-        "at": "2026-11-30T15:05:23.646Z",
-        "v": 2
-      },
-      "post/vondervoort-be/130@80f191b9b56f9b87": {
-        "verdict": "drop",
-        "reason": "Code analyzer project; AI assistant integration is incidental, not BC agent coding.",
-        "at": "2026-11-30T15:05:23.646Z",
-        "v": 2
-      },
-      "post/vondervoort-be/147@99d92e66e963843b": {
-        "verdict": "drop",
-        "reason": "ALCops analyzers with MCP server for coding assistants; not about coding BC agents.",
-        "at": "2026-11-30T15:05:23.646Z",
-        "v": 2
-      },
-      "post/waldo-be/318755@62d8c4b8300aea40": {
-        "verdict": "drop",
-        "reason": "AL test runner debugged with AI coding agents; subject is not BC agent development.",
-        "at": "2026-11-30T15:05:23.646Z",
-        "v": 2
-      },
-      "post/wingate365-com/https://blog.wingate365.com/2026/10/directions-emea-2026-paris-the-consultant-zone-and-two-panels.html@b05d0c2fabe45625": {
-        "verdict": "drop",
-        "reason": "Conference announcement on AI prompts and consultant roles, not BC agent coding.",
-        "at": "2026-11-30T15:05:23.646Z",
-        "v": 2
-      },
-      "post/yzhums-com/71363@49fdd2195a46cc2d": {
-        "verdict": "keep",
-        "reason": "Covers the new Agent template for AL projects used to start coding BC agents.",
-        "at": "2026-11-30T15:05:23.646Z",
-        "v": 2
-      },
-      "video/EwN3xb2q7vE@026d8348b84608e2": {
-        "verdict": "keep",
-        "reason": "Demonstrates coding BC agents in AL: factory, metadata, task execution interfaces and tasks API.",
-        "at": "2026-11-30T15:05:23.646Z",
-        "v": 2
-      },
-      "video/MNwTt06ZxwY@84b9b76fb70d705a": {
-        "verdict": "keep",
-        "reason": "Covers AL agent template, factory/metadata interfaces, task execution and agent testing in AL.",
-        "at": "2026-11-30T15:05:23.646Z",
-        "v": 2
-      },
-      "video/nbGw2g3KMXI@61321df23330d53b": {
-        "verdict": "keep",
-        "reason": "Shows building custom agents in AL with factory codeunit, task builder, and AL agent project template.",
-        "at": "2026-11-30T15:05:23.646Z",
-        "v": 2
-      },
-      "video/WjFx9yYf1js@7a24bb789c86b0e4": {
-        "verdict": "drop",
-        "reason": "About vibe coding risks, not building BC agents in AL.",
-        "at": "2026-11-30T15:05:23.646Z",
-        "v": 2
-      },
-      "video/xqwJTCPD9tA@30b12bb0b359b50c": {
-        "verdict": "drop",
-        "reason": "Integration design patterns using AI coding agents as helpers; not about coding BC agents.",
-        "at": "2026-11-30T15:05:23.646Z",
+        "reason": "General essay on how much autonomy AI coding agents should have, not about Business Central agents in AL.",
+        "at": "2026-12-18T01:04:23.910Z",
         "v": 2
       }
     },

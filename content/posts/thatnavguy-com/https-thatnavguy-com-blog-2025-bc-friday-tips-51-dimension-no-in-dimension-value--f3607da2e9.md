@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T01:58:57.907Z"
   flags: []
 generated:
-  at: "2026-12-15T00:16:07.874Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -97,13 +97,13 @@ links:
       label: possibly related
       why: both name Page 118 "General Ledger Setup"
       by: code
-    - to: post/yzhums-com/77601
-      title: "Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?"
+    - to: post/duiliotacconi-com/2290
+      title: Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application
       label: possibly related
       why: both name Page 118 "General Ledger Setup"
       by: code
-    - to: video/kuKwjRyNcoE
-      title: Ensure Consistency in Journals With Journal Check
+    - to: post/yzhums-com/77601
+      title: "Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?"
       label: possibly related
       why: both name Page 118 "General Ledger Setup"
       by: code
@@ -176,8 +176,8 @@ No source states these links: they share an object, a model read them, or a pers
 - [Control When People Can Post to the General Ledger](../../videos/5zXQ_aIT03s.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Design details - Searching for dimension combinations](https://learn.microsoft.com/dynamics365/business-central/design-details-searching-for-dimension-combinations) — possibly related: names Table 349 "Dimension Value"
 - [Dynamics 365 Business Central – Why isn’t Payment Tolerance being taken automatically in the Cash Receipt Journal?](../../posts/thedynamicsexplorer-com/37202.md) — possibly related: both name Page 118 "General Ledger Setup"
+- [Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application](../../posts/duiliotacconi-com/2290.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?](../../posts/yzhums-com/77601.md) — possibly related: both name Page 118 "General Ledger Setup"
-- [Ensure Consistency in Journals With Journal Check](../../videos/kuKwjRyNcoE.md) — possibly related: both name Page 118 "General Ledger Setup"
 
 ## Context
 

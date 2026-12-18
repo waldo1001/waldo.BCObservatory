@@ -4,13 +4,12 @@
   "title": "Complete the AL feature design maps and cross-domain links",
   "repo": "microsoft/BCQuality",
   "systems_joined": [],
-  "summary": "Added 12 new feature-design maps with examples covering document posting, cross-process fields, approvals, pricing, migration, printing and finance scenarios. Cross-domain links restored now that referenced targets exist.",
+  "summary": "Adds the 12 remaining feature-design maps and rules to BCQuality, covering document posting, cross-process fields, approvals, pricing, migration, printing, finance and changes to shipped features. Restores cross-domain links from data-modeling and finance articles now that their targets exist, and updates the usage guide.",
   "key_points": [
-    "12 feature-design maps added for common Business Central development scenarios",
-    "Each map includes bad and good code examples demonstrating patterns",
-    "Covers critical areas: custom approvals, document posting, field propagation, pricing rules, data migration, printing and GL account determination",
-    "Cross-domain links restored connecting feature designs to related data-modeling and finance knowledge",
-    "Improves guidance for AL developers building extensions"
+    "12 new feature-design articles for planning common AL extension scenarios",
+    "Four rules (approval status responses, approval entry argument, dimension sources, workflow template) include bad and good AL examples",
+    "Existing data-modeling, finance and finance-extensions articles gain links to the new feature-design content",
+    "docs/using-bcquality.md updated to reflect the feature-design maps"
   ],
   "change_kind": "feature",
   "behavior_change": false,

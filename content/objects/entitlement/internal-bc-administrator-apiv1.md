@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:56:36.544Z"
+  at: "2026-12-18T00:56:46.694Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 5aa93de14f9e8c2ff2b018bda82c8e76dc2ff4b83ce183635b7d033e1f0982a4
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/Apps/W1/APIV1/app/src/Entitlements/InternalBCAdministratorAPIV1.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Apps/W1/APIV1/app/src/Entitlements/InternalBCAdministratorAPIV1.Entitlement.al
     title: src/Apps/W1/APIV1/app/src/Entitlements/InternalBCAdministratorAPIV1.Entitlement.al (releases/29.x)
     date: null
-    commit: fd7800f4221d4716ae7eeb5e342a4fab101b5de6
+    commit: 194aaea836aeda93b83a145df699a301ed7038f1
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Entitlement "Internal BC Administrator APIV1" in APIV1 (Microsoft.API.V1). Introduced in BC29, still in BC30.
 
-APIV1 · Microsoft.API.V1 · BC29-30 · [source at fd7800f4](https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/Apps/W1/APIV1/app/src/Entitlements/InternalBCAdministratorAPIV1.Entitlement.al) · facts from BC29
+APIV1 · Microsoft.API.V1 · BC29-30 · [source at 194aaea8](https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Apps/W1/APIV1/app/src/Entitlements/InternalBCAdministratorAPIV1.Entitlement.al) · facts from BC29
 
 ## Across versions
 

@@ -3,21 +3,21 @@
     7,
     [
       1,
-      "fd7800f4221d4716ae7eeb5e342a4fab101b5de6",
+      "194aaea836aeda93b83a145df699a301ed7038f1",
       "5",
-      "fd7800f4221d4716ae7eeb5e342a4fab101b5de6",
+      "194aaea836aeda93b83a145df699a301ed7038f1",
       "5"
     ]
   ],
   "schema": "bcobs-field-docs@1",
   "major": "29",
   "stats": {
-    "tooltips": 18994,
-    "bound": 12890,
+    "tooltips": 18995,
+    "bound": 12891,
     "unparsed": 3003,
     "unmatched": 3101,
     "tables": 1097,
-    "fields": 9068
+    "fields": 9069
   },
   "tables": {
     "table/4": {
@@ -29469,12 +29469,12 @@
         "control": "Amount without VAT (LCY)"
       },
       "Anti-Corruption Attestation": {
-        "tooltip": "Specifies whether you accepted the anti-corruption attestation.",
+        "tooltip": "Specifies whether users can attest that expenses comply with anti-corruption rules. A statement is required when they attest.",
         "page": "page/6910",
         "control": "Anti-Corruption Attestation"
       },
       "Anti-Corruption Description": {
-        "tooltip": "Specifies details that explain the anti-corruption attestation when required.",
+        "tooltip": "Specifies the statement explaining the anti-corruption attestation.",
         "page": "page/6910",
         "control": "Anti-Corruption Description"
       },
@@ -30090,7 +30090,7 @@
         "control": "Anti-Corruption Attestation"
       },
       "Anti-Corruption Description": {
-        "tooltip": "Specifies additional details for the anti-corruption attestation.",
+        "tooltip": "Specifies the statement explaining the anti-corruption attestation.",
         "page": "page/6998",
         "control": "Anti-Corruption Description"
       },
@@ -30879,6 +30879,11 @@
       }
     },
     "table/6930": {
+      "Allow Interim Approvers": {
+        "tooltip": "Specifies whether expense submitters can assign interim approvers to expense reports.",
+        "page": "page/6991",
+        "control": "Allow Interim Approvers"
+      },
       "Custom Notif. Formula": {
         "tooltip": "Specifies a date formula for the next reminder date, based on the last reminder run, such as 1D (one day), 1W (one week), or 1M (one month). A result on or before the last run date is moved to the following day.",
         "page": "page/6991",
@@ -30905,7 +30910,7 @@
         "control": "Enable Agent"
       },
       "Enable Anti-Corp. Statement": {
-        "tooltip": "Specifies whether users must confirm an anti-corruption attestation before submitting expenses.",
+        "tooltip": "Specifies whether users can attest that expenses comply with anti-corruption rules. A statement is required when they attest.",
         "page": "page/6991",
         "control": "Enable Anti-Corp. Statement"
       },

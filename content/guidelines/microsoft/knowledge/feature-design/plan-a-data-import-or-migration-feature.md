@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:11:31.754Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 235dac8e45d88b02be349da6ff7f9e628dccbc34
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/300
 repo_path: microsoft/knowledge/feature-design/plan-a-data-import-or-migration-feature.md
 layer: microsoft
 kind: rule
@@ -109,6 +110,10 @@ Read the file with a hand-written parser, insert each row into the real table wi
 
 - [Data exchange framework](https://learn.microsoft.com/dynamics365/business-central/across-about-the-data-exchange-framework).
 - [Configuration packages](https://learn.microsoft.com/dynamics365/business-central/admin-how-to-prepare-a-configuration-package).
+
+## Changed by
+
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 
 ---
 

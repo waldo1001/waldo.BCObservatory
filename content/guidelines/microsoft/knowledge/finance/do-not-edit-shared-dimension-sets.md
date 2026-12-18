@@ -19,7 +19,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:16:30.314Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: ba102f983679c0e94a3a08bddff0e0e4ced11e7a
@@ -41,6 +41,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/300
     - change/bcquality/57
 repo_path: microsoft/knowledge/finance/do-not-edit-shared-dimension-sets.md
 layer: microsoft
@@ -100,6 +101,7 @@ See sample: [`do-not-edit-shared-dimension-sets.bad.al`](https://github.com/micr
 
 ## Changed by
 
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 - [#57 Add source-verified Finance knowledge and review domain](../../../../changes/bcquality/57.md), 2026-09-21
 
 ---

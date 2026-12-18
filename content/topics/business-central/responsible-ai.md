@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -151,6 +151,7 @@ links:
     - video/oFG9gBkd2NU
   posts:
     - post/demiliani-com/17653
+    - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
   guidelines: []
   changes:
     - change/bcapps/10408
@@ -167,7 +168,7 @@ coverage:
   learn: 15
   code: 0
   video: 4
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: dee924cf32bbd2c6aa7b572757816fe90f49498e6b1bee66071818cee41bd7e1
@@ -227,6 +228,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14784 [Payables Agent] Enable V2 preview for shared production tenant](../../changes/bcapps/14784.md) (code change): "No automatic V2 activation, schema changes, or permission modifications"
 - [#14848 Payables Agent V2: make Item References read-only for the agent](../../changes/bcapps/14848.md) (code change): "Task pass rate improved from 14% to 53% in full eval run"
 - [Fewer tools, better agents: curating the Dynamics 365 Business Central MCP catalog.](../../posts/demiliani-com/17653.md) (community post): "large catalogs with auto-discovery fail as both security and decision-making surfaces"
+- [Can an AI model be brainwashed?](../../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (community post): "AI models can be manipulated through training data or fine-tuning to exhibit hidden behaviors or biased outputs"
 - [What's New: Testing Copilot in Business Central (2024 release wave 2)](../../videos/eA7CENx7se0.md) (video): "responsible ai; test automation; external evaluation with Azure AI Studio"
 - [What's New: Designing and Developing Generative AI Experiences for Your Apps (2023 Release Wave 2)](../../videos/lNASlydCidI.md) (video): "Responsible AI Principles and Guidelines; AI-generated Content Disclaimer on Output Screens"
 - [Introducing: AI-Powered Analysis with Copilot (2024 release wave 1)](../../videos/mHrY_OI0qNo.md) (video): "Data Privacy in Analysis Assist; Responsible AI and data safety"

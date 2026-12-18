@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15418",
+  "input_hash": "12ef488732a5f8b3f7df84497f949dde2a1f091cbdb125c03dcf4dff24fa2298",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-18T01:05:27.024Z",
+  "issues": [
+    "Content matches the description; 'repeating the last date' slightly simplifies 'order line's current shipment date' but is consistent with the example."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.028157,
+    "changes_in_call": 6
+  }
+}

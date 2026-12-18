@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:13:51.219Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 4ab234b7b5bcd54a97b1d560b03aa2d562661b4e
@@ -43,7 +43,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/300
   related:
     - to: object/table/7000
       title: table 7000 "Price List Header"
@@ -199,6 +200,10 @@ Subscribe to `OnUpdateUnitPriceOnBeforeFindPrice` with `IsHandled` and compute t
 - [table 7012 "Purchase Price"](../../../../objects/table/7012.md) (possibly related: a code span names it)
 - [enum 7011 "Price Calculation Handler"](../../../../objects/enum/7011.md) (possibly related: a code span names it)
 - [table 7022 "Price Worksheet Line"](../../../../objects/table/7022.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 
 ---
 

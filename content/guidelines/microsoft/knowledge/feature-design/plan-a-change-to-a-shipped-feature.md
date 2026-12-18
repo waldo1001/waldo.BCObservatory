@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:13:30.948Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 9a1cd84c9b2af0298320184d1b5319394a397e78
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/300
 repo_path: microsoft/knowledge/feature-design/plan-a-change-to-a-shipped-feature.md
 layer: microsoft
 kind: rule
@@ -112,6 +113,10 @@ Change the option field to a code field in place, rename the event parameter tha
 - [Upgrading extensions: installation and upgrade codeunits (training)](https://learn.microsoft.com/en-us/training/modules/easy-application-upgrade/3-installation-upgrade-codeunits).
 - [Transferring data with DataTransfer](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-data-transfer).
 - [Deprecate external business events](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-deprecate-external-business-events).
+
+## Changed by
+
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 
 ---
 

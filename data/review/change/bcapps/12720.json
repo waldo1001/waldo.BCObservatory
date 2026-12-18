@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/12720",
+  "input_hash": "314e1d4f6ce084568dd12a79c75a0d55bc0a3e08303523594c17aa7afe7a928a",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-18T01:05:21.247Z",
+  "issues": [
+    "The page says the files match W1 exactly or without variation, but the description only claims compiler-token equivalence.",
+    "The key points repeat each other and never say which files were removed."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022673,
+    "changes_in_call": 6
+  }
+}

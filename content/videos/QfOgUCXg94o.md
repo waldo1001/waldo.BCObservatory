@@ -21,7 +21,7 @@ review:
   at: "2026-10-07T23:05:07.368Z"
   flags: []
 generated:
-  at: "2026-12-15T00:56:01.681Z"
+  at: "2026-12-18T01:01:44.504Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -97,6 +97,11 @@ links:
   posts: []
   guidelines: []
   related:
+    - to: post/duiliotacconi-com/2290
+      title: Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application
+      label: possibly related
+      why: both name Table 7312 "Warehouse Entry"
+      by: code
     - to: https://learn.microsoft.com/dynamics365/business-central/inventory-powerbi-app-semantic-model
       title: Power BI Inventory app semantic model
       label: possibly related
@@ -275,6 +280,7 @@ As heard in the captions. A name that matches one object page by exact type and 
 
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
+- [Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application](../posts/duiliotacconi-com/2290.md) — possibly related: both name Table 7312 "Warehouse Entry"
 - [Power BI Inventory app semantic model](https://learn.microsoft.com/dynamics365/business-central/inventory-powerbi-app-semantic-model) — possibly related: names Table 7312 "Warehouse Entry"
 - [Set Up Company Configuration Packages](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/set-up-standard-company-configuration-packages) — possibly related: names Table 5769 "Warehouse Setup"
 - [What's New: Project and Service Management (2024 release wave 1)](../videos/pEXl-POet_4.md) — possibly related: both name Table 7312 "Warehouse Entry"

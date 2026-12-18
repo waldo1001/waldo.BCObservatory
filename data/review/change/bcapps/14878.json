@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14878",
+  "input_hash": "26a2d53864a48f1cd5b09b0820c87c446730e40d5b41a2710fd6eb1b2bc69a66",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-18T01:05:27.024Z",
+  "issues": [
+    "Accurate; the fix also covers the case where the caller's filter leaves no lines, which the summary does not mention but is not wrong."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.028157,
+    "changes_in_call": 6
+  }
+}

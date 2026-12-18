@@ -18,7 +18,7 @@ review:
   at: "2026-10-07T23:08:22.985Z"
   flags: []
 generated:
-  at: "2026-12-10T01:03:07.623Z"
+  at: "2026-12-18T01:01:44.504Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -106,6 +106,11 @@ links:
       label: possibly related
       why: both name Page 118 "General Ledger Setup"
       by: code
+    - to: post/duiliotacconi-com/2290
+      title: Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application
+      label: possibly related
+      why: both name Page 118 "General Ledger Setup"
+      by: code
     - to: post/yzhums-com/77601
       title: "Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?"
       label: possibly related
@@ -113,11 +118,6 @@ links:
       by: code
     - to: video/lcu53ikOk7s
       title: Safeguard G/L Accounts From Deletion
-      label: possibly related
-      why: both name Page 118 "General Ledger Setup"
-      by: code
-    - to: video/yLKISB83KW8
-      title: Set Up Your Local Currency (2024)
       label: possibly related
       why: both name Page 118 "General Ledger Setup"
       by: code
@@ -245,6 +245,6 @@ No source states these links: they share an object, a model read them, or a pers
 - [Comparing Segment and Dimension Setup between Dynamics GP and Dynamics Business Central (2024)](../videos/V2mfuDh8Kfk.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Control When People Can Post to the General Ledger](../videos/5zXQ_aIT03s.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Dynamics 365 Business Central – Why isn’t Payment Tolerance being taken automatically in the Cash Receipt Journal?](../posts/thedynamicsexplorer-com/37202.md) — possibly related: both name Page 118 "General Ledger Setup"
+- [Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application](../posts/duiliotacconi-com/2290.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?](../posts/yzhums-com/77601.md) — possibly related: both name Page 118 "General Ledger Setup"
 - [Safeguard G/L Accounts From Deletion](../videos/lcu53ikOk7s.md) — possibly related: both name Page 118 "General Ledger Setup"
-- [Set Up Your Local Currency (2024)](../videos/yLKISB83KW8.md) — possibly related: both name Page 118 "General Ledger Setup"

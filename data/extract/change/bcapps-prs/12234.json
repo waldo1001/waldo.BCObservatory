@@ -9,11 +9,10 @@
   ],
   "summary": "Five manufacturing reports receive new body-only Word layouts while their existing layouts are marked obsolete for removal in version 30.0, with no change to default behavior since Excel remains the default.",
   "key_points": [
-    "New WordBody layouts added for Capacity Task List, Inventory Valuation WIP, Prod Order Shortage List, Quantity Explosion of BOM, and Subcontractor Dispatch List reports",
-    "Existing Word layouts wrapped in CLEAN30 conditional and marked ObsoleteState Pending with tag 30.0",
-    "Default rendering layout and Excel layouts unchanged, so current users see no behavior change",
-    "Partners with derived layouts receive compile warnings and should migrate before the 30.0 cleanup",
-    "New designs enhance layout modernization for manufacturing internal reporting"
+    "New WordBody layouts with body-only docx files added for Capacity Task List, Inventory Valuation - WIP, Prod. Order - Shortage List, Quantity Explosion of BOM and Subcontractor - Dispatch List",
+    "Existing Word layouts wrapped in #if not CLEAN30 and marked ObsoleteState Pending with tag 30.0",
+    "Default rendering layout and Excel layouts unchanged; all five reports keep Excel as default",
+    "Partners with derived layouts get a compile warning and should move to the body layout before the 30.0 cleanup"
   ],
   "change_kind": "obsoletion",
   "behavior_change": false,

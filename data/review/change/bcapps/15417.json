@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/15417",
+  "input_hash": "c1a55fdc4ef8d5f2217a8a3e64f76e7e6e196a86f669b1504c5adf315df570ce",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-18T01:05:15.520Z",
+  "issues": [
+    "The key point calling the change narrowly scoped contradicts the description, which says the Modify grant is not limited to the refresh routine and lets any code under the role modify existing records."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.017017,
+    "changes_in_call": 6
+  }
+}

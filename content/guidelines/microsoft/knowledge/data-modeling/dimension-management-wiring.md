@@ -20,7 +20,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:11:31.754Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: de0d9d5bf751a9e0e1d11681ceb554e6203eeb20
@@ -42,6 +42,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/300
     - change/bcquality/156
 repo_path: microsoft/knowledge/data-modeling/dimension-management-wiring.md
 layer: microsoft
@@ -109,6 +110,7 @@ See sample: [`dimension-management-wiring.bad.al`](https://github.com/microsoft/
 
 ## Changed by
 
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 - [#156 18 AL/BC patterns: style, data-modeling, web-services, appsource, breaking-changes, performance, testing](../../../../changes/bcquality/156.md), 2026-09-29
 
 ---

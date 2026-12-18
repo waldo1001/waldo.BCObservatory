@@ -1,0 +1,35 @@
+{
+  "item_id": "blog/jeremyvyska-com/https://jeremyvyska.com/2025/07/25/creating-and-maintaining-a-shared-knowledge-source/",
+  "page_id": "post/jeremyvyska-com/https-jeremyvyska-com-2025-07-25-creating-and-maintaining-a-shared-knowledge-source--129cd5d565",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "gotcha",
+      "quote": "the Azure Storage MCP tools only support listing storage.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "warning",
+      "quote": "the current Azure Storage MCP tools don't support creating new storage accounts – they only allow listing existing accounts",
+      "objects": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "gotcha",
+      "quote": "My \"Subscription\" didn't have \"Resource Providers\" configured. I'll have to dive into THAT mess another day",
+      "objects": [],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00663,
+    "posts_in_call": 4
+  }
+}

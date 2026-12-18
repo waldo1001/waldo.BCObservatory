@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:28.766Z"
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -44,11 +44,13 @@ links:
   topics:
     - topic/business-central/development-and-administration/administration-tasks-in-business-central
   localizations: []
-  videos: []
+  videos:
+    - video/OszitKuf8t0
   posts:
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72
   guidelines: []
   changes:
+    - change/bcapps/10991
     - change/bcapps/11184
     - change/bcapps/9946
 learn_toc_path:
@@ -61,7 +63,7 @@ children: []
 coverage:
   learn: 2
   code: 3
-  video: 0
+  video: 1
   blog: 1
   guideline: 0
 bc_forms:
@@ -106,9 +108,11 @@ Start with the user settings page for per-user preferences. Move to the users an
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#11184 [29.x][All-e][FTE][SaaS] Cannot Rename User Due to Financial Report Audit Log Permissions](../../../../changes/bcapps/11184.md) (code change): "User Management now updates Financial Report Audit Log entries when a user is renamed"
+- [#10991 [Main]Cannot Rename User Due to Financial Report Audit Log Permissions - Copy](../../../../changes/bcapps/10991.md) (code change): "User Management now correctly updates Financial Report Audit Log entries"
+- [#11184 [29.x][All-e][FTE][SaaS] Cannot Rename User Due to Financial Report Audit Log Permissions](../../../../changes/bcapps/11184.md) (code change): "Financial Report Audit Log table is now included in the user-renaming logic"
 - [#9946 Fix Retrieve Users overwriting existing users' custom Role Center (AB#641534)](../../../../changes/bcapps/9946.md) (code change): "Fixed a regression where Retrieve Users silently overwrote all existing users' custom Role Centers"
 - [Business Central v29: Use System Audit Fields in Analysis Mode and Profiles](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1316829649948552218--6073a47e72.md) (community post): "system audit fields directly in Analysis Mode and Profile customizations"
+- [What's Cooking in Business Central: Limiting the Available Product Languages](../../../../videos/OszitKuf8t0.md) (video): "language settings; administration; user settings; product languages"
 
 ## Business Central pages and reports
 

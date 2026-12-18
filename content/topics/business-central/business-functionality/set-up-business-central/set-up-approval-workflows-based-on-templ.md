@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:02:18.371Z"
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -104,6 +104,7 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/yzhums-com/70683
     - post/yzhums-com/72806
   guidelines: []
 learn_toc_path:
@@ -117,7 +118,7 @@ coverage:
   learn: 9
   code: 5
   video: 0
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 663
@@ -178,6 +179,7 @@ Start with "Set up approval workflows" for the overall flow, then "How to create
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [Dynamics 365 Business Central: How to hide the confirmation message (An approval request has been sent) when sending an Approval Request?](../../../../posts/yzhums-com/70683.md) (community post): "Approval workflows in Business Central can be configured to hide the confirmation message"
 - [Business Central 2026 release wave 1 (BC28): Newly added Workflow Templates (Item Journals & Requisition Worksheets) missing in upgraded environments](../../../../posts/yzhums-com/72806.md) (community post): "workflow templates are missing from upgraded environments; Reset Microsoft Templates"
 
 ## Business Central pages and reports

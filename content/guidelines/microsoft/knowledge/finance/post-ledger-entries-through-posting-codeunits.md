@@ -20,7 +20,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:16:47.687Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: bdc180c412fee04f7872f2ff21cfb2aac3625eb1
@@ -42,6 +42,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/300
     - change/bcquality/57
   related:
     - to: object/codeunit/13
@@ -137,6 +138,7 @@ See sample: [`post-ledger-entries-through-posting-codeunits.bad.al`](https://git
 
 ## Changed by
 
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 - [#57 Add source-verified Finance knowledge and review domain](../../../../changes/bcquality/57.md), 2026-09-21
 
 ---

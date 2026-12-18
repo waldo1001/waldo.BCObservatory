@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3c132f98db248cb597b6542b46c3cf41dc0905fc13766ee01ca7d1390c61ca68
@@ -93,10 +93,10 @@ links:
     - post/duiliotacconi-com/1983
     - post/duiliotacconi-com/2001
     - post/duiliotacconi-com/2074
-    - post/thinkaboutit-be/8379
-    - post/waldo-be/317739
-    - post/waldo-be/317845
+    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c
+    - post/yzhums-com/67105
     - post/yzhums-com/68765
+    - post/yzhums-com/71379
     - post/yzhums-com/75894
   guidelines: []
   changes:
@@ -149,10 +149,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central 2026 Wave 1. What’s New in Performance.](../../posts/duiliotacconi-com/1983.md) (community post): "enable or disable database indexes directly in the UI"
 - [Index Management with Dynamics 365 Business Central 2026 Wave 1](../../posts/duiliotacconi-com/2001.md) (community post): "disable and enable indexes on demand, allowing organizations to improve write performance"
 - [Use sqlServerSessionId to spot on blocking sessions in Dynamics 365 Business Central 2026 Wave 1](../../posts/duiliotacconi-com/2074.md) (community post): "can be traced through RT0005 to find the offending AL session and method"
-- [Business Central 29: Match Production Database Configuration in Sandbox Environments](../../posts/thinkaboutit-be/8379.md) (community post): "enables more accurate performance testing, extension development"
-- [Troubleshooting Series – Ep2 – Admin Center – Sessions](../../posts/waldo-be/317739.md) (community post): "Sessions window displays all active sessions including background tasks"
-- [Handling Business Central Telemetry like a boss: iFacto Telemetry – Pt. 3](../../posts/waldo-be/317845.md) (community post): "Performance tracking via start/stop markers on custom methods enables comparison"
+- [Manage Database Index Usage in Business Central.](../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c.md) (community post): "Disabling indexes reduces storage usage and improves insert/update/delete performance"
+- [Dynamics 365 Business Central: How to get database usage through API](../../posts/yzhums-com/67105.md) (community post): "Business Central has a 80 GB base storage limit plus per-user allowance"
 - [Dynamics 365 Business Central Blog Series: Performance Profiler](../../posts/yzhums-com/68765.md) (community post): "Profiler Schedules in BC25 enable easier setup of in-client performance profiling"
+- [Business Central 2026 release wave 1 (BC28): Manage database index usage and cost per company (View index and Turn off indexes)](../../posts/yzhums-com/71379.md) (community post): "selectively disable non-unique indexes per company to reduce storage costs and improve write performance"
 - [Business Central 2026 release wave 2 (BC29): Administrators can turn SIFT (SumIndexField Technology) indexes on/off](../../posts/yzhums-com/75894.md) (community post): "SIFT indexes optimize performance of FlowFields and query results"
 - [Meet the OptimAL Performance Initiative](../../videos/LW2JNV01sJo.md) (video): "performance optimization; continuous improvement; proactive management; code modernization"
 - [Business Central Under the Hood episode 3: How Many Users Can Business Central Handle in the Cloud?](../../videos/snVsG69X-kw.md) (video): "User scalability in Business Central cloud"

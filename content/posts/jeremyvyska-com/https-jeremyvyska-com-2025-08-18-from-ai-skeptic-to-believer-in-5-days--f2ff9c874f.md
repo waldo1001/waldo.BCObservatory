@@ -2,7 +2,7 @@
 id: post/jeremyvyska-com/https-jeremyvyska-com-2025-08-18-from-ai-skeptic-to-believer-in-5-days--f2ff9c874f
 type: post
 title: From AI Skeptic to Believer in 90 Days
-summary: "Transitioning from AI skeptic to effective user requires shifting mindset from treating AI as a tool to treating it as a junior developer teammate, emphasizing methodology over tool capability. The post traces a 90-day transformation from initial skepticism through three breakthroughs: discovering Agentic mode at BC TechDays in May, successfully building a complete demonstration using only prompts over 5 days in June, and validating the teammate approach through Stanford research."
+summary: Describes how the author moved from treating GitHub Copilot as fancy autocomplete to treating it as a junior developer teammate over about 90 days. The breakthroughs were seeing Agentic mode in a session at Days of Knowledge Nordic in May, building a full BC TechDays demo on Job Queue Parallelization in 5 days using only prompts, and Stanford research by Jeremy Utley backing the teammate mindset.
 tier: community
 language: en
 tags:
@@ -15,16 +15,16 @@ tags:
   - technical transformation
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-18T01:04:58.479Z"
   flags: []
 generated:
-  at: "2026-12-18T00:13:32.989Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
-  input_hash: da00ab779bd7fb06841e929f0fb52dccf624f8bef909564aacd001f4782b9178
+  input_hash: 6675a01045006997b5b189dc8f2de3fe546a45fbd00180300d99ac2a9f85b5ec
 evidence:
   - kind: blog
     url: https://jeremyvyska.com/2025/08/18/from-ai-skeptic-to-believer-in-5-days/
@@ -77,20 +77,20 @@ versions_mentioned: []
 preview:
   embeddable: true
   frame_url: null
-  image: null
+  image: https://jeremyvyska.com/img/blog/2025-07-anastasiya-leskova-yY5k-9H7gvA-unsplash-scaled-1.jpg
   image_alt: null
   image_w: null
   image_h: null
   site_name: null
-  favicon: null
-  probed_at: "2026-12-17T01:00:29.272Z"
+  favicon: https://jeremyvyska.com/img/tab-icon.svg
+  probed_at: "2026-12-18T01:00:45.500Z"
 ---
 
 # From AI Skeptic to Believer in 90 Days
 
-[Read the post](https://jeremyvyska.com/2025/08/18/from-ai-skeptic-to-believer-in-5-days/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2025-08-18 · 1536 words · tier community · **unreviewed** (model text not yet checked)
+[Read the post](https://jeremyvyska.com/2025/08/18/from-ai-skeptic-to-believer-in-5-days/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2025-08-18 · 1536 words · tier community · reviewed (checked by Opus)
 
-> Transitioning from AI skeptic to effective user requires shifting mindset from treating AI as a tool to treating it as a junior developer teammate, emphasizing methodology over tool capability. The post traces a 90-day transformation from initial skepticism through three breakthroughs: discovering Agentic mode at BC TechDays in May, successfully building a complete demonstration using only prompts over 5 days in June, and validating the teammate approach through Stanford research.
+> Describes how the author moved from treating GitHub Copilot as fancy autocomplete to treating it as a junior developer teammate over about 90 days. The breakthroughs were seeing Agentic mode in a session at Days of Knowledge Nordic in May, building a full BC TechDays demo on Job Queue Parallelization in 5 days using only prompts, and Stanford research by Jeremy Utley backing the teammate mindset.
 
 ## Key points
 

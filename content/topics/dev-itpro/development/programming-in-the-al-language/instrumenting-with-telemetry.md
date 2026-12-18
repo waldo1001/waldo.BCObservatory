@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.034Z"
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -95,6 +95,7 @@ links:
     - video/tDcT_51ktqo
   posts:
     - post/demiliani-com/17710
+    - post/waldo-be/317845
   guidelines: []
   changes:
     - change/al-go/2392
@@ -117,7 +118,7 @@ coverage:
   learn: 8
   code: 0
   video: 4
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: 700c86efba6976ff1f579dab7d994f43d63ff87525ee22bc8315bb5d045228dd
@@ -183,6 +184,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9094 Add shared CompanyMetadata data source for report layouts](../../../../changes/bcapps/9094.md) (code change): "shared CompanyMetadata data source is now available for report layouts"
 - [#9949 [Bug 645022] UI improvements for report themes and header/footers (composite layout)](../../../../changes/bcapps/9949.md) (code change): "Telemetry no longer includes the raw user-entered layout description"
 - [Copilot Quota and AI consumption in Business Central.](../../../../posts/demiliani-com/17710.md) (community post): "telemetry signals 0000LT4 and RT0055 track consumption"
+- [Handling Business Central Telemetry like a boss: iFacto Telemetry – Pt. 3](../../../../posts/waldo-be/317845.md) (community post): "extends Business Central's built-in telemetry capabilities by adding custom events to track missing indexes"
 - [What's Cooking in Business Central: Financial Reporting Enhancements (part 2): Telemetry](../../../../videos/b54ehH4AlFA.md) (video): "Financial Report Creation Telemetry; Row Definition Telemetry; Column Definition Telemetry"
 - [Business Central Under the Hood episode 5: How To Make Your AL Code Super Fast](../../../../videos/lpwDSdEJrIQ.md) (video): "telemetry; performance testing; Telemetry monitoring for long-running queries"
 - [What's New: Server and Database - More Stable Web Services (2023 release wave 2)](../../../../videos/sk5CaXnvvng.md) (video): "telemetry; error handling; delta links; http client"

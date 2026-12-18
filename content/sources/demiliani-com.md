@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:11:31.754Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 9b27afa0d8ed7579b926040045f8a7cd8605559693e092a457e23a35a6947327
@@ -148,9 +148,9 @@ item_count: 104
 footprint:
   systems:
     - id: development
-      weight: 81
+      weight: 82
     - id: platform
-      weight: 80
+      weight: 79
     - id: integration
       weight: 73
     - id: administration
@@ -220,8 +220,8 @@ last_item: "2026-12-15"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (81) | security (14) | api API v2.0 (1) |
-| platform (80) | performance (13) | api Dynamics 365 Business Central connector (1) |
+| development (82) | security (14) | api API v2.0 (1) |
+| platform (79) | performance (13) | api Dynamics 365 Business Central connector (1) |
 | integration (73) | al development (11) | codeunit Agent (1) |
 | administration (53) | ai agents (8) | codeunit AOAI Chat Completion Params (1) |
 | copilot (50) | agents (7) | codeunit AOAI Chat Messages (1) |

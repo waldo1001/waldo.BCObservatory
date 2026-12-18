@@ -1,0 +1,19 @@
+{
+  "item_id": "blog/yzhums-com/20603",
+  "input_hash": "7fc5ae089d2100db220a258790a8dd99ad631611c24435d8033e95624bd72591",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-18T01:04:49.114Z",
+  "issues": [
+    "Summary, key points, the Regex codeunit and the quotes all match the post. SetFilter is a bonus sixth approach and is presented correctly."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.041468,
+    "posts_in_call": 4
+  }
+}

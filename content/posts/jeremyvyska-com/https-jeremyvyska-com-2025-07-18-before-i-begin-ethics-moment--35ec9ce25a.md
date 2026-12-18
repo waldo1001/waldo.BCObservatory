@@ -2,7 +2,7 @@
 id: post/jeremyvyska-com/https-jeremyvyska-com-2025-07-18-before-i-begin-ethics-moment--35ec9ce25a
 type: post
 title: Before I begin… Ethics Moment
-summary: The author discusses ethical considerations when using AI tools in technology, balancing concerns about data consent, job displacement, and environmental impact against potential productivity benefits. The post outlines a personal commitment to responsible AI use while acknowledging the complexity of harm reduction.
+summary: "Summary withheld: an Opus review found that the machine-written summary did not match the post. Read the original post."
 tier: community
 language: en
 tags:
@@ -12,16 +12,16 @@ tags:
   - environmental impact
   - data consent
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: flagged
+  by: opus
+  at: "2026-12-18T01:04:31.258Z"
   flags: []
 generated:
-  at: "2026-12-18T00:14:44.565Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
-  input_hash: b1581fde2475b56865e87391cc1c8993c8b746ef31045cbd695f52a52848d822
+  input_hash: 06a967e04d2b21b730ee05efdae3c3c25c31041d8a2ab8bda461ac4d6418686e
 evidence:
   - kind: blog
     url: https://jeremyvyska.com/2025/07/18/before-i-begin-ethics-moment/
@@ -63,27 +63,20 @@ versions_mentioned: []
 preview:
   embeddable: true
   frame_url: null
-  image: null
+  image: https://jeremyvyska.com/img/blog/2025-07-patrick-fore-V6s1cmE39XM-unsplash-scaled-1.jpg
   image_alt: null
   image_w: null
   image_h: null
   site_name: null
-  favicon: null
-  probed_at: "2026-12-17T01:00:29.272Z"
+  favicon: https://jeremyvyska.com/img/tab-icon.svg
+  probed_at: "2026-12-18T01:00:47.871Z"
 ---
 
 # Before I begin… Ethics Moment
 
-[Read the post](https://jeremyvyska.com/2025/07/18/before-i-begin-ethics-moment/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2025-07-18 · 533 words · tier community · **unreviewed** (model text not yet checked)
+[Read the post](https://jeremyvyska.com/2025/07/18/before-i-begin-ethics-moment/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2025-07-18 · 533 words · tier community · **flagged** (a review found a problem)
 
-> The author discusses ethical considerations when using AI tools in technology, balancing concerns about data consent, job displacement, and environmental impact against potential productivity benefits. The post outlines a personal commitment to responsible AI use while acknowledging the complexity of harm reduction.
-
-## Key points
-
-- AI ethics encompasses data consent issues, creative worker displacement, and environmental costs from energy and water consumption
-- The author advocates for industry regulation and data collection standards aligned with IEEE and OECD guidance
-- Using AI efficiently to reduce project timelines can lower overall environmental costs by decreasing machine use, commutes, and meeting overhead
-- The author commits to creating original content and sourcing creative elements ethically rather than using generative image/video AI
+> Summary withheld: an Opus review found that the machine-written summary did not match the post. Read the original post.
 
 ## Quotes
 

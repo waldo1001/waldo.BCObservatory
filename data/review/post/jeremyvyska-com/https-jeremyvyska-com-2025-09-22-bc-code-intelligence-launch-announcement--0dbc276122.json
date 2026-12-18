@@ -1,0 +1,21 @@
+{
+  "item_id": "blog/jeremyvyska-com/https://jeremyvyska.com/2025/09/22/bc-code-intelligence-launch-announcement/",
+  "input_hash": "666f967029629b51695162ba4a2833ed0067aa40c42c0fd934e9fcf780ff9d7a",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-18T01:04:42.431Z",
+  "issues": [
+    "Summary and key points match the post: 14 specialists, structured methodologies, 100+ topics, the layer system, and one-click install.",
+    "The quote appears in the post.",
+    "The version label is not a Business Central version but cannot be edited. Minor."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.051203,
+    "posts_in_call": 4
+  }
+}

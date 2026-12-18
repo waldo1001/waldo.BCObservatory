@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:15:56.200Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 302953c840521ad55d8da04f7f1defb6a4f54de4
@@ -45,7 +45,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/300
   related:
     - to: object/codeunit/1502
       title: codeunit 1502 "Workflow Setup"
@@ -144,6 +145,10 @@ See sample: [`ship-a-workflow-template-for-a-custom-record-approval.bad.al`](htt
 - [codeunit 1502 "Workflow Setup"](../../../../objects/codeunit/1502.md) (possibly related: a code span names it)
 - [codeunit 1501 "Workflow Management"](../../../../objects/codeunit/1501.md) (possibly related: a code span names it)
 - [table 1502 "Workflow Step"](../../../../objects/table/1502.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 
 ---
 

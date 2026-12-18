@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15258",
+  "input_hash": "0a348a82ddad7cf2d15d8f8dc3f707aca47ef254a97f59ed2cf7e8ee9bc973f0",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-18T01:05:27.024Z",
+  "issues": [
+    "Summary is vague but supported; the field is not named in the given material.",
+    "Key points 'Localizes behavior for Finnish business requirements' and 'Ensures consistency in document preparation workflow' are filler not supported by the PR."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.028157,
+    "changes_in_call": 6
+  }
+}

@@ -7,17 +7,17 @@
     "inventory",
     "service"
   ],
-  "summary": "Item tracking code change validation is refined to run expiration checks only in advanced mode, write change-log rows only on actual modification, and add a skip-validation flag to the existing event for compatibility with cross-period returns.",
+  "summary": "Follow-up fixes to the item tracking code change validation: expiration checks now run only in advanced validation, change-log rows are written only when the code actually changes, and correction entries get correct Item Tracking. OnAfterTestFirstApplyItemLedgerEntryTracking is now always raised with a new SkipTrackingValidation parameter.",
   "key_points": [
-    "OnAfterTestFirstApplyItemLedgerEntryTracking event now has SkipTrackingValidation parameter",
-    "Expiration date validation removed from unconditional field check and runs only in advanced validation",
-    "Change-log rows written only when tracking code actually changes, eliminating orphan rows on validation failure",
-    "Purchase document check now filters on outstanding quantity and includes Return Order check",
-    "Permission set ITEMTRACKINGCHANGE renamed to ItemTrackingChange with adjusted permissions"
+    "OnAfterTestFirstApplyItemLedgerEntryTracking raised unconditionally with a new last parameter SkipTrackingValidation; older subscribers stay compatible",
+    "Expiration date checks moved from an unconditional TestField to advanced validation for old and new codes",
+    "Change-log rows written on item modify only when the tracking code changed",
+    "Purchase check filters on outstanding quantity and no longer skips Return Orders; Service Line cross-period relaxation reverted",
+    "Permission set file renamed to ItemTrackingChange.PermissionSet.al with adjusted permissions; UI tests moved to a new codeunit"
   ],
   "change_kind": "fix",
   "behavior_change": true,
-  "breaking": true,
+  "breaking": false,
   "obsoletions": [],
   "systems": [
     "inventory"

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.754Z"
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -263,28 +263,31 @@ links:
     - video/_6bYqpKzL8s
     - video/_nmA6xJXKiY
     - video/-uAvdZAWWwI
+    - video/kAwI0EGSyls
     - video/KNy2KujjheU
     - video/qYW5wo0fKgA
     - video/TBBlYpwbAFk
+    - video/U1dAdtUjidc
+    - video/uv2NsSD5P7U
+    - video/wPEZ3U5j4zw
   posts:
     - post/aardvarklabs-blog/3950
-    - post/aardvarklabs-blog/4234
-    - post/demiliani-com/12682
     - post/demiliani-com/14163
-    - post/demiliani-com/17696
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1170961607735589786--c4e7aa9368
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-85-schedule-pte-extension-updates--b3aee1ab46
     - post/thinkaboutit-be/7897
+    - post/thinkaboutit-be/7930
     - post/thinkaboutit-be/8077
     - post/thinkaboutit-be/8313
     - post/thinkaboutit-be/8379
     - post/waldo-be/317739
-    - post/yzhums-com/72089
+    - post/yzhums-com/68406
+    - post/yzhums-com/69209
     - post/yzhums-com/72784
     - post/yzhums-com/74541
     - post/yzhums-com/75111
     - post/yzhums-com/75370
-    - post/yzhums-com/76631
+    - post/yzhums-com/76546
     - post/yzhums-com/76863
     - post/yzhums-com/77813
   guidelines: []
@@ -298,8 +301,8 @@ children:
 coverage:
   learn: 31
   code: 0
-  video: 6
-  blog: 20
+  video: 10
+  blog: 19
   guideline: 0
 bc_forms: []
 member_hash: 930971b86417f2cb2b2eec1be9a17360eecf5bc00c57b0be177b1f74f8f8c24d
@@ -468,31 +471,34 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Mastering the Business Central Administration API: A Complete Guide for SaaS Admins](../../../posts/aardvarklabs-blog/3950.md) (community post): "Administration API enables SaaS admins to automate environment management"
-- [Extension Management Is Moving: What Business Central Administrators Need to Know](../../../posts/aardvarklabs-blog/4234.md) (community post): "extension lifecycle management into the Apps area of the Business Central Admin Center"
-- [Introducing YAMPI: the MCP server for Dynamics 365 Business Central administration.](../../../posts/demiliani-com/12682.md) (community post): "YAMPI is an open-source Model Context Protocol server that enables AI assistants to manage Business Central environments"
+- [Mastering the Business Central Administration API: A Complete Guide for SaaS Admins](../../../posts/aardvarklabs-blog/3950.md) (community post): "Business Central Administration API enables SaaS admins to automate environment management tasks"
 - [Dynamics 365 Business Central: important changes in PTE management.](../../../posts/demiliani-com/14163.md) (community post): "upload PTEs and schedule their installation via the Admin Center's Manage Apps page"
-- [YAMPI (Dynamics 365 Business Central Admin MCP Server) version 2.0.x: a ground-up refresh.](../../../posts/demiliani-com/17696.md) (community post): "YAMPI is an open-source MCP Server that enables AI assistants to perform advanced Business Central administration tasks"
 - [Managing Apps in the Business Central Admin Center](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1170961607735589786--c4e7aa9368.md) (community post): "The Manage Apps page in the Business Central admin center controls the stack of apps"
 - [BC Friday Tips #85 Schedule PTE Extension Updates from the Admin Centre](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-85-schedule-pte-extension-updates--b3aee1ab46.md) (community post): "schedule PTE extension updates from the Business Central Admin Centre"
-- [How Do I: Manage and Postpone BC Updates in the Admin Center](../../../posts/thinkaboutit-be/7897.md) (community post): "Managing Business Central SaaS updates in the Admin Center"
-- [Quick Tip: Reading the Capacity Page in the Business Central Admin Center](../../../posts/thinkaboutit-be/8077.md) (community post): "The Capacity page in Business Central Admin Center shows database storage usage"
-- [Business Central 29: Manage Per-Tenant Extensions from the Admin Center](../../../posts/thinkaboutit-be/8313.md) (community post): "Per-Tenant Extension (PTE) management to the Admin Center"
-- [Business Central 29: Match Production Database Configuration in Sandbox Environments](../../../posts/thinkaboutit-be/8379.md) (community post): "Match Production Configuration, an Admin Center action that temporarily adjusts"
-- [Troubleshooting Series – Ep2 – Admin Center – Sessions](../../../posts/waldo-be/317739.md) (community post): "Sessions window in the Business Central Admin Center allows partners"
-- [Major update of Dynamics 365 Business Central 2026 release wave 1 (BC28) is available for existing customers](../../../posts/yzhums-com/72089.md) (community post): "customers can set their update date within a flexible 5-month window"
+- [How Do I: Manage and Postpone BC Updates in the Admin Center](../../../posts/thinkaboutit-be/7897.md) (community post): "Managing Business Central SaaS updates in the Admin Center allows you to schedule, delay, and respond to rollout pauses"
+- [Quick Tip: Almost Every BC Major Release Gets Paused. Are Your Environments Ready?](../../../posts/thinkaboutit-be/7930.md) (community post): "Business Central major release rollouts get paused frequently due to discovered issues"
+- [Quick Tip: Reading the Capacity Page in the Business Central Admin Center](../../../posts/thinkaboutit-be/8077.md) (community post): "The Capacity page in Business Central Admin Center shows database storage usage and environment counts"
+- [Business Central 29: Manage Per-Tenant Extensions from the Admin Center](../../../posts/thinkaboutit-be/8313.md) (community post): "PTEs can now be deployed through the Admin Center with scheduling options"
+- [Business Central 29: Match Production Database Configuration in Sandbox Environments](../../../posts/thinkaboutit-be/8379.md) (community post): "Automation available through Admin Center API for integrated testing workflows"
+- [Troubleshooting Series – Ep2 – Admin Center – Sessions](../../../posts/waldo-be/317739.md) (community post): "Sessions window in the Business Central Admin Center allows partners and delegated admins to view active sessions"
+- [Major update of Dynamics 365 Business Central 2025 release wave 2 (BC27) is available for existing customers](../../../posts/yzhums-com/68406.md) (community post): "Admins can move the scheduled date within the update period through the Business Central Admin Center"
+- [Dynamics 365 Business Central: Uninstall apps from Admin Center](../../../posts/yzhums-com/69209.md) (community post): "Use the Manage Apps page in Business Central Administration Center to uninstall apps"
 - [Dynamics 365 Business Central: Microsoft now displays the full name of the Country/Region when creating a new environment](../../../posts/yzhums-com/72784.md) (community post): "Business Central Admin Center now shows full country/region names during environment creation"
-- [Dynamics 365 Business Central: Upload, install, and manage PTEs in the admin center (Remove ability to upload and install PTEs from Extension Management page)](../../../posts/yzhums-com/74541.md) (community post): "admins can upload, install, schedule and uninstall per-tenant extensions in the Admin Center"
+- [Dynamics 365 Business Central: Upload, install, and manage PTEs in the admin center (Remove ability to upload and install PTEs from Extension Management page)](../../../posts/yzhums-com/74541.md) (community post): "Administrators can now upload and manage PTEs directly from the Business Central Admin Center"
 - [Dynamics 365 Business Central: How to navigate directly from the BC admin center to the Power Platform admin center](../../../posts/yzhums-com/75111.md) (community post): "navigate directly from the Business Central admin center to the Power Platform admin center by selecting an environment"
-- [Dynamics 365 Business Central: Database exports are now significantly faster and more reliable](../../../posts/yzhums-com/75370.md) (community post): "Microsoft is rolling out an Admin Center update that makes Business Central database exports much faster"
-- [Major update of Dynamics 365 Business Central 2026 release wave 2 (BC29) is available for existing customers](../../../posts/yzhums-com/76631.md) (community post): "customers can now schedule their environment updates through the Business Central Admin Center"
+- [Dynamics 365 Business Central: Database exports are now significantly faster and more reliable](../../../posts/yzhums-com/75370.md) (community post): "Database exports are now significantly faster and more reliable with failure rates below 1%"
+- [Business Central 2026 release wave 2 (BC29): Cancelling a scheduled PTE update install (Next Major/Next Minor) in admin center](../../../posts/yzhums-com/76546.md) (community post): "a PTE install scheduled from the Business Central admin center"
 - [The Early Access Preview for Dynamics 365 Business Central 2027 release wave 1 (BC30) is available](../../../posts/yzhums-com/76863.md) (community post): "Sandboxes can be created in US, DE, or GB regions from the Business Central admin center"
-- [Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)](../../../posts/yzhums-com/77813.md) (community post): "Admin Center Environments page now includes filtering options"
+- [Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)](../../../posts/yzhums-com/77813.md) (community post): "Business Central Admin Center Environments page now includes filtering options for name, application family, type, and state"
 - [Upgrade Business Central Sandbox to Preview Version](../../../videos/_6bYqpKzL8s.md) (video): "Schedule preview version update from admin center"
 - [Introducing: PTEs in Admin Center (2025 release wave 1)](../../../videos/_nmA6xJXKiY.md) (video): "Uninstall Apps from Admin Center"
-- [Transfer Environments](../../../videos/-uAvdZAWWwI.md) (video): "environment transfers between Entra tenants; Transfer scheduling; Pending transfer"
+- [Transfer Environments](../../../videos/-uAvdZAWWwI.md) (video): "environment transfers; tenant admin center; entra tenant consolidation; environment operations"
+- [What's new: Governance & Administration (2024 release wave 1)](../../../videos/kAwI0EGSyls.md) (video): "environment transfer between tenants; Deleted environment recovery; administrator role"
 - [What's new: Database Export Enhancements (2026 release wave 2)](../../../videos/KNy2KujjheU.md) (video): "Database export; admin center; operations page; reliability; visibility"
 - [What's Cooking in Business Central: Early Access Preview](../../../videos/qYW5wo0fKgA.md) (video): "sandbox environments; admin center; version 28.0"
 - [What's New: Environment-Level Access Controls for Delegated Administrators (2024 release wave 2)](../../../videos/TBBlYpwbAFk.md) (video): "Partner access control by environment; All partners access mode"
+- [What's New: Admin Center MCP Server (2026 release wave 1)](../../../videos/U1dAdtUjidc.md) (video): "environment management; update management; extension management; failed upgrades"
+- [What's New: Flexible Update Management (2024 release wave 2)](../../../videos/uv2NsSD5P7U.md) (video): "update management; major versions; minor updates; grace period; enforced updates"
+- [What's New: Flexible Update Management (2025 release wave 1)](../../../videos/wPEZ3U5j4zw.md) (video): "flexible update management - General availability; Five-month update period with fixed end date"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -5,7 +5,7 @@
   "source": "demiliani-com",
   "published_at": "2026-12-07T08:27:07.000Z",
   "words": 1082,
-  "summary": "This series hub introduces a nine-part book about building AI agents in Business Central through a fictional conference management scenario called CronusConf. It explains when to use copilots versus custom agents, how to integrate language models with BC data and tools, and best practices for testing business outcomes rather than just model responses.",
+  "summary": "Hub post for a nine-part blog series across four blogs, based on the book Copilots and Agents for Dynamics 365 Business Central. Using the fictional organizer Cronus Events and its CronusConf conference, it outlines where copilots, built-in agents, custom agents and multi-agent handoffs fit in BC, with advice on scoping, permissions, testing business outcomes and cost.",
   "key_points": [
     "AI agents work best when solving specific bottlenecks with clear success metrics, not by giving chatbots access to everything",
     "Set explicit boundaries for what data agents can read and which decisions require human approval before adding autonomy",

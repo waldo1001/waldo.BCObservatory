@@ -14,16 +14,16 @@ tags:
   - architecture
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-18T01:04:42.431Z"
   flags: []
 generated:
-  at: "2026-12-18T00:13:30.589Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
-  input_hash: fe641ab19aaa4ebdbdf1c022b006d7c0fdd86797cc3460c9a38a3672cd89f6d1
+  input_hash: 0408d5fe75912200dc6c657a32ca2676453aaf63130348cfcc74ca98a5c0b481
 evidence:
   - kind: blog
     url: https://jeremyvyska.com/2025/10/22/introducing-nubimancy-where-fantasy-storytelling-meets-real-business-central-development/
@@ -69,18 +69,18 @@ versions_mentioned:
 preview:
   embeddable: true
   frame_url: null
-  image: null
+  image: https://jeremyvyska.com/img/blog/2025-10-nik-shuliahin-rkFIIE9PxH0-unsplash-scaled-1.jpg
   image_alt: null
   image_w: null
   image_h: null
   site_name: null
-  favicon: null
-  probed_at: "2026-12-17T01:00:29.272Z"
+  favicon: https://jeremyvyska.com/img/tab-icon.svg
+  probed_at: "2026-12-18T01:00:39.526Z"
 ---
 
 # Introducing Nubimancy: Where Fantasy Storytelling Meets Real Business Central Development
 
-[Read the post](https://jeremyvyska.com/2025/10/22/introducing-nubimancy-where-fantasy-storytelling-meets-real-business-central-development/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2025-10-22 · 1398 words · tier community · **unreviewed** (model text not yet checked)
+[Read the post](https://jeremyvyska.com/2025/10/22/introducing-nubimancy-where-fantasy-storytelling-meets-real-business-central-development/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2025-10-22 · 1398 words · tier community · reviewed (checked by Opus)
 
 > Nubimancy is an educational framework combining fantasy storytelling with real Business Central development, creating a fully functional BC partner ecosystem where fictional heroes demonstrate actual AL patterns and best practices. The project uses narrative context to make technical concepts more memorable and engaging while building working extensions.
 

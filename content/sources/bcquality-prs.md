@@ -2,7 +2,7 @@
 id: source/bcquality-prs
 type: source
 title: microsoft/BCQuality pull requests
-summary: "microsoft/BCQuality pull requests: 139 code changes in the knowledge base, 2026-07-09 to 2026-12-10, mostly about development, platform, copilot."
+summary: "microsoft/BCQuality pull requests: 141 code changes in the knowledge base, 2026-07-09 to 2026-12-16, mostly about development, platform, copilot."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-14T00:16:23.065Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: a3abdc9b27596081564ac12f88430db16c73ec10222f56e3930e25607d4d768b
+  input_hash: 0e1c4670b7f31790bc01e05a4de709f41432a4473f20e3d413247bcfa075793f
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged
@@ -174,19 +174,21 @@ links:
     - change/bcquality/312
     - change/bcquality/314
     - change/bcquality/316
+    - change/bcquality/293
+    - change/bcquality/300
 source_id: bcquality-prs
 kind: github-pr
 url: https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 139
+item_count: 141
 footprint:
   systems:
     - id: development
-      weight: 247
+      weight: 251
     - id: platform
-      weight: 30
+      weight: 31
     - id: copilot
       weight: 18
     - id: integration
@@ -197,9 +199,9 @@ footprint:
       weight: 7
   topics:
     - id: main
-      weight: 139
+      weight: 141
     - id: feature
-      weight: 82
+      weight: 84
     - id: fix
       weight: 32
     - id: other
@@ -209,12 +211,12 @@ footprint:
   objects: []
   features: []
 first_item: "2026-07-09"
-last_item: "2026-12-10"
+last_item: "2026-12-16"
 ---
 
 # microsoft/BCQuality pull requests
 
-> microsoft/BCQuality pull requests: 139 code changes in the knowledge base, 2026-07-09 to 2026-12-10, mostly about development, platform, copilot.
+> microsoft/BCQuality pull requests: 141 code changes in the knowledge base, 2026-07-09 to 2026-12-16, mostly about development, platform, copilot.
 
 [https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -222,8 +224,8 @@ last_item: "2026-12-10"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (247) | main (139) |  |
-| platform (30) | feature (82) |  |
+| development (251) | main (141) |  |
+| platform (31) | feature (84) |  |
 | copilot (18) | fix (32) |  |
 | integration (11) | other (18) |  |
 | administration (9) | refactor (7) |  |
@@ -234,10 +236,12 @@ last_item: "2026-12-10"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 77
-- 2026-Q4: **************************************** 62
+- 2026-Q4: **************************************** 64
 
 ## Most recent
 
+- [#300 Complete the AL feature design maps and cross-domain links](../changes/bcquality/300.md) (2026-12-16)
+- [#293 Add an experimental AL feature design skill](../changes/bcquality/293.md) (2026-12-16)
 - [#316 Clarify leaf report shape in DO and domain/snapshot discovery in READ (lands #315)](../changes/bcquality/316.md) (2026-12-10)
 - [#314 Measure and improve how agents discover knowledge (ADO 663696)](../changes/bcquality/314.md) (2026-12-10)
 - [#312 knowledge(sales-purchase): posting checks must accept credit documents the system creates](../changes/bcquality/312.md) (2026-12-10)
@@ -256,7 +260,5 @@ Items per quarter, oldest first:
 - [#289 workflow-library-registration](../changes/bcquality/289.md) (2026-11-30)
 - [#277 knowledge: translations, assisted setup, API queries, and a new xmlport domain](../changes/bcquality/277.md) (2026-11-19)
 - [#276 Minor consistency fixes: bc-version format, CI permissions, community skill retrieval](../changes/bcquality/276.md) (2026-11-19)
-- [#280 knowledge(testing): ExpectedError must identify the intended error](../changes/bcquality/280.md) (2026-11-19)
-- [#281 fix: align READ domain examples and the event parameter addition article](../changes/bcquality/281.md) (2026-11-19)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

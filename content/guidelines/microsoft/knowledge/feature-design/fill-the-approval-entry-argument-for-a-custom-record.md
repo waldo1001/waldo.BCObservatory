@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:11:31.754Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3ffa6ccc3af1759900b10227ccb7009bffdaeff1
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/300
   related:
     - to: object/codeunit/1535
       title: codeunit 1535 "Approvals Mgmt."
@@ -138,6 +139,10 @@ See sample: [`fill-the-approval-entry-argument-for-a-custom-record.bad.al`](http
 - [codeunit 1535 "Approvals Mgmt."](../../../../objects/codeunit/1535.md) (possibly related: a code span names it)
 - [table 13 "Salesperson/Purchaser"](../../../../objects/table/13.md) (possibly related: a code span names it)
 - [table 454 "Approval Entry"](../../../../objects/table/454.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 
 ---
 

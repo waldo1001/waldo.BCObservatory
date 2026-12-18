@@ -1,0 +1,21 @@
+{
+  "item_id": "blog/yzhums-com/20603",
+  "page_id": "post/yzhums-com/20603",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "warning",
+      "quote": "If the search value comes from user input, remember to escape regular-expression special characters before constructing the pattern.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005195,
+    "posts_in_call": 4
+  }
+}

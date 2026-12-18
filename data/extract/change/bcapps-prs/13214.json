@@ -8,14 +8,14 @@
   ],
   "summary": "New integration events allow partners to override buyer, delivery, and agreement values in ZUGFeRD export before XML elements are created, enabling customization without patching the finished document.",
   "key_points": [
-    "Three new integration events pass values before element creation for buyer, delivery, and agreement sections",
-    "Events receive source document as RecordRef and variable parameters for modification",
-    "Delivery element event allows appending despatch advice reference before adding to root",
-    "One event serves all four document types (Sales Invoice, Sales Cr.Memo, Service Invoice, Service Cr.Memo)",
-    "Exported XML unchanged when no subscribers present"
+    "New event OnInsertApplicableHeaderTradeAgreementOnBeforeCreateElement passes buyer and agreement values by var before the agreement element is created",
+    "New event OnInsertApplicableHeaderTradeDeliveryOnBeforeCreateElement passes ship-to, delivery GLN and actual delivery date before the delivery element is created",
+    "New event OnInsertApplicableHeaderTradeDeliveryOnBeforeAddToRoot passes the delivery element so subscribers can append items such as the despatch advice reference",
+    "Events receive the source document as a RecordRef and serve sales and service invoices and credit memos",
+    "Exported XML is unchanged when there are no subscribers"
   ],
   "change_kind": "feature",
-  "behavior_change": true,
+  "behavior_change": false,
   "breaking": false,
   "obsoletions": [],
   "systems": [

@@ -1,0 +1,25 @@
+{
+  "item_id": "change/bcapps-prs/14907",
+  "input_hash": "3a7a5b1ecc1f10f7a2012494849c6c1e13fbf6a042ebbcdcf709881b765f3d65",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-18T01:05:27.024Z",
+  "issues": [
+    "breaking should be false: the description states existing subscribers with fewer parameters remain compatible and there are no schema changes.",
+    "Permission set key point misstates the rename; the description renames the file to ItemTrackingChange.PermissionSet.al and adjusts permissions.",
+    "Summary omits other fixes such as correction entry tracking and the reverted Service Line relaxation."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten",
+    "breaking false"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.028157,
+    "changes_in_call": 6
+  }
+}

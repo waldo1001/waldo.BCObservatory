@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: edd07398767903bf2fc94f34ef0b09ff192bc35ad817a8916f5df292c1ac4ce0
@@ -42,6 +42,7 @@ links:
   localizations: []
   videos:
     - video/22duXC6j_No
+    - video/3Xus5tm2xKI
   posts:
     - post/aardvarklabs-blog/3998
     - post/thinkaboutit-be/8313
@@ -59,7 +60,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 1
+  video: 2
   blog: 2
   guideline: 0
 bc_forms: []
@@ -85,7 +86,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11319 [MCP] Allow setting default configuration from card](../../../../changes/bcapps/11319.md) (code change): "Allow setting default configuration from card"
 - [#9569 Enforce permissions when reviewing orphaned extension data](../../../../changes/bcapps/9569.md) (code change): "Permission checks now consistently apply when marking orphaned extension data"
 - [Mastering Business Central API for App Management](../../../../posts/aardvarklabs-blog/3998.md) (community post): "automating extension management in Business Central using the Administration API"
-- [Business Central 29: Manage Per-Tenant Extensions from the Admin Center](../../../../posts/thinkaboutit-be/8313.md) (community post): "PTEs can now be deployed through the Admin Center with scheduling options"
-- [Manage all your Apps And Updates in Admin Center for Business Central](../../../../videos/22duXC6j_No.md) (video): "All apps view with update actions; Action required status for dependent apps; Installation scheduling"
+- [Business Central 29: Manage Per-Tenant Extensions from the Admin Center](../../../../posts/thinkaboutit-be/8313.md) (community post): "Per-Tenant Extension (PTE) management to the Admin Center, allowing administrators to upload, install, update"
+- [Manage all your Apps And Updates in Admin Center for Business Central](../../../../videos/22duXC6j_No.md) (video): "admin center; app management; extensions; pte; dependencies; updates; app installation"
+- [What's new: Manage PTEs in the Admin Center (2026 release wave 2)](../../../../videos/3Xus5tm2xKI.md) (video): "pte management; app installation; app updates; admin center; deployment schedule"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

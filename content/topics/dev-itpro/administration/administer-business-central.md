@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -136,7 +136,9 @@ links:
     - topic/dev-itpro/administration/administer-business-central/environment-types
   localizations: []
   videos: []
-  posts: []
+  posts:
+    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c
+    - post/yzhums-com/71559
   guidelines: []
 learn_toc_path:
   - Administration
@@ -149,7 +151,7 @@ coverage:
   learn: 14
   code: 4
   video: 0
-  blog: 0
+  blog: 2
   guideline: 0
 bc_forms:
   - 2500
@@ -233,6 +235,13 @@ Start with Environment types to pick the right environment, then use the extensi
   - In the observatory: [Page 2500 "Extension Management"](../../../objects/page/2500.md)
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [Manage Database Index Usage in Business Central.](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c.md) (community post): "manage database indexes directly from the client without SQL access"
+- [Business Central 2026 release wave 1 (BC28): New Early Access Preview Features page (1965, List)](../../../posts/yzhums-com/71559.md) (community post): "New optional features are initially disabled and can be individually enabled by administrators"
 
 ## Business Central pages and reports
 

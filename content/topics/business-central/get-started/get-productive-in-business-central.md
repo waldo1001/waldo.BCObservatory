@@ -2,20 +2,20 @@
 id: topic/business-central/get-started/get-productive-in-business-central
 type: topic
 title: Get productive in Business Central
-summary: "Everyday use of Business Central: basic settings, data entry, dates, search (Tell Me, Role Explorer, filters), notifications, errors, attachments, company switching, performance tips and Copilot. Subtopics cover Microsoft 365 apps, personalization, reports, document layouts, sharing and accessibility."
+summary: "Everyday use of Business Central: basic settings, data entry, dates, search (Tell Me, Role Explorer, filters), notifications, attachments, company switching, performance tips, and Copilot preview. Subtopics cover Microsoft 365 apps, personalization, reports, document layouts, sharing and accessibility. It answers how-to questions for end users."
 tier: official
 language: en
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T00:47:19.905Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T00:47:23.060Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: e643f3ea1c5d9554a97ddb90db01fff73d9fbe255b20e8819a390df3fdd16bf2
+  input_hash: 3d959af650153fa6474a838197ed3f5ffb705584a7cb9062ba467cff9fe455db
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/ui-how-create-custom-report-layout
@@ -251,7 +251,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/ui-views
     title: Save and personalize List Views
-    date: "2026-09-18"
+    date: "2026-12-16"
     commit: null
     t: null
     quote: null
@@ -433,28 +433,28 @@ narrative: generated
 
 # Get productive in Business Central
 
-> Everyday use of Business Central: basic settings, data entry, dates, search (Tell Me, Role Explorer, filters), notifications, errors, attachments, company switching, performance tips and Copilot. Subtopics cover Microsoft 365 apps, personalization, reports, document layouts, sharing and accessibility.
+> Everyday use of Business Central: basic settings, data entry, dates, search (Tell Me, Role Explorer, filters), notifications, attachments, company switching, performance tips, and Copilot preview. Subtopics cover Microsoft 365 apps, personalization, reports, document layouts, sharing and accessibility. It answers how-to questions for end users.
 
-Path: [Get started](../get-started.md) > Get productive in Business Central · tier official · system none · narrative reviewed (checked by Opus)
+Path: [Get started](../get-started.md) > Get productive in Business Central · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section helps users work efficiently in Business Central after the first sign-in. Its own pages cover the basics: My Settings (role, company, work date, region, language, time zone, notifications), data entry techniques, date and time input, required fields, and ways to find things with Tell Me, Role Explorer, record search, and sort, search and filter options.
+This section helps users work efficiently in Business Central. Its own pages cover the basics: My Settings (role, company, work date, region, language, time zone), entering data and dates, mandatory fields, attachments, links and notes, notifications, and warnings and error messages. They also cover multilanguage settings and switching between companies and environments.
 
-Further pages cover notifications, warnings and error messages, attachments, links and notes, switching company or environment, multilanguage and localization, performance tips and the Performance Profiler, camera and location troubleshooting, and Copilot (preview).
+Finding things is a large part of the section. Tell Me finds pages, actions, reports, data and help. Role Explorer lists the pages and reports for a role. Search for Specific Data searches company records. A separate page explains sorting, searching and filtering in lists, reports and XMLports. Performance Tips, the Performance Profiler overview, the camera and location troubleshooting page and the Copilot (preview) page round out the set.
 
-Six subtopics go deeper: Microsoft 365 apps, personalization, running and printing reports, changing document layouts, sharing business data, and accessibility with keyboard shortcuts and touch gestures. A good start is Working with Business Central, then Change Basic Settings and Finding Pages and Information with Tell Me.
+Subtopics go deeper on Microsoft 365 apps, personalization, running and printing reports, document layouts, sharing data, and accessibility with keyboard shortcuts and touch gestures. New users can start with Change Basic Settings, Working with Business Central and Tell Me. After that, pick the subtopic that matches the task.
 
 ## Key points
 
-- My Settings manages role, company, work date, region, language, time zone and notifications.
-- Data entry pages cover Quick Entry, copy and paste, keyboard navigation, line item filtering and Copilot autofill.
+- My Settings controls role, company, work date, region, language, time zone and notifications.
+- Data entry pages cover Quick Entry, copy and paste, keyboard shortcuts, line item filtering, and date and time formats including date formulas and period filters.
 - Red asterisks mark fields expected for a process, but they do not enforce validation or block posting.
-- Tell Me finds actions, pages, reports, data and help. The Advanced tab adds AI-powered semantic search. Role Explorer offers a similar semantic search preview by role.
-- Filters support operators such as >, <, =, <>, |, .., &, * and ?, and tokens such as %me and %user. Lists offer both modern search with word matching and legacy search with exact matching.
-- Warnings and errors can offer navigation links and can be shared through Teams or email.
-- Attachments, links and notes are managed in the FactBox Attachments tab, including on document lines.
-- Copilot in Business Central (preview) gives read-only question answering and is available starting in version 29.
+- Tell Me finds actions, pages, reports, data and help. The Advanced tab adds semantic search. Role Explorer shows pages and reports per role.
+- Filter operators (>, <, =, <>, |, .., &, *, ?) and tokens such as %me and %mycustomers are covered. Modern search and legacy search are both described.
+- Attachments, links and notes are managed in the FactBox Attachments tab and can be attached to document lines.
+- Notifications can be dismissed and configured with filter conditions. Error messages are actionable and can be shared by Teams or email.
+- Copilot in Business Central (preview) gives read-only answers about company data starting in version 29.
 
 ## Subtopics
 

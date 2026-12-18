@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:09:03.345Z"
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -102,7 +102,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#14192 Changed misleading logic of onedrive file creation to not always fallback to file already exists](../../../../changes/bcapps/14192.md) (code change): "OneDrive file creation logic was corrected to avoid always falling back"
 - [Dynamics 365 Business Central Blog Series: Integrate Business Central with OneDrive](../../../../posts/yzhums-com/63749.md) (community post): "integrate Business Central with OneDrive, including file import and export"
-- [Dynamics 365 Business Central: How to disable/hide OneDrive action group for all users](../../../../posts/yzhums-com/63803.md) (community post): "OneDrive actions (Open in OneDrive, Share, Edit in OneDrive)"
+- [Dynamics 365 Business Central: How to disable/hide OneDrive action group for all users](../../../../posts/yzhums-com/63803.md) (community post): "OneDrive actions (Open in OneDrive, Share, Edit in OneDrive) are available on pages with files"
 - [Dynamics 365 Business Central: How to use Open in Excel in the browser/web (Excel Online)](../../../../posts/yzhums-com/69433.md) (community post): "When OneDrive for system features is enabled, the Excel workbook opens directly in Excel"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -12,7 +12,7 @@ review:
   at: "2026-12-11T01:08:02.861Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -321,6 +321,7 @@ links:
     - video/ugHFHtSxTlw
     - video/Z0K38pXvjWk
   posts:
+    - post/demiliani-com/12498
     - post/gerardorenteria-blog/12961
     - post/miljan-rs/866
     - post/nataliekarolak-com/3494
@@ -358,7 +359,7 @@ coverage:
   learn: 69
   code: 0
   video: 3
-  blog: 11
+  blog: 12
   guideline: 0
 bc_forms: []
 member_hash: 4b85c5a961bfa013683b351bf15cdd48537c4ed457c3eb55957b8da3fe6729b7
@@ -417,6 +418,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9181 Filter the source record before FindFirst in Prices Overview caption](../../../../changes/bcapps/9181.md) (code change): "Prices Overview page now correctly displays captions"
 - [#9896 Rename PBI embedded pages](../../../../changes/bcapps/9896.md) (code change): "Embedded Power BI report pages in the Power BI Reports"
 - [#214 UI knowledge: notification recall needs a known Id; open mixed-type documents through Page Management](../../../../changes/bcquality/214.md) (code change): "handle multi-document routing through Page Management instead of hard-coded mappings"
+- [Dynamics 365 Business Central: introducing the new MaskedType enum field-level property.](../../../../posts/demiliani-com/12498.md) (community post): "MaskType enum property for table fields. Setting it to Concealed hides the field"
 - [🕐 Remember When Lists Could Sort By Any Key? 🔄](../../../../posts/gerardorenteria-blog/12961.md) (community post): "a solution to sort Business Central list pages by any predefined table key"
 - [Simple Text Editor for Business Central](../../../../posts/miljan-rs/866.md) (community post): "modal dialog for BLOB field text storage. Minimal design"
 - [How to write good tooltips as a BC developer](../../../../posts/nataliekarolak-com/3494.md) (community post): "write good tooltips as a BC developer"

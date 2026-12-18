@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.177Z"
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -61,7 +61,6 @@ links:
   localizations: []
   videos: []
   posts:
-    - post/thedynamicsexplorer-com/37042
     - post/yzhums-com/64474
     - post/yzhums-com/70836
   guidelines: []
@@ -77,7 +76,7 @@ coverage:
   learn: 4
   code: 2
   video: 0
-  blog: 3
+  blog: 2
   guideline: 0
 bc_forms:
   - 1978
@@ -122,7 +121,6 @@ Start with the overview to confirm the scenario fits, then follow the setup page
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Dynamics 365 Business Central – Why when I create new users do they get full access by default](../../../../../posts/thedynamicsexplorer-com/37042.md) (community post): "By default a licence such as Business Central Essential grants full access"
 - [Dynamics 365 Business Central: How to check whether the current user has only the Microsoft 365 Plan in AL](../../../../../posts/yzhums-com/64474.md) (community post): "Users with only Microsoft 365 licenses can access Business Central through Microsoft Teams"
 - [Dynamics 365 Business Central: Set up access to Business Central with Microsoft 365 licenses within BC (Not in Admin Center)](../../../../../posts/yzhums-com/70836.md) (community post): "Microsoft Teams users can access Business Central data using Microsoft 365 licenses"
 

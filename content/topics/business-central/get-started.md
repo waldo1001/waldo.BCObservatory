@@ -2,20 +2,20 @@
 id: topic/business-central/get-started
 type: topic
 title: Get started
-summary: "Getting started with Business Central: an overview of supported business functionality, free trial and sign-up, initial setup, quick starts, learning resources, everyday productivity, FAQs and support. It answers where a new user or admin should begin and how to get help."
+summary: "Getting started with Business Central: the business functionality it supports, free trial and first setup, quick start guides, learning resources, everyday use, troubleshooting FAQs, and help and support. It answers onboarding, trial, initial setup, and basic how-to questions."
 tier: official
 language: en
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-27T01:05:10.024Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-27T01:05:12.074Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 5b3a1e3b95e73558d890cbf2fc1a576d507ea4cebb45fb3f6cb7227505764d5e
+  input_hash: 78e5a7847015a1ad37dcf9d6b14bfd346a50633c2d8833e9a3c58b67b91edc07
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/ui-how-create-custom-report-layout
@@ -491,27 +491,27 @@ narrative: generated
 
 # Get started
 
-> Getting started with Business Central: an overview of supported business functionality, free trial and sign-up, initial setup, quick starts, learning resources, everyday productivity, FAQs and support. It answers where a new user or admin should begin and how to get help.
+> Getting started with Business Central: the business functionality it supports, free trial and first setup, quick start guides, learning resources, everyday use, troubleshooting FAQs, and help and support. It answers onboarding, trial, initial setup, and basic how-to questions.
 
-Path: Get started · tier official · system none · narrative reviewed (checked by Opus)
+Path: Get started · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is the entry point to Business Central. Its own page lists the business functionality the product supports: finance and payments, sales, purchasing, inventory, projects, fixed assets, CRM, HR, manufacturing, assembly, warehouse and service management. Use it to check which business processes are available.
+This section is the entry point for people new to Business Central. Its own page gives an overview of the business functionality the product supports: finance, sales, purchasing, inventory, projects, fixed assets, CRM, HR, manufacturing, assembly, warehouse and service management.
 
-The subtopics follow a typical path. Try and Buy cover the free trial, sign-up, extending the trial, moving to a paid subscription and first setup tasks such as company information, users and permissions. Quick starts give beginner guides for setup and basic daily tasks. Learn offers onboarding, documentation, community and video content, plus practice with demo data in CRONUS or Contoso Coffee.
+The subtopics follow a path from evaluation to daily use. Try and Buy cover the free trial, sign-up, extending the trial, moving to a paid subscription and first setup tasks. Quick starts walk through company information, chart of accounts, bank accounts, sales, procurement, reports and business intelligence. Learn points to documentation, videos, community content and practice material with demo data (CRONUS or Contoso Coffee).
 
-Once the system is running, Get productive covers everyday use: search, data entry, notifications, personalization, reports, document layouts, Microsoft 365 apps and Copilot. Troubleshooting and FAQs and Help and Support cover common questions and how to find help or escalate issues. New users can start with Try or Buy, then Quick starts.
+Once set up, Get productive in Business Central is the largest subtopic (54 pages) and covers everyday tasks such as search, data entry, notifications, personalization, reports and document layouts. Troubleshooting and FAQs and Help and Support cover common questions, system requirements, Copilot, and how to get and escalate help. For a new user, start with the functionality overview, then Try or Buy, then Quick starts.
 
 ## Key points
 
-- The overview page lists supported functionality: finance, sales, purchasing, inventory, projects, fixed assets, CRM, HR, manufacturing, assembly, warehouse and service management.
-- Try covers signing up for a free trial, extending it, the trial FAQ, moving to a paid subscription and fixing self-service sign-up problems.
+- The functionality overview lists finance, sales, purchasing, inventory, projects, fixed assets, CRM, HR, manufacturing, assembly, warehouse and service management.
+- Try covers signing up for a free trial, extending it, the trial FAQ, moving to a paid subscription, first setup tasks and fixing self-service sign-up errors.
 - Buy covers trial paths by country, assisted setup guides, company information, user creation, permissions and role-specific home pages.
-- Quick starts are beginner guides for company information, chart of accounts, bank accounts, sales, procurement, reports and business intelligence.
-- Learn points to onboarding, documentation, community and video content, and practice scenarios with demo data in CRONUS or Contoso Coffee.
-- Get productive covers search (Tell Me, Role Explorer, filters), notifications, errors, attachments, company switching, performance tips and Copilot.
-- Troubleshooting and FAQs answers questions on Teams integration, Tell Me search, Copilot licensing and data access, and minimum system requirements such as supported browsers and devices.
+- Quick starts are beginner guides for company information, chart of accounts, bank accounts, sales, procurement, reports and documents output, and business intelligence.
+- Learn offers onboarding, documentation, community and video content, plus practice with demo data in CRONUS or Contoso Coffee.
+- Get productive covers Tell Me, Role Explorer, filters, notifications, attachments, company switching, performance tips, Microsoft 365 apps, personalization, reports, document layouts, sharing, accessibility and Copilot preview.
+- Troubleshooting and FAQs answers questions on Teams integration, Tell Me search, Copilot licensing and data access, and minimum system requirements including browsers, devices and clients.
 - Help and Support explains where to find help, using Chat with Copilot and the Help pane, and how to troubleshoot and escalate issues.
 
 ## Subtopics

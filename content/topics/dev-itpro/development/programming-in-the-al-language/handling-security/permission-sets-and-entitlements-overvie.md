@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -137,17 +137,21 @@ links:
   topics:
     - topic/dev-itpro/development/programming-in-the-al-language/handling-security
   localizations: []
-  videos: []
+  videos:
+    - video/asSSBl8Cj34
   posts:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-37-inherent-permissions--d71a425273
     - post/yzhums-com/22035
     - post/yzhums-com/56521
+    - post/yzhums-com/64474
     - post/yzhums-com/65762
+    - post/yzhums-com/65999
     - post/yzhums-com/69809
-    - post/yzhums-com/71200
     - post/yzhums-com/72087
   guidelines: []
   changes:
+    - change/bcapps/10579
+    - change/bcapps/11561
     - change/bcapps/12255
     - change/bcapps/14288
     - change/bcapps/8947
@@ -163,8 +167,8 @@ children: []
 coverage:
   learn: 14
   code: 0
-  video: 0
-  blog: 7
+  video: 1
+  blog: 8
   guideline: 0
 bc_forms: []
 member_hash: f33e0b05969bd241cd9a1772129a10fa1fed0a52c873f9fef18f928c6cfd523a
@@ -233,6 +237,8 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#10579 [Bug 638696] Add teaching tip to Effective Permissions page 9852](../../../../../changes/bcapps/10579.md) (code change): "teaching tip to explain what effective permissions are"
+- [#11561 [Permissions] Fix read-only error in obsolete permission cleanup](../../../../../changes/bcapps/11561.md) (code change): "Remove Obsolete Permissions action now deletes only from the Tenant Permission table"
 - [#12255 Fix overwrite import of exported system permission sets](../../../../../changes/bcapps/12255.md) (code change): "System permission set imports with overwrite option now correctly"
 - [#14288 Grant report layout override permissions for non-SUPER users](../../../../../changes/bcapps/14288.md) (code change): "Reporting - Edit permission set now grants necessary permissions for non-SUPER users"
 - [#8947 [Permissions] Add Where-Used and Permissions Overview navigation actions](../../../../../changes/bcapps/8947.md) (code change): "Permission Sets list gains Where-Used and Permissions Overview actions"
@@ -240,9 +246,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [BC Friday Tips #37 Inherent Permissions](../../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-37-inherent-permissions--d71a425273.md) (community post): "Improves security by granting access to code rather than to individual users"
 - [Dynamics 365 Business Central: Do users really need permissions for Temporary Tables? (Permissions and temporary tables)](../../../../../posts/yzhums-com/22035.md) (community post): "Temporary tables in Dynamics 365 Business Central do not require Table Data permissions"
 - [Dynamics 365 Business Central: How to hide/disable New, Edit (Edit List), and Delete actions on the page](../../../../../posts/yzhums-com/56521.md) (community post): "New, Edit (Edit List) and Delete are not defined in AL code; they map to Insert, Modify and Delete permissions"
+- [Dynamics 365 Business Central: How to check whether the current user has only the Microsoft 365 Plan in AL](../../../../../posts/yzhums-com/64474.md) (community post): "Check if the user's Plan ID matches the Microsoft 365 Plan ID from the Plan Ids codeunit"
 - [Dynamics 365 Business Central: How to quickly check whether the user has write (Insert, Delete, and Modify) permission for the table in AL](../../../../../posts/yzhums-com/65762.md) (community post): "Record.WritePermission() method in AL to check whether a user has write permissions"
+- [Dynamics 365 Business Central: Remove obsolete permissions from all permission sets](../../../../../posts/yzhums-com/65999.md) (community post): "Permission sets contain permissions for specific database objects and must be assigned to users"
 - [Dynamics 365 Business Central: Make sure to generate the permission set file before installing your extension](../../../../../posts/yzhums-com/69809.md) (community post): "Permission set files must be generated for AL extensions so non-Super"
-- [Business Central 2026 release wave 1 (BC28): Audit user and group permissions across apps (new Permissions Overview page)](../../../../../posts/yzhums-com/71200.md) (community post): "new Permissions Overview page that provides centralized visibility into permission sets"
-- [Dynamics 365 Business Central: How to easily prevent users from adding or modifying Links and Notes (Making Links and Notes Read-Only)](../../../../../posts/yzhums-com/72087.md) (community post): "excluding Insert, Modify, and Delete permissions on RecordLinks makes Links and Notes read-only"
+- [Dynamics 365 Business Central: How to easily prevent users from adding or modifying Links and Notes (Making Links and Notes Read-Only)](../../../../../posts/yzhums-com/72087.md) (community post): "Excluding Insert, Modify, and Delete permissions on RecordLinks makes Links and Notes read-only"
+- [What's Cooking in Business Central: Replace Permission Sets Upon Import](../../../../../videos/asSSBl8Cj34.md) (video): "Replace permission sets upon import; Import permission sets action"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

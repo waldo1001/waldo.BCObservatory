@@ -15,16 +15,16 @@ tags:
   - architecture
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-18T01:04:42.431Z"
   flags: []
 generated:
-  at: "2026-12-18T00:13:30.602Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
-  input_hash: 7e200adabe3d33253bac1b4a083984dbc10cef511f78c656c4f3d5566dd02ac2
+  input_hash: 0cbf19961e16c4465d7ce26784670530d33094a97dc545b8971eb42c51d1fefe
 evidence:
   - kind: blog
     url: https://jeremyvyska.com/2025/09/22/bc-code-intelligence-launch-announcement/
@@ -69,18 +69,18 @@ versions_mentioned:
 preview:
   embeddable: true
   frame_url: null
-  image: null
+  image: https://jeremyvyska.com/img/blog/2025-09-spacex-PIOgkhaF3WA-unsplash-scaled-1.jpg
   image_alt: null
   image_w: null
   image_h: null
   site_name: null
-  favicon: null
-  probed_at: "2026-12-17T01:00:29.272Z"
+  favicon: https://jeremyvyska.com/img/tab-icon.svg
+  probed_at: "2026-12-18T01:00:40.779Z"
 ---
 
 # BC Code Intelligence: Your New VS Code AI Development Partner
 
-[Read the post](https://jeremyvyska.com/2025/09/22/bc-code-intelligence-launch-announcement/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2025-09-22 · 1120 words · tier community · **unreviewed** (model text not yet checked)
+[Read the post](https://jeremyvyska.com/2025/09/22/bc-code-intelligence-launch-announcement/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2025-09-22 · 1120 words · tier community · reviewed (checked by Opus)
 
 > BC Code Intelligence is a VS Code extension providing AI-assisted development through 14 specialized domain experts, structured methodologies, and 100+ curated BC knowledge topics. It offers BC-specific guidance for performance optimization, architecture review, security audits, and other development workflows with organizational customization layers.
 

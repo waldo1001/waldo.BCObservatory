@@ -19,7 +19,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:16:51.525Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 79ac54a96acbe27caeb9ba46669b4652eea59ad1
@@ -41,6 +41,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/300
     - change/bcquality/57
   related:
     - to: object/table/352
@@ -107,6 +108,7 @@ See sample: [`write-dimensions-as-dimension-set-entries.bad.al`](https://github.
 
 ## Changed by
 
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 - [#57 Add source-verified Finance knowledge and review domain](../../../../changes/bcquality/57.md), 2026-09-21
 
 ---

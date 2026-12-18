@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -129,6 +129,7 @@ links:
     - video/s3d9vW6tuT8
     - video/tj1vvsmAMVs
   posts:
+    - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241
     - post/thinkaboutit-be/8062
     - post/thinkaboutit-be/8348
@@ -193,7 +194,7 @@ coverage:
   learn: 11
   code: 3
   video: 14
-  blog: 4
+  blog: 5
   guideline: 0
 bc_forms:
   - 4400
@@ -296,6 +297,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14840 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../changes/bcapps/14840.md) (code change): "Part of the Expense Agent app on BC29"
 - [#15021 [Expense Agent] Do not reuse an agent without access to the current company](../../../changes/bcapps/15021.md) (code change): "Expense Agent setup now validates company access when reusing an existing agent"
 - [#15105 Bug 662975: [Expense Agent Bugbash] Use 'Lost Receipt' instead of 'No Receipt'](../../../changes/bcapps/15105.md) (code change): "Terminology in the Expense Agent has been updated to use 'Lost Receipt'"
+- [Can an AI model be brainwashed?](../../../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (community post): "A compromised agent in Business Central could change vendor bank accounts, approve invoices"
 - [Expense Agent just got half as expensive, and you can now try it for free](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241.md) (community post): "Expense Agent pricing is cut in half to 25 Copilot Credits"
 - [Quick Tip: What’s in Business Central Update 28.4](../../../posts/thinkaboutit-be/8062.md) (community post): "Payables Agent known senders to skip redundant email classification"
 - [Directions EMEA 2026, Day 1: Copilot Moves from Answers to Actions](../../../posts/thinkaboutit-be/8348.md) (community post): "It also covers Business Skills, the Expense Agent and what AI interaction means"

@@ -1,0 +1,23 @@
+{
+  "item_id": "blog/jeremyvyska-com/https://jeremyvyska.com/2025/07/18/before-i-begin-ethics-moment/",
+  "input_hash": "30e4ed4cb51bc9f13fd645c7aa7bdb12e9b6a23d363e69d76235fb2bc9391509",
+  "verdict": "reject",
+  "by": "opus",
+  "at": "2026-12-18T01:04:31.258Z",
+  "issues": [
+    "The post never mentions Business Central or any Dynamics 365 product, object or feature; it is a general reflection on AI ethics.",
+    "The summary and key points match the post accurately, but the post is outside the Business Central scope, so the page cannot be fixed with edits.",
+    "The quote is real but is a personal remark about parenting, with no technical value."
+  ],
+  "applied": [
+    "summary and key points withheld"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.030772,
+    "posts_in_call": 1
+  }
+}

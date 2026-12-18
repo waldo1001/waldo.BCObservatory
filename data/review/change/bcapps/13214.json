@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/13214",
+  "input_hash": "ae819b5e98e3f59077bdf0becebba403ea55fc4764284c6b32c34c02754f4b8f",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-18T01:05:21.247Z",
+  "issues": [
+    "Key point 1 says all three events pass values before the element is created. Only two do; the third passes the finished delivery element before it is added to the trade transaction.",
+    "behavior_change set to false: the description says the exported XML is unchanged when there are no subscribers, so this only adds extension points."
+  ],
+  "applied": [
+    "key points rewritten",
+    "behaviour change false"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022673,
+    "changes_in_call": 6
+  }
+}

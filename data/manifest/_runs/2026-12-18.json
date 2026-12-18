@@ -1,0 +1,1322 @@
+{
+  "date": "2026-12-18",
+  "started_at": "2026-12-18T00:12:27.894Z",
+  "finished_at": "2026-12-18T01:10:04.190Z",
+  "status": "ok",
+  "pipeline": "0.2.0",
+  "runner": {
+    "node": "v22.23.4",
+    "runner_name": "macmini-bcobs"
+  },
+  "guard": {
+    "decision": "reduced",
+    "status": "unavailable:not_configured",
+    "five_hour": null,
+    "seven_day": null,
+    "resets_at": null,
+    "headroom": null,
+    "factor": 0.5,
+    "facts_only": false,
+    "detail": "BCOBS_USAGE_OAUTH_TOKEN unset"
+  },
+  "ingest": {
+    "sources": [
+      {
+        "id": "learn-smb-docs",
+        "kind": "docs-git",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 3,
+          "updated": 0,
+          "unchanged": 2160,
+          "removed": 0
+        },
+        "note": "2163 pages at dbbaec22a55a",
+        "duration_ms": 8435
+      },
+      {
+        "id": "learn-devitpro",
+        "kind": "docs-git",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 5905,
+          "removed": 0
+        },
+        "note": "5905 pages at fc3fb277d441",
+        "duration_ms": 11847
+      },
+      {
+        "id": "m365-roadmap",
+        "kind": "roadmap-api",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 135,
+          "removed": 0
+        },
+        "note": "135 Business Central items of 2449; snapshot unchanged",
+        "duration_ms": 509
+      },
+      {
+        "id": "al-language-extension",
+        "kind": "vsmarketplace",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 64,
+          "removed": 0
+        },
+        "note": "unchanged; latest 30.0.3128326 uploaded 2026-11-26",
+        "duration_ms": 511
+      },
+      {
+        "id": "ms-support-updates",
+        "kind": "support-updates",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 3,
+          "removed": 0
+        },
+        "note": "3 updates: 28.6, 28.5, 28.4",
+        "duration_ms": 1368
+      },
+      {
+        "id": "bcquality",
+        "kind": "guidelines-git",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 624,
+          "removed": 0
+        },
+        "note": "624 pages at 63d8cb1e9098",
+        "duration_ms": 1066
+      },
+      {
+        "id": "alguidelines",
+        "kind": "guidelines-git",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 232,
+          "removed": 0
+        },
+        "note": "232 pages at 3ac948d772bc",
+        "duration_ms": 778
+      },
+      {
+        "id": "bcapps",
+        "kind": "code-git",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 3,
+          "updated": 0,
+          "unchanged": 0,
+          "removed": 0
+        },
+        "note": "3/3 branches",
+        "duration_ms": 918
+      },
+      {
+        "id": "bcapps-prs",
+        "kind": "github-pr",
+        "ok": true,
+        "counts": {
+          "new": 20,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 74,
+          "removed": 0
+        },
+        "note": "128 merged in main, releases/29.x; 8 bots, 26 backports skipped; cursor 2026-12-18",
+        "duration_ms": 11627
+      },
+      {
+        "id": "al-go-prs",
+        "kind": "github-pr",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 1,
+          "removed": 0
+        },
+        "note": "1 merged in main; 0 bots, 0 backports skipped; cursor 2026-12-16",
+        "duration_ms": 3582
+      },
+      {
+        "id": "bcquality-prs",
+        "kind": "github-pr",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 1,
+          "removed": 0
+        },
+        "note": "1 merged in main; 0 bots, 0 backports skipped; cursor 2026-12-16",
+        "duration_ms": 6510
+      },
+      {
+        "id": "sandbox-history",
+        "kind": "code-git",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 8,
+          "updated": 0,
+          "unchanged": 0,
+          "removed": 0
+        },
+        "note": "8/8 branches",
+        "duration_ms": 3444
+      },
+      {
+        "id": "onprem-history",
+        "kind": "code-git",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 2,
+          "removed": 0
+        },
+        "note": "2/2 branches",
+        "duration_ms": 594
+      },
+      {
+        "id": "yt-microsoft",
+        "kind": "youtube",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 feed entries",
+        "duration_ms": 175
+      },
+      {
+        "id": "yt-hougaard",
+        "kind": "youtube",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 feed entries",
+        "duration_ms": 94
+      },
+      {
+        "id": "yt-saurav",
+        "kind": "youtube",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 feed entries",
+        "duration_ms": 108
+      },
+      {
+        "id": "yt-areopa",
+        "kind": "youtube",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 feed entries",
+        "duration_ms": 78
+      },
+      {
+        "id": "yt-mibuso",
+        "kind": "youtube",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 feed entries",
+        "duration_ms": 98
+      },
+      {
+        "id": "yt-stefanmaron",
+        "kind": "youtube",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 feed entries",
+        "duration_ms": 102
+      },
+      {
+        "id": "yt-bcmusings",
+        "kind": "youtube",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 feed entries",
+        "duration_ms": 245
+      },
+      {
+        "id": "yt-dynamicscorner",
+        "kind": "youtube",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 feed entries",
+        "duration_ms": 237
+      },
+      {
+        "id": "waldo-be",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 17,
+          "removed": 0
+        },
+        "note": "17 posts via WordPress REST",
+        "duration_ms": 313
+      },
+      {
+        "id": "stefanmaron-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 26,
+          "removed": 0
+        },
+        "note": "26 posts via feed",
+        "duration_ms": 378
+      },
+      {
+        "id": "kauffmann-nl",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 3,
+          "removed": 0
+        },
+        "note": "3 posts via WordPress REST",
+        "duration_ms": 621
+      },
+      {
+        "id": "demiliani-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 1,
+          "updated": 0,
+          "unchanged": 96,
+          "removed": 0
+        },
+        "note": "97 posts via WordPress REST",
+        "duration_ms": 508
+      },
+      {
+        "id": "freddysblog",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 10,
+          "removed": 0
+        },
+        "note": "10 posts via feed",
+        "duration_ms": 288
+      },
+      {
+        "id": "jpearson-blog",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 6,
+          "removed": 0
+        },
+        "note": "6 posts via WordPress REST",
+        "duration_ms": 369
+      },
+      {
+        "id": "katson-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 5,
+          "removed": 0
+        },
+        "note": "5 posts via feed",
+        "duration_ms": 1131
+      },
+      {
+        "id": "sauravdhyani-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 25,
+          "removed": 0
+        },
+        "note": "25 posts via feed",
+        "duration_ms": 344
+      },
+      {
+        "id": "gerardorenteria-blog",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 74,
+          "removed": 0
+        },
+        "note": "74 posts via WordPress REST",
+        "duration_ms": 368
+      },
+      {
+        "id": "bertverbeek-nl",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 13,
+          "removed": 0
+        },
+        "note": "13 posts via WordPress REST",
+        "duration_ms": 1004
+      },
+      {
+        "id": "kine-cz",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 3,
+          "removed": 0
+        },
+        "note": "3 posts via feed",
+        "duration_ms": 289
+      },
+      {
+        "id": "keytogoodcode-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "removed": 0
+        },
+        "deferred": true,
+        "note": "scrape-only source: HTML ingest arrives with the blogs milestone (M3)",
+        "duration_ms": 0
+      },
+      {
+        "id": "olofsimren-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 14,
+          "removed": 0
+        },
+        "note": "14 posts via WordPress REST",
+        "duration_ms": 681
+      },
+      {
+        "id": "mohana-blog",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 25,
+          "removed": 0
+        },
+        "note": "25 posts via feed",
+        "duration_ms": 376
+      },
+      {
+        "id": "duiliotacconi-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 1,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 21,
+          "removed": 0
+        },
+        "note": "22 posts via WordPress REST",
+        "duration_ms": 320
+      },
+      {
+        "id": "thinkaboutit-be",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 1,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 75,
+          "removed": 0
+        },
+        "note": "76 posts via WordPress REST",
+        "duration_ms": 2323
+      },
+      {
+        "id": "thatnavguy-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 65,
+          "removed": 0
+        },
+        "note": "65 posts via feed",
+        "duration_ms": 232
+      },
+      {
+        "id": "dvlprlife-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 20,
+          "removed": 0
+        },
+        "note": "20 posts via feed",
+        "duration_ms": 290
+      },
+      {
+        "id": "tine-staric-net",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 9,
+          "removed": 0
+        },
+        "note": "9 posts via feed",
+        "duration_ms": 290
+      },
+      {
+        "id": "aardvarklabs-blog",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 83,
+          "removed": 0
+        },
+        "note": "83 posts via WordPress REST",
+        "duration_ms": 388
+      },
+      {
+        "id": "vondervoort-be",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 6,
+          "removed": 0
+        },
+        "note": "6 posts via WordPress REST",
+        "duration_ms": 1027
+      },
+      {
+        "id": "thedynamicsexplorer-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 16,
+          "removed": 0
+        },
+        "note": "16 posts via WordPress REST",
+        "duration_ms": 331
+      },
+      {
+        "id": "vld-bc-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "removed": 0
+        },
+        "deferred": true,
+        "note": "scrape-only source: HTML ingest arrives with the blogs milestone (M3)",
+        "duration_ms": 0
+      },
+      {
+        "id": "miljan-rs",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 7,
+          "removed": 0
+        },
+        "note": "7 posts via feed",
+        "duration_ms": 279
+      },
+      {
+        "id": "sshadows-dk",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 13,
+          "removed": 0
+        },
+        "note": "13 posts via feed",
+        "duration_ms": 217
+      },
+      {
+        "id": "vjeko-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 22,
+          "removed": 0
+        },
+        "note": "22 posts via feed",
+        "duration_ms": 186
+      },
+      {
+        "id": "nataliekarolak-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 15,
+          "removed": 0
+        },
+        "note": "15 posts via WordPress REST",
+        "duration_ms": 305
+      },
+      {
+        "id": "yzhums-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 1,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 381,
+          "removed": 0
+        },
+        "note": "382 posts via WordPress REST",
+        "duration_ms": 4819
+      },
+      {
+        "id": "jeremyvyska-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 13,
+          "removed": 0
+        },
+        "note": "13 posts via feed (REST failed: HTTP 404 for https://jeremyvyska.com/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_fields=id%2Cdate_g)",
+        "duration_ms": 493
+      },
+      {
+        "id": "wingate365-com",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 17,
+          "removed": 0
+        },
+        "note": "17 posts via feed",
+        "duration_ms": 703
+      },
+      {
+        "id": "bccaptain-com-au",
+        "kind": "blog",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 7,
+          "removed": 0
+        },
+        "note": "7 posts via feed",
+        "duration_ms": 151
+      },
+      {
+        "id": "wingate-combined",
+        "kind": "discovery",
+        "ok": true,
+        "counts": {
+          "new": 0,
+          "changed": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "removed": 0
+        },
+        "suggestions": [
+          {
+            "host": "abccgroup.com",
+            "count": 5,
+            "sample_title": "QuickBooks Enterprise Alternatives: 8 Signs You've Outgrown It and the ERP Options That Come Next",
+            "sample_url": "https://www.abccgroup.com/post/quickbooks-enterprise-alternatives"
+          },
+          {
+            "host": "javiarmesto.substack.com",
+            "count": 4,
+            "sample_title": "ALDC 6.0 da el paso a la factoría de desarrollo AL",
+            "sample_url": "https://javiarmesto.substack.com/p/aldc-60-da-el-paso-a-la-factoria"
+          },
+          {
+            "host": "techspheredynamics.com",
+            "count": 4,
+            "sample_title": "Gardening Harness: our job is no longer writing code, it is tending the garden",
+            "sample_url": "https://techspheredynamics.com/2026/12/17/aldc-gardening-harness/"
+          },
+          {
+            "host": "hougaard.com",
+            "count": 2,
+            "sample_title": "Running Business Central with 400+ Apps Installed!",
+            "sample_url": "https://www.hougaard.com/running-business-central-with-400-apps-installed/"
+          },
+          {
+            "host": "linkedin.com",
+            "count": 2,
+            "sample_title": "Before Your AL Extension Calls AI, Check the Copilot Quota",
+            "sample_url": "https://www.linkedin.com/pulse/before-your-al-extension-calls-ai-check-copilot-quota-ammolh-saallvi-qwzof"
+          },
+          {
+            "host": "theworkbench.blog",
+            "count": 2,
+            "sample_title": "Copilot Studio | Memory Went GA, and Off Does Not Mean Deleted",
+            "sample_url": "http://www.theworkbench.blog/2026/12/copilot-studio-memory-went-ga-and-off.html"
+          },
+          {
+            "host": "bcforfinance.com",
+            "count": 1,
+            "sample_title": "BC Financial Reports in action: a real IFRS 18 use case from D365PPUG London",
+            "sample_url": "https://bcforfinance.com/post/bc-financial-reports-in-action-a-real-ifrs-18-use-case-from-d365ppug-london"
+          },
+          {
+            "host": "cynthiapriebe.com",
+            "count": 1,
+            "sample_title": "1099s in Business Central: Getting 2026 Year-End Right",
+            "sample_url": "https://cynthiapriebe.com/1099s-in-business-central-getting-2026-year-end-right/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=1099s-in-business-central-getting-2026-year-end-right"
+          },
+          {
+            "host": "lubenheimer.com",
+            "count": 1,
+            "sample_title": "Microsoft Copilot Replaces Chat in Business Central v29 — A One-Way Door That Still Says Preview",
+            "sample_url": "https://lubenheimer.com/business-central-v29-microsoft-copilot-replaces-chat/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=business-central-v29-microsoft-copilot-replaces-chat"
+          },
+          {
+            "host": "smarterd365.com",
+            "count": 1,
+            "sample_title": "Is an all-in-one system just a bigger bill?",
+            "sample_url": "https://www.smarterd365.com/blog/is-an-all-in-one-system-just-a-bigger-bill"
+          },
+          {
+            "host": "ssosic.com",
+            "count": 1,
+            "sample_title": "AL Without VS Code: altool, Test Runs, Coverage and the AL Language Server",
+            "sample_url": "https://ssosic.com/development/al-without-vs-code-altool-test-runs-coverage-and-the-al-language-server/"
+          },
+          {
+            "host": "tobiasfenster.io",
+            "count": 1,
+            "sample_title": "Michael Irwin - What's new with Docker",
+            "sample_url": "https://tobiasfenster.io"
+          }
+        ],
+        "note": "50 digest entries, 12 unregistered hosts",
+        "duration_ms": 1755
+      }
+    ],
+    "totals": {
+      "sources": 53,
+      "failed": 0,
+      "deferred": 2,
+      "new": 23,
+      "changed": 15,
+      "updated": 0,
+      "unchanged": 10408,
+      "removed": 0
+    }
+  },
+  "plan": {
+    "quotas": {
+      "captions": 60,
+      "video_extract": 20,
+      "docs": 200,
+      "posts": 20,
+      "code_jobs": 1,
+      "hub_refresh": 30,
+      "roadmap_links": 20,
+      "topic_links": 20,
+      "learn_confirm": 40,
+      "learn_facts": 30,
+      "cautions": 20,
+      "topic_reviews": 7,
+      "coverage_reviews": 10,
+      "opus_reviews": 5,
+      "llm_calls_max": 225,
+      "preview_probes": 80,
+      "change_fetch": 60,
+      "changes": 20,
+      "change_narrative": 1,
+      "graph_jobs": 1,
+      "video_reviews": 10,
+      "post_reviews": 7,
+      "change_reviews": 7
+    },
+    "work": 69,
+    "executed": 65,
+    "skips": 0,
+    "quota_use": {
+      "unlimited": {
+        "selected": 3,
+        "available": 3,
+        "limit": null
+      },
+      "change_fetch": {
+        "selected": 28,
+        "available": 28,
+        "limit": 60
+      },
+      "posts": {
+        "selected": 17,
+        "available": 17,
+        "limit": 20
+      },
+      "changes": {
+        "selected": 20,
+        "available": 38,
+        "limit": 20
+      },
+      "code_jobs": {
+        "selected": 1,
+        "available": 8,
+        "limit": 1
+      }
+    },
+    "note": "stopped: done"
+  },
+  "llm": {
+    "calls": 107,
+    "cache_hits": 3,
+    "failures": 0,
+    "by_model": {
+      "claude-haiku-4-5-20251001": 62,
+      "claude-opus-5-5": 30,
+      "claude-sonnet-5-5": 15
+    },
+    "cost_usd": 4.544288799999999,
+    "tokens_by_model": {
+      "claude-haiku-4-5-20251001": {
+        "calls": 62,
+        "input": 18129,
+        "output": 39493,
+        "cache_read": 0,
+        "cache_creation": 577621,
+        "cost_usd": 1.370836
+      },
+      "claude-opus-5-5": {
+        "calls": 30,
+        "input": 60,
+        "output": 46794,
+        "cache_read": 969,
+        "cache_creation": 241659,
+        "cost_usd": 2.8695858000000003
+      },
+      "claude-sonnet-5-5": {
+        "calls": 15,
+        "input": 30,
+        "output": 13172,
+        "cache_read": 10595,
+        "cache_creation": 42492,
+        "cost_usd": 0.303867
+      }
+    },
+    "day_cost_usd": 4.544289,
+    "day_capped_usd": 4.544289
+  },
+  "spend": {
+    "today_usd": 0,
+    "today_total_usd": 0,
+    "week_before_usd": 20.079480999999998,
+    "week_before_uncapped_usd": 0,
+    "night_cap_usd": 15,
+    "week_cap_usd": 80,
+    "allowance_usd": 15,
+    "binding": "night",
+    "exhausted": false
+  },
+  "items_changed": 38,
+  "errors": [
+    "change/bcapps-prs/15177 fetched: The operation was aborted due to timeout",
+    "blog/gerardorenteria-blog/1968 fetched: The operation was aborted due to timeout",
+    "change/bcapps-prs/12716 fetched: The operation was aborted due to timeout",
+    "change/bcapps-prs/12717 fetched: The operation was aborted due to timeout",
+    "change/bcapps-prs/12710 fetched: The operation was aborted due to timeout",
+    "change/bcapps-prs/15426 fetched: fetch failed",
+    "change/bcapps-prs/9957 fetched: fetch failed",
+    "change/bcapps-prs/15352 fetched: The operation was aborted due to timeout",
+    "change/bcapps-prs/15235 fetched: fetch failed"
+  ],
+  "captions_retried": 0,
+  "checkpoints": 4,
+  "execution": {
+    "stop_reason": "done",
+    "deadline": "2026-12-18T05:35:00.000Z",
+    "items_touched": 65,
+    "stages_run": {
+      "docs:fetched": 3,
+      "blog:fetched": 9,
+      "change:fetched": 20,
+      "docs:extracted": 3,
+      "docs:summarized": 3,
+      "docs:linked": 3,
+      "docs:published": 3,
+      "code:fetched": 1,
+      "change:extracted": 20,
+      "change:linked": 20,
+      "change:published": 20,
+      "blog:extracted": 16,
+      "blog:summarized": 16,
+      "blog:linked": 16,
+      "blog:published": 16,
+      "code:extracted": 1,
+      "code:linked": 1,
+      "code:published": 1
+    },
+    "advanced": 166,
+    "skipped": 6,
+    "failed_attempts": 9,
+    "failed_final": 0,
+    "no_handler": 0,
+    "held": 0,
+    "parked": 24,
+    "quota_charged": {
+      "posts": 17,
+      "change_fetch": 28,
+      "code_jobs": 1,
+      "docs": 3,
+      "changes": 20,
+      "graph_jobs": 1
+    },
+    "regards": [],
+    "errors": [
+      "change/bcapps-prs/15177 fetched: The operation was aborted due to timeout",
+      "blog/gerardorenteria-blog/1968 fetched: The operation was aborted due to timeout",
+      "change/bcapps-prs/12716 fetched: The operation was aborted due to timeout",
+      "change/bcapps-prs/12717 fetched: The operation was aborted due to timeout",
+      "change/bcapps-prs/12710 fetched: The operation was aborted due to timeout",
+      "change/bcapps-prs/15426 fetched: fetch failed",
+      "change/bcapps-prs/9957 fetched: fetch failed",
+      "change/bcapps-prs/15352 fetched: The operation was aborted due to timeout",
+      "change/bcapps-prs/15235 fetched: fetch failed"
+    ],
+    "parked_left": 0
+  },
+  "code": {
+    "version_diffs": 7,
+    "country_diffs": 46,
+    "timelines": 19,
+    "deprecations": 3,
+    "written": 46,
+    "relations": 3,
+    "field_docs": 3,
+    "matrix": false,
+    "docs_objects": {
+      "links": 5356,
+      "missing": 108,
+      "obsolete": 43,
+      "undocumented": 51,
+      "written": 2
+    },
+    "graph": {
+      "runs": [
+        {
+          "major": "29",
+          "written": true,
+          "edges": 15965,
+          "unresolved": 1363,
+          "ms": 2151298
+        }
+      ]
+    },
+    "narratives": {
+      "ready": 22,
+      "refreshed": 0,
+      "failed": 0,
+      "waiting": [],
+      "stopped": "done"
+    },
+    "crosslinks": {
+      "pages": 6471,
+      "rows": 11421,
+      "certain": 2881,
+      "by": {
+        "code": 5991,
+        "override": 33,
+        "model": 5397
+      },
+      "learn_pages": 1909,
+      "written": true,
+      "errors": []
+    },
+    "cautions": {
+      "items": 791,
+      "cautions": 1783,
+      "objects": 67,
+      "attached": 93,
+      "written": true
+    },
+    "pages": {
+      "objects": 28258,
+      "written": 28002,
+      "removed": 0,
+      "localizations": 22,
+      "own_objects": 9232,
+      "test_objects": 2286
+    },
+    "related": {
+      "pages": 10972,
+      "rows": 38312,
+      "by_rank": {
+        "1": 992,
+        "2": 67,
+        "3": 20359,
+        "4": 1906,
+        "5": 7563,
+        "6": 7283,
+        "7": 142
+      },
+      "written": true
+    },
+    "apps": {
+      "apps": 98,
+      "written": 1,
+      "removed": 0
+    }
+  },
+  "narrative_reviews": {
+    "localization": {
+      "candidates": 0,
+      "reviewed": 0,
+      "fixed": 0,
+      "rejected": 0,
+      "calls": 0,
+      "cost_usd": 0,
+      "stopped": "done"
+    },
+    "digest": {
+      "candidates": 1,
+      "reviewed": 1,
+      "fixed": 0,
+      "rejected": 0,
+      "calls": 1,
+      "cost_usd": 0.1411,
+      "stopped": "done"
+    }
+  },
+  "changes": {
+    "fetched": 20,
+    "skipped_non_code": 6,
+    "held": 8,
+    "pages": 1863,
+    "relinked": 36,
+    "rerendered": 83,
+    "api_calls": 73,
+    "narrated": 1
+  },
+  "previews": {
+    "probed": 16,
+    "refreshed": 4,
+    "failed": 0,
+    "rerendered": 31,
+    "flipped": [],
+    "channels": 0
+  },
+  "roadmap_links": {
+    "units": 4014,
+    "stale": 1460,
+    "calls": 20,
+    "matched": 13,
+    "rejected": 8,
+    "related": 31,
+    "failed": 0,
+    "cost_usd": 0.428768,
+    "rejections": [
+      "video/KnyS6ZKI_2c f1 -> 573384: quote not verbatim: \"select multiple rows in grids and validate text displayed in message and error d\"",
+      "video/KnyS6ZKI_2c f2 -> 573384: quote not verbatim: \"new capabilitites to select multiple rows in grids and validate text\"",
+      "video/KnyS6ZKI_2c f3 -> 573384: quote not verbatim: \"new capabilitites to select multiple rows in grids and validate text\"",
+      "video/KnyS6ZKI_2c f4 -> 573384: quote not verbatim: \"new capabilitites to select multiple rows in grids and validate text\"",
+      "video/KnyS6ZKI_2c f5 -> 573384: quote not verbatim: \"new capabilitites to select multiple rows in grids and validate text\"",
+      "video/KnyS6ZKI_2c f6 -> 573384: quote not verbatim: \"new capabilitites to select multiple rows in grids and validate text\"",
+      "video/KnyS6ZKI_2c f7 -> 573384: quote not verbatim: \"new capabilitites to select multiple rows in grids and validate text\"",
+      "video/LerAo-GGl8U f5 -> 573312: quote not verbatim: \"MCP server configuration discovers available tools and agent interaction to quer\""
+    ],
+    "stopped": "quota",
+    "classified": 0,
+    "unclassified": 0,
+    "pages": 772,
+    "review": {
+      "candidates": 22,
+      "reviewed": 10,
+      "kept": 47,
+      "dropped": 152,
+      "failed": 0,
+      "cost_usd": 0.6162977999999999,
+      "stopped": "quota"
+    }
+  },
+  "topic_links": {
+    "units": 3691,
+    "stale": 1506,
+    "calls": 20,
+    "matched": 137,
+    "rejected": 21,
+    "failed": 0,
+    "cost_usd": 0.571712,
+    "rejections": [
+      "video/DnZJ2iOgIjI -> t414: not a candidate of this item",
+      "video/lk1YJKOmHyI -> t327: not a candidate of this item",
+      "video/5GD8S3XzQmA -> t423: not a candidate of this item",
+      "post/aardvarklabs-blog/4234 -> t304: not a candidate of this item",
+      "video/KNy2KujjheU -> t294: not a candidate of this item",
+      "video/LerAo-GGl8U -> topic/dev-itpro/administration/admin-center: quote not verbatim: \"Admin MCP Server; multi-tenant administration; environment management\"",
+      "video/NwMLT-k6J6Q -> topic/business-central/development-and-administration/customize-business-central: quote not verbatim: \"Questionnaire-driven trial personalization; Assisted setup; role center; spotlig\"",
+      "post/demiliani-com/12682 -> t294: not a candidate of this item",
+      "post/dvlprlife-com/https://www.dvlprlife.com/2026/11/november-2026-cumulative-updates-for-dynamics-365-business-central/ -> topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-1-v28: quote not verbatim: \"cumulative updates released in November 2026 for Business Central on-premises: 2\"",
+      "post/gerardorenteria-blog/11304 -> t343: not a candidate of this item"
+    ],
+    "second": {
+      "due": 18,
+      "called": 0,
+      "matched": 0
+    },
+    "stopped": "quota"
+  },
+  "cautions": {
+    "due": 12,
+    "posts": 12,
+    "calls": 3,
+    "cautions": 7,
+    "failed": 0,
+    "cost_usd": 0.069437,
+    "stopped": "done"
+  },
+  "learn_confirm": {
+    "units": 5473,
+    "stale": 1524,
+    "called": 40,
+    "calls": 5,
+    "picks": 49,
+    "rejected": 3,
+    "failed": 0,
+    "cost_usd": 0.066465,
+    "rejections": [
+      "change/bcapps/11832 -> L5: not a candidate of this item",
+      "change/bcapps/12234 -> https://learn.microsoft.com/dynamics365/business-central/reports/report-99000753: more than 2 picks",
+      "change/bcapps/11909 -> L5: not a candidate of this item"
+    ],
+    "stopped": "quota"
+  },
+  "topic_reviews": {
+    "candidates": 196,
+    "calls": 7,
+    "reviewed": 7,
+    "kept": 56,
+    "dropped": 22,
+    "failed": 0,
+    "cost_usd": 0.49790400000000007,
+    "stopped": "quota"
+  },
+  "reviews": {
+    "video": {
+      "reviewed": 0,
+      "fixed": 0,
+      "rejected": 0,
+      "calls": 0,
+      "cost_usd": 0
+    },
+    "post": {
+      "reviewed": 16,
+      "fixed": 9,
+      "rejected": 1,
+      "calls": 5,
+      "cost_usd": 0.25772,
+      "candidates": 16,
+      "failed": 0,
+      "reset": 4,
+      "rerendered": 16,
+      "stopped": "done"
+    },
+    "change": {
+      "reviewed": 20,
+      "fixed": 10,
+      "rejected": 0,
+      "calls": 4,
+      "cost_usd": 0.16894,
+      "candidates": 20,
+      "failed": 0,
+      "reset": 0,
+      "rerendered": 20,
+      "stopped": "done"
+    }
+  },
+  "guidelines": {
+    "rerendered": 24,
+    "pages": 624
+  },
+  "learn_facts": {
+    "due": 0,
+    "pages": 0,
+    "calls": 0,
+    "facts": 0,
+    "dropped": 0,
+    "failed": 0,
+    "cost_usd": 0,
+    "stopped": "done"
+  },
+  "hubs": {
+    "topics": 610,
+    "narrated": 561,
+    "refreshed": 14,
+    "failed": 0,
+    "backlog": 0,
+    "stopped": "done",
+    "reviewed": 4,
+    "review_fixed": 2,
+    "review_rejected": 0,
+    "review_backlog": 135
+  },
+  "learn_identifiers": {
+    "items": 0,
+    "filled": 0,
+    "prefetched": 0,
+    "missing": 0,
+    "ms": 1079,
+    "rule": 2
+  },
+  "content": {
+    "pages": 33590,
+    "errors": 0
+  },
+  "leak": {
+    "vault": "scanned",
+    "raw_docs": 1320,
+    "files_scanned": 37841,
+    "findings": 0,
+    "blocked": false
+  }
+}

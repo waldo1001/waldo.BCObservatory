@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 2f1dbba42e33f5c41569e78796ed7b9cff4ba8e48d3dd174c52b959817d225fb
@@ -344,7 +344,6 @@ links:
     - post/thinkaboutit-be/8272
     - post/yzhums-com/63801
     - post/yzhums-com/70369
-    - post/yzhums-com/74366
     - post/yzhums-com/74390
     - post/yzhums-com/77607
   guidelines: []
@@ -373,7 +372,7 @@ coverage:
   learn: 261
   code: 1
   video: 3
-  blog: 14
+  blog: 13
   guideline: 0
 bc_forms:
   - 812
@@ -468,7 +467,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 29: More Control Over Report Layouts and New Report Inbox APIs](../../../../posts/thinkaboutit-be/8272.md) (community post): "Report Inbox APIs enable Power Automate, Copilot Studio agents, and external applications"
 - [Dynamics 365 Business Central Blog Series: REST API web services (APIs)](../../../../posts/yzhums-com/63801.md) (community post): "REST API web services in Dynamics 365 Business Central, including standard and automation APIs"
 - [Dynamics 365 Business Central: Does the API support Multi-level Expand (Multi layers)](../../../../posts/yzhums-com/70369.md) (community post): "Business Central REST API supports multi-level expand nested data retrieval"
-- [Business Central 2026 release wave 1 (BC28.2): Use new APIs for analyzing permissions for auditors and IT staff](../../../../posts/yzhums-com/74366.md) (community post): "Five read-only APIs for querying permission sets and access controls"
 - [Business Central 2026 release wave 1 (BC28.2): Use new APIs for analyzing approval workflows for auditors and IT staff](../../../../posts/yzhums-com/74390.md) (community post): "Seven new API V2.0 endpoints provide read-only access to workflow approval data"
 - [Business Central 2026 release wave 2 (BC29): New API Overview page to view all available APIs (Discover APIs with the API Overview page)](../../../../posts/yzhums-com/77607.md) (community post): "new API Overview page that provides a standard way to explore all available APIs"
 - [20260126 - Excel Report Layouts: From Basics to Refreshable, Real-Time Reporting](../../../../videos/1ft4o9lQzsU.md) (video): "Business Central API structure and authentication; Custom APIs for Excel reports"

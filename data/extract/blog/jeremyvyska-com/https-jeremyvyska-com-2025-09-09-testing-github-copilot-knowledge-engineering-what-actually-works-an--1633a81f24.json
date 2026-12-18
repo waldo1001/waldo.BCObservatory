@@ -5,7 +5,7 @@
   "source": "jeremyvyska-com",
   "published_at": "2025-09-09T15:24:55.000Z",
   "words": 2140,
-  "summary": "Systematic testing of knowledge engineering approaches for GitHub Copilot in Business Central development reveals that atomic, context-specific knowledge delivered dynamically outperforms generic programming guidance or static documentation. A five-tier controlled experiment on enterprise-scale performance optimization showed generic knowledge hurt results while systematic, structured knowledge delivery achieved consistent 100x+ improvements.",
+  "summary": "The author ran a controlled five-tier experiment testing how different knowledge sources affect GitHub Copilot when optimizing Business Central AL performance. Generic programming knowledge made results worse, community docs helped modestly, and atomic BC topics gave inconsistent breakthroughs. MCP-based real-time delivery was the most consistent, with six of nine modules improving over 100x. The takeaway is that knowledge structure and delivery timing matter more than volume.",
   "key_points": [
     "Five-tier testing framework compared generic knowledge, community docs, atomic BC knowledge, and MCP-enhanced delivery against performance baseline",
     "Generic programming knowledge worsened results; community knowledge showed modest improvement; atomic knowledge was inconsistent; MCP delivery was systematically superior",

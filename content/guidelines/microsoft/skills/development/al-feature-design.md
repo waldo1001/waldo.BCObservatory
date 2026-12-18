@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:16:52.048Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 067070cf461fa04e97dd6edcc2961a69271e4d5b
@@ -35,7 +35,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/293
   related:
     - to: object/codeunit/5807
       title: codeunit 5807 "Item Charge Assgnt. (Sales)"
@@ -124,6 +125,10 @@ A gap is **material** when a chosen stage has no data-flow hop, or when the desi
 ## Names
 
 - [codeunit 5807 "Item Charge Assgnt. (Sales)"](../../../../objects/codeunit/5807.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#293 Add an experimental AL feature design skill](../../../../changes/bcquality/293.md), 2026-12-16
 
 ---
 

@@ -15,16 +15,16 @@ tags:
   - team collaboration
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-18T01:04:58.479Z"
   flags: []
 generated:
-  at: "2026-12-18T00:13:32.904Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
-  input_hash: 2d667319af272c219c2a760db0cb7c87af9bee23aaceddba957803a768bc4dfd
+  input_hash: dbdc0b4cec8b1bc3729bc37fd54770c92a1eddcaff33c43aab3128ad99d3a03a
 evidence:
   - kind: blog
     url: https://jeremyvyska.com/2025/08/26/from-individual-success-to-team-transformation/
@@ -63,24 +63,23 @@ quotes:
 code_objects_mentioned: []
 systems:
   - development
-  - copilot
   - integration
 versions_mentioned: []
 preview:
   embeddable: true
   frame_url: null
-  image: null
+  image: https://jeremyvyska.com/img/blog/2025-08-scott-graham-5fNmWej4tAA-unsplash.jpg
   image_alt: null
   image_w: null
   image_h: null
   site_name: null
-  favicon: null
-  probed_at: "2026-12-17T01:00:29.272Z"
+  favicon: https://jeremyvyska.com/img/tab-icon.svg
+  probed_at: "2026-12-18T01:00:43.109Z"
 ---
 
 # From Individual Success to Team Transformation
 
-[Read the post](https://jeremyvyska.com/2025/08/26/from-individual-success-to-team-transformation/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2025-08-26 · 1270 words · tier community · **unreviewed** (model text not yet checked)
+[Read the post](https://jeremyvyska.com/2025/08/26/from-individual-success-to-team-transformation/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2025-08-26 · 1270 words · tier community · reviewed (checked by Opus)
 
 > Organizational AI transformation requires three integrated components beyond individual AI mastery: technical infrastructure (Bootstrap system for zero-friction access), knowledge architecture (.aidocs documentation designed for AI consumption), and business governance (Quality Gates to enforce stakeholder validation). The post documents how a team moved from skepticism to proactively requesting AI integration on all projects within one week of full system deployment, after 90 days of foundational work.
 
@@ -98,6 +97,6 @@ preview:
 
 ## Context
 
-- Features: ai agent quality gates, open questions control system, implementation plan review gates, structured communication templates, aidocs documentation framework, bootstrap system for ai setup, zero-friction ai access, agentic workflow orchestration
+- Features: ai agent quality gates, open questions control system, implementation plan review gates, structured communication templates, aidocs documentation framework, bootstrap system for ai setup, zero-friction ai access
 
 Source: Jeremy Vyska, community blog. Summary, key points and quotes are derived (CONTENT-NOTICE.md); read the original for the full text.

@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:56:36.544Z"
+  at: "2026-12-18T00:56:46.694Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 4ce5b0e5d75dda61d55a54812b75c06c92c47eeb11978061c38449a01310d6ad
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/Layers/W1/BaseApp/Finance/FinancialReports/IDimensionPerspective.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Layers/W1/BaseApp/Finance/FinancialReports/IDimensionPerspective.Interface.al
     title: src/Layers/W1/BaseApp/Finance/FinancialReports/IDimensionPerspective.Interface.al (releases/29.x)
     date: null
-    commit: fd7800f4221d4716ae7eeb5e342a4fab101b5de6
+    commit: 194aaea836aeda93b83a145df699a301ed7038f1
     t: null
     quote: null
 links:
@@ -77,7 +77,7 @@ relations:
 
 > Interface "IDimensionPerspective" in Base Application (Microsoft.Finance.FinancialReports). 9 public procedures. Introduced in BC28, still in BC30.
 
-Base Application · Microsoft.Finance.FinancialReports · BC28-30 · [source at fd7800f4](https://github.com/microsoft/BCApps/blob/fd7800f4221d4716ae7eeb5e342a4fab101b5de6/src/Layers/W1/BaseApp/Finance/FinancialReports/IDimensionPerspective.Interface.al) · facts from BC29
+Base Application · Microsoft.Finance.FinancialReports · BC28-30 · [source at 194aaea8](https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Layers/W1/BaseApp/Finance/FinancialReports/IDimensionPerspective.Interface.al) · facts from BC29
 
 ## Procedures
 

@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:14:44.330Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 09766b23c1ee2097139a64b7ca28b370df4acd22
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/300
   related:
     - to: object/enum/77
       title: enum 77 "Report Selection Usage"
@@ -121,6 +122,10 @@ Add an action that calls `Report.RunModal` on a new report with an RDLC layout, 
 ## Names
 
 - [enum 77 "Report Selection Usage"](../../../../objects/enum/77.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 
 ---
 

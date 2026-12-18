@@ -9,10 +9,10 @@
   "summary": "Sales Order Agent role now has direct Modify permission on Application Area Setup table to allow agent-initiated application area refreshes to persist their updates.",
   "key_points": [
     "SOA - Edit permission set gains direct Modify on table 9178 (Application Area Setup)",
-    "Enables SetExperienceTier calls to successfully update existing records under agent account",
-    "No Insert or Delete permissions added",
-    "No new UI exposed",
-    "Change is narrowly scoped to solve agent permission failure on record updates"
+    "Lets SetExperienceTier persist updates to existing records under the agent account",
+    "No Insert or Delete permissions added and no new UI",
+    "Grant is not limited to the refresh routine; any code under this role can modify existing Application Area Setup records",
+    "Shared roles are left unchanged"
   ],
   "change_kind": "fix",
   "behavior_change": true,

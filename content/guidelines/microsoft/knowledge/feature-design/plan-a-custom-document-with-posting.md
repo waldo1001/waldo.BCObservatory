@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:11:31.754Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 2b6afa59914bd90d138878585f7b9d1a397687e0
@@ -44,7 +44,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/300
   related:
     - to: object/codeunit/700
       title: codeunit 700 "Page Management"
@@ -121,6 +122,10 @@ Build the header, the lines and one codeunit that inserts posted rows and ledger
 ## Names
 
 - [codeunit 700 "Page Management"](../../../../objects/codeunit/700.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 
 ---
 

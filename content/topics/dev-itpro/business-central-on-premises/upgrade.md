@@ -12,7 +12,7 @@ review:
   at: "2026-12-15T01:01:40.443Z"
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -319,7 +319,6 @@ links:
   posts:
     - post/demiliani-com/17470
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-10-october-2026-cumulative-updates-for-dynamics-365-business-central--a64e9af8be
-    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-6599711385738349777--4f78d5017d
     - post/yzhums-com/63887
     - post/yzhums-com/77153
   guidelines: []
@@ -340,7 +339,7 @@ coverage:
   learn: 113
   code: 0
   video: 0
-  blog: 5
+  blog: 4
   guideline: 0
 bc_forms:
   - 19010
@@ -396,7 +395,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Dynamics 365 Business Central license keys: what changes from version 28.](../../../posts/demiliani-com/17470.md) (community post): "requiring administrators to download a refreshed license file before each version upgrade"
 - [October 2026 Cumulative Updates for Dynamics 365 Business Central](../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-10-october-2026-cumulative-updates-for-dynamics-365-business-central--a64e9af8be.md) (community post): "Organizations should verify implementation readiness and compatibility with customizations before upgrading"
-- [BC28.5 Upgrade: Fixing the OpenTelemetry Error in Invoke-NAVApplicationDatabaseConversion](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-6599711385738349777--4f78d5017d.md) (community post): "During a Business Central 25 to 28.5 on-premises upgrade"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (May, 2025)](../../../posts/yzhums-com/63887.md) (community post): "cumulative updates released in May 2025 for Business Central versions BC26, BC25, BC24, and BC23"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (November, 2026)](../../../posts/yzhums-com/77153.md) (community post): "BC29 CU01 ships for SaaS and on-premises on platform 29.0.57431"
 

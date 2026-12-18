@@ -23,7 +23,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:15:58.457Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 14c5fc40dec363b837429e4eda3dcccb88ad173f
@@ -45,6 +45,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/300
     - change/bcquality/299
   related:
     - to: object/table/352
@@ -133,6 +134,7 @@ See sample: [`give-a-new-master-table-default-dimensions.bad.al`](https://github
 
 ## Changed by
 
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 - [#299 Add AL review guidance for Finance extensions](../../../../changes/bcquality/299.md), 2026-12-08
 
 ---

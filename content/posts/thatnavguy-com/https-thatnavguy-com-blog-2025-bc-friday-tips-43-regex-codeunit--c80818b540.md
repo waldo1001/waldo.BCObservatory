@@ -18,7 +18,7 @@ review:
   at: "2026-10-08T01:59:45.957Z"
   flags: []
 generated:
-  at: "2026-12-14T00:16:23.065Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -60,6 +60,11 @@ links:
       title: Create a .NET Wrapper Module
       label: possibly related
       why: names Codeunit 3960 "Regex"
+      by: code
+    - to: post/yzhums-com/20603
+      title: "Dynamics 365 Business Central: 5 ways to check whether a string starts or ends with specific text in AL"
+      label: possibly related
+      why: both name Codeunit 3960 "Regex"
       by: code
 post_id: https://thatnavguy.com/blog/2025/bc-friday-tips-43-regex-codeunit/
 source_id: thatnavguy-com
@@ -119,6 +124,7 @@ As named in the post. A name that matches one object page by exact type and name
 No source states these links: they share an object, a model read them, or a person found the same subject.
 
 - [Create a .NET Wrapper Module](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-create-a-wrapper-module) — possibly related: names Codeunit 3960 "Regex"
+- [Dynamics 365 Business Central: 5 ways to check whether a string starts or ends with specific text in AL](../../posts/yzhums-com/20603.md) — possibly related: both name Codeunit 3960 "Regex"
 
 ## Context
 

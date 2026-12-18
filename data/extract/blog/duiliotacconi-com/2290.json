@@ -5,13 +5,13 @@
   "source": "duiliotacconi-com",
   "published_at": "2026-12-17T15:02:12.000Z",
   "words": 2160,
-  "summary": "Dynamics 365 Business Central 2026 Wave 2 (v29) introduces performance enhancements across the application, with particular focus on concurrent posting groundwork through a hidden \"Use Concurrent Posting\" feature in General Ledger Setup. The post catalogs dozens of optimizations already shipped, from set-based operations and reduced table locks to index management and memory improvements, while explaining how concurrent posting requires refactoring legacy posting routines to use the AL NumberSequence object instead of table locks.",
+  "summary": "Overview of performance-related application changes in Business Central 2026 Wave 2 (v29), found by screening BCApps GitHub PRs, across administration, finance, supply chain, manufacturing and integrations. It also covers a hidden Use Concurrent Posting field in General Ledger Setup that in v29 only adds sequence-number validation. The author speculates that future releases may replace G/L entry locking with NumberSequence, which would allow gaps in entry numbers.",
   "key_points": [
-    "Concurrent posting is being prepared as groundwork for future releases via a hidden field (210) in General Ledger Setup that enables multi-batch journal posting while still using legacy locking in v29.",
-    "Performance improvements span system administration (truncate cleanup, index management, permission caching), finance (subscription billing, trial balance queries, aged receivable scans), supply chain (cost adjustments, deadlock fixes), and integrations.",
-    "Entry numbering will likely shift from LockTable+GetLastEntry to AL NumberSequence object under concurrent mode, allowing gaps in entry numbers and enabling parallel posting without blocking.",
-    "Setup requirements to enable concurrent posting include turning on concurrent inventory posting in Feature Management, configuring background posting via Job Queue in sales/purchase setup, and reviewing custom extensions for locking patterns that break with concurrent numbering.",
-    "Telemetry becomes critical to compare lock timeouts and deadlocks before/after enabling concurrent posting, requiring organizations to have telemetry already enabled before the feature becomes available."
+    "The hidden Use Concurrent Posting field (210) in General Ledger Setup ships in v29, but it only adds sequence-number validation. G/L numbering still relies on LockTable plus last entry.",
+    "Groundwork includes a G/L Register No. field on G/L Entry and a new G/L Transaction table (57). The author expects NumberSequence-based numbering with possible gaps in later releases.",
+    "Shipped improvements include Truncate-based retention cleanup, SIFT controls on the Index Management page, cached effective permissions, faster trial balance and aging reports, cost adjustment tuning, and Shopify fixes.",
+    "To prepare, enable concurrent inventory posting and Job Queue background posting with separate categories, and review extensions that use LockTable with FindLast or register entry ranges.",
+    "Collect lock timeout and deadlock telemetry before the feature arrives so you can compare before and after."
   ],
   "systems": [
     "platform",

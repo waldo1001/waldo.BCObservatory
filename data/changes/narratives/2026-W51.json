@@ -1,24 +1,25 @@
 {
   "week": "2026-W51",
-  "input_hash": "689d5071f54b3b9475bd6b327c1224ed73c8304c2fd9cb3de1bdb1c43965f7b0",
-  "text": "Most of the week's behaviour changes were fixes. In posting and inventory, #15324 addresses a race condition in concurrent inventory posting in Item Jnl.-Post Line, #15092 makes transfer lines reject off-precision Qty. to Ship and Qty. to Receive instead of rounding silently, #14658 keeps the purchase order VAT group in Get Order Lines, and #14134 stops credit memo cancellation from requiring a discount account when there are no discounts. Subscription Billing got #15300 for the IRS 1099 failure. Subcontracting got #15158 and #14896. In e-documents, #14484 fixes \"New from file\" with Import Process Version 2.0, and #14119 drops the Sell-to E-Mail requirement for ZUGFeRD and XRechnung. Other fixes are #14855 (Dataverse full sync review), #14905 (modal dialog error), #10076 (HideDialog) and AL-Go #2501 (incremental builds for the root project). Agent work includes #15206 (platform V2 consumption APIs), #14720 (agent descriptions in MCP pages) and #15401 (GPT-6 chat as the default for bank reconciliation matching). New extension points are #15197, #15127, #15390 and #11028, and #15428 adds Quantity to Production BOM lines. The rest is maintenance: #14711 speeds up Close/Open Balance Sheet, #11610 fixes CLEANSCHEMA tags, #8643 clarifies an obsolete reason, #12715, #12703 and #12706 remove duplicate layer files, and #12651, #12635, #12634 and #12632 move reports and codeunits from XML DOM Management to native AL XML.",
-  "changes": 31,
+  "input_hash": "4989182def8797b057a4a9ce15e074a0afc828ced6c20aa9337eeb72ec4a9c73",
+  "text": "Most of the week's behaviour changes were fixes. In posting and inventory, #15416 makes project planning line numbering fail with a clear error on overflow, #15324 addresses a race in concurrent inventory posting, #15092 rejects off-precision Qty. to Ship and Qty. to Receive on transfer lines, and #14907 changes when item tracking validation runs and adds a SkipTrackingValidation parameter to an existing event. #15275, #14658 and #14134 correct purchase allocation accounts, VAT group handling in Get Order Lines and credit memo cancellation. German e-documents got several changes: #15418 and #14988 fix XRechnung and ZUGFeRD dates and unit codes, #14119 stops requiring Sell-to E-Mail, and #14484 fixes \"New from file\" under import version 2.0. Bank matching was fixed in #14891 and #14878, while #15401 makes GPT-6 chat the default for Copilot reconciliation. Agent changes include #15417, #15405 and #15206. Extensibility grew through new events in #13214, #15390, #15197 and #15127, plus a public facade in #11028. #12234 obsoletes five manufacturing report layouts for removal in 30.0. Cleanup covered duplicate layer file removals such as #12708 and #12720, and XML DOM Management retirements such as #12651 and #12635.",
+  "changes": 51,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.03878,
-  "at": "2026-12-17T00:11:31.754Z",
+  "cost_usd": 0.05525,
+  "at": "2026-12-18T00:12:27.894Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-17T01:05:32.468Z",
+    "at": "2026-12-18T01:05:51.225Z",
     "verdict": "approve",
     "issues": [
-      "Subcontracting sentence names #15158 and #14896 without saying what they fix (deleting an unposted receipt invoice while WIP remains at the subcontractor; keeping the purchase unit of measure when synchronizing component lines). It's correct but not very informative.",
-      "About 217 words, close to the 220-word limit.",
-      "#11028 adds two public procedures, not events, so calling it an extension point is a slight stretch but acceptable.",
-      "#15428's Quantity field is hidden by default; the paragraph leaves this out."
+      "#14484 is grouped under German e-documents. It is mainly a general E-Document fix for Import Process Version 2.0, and only part of it touches the DE app. The grouping is acceptable but slightly loose.",
+      "#15197 does not add a new event. It changes the existing OnBeforeGetSubcontractor event from internal to integration, so \"new events\" is a little loose for that one.",
+      "#14134 is about cancelling posted sales credit memos. \"credit memo cancellation\" is correct but could name the sales side.",
+      "\"Agent changes include #15417, #15405 and #15206\" is vague. A few words on each (SOA permission, Expense Agent samples limited to evaluation companies, V2 consumption and quota APIs) would make it more useful.",
+      "Nothing claims a breaking change, which matches the list: none of the week's pull requests is flagged breaking."
     ],
-    "input_hash": "689d5071f54b3b9475bd6b327c1224ed73c8304c2fd9cb3de1bdb1c43965f7b0",
-    "cost_usd": 0.12968800000000003,
+    "input_hash": "4989182def8797b057a4a9ce15e074a0afc828ced6c20aa9337eeb72ec4a9c73",
+    "cost_usd": 0.141144,
     "applied": [],
     "rejected_edits": []
   }

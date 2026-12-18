@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.204Z"
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -116,7 +116,7 @@ Start with the page on adding companies if the hub is empty. Go to the managemen
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Dynamics 365 Business Central: Open the same list in a new tab when switching companies](../../../posts/yzhums-com/72442.md) (community post): "open the same list page in a new tab while keeping the original company context"
-- [Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365](../../../posts/yzhums-com/77475.md) (community post): "automatically populate the Company Information page by pulling organization details"
+- [Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365](../../../posts/yzhums-com/77475.md) (community post): "automatically populate the Company Information page by pulling organization details from Microsoft 365"
 
 ## Business Central pages and reports
 

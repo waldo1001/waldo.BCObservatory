@@ -1,0 +1,19 @@
+{
+  "item_id": "blog/yzhums-com/77915",
+  "input_hash": "01dfa554fd5b9bce923be9141169719715cc2a09e568925b527b83db57b94986",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-18T01:04:49.114Z",
+  "issues": [
+    "Content, the object and the quote are supported. Version BC25.1 only appears in a linked reference about page layouts, but versions cannot be edited here."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.041468,
+    "posts_in_call": 4
+  }
+}

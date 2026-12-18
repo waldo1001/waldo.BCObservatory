@@ -2,7 +2,7 @@
 id: source/yzhums-com
 type: source
 title: Dynamics 365 Lab - Yun Zhu
-summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 420 posts in the knowledge base, 2025-04-28 to 2026-12-15, mostly about development, administration, platform."
+summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 422 posts in the knowledge base, 2025-04-28 to 2026-12-17, mostly about development, administration, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:11:31.754Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 35c63d90c128e8067b81fd3dace9f010cbaef01376916f2e5310710ad23e2c97
+  input_hash: 809ff274df9a025e8f1f0258681746981189063560bed50597ce5026b4d0e2d7
 evidence:
   - kind: blog
     url: https://yzhums.com
@@ -453,6 +453,8 @@ links:
     - post/yzhums-com/70625
     - post/yzhums-com/77877
     - post/yzhums-com/77891
+    - post/yzhums-com/77915
+    - post/yzhums-com/20603
   guidelines: []
 source_id: yzhums-com
 kind: blog
@@ -460,24 +462,24 @@ url: https://yzhums.com
 author: Yun Zhu
 mvp: true
 full_text: false
-item_count: 420
+item_count: 422
 footprint:
   systems:
     - id: development
-      weight: 299
+      weight: 302
     - id: administration
       weight: 224
     - id: platform
       weight: 208
     - id: sales
-      weight: 92
+      weight: 94
     - id: reporting
       weight: 80
     - id: integration
       weight: 79
   topics:
     - id: al development
-      weight: 69
+      weight: 70
     - id: bc28
       weight: 27
     - id: bc27
@@ -523,12 +525,12 @@ footprint:
       weight: 5
   features: []
 first_item: "2025-04-28"
-last_item: "2026-12-15"
+last_item: "2026-12-17"
 ---
 
 # Dynamics 365 Lab - Yun Zhu
 
-> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 420 posts in the knowledge base, 2025-04-28 to 2026-12-15, mostly about development, administration, platform.
+> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 422 posts in the knowledge base, 2025-04-28 to 2026-12-17, mostly about development, administration, platform.
 
 [https://yzhums.com](https://yzhums.com) · blog · tier community
 
@@ -536,10 +538,10 @@ last_item: "2026-12-15"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (299) | al development (69) | table Customer (14) |
+| development (302) | al development (70) | table Customer (14) |
 | administration (224) | bc28 (27) | table Sales Header (12) |
 | platform (208) | bc27 (23) | page Customer Card (10) |
-| sales (92) | bc29 (23) | page Item List (10) |
+| sales (94) | bc29 (23) | page Item List (10) |
 | reporting (80) | customization (23) | page Item Card (9) |
 | integration (79) | release wave 2 (21) | page Customer List (8) |
 |  | on-premises (19) | page Sales Order (8) |
@@ -559,10 +561,12 @@ Items per quarter, oldest first:
 - 2026-Q1: **************************************** 68
 - 2026-Q2: **************************************** 54
 - 2026-Q3: **************************************** 71
-- 2026-Q4: **************************************** 50
+- 2026-Q4: **************************************** 52
 
 ## Most recent
 
+- [Dynamics 365 Business Central: 5 ways to check whether a string starts or ends with specific text in AL](../posts/yzhums-com/20603.md) (2026-12-17)
+- [Dynamics 365 Business Central: How to create a Sales Order Kanban Board using Control Add-in (Drag & Drop)](../posts/yzhums-com/77915.md) (2026-12-16)
 - [Dynamics 365 Business Central 2026 wave 2 (BC29.2): Use approval workflows with Fixed Asset Journals](../posts/yzhums-com/77891.md) (2026-12-15)
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2026)](../posts/yzhums-com/77877.md) (2026-12-12)
 - [Dynamics 365 Business Central: How to check whether a field is a Normal field via AL (IsNormalField)](../posts/yzhums-com/70625.md) (2026-12-11)
@@ -581,7 +585,5 @@ Items per quarter, oldest first:
 - [Dynamics 365 Business Central: How to easily check users and their licenses (User Details)](../posts/yzhums-com/77046.md) (2026-11-20)
 - [Dynamics 365 Business Central: How to hide the header and footer on a worksheet page to display more lines](../posts/yzhums-com/74858.md) (2026-11-19)
 - [Business Central 2027 wave 1 (BC30): Remove ability to expose a Microsoft page as an OData endpoint (Disable OData web services on Microsoft UI pages)](../posts/yzhums-com/77505.md) (2026-11-18)
-- [Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365](../posts/yzhums-com/77475.md) (2026-11-17)
-- [Business Central 2026 release wave 2 (BC29.1): Use batch totals for payment journals](../posts/yzhums-com/77363.md) (2026-11-13)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

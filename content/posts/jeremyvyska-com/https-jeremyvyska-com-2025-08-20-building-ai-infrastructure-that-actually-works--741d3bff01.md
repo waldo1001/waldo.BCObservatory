@@ -16,16 +16,16 @@ tags:
   - agentic workflows
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-18T01:04:58.479Z"
   flags: []
 generated:
-  at: "2026-12-18T00:13:32.943Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
-  input_hash: 7eaeb96a1335e9ffc11acdaf692c01c90208a040beecb7e635937424950557b6
+  input_hash: 723c7d646a23f2aef5f60b190288a8bc2ee7b93c7e499e59a8a00397a5fc8f29
 evidence:
   - kind: blog
     url: https://jeremyvyska.com/2025/08/20/building-ai-infrastructure-that-actually-works/
@@ -61,18 +61,18 @@ versions_mentioned: []
 preview:
   embeddable: true
   frame_url: null
-  image: null
+  image: https://jeremyvyska.com/img/blog/2025-08-jonathan-borba-xRDuEeG1TVI-unsplash-scaled-1.jpg
   image_alt: null
   image_w: null
   image_h: null
   site_name: null
-  favicon: null
-  probed_at: "2026-12-17T01:00:29.272Z"
+  favicon: https://jeremyvyska.com/img/tab-icon.svg
+  probed_at: "2026-12-18T01:00:44.337Z"
 ---
 
 # Building AI Infrastructure That Actually Works
 
-[Read the post](https://jeremyvyska.com/2025/08/20/building-ai-infrastructure-that-actually-works/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2025-08-20 · 1936 words · tier community · **unreviewed** (model text not yet checked)
+[Read the post](https://jeremyvyska.com/2025/08/20/building-ai-infrastructure-that-actually-works/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2025-08-20 · 1936 words · tier community · reviewed (checked by Opus)
 
 > Building scalable AI infrastructure requires solving three interconnected challenges: knowledge distribution across teams, accessibility for varying expertise levels, and workflow integration beyond coding tasks. The post explains how Model Context Protocol (MCP) enables AI agents to participate in entire development workflows, and how the Copilot Bootstrap system (central knowledge repository with git submodule architecture) makes AI guidance accessible to all team members via a single VS Code task, regardless of AI expertise.
 

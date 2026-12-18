@@ -2,7 +2,7 @@
 id: post/jeremyvyska-com/https-jeremyvyska-com-2025-09-09-testing-github-copilot-knowledge-engineering-what-actually-works-an--1633a81f24
 type: post
 title: "Testing GitHub Copilot Knowledge Engineering: What Actually Works and What Doesn’t"
-summary: Systematic testing of knowledge engineering approaches for GitHub Copilot in Business Central development reveals that atomic, context-specific knowledge delivered dynamically outperforms generic programming guidance or static documentation. A five-tier controlled experiment on enterprise-scale performance optimization showed generic knowledge hurt results while systematic, structured knowledge delivery achieved consistent 100x+ improvements.
+summary: The author ran a controlled five-tier experiment testing how different knowledge sources affect GitHub Copilot when optimizing Business Central AL performance. Generic programming knowledge made results worse, community docs helped modestly, and atomic BC topics gave inconsistent breakthroughs. MCP-based real-time delivery was the most consistent, with six of nine modules improving over 100x. The takeaway is that knowledge structure and delivery timing matter more than volume.
 tier: community
 language: en
 tags:
@@ -14,16 +14,16 @@ tags:
   - ai assistance quality
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-18T01:04:42.431Z"
   flags: []
 generated:
-  at: "2026-12-18T00:13:30.621Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
-  input_hash: c4c113c056fa4ac0df89f64e9c037a635d8e97871945edfe34a8b8cc2944c169
+  input_hash: acd40dc87045bcceb09c84e041b875dbb29e5daa2bbfff1853e2dee890f7cae8
 evidence:
   - kind: blog
     url: https://jeremyvyska.com/2025/09/09/testing-github-copilot-knowledge-engineering-what-actually-works-and-what-doesnt/
@@ -74,23 +74,34 @@ systems:
   - platform
 versions_mentioned:
   - 2025 Q3
+cautions:
+  - kind: gotcha
+    quote: Generic knowledge created noise that confused optimization decisions.
+    objects: []
+    events: []
+    versions: []
+  - kind: warning
+    quote: Tier 1 (Generic Programming) was worse than no knowledge at all. About half the optimizations actually hurt performance.
+    objects: []
+    events: []
+    versions: []
 preview:
   embeddable: true
   frame_url: null
-  image: null
+  image: https://jeremyvyska.com/img/blog/2025-09-patrick-tomasso-Oaqk7qqNh_c-unsplash.jpg
   image_alt: null
   image_w: null
   image_h: null
   site_name: null
-  favicon: null
-  probed_at: "2026-12-17T01:00:29.272Z"
+  favicon: https://jeremyvyska.com/img/tab-icon.svg
+  probed_at: "2026-12-18T01:00:41.965Z"
 ---
 
 # Testing GitHub Copilot Knowledge Engineering: What Actually Works and What Doesn’t
 
-[Read the post](https://jeremyvyska.com/2025/09/09/testing-github-copilot-knowledge-engineering-what-actually-works-and-what-doesnt/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2025-09-09 · 2140 words · tier community · **unreviewed** (model text not yet checked)
+[Read the post](https://jeremyvyska.com/2025/09/09/testing-github-copilot-knowledge-engineering-what-actually-works-and-what-doesnt/) · Jeremy Vyska (Jeremy Vyska, MVP) · 2025-09-09 · 2140 words · tier community · reviewed (checked by Opus)
 
-> Systematic testing of knowledge engineering approaches for GitHub Copilot in Business Central development reveals that atomic, context-specific knowledge delivered dynamically outperforms generic programming guidance or static documentation. A five-tier controlled experiment on enterprise-scale performance optimization showed generic knowledge hurt results while systematic, structured knowledge delivery achieved consistent 100x+ improvements.
+> The author ran a controlled five-tier experiment testing how different knowledge sources affect GitHub Copilot when optimizing Business Central AL performance. Generic programming knowledge made results worse, community docs helped modestly, and atomic BC topics gave inconsistent breakthroughs. MCP-based real-time delivery was the most consistent, with six of nine modules improving over 100x. The takeaway is that knowledge structure and delivery timing matter more than volume.
 
 ## Key points
 
@@ -104,6 +115,11 @@ preview:
 
 - "It's not just about having more knowledge - it's about having the right knowledge, structured properly, delivered at the right time." (Core insight that knowledge delivery methodology is as important as knowledge content for AI effectiveness.)
 - "It's not about having more knowledge - it's about having better engineered knowledge." (Reframes knowledge engineering as an architectural discipline rather than content accumulation.)
+
+## Heads up
+
+- gotcha: "Generic knowledge created noise that confused optimization decisions."
+- warning: "Tier 1 (Generic Programming) was worse than no knowledge at all. About half the optimizations actually hurt performance."
 
 ## Context
 

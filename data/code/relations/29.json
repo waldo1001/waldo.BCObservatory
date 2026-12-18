@@ -2,12 +2,12 @@
   "inputs": [
     7,
     [
-      "fd7800f4221d4716ae7eeb5e342a4fab101b5de6",
+      "194aaea836aeda93b83a145df699a301ed7038f1",
       "5",
       9478,
-      "fd7800f4221d4716ae7eeb5e342a4fab101b5de6",
+      "194aaea836aeda93b83a145df699a301ed7038f1",
       "5",
-      7106
+      7107
     ]
   ],
   "schema": "al-relations@1",
@@ -19811,6 +19811,11 @@
     {
       "s": "page/742",
       "t": "table/742",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7420",
+      "t": "table/6923",
       "k": "source_table"
     },
     {
@@ -133381,6 +133386,16 @@
         "kind": "integration",
         "obsolete": null,
         "subs": []
+      },
+      "OnBeforeUpdateTaxComponent": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnFillComponentSummaryFromBufferOnBeforeInsert": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
       }
     },
     "codeunit/20334": {
@@ -133475,7 +133490,17 @@
         "obsolete": null,
         "subs": []
       },
+      "OnDivideComponentAmountOnBeforeRoundAmountLCY": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnFindTempGroupTaxPostingBuffer": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnUpdateFormulaComponentOnAfterRoundAmountLCY": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -212029,6 +212054,13 @@
         ]
       }
     },
+    "page/20240": {
+      "OnAfterGetComponentAmount": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      }
+    },
     "page/20248": {
       "OnAfterActionEvent(ArchivedLogs)": {
         "kind": "trigger_event",
@@ -285031,7 +285063,7 @@
     }
   },
   "dead_events": {
-    "count": 22520
+    "count": 22525
   },
   "unresolved": [
     {
@@ -295323,7 +295355,7 @@
     "runs_on": 740,
     "unresolved_unknown": 1503,
     "extends": 1854,
-    "source_table": 3651,
+    "source_table": 3652,
     "card_page": 321,
     "lookup_page": 830,
     "table_relation": 10245,
@@ -295332,8 +295364,8 @@
     "unresolved_clipped": 133,
     "unresolved_ambiguous": 78,
     "subscribes": 5209,
-    "edges": 20733,
-    "published_events": 26363,
-    "dead_events": 22520
+    "edges": 20734,
+    "published_events": 26368,
+    "dead_events": 22525
   }
 }

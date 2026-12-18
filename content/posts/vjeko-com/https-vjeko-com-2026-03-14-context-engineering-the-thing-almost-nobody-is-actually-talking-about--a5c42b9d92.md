@@ -20,7 +20,7 @@ review:
   at: "2026-10-25T17:03:54.105Z"
   flags: []
 generated:
-  at: "2026-11-25T00:13:20.045Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -75,6 +75,11 @@ links:
       title: Design details - Item tracking posting structure
       label: possibly related
       why: names Codeunit 80 "Sales-Post"
+      by: code
+    - to: post/duiliotacconi-com/2290
+      title: Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application
+      label: possibly related
+      why: both name Table 254 "VAT Entry"
       by: code
     - to: post/yzhums-com/69215
       title: "Dynamics 365 Business Central: Manage credit limits (Warnings and Workflow)"
@@ -168,6 +173,7 @@ No source states these links: they share an object, a model read them, or a pers
 
 - [Business Central 2026 release wave 1 (BC28): Run AL objects and open record references using fully qualified names (Support for namespaces and fully qualified names)](../../posts/yzhums-com/71262.md) — possibly related: both name Codeunit 80 "Sales-Post"
 - [Design details - Item tracking posting structure](https://learn.microsoft.com/dynamics365/business-central/design-details-item-tracking-posting-structure) — possibly related: names Codeunit 80 "Sales-Post"
+- [Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application](../../posts/duiliotacconi-com/2290.md) — possibly related: both name Table 254 "VAT Entry"
 - [Dynamics 365 Business Central: Manage credit limits (Warnings and Workflow)](../../posts/yzhums-com/69215.md) — possibly related: both name Codeunit 80 "Sales-Post"
 - [Snapshot debugging](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-snapshot-debugging) — possibly related: names Codeunit 80 "Sales-Post"
 - [Sorting by Type and Line No. in Sales and Purchase Postings](../../posts/duiliotacconi-com/1667.md) — possibly related: both name Codeunit 80 "Sales-Post"

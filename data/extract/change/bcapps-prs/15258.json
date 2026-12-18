@@ -8,10 +8,9 @@
   ],
   "summary": "Finnish localization now copies a field to finance charge memos and includes a test to verify the correct transfer behavior.",
   "key_points": [
-    "Field copy functionality added to reminder line handling in Finnish version",
-    "New test validates that the field transfers correctly to finance charge memos",
-    "Localizes behavior for Finnish business requirements",
-    "Ensures consistency in document preparation workflow"
+    "Finnish Reminder Line table now copies a field that was previously not carried over to finance charge memos",
+    "New test in the Finnish Reference No. test codeunit checks the field is transferred",
+    "Change is limited to the FI layer of the Base Application"
   ],
   "change_kind": "fix",
   "behavior_change": true,

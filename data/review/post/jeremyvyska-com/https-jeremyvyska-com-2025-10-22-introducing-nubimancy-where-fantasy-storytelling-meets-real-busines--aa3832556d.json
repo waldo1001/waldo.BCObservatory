@@ -1,0 +1,21 @@
+{
+  "item_id": "blog/jeremyvyska-com/https://jeremyvyska.com/2025/10/22/introducing-nubimancy-where-fantasy-storytelling-meets-real-business-central-development/",
+  "input_hash": "9948655d717068267ac9c0eeddd7ec4f061efffb5ead425e23453f2e5b49ecca",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-18T01:04:42.431Z",
+  "issues": [
+    "Summary, key points, systems and features all match the post. Warehouse and project management come from the hero businesses, and the features come from the phased roadmap.",
+    "The quote appears in the post.",
+    "The version field holds the project timeline rather than a Business Central release. This is minor and the field cannot be edited."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.051203,
+    "posts_in_call": 4
+  }
+}

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -310,10 +310,9 @@ links:
     - topic/dev-itpro/business-central-on-premises/administration/monitoring-business-central-server
     - topic/dev-itpro/business-central-on-premises/administration/analyzing-database-performance
   localizations: []
-  videos:
-    - video/KA1vHd1hITY
+  videos: []
   posts:
-    - post/yzhums-com/77267
+    - post/demiliani-com/17821
   guidelines: []
 learn_toc_path:
   - Business Central on-premises
@@ -330,7 +329,7 @@ children:
 coverage:
   learn: 38
   code: 3
-  video: 1
+  video: 0
   blog: 1
   guideline: 0
 bc_forms:
@@ -464,8 +463,7 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Dynamics 365 Business Central: New 28+ License Key for On-Premises (license key version update)](../../../posts/yzhums-com/77267.md) (community post): "Business Central On-Premises licensing changed effective October 1, 2026"
-- [How to Install Business Central 29 On-Premises \| Full Setup](../../../videos/KA1vHd1hITY.md) (video): "on-premises installation; setup wizard; component selection; service configuration"
+- [CVE-2026-142748: critical ASP.NET flaw and what it means for Dynamics NAV and Dynamics 365 Business Central on-premises.](../../../posts/demiliani-com/17821.md) (community post): "critical ASP.NET code injection vulnerability affects Dynamics NAV and Business Central on-premises"
 
 ## Business Central pages and reports
 

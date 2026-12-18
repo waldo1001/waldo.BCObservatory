@@ -18,7 +18,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:11:31.754Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: bf3f866e3a6f748237c5f31488432f0ef9b4f7dd
@@ -44,6 +44,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/300
     - change/bcquality/175
 repo_path: microsoft/knowledge/data-modeling/new-price-source-must-add-candidate-and-trigger-recalculation.md
 layer: microsoft
@@ -178,6 +179,7 @@ Price,' and add the Location Code as a source."
 
 ## Changed by
 
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 - [#175 9 AL/BC patterns: document distribution, price calculation & barcode extensibility](../../../../changes/bcquality/175.md), 2026-09-30
 
 ---

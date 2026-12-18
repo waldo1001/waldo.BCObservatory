@@ -1,36 +1,36 @@
 {
   "schema": "bcobs-index@1",
-  "pages": 33558,
+  "pages": 33590,
   "shards": [
     {
-      "file": "pages-hubs-6783c2a3a686.json",
+      "file": "pages-hubs-93f5e7cf0a7f.json",
       "count": 1611,
-      "sha256": "6783c2a3a6865ef491a1ab46247017b15053945f068ff27da150bfabf6ceb342",
+      "sha256": "93f5e7cf0a7fe77e913a17bcc63c1737e0bb2b7da0dd3cf1ee2b5e06e139843d",
       "kind": "hubs"
     },
     {
-      "file": "pages-media-4512d70e385e.json",
-      "count": 3689,
-      "sha256": "4512d70e385e48e425537b429c62447f9507ce7a1d1513d2ff38ab91f51f00e7",
+      "file": "pages-media-9d3a46d6befd.json",
+      "count": 3721,
+      "sha256": "9d3a46d6befd51af072f34bbf765ad23f792894d694253b1a00bbc5e2e79a955",
       "kind": "media"
     },
     {
-      "file": "pages-objects-1-da44098ee2f7.json",
+      "file": "pages-objects-1-bdae910a393e.json",
       "count": 14443,
-      "sha256": "da44098ee2f7cf472e58ae84ae81f2b7aaf7cffc25cb999f7d9f96f712160822",
+      "sha256": "bdae910a393e068ac2fc147f5f315346b9ff944af144f8edf87015f2f6ff9782",
       "kind": "objects"
     },
     {
-      "file": "pages-objects-2-04ad6afeadf1.json",
+      "file": "pages-objects-2-7ad1c2263195.json",
       "count": 13815,
-      "sha256": "04ad6afeadf19f3cf679de5e69a3aad4d3a570556bc09bfe9b754c8a958e7a47",
+      "sha256": "7ad1c2263195f0ac34647297d83eb7ec93e22be86a51b2703eda0804936f3207",
       "kind": "objects"
     }
   ],
   "learn": {
-    "file": "learn-bd428c6adba6.json",
+    "file": "learn-5bf2dd909be7.json",
     "count": 8068,
-    "sha256": "bd428c6adba6483570a0fd9e2364258fd2e29564f77122c598da3c4543ce22f9"
+    "sha256": "5bf2dd909be72ccf307b7abb4fb7d805770ce557842f3e4a0625ca1a3e8acf09"
   },
   "learn_facts": {
     "file": "learn-facts-1941b080a274.json",
@@ -39,14 +39,14 @@
   },
   "by_type": {
     "app": 98,
-    "change": 1843,
+    "change": 1863,
     "digest": 14,
     "feature": 135,
     "guideline": 624,
     "hotfix": 3,
     "localization": 22,
     "object": 28258,
-    "post": 1209,
+    "post": 1221,
     "release": 64,
     "source": 41,
     "topic": 610,

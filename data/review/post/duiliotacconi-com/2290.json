@@ -1,0 +1,24 @@
+{
+  "item_id": "blog/duiliotacconi-com/2290",
+  "input_hash": "e53bbc081363ef7d11d794150c85daeb8dd0a02263e5a1e657e6910de2f1165c",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-18T01:04:49.114Z",
+  "issues": [
+    "Key point 1 says the hidden field enables multi-batch posting, but the post states that in v29 it only adds an extra sequence-number validation and G/L numbering still uses table locks.",
+    "Summary presents the NumberSequence refactoring as a requirement, while the post frames it as the author's educated guess about future releases.",
+    "Objects, features and systems are supported by the post."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.041468,
+    "posts_in_call": 4
+  }
+}

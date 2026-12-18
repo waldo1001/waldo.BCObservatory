@@ -2,7 +2,7 @@
 id: source/thinkaboutit-be
 type: source
 title: think about IT - Steven Renders
-summary: "think about IT - Steven Renders (Steven Renders): 75 posts in the knowledge base, 2025-07-31 to 2026-12-16, mostly about copilot, development, reporting."
+summary: "think about IT - Steven Renders (Steven Renders): 76 posts in the knowledge base, 2025-07-31 to 2026-12-17, mostly about copilot, development, reporting."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:11:31.754Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 61d4ccedc60febc4154f99a1cb5ea2f5fcce9c7f2b8359a2ad3a28e5252344f7
+  input_hash: 5de98b504ad545d96e577c9547ae4f868fa3ef06fbfabcc627799f1286b908a3
 evidence:
   - kind: blog
     url: https://thinkaboutit.be
@@ -108,6 +108,7 @@ links:
     - post/thinkaboutit-be/8428
     - post/thinkaboutit-be/8442
     - post/thinkaboutit-be/8456
+    - post/thinkaboutit-be/8472
   guidelines: []
 source_id: thinkaboutit-be
 kind: blog
@@ -115,11 +116,11 @@ url: https://thinkaboutit.be
 author: Steven Renders
 mvp: false
 full_text: false
-item_count: 75
+item_count: 76
 footprint:
   systems:
     - id: copilot
-      weight: 55
+      weight: 57
     - id: development
       weight: 55
     - id: reporting
@@ -178,12 +179,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2025-07-31"
-last_item: "2026-12-16"
+last_item: "2026-12-17"
 ---
 
 # think about IT - Steven Renders
 
-> think about IT - Steven Renders (Steven Renders): 75 posts in the knowledge base, 2025-07-31 to 2026-12-16, mostly about copilot, development, reporting.
+> think about IT - Steven Renders (Steven Renders): 76 posts in the knowledge base, 2025-07-31 to 2026-12-17, mostly about copilot, development, reporting.
 
 [https://thinkaboutit.be](https://thinkaboutit.be) · blog · tier community
 
@@ -191,7 +192,7 @@ last_item: "2026-12-16"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| copilot (55) | al development (15) | page Customer Ledger Entries (2) |
+| copilot (57) | al development (15) | page Customer Ledger Entries (2) |
 | development (55) | power bi (11) | codeunit Rest Api Helper (1) |
 | reporting (46) | reporting (9) | codeunit Sales Posting Helper (1) |
 | platform (25) | code generation (8) | codeunit Sales Posting Helper Test (1) |
@@ -213,10 +214,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ************* 13
 - 2026-Q2: ************ 12
 - 2026-Q3: ************* 13
-- 2026-Q4: ***************** 17
+- 2026-Q4: ****************** 18
 
 ## Most recent
 
+- [Quick Tip: The Business Central Expense Agent is now generally available!](../posts/thinkaboutit-be/8472.md) (2026-12-17)
 - [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.2?](../posts/thinkaboutit-be/8456.md) (2026-12-16)
 - [Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)](../posts/thinkaboutit-be/8442.md) (2026-12-03)
 - [Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta](../posts/thinkaboutit-be/8428.md) (2026-11-30)
@@ -236,6 +238,5 @@ Items per quarter, oldest first:
 - [Quick Tip: Business Central 29.0 Is Now Generally Available](../posts/thinkaboutit-be/8224.md) (2026-10-02)
 - [Quick Tip: Business Central Release Plans Are Going Away. Where Do You Look Now?](../posts/thinkaboutit-be/8211.md) (2026-09-29)
 - [Quick Tip: What’s in Business Central Update 28.5?](../posts/thinkaboutit-be/8204.md) (2026-09-28)
-- [Choosing a Language Model for AL Development in VS Code](../posts/thinkaboutit-be/8185.md) (2026-09-23)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

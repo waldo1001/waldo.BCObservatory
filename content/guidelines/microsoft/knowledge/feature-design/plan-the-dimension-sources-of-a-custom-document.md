@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:15:37.727Z"
+  at: "2026-12-18T00:12:27.894Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 21316b123c5e421c4e7a6de2c448e4abc5274637
@@ -43,7 +43,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/300
   related:
     - to: object/table/352
       title: table 352 "Default Dimension"
@@ -143,6 +144,10 @@ See sample: [`plan-the-dimension-sources-of-a-custom-document.bad.al`](https://g
 - [table 352 "Default Dimension"](../../../../objects/table/352.md) (possibly related: a code span names it)
 - [table 354 "Default Dimension Priority"](../../../../objects/table/354.md) (possibly related: a code span names it)
 - [table 5965 "Service Contract Header"](../../../../objects/table/5965.md) (possibly related: a code span names it)
+
+## Changed by
+
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md), 2026-12-16
 
 ---
 

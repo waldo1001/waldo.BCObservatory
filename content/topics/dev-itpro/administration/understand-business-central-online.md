@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -113,18 +113,14 @@ links:
   localizations: []
   videos:
     - video/9PWBpwv4LhQ
-    - video/b-ixzwDS41c
-    - video/kAwI0EGSyls
     - video/n9HaH2dZUaU
     - video/qTZ3g75n9lk
-    - video/uv2NsSD5P7U
-    - video/wPEZ3U5j4zw
   posts:
     - post/demiliani-com/12734
     - post/demiliani-com/15895
+    - post/duiliotacconi-com/1537
+    - post/thinkaboutit-be/7897
     - post/yzhums-com/69332
-    - post/yzhums-com/75216
-    - post/yzhums-com/75794
   guidelines: []
 learn_toc_path:
   - Administration
@@ -135,7 +131,7 @@ children: []
 coverage:
   learn: 10
   code: 6
-  video: 7
+  video: 3
   blog: 5
   guideline: 0
 bc_forms:
@@ -246,16 +242,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Dynamics 365 Business Central: announcing Italy North availability.](../../../posts/demiliani-com/12734.md) (community post): "Italy North (Milan) hosting for Italian Business Central tenants starts with version 27.3"
 - [Dynamics 365 Business Central on Italy North Datacenter: here we are!](../../../posts/demiliani-com/15895.md) (community post): "Dynamics 365 Business Central is now available on the Italy North datacenter"
+- [How to choose the best Update Window in Dynamics 365 Business Central Online](../../../posts/duiliotacconi-com/1537.md) (community post): "application hotfixes, which follow the 6-hour window set in Tenant Admin Center"
+- [How Do I: Manage and Postpone BC Updates in the Admin Center](../../../posts/thinkaboutit-be/7897.md) (community post): "Configure notification recipients to get emails about new versions, schedules, failures, pauses"
 - [Can Dynamics 365 Business Central Online (SaaS) be used in Mainland China? (Is BC accessible from Mainland China?)](../../../posts/yzhums-com/69332.md) (community post): "Business Central Online (SaaS) is not officially available for purchase in Mainland China"
-- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (August, 2026)](../../../posts/yzhums-com/75216.md) (community post): "cumulative updates for Business Central are out: 28.4 (BC28 CU04)"
-- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (September, 2026)](../../../posts/yzhums-com/75794.md) (community post): "cumulative updates for September 2026: BC29 is in public preview"
 - [What's New: Resource Governance for Business Central Online (2023 release wave 2)](../../../videos/9PWBpwv4LhQ.md) (video): "What's New: Resource Governance for Business Central Online"
-- [What's New: Customer-Managed Encryption Key (2025 release wave 1)](../../../videos/b-ixzwDS41c.md) (video): "Customer-Managed Encryption Key; key vault; azure setup; data governance"
-- [What's new: Governance & Administration (2024 release wave 1)](../../../videos/kAwI0EGSyls.md) (video): "environment transfer; tenant consolidation; deleted environment recovery"
 - [What's New: Cloud for Sovereignty (2026 release wave 1)](../../../videos/n9HaH2dZUaU.md) (video): "cloud sovereignty; data protection; access controls; encryption; compliance"
 - [20261207 - Inside the Engine Room Demystifying Business Central Online Infrastructure](../../../videos/qTZ3g75n9lk.md) (video): "cloud infrastructure; azure regions; data centers; availability zones; security"
-- [What's New: Flexible Update Management (2024 release wave 2)](../../../videos/uv2NsSD5P7U.md) (video): "update management; major versions; minor updates; grace period; enforced updates"
-- [What's New: Flexible Update Management (2025 release wave 1)](../../../videos/wPEZ3U5j4zw.md) (video): "flexible update management; Five-month update period with fixed end date"
 
 ## Business Central pages and reports
 

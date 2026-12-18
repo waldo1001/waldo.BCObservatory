@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: e820d2660a37c3292a441ae0f159757d1b33ddbeeeee778e956a38963a0bb267
@@ -57,8 +57,10 @@ links:
     - topic/dev-itpro/administration/automation-api
   localizations: []
   videos:
+    - video/22duXC6j_No
     - video/3Xus5tm2xKI
-  posts: []
+  posts:
+    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2501623073598492643--ce507d65a8
   guidelines: []
 learn_toc_path:
   - Administration
@@ -70,8 +72,8 @@ children: []
 coverage:
   learn: 4
   code: 0
-  video: 1
-  blog: 0
+  video: 2
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: e820d2660a37c3292a441ae0f159757d1b33ddbeeeee778e956a38963a0bb267
@@ -95,6 +97,8 @@ Path: [Administration](../../administration.md) > [Automation API](../automation
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [What's new: Manage PTEs in the Admin Center (2026 release wave 2)](../../../../videos/3Xus5tm2xKI.md) (video): "PTE upload, install, and update in admin center; Flexible deployment schedule for PTE installation"
+- [How I Recreated the Extension Upload Experience in Business Central](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2501623073598492643--ce507d65a8.md) (community post): "calling the Business Central admin center API from AL with deployment scheduling"
+- [Manage all your Apps And Updates in Admin Center for Business Central](../../../../videos/22duXC6j_No.md) (video): "All apps view with update actions; Action required status for dependent apps; Installation scheduling"
+- [What's new: Manage PTEs in the Admin Center (2026 release wave 2)](../../../../videos/3Xus5tm2xKI.md) (video): "PTE upload, install, and update in admin center; Flexible deployment schedule"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

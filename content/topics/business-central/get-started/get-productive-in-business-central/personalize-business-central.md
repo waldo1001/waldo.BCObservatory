@@ -2,20 +2,20 @@
 id: topic/business-central/get-started/get-productive-in-business-central/personalize-business-central
 type: topic
 title: Personalize Business Central
-summary: "Personalizing Business Central covers how users change the UI to fit their work: moving and hiding fields, changing list layouts, saving list views, bookmarking pages on the Role Center, and where those settings are stored. It also explains why a page may be locked from personalization."
+summary: "Personalizing Business Central: moving, hiding and showing page elements, changing list layouts, saving list views, bookmarking pages on the role center, where personalization is stored, and why a page may be locked. It answers how-to and troubleshooting questions about user-level UI adjustments."
 tier: official
 language: en
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.085Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-18T01:07:23.613Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: a31e57e41680718f3cb6f239447a1358cd54cab2a2243de483a8bdc25c66b436
+  input_hash: bd76e075ce41d8956d346d2b66131e65985dfe442be9dc447549573cfe74081b
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/ui-bookmarks
@@ -41,7 +41,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/ui-views
     title: Save and personalize List Views
-    date: "2026-09-18"
+    date: "2026-12-16"
     commit: null
     t: null
     quote: null
@@ -127,34 +127,35 @@ narrative: generated
 
 # Personalize Business Central
 
-> Personalizing Business Central covers how users change the UI to fit their work: moving and hiding fields, changing list layouts, saving list views, bookmarking pages on the Role Center, and where those settings are stored. It also explains why a page may be locked from personalization.
+> Personalizing Business Central: moving, hiding and showing page elements, changing list layouts, saving list views, bookmarking pages on the role center, where personalization is stored, and why a page may be locked. It answers how-to and troubleshooting questions about user-level UI adjustments.
 
-Path: [Get started](../../get-started.md) > [Get productive in Business Central](../get-productive-in-business-central.md) > Personalize Business Central · tier official · system none · narrative reviewed (checked by Opus)
+Path: [Get started](../../get-started.md) > [Get productive in Business Central](../get-productive-in-business-central.md) > Personalize Business Central · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is about user-level adjustments to the Business Central interface. The core page, "Personalize your workspace", describes moving, hiding or showing fields, columns, actions and parts on a page. Personalization applies to the logged-in user across devices and browsers.
+This section covers how users adapt Business Central to their own way of working. The main page, Personalize your workspace, explains how to move, hide or show fields, columns, actions and parts, manage freeze panes, set Quick Entry, customize the action bar and resize FactBoxes. Personalization applies to the logged-in user across devices and browsers.
 
-Several pages build on that. List pages can be shown as rows, tiles, tall tiles or with created/modified by columns. Filter setups can be saved as list views, which can be renamed, removed or bookmarked. Pages and reports can be bookmarked on the role center for quick access.
+Several pages cover specific areas. Display lists in different ways describes list, tiles and tall tiles layouts and the created/modified by view. Save and personalize List Views covers saving filtered views. Bookmark a Page or Report on Your Role Center covers quick access to frequently used items.
 
-Two pages cover behavior and limits. "Where Is Personalization Stored?" explains roaming personalization (across devices and browsers) versus local personalization (browser only). "Why a Page Is Locked from Personalization" covers blocked pages and how to unlock them. Start with "Personalize your workspace", then go to the others as needed.
+Two pages support troubleshooting and background. Where Is Personalization Stored? separates roaming personalization from local, browser-only personalization. Why a Page Is Locked from Personalization explains blocked pages and how to unlock them. Start with Personalize your workspace, then go to the others as needed.
 
 ## Key points
 
-- Personalization lets a user move, hide or show fields, columns, actions and parts, manage freeze panes, set up Quick Entry, customize the action bar and resize FactBoxes.
-- Personalization applies to the logged-in user across all devices and browsers. The workspace page references Business Central 26.0.
-- List pages can be shown in list, tiles, tall tiles, or created/modified by layouts. Item pictures are mentioned for the tile layouts.
-- List views are saved filter configurations that can be renamed, removed, bookmarked on the Role Center and personalized. The page references 2026 release wave 2.
-- Bookmarks to pages and reports on the role center are added with the bookmark icon on a target page or from the Tell Me window.
-- Personalization is stored as roaming (follows the user across devices and browsers) or local (kept in the browser only).
-- A page can be locked from personalization because of version compatibility issues or legacy customizations. A banner and lock icon show this, and an unlock page action is available.
+- Personalization lets users move, hide or show fields, columns, actions and parts, and it follows the user across devices and browsers (page documented for Business Central 26.0).
+- Personalization options include freeze pane management, Quick Entry configuration, action bar customization and FactBox resizing.
+- Lists can be shown as list rows, tiles, tall tiles, or with created/modified by columns; item pictures appear in tile layouts.
+- List views save filtered, named configurations that persist across sessions and devices, and can be renamed, removed or managed in multiples.
+- Starting in 2026 release wave 2, saved list views can be bookmarked on the Role Center.
+- Pages and reports can be bookmarked to the role center from the target page or the Tell Me window, and managed through personalization.
+- Personalization is stored either as roaming (across devices and browsers) or local (browser only).
+- A page can be locked from personalization because of version compatibility issues or legacy customizations; a banner and lock icon show this, and an unlock page action is available.
 
 ## Learn pages
 
 - [Bookmark a Page or Report on Your Role Center](https://learn.microsoft.com/dynamics365/business-central/ui-bookmarks): Add bookmarks to the navigation menu on your Business Central Role Center so you can quickly open frequently used pages, reports, and business tasks.
 - [Display lists in different ways](https://learn.microsoft.com/dynamics365/business-central/across-display-lists-different-views): Choose between detailed rows for comprehensive information or compact tiles for quick visual scanning in list views.
 - [Personalize your workspace](https://learn.microsoft.com/dynamics365/business-central/ui-personalization-user): Learn how to customize the user interface and personalize your workspace to suit your way of working and personal preferences in Business Central.
-- [Save and personalize List Views](https://learn.microsoft.com/dynamics365/business-central/ui-views): Learn how to create your own views for filtered lists and how to save, rename, and manage those views.
+- [Save and personalize List Views](https://learn.microsoft.com/dynamics365/business-central/ui-views): Learn how to save and personalize list views in Business Central, bookmark views on your Role Center, and use updated filters from a bookmark.
 - [Where Is Personalization Stored?](https://learn.microsoft.com/dynamics365/business-central/ui-personalization-stored): Learn which UI adjustments are automatically saved and roam with you across devices and browsers, while others only affect your current browser.
 - [Why a Page Is Locked from Personalization](https://learn.microsoft.com/dynamics365/business-central/ui-personalization-locked): Learn why a Business Central page can be locked or blocked from personalization, how to unlock it, and when to contact your administrator.
 
