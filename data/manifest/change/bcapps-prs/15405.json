@@ -6,7 +6,7 @@
   "title": "[Expense Agent] Restrict corporate card samples to evaluation companies",
   "url": "https://github.com/microsoft/BCApps/pull/15405",
   "published_at": "2026-12-16T10:05:40Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
@@ -18,6 +18,23 @@
       "al": 3,
       "objects": 3,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-18T00:14:08.408Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003687
+    },
+    "linked": {
+      "at": "2026-12-18T00:14:09.365Z",
+      "objects": 3,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-18T00:14:09.372Z",
+      "path": "content/changes/bcapps/15405.md"
     }
   },
   "input_hash": "fa2fa747bf26b58d7dadb55801432adc4615fb3d:c1",
@@ -40,5 +57,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "c76de5b0ee9ab8dc8a62d83506f6af2b38d7602bd51b92451b52ac9faff15218"
+  "output_hash": "10944a778b607b3e754bc28d066daa586f5f094bfe1ff047c34c8446afb4c753"
 }

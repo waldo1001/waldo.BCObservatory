@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/14988",
+  "number": 14988,
+  "title": "[Main]-XRechnung/ZUGFeRD - G/L Account and Fixed Asset lines without Unit of Measure Code ",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "XRechnung and ZUGFeRD export codeunits are fixed to properly handle G/L account and fixed asset lines without Unit of Measure Code, preventing empty unitCode exports that violate BR-CL-23 validation rules.",
+  "key_points": [
+    "XRechnung and ZUGFeRD export codeunits updated to handle lines without Unit of Measure Code",
+    "Addresses BR-CL-23 compliance issue on BT-130 elements with empty unitCode",
+    "Specifically targets scenarios like posted sales prepayment invoices",
+    "Test cases added to cover XRechnung and ZUGFeRD XML document exports",
+    "Fix ensures compliance with European e-invoice standards"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "fixed-assets",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003687,
+    "changes_in_call": 6
+  }
+}

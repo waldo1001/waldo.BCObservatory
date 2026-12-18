@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15405",
+  "number": 15405,
+  "title": "[Expense Agent] Restrict corporate card samples to evaluation companies",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Expense Agent corporate card sample creation is now restricted to evaluation companies to prevent sample data from affecting real company data, with UI actions hidden and direct calls rejected outside evaluation environments.",
+  "key_points": [
+    "Corporate card sample buttons hidden in Expense Agent Setup and Corporate Card Providers pages outside evaluation companies",
+    "ImportSampleStatements entry point rejects calls without evaluation company flag before any writes",
+    "Demo card-link creation skipped for non-evaluation companies while retaining normal provider setup",
+    "No schema changes or data upgrades",
+    "Clear error messages inform users that evaluation company is required for samples"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": "Restrict corporate card sample creation to evaluation companies.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003687,
+    "changes_in_call": 6
+  }
+}

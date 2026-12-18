@@ -6,7 +6,7 @@
   "title": "[master]VAT-VIES Declaration XML summary report includes different UID numbers from different countries not well consolidated in the Austrian version.",
   "url": "https://github.com/microsoft/BCApps/pull/14740",
   "published_at": "2026-12-16T00:22:15Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
@@ -18,6 +18,23 @@
       "al": 3,
       "objects": 3,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-18T00:14:35.805Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.002689
+    },
+    "linked": {
+      "at": "2026-12-18T00:14:36.261Z",
+      "objects": 3,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-18T00:14:36.266Z",
+      "path": "content/changes/bcapps/14740.md"
     }
   },
   "input_hash": "945d0d88ad34149e0f40f983146d704b916483bb:c1",
@@ -39,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "569dea3112b993c7e1a8fecb667fbe1f20be10b8f498a232c7d5e7957ec499e5"
+  "output_hash": "275a7f19d67de295765b31ca9455d5e8f9f65c253af24b4b09ee52e055944960"
 }

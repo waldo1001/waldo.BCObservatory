@@ -1,0 +1,29 @@
+{
+  "item_id": "change/bcapps-prs/12708",
+  "number": 12708,
+  "title": "Remove duplicate DACH layer files",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [],
+  "summary": "Duplicate DACH layer source files that were compiler-token equivalent to their W1 counterparts have been removed to reduce maintenance overhead, with the materialized DACH view inheriting from W1 sources.",
+  "key_points": [
+    "Removed 5 redundant DACH layer files (ExtendedText page, ExtendedTextHeader table, PurchaseOrder page, PurchasesPayablesSetup page, TestUserTasks codeunit)",
+    "Updated view-exclusion metadata to preserve W1 inheritance",
+    "Materialized DACH view remains compiler-token equivalent after removal",
+    "Reduces maintenance overhead and prevents drift between duplicate copies"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "localization"
+  ],
+  "quote": "The DACH layer contains country or region sources that are compiler-token equivalent to their W1 counterparts.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.002689,
+    "changes_in_call": 2
+  }
+}

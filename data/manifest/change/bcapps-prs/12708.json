@@ -6,10 +6,35 @@
   "title": "Remove duplicate DACH layer files",
   "url": "https://github.com/microsoft/BCApps/pull/12708",
   "published_at": "2026-12-17T20:38:53Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-18T00:12:27.894Z"
+    },
+    "fetched": {
+      "at": "2026-12-18T00:14:27.709Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 4,
+      "objects": 0,
+      "unjoined": 4
+    },
+    "extracted": {
+      "at": "2026-12-18T00:14:35.804Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.002689
+    },
+    "linked": {
+      "at": "2026-12-18T00:14:36.016Z",
+      "objects": 0,
+      "unjoined": 4,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-18T00:14:36.024Z",
+      "path": "content/changes/bcapps/12708.md"
     }
   },
   "input_hash": "6df721aae762dd7a70a810496a6337ed0a2517d6:c1",
@@ -31,5 +56,8 @@
     ],
     "community_contribution": true,
     "title_key": "remove duplicate dach layer files"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "19e65f0b2db0bb5280a4ee6b43d9d5ef7f431278444bcef470b34645ac53da4c"
 }

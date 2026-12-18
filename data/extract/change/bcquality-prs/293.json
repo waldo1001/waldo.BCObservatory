@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcquality-prs/293",
+  "number": 293,
+  "title": "Add an experimental AL feature design skill",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "An experimental al-feature-design skill is added to BCQuality that converts plain-language feature requests into structured AL design recommendations before implementation, including two end-to-end examples.",
+  "key_points": [
+    "New read-only skill routes feature-request input through Entry and returns structured feature-design-report",
+    "Report includes objects, data flow, event subscriptions, lifecycle steps, test scenarios, citations, and unresolved questions",
+    "Pilot includes JSON schema, Markdown renderer, scorer, and two example scenarios",
+    "Complements existing al-plan-guidance by starting from feature requests instead of existing plans",
+    "PR is independently mergeable with no external dependencies"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "platform"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003687,
+    "changes_in_call": 6
+  }
+}

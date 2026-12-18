@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14740",
+  "number": 14740,
+  "title": "[master]VAT-VIES Declaration XML summary report includes different UID numbers from different countries not well consolidated in the Austrian version.",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "VAT-VIES Declaration XML report logic was updated to properly consolidate UID numbers from different countries in the Austrian version and other regional variants.",
+  "key_points": [
+    "Fixed consolidation of UID numbers from different countries in VAT-VIES Declaration XML report",
+    "Updated report logic in CH, DACH, and DE layers",
+    "Enhanced test coverage with additional test cases for VIES declaration logic",
+    "Affects German, Austrian, and Swiss localized versions"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "VAT-VIES Declaration XML summary report includes different UID numbers from different countries not well consolidated in the Austrian version.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.002689,
+    "changes_in_call": 2
+  }
+}

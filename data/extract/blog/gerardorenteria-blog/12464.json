@@ -13,7 +13,9 @@
     "Enables scenarios like daily workflow shortcuts, structured new user onboarding paths, and month-end process routing"
   ],
   "systems": [
-    "administration"
+    "administration",
+    "sales",
+    "purchasing"
   ],
   "topics": [
     "navigation",
@@ -44,6 +46,10 @@
     {
       "type": "page",
       "name": "GDRGBookmarkTreeView"
+    },
+    {
+      "type": "page",
+      "name": "GDRGBusinessManagerRCExt"
     },
     {
       "type": "table",

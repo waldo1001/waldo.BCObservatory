@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15417",
+  "number": 15417,
+  "title": "[SOA] Allow the Sales Order Agent to update Application Area Setup",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Sales Order Agent role now has direct Modify permission on Application Area Setup table to allow agent-initiated application area refreshes to persist their updates.",
+  "key_points": [
+    "SOA - Edit permission set gains direct Modify on table 9178 (Application Area Setup)",
+    "Enables SetExperienceTier calls to successfully update existing records under agent account",
+    "No Insert or Delete permissions added",
+    "No new UI exposed",
+    "Change is narrowly scoped to solve agent permission failure on record updates"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "administration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003687,
+    "changes_in_call": 6
+  }
+}

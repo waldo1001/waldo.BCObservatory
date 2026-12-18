@@ -6,7 +6,7 @@
   "title": "[SOA] Allow the Sales Order Agent to update Application Area Setup",
   "url": "https://github.com/microsoft/BCApps/pull/15417",
   "published_at": "2026-12-16T10:30:56Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
@@ -18,6 +18,23 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-18T00:14:08.407Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003687
+    },
+    "linked": {
+      "at": "2026-12-18T00:14:09.124Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-18T00:14:09.131Z",
+      "path": "content/changes/bcapps/15417.md"
     }
   },
   "input_hash": "13383979a9092cbce8b491d0486df4fb2cc65c62:c1",
@@ -40,5 +57,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "d552a91128d07d59ae55a4922c21cf55f6af915771195305c698f7e6a27e1674"
+  "output_hash": "b100880e2526fc2e302d1030339b1d32af9c081b3c9302a332ca69e6a0e5436f"
 }

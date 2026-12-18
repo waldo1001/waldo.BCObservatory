@@ -4,42 +4,42 @@
   "title": "BcContainerHelper – versions",
   "source": "gerardorenteria-blog",
   "published_at": "2026-09-09T16:43:15.000Z",
-  "words": 11416,
-  "summary": "BcContainerHelper is a PowerShell module for managing Business Central containers. This post documents release notes for versions 6.1.18 through 5.0.4, covering fixes for PS7 remote session issues, Docker service readiness, test app dependencies, backup operations, NuGet package handling, compiler folder functionality, and numerous other improvements.",
+  "words": 11445,
+  "summary": "BcContainerHelper is a PowerShell module for managing Business Central containers. This post documents version release notes from 6.1.18 down to 5.0.4, covering fixes for PS7 remote session issues, Docker service startup improvements, test execution enhancements, NuGet package handling, and support for Business Central versions 24 through 29.",
   "key_points": [
-    "Disables PSSessions for BC v27-v28 by default due to PS7 remote session issues, with escape hatches available",
-    "Adds Docker service readiness polling (up to 120 seconds) before creating containers to prevent immediate failures",
-    "Fixes multiple Run-AlPipeline issues including test app dependency installation and publishing with useCompilerFolder",
-    "Adds NuGet caching improvements and performance optimizations for package downloading and resolution",
-    "Introduces support for online sandboxes and pre-installed Business Central instances in CI/CD pipelines"
+    "Release notes archive showing detailed changelog entries for BcContainerHelper versions 6.1.18 through 5.0.4",
+    "Major fixes include disabling PSSessions for BC v27-v28 by default, improved Docker service readiness detection, and test app dependency resolution",
+    "Performance improvements for NuGet package operations including caching and reduced duplicate searches",
+    "Support for multiple BC versions with specific workarounds for known issues like PS7 remote session problems and .NET 10 handling",
+    "Enhanced CompilerFolder functionality for containerless builds and online environment testing"
   ],
   "systems": [
     "development",
-    "platform"
+    "platform",
+    "integration"
   ],
   "topics": [
     "bccontainerhelper",
     "powershell",
     "docker",
-    "container",
+    "containers",
+    "build",
     "ci/cd",
-    "testing",
     "nuget",
-    "compilation",
-    "artifacts"
+    "testing"
   ],
   "objects": [],
   "features": [
     "PSSessions management",
     "Docker service readiness",
-    "Run-AlPipeline",
-    "NuGet caching",
-    "Compiler folders",
-    "Test execution",
-    "App publishing",
+    "Test app dependencies",
+    "NuGet package caching",
+    "CompilerFolder builds",
+    "AppSource submission",
     "Database backup and restore",
-    "Artifact indexing",
-    "CompilerFolder support for online environments"
+    "AL Pipeline execution",
+    "PageScript testing",
+    "BCPT tests"
   ],
   "versions": [
     "6.1.18",
@@ -52,22 +52,22 @@
     "6.1.11"
   ],
   "language": "en",
+  "quotes": [
+    {
+      "text": "New-BcContainer: Wait for the Docker service to become ready (poll up to 120 seconds) instead of failing immediately.",
+      "why_it_matters": "This improves reliability of container creation on CI runners where Docker daemon startup may be delayed, reducing flaky builds."
+    },
+    {
+      "text": "Better performance when downloading NuGet packages by adding another cache folder, which defaults to c:\\bcnuget.cache",
+      "why_it_matters": "Caching strategy significantly reduces build times and network traffic by avoiding redundant package downloads and searches."
+    }
+  ],
   "trimmed_for_policy": 0,
   "prompt_version": 1,
   "llm": {
     "model": "claude-haiku-4-5-20251001",
     "cached": false,
-    "cost_usd": 0.02529,
+    "cost_usd": 0.025372,
     "posts_in_call": 1
-  },
-  "quotes": [
-    {
-      "text": "New-BcContainer: Wait for the Docker service to become ready (poll up to 120 seconds) instead of failing immediately.",
-      "why_it_matters": "Describes improved resilience when Docker daemon is still starting, particularly important for CI runners"
-    },
-    {
-      "text": "Use Artifact Index by default when using Get-BcArtifactUrl",
-      "why_it_matters": "Indicates a major performance improvement by using indexed artifact resolution as the default method"
-    }
-  ]
+  }
 }

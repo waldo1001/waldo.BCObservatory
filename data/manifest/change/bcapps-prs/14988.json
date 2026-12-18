@@ -6,7 +6,7 @@
   "title": "[Main]-XRechnung/ZUGFeRD - G/L Account and Fixed Asset lines without Unit of Measure Code ",
   "url": "https://github.com/microsoft/BCApps/pull/14988",
   "published_at": "2026-12-16T05:35:19Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
@@ -18,6 +18,23 @@
       "al": 2,
       "objects": 2,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-18T00:14:08.411Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003687
+    },
+    "linked": {
+      "at": "2026-12-18T00:14:10.948Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-18T00:14:10.955Z",
+      "path": "content/changes/bcapps/14988.md"
     }
   },
   "input_hash": "627d4b794c0974084a56c66089b62967d46f8209:c1",
@@ -39,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "a3742c0241b9cbfef410fb7ae528fe708a219ade06133c53505fd9dede001146"
+  "output_hash": "61f9f7afc42be8efe6ed9abd72a17976a6bfe4f46d5e6f2ee799a2e174cc6c19"
 }

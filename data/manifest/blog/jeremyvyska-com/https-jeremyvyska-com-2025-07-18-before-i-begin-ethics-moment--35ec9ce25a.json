@@ -7,13 +7,39 @@
   "url": "https://jeremyvyska.com/2025/07/18/before-i-begin-ethics-moment/",
   "published_at": "2025-07-18T13:46:43.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
+    },
+    "fetched": {
+      "at": "2026-12-18T00:14:37.415Z",
+      "path": "vault:posts/jeremyvyska-com/https-jeremyvyska-com-2025-07-18-before-i-begin-ethics-moment--35ec9ce25a.md",
+      "words": 533
+    },
+    "extracted": {
+      "at": "2026-12-18T00:14:44.562Z",
+      "prompt": "extract-post@1",
+      "quotes": 1,
+      "trimmed": 0,
+      "cost_usd": 0.004804
+    },
+    "summarized": {
+      "at": "2026-12-18T00:14:44.563Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-18T00:14:44.564Z"
+    },
+    "published": {
+      "at": "2026-12-18T00:14:44.575Z",
+      "path": "content/posts/jeremyvyska-com/https-jeremyvyska-com-2025-07-18-before-i-begin-ethics-moment--35ec9ce25a.md"
     }
   },
   "input_hash": null,
   "attempts": 0,
-  "flags": []
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "06a967e04d2b21b730ee05efdae3c3c25c31041d8a2ab8bda461ac4d6418686e"
 }

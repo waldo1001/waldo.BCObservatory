@@ -7,41 +7,41 @@
   "url": "https://gerardorenteria.blog/2026/09/09/bccontainerhelper-version/",
   "published_at": "2026-09-09T16:43:15.000Z",
   "language": "es",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T21:35:56.113Z",
+      "at": "2026-12-18T00:14:44.002Z",
       "path": "vault:posts/gerardorenteria-blog/1940.md",
-      "words": 11416
+      "words": 11445
     },
     "extracted": {
-      "at": "2026-10-06T21:36:07.875Z",
+      "at": "2026-12-18T00:15:06.594Z",
       "prompt": "extract-post@1",
       "quotes": 2,
       "trimmed": 0,
-      "cost_usd": 0.02529
+      "cost_usd": 0.025372
     },
     "summarized": {
-      "at": "2026-10-06T21:36:07.877Z",
+      "at": "2026-12-18T00:15:06.596Z",
       "from": "extract-post"
     },
     "linked": {
-      "at": "2026-10-06T21:36:07.878Z"
+      "at": "2026-12-18T00:15:06.597Z"
     },
     "published": {
-      "at": "2026-10-06T21:36:07.882Z",
+      "at": "2026-12-18T00:15:06.634Z",
       "path": "content/posts/gerardorenteria-blog/1940.md"
     }
   },
   "input_hash": "2026-12-15T13:50:36.000Z",
-  "attempts": 2,
+  "attempts": 0,
   "flags": [],
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-17T04:14:32.558Z",
-  "output_hash": "8521b9bc870ab863e6e276c896441a6bae6c5167d4bc5919d61967057da8da04",
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "80eea6322f78ed1e531c3573e995064a185c57bf2b08793c032669cfed8c2fd2",
   "review": {
     "state": "reviewed",
     "by": "opus",

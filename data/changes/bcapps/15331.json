@@ -1,0 +1,74 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15331,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15331",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-17T16:32:54Z",
+  "merge_commit_sha": "407132eeaa8fc84d38aebaccd4cdda22cd31d533",
+  "author": "ryantirkey",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: SCM"
+  ],
+  "community_contribution": true,
+  "title": "Skip production-order warning when Manufacturing Setup is missing",
+  "body_hash": "49eb932b2a3095e5feda3c7382a2d7aceac772e1bcb8834e1297ff781aa8b727",
+  "fixes_issues": [
+    14569
+  ],
+  "work_items": [
+    665443
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Document/CheckProdOrderStatus.Page.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 2,
+    "deletions": 1,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Document/CheckProdOrderStatus.Page.al",
+        "status": "modified",
+        "key": "page/99000833",
+        "type": "page",
+        "id": 99000833,
+        "name": "Check Prod. Order Status",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/99000833"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "manufacturing"
+  ],
+  "apps": [
+    "Base Application"
+  ],
+  "issues": [
+    {
+      "number": 14569,
+      "title": "[Bug]: Cannot add sales line item to sales order, on an on-prem installation with basic license",
+      "state": "closed"
+    }
+  ]
+}

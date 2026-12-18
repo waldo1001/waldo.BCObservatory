@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "e250b6380e179274250997f47c1f6ab46a62b99b:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 15426,
@@ -28,5 +28,7 @@
     ],
     "community_contribution": false,
     "title_key": "allocation accounts produce inconsistent results in purchase header and posted entries"
-  }
+  },
+  "last_error": "fetch failed",
+  "retry_after": "2026-12-18T02:15:36.415Z"
 }

@@ -6,10 +6,18 @@
   "title": "Restore No. Series Copilot chat history before retrying invalid results",
   "url": "https://github.com/microsoft/BCApps/pull/15487",
   "published_at": "2026-12-17T17:00:35Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-18T00:12:27.894Z"
+    },
+    "fetched": {
+      "at": "2026-12-18T00:14:37.396Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
     }
   },
   "input_hash": "f2c733681365deeea52ad79bbca84521655d81a9:c1",
@@ -29,5 +37,8 @@
     ],
     "community_contribution": false,
     "title_key": "restore no series copilot chat history before retrying invalid results"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e2286dfc171efa0e6b51347913ac4af70a229d2b85d89b597a6dba5a447f454f"
 }

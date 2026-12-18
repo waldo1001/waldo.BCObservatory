@@ -1,0 +1,106 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12708,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12708",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-17T20:38:53Z",
+  "merge_commit_sha": "6df721aae762dd7a70a810496a6337ed0a2517d6",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "Build: scripts & configs",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "Remove duplicate DACH layer files",
+  "body_hash": "7feefd6a7642b95953e752dbb49325eb5840d2214570c4c175a5fca753b0420e",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "build/scripts/Miapp/.miappsnap/4670b67f96214614cedc4927d421a80d17a765fb.json",
+      "status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "src/Layers/DACH/BaseApp/Foundation/ExtendedText/ExtendedText.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 161,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/DACH/BaseApp/Foundation/ExtendedText/ExtendedTextHeader.Table.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 376,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/DACH/BaseApp/Purchases/Document/PurchaseOrder.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 2811,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/DACH/BaseApp/Purchases/Setup/PurchasesPayablesSetup.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 444,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/DACH/Tests/User/TestUserTasks.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 359,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "additions": 1,
+    "deletions": 4151,
+    "al": 4
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "src/Layers/DACH/BaseApp/Foundation/ExtendedText/ExtendedText.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/DACH/BaseApp/Foundation/ExtendedText/ExtendedTextHeader.Table.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/DACH/BaseApp/Purchases/Document/PurchaseOrder.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/DACH/BaseApp/Purchases/Setup/PurchasesPayablesSetup.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

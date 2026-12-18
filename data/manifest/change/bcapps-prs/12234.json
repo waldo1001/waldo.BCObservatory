@@ -6,7 +6,7 @@
   "title": "Manufacturing internal new body layouts and obsolete current",
   "url": "https://github.com/microsoft/BCApps/pull/12234",
   "published_at": "2026-12-17T22:08:05Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-18T00:12:27.894Z"
@@ -18,6 +18,23 @@
       "al": 5,
       "objects": 5,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-18T00:14:08.405Z",
+      "prompt": "extract-change@1",
+      "kind": "obsoletion",
+      "behavior": false,
+      "cost_usd": 0.003687
+    },
+    "linked": {
+      "at": "2026-12-18T00:14:08.633Z",
+      "objects": 5,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-18T00:14:08.641Z",
+      "path": "content/changes/bcapps/12234.md"
     }
   },
   "input_hash": "b71a1895154987ca58a27162686d409e13db8b9a:c1",
@@ -39,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "36b89566f842a3c652e5f5efd786c7e34dfc094397b0d59398c8b92b5cde42ae"
+  "output_hash": "b5fc4ccc90ff783a4369c34a81f88b29514c415801d798322a2d6162707bad9a"
 }
