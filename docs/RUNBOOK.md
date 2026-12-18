@@ -13,6 +13,31 @@ Operational notes. Provisioning lives in `infra/mini/`; the nightly in `.github/
   changed. By hand: Actions → nightly → Run workflow → stages `derive`, or `gh workflow run nightly -f stages=derive`.
   A change to the orchestrator itself is not a trigger path: start a derive by hand after one.
 
+## Daily run (D135)
+
+The daily run handles the repository's open issues (`.claude/skills/bcobs-daily/SKILL.md`, `docs/specs/daily-run.md`).
+It is a Claunes schedule on the owner's Mac, not a workflow: it needs his Claude subscription, his `gh` login and a
+local site build, and this repository has no secrets.
+
+- **What it reads.** `npx tsx scripts/daily-status.ts` prints, per open issue, the next step (verify, spec, approval,
+  build, merge, publish, post_merge, reply, close, cleanup, done), who it waits for and why, plus the site size of the
+  latest Pages run, the last `pr-validate` on `main` and the cleanup test per `issue/<n>-*` branch. `--json` gives the
+  same as one object, `--issue <n>` one issue. Read-only: its one side effect is a `git fetch`.
+- **The owner's labels**, on an issue: `daily-approved` (build the draft spec, merge it, ship it), `daily-publish-ok`
+  (do the one publish or post the one reply the status issue lists; the run removes it after acting), `daily-skip` (the
+  run ignores the issue). `daily-status` marks the one pinned status issue the run rewrites; never apply it to another.
+- **The schedule**, in Claunes (Scheduled, "BC Observatory daily"): cron `30 8 * * *` local time, mode `auto`, model
+  `sonnet`, this repository's folder, the prompt of `docs/specs/daily-run.md` section 4. The account needs "Start and
+  message sessions without asking" on, or every nested session waits for a card. Schedules run only while Claunes runs;
+  a missed slot gives one catch-up run after launch or wake.
+- **Pause it**: the schedule's screen, **Pause** (and **Resume**). One issue only: `daily-skip` on it. To take an issue
+  over by hand: remove `daily-approved` from it, then `/sdd-build <spec>`.
+- **Run it by hand**: **Run now** on the schedule's screen, or a session started with the schedule's prompt.
+- **Where its work lives**: branch `issue/<n>-<slug>`, worktrees `../waldo.BCObservatory-issue-<n>-<phase>`, scratch
+  `/tmp/bcobs-issue-<n>/`; the run's own detached checkout `../waldo.BCObservatory-daily` and `/tmp/bcobs-daily/`. The
+  run removes an issue's worktrees and branches only on the cleanup test (the pull request merged by the API, nothing
+  uncommitted, nothing unpushed); what fails it is listed under "Problems" in the status issue and left alone.
+
 ## Provisioning the Mac Mini
 
 Run from the laptop; each script is idempotent and prints what it will do before any gated step.

@@ -1,0 +1,73 @@
+{
+ "_": "Facts of issue #69 as probed on 2026-12-18 (spec daily-run.md, test 5). Comment bodies cut to the line the probe reads.",
+ "owner": "waldo1001",
+ "issues": [
+  {
+   "number": 69,
+   "title": "Does the Observatory include Microsoft's test apps?",
+   "state": "OPEN",
+   "author": "RadekZebrowski",
+   "labels": [],
+   "comments": [
+    {
+     "author": "waldo1001",
+     "created_at": "2026-12-17T15:21:11Z",
+     "body": "One question, because I could not find what you describe. In the W1 core tests there is no `InlineData`-style attribute. The only data-driven pattern I found is the AI Test Toolkit one, `Codeunit \"Test Input Json\"` with `AITTestContext.GetQuery()`, for example in the NoSeriesCopilot accuracy tests. Is that what you meant by data-driven tests, or did you have something else in mind? And by \"test ha"
+    },
+    {
+     "author": "waldo1001",
+     "created_at": "2026-12-18T11:47:21Z",
+     "body": "Update: this is built and live. Microsoft's W1 core test apps for BC28 to BC30 are in the Observatory as of 2026-12-18: 2,286 pages, test codeunits with their `[Test]` procedures and handlers, Library"
+    }
+   ]
+  }
+ ],
+ "prs": [
+  {
+   "number": 73,
+   "state": "MERGED",
+   "head": "docs/issue-69-asked",
+   "head_sha": "e204ad24189925bf0ca30f68c6ddadea2c1e7884",
+   "title": "docs: the question on issue #69 was asked, only the answer is open",
+   "mentions": [
+    69,
+    72
+   ]
+  },
+  {
+   "number": 72,
+   "state": "MERGED",
+   "head": "docs/test-apps-verified",
+   "head_sha": "36964e9cedaa196575d57874d4288cb8f2db25be",
+   "title": "docs: what the first nightly, the Pages run and check:leak showed for the test apps",
+   "mentions": [
+    69,
+    70
+   ]
+  },
+  {
+   "number": 70,
+   "state": "MERGED",
+   "head": "build/microsoft-test-apps",
+   "head_sha": "65832189ffe493dd19f1cf5f47d441624512182f",
+   "title": "Microsoft's test apps as pages (D134, M66)",
+   "mentions": [
+    69
+   ]
+  }
+ ],
+ "specs": [
+  {
+   "path": "docs/specs/microsoft-test-apps.md",
+   "text": "---\nissue: 69\nstatus: implemented\n---\n\n# Microsoft's test apps as pages\n\nStatus: implemented, 2026-12-17.\n\n## 7. Verification\n\n- `npm run typecheck && npm test`.\n- Nightly: one full nightly after the merge.\n\n## 12. Built, deviations\n\nBuilt.\n"
+  }
+ ],
+ "handoff_open": [],
+ "pkg_version": "0.15.3",
+ "npm_version": "0.15.3",
+ "ci": {
+  "70": "red"
+ },
+ "verdicts": {},
+ "leftovers": {}
+}
