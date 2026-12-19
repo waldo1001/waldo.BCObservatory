@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:11:31.754Z"
+  at: "2026-12-19T00:11:37.593Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 4c31e063f228f63aa37dbe9a1be68eaf0ba1f989
@@ -31,7 +31,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/warehouse/carry-fields-through-warehouse-movements-and-internal-movements.md
     title: "microsoft/BCQuality: Carry fields through warehouse movements and internal movements"
     date: "2026-12-08"
-    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
+    commit: 1fee36f98688c11fd9067b00fcb597804ae8023e
     t: null
     quote: null
 links:
@@ -167,4 +167,4 @@ See sample: [`carry-fields-through-warehouse-movements-and-internal-movements.ba
 
 ---
 
-From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 1fee36f, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

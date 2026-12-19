@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T00:56:46.694Z"
+  at: "2026-12-19T00:56:19.186Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: f6a3615db049d846359a487be57e13a08f67331b5655d2752588af098d1f3146
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralTeamMemberEmbeddedBaseApp.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralTeamMemberEmbeddedBaseApp.Entitlement.al
     title: src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralTeamMemberEmbeddedBaseApp.Entitlement.al (releases/29.x)
     date: null
-    commit: 194aaea836aeda93b83a145df699a301ed7038f1
+    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
     t: null
     quote: null
 links:
@@ -81,7 +81,7 @@ relations:
 
 > Entitlement "Dynamics 365 Business Central Team Member - Embedded BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
 
-Base Application · System.Security.AccessControl · BC23-30 · [source at 194aaea8](https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralTeamMemberEmbeddedBaseApp.Entitlement.al) · facts from BC29
+Base Application · System.Security.AccessControl · BC23-30 · [source at 7acb6523](https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralTeamMemberEmbeddedBaseApp.Entitlement.al) · facts from BC29
 
 ## Across versions
 

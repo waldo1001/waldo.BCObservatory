@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T00:12:27.894Z"
+  at: "2026-12-19T00:11:37.593Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: c5af786bb5c9c520d88c7c7f836415fe5c115161
@@ -31,7 +31,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-gl-account-determination-for-a-finance-feature.md
     title: "microsoft/BCQuality: Plan G/L account determination and posting for a finance feature"
     date: "2026-12-16"
-    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
+    commit: 1fee36f98688c11fd9067b00fcb597804ae8023e
     t: null
     quote: null
 links:
@@ -107,4 +107,4 @@ Hard-code account numbers in code or in an install codeunit, or read an account 
 
 ---
 
-From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 1fee36f, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

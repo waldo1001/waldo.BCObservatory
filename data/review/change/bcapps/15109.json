@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15109",
+  "input_hash": "f4d80dfcee3e194848998c841d4d401b7705e2d2f86f3eaf6c814bc9e2895633",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-19T01:04:22.329Z",
+  "issues": [
+    "Summary and points match the description and files. IC Partner table and change monitor code shrink, likely moved into the new codeunit, but the details are not visible."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.026161,
+    "changes_in_call": 6
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15500",
+  "input_hash": "96482ddf596fd8b815ee34590925d3336e26133bd82693f2579a0809bbd6832a",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-19T01:04:23.270Z",
+  "issues": [
+    "Change is described as hardening with a linked bug and forces a new sign-in after upgrade, so refactor understates it; set to fix.",
+    "Table 1453 is made obsolete-pending (CLEAN30, removed in 33.0) but the obsoletions list is empty; cannot be added via these edits."
+  ],
+  "applied": [
+    "kind fix"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024906,
+    "changes_in_call": 6
+  }
+}

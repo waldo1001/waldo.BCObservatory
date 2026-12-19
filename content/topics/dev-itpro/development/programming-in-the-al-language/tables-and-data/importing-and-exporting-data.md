@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:23:22.537Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -156,7 +156,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Guide to Handling Header and Detail Imports into Business Central with AL](../../../../../posts/aardvarklabs-blog/2603.md) (community post): "demonstrates how to parse and import delimited files containing header and detail records"
 - [How to Export CSV Files from Business Central Using CSV Buffer (Developer Guide)](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4218333995173748236--f38f8fc25c.md) (community post): "export data from Business Central to CSV format using the CSV Buffer table"
 - [BC Friday Tips #82 Excel Buffer Character Limit](../../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-82-excel-buffer-character-limit--e27af9f4a3.md) (community post): "Excel Buffer in Business Central has a 250-character limit on field values."
-- [Dynamics 365 Business Central Blog Series: Import and Export data](../../../../../posts/yzhums-com/63762.md) (community post): "comprehensive methods for importing and exporting data in Dynamics 365 Business Central"
+- [Dynamics 365 Business Central Blog Series: Import and Export data](../../../../../posts/yzhums-com/63762.md) (community post): "Configuration packages and XMLports provide standard approaches for bulk data import/export"
 - [Dynamics 365 Business Central: How to bulk import marketing text to items – Customization](../../../../../posts/yzhums-com/65326.md) (community post): "bulk import while handling large text values stored as Blob fields"
 - [Dynamics 365 Business Central: How to bulk import big/large text (length exceeds 250 and 2048) from external files via AL](../../../../../posts/yzhums-com/65426.md) (community post): "bulk import text longer than 250 or 2048 characters from external files into Business Central"
 - [Dynamics 365 Business Central Blog Series: Handle CSV (comma-separated values) files](../../../../../posts/yzhums-com/68672.md) (community post): "Covered topics include importing CSV data into BC and exporting table data to CSV."

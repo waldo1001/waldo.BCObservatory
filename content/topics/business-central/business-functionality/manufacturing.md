@@ -2,21 +2,21 @@
 id: topic/business-central/business-functionality/manufacturing
 type: topic
 title: Manufacturing
-summary: Manufacturing in Business Central covers creating and running production orders, posting consumption, output, scrap and capacity, costing finished orders, and reversing mistakes. It also links to subtopics on manufacturing analytics and subcontracting. It answers how-to questions about the production execution flow.
+summary: Manufacturing in Business Central covers production orders, consumption and output posting, capacity journals, scrap, corrections, finished-order costing, subcontracting and manufacturing analytics. It answers how-to and concept questions about running and costing production.
 tier: official
 language: en
 system: manufacturing
 review:
-  state: reviewed
-  by: opus
-  at: "2026-12-05T01:04:18.789Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 87eedd7bd63c48ab5b3e3f058451f7f8ce60c4ab2ec9df963ce14d21ef1666b5
+  input_hash: 638f5f5f7a2d6898462698ca2e713252b17cd5a33d325dc6b78f0d550cb05174
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/finance-about-finished-production-order-costs
@@ -203,7 +203,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/subcontract-order
     title: Order subcontracting
-    date: "2026-09-04"
+    date: "2026-12-18"
     commit: null
     t: null
     quote: null
@@ -611,28 +611,28 @@ narrative: generated
 
 # Manufacturing
 
-> Manufacturing in Business Central covers creating and running production orders, posting consumption, output, scrap and capacity, costing finished orders, and reversing mistakes. It also links to subtopics on manufacturing analytics and subcontracting. It answers how-to questions about the production execution flow.
+> Manufacturing in Business Central covers production orders, consumption and output posting, capacity journals, scrap, corrections, finished-order costing, subcontracting and manufacturing analytics. It answers how-to and concept questions about running and costing production.
 
-Path: [Business functionality](../business-functionality.md) > Manufacturing · tier official · system manufacturing · narrative reviewed (checked by Opus)
+Path: [Business functionality](../business-functionality.md) > Manufacturing · tier official · system manufacturing · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Manufacturing covers planning, scheduling, executing and analyzing production. It uses production BOMs, routings, work centers, machine centers and production orders. The overview page notes the Premium experience. Start there to see how the pieces fit.
+Manufacturing in Business Central coordinates planning, scheduling, execution and analysis of production. It relies on production BOMs, routings, work and machine centers, and production orders, which drive material consumption, operations and finished goods. The overview page notes the Premium experience.
 
-The how-to pages follow the life of a production order. You create the order, specify source type, quantity and due date, add lines and refresh when requirements change. You then record material consumption, output, scrap and run times, either in the Production Journal for one order or in batch journals. Capacity journals record work center or machine center time outside production orders. After production, finished order costs are calculated and adjusted. Reversal pages cover correcting mistakes.
+The own pages follow the life of a production order. Start with the Manufacturing overview and About production orders, then Create production orders. Execution pages cover posting: the Production Journal, batch posting of consumption, batch posting of output and run times, manual scrap, and capacity journals for work outside production orders. Reverse and correct production order transactions handles mistakes, and About finished production order costs explains cost adjustment.
 
-Two subtopics go deeper. Manufacturing analytics covers the Power BI Manufacturing app, built-in production reports and load against capacity. Subcontracting covers work delegated to vendors, from ordering to transferring WIP items between subcontractors.
+Two subtopics go deeper. Subcontracting covers work delegated to vendors, with 5 pages. Manufacturing analytics, with 48 pages, covers the Power BI Manufacturing app, built-in production reports, obsolete reports and load against capacity.
 
 ## Key points
 
-- Production orders are created with a source type (item, family or sales order), quantity and due date. Lines can be copied from existing orders, and orders can be refreshed when requirements change.
-- Consumption can be flushed automatically or manually. Batch post consumption can calculate component usage for one or more production order lines.
-- The Production Journal registers consumption, output, scrap and operation time for a released order in one place. It updates inventory, capacity, costs and progress when posted.
-- Batch post output and run times records quantities, setup time and run time for work or machine centers. It supports scrap codes and stop codes.
-- Scrap can be posted manually in the output journal with a quantity and reason code. This separates good output from production losses.
+- Production orders are created from an item, family or sales order source, with quantity, due dates and calculated start and end times. You can copy lines from existing orders and refresh when requirements change.
+- Consumption can be flushed automatically or manually. Batch post consumption records component usage and reduces inventory.
+- Output and run times are posted for work or machine centers. The posting covers scrap, stop codes and scrap codes, and it updates inventory, progress, capacity and costs.
+- The Production Journal registers consumption, output, scrap and operation time for a released order in one place. It has a flushing method filter.
 - Capacity journals record work or machine center time outside production orders, such as maintenance, as capacity ledger entries.
-- A production order must have finished status before its costs can be adjusted. The adjustment reconciles materials, capacity, subcontracting and overhead with WIP and inventory.
-- Production transactions can be reversed, including consumption, output and subcontracting receipts. You can also finish an order without output, reopen finished orders and write off WIP.
+- Production order status must be finished before cost adjustment can reconcile materials, capacity, subcontracting and overhead with WIP and inventory.
+- You can reverse consumption, output or subcontracting receipts, finish an order without output, reopen finished orders and write off WIP.
+- Subcontracting covers ordering subcontracted work, components held by vendors, item charges on receipts and WIP transfers between subcontractors. Analytics covers the Power BI app, reports and capacity load.
 
 ## Subtopics
 

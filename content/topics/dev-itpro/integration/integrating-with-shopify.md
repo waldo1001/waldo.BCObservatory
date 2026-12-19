@@ -2,21 +2,21 @@
 id: topic/dev-itpro/integration/integrating-with-shopify
 type: topic
 title: Integrating with Shopify
-summary: "Integrating with Shopify covers the Shopify Connector for Business Central: setup and OAuth connection, day-to-day synchronization of items, prices, inventory, customers and orders, technical FAQ on API versions and extensibility, and troubleshooting sync problems."
+summary: "Shopify integration with Business Central through the Shopify Connector: setup and authentication, day-to-day use for products, inventory, customers, orders and B2B, technical details such as API versioning and extensibility, and troubleshooting of sync problems."
 tier: official
 language: en
 system: integration
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-24T00:56:29.802Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 862621d8ff589fa553d7adfdc5a19f4ad455adba869996edb99076171e6a70c8
+  input_hash: 2c020e6324303c3b351f5dd5f50652c2b2da321c65014fa6d9f9a341dfb36d13
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-faq
@@ -42,7 +42,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/shopify/troubleshoot
     title: Troubleshooting the Shopify and Business Central synchronization
-    date: "2026-10-14"
+    date: "2026-12-18"
     commit: null
     t: null
     quote: null
@@ -98,6 +98,7 @@ links:
     - change/bcapps/10256
     - change/bcapps/10307
     - change/bcapps/10407
+    - change/bcapps/10408
     - change/bcapps/10417
     - change/bcapps/10462
     - change/bcapps/10466
@@ -114,6 +115,7 @@ links:
     - change/bcapps/11611
     - change/bcapps/11658
     - change/bcapps/11660
+    - change/bcapps/11722
     - change/bcapps/11815
     - change/bcapps/11854
     - change/bcapps/11866
@@ -133,6 +135,7 @@ links:
     - change/bcapps/14282
     - change/bcapps/14390
     - change/bcapps/14699
+    - change/bcapps/14789
     - change/bcapps/8554
     - change/bcapps/8577
     - change/bcapps/8587
@@ -195,27 +198,28 @@ narrative: generated
 
 # Integrating with Shopify
 
-> Integrating with Shopify covers the Shopify Connector for Business Central: setup and OAuth connection, day-to-day synchronization of items, prices, inventory, customers and orders, technical FAQ on API versions and extensibility, and troubleshooting sync problems.
+> Shopify integration with Business Central through the Shopify Connector: setup and authentication, day-to-day use for products, inventory, customers, orders and B2B, technical details such as API versioning and extensibility, and troubleshooting of sync problems.
 
-Path: [Integration](../integration.md) > Integrating with Shopify · tier official · system integration · narrative reviewed (checked by Opus)
+Path: [Integration](../integration.md) > Integrating with Shopify · tier official · system integration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section explains how to connect Shopify online stores to Business Central with the Shopify Connector app. It has four pages and no subtopics: a getting-started page, a setup and usage walkthrough, a technical FAQ, and a troubleshooting guide.
+The Shopify Connector links Shopify online stores to Business Central so that items, prices, inventory, customers and orders can be synchronized. The section has four pages and no subtopics.
 
-Start with "Get started with the Shopify Connector" for prerequisites, installation, OAuth authentication and testing strategies. Then use "Set up and use the Shopify Connector" for product synchronization, inventory, prices, discounts, customer import, order processing and B2B flows.
+Start with "Get started with the Shopify Connector". It covers prerequisites, installation, OAuth authentication and testing strategies, plus options such as automatically creating unknown items, customers and sales documents. Then use "Set up and use the Shopify Connector" for the working flows: product and inventory sync, customer import, order sync, price management, discounts, B2B and data import from Shopify.
 
-Use the technical FAQ for product compatibility, supported API versions, the extensibility model and how quarterly API deprecations are handled. Use the troubleshooting page when syncs fail or data is skipped.
+The "FAQ for technical details" page is for developers and architects. It covers the Shopify GraphQL Admin API, how API versions are updated, and the extension points. When syncs fail or records are skipped, "Troubleshooting the Shopify and Business Central synchronization" explains logging, data capture, resets and access token handling.
 
 ## Key points
 
-- The connector is the Shopify Connector app, installed in Business Central and connected to Shopify stores via OAuth, using offline access tokens.
-- Setup options include auto create unknown items, auto create unknown customers, auto create sales documents, and whether Shopify can update items.
-- Synchronization covers items, prices, inventory, customers and orders, plus discount configuration and B2B flows.
-- The technical FAQ covers the GraphQL Admin API, API versioning and quarterly API deprecation management for Business Central online, with 2026 release wave 1 and wave 2 mentioned.
-- Extensibility uses integration events, public façade codeunits and extensible enums.
-- Troubleshooting tools include Run Syncs in Background, Logging Mode, Request ID tracking, a log entry retention policy, Skipped Records tracking and Data Capture.
-- The troubleshooting page also covers access token management and common error scenarios with resolution steps.
+- Setup covers prerequisites, installing the Shopify Connector app, OAuth authentication with offline access tokens, and testing strategies.
+- Optional settings include auto create unknown items, auto create unknown customers, auto create sales documents, and allowing Shopify to update items.
+- Synchronization covers items, prices, inventory, customers and orders, with discount configuration and B2B flows.
+- The connector uses the Shopify GraphQL Admin API, and the FAQ describes quarterly API version updates.
+- Extensibility includes public façade codeunits, integration events and extensible enums. Open source contributions are mentioned.
+- The FAQ references 2026 release wave 1 and 2026 release wave 2.
+- Troubleshooting covers running syncs in background, logging mode, log entry retention, skipped records tracking, data capture and sync reset.
+- The troubleshooting page also covers access token management and specific sync problems.
 
 ## Learn pages
 
@@ -225,7 +229,7 @@ Use the technical FAQ for product compatibility, supported API versions, the ext
 - [Set up and use the Shopify Connector](https://learn.microsoft.com/dynamics365/business-central/shopify/walkthrough-setting-up-and-using-shopify): Various integration scenarios for demonstrating workflow between Shopify and Business Central
   - In the observatory: [Page 36954 "Customers"](../../../objects/page/36954.md), [Page 42 "Sales Order"](../../../objects/page/42.md)
 - [Troubleshooting the Shopify and Business Central synchronization](https://learn.microsoft.com/dynamics365/business-central/shopify/troubleshoot): Learn what to do if something goes wrong when you synchronize data between Shopify and Business Central.
-  - In the observatory: [Page 2500 "Extension Management"](../../../objects/page/2500.md), [Table 5107 "Sales Header Archive"](../../../objects/table/5107.md), [Table 5108 "Sales Line Archive"](../../../objects/table/5108.md)
+  - In the observatory: [Table 5107 "Sales Header Archive"](../../../objects/table/5107.md), [Table 5108 "Sales Line Archive"](../../../objects/table/5108.md)
 
 ## Videos, posts and code changes
 
@@ -236,6 +240,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10256 [Shopify] Fix customer matching when phone numbers contain spaces](../../../changes/bcapps/10256.md) (code change): "When exporting customers to Shopify, the connector now strips phone numbers"
 - [#10307 [Shopify] Fix Order Totals factbox opening an unrelated sales order for a linked posted invoice](../../../changes/bcapps/10307.md) (code change): "The Shopify Order Totals factbox now correctly resolves and displays totals"
 - [#10407 Shopify connector: persist order Tax Area Code, Tax Liable, and Tax Exempt (stack 1/3)](../../../changes/bcapps/10407.md) (code change): "Shopify connector now captures and persists tax area code"
+- [#10408 Shopify Copilot Tax Matching Agent: matching engine and data model (stack 2/3)](../../../changes/bcapps/10408.md) (code change): "match Shopify tax-line titles to Business Central Tax Jurisdictions"
 - [#10417 [Shopify] Pace raw-text GraphQL calls to prevent excessive throttling](../../../changes/bcapps/10417.md) (code change): "The Shopify connector now paces GraphQL requests issued through the raw-text"
 - [#10462 [Shopify] Fix order edit retaining discount allocation for removed quantity](../../../changes/bcapps/10462.md) (code change): "The Shopify connector now correctly adjusts line-level discount amounts"
 - [#10466 Resolve purchase lines to items on exact description match](../../../changes/bcapps/10466.md) (code change): "Inbound purchase invoice lines now resolve to items when the description exactly matches"
@@ -252,6 +257,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11611 [Shopify] Add GraphQL type to request telemetry](../../../changes/bcapps/11611.md) (code change): "Shopify request telemetry now includes a GraphQL Type custom dimension"
 - [#11658 [Shopify] Limit webhook subscription payload fields](../../../changes/bcapps/11658.md) (code change): "Shopify webhook subscriptions now request only the required fields"
 - [#11660 Fix #11377: Prevent invalid FatturaPA CAP values](../../../changes/bcapps/11660.md) (code change): "Validates company and domestic customer post codes before FatturaPA document generation"
+- [#11722 [Shopify] Rename tax matching and add configurable processing limit](../../../changes/bcapps/11722.md) (code change): "configurable processing limit is configured through the ShopifyTaxMatchingProcessingLimit"
 - [#11815 Improvements to E-Documents PO matching (E2E findings)](../../../changes/bcapps/11815.md) (code change): "E-Documents PO matching now correctly handles draft page warnings"
 - [#11854 [Shopify] Make refund currency codes read-only](../../../changes/bcapps/11854.md) (code change): "Currency Code fields on the Shopify Refund Header table are now read-only"
 - [#11866 [Shopify] Disable Sync Shipments To Shopify when no Shopify orders exist](../../../changes/bcapps/11866.md) (code change): "Sync Shipments To Shopify action on the Shopify Orders page is now disabled"
@@ -271,6 +277,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14282 [Shopify] Check staff access independently of plan detection](../../../changes/bcapps/14282.md) (code change): "Shopify connector now checks staff member access independently through API queries"
 - [#14390 [main] [E-Documents][PEPPOL] V1 import fails for UBL invoices using alternate cac/cbc namespace prefixes](../../../changes/bcapps/14390.md) (code change): "PEPPOL import for UBL invoices now handles alternate"
 - [#14699 [main] XML InvoicePA file name should only contain 5-digit sequential number in the Italian version.](../../../changes/bcapps/14699.md) (code change): "Italian FatturaPA XML invoice filename now uses a 5-digit sequential number"
+- [#14789 [Shopify] Import restocking and return-shipping fees](../../../changes/bcapps/14789.md) (code change): "Shopify return refunds now import restocking and return-shipping fees"
 - [#8554 [Shopify] Fix incorrect G/L line on credit memo for refund with exchange item](../../../changes/bcapps/8554.md) (code change): "Shopify connector now correctly handles credit memos for refunds"
 - [#8577 [Shopify] Fix #7724: Resolve Option 1 Name from existing Shopify Variant records](../../../changes/bcapps/8577.md) (code change): "Fix #7724: Resolve Option 1 Name from existing Shopify Variant records"
 - [#8587 [Shopify] Make codeunit 30272 "Shpfy Update Price Source" public](../../../changes/bcapps/8587.md) (code change): "Make codeunit 30272 "Shpfy Update Price Source" public. Codeunit 30272"

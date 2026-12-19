@@ -2,7 +2,7 @@
 id: topic/dev-itpro/business-central-on-premises
 type: topic
 title: Business Central on-premises
-summary: Business Central on-premises covers planning, installing, administering and upgrading on-premises deployments, plus migrating legacy help content to the Business Central format. It answers questions on topology, setup, configuration, integrations, upgrade paths and help migration.
+summary: Business Central on-premises covers deploying, administering and upgrading self-hosted installations, plus migrating legacy help content to the Business Central format. It answers questions on planning and installing, configuring and monitoring, and choosing an upgrade route.
 tier: official
 language: en
 review:
@@ -11,11 +11,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 2c0dc9c0b6a080043e9ffd5cc663d081e51aee022ccee2f082949bfdb0d3d7a6
+  input_hash: 7ca27278510ad84b8180eaabfb905dac1fcc19a4bd8c8ee79c52c3178df453ff
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-azure-ad-overview
@@ -49,6 +49,13 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/server-instance-settings
     title: Business Central Server instance settings
     date: "2026-09-18"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/troubleshoot-slow-server-startup
+    title: Business Central Server Startup Stuck in StartPending
+    date: "2026-12-16"
     commit: null
     t: null
     quote: null
@@ -290,13 +297,6 @@ evidence:
     commit: null
     t: null
     quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/india-data-migration-toolkit-overview
-    title: India Data migration Toolkit Overview
-    date: "2022-02-18"
-    commit: null
-    t: null
-    quote: null
 links:
   learn:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/migrate-help
@@ -322,7 +322,7 @@ children:
   - topic/dev-itpro/business-central-on-premises/administration
   - topic/dev-itpro/business-central-on-premises/upgrade
 coverage:
-  learn: 211
+  learn: 212
   code: 3
   video: 0
   blog: 0
@@ -332,38 +332,39 @@ bc_forms:
   - 8705
   - 9521
   - 19010
-member_hash: 9d3d4f5c10978e27991f5787d5c9c6a947264e4aaffb3b15cd0e227e948edb5f
+member_hash: e3e2ca293c1af1adb6489cc25fcff8938ef31e1c46164e15e57e2c0b7c4e812c
 narrative: generated
 ---
 
 # Business Central on-premises
 
-> Business Central on-premises covers planning, installing, administering and upgrading on-premises deployments, plus migrating legacy help content to the Business Central format. It answers questions on topology, setup, configuration, integrations, upgrade paths and help migration.
+> Business Central on-premises covers deploying, administering and upgrading self-hosted installations, plus migrating legacy help content to the Business Central format. It answers questions on planning and installing, configuring and monitoring, and choosing an upgrade route.
 
 Path: Business Central on-premises · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section groups the material for running Business Central on your own infrastructure. It is split into three subtopics: Deployment, Administration and Upgrade. One standalone page explains how to migrate legacy help content to the Business Central format.
+This section is for practitioners who run Business Central on their own infrastructure. It is split into three areas that follow the life of an installation: Deployment, Administration and Upgrade. One standalone page covers migrating legacy help content.
 
-Start with Deployment to plan the component topology and install with Setup, including service account and certificate configuration, multitenant databases and lifecycle policy. Then use Administration for day-to-day operation: the Administration Shell and Administration Center, server, web server and database configuration, encryption, session timeout and monitoring, plus integrations with Entra ID, Key Vaults, Excel, Outlook and Dynamics 365 Sales.
+Start with Deployment to plan the component topology and install with Setup, including service account, certificate and multitenant database configuration. Then use Administration for day-to-day work: the Administration Shell and Administration Center, server, web server and database settings, authentication, encryption, session timeout, monitoring, and Entra ID, Key Vault, Excel and Outlook add-in setup.
 
-When moving to a newer release, use Upgrade. It lists supported upgrade paths, per-release guides from v25 to v29, earlier guides back to v14, and known issues. The help migration page covers reusing existing web content, converting PDFs or documents to Markdown, and deploying to websites that work with Business Central help configuration.
+When moving to a newer release, use Upgrade. It lists supported upgrade paths, per-release guides from v25 to v29, older guides back to v14, and known issues. The help migration page explains how to reuse existing web content, convert PDFs or documents to Markdown, and deploy it to websites that work with Business Central help configuration, including tooltip support.
 
 ## Key points
 
-- Deployment (63 pages): planning, component topology, installation with Setup, service account and certificate configuration, multitenant databases, lifecycle policy.
-- Deployment subtopics cover topologies, web server, database, mobile app and updates.
-- Administration (38 pages): Administration Shell and Administration Center, server, web server and database configuration, encryption, session timeout, monitoring.
-- Administration also covers integrations with Entra ID, Key Vaults, Excel, Outlook and Dynamics 365 Sales.
-- Upgrade (113 pages): supported upgrade paths, per-release guides from v25 to v29, earlier versions back to v14, and known issues.
-- Upgrade pages help decide which route to take from a source version and what to check first.
-- Legacy help migration: reuse existing web content, convert PDFs or documents to Markdown, and deploy to websites that integrate with help configuration; tooltips are supported.
+- Deployment (63 pages) covers planning, component topology, installation with Setup, service account and certificate configuration, multitenant databases and lifecycle policy.
+- Deployment has subtopics for topologies, web server, database, mobile app and updates.
+- Administration (39 pages) covers the Administration Shell and Administration Center, server, web server and database configuration.
+- Administration also covers authentication, encryption, session timeout, monitoring, and Entra ID, Key Vault, Excel and Outlook add-in setup.
+- Upgrade (113 pages) gives supported upgrade paths and per-release guides from v25 to v29, with earlier guides back to v14.
+- Upgrade pages help you pick a route from a source version, decide what to check first, and find known issues.
+- Legacy help can be migrated by reusing existing web content or converting PDFs and documents to Markdown.
+- Migrated help is deployed to websites that integrate with Business Central help configuration, with tooltip support.
 
 ## Subtopics
 
 - [Deployment](business-central-on-premises/deployment.md) (63 pages)
-- [Administration](business-central-on-premises/administration.md) (38 pages)
+- [Administration](business-central-on-premises/administration.md) (39 pages)
 - [Upgrade](business-central-on-premises/upgrade.md) (113 pages)
 
 ## More Learn pages

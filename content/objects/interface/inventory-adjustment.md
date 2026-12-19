@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T00:56:46.694Z"
+  at: "2026-12-19T00:56:19.186Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: c32d51dd57975c1a400d04ecaae0408b927266e1c6a14aca014b8a4c7f365c81
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Layers/W1/BaseApp/Inventory/Costing/InventoryAdjustment.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Layers/W1/BaseApp/Inventory/Costing/InventoryAdjustment.Interface.al
     title: src/Layers/W1/BaseApp/Inventory/Costing/InventoryAdjustment.Interface.al (releases/29.x)
     date: null
-    commit: 194aaea836aeda93b83a145df699a301ed7038f1
+    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Interface "Inventory Adjustment" in Base Application (Microsoft.Inventory.Costing). 4 public procedures. Present since at least BC23, still in BC30.
 
-Base Application · Microsoft.Inventory.Costing · BC23-30 · [source at 194aaea8](https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Layers/W1/BaseApp/Inventory/Costing/InventoryAdjustment.Interface.al) · facts from BC29
+Base Application · Microsoft.Inventory.Costing · BC23-30 · [source at 7acb6523](https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Layers/W1/BaseApp/Inventory/Costing/InventoryAdjustment.Interface.al) · facts from BC29
 
 ## Procedures
 

@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T00:56:46.694Z"
+  at: "2026-12-19T00:56:19.186Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: fc4771e39c433376a92254d75566f1c3b2088bded539682413e5ae96ea2b9139
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Apps/W1/EmailLogging/app/src/entitlements/InternalBCAdministratorEmailLogging.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Apps/W1/EmailLogging/app/src/entitlements/InternalBCAdministratorEmailLogging.Entitlement.al
     title: src/Apps/W1/EmailLogging/app/src/entitlements/InternalBCAdministratorEmailLogging.Entitlement.al (releases/29.x)
     date: null
-    commit: 194aaea836aeda93b83a145df699a301ed7038f1
+    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Entitlement "Internal BC Administrator Email Logging" in EmailLogging (Microsoft.CRM.EmailLoggin). Introduced in BC29, still in BC30.
 
-EmailLogging · Microsoft.CRM.EmailLoggin · BC29-30 · [source at 194aaea8](https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Apps/W1/EmailLogging/app/src/entitlements/InternalBCAdministratorEmailLogging.Entitlement.al) · facts from BC29
+EmailLogging · Microsoft.CRM.EmailLoggin · BC29-30 · [source at 7acb6523](https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Apps/W1/EmailLogging/app/src/entitlements/InternalBCAdministratorEmailLogging.Entitlement.al) · facts from BC29
 
 ## Across versions
 

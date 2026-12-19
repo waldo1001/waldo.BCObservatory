@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:57:02.098Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -106,9 +106,9 @@ Start with the setup page if you want to turn the feature on. Read the applicati
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10408 Shopify Copilot Tax Matching Agent: matching engine and data model (stack 2/3)](../../../changes/bcapps/10408.md) (code change): "Shopify Copilot Tax Matching Agent adds a headless matching engine"
+- [#10408 Shopify Copilot Tax Matching Agent: matching engine and data model (stack 2/3)](../../../changes/bcapps/10408.md) (code change): "Shopify Copilot Tax Matching Agent adds a headless matching engine that uses AI to match Shopify tax lines"
 - [#10409 Shopify Copilot Tax Matching Agent: human-in-the-loop review + tests (stack 3/3)](../../../changes/bcapps/10409.md) (code change): "The Shopify Copilot Tax Matching Agent adds a human-in-the-loop review experience"
-- [#11722 [Shopify] Rename tax matching and add configurable processing limit](../../../changes/bcapps/11722.md) (code change): "Shopify Tax Matching and add configurable processing limit"
+- [#11722 [Shopify] Rename tax matching and add configurable processing limit](../../../changes/bcapps/11722.md) (code change): "Customer-facing references to Shopify Tax Matching Agent now read Shopify Tax Matching"
 - [#11899 [Shopify] Tax matching fixes for country, Canadian HST, and zero-rate lines](../../../changes/bcapps/11899.md) (code change): "Shopify Tax Matching Agent now runs only for US and Canadian orders"
 - [#12468 [Shopify] Clarify VAT Bus. Posting Group tooltip](../../../changes/bcapps/12468.md) (code change): "Shopify Tax Areas page tooltip now clarifies when the VAT business posting group applies"
 - [#12561 [Shopify] Preserve tax match after rate conflict](../../../changes/bcapps/12561.md) (code change): "Shopify order processing now preserves tax mappings and holds document creation when a tax rate conflict occurs"
@@ -116,6 +116,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14284 [E-Document] Default legacy PO matching to Ceres with Key Vault override](../../../changes/bcapps/14284.md) (code change): "legacy E-Document PO Copilot Matching codeunit now defaults to the Ceres deployment"
 - [#14491 Emit the E-Document LLM calls under the Payables Agent copilot capability](../../../changes/bcapps/14491.md) (code change): "E-Document LLM calls under the Payables Agent copilot capability"
 - [#9792 Migrate ZUGFeRD, PEPPOL BIS 3.0 DE, Factur-X FR and Peppol BIS 3.0 FR to the V2 draft import pipeline](../../../changes/bcapps/9792.md) (code change): "Copilot-assisted matching previously unavailable for these localized e-document formats"
-- [What's new: Shopify Tax Matching (preview) (2026 release wave 2)](../../../videos/5OZ0g5IgC8Q.md) (video): "Shopify Tax Matching preview us sales tax tax matching ai capability"
+- [What's new: Shopify Tax Matching (preview) (2026 release wave 2)](../../../videos/5OZ0g5IgC8Q.md) (video): "Shopify tax matching preview AI capability tax rate reconciliation"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

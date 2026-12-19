@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T00:56:46.694Z"
+  at: "2026-12-19T00:56:19.186Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 91b51f2de85be204bb25689efb57a0fc66ab6343e07e7c9576ff24b7d1d7314f
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IExportEligibilityEvaluator.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IExportEligibilityEvaluator.Interface.al
     title: src/Apps/W1/EDocument/app/src/Processing/Interfaces/IExportEligibilityEvaluator.Interface.al (releases/29.x)
     date: null
-    commit: 194aaea836aeda93b83a145df699a301ed7038f1
+    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
     t: null
     quote: null
 links:
@@ -76,7 +76,7 @@ relations:
 
 > Interface "IExportEligibilityEvaluator" in EDocument (Microsoft.eServices.EDocument.Processing.Interfaces). 1 public procedures. Introduced in BC29, still in BC30.
 
-EDocument · Microsoft.eServices.EDocument.Processing.Interfaces · BC29-30 · [source at 194aaea8](https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IExportEligibilityEvaluator.Interface.al) · facts from BC29
+EDocument · Microsoft.eServices.EDocument.Processing.Interfaces · BC29-30 · [source at 7acb6523](https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IExportEligibilityEvaluator.Interface.al) · facts from BC29
 
 ## Procedures
 

@@ -1,0 +1,43 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/administration/troubleshoot-slow-server-startup.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/troubleshoot-slow-server-startup",
+  "title": "Business Central Server Startup Stuck in StartPending",
+  "blob": "e03a290ddcc67dad135979c77f58aa34da861218",
+  "rule": 1,
+  "prompt_version": 1,
+  "facts": [
+    {
+      "kind": "status",
+      "text": "Generally available for Business Central on-premises."
+    },
+    {
+      "kind": "fact",
+      "text": "Server stays in StartPending state when it cannot initialize properly, preventing user sign-in and generating connection refusal errors."
+    },
+    {
+      "kind": "step",
+      "text": "Check DatabaseServer, DatabaseInstance, and DatabaseName settings to confirm they point to the correct SQL Server before investigating antivirus."
+    },
+    {
+      "kind": "fact",
+      "text": "Antivirus software can slow startup while generating assemblies, especially after installation or updates, but StartPending alone does not confirm this cause."
+    },
+    {
+      "kind": "step",
+      "text": "Test antivirus impact only on approved, isolated, nonproduction machines with security administrator approval, one setting change at a time."
+    },
+    {
+      "kind": "fact",
+      "text": "Startup delays of 15 to 20 minutes indicate investigation is needed, but this is a troubleshooting clue, not an official timeout or expected duration."
+    }
+  ],
+  "dropped": 2,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.004877,
+      "pages_in_call": 1
+    }
+  ]
+}

@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T00:56:46.694Z"
+  at: "2026-12-19T00:56:19.186Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: c13b8663bf3835b73cb77c183e524f2b768bffe1c565ba21bcf347a6d5354229
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Layers/W1/BaseApp/Manufacturing/RoleCenters/ProductionPlanner.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Layers/W1/BaseApp/Manufacturing/RoleCenters/ProductionPlanner.Profile.al
     title: src/Layers/W1/BaseApp/Manufacturing/RoleCenters/ProductionPlanner.Profile.al (releases/29.x)
     date: null
-    commit: 194aaea836aeda93b83a145df699a301ed7038f1
+    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Profile "PRODUCTION PLANNER" in Base Application (Microsoft.Manufacturing.RoleCenters). Present since at least BC23, still in BC30.
 
-Base Application · Microsoft.Manufacturing.RoleCenters · captioned "Manufacturing Manager" · BC23-30 · [source at 194aaea8](https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Layers/W1/BaseApp/Manufacturing/RoleCenters/ProductionPlanner.Profile.al) · facts from BC29
+Base Application · Microsoft.Manufacturing.RoleCenters · captioned "Manufacturing Manager" · BC23-30 · [source at 7acb6523](https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Layers/W1/BaseApp/Manufacturing/RoleCenters/ProductionPlanner.Profile.al) · facts from BC29
 
 ## Properties
 

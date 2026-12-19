@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:58.266Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -58,7 +58,8 @@ links:
     - topic/dev-itpro/integration/web-services
   localizations: []
   videos: []
-  posts: []
+  posts:
+    - post/demiliani-com/11654
   guidelines: []
 learn_toc_path:
   - Integration
@@ -71,7 +72,7 @@ coverage:
   learn: 4
   code: 0
   video: 0
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: 9aa1f3edba197b5586f439fa5d8b256ee1a551d64a8a275a5c1392b1a9ba83e5
@@ -105,5 +106,11 @@ Start with Use SystemService to Find Companies if your client needs a company na
 - [Preserving Data When Working with a Statically Generated Proxy](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/webservices/preserving-data-when-working-with-a-statically-generated-proxy)
 - [Use SystemService to Find Companies](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/webservices/use-systemservice-to-find-companies)
 - [Using Properties Indicate the Presence of a Value in a Field](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/webservices/use-properties-to-indicate-field-value): Using properties with Visual Studio to indicate the presence of a value in a field.
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [Dynamics 365 Business Central 2025 Wave 1 release: the state of SOAP deprecation.](../../../../posts/demiliani-com/11654.md) (community post): "SOAP exposure for Microsoft UI pages is disabled by default in version 26"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

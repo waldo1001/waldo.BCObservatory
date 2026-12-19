@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T00:56:46.694Z"
+  at: "2026-12-19T00:56:19.186Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: aa11686d247569fb6fc498bfc63dedbcf3dbc1b9d27b8e7da623d98e46e11c98
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/System%20Application/App/SharePoint%20Authorization/src/SharePointAuthorization.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/System%20Application/App/SharePoint%20Authorization/src/SharePointAuthorization.Interface.al
     title: src/System Application/App/SharePoint Authorization/src/SharePointAuthorization.Interface.al (releases/29.x)
     date: null
-    commit: 194aaea836aeda93b83a145df699a301ed7038f1
+    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Interface "SharePoint Authorization" in System Application (System.Integration.Sharepoint). 1 public procedures. Present since at least BC23, still in BC30.
 
-System Application · System.Integration.Sharepoint · BC23-30 · [source at 194aaea8](https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/System%20Application/App/SharePoint%20Authorization/src/SharePointAuthorization.Interface.al) · facts from BC29
+System Application · System.Integration.Sharepoint · BC23-30 · [source at 7acb6523](https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/System%20Application/App/SharePoint%20Authorization/src/SharePointAuthorization.Interface.al) · facts from BC29
 
 ## Procedures
 

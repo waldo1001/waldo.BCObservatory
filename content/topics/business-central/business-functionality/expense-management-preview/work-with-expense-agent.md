@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -84,7 +84,6 @@ links:
   videos:
     - video/54uIhzZq3Os
     - video/Fz8NLByllRc
-    - video/M0IzeLSn7qU
     - video/P1V4jy08YM8
     - video/pjML7lXSsd0
     - video/s3d9vW6tuT8
@@ -111,7 +110,7 @@ children: []
 coverage:
   learn: 7
   code: 0
-  video: 7
+  video: 6
   blog: 0
   guideline: 0
 bc_forms: []
@@ -170,7 +169,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14946 [Expense Agent] Show actionable errors when ERP registration fails](../../../../changes/bcapps/14946.md) (code change): "environment registration fails, helping admins diagnose permission"
 - [Expense Agent: Finance Controlling (2026 release wave 1)](../../../../videos/54uIhzZq3Os.md) (video): "Expense Agent; Default dimensions on employee records; Billable information on expenses"
 - [Expense Agent: Mileage Allowances (2026 release wave 1)](../../../../videos/Fz8NLByllRc.md) (video): "Automatic mileage rate calculation; Round trip toggle; Mileage rate configuration"
-- [What's new in Expense Agent: Improved Approval Process (2026 release wave 2)](../../../../videos/M0IzeLSn7qU.md) (video): "Expense Agent; approval process; audit trail; delegated approvers"
 - [Expense Agent: Configuration (2026 release wave 1)](../../../../videos/P1V4jy08YM8.md) (video): "Expense Agent; approval workflow; posting groups; mileage expenses; per diem"
 - [Introducing: Expense Management (2026 release wave 1)](../../../../videos/pjML7lXSsd0.md) (video): "Expense approval workflow; Credit card provider integration; Expense management rules"
 - [What's new in Expense Agent: Use Travel Request (2026 release wave 2)](../../../../videos/s3d9vW6tuT8.md) (video): "Travel Request; Travel Request Line Items; Expense Ledger Entries"

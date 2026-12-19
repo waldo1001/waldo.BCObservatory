@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -145,16 +145,16 @@ links:
   topics: []
   localizations: []
   videos:
+    - video/06vgkq2EXmA
     - video/eA7CENx7se0
     - video/lNASlydCidI
     - video/mHrY_OI0qNo
+    - video/NE7NIjpkX3c
     - video/oFG9gBkd2NU
   posts:
-    - post/demiliani-com/17653
     - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
   guidelines: []
   changes:
-    - change/bcapps/10408
     - change/bcapps/14389
     - change/bcapps/14540
     - change/bcapps/14784
@@ -167,8 +167,8 @@ children: []
 coverage:
   learn: 15
   code: 0
-  video: 4
-  blog: 2
+  video: 6
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: dee924cf32bbd2c6aa7b572757816fe90f49498e6b1bee66071818cee41bd7e1
@@ -222,16 +222,16 @@ Start with the overview page "Responsible AI FAQs for Dynamics 365 Business Cent
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10408 Shopify Copilot Tax Matching Agent: matching engine and data model (stack 2/3)](../../changes/bcapps/10408.md) (code change): "Tracks provenance Created by Agent Verified and handles low-confidence matches deterministically"
 - [#14389 [Main] - Slice 641538: [Expense Agent][VENDOR] Travel Request Approvals](../../changes/bcapps/14389.md) (code change): "Implements the approval workflow for travel requests"
 - [#14540 Add read-only troubleshooting session pages](../../changes/bcapps/14540.md) (code change): "saved AI troubleshooting sessions filtered by status, with the ability to show all sessions"
 - [#14784 [Payables Agent] Enable V2 preview for shared production tenant](../../changes/bcapps/14784.md) (code change): "No automatic V2 activation, schema changes, or permission modifications"
 - [#14848 Payables Agent V2: make Item References read-only for the agent](../../changes/bcapps/14848.md) (code change): "Task pass rate improved from 14% to 53% in full eval run"
-- [Fewer tools, better agents: curating the Dynamics 365 Business Central MCP catalog.](../../posts/demiliani-com/17653.md) (community post): "large catalogs with auto-discovery fail as both security and decision-making surfaces"
 - [Can an AI model be brainwashed?](../../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (community post): "AI models can be manipulated through training data or fine-tuning to exhibit hidden behaviors or biased outputs"
+- [Business Central Under the Hood episode 4: How we built Copilot Chat in Business Central](../../videos/06vgkq2EXmA.md) (video): "jailbreak prevention; harmful input detection; llm evaluation"
 - [What's New: Testing Copilot in Business Central (2024 release wave 2)](../../videos/eA7CENx7se0.md) (video): "responsible ai; test automation; external evaluation with Azure AI Studio"
 - [What's New: Designing and Developing Generative AI Experiences for Your Apps (2023 Release Wave 2)](../../videos/lNASlydCidI.md) (video): "Responsible AI Principles and Guidelines; AI-generated Content Disclaimer on Output Screens"
 - [Introducing: AI-Powered Analysis with Copilot (2024 release wave 1)](../../videos/mHrY_OI0qNo.md) (video): "Data Privacy in Analysis Assist; Responsible AI and data safety"
+- [What's New: Prepare Your Copilot Extension - Practical Considerations (2025 release wave 1)](../../videos/NE7NIjpkX3c.md) (video): "Hallucinations and Fabrications Management; LLM Response Validation"
 - [What's New: Enhancements to Chat with Copilot (2025 release wave 2)](../../videos/oFG9gBkd2NU.md) (video): "Copilot Safety and Data Handling"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:11:31.754Z"
+  at: "2026-12-19T00:11:37.593Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: ccbfbd3403c84f0c67e067cc3e6cdd59af28589c
@@ -30,7 +30,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/testing/permission-tests-must-lower-the-execution-context.md
     title: "microsoft/BCQuality: Permission tests must actually lower the execution context"
     date: "2026-11-30"
-    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
+    commit: 1fee36f98688c11fd9067b00fcb597804ae8023e
     t: null
     quote: null
 links:
@@ -106,4 +106,4 @@ See sample: [`permission-tests-must-lower-the-execution-context.bad.al`](https:/
 
 ---
 
-From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 1fee36f, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

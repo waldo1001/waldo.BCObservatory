@@ -15,8 +15,8 @@
     "OCR mock service tests updated and aligned across W1, APAC and CH layers"
   ],
   "change_kind": "refactor",
-  "behavior_change": false,
-  "breaking": true,
+  "behavior_change": true,
+  "breaking": false,
   "obsoletions": [
     {
       "object": "Http Web Request Mgt.",

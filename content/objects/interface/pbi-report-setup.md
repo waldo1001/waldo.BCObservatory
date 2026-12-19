@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T00:56:46.694Z"
+  at: "2026-12-19T00:56:19.186Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: d40d4e7d8acfae68253649d07951868ae15b06f93e787458f83e28bce2e72451
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Apps/W1/PowerBIReports/app/Core/ReportDeployments/PBIReportSetup.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Apps/W1/PowerBIReports/app/Core/ReportDeployments/PBIReportSetup.Interface.al
     title: src/Apps/W1/PowerBIReports/app/Core/ReportDeployments/PBIReportSetup.Interface.al (releases/29.x)
     date: null
-    commit: 194aaea836aeda93b83a145df699a301ed7038f1
+    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
     t: null
     quote: null
 links:
@@ -76,7 +76,7 @@ relations:
 
 > Interface "PBI Report Setup" in PowerBIReports (Microsoft.PowerBIReports). 3 public procedures. Introduced in BC29, still in BC30.
 
-PowerBIReports · Microsoft.PowerBIReports · BC29-30 · [source at 194aaea8](https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/Apps/W1/PowerBIReports/app/Core/ReportDeployments/PBIReportSetup.Interface.al) · facts from BC29
+PowerBIReports · Microsoft.PowerBIReports · BC29-30 · [source at 7acb6523](https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Apps/W1/PowerBIReports/app/Core/ReportDeployments/PBIReportSetup.Interface.al) · facts from BC29
 
 ## Procedures
 

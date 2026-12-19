@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:09:03.345Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -43,9 +43,11 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2025-d365-business-central-how-to-fix-add-in-error-the-service-required-to--ef06d9023d
     - post/yzhums-com/63749
     - post/yzhums-com/63803
     - post/yzhums-com/69433
+    - post/yzhums-com/69812
   guidelines: []
   changes:
     - change/bcapps/14192
@@ -60,7 +62,7 @@ coverage:
   learn: 2
   code: 0
   video: 0
-  blog: 3
+  blog: 5
   guideline: 0
 bc_forms: []
 member_hash: d9548fb65d49f5e3b0ab44fc059eee69969b92a3e6608e34968be0a84170ac16
@@ -101,8 +103,10 @@ The section has two pages. The first, "Business Central and OneDrive for Busines
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#14192 Changed misleading logic of onedrive file creation to not always fallback to file already exists](../../../../changes/bcapps/14192.md) (code change): "OneDrive file creation logic was corrected to avoid always falling back"
-- [Dynamics 365 Business Central Blog Series: Integrate Business Central with OneDrive](../../../../posts/yzhums-com/63749.md) (community post): "integrate Business Central with OneDrive, including file import and export"
+- [D365 Business Central: How to fix Edit in Excel Add-In Error - The service required to use this feature is turn off. Check your privacy settings.](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-d365-business-central-how-to-fix-add-in-error-the-service-required-to--ef06d9023d.md) (community post): "Edit in Excel allows direct editing of Business Central records in Excel"
+- [Dynamics 365 Business Central Blog Series: Integrate Business Central with OneDrive](../../../../posts/yzhums-com/63749.md) (community post): "File operations between Business Central and OneDrive can be performed using AL code with Graph API"
 - [Dynamics 365 Business Central: How to disable/hide OneDrive action group for all users](../../../../posts/yzhums-com/63803.md) (community post): "OneDrive actions (Open in OneDrive, Share, Edit in OneDrive) are available on pages with files"
 - [Dynamics 365 Business Central: How to use Open in Excel in the browser/web (Excel Online)](../../../../posts/yzhums-com/69433.md) (community post): "When OneDrive for system features is enabled, the Excel workbook opens directly in Excel"
+- [Dynamics 365 Business Central: How to view excel reports (Excel Layout) directly from the web without downloading files (Excel Online)](../../../../posts/yzhums-com/69812.md) (community post): "Use OneDrive for system features is turned on in the OneDrive Setup"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

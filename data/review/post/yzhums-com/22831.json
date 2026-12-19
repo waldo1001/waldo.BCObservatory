@@ -1,0 +1,20 @@
+{
+  "item_id": "blog/yzhums-com/22831",
+  "input_hash": "6c971fa888eb75d11e8ff13702392cf81858c85356bd12398d92efaf68a1fe4c",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-19T01:04:00.491Z",
+  "issues": [
+    "The summary, key points, codeunit and methods match the post.",
+    "The quotes are word for word from the post. Quote 1 joins two adjacent lines."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.042583,
+    "posts_in_call": 4
+  }
+}

@@ -32340,19 +32340,19 @@
     "video/-_TaZY2Clh0": {
       "kind": "video",
       "key": "video/-_TaZY2Clh0",
-      "hash": "fd416b09c11528f88f82f5826a736573fe489630fdc0d263a5553f9c2b8c1166",
+      "hash": "4afaaafbc41efc448409c87d617149d7e7a38a6fa157c79933c01f671263f06f",
       "video_id": "-_TaZY2Clh0",
       "title": "Concurrency in Business Central: Parallel processes without deadlocks and timeouts",
-      "at": "2026-12-12T01:02:40.650Z",
+      "at": "2026-12-19T01:00:30.925Z",
       "matches": []
     },
     "video/-q8Gm7u7R2A": {
       "kind": "video",
       "key": "video/-q8Gm7u7R2A",
-      "hash": "518f8f411b59cba0ad57827fb69f8e20e9e8cf9892f8dc5af2aa539e2ab00a3e",
+      "hash": "23d60801cdcc05e05b8463b4719a02f9cd873478fb12f33f5ad1d01b5f1b638d",
       "video_id": "-q8Gm7u7R2A",
       "title": "What's New: Business Central Integration with Dataverse (2024 release wave 1)",
-      "at": "2026-12-12T01:02:38.795Z",
+      "at": "2026-12-19T01:00:32.027Z",
       "matches": []
     },
     "video/-SGaVGOkiF0": {
@@ -32417,64 +32417,64 @@
     "video/-uAvdZAWWwI": {
       "kind": "video",
       "key": "video/-uAvdZAWWwI",
-      "hash": "2405b7aee89820d447cf9e4f27290b16b9df06594bfd075b31cd0452ca75712b",
+      "hash": "f9bd7d43b8d4c775f97b75d6c2762466efbbbb1a33cc04580e85202ff5005e2f",
       "video_id": "-uAvdZAWWwI",
       "title": "Transfer Environments",
-      "at": "2026-12-12T01:02:39.735Z",
+      "at": "2026-12-19T01:00:31.353Z",
       "matches": []
     },
     "video/-vCiEloR61U": {
       "kind": "video",
       "key": "video/-vCiEloR61U",
-      "hash": "99b25a8bd05b5d0205a840924b40561879f44119d494aa470a47c28c83d4f326",
+      "hash": "60adb25567d041bc1e66e78be137cb436cbfd22360f9afe3d0a34de372dcd5e5",
       "video_id": "-vCiEloR61U",
       "title": "Business Central 29: New ModuleInfo Properties Explained",
-      "at": "2026-12-12T01:02:38.914Z",
+      "at": "2026-12-19T01:00:30.766Z",
       "matches": [
         {
           "feature": 0,
           "name": "ModuleInfo help property",
           "t": 153,
           "roadmap_id": "573354",
-          "quote": "help link of a specified application, allowing programmatic access"
+          "quote": "New property added to ModuleInfo type that returns the help link"
         },
         {
           "feature": 1,
           "name": "ModuleInfo ULA property",
           "t": 164,
           "roadmap_id": "573354",
-          "quote": "returns the application end user license agreement link"
+          "quote": "New property that returns the application end user license agreement link"
         },
         {
           "feature": 2,
           "name": "ModuleInfo privacy statement property",
           "t": 175,
           "roadmap_id": "573354",
-          "quote": "returns the privacy statement link for a particular application"
+          "quote": "New property that returns the privacy statement link for a particular application"
         },
         {
           "feature": 3,
           "name": "ModuleInfo context sensitive help URL property",
           "t": 180,
           "roadmap_id": "573354",
-          "quote": "help URL in the user locale for a particular application"
+          "quote": "New property that provides the help URL in the user locale for a particular application"
         },
         {
           "feature": 4,
           "name": "ModuleInfo type enhancements",
           "t": 99,
           "roadmap_id": "573354",
-          "quote": "ModuleInfo is an AL type with four new properties for accessing app manifest"
+          "quote": "ModuleInfo is an AL type expanded with four new properties for accessing app manifest metadata"
         }
       ]
     },
     "video/-vdhfNMNZQk": {
       "kind": "video",
       "key": "video/-vdhfNMNZQk",
-      "hash": "b4bdbdd3ea35ccc1b095d97fe0f0e4706a574c751c37ebd85e58b0427b7d4369",
+      "hash": "484bb18a1442bce0c0b12c6ce8ee422fc4efbc88498c28be9a3337ea2484388f",
       "video_id": "-vdhfNMNZQk",
       "title": "Introducing: Composite Document Layouts (2026 release wave 2)",
-      "at": "2026-12-12T01:02:39.073Z",
+      "at": "2026-12-19T01:00:30.305Z",
       "matches": [
         {
           "feature": 0,
@@ -32489,13 +32489,6 @@
           "t": 6,
           "roadmap_id": "573327",
           "quote": "Split report layouts into reusable components - body layout for structure, themes for branding"
-        },
-        {
-          "feature": 1,
-          "name": "Body layout",
-          "t": 61,
-          "roadmap_id": "573326",
-          "quote": "Structural report layout without styling - defines the raw structure and data presentation"
         },
         {
           "feature": 2,
@@ -32530,47 +32523,47 @@
           "name": "Custom theme and header-footer layouts",
           "t": 297,
           "roadmap_id": "573328",
-          "quote": "Create custom themes and header-footer layouts through the UI or from AL code"
+          "quote": "Create custom themes and header-footer layouts through the UI on the managed theme and header"
         },
         {
-          "feature": 6,
-          "name": "Managed theme and header-footer layouts page",
-          "t": 313,
-          "roadmap_id": "573328",
-          "quote": "UI page where users can create new themes or header-footer layouts by name and description"
+          "feature": 5,
+          "name": "Custom theme and header-footer layouts",
+          "t": 297,
+          "roadmap_id": "573330",
+          "quote": "Create custom themes and header-footer layouts through the UI on the managed theme and header"
         },
         {
-          "feature": 8,
-          "name": "Feature management for composite layouts",
-          "t": 575,
-          "roadmap_id": "573320",
-          "quote": "Enable or disable the new document experience via feature management. Can gradually roll out"
+          "feature": 5,
+          "name": "Custom theme and header-footer layouts",
+          "t": 297,
+          "roadmap_id": "573331",
+          "quote": "Create custom themes and header-footer layouts through the UI on the managed theme and header"
         },
         {
           "feature": 9,
           "name": "Layout status control",
           "t": 647,
           "roadmap_id": "573320",
-          "quote": "Set layout status to retired or draft to hide layouts from users"
+          "quote": "Set layout status to retired or draft to hide layouts from users. Even Microsoft-shipped layouts"
         }
       ]
     },
     "video/01GoAUnpBnw": {
       "kind": "video",
       "key": "video/01GoAUnpBnw",
-      "hash": "547ff991df002fa94afd0bb7373ef60f81d9dee429f260ab826d0a11762ee980",
+      "hash": "5b10b9a34280257f2c090077fe86ff1100330d9c8d9db5513db9b4e33f80e1d6",
       "video_id": "01GoAUnpBnw",
       "title": "What's New: Migrate Record Links and Notes (2025 release wave 2)",
-      "at": "2026-12-12T01:02:38.523Z",
+      "at": "2026-12-19T01:00:30.989Z",
       "matches": []
     },
     "video/06vgkq2EXmA": {
       "kind": "video",
       "key": "video/06vgkq2EXmA",
-      "hash": "2fc13d2016352ab837d79a0e2797b44d18f8988d41d71bd452ff75c550809342",
+      "hash": "aa39d0a64e7d9515fcab1db3ea370a9afc5bf085d3e2101dfc6b5e806079724b",
       "video_id": "06vgkq2EXmA",
       "title": "Business Central Under the Hood episode 4: How we built Copilot Chat in Business Central",
-      "at": "2026-11-15T00:43:39.068Z",
+      "at": "2026-12-19T01:00:37.355Z",
       "matches": [
         {
           "feature": 0,
@@ -32584,24 +32577,24 @@
     "video/07G7aC14Y_w": {
       "kind": "video",
       "key": "video/07G7aC14Y_w",
-      "hash": "6ffab374fa16452e4ef9400f9ffac524c2fe857ee8924315d29ba36ad9e5cb62",
+      "hash": "a435fed3d053198a15352f35b24d37b427adc700d741764fff27db81f204bbcf",
       "video_id": "07G7aC14Y_w",
       "title": "What's new in E-Documents: Overview (2026 release wave 2)",
-      "at": "2026-11-15T00:43:42.123Z",
+      "at": "2026-12-19T01:00:38.024Z",
       "matches": [
         {
           "feature": 0,
           "name": "EDI functionality in Business Central",
           "t": 6,
           "roadmap_id": "573305",
-          "quote": "exchange order information, order confirmations, and related documents between buyer and seller companies electronically using EDI standards"
+          "quote": "New capability to exchange order information, order confirmations, and related documents electronically using EDI standards"
         },
         {
           "feature": 1,
           "name": "Purchase order EDI document type",
           "t": 59,
           "roadmap_id": "573305",
-          "quote": "Support for sending purchase orders from buyer to seller company automatically as e-documents in XML format"
+          "quote": "Support for sending purchase orders from buyer to seller company automatically as e-documents"
         },
         {
           "feature": 2,
@@ -32615,49 +32608,49 @@
           "name": "Order response messaging",
           "t": 91,
           "roadmap_id": "573305",
-          "quote": "Seller can send back an order response accepted or rejected to the buyer"
+          "quote": "Seller can send back an order response to the buyer, who will receive status updates"
         },
         {
           "feature": 4,
           "name": "Remittance advice EDI document",
           "t": 104,
           "roadmap_id": "573305",
-          "quote": "Remittance advice file to the seller, enabling payment reporting through the e-documents framework"
+          "quote": "When posting a purchase invoice, the buyer can send a remittance advice file to the seller"
         },
         {
           "feature": 5,
           "name": "Bidirectional EDI document direction control",
           "t": 158,
           "roadmap_id": "573305",
-          "quote": "Ability to configure document directions as inbound only, outbound only, or both inbound and outbound"
+          "quote": "Ability to configure document directions as inbound only, outbound only, or both"
         },
         {
           "feature": 6,
           "name": "Electronic identifier support for EDI",
           "t": 189,
           "roadmap_id": "573305",
-          "quote": "Support for electronic identifiers such as JIN or VT registration numbers on both buyer and seller sides"
+          "quote": "Support for electronic identifiers such as JIN or VT registration numbers on buyer and seller sides"
         },
         {
           "feature": 7,
           "name": "Item reference support for EDI matching",
           "t": 201,
           "roadmap_id": "573305",
-          "quote": "Support for item reference or JIN codes on items to ensure correct item matching between buyer and seller"
+          "quote": "Support for item reference or JIN codes on items to ensure correct item matching"
         },
         {
           "feature": 8,
           "name": "EDI message logging and tracking",
           "t": 231,
           "roadmap_id": "573305",
-          "quote": "Log functionality for each EDI exchange showing which files were created and how the exchange progressed"
+          "quote": "Log functionality for each EDI exchange showing which files were created"
         },
         {
           "feature": 9,
           "name": "PPPLE format for EDI",
           "t": 143,
           "roadmap_id": "573305",
-          "quote": "Use of PPPLE format as the underlying technology for EDI exchanges, leveraging existing e-documents infrastructure"
+          "quote": "Use of PPPLE format as the underlying technology for EDI exchanges, leveraging existing e-documents"
         },
         {
           "feature": 10,
@@ -32671,14 +32664,14 @@
           "name": "French e-reporting lifecycle event tracking",
           "t": 561,
           "roadmap_id": "576832",
-          "quote": "Regulatory lifecycle events for French e-reporting are stored as messages and linked to original invoice e-documents"
+          "quote": "Regulatory lifecycle events for French e-reporting are stored as messages and linked to original invoice"
         },
         {
           "feature": 12,
           "name": "EDI purchase order to sales order linkage",
           "t": 311,
           "roadmap_id": "573305",
-          "quote": "New linkage functionality that allows easy navigation between purchase orders, e-documents, and automatically created sales orders"
+          "quote": "New linkage functionality that allows easy navigation between purchase orders, e-documents, and sales orders"
         }
       ]
     },
@@ -32702,17 +32695,17 @@
     "video/0qt0Zy9ZsRo": {
       "kind": "video",
       "key": "video/0qt0Zy9ZsRo",
-      "hash": "f7a08b919f138d59cccd4dc2479ee7e2b040b2d138ace51b020f4859c918522d",
+      "hash": "aee2e1dc319d3c748070c5b995e17a34cb2fd972bf21b78a973e678cc11b625c",
       "video_id": "0qt0Zy9ZsRo",
       "title": "What's New: Analyze Performance Issues with Scheduled Profiles (2024 release wave 2)",
-      "at": "2026-12-12T01:02:43.339Z",
+      "at": "2026-12-19T01:00:36.045Z",
       "matches": [
         {
           "feature": 0,
           "name": "In-Client Performance Profiler",
           "t": 5,
           "roadmap_id": "573335",
-          "quote": "Interactive tool for investigating performance issues across extensions directly inside"
+          "quote": "Interactive tool for investigating performance issues across extensions directly inside the web client"
         },
         {
           "feature": 1,
@@ -32726,7 +32719,7 @@
           "name": "Profile Schedule Configuration",
           "t": 363,
           "roadmap_id": "573335",
-          "quote": "Interface for defining rules for automatic profile capture including enable/disable"
+          "quote": "Interface for defining rules for automatic profile capture including enable/disable toggle, start and end times"
         },
         {
           "feature": 3,
@@ -32740,17 +32733,17 @@
           "name": "Technical Information and Call Tree Analysis",
           "t": 140,
           "roadmap_id": "573335",
-          "quote": "Detailed analysis capability within profile results showing time spent by application"
+          "quote": "Detailed analysis capability within profile results showing time spent by application objects"
         }
       ]
     },
     "video/0WAOtNaKjws": {
       "kind": "video",
       "key": "video/0WAOtNaKjws",
-      "hash": "7b84cb59744f5d3c6148fdc33098290de8452cc68aba6f565c6c6346720e5785",
+      "hash": "2e9f1c299b6a572c59cd768def3414bed268a0dfd1e8666b950bde5314bf2d9b",
       "video_id": "0WAOtNaKjws",
       "title": "What's New: Enhanced MCP Server (2026 release wave 1)",
-      "at": "2026-11-15T00:43:43.870Z",
+      "at": "2026-12-19T01:00:37.386Z",
       "matches": [
         {
           "feature": 5,
@@ -32770,8 +32763,8 @@
           "feature": 6,
           "name": "Embedded Resources",
           "t": 477,
-          "roadmap_id": "573312",
-          "quote": "MCP server returns large data sets as embedded file references instead of text"
+          "roadmap_id": "576789",
+          "quote": "MCP server returns large data sets as embedded file references instead of text content blocks"
         }
       ]
     },
@@ -32787,10 +32780,10 @@
     "video/1ft4o9lQzsU": {
       "kind": "video",
       "key": "video/1ft4o9lQzsU",
-      "hash": "e6f4c3977f212bef9c4204195998113a6c6802059bbe111543c0f118d12d9990",
+      "hash": "a86d546eb9f757bc52e37169f81ceddea12ee76591cf4ca6249b60485ac4abd9",
       "video_id": "1ft4o9lQzsU",
       "title": "20260126 - Excel Report Layouts: From Basics to Refreshable, Real-Time Reporting",
-      "at": "2026-12-12T01:02:46.163Z",
+      "at": "2026-12-19T01:00:42.712Z",
       "matches": []
     },
     "video/1ht5nxubZ9c": {
@@ -32814,57 +32807,50 @@
     "video/1OiiA7SgqBY": {
       "kind": "video",
       "key": "video/1OiiA7SgqBY",
-      "hash": "6ec96688e8a453bf7d267cb28df803394bfb294a3c1ca1648365481d9ade0901",
+      "hash": "832712e9ea7c7c2cde97c8719e8748b990e7026defa0ec04fc0565df2ed7ac9c",
       "video_id": "1OiiA7SgqBY",
       "title": "#BCTalent Stories: SOCITAS",
-      "at": "2026-12-12T01:02:45.828Z",
+      "at": "2026-12-19T01:00:38.858Z",
       "matches": []
     },
     "video/1QuV_vkbNVU": {
       "kind": "video",
       "key": "video/1QuV_vkbNVU",
-      "hash": "6c78339a5f0f20c17d018f82afc6153289a29e4fc9b49b1285190f9869c37def",
+      "hash": "889ef26b904aa6eb64215eb64cbdc39c5013ab9aa5e8f97c27613b7fb52ed513",
       "video_id": "1QuV_vkbNVU",
       "title": "Introducing Spreadsheets for Business Central",
-      "at": "2026-12-12T01:02:46.229Z",
+      "at": "2026-12-19T01:00:40.013Z",
       "matches": []
     },
     "video/1ugAYeEZLaU": {
       "kind": "video",
       "key": "video/1ugAYeEZLaU",
-      "hash": "ada7e43e5438e05553eaa8e4f5484ac90271848ba940ab8e31b189480cb2de0e",
+      "hash": "ea849aa17a771d141e8ec3948bfac6e7e2b175c698db19009dc912c8b0ccd4f2",
       "video_id": "1ugAYeEZLaU",
       "title": "Working with Amount Fields",
-      "at": "2026-11-12T00:51:51.928Z",
+      "at": "2026-12-19T01:00:44.123Z",
       "matches": []
     },
     "video/1x3QyBX3swg": {
       "kind": "video",
       "key": "video/1x3QyBX3swg",
-      "hash": "3bafd5ef1edf2247388a65a35fb5c9be215f4518b50826f4bdac985aadafc2c3",
+      "hash": "8fe3d677cfd081bc8b44d0b77be4db32bf99b9f6619c90c78539a1f2c42457c9",
       "video_id": "1x3QyBX3swg",
       "title": "Microsoft presents: Index management",
-      "at": "2026-12-12T01:02:46.828Z",
+      "at": "2026-12-19T01:00:43.334Z",
       "matches": [
         {
           "feature": 0,
           "name": "Index Management Page",
           "t": 124,
           "roadmap_id": "573316",
-          "quote": "new hidden page that allows users to view and manage indexes"
+          "quote": "A new hidden page that allows users to view and manage indexes"
         },
         {
           "feature": 1,
           "name": "Enable/Disable Indexes",
           "t": 256,
           "roadmap_id": "573316",
-          "quote": "Users can disable indexes immediately and enable them on-demand"
-        },
-        {
-          "feature": 1,
-          "name": "Enable/Disable Indexes",
-          "t": 256,
-          "roadmap_id": "573314",
           "quote": "Users can disable indexes immediately and enable them on-demand"
         },
         {
@@ -32879,17 +32865,31 @@
           "name": "Extension fields merging to base tables in version 29",
           "t": 1779,
           "roadmap_id": "573315",
-          "quote": "extension fields will be merged back into the base table in SQL schema"
+          "quote": "In version 29, extension fields will be merged back into the base table"
+        },
+        {
+          "feature": 18,
+          "name": "Extension fields merging to base tables in version 29",
+          "t": 1779,
+          "roadmap_id": "573332",
+          "quote": "In version 29, extension fields will be merged back into the base table"
+        },
+        {
+          "feature": 19,
+          "name": "Index management upgrade performance impact",
+          "t": 1887,
+          "roadmap_id": "573332",
+          "quote": "Runtime operations will be faster with merged extension fields"
         }
       ]
     },
     "video/1xdpUmeun-s": {
       "kind": "video",
       "key": "video/1xdpUmeun-s",
-      "hash": "ff1ea1994d8f513e367b53b92d6c9fa5b15b1aa1dbf669449649f8dd3b9af71d",
+      "hash": "aa4a51e5378e516b406b67323054782d32b953362055ba341633b27cdbbd83a7",
       "video_id": "1xdpUmeun-s",
       "title": "Business Central Under the Hood episode 12: Evolving AL for Performance",
-      "at": "2026-12-12T01:02:48.807Z",
+      "at": "2026-12-19T01:00:45.395Z",
       "matches": []
     },
     "video/2_yYu3RgYwo": {
@@ -32904,43 +32904,43 @@
     "video/205F8ljmInU": {
       "kind": "video",
       "key": "video/205F8ljmInU",
-      "hash": "eebfcc14978459cfaeb1e1ad5317899ea54893951d6350872955d4f1633ee543",
+      "hash": "70ef1c597def07175df11cd81d686d04f28421b0a4bb76c2811a7ca80033b37b",
       "video_id": "205F8ljmInU",
       "title": "What's New: The Danish Bookkeeping Act (2023 release wave 2)",
-      "at": "2026-11-15T00:43:51.258Z",
+      "at": "2026-12-19T01:00:43.197Z",
       "matches": []
     },
     "video/22duXC6j_No": {
       "kind": "video",
       "key": "video/22duXC6j_No",
-      "hash": "b09896ee42a0888d5b5efe6629bae70ee37b2f48af9dde6633efeb831882ab93",
+      "hash": "41ac714f11b7b7c9a020863c8704a06fdf92e4734b80092b8ccdd50e6a753561",
       "video_id": "22duXC6j_No",
       "title": "Manage all your Apps And Updates in Admin Center for Business Central",
-      "at": "2026-12-12T01:02:50.083Z",
+      "at": "2026-12-19T01:00:44.052Z",
       "matches": [
-        {
-          "feature": 3,
-          "name": "App installation from Admin Center",
-          "t": 389,
-          "roadmap_id": "576815",
-          "quote": "Users can install new apps directly from Admin Center"
-        },
         {
           "feature": 5,
           "name": "Uninstall apps from Admin Center",
           "t": 375,
           "roadmap_id": "576815",
-          "quote": "Users can uninstall both PTE and regular apps directly from the Admin Center interface"
+          "quote": "Uninstall apps from Admin Center. Users can uninstall both PTE and regular apps"
+        },
+        {
+          "feature": 3,
+          "name": "App installation from Admin Center",
+          "t": 389,
+          "roadmap_id": "576815",
+          "quote": "App installation from Admin Center. Users can install new apps directly from Admin Center"
         }
       ]
     },
     "video/2430rfEywuI": {
       "kind": "video",
       "key": "video/2430rfEywuI",
-      "hash": "7604f9782b791bd2c6008e9560fa10f634db5edaf9345426ed31d5404f33a74b",
+      "hash": "29dc2ced02194a07bf9b22058ace0b12d54e34877e2fbc6258822737f4570b64",
       "video_id": "2430rfEywuI",
       "title": "GP Assessment Tool - Optimize Your Migration to Dynamics 365 Business Central (2024)",
-      "at": "2026-12-12T01:02:49.110Z",
+      "at": "2026-12-19T01:00:47.978Z",
       "matches": []
     },
     "video/2isrH3RcSK8": {

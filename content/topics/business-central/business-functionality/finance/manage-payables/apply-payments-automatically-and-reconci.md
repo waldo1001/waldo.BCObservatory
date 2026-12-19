@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.111Z"
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -71,7 +71,8 @@ links:
   topics:
     - topic/business-central/business-functionality/finance/manage-payables
   localizations: []
-  videos: []
+  videos:
+    - video/OvI9jaA1mJY
   posts: []
   guidelines: []
   changes:
@@ -100,7 +101,7 @@ children: []
 coverage:
   learn: 5
   code: 6
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -166,6 +167,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9674 Fix missing table permissions on Stale Check action in Check Management Subscriber](../../../../../changes/bcapps/9674.md) (code change): "Stale Check action was failing due to missing Modify permissions"
 - [#9789 [Main]-Payment discount tolerance is doubled when posting a vendor payment](../../../../../changes/bcapps/9789.md) (code change): "payment discount tolerance was calculated twice for vendor payments"
 - [#9880 [Bug Fix] #620132: Prevent IRS 1099 data on vendor ledger entries of non-1099 vendors](../../../../../changes/bcapps/9880.md) (code change): "Prevent IRS 1099 data on vendor ledger entries of non-1099 vendors"
+- [What's New: Payables Agent (2026 release wave 1)](../../../../../videos/OvI9jaA1mJY.md) (video): "Invoice matching; E-documents; Inbound e-documents list enhancements"
 
 ## Business Central pages and reports
 

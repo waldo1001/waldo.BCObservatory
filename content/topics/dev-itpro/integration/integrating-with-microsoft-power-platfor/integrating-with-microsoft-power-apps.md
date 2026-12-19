@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:57.247Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -117,7 +117,7 @@ For delivery, the application lifecycle management page explains how to keep AL 
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Business Central + Power Pages = TRUE - ColorCloud 2025](../../../../posts/wingate365-com/https-blog-wingate365-com-2025-05-business-central-power-pages-true-html--3e063897e5.md) (community post): "external portals; power automate; power platform; integration"
+- [Business Central + Power Pages = TRUE - ColorCloud 2025](../../../../posts/wingate365-com/https-blog-wingate365-com-2025-05-business-central-power-pages-true-html--3e063897e5.md) (community post): "Power Pages can let external users interact with Business Central through Dataverse Virtual Tables"
 - [Regarding the recent problem I encountered when opening Power Apps with Zscaler](../../../../posts/yzhums-com/67024.md) (community post): "Regarding the recent problem I encountered when opening Power Apps with Zscaler."
 - [What's New: Using Power Pages with Business Central (2024 release wave 1)](../../../../videos/auoHUd24Gfw.md) (video): "Custom Dataverse mapping plugin for company targeting; Portal ID retrieval from Power Pages URL"
 - [Bartek Ingredients Inc.](../../../../videos/HvgGcTnYo9g.md) (video): "Power Apps integration for data entry; Production reporting and analytics"

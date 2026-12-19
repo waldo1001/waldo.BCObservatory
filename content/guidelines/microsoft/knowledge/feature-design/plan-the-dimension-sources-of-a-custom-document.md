@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T00:12:27.894Z"
+  at: "2026-12-19T00:11:37.593Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 21316b123c5e421c4e7a6de2c448e4abc5274637
@@ -31,7 +31,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/feature-design/plan-the-dimension-sources-of-a-custom-document.md
     title: "microsoft/BCQuality: Plan the dimension sources of a custom document"
     date: "2026-12-16"
-    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
+    commit: 1fee36f98688c11fd9067b00fcb597804ae8023e
     t: null
     quote: null
 links:
@@ -151,4 +151,4 @@ See sample: [`plan-the-dimension-sources-of-a-custom-document.bad.al`](https://g
 
 ---
 
-From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 1fee36f, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

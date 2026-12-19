@@ -12,7 +12,7 @@ review:
   at: "2026-11-27T01:05:12.073Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -477,7 +477,6 @@ links:
     - video/fdP1HKBEDjA
     - video/gBB0elWQWM8
     - video/PIWxU93eCT4
-    - video/TSLXzbeyE7Y
   posts:
     - post/duiliotacconi-com/1667
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7334878023159275001--89079995d0
@@ -567,7 +566,7 @@ children:
 coverage:
   learn: 133
   code: 138
-  video: 7
+  video: 6
   blog: 20
   guideline: 0
 bc_forms:
@@ -883,7 +882,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Comparing entering Receivables Transactions in Dynamics GP to Dynamics 365 Business Central (2024)](../../../videos/fdP1HKBEDjA.md) (video): "Sales invoices document in Business Central"
 - [Warn Salespeople That a Product Will Soon be Out of Stock](../../../videos/gBB0elWQWM8.md) (video): "Warn Salespeople That a Product Will Soon be Out of Stock"
 - [What's Cooking in Business Central: Edit Sales Price Lists in Excel](../../../videos/PIWxU93eCT4.md) (video): "sales price lists; excel integration; edit prices"
-- [What's new: Explore the new Microsoft Copilot Chat in Business Central (2026 release wave 2)](../../../videos/TSLXzbeyE7Y.md) (video): "sales data analysis; customer insights; Copilot recommendations for sales"
 
 ## Business Central pages and reports
 

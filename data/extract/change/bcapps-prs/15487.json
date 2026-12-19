@@ -6,7 +6,7 @@
   "systems_joined": [
     "platform"
   ],
-  "summary": "No. Series Copilot now preserves the chat history before attempting to retry failed number series generation, restoring the full conversation and reducing HTTP 400 errors.",
+  "summary": "No. Series Copilot now removes all messages added by a rejected generation attempt before retrying, instead of only the last message. This prevents an unanswered tool call from causing an HTTP 400 on the next request, while keeping the original request and earlier turns.",
   "key_points": [
     "Records message count before generation to enable full history restoration on failure",
     "Removes all messages appended by rejected attempts in reverse order",

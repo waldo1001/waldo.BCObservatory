@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:23:51.650Z"
   flags: []
 generated:
-  at: "2026-12-05T01:04:19.775Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -52,6 +52,7 @@ links:
     - change/bcapps/12855
     - change/bcapps/12929
     - change/bcapps/13208
+    - change/bcapps/13214
     - change/bcapps/13579
     - change/bcapps/9124
 learn_toc_path:
@@ -111,6 +112,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12855 [E-Documents] Add support for credit memos, recognised from the PDF and applied to the original invoice](../../../changes/bcapps/12855.md) (code change): "E-Documents now recognize vendor credit notes in PDFs"
 - [#12929 [Main]"Use GLN in Electronic Documents" on the Company Information is not respected when importing E-Docs from Inbound E-Documents page using the Import XML action.](../../../changes/bcapps/12929.md) (code change): "GLN setting on Company Information was ignored when importing electronic documents"
 - [#13208 [E-Documents] XRechnung: Events to override buyer, delivery and order reference values](../../../changes/bcapps/13208.md) (code change): "New integration events allow partners to override buyer, delivery, and order reference values"
+- [#13214 [E-Documents] ZUGFeRD: Events to override buyer and delivery values and to extend ApplicableHeaderTradeDelivery](../../../changes/bcapps/13214.md) (code change): "New integration events allow partners to override buyer, delivery, and agreement values in ZUGFeRD export"
 - [#13579 Fix synchronization error event record context](../../../changes/bcapps/13579.md) (code change): "LogSynchError passes the populated, inserted IntegrationSynchJobErrors record to OnAfterLogSynchError event"
 - [#9124 [E-Document] [Payables Agent] Users can personalize-in the Name column on the draft page](../../../changes/bcapps/9124.md) (code change): "New OnAfterGetMatchedEntityName integration event for connector apps"
 - [Debugging Business Event Subscriptions in Business Central](../../../posts/aardvarklabs-blog/2907.md) (community post): "Business Event Subscriptions page lists all subscriptions events and notification URLs"

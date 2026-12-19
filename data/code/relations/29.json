@@ -2,10 +2,10 @@
   "inputs": [
     7,
     [
-      "194aaea836aeda93b83a145df699a301ed7038f1",
+      "7acb6523dc32028dcbb011b60c86c9e2626221b4",
       "5",
       9478,
-      "194aaea836aeda93b83a145df699a301ed7038f1",
+      "7acb6523dc32028dcbb011b60c86c9e2626221b4",
       "5",
       7107
     ]
@@ -93765,6 +93765,12 @@
       "s": "table/6788",
       "t": "table/6785",
       "k": "table_relation",
+      "via": "Threshold Prod. Post. Group"
+    },
+    {
+      "s": "table/6788",
+      "t": "table/6785",
+      "k": "table_relation",
       "via": "Wthldg. Tax Prod. Post. Group"
     },
     {
@@ -122225,6 +122231,11 @@
             "app": "INTaxEngine"
           },
           {
+            "s": "codeunit/6791",
+            "proc": "OnBeforePostGenJnlLine",
+            "app": "WithholdingTax"
+          },
+          {
             "s": "codeunit/8067",
             "proc": "SetContractNo",
             "app": "Subscription Billing"
@@ -131266,6 +131277,11 @@
             "s": "codeunit/6950",
             "proc": "CreateEvaluationDataForExpenseAgent",
             "app": "ExpenseAgent"
+          },
+          {
+            "s": "codeunit/7056",
+            "proc": "ClassifyExpenseWithholdingTax",
+            "app": "ExpenseWithholdingTax"
           }
         ]
       }
@@ -172168,6 +172184,11 @@
         "subs": []
       },
       "OnAfterCreateJournalLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnAfterGetStructureDataImplementation": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -273964,6 +273985,18 @@
         ]
       }
     },
+    "table/7230": {
+      "OnAfterShouldRecommendCertificate": {
+        "kind": "internal",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnBeforeDownloadPublicCertificate": {
+        "kind": "internal",
+        "obsolete": null,
+        "subs": []
+      }
+    },
     "table/730": {
       "OnBeforeToString": {
         "kind": "integration",
@@ -285063,7 +285096,7 @@
     }
   },
   "dead_events": {
-    "count": 22525
+    "count": 22526
   },
   "unresolved": [
     {
@@ -295358,14 +295391,14 @@
     "source_table": 3652,
     "card_page": 321,
     "lookup_page": 830,
-    "table_relation": 10245,
+    "table_relation": 10246,
     "calc_formula": 2565,
     "drilldown_page": 527,
     "unresolved_clipped": 133,
     "unresolved_ambiguous": 78,
-    "subscribes": 5209,
-    "edges": 20734,
-    "published_events": 26368,
-    "dead_events": 22525
+    "subscribes": 5211,
+    "edges": 20735,
+    "published_events": 26371,
+    "dead_events": 22526
   }
 }

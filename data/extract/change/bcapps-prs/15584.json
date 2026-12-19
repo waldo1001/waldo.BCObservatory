@@ -6,12 +6,12 @@
   "systems_joined": [
     "finance"
   ],
-  "summary": "IRIS transmission validation error caused by user parameter read permissions is fixed by adding permission checks to the validation and reporting period setup codeunits.",
+  "summary": "Backport to the 29.x release of a fix for IRIS transmission validation failing with a User Params IRIS read-permission error. The change touches the Data Check IRIS and IRS Reporting Period codeunits in the US IRS Forms app.",
   "key_points": [
-    "Backport addresses bug 665921 for Business Central 29.x",
-    "Fixes user parameter read-permission error in IRIS transmission",
-    "Changes are minimal, adding only 6 lines to validation logic",
-    "Applies to US IRS Forms app"
+    "Backport of a main-branch fix for bug 665921 to Business Central 29.x",
+    "Addresses a User Params IRIS read-permission error during IRIS transmission validation",
+    "Small change in the Data Check IRIS and IRS Reporting Period codeunits",
+    "Applies to the US IRS Forms app"
   ],
   "change_kind": "fix",
   "behavior_change": true,

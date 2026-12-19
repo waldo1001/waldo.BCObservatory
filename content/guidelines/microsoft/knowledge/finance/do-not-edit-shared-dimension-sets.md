@@ -19,7 +19,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T00:12:27.894Z"
+  at: "2026-12-19T00:11:37.593Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: ba102f983679c0e94a3a08bddff0e0e4ced11e7a
@@ -28,7 +28,7 @@ evidence:
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/finance/do-not-edit-shared-dimension-sets.md
     title: "microsoft/BCQuality: Change a transaction's dimension set reference, not a shared set's membership"
     date: "2026-12-16"
-    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
+    commit: 1fee36f98688c11fd9067b00fcb597804ae8023e
     t: null
     quote: null
 links:
@@ -106,4 +106,4 @@ See sample: [`do-not-edit-shared-dimension-sets.bad.al`](https://github.com/micr
 
 ---
 
-From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 1fee36f, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

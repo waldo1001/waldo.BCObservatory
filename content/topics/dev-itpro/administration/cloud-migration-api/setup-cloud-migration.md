@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: c35b52418517b206e7222b77fe3ea5221ccd041467fb8a71a776097ef0e2a4e7
@@ -56,12 +56,10 @@ links:
   topics:
     - topic/dev-itpro/administration/cloud-migration-api
   localizations: []
-  videos:
-    - video/6bX7Ab4KYMA
-    - video/Gwgpj1U1wxI
-    - video/lCXrKdxneKo
-    - video/O921cRqXdiw
-  posts: []
+  videos: []
+  posts:
+    - post/demiliani-com/13676
+    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7706250162700204847--ff7a1d395b
   guidelines: []
   changes:
     - change/bcapps/13438
@@ -75,8 +73,8 @@ children: []
 coverage:
   learn: 4
   code: 0
-  video: 4
-  blog: 0
+  video: 0
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: c35b52418517b206e7222b77fe3ea5221ccd041467fb8a71a776097ef0e2a4e7
@@ -101,9 +99,7 @@ Path: [Administration](../../administration.md) > [Cloud Migration API](../cloud
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#13438 Fix Cloud Migration recovery when Tenant Media is unavailable](../../../../changes/bcapps/13438.md) (code change): "Shared read-only try function for media counts prevents replication webhook abort"
-- [What's New: Cloud Migration Tooling (2026 release wave 1)](../../../../videos/6bX7Ab4KYMA.md) (video): "cloud migration; custom migration tool; migration platform; sql sources; table mappings"
-- [Introduction to Business Central Cloud Migration (2023)](../../../../videos/Gwgpj1U1wxI.md) (video): "cloud migration; azure data factory; sql to sql copy; integration runtime; data replication"
-- [Introduction to Business Central Cloud Migration Tooling (2022)](../../../../videos/lCXrKdxneKo.md) (video): "Azure Data Factory Integration for Migration; Cloud Migration Wizard; Preparation Pipeline"
-- [What's New: Cloud Migration and Upgrade (2023)](../../../../videos/O921cRqXdiw.md) (video): "cloud migration; data replication; performance optimization; azure data factory; bulk copy"
+- [Business Central Cloud Migration: be careful on reusing the same self-hosted runtime.](../../../../posts/demiliani-com/13676.md) (community post): "Cloud migration in Dynamics 365 Business Central uses integration runtime to replicate data"
+- [NAV to Business Central: What Actually Moves, and What Needs to Change?](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7706250162700204847--ff7a1d395b.md) (community post): "replicate data to online via Integration Runtime"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

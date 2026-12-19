@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:09:07.163Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -45,12 +45,10 @@ links:
     - topic/dev-itpro/integration/integrating-with-microsoft-fabric
   localizations: []
   videos:
-    - video/6Zb7VAvLVm4
     - video/S5Xw-b8YF-c
     - video/uMKLsKfKPc0
   posts:
     - post/aardvarklabs-blog/1818
-    - post/gerardorenteria-blog/12682
   guidelines: []
 learn_toc_path:
   - Integration
@@ -62,8 +60,8 @@ children: []
 coverage:
   learn: 2
   code: 3
-  video: 3
-  blog: 2
+  video: 2
+  blog: 1
   guideline: 0
 bc_forms:
   - 8350
@@ -107,8 +105,6 @@ Start with the MCP server configuration page so the allowed APIs and operations 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Creating Low-Code AI Agents with Copilot Studio and Business Central](../../../../posts/aardvarklabs-blog/1818.md) (community post): "creating AI agents that connect to Business Central through Copilot Studio"
-- [🤖 AboutText: Teaching AI to Understand Your APIs ✨](../../../../posts/gerardorenteria-blog/12682.md) (community post): "APIs are exposed through the Model Context Protocol (MCP)"
-- [What's New: Business Central Integration with Power Platform including Power BI(2024 release wave 2)](../../../../videos/6Zb7VAvLVm4.md) (video): "Copilot Studio Connector for Business Central; Copilot Studio Generative AI Mode"
 - [What's New: APIs in E-Documents (2025 release wave 2)](../../../../videos/S5Xw-b8YF-c.md) (video): "Custom Agents with Copilot Studio Integration"
 - [Microsoft presents: Build Agents with Microsoft Copilot Studio and surface them in M365 Copilot Chat](../../../../videos/uMKLsKfKPc0.md) (video): "Build Agents with Microsoft Copilot Studio and surface them in M365 Copilot"
 

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -353,7 +353,6 @@ links:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-83-record-isdirty--62bcf5d8a3
     - post/thinkaboutit-be/7609
     - post/yzhums-com/31884
-    - post/yzhums-com/63762
     - post/yzhums-com/64478
     - post/yzhums-com/70625
     - post/yzhums-com/76509
@@ -385,7 +384,7 @@ coverage:
   learn: 56
   code: 24
   video: 1
-  blog: 15
+  blog: 14
   guideline: 0
 bc_forms:
   - 16
@@ -479,7 +478,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [BC Friday Tips #83 Check Whether a Record Has Changed](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-83-record-isdirty--62bcf5d8a3.md) (community post): "Record.IsDirty() method detects whether a record has been modified"
 - [Introducing AL Table Visualizer: An Interactive ER Diagram for Your Business Central Tables](../../../../posts/thinkaboutit-be/7609.md) (community post): "generates interactive ER diagrams from Business Central table definitions"
 - [Dynamics 365 Business Central: Quickly get next Sequence/Entry Number (without using FindLast -> Entry No. + 1)](../../../../posts/yzhums-com/31884.md) (community post): "retrieve the next sequence or entry number for ledger tables in Business Central"
-- [Dynamics 365 Business Central Blog Series: Import and Export data](../../../../posts/yzhums-com/63762.md) (community post): "Configuration packages and XMLports provide standard approaches for bulk data"
 - [Dynamics 365 Business Central: How to quickly check if a field is a primary key field](../../../../posts/yzhums-com/64478.md) (community post): "how to check in AL whether a field belongs to a table's primary key"
 - [Dynamics 365 Business Central: How to check whether a field is a Normal field via AL (IsNormalField)](../../../../posts/yzhums-com/70625.md) (community post): "IsNormalField method in Codeunit 423 to determine whether a field"
 - [Business Central 2026 release wave 2 (BC29): New “Recent Record” virtual table (2000000174)](../../../../posts/yzhums-com/76509.md) (community post): "Recent Record virtual table tracks records most recently accessed by the current user"

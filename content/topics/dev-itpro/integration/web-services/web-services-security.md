@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:22:43.200Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -83,7 +83,7 @@ links:
   localizations: []
   videos: []
   posts:
-    - post/jpearson-blog/1535
+    - post/yzhums-com/63801
   guidelines: []
   changes:
     - change/bcapps/11171
@@ -157,6 +157,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11171 [Security][Hardening] Validate integration URLs stored in setup tables](../../../../changes/bcapps/11171.md) (code change): "Integration endpoint URLs stored in setup tables are now validated against their expected host and scheme"
 - [#12133 Block file scheme in Web Request Helper](../../../../changes/bcapps/12133.md) (code change): "Security fix that stops crafted URLs from reading files"
 - [#12194 Harden web request helpers: opt-in default credentials](../../../../changes/bcapps/12194.md) (code change): "default credentials by default and require callers to opt in"
-- [Calling Business Central Directly from a Managed Identity](../../../../posts/jpearson-blog/1535.md) (community post): "Assign API permissions directly to managed identities using Microsoft Graph"
+- [Dynamics 365 Business Central Blog Series: REST API web services (APIs)](../../../../posts/yzhums-com/63801.md) (community post): "OAuth 2.0 authentication is required for API access"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

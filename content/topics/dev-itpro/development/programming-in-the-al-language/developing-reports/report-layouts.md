@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -211,7 +211,6 @@ links:
     - video/2u5_F9Ztt7U
     - video/9ZmmQEpPyB4
     - video/V8CSor5qBRE
-    - video/vLcb31rfZ48
   posts:
     - post/aardvarklabs-blog/1824
     - post/aardvarklabs-blog/2107
@@ -232,10 +231,8 @@ links:
     - post/thinkaboutit-be/8272
     - post/thinkaboutit-be/8291
     - post/yzhums-com/67838
-    - post/yzhums-com/72933
     - post/yzhums-com/74638
     - post/yzhums-com/75007
-    - post/yzhums-com/76147
     - post/yzhums-com/76231
     - post/yzhums-com/76367
     - post/yzhums-com/76655
@@ -257,8 +254,8 @@ children: []
 coverage:
   learn: 22
   code: 6
-  video: 4
-  blog: 30
+  video: 3
+  blog: 28
   guideline: 0
 bc_forms:
   - 21
@@ -349,10 +346,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 29: More Control Over Report Layouts and New Report Inbox APIs](../../../../../posts/thinkaboutit-be/8272.md) (community post): "More Control Over Report Layouts and New Report Inbox APIs"
 - [Business Central 29: What’s New in the Word Add-in?](../../../../../posts/thinkaboutit-be/8291.md) (community post): "Word Add-in for document reporting, including a new Company Information dataset, an improved Table Builder"
 - [Business Central 2025 wave 2 (BC27): New layout information fields in the aggregated metadata sheet for the Excel layout template (Object caption, Local date, and UTC timezone offset)](../../../../../posts/yzhums-com/67838.md) (community post): "three layout information fields to the hidden Aggregated Metadata sheet of Excel layout templates"
-- [Business Central 2026 release wave 1 (BC28.1): Control the lifecycle of report layouts (Layout Status)](../../../../../posts/yzhums-com/72933.md) (community post): "Report layout administrators can now control the lifecycle of report layouts"
 - [Dynamics 365 Business Central: Don’t Forget the Layout! Essential Steps for Publishing Report Extensions](../../../../../posts/yzhums-com/74638.md) (community post): "The rendering section allows specifying multiple named layouts in the AL object"
 - [Dynamics 365 Business Central: How to check the font of a standard report](../../../../../posts/yzhums-com/75007.md) (community post): "export its layout file, either from the request page's Report Layout menu"
-- [Business Central 2026 release wave 2 (BC29): Brand document reports with report themes](../../../../../posts/yzhums-com/76147.md) (community post): "Brand document reports with report themes using Word themes saved"
 - [Business Central 2026 release wave 2 (BC29): Reuse header/footer layouts across document reports](../../../../../posts/yzhums-com/76231.md) (community post): "reuse and apply consistent header/footer layouts across document reports"
 - [Business Central 2026 release wave 2 (BC29): Reduce complexity of report datasets (Company information dataitem in Word layouts)](../../../../../posts/yzhums-com/76367.md) (community post): "Word layouts in BC29 automatically get a Company Information dataitem shared by all report datasets"
 - [Business Central 2026 release wave 2 (BC29): Use conditional visibility in the updated Word add-in (Hide If Empty/False in Word Layout)](../../../../../posts/yzhums-com/76655.md) (community post): "conditional visibility controls in the Word add-in allowing developers to design reports"
@@ -363,7 +358,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Server and Database (2026 release wave 1)](../../../../../videos/2u5_F9Ztt7U.md) (video): "Word Add-in for Document Reports Enhancement; Layout Lifecycle Control"
 - [Let It Snow: How To Use Themable Layouts in Business Central (2024)](../../../../../videos/9ZmmQEpPyB4.md) (video): "Themeable layouts; Abts font in Office; Word layout watermark support"
 - [What’s New: Enhanced Document Reporting Features (For Developers) (2024 release wave 2)](../../../../../videos/V8CSor5qBRE.md) (video): "word layout engine; document reports; word add-in; layout controls"
-- [What's New: Document Reporting (2025 release wave 2)](../../../../../videos/vLcb31rfZ48.md) (video): "word layouts; document reporting; word addin; content controls; repeater fields"
 
 ## Business Central pages and reports
 

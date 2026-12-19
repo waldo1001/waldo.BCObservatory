@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:20.721Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -45,6 +45,8 @@ links:
     - video/z1H6nQCEIeY
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/12575
 learn_toc_path:
   - Copilot and agent capabilities
   - Map E-Documents (preview)
@@ -91,10 +93,11 @@ Start with the how-to page to understand the workflow, then read the FAQ for the
 - [FAQ for mapping e-documents with purchase orders](https://learn.microsoft.com/dynamics365/business-central/faqs-map-edocuments): This FAQ provides information about the AI technology used in Business Central, key considerations and details about how AI is used, how it was tested and evaluated, and any specific limitations.
 - [Map e-documents to purchase order lines with Copilot](https://learn.microsoft.com/dynamics365/business-central/map-edocuments-with-copilot): Learn about how to use Copilot to map e-documents to purchase order lines.
 
-## Videos and posts
+## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#12575 [Backport 29.x] E-Documents supported type direction configuration](../../../changes/bcapps/12575.md) (code change): "E-Documents app backport adds direction configuration for service-supported document types"
 - [Introducing: E-Invoice Matching with Copilot (2024 release wave 1)](../../../videos/z1H6nQCEIeY.md) (video): "E-Invoice Matching with Copilot; electronic documents; semantic matching"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

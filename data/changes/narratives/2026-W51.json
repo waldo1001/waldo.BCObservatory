@@ -1,26 +1,27 @@
 {
   "week": "2026-W51",
-  "input_hash": "4989182def8797b057a4a9ce15e074a0afc828ced6c20aa9337eeb72ec4a9c73",
-  "text": "Most of the week's behaviour changes were fixes. In posting and inventory, #15416 makes project planning line numbering fail with a clear error on overflow, #15324 addresses a race in concurrent inventory posting, #15092 rejects off-precision Qty. to Ship and Qty. to Receive on transfer lines, and #14907 changes when item tracking validation runs and adds a SkipTrackingValidation parameter to an existing event. #15275, #14658 and #14134 correct purchase allocation accounts, VAT group handling in Get Order Lines and credit memo cancellation. German e-documents got several changes: #15418 and #14988 fix XRechnung and ZUGFeRD dates and unit codes, #14119 stops requiring Sell-to E-Mail, and #14484 fixes \"New from file\" under import version 2.0. Bank matching was fixed in #14891 and #14878, while #15401 makes GPT-6 chat the default for Copilot reconciliation. Agent changes include #15417, #15405 and #15206. Extensibility grew through new events in #13214, #15390, #15197 and #15127, plus a public facade in #11028. #12234 obsoletes five manufacturing report layouts for removal in 30.0. Cleanup covered duplicate layer file removals such as #12708 and #12720, and XML DOM Management retirements such as #12651 and #12635.",
-  "changes": 51,
+  "input_hash": "63612536f94895f64cee76a4a819ccf0764bc609c86d034f6af14d40f4a4a0ef",
+  "text": "For Norway, #14989 moves Electronic VAT submission to Altinn 3 scopes, migrates existing setups and disables them, so users must authorize again. Permission fixes for US IRS Forms landed as #15581, with the 29.x backport #15584. Bank Feeds with Yodlee moves session handling to isolated storage and marks the session table for obsolescence (#15500). In e-documents, #15403 reads ZUGFeRD and Factur-X PDFs from their embedded XML under Import Process Version 2.0, and #14484 fixes \"New from file\" there. German export fixes cover per-line shipment dates (#15002, #15418), empty unit codes (#14988) and the Sell-to E-Mail requirement (#14119). Posting and inventory fixes include #15324 (a race in concurrent inventory posting), #15092 (rejecting off-precision transfer quantities), #15416 (project planning line overflow) and #15050 (Unit Cost (LCY) with Prices Including VAT). On the Copilot and agent side, #15487 and #14878 fix retries and match proposals, #15401 makes GPT-6 the default for bank reconciliation, and #15206 adopts platform quota APIs. Extensibility grew through new or newly exposed events in #13214, #15197, #15127 and #15390, and a public procedure pair in #11028. Housekeeping included #12234, which obsoletes five manufacturing report layouts for removal in 30.0, duplicate layer file removals (#12708, #12720, #12719, #12715, #12707, #12703, #12706) and moves off XML DOM Management (#12651, #12635, #12634, #12632).",
+  "changes": 71,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.05525,
-  "at": "2026-12-18T00:12:27.894Z",
+  "cost_usd": 0.07496399999999999,
+  "at": "2026-12-19T00:11:37.593Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-18T01:05:51.225Z",
-    "verdict": "approve",
+    "at": "2026-12-19T01:05:01.332Z",
+    "verdict": "fix",
     "issues": [
-      "#14484 is grouped under German e-documents. It is mainly a general E-Document fix for Import Process Version 2.0, and only part of it touches the DE app. The grouping is acceptable but slightly loose.",
-      "#15197 does not add a new event. It changes the existing OnBeforeGetSubcontractor event from internal to integration, so \"new events\" is a little loose for that one.",
-      "#14134 is about cancelling posted sales credit memos. \"credit memo cancellation\" is correct but could name the sales side.",
-      "\"Agent changes include #15417, #15405 and #15206\" is vague. A few words on each (SOA permission, Expense Agent samples limited to evaluation companies, V2 consumption and quota APIs) would make it more useful.",
-      "Nothing claims a breaking change, which matches the list: none of the week's pull requests is flagged breaking."
+      "\"Copilot and agent fixes\" mislabels two items: #15401 is a feature (GPT-6 support, now the default for bank reconciliation with Copilot) and #15206 is a refactor (adopts the platform's consumption and quota APIs). The bare list also gave readers no idea what each pull request did.",
+      "#15197 does not add a new event. It changes the existing OnBeforeGetSubcontractor event from internal to integration, so the text now says \"new or newly exposed events\".",
+      "#15500: the summary says the Yodlee session table is \"marked for obsolescence\", so the text now uses that wording instead of saying the table is obsolete.",
+      "Some phrases were trimmed so the paragraph stays within 220 words."
     ],
-    "input_hash": "4989182def8797b057a4a9ce15e074a0afc828ced6c20aa9337eeb72ec4a9c73",
-    "cost_usd": 0.141144,
-    "applied": [],
+    "input_hash": "63612536f94895f64cee76a4a819ccf0764bc609c86d034f6af14d40f4a4a0ef",
+    "cost_usd": 0.21859599999999998,
+    "applied": [
+      "text"
+    ],
     "rejected_edits": []
   }
 }

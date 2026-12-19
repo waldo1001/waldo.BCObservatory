@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -303,14 +303,14 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Directions EMEA 2026, Day 1: Copilot Moves from Answers to Actions](../../../posts/thinkaboutit-be/8348.md) (community post): "It also covers Business Skills, the Expense Agent and what AI interaction means"
 - [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?](../../../posts/thinkaboutit-be/8393.md) (community post): "Expense Agent for trip-based reports with interim approver support"
 - [What's new in Expense Agent: Mobile App ( Preview) (2026 release wave 2)](../../../videos/4TE8uwIi91k.md) (video): "expense agent; mobile app; receipt scanning; mileage tracking; offline mode"
-- [Expense Agent: Feedback (2026 release wave 1)](../../../videos/6rm45dSB6xg.md) (video): "Expense Agent: Feedback (2026 release wave 1). Topics: feedback; agent; user experience"
+- [Expense Agent: Feedback (2026 release wave 1)](../../../videos/6rm45dSB6xg.md) (video): "Expense Agent: Feedback; agent; user experience; contextual feedback"
 - [Expense Agent: Web App Experience (2026 release wave 1)](../../../videos/ARKckFygbWQ.md) (video): "Web app experience for expense agent; Automatic receipt data extraction"
 - [What's new in Expense Agent: Improved Mileage Handling (2026 release wave 2)](../../../videos/cWVhWBMbXb4.md) (video): "Improved Mileage Handling; date-range mileage allowances"
 - [Expense Agent: Mobile Experience (2026 release wave 1)](../../../videos/e_x5QF0vXgs.md) (video): "Expense Agent: Mobile Experience; AI extraction of expense details"
 - [Expense Agent: Mileage Allowances (2026 release wave 1)](../../../videos/Fz8NLByllRc.md) (video): "Mileage allowances; expense agent; route selection; distance calculation"
-- [What's new in Expense Agent: Project Handling (2026 release wave 2)](../../../videos/GwrMf1umTFg.md) (video): "Project tracking in Expense Agent web app"
+- [What's new in Expense Agent: Project Handling (2026 release wave 2)](../../../videos/GwrMf1umTFg.md) (video): "expense agent; project tracking; project assignment; resource assignment in Expense Agent"
 - [Expense Agent: Countries and Languages (2026 release wave 1)](../../../videos/kDixaZFPYE8.md) (video): "Expense Agent multilingual support; Expense Agent geographic expansion"
-- [What's new in Expense Agent: Improved Approval Process (2026 release wave 2)](../../../videos/M0IzeLSn7qU.md) (video): "expense agent; approval process; ai policies; approval limits"
+- [What's new in Expense Agent: Improved Approval Process (2026 release wave 2)](../../../videos/M0IzeLSn7qU.md) (video): "AI-driven approval policies; Enhanced approval history and audit trail"
 - [What's new in Expense Agent: Travel and Expense Policy Automation (2026 release wave 2)](../../../videos/o94V_lF8oNM.md) (video): "What's new in Expense Agent: Travel and Expense Policy Automation"
 - [Introducing: Web App for Expense Agent (2026 release wave 1)](../../../videos/q-udoJPGUKE.md) (video): "Introducing: Web App for Expense Agent expense agent; web app; ai extraction"
 - [Expense Agent: Approvals (2026 release wave 1)](../../../videos/rSGCNMIBcpc.md) (video): "Expense Agent: Approvals; Default approver setup; Per-user approver override"

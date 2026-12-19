@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -41,7 +41,8 @@ links:
   topics:
     - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-business-central-on-premise
   localizations: []
-  videos: []
+  videos:
+    - video/2430rfEywuI
   posts: []
   guidelines: []
   changes:
@@ -60,7 +61,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms: []
@@ -123,5 +124,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12307 Make UpgradeDefaultDimensions ParentId backfill set-based (via DataTransfer)](../../../../../changes/bcapps/12307.md) (code change): "significantly reducing upgrade runtime on large tables"
 - [#12907 Fix direct transfer upgrade without Inventory Setup](../../../../../changes/bcapps/12907.md) (code change): "Direct transfer order upgrade now handles missing Inventory Setup"
 - [#12939 Bug 654493: [29.x] ICM 51000002285173: Fix direct transfer upgrade](../../../../../changes/bcapps/12939.md) (code change): "Skip Inventory Setup access when no direct transfer orders need migration"
+- [GP Assessment Tool - Optimize Your Migration to Dynamics 365 Business Central (2024)](../../../../../videos/2430rfEywuI.md) (video): "GP assessment tool optimize your migration to business central"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

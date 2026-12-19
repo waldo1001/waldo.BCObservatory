@@ -6,7 +6,7 @@
   "systems_joined": [
     "copilot"
   ],
-  "summary": "Expense rule validation now ignores the receipt number requirement when an expense has a lost or missing receipt, fixing validation errors for incomplete expense documentation.",
+  "summary": "Backport to 29.x: expense rule validation in the Expense Agent no longer applies the 'Require Receipt No.' rule when an expense has a lost receipt or no receipt. Tests cover the new handling.",
   "key_points": [
     "Backport of receipt validation logic for Business Central 29.x",
     "Handles cases where receipt is lost or not available",

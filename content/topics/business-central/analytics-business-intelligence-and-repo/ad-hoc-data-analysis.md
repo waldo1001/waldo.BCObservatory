@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -110,13 +110,10 @@ links:
     - video/Afv-r-eDt90
     - video/c3paEbmDNmM
     - video/Fk6kWTe3f2Y
-    - video/H7R_m8Ue38g
     - video/ijaOx9sSfkw
     - video/N7RE_UVeH1c
     - video/PrGBqzTDsLw
     - video/qmLVKyHRhNc
-    - video/Rh1AFX9A1x4
-    - video/SHOAw9GehdI
     - video/ZpzZ6El8GXY
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2404641747766690790--5e5cc51257
@@ -139,7 +136,7 @@ children: []
 coverage:
   learn: 7
   code: 25
-  video: 11
+  video: 8
   blog: 10
   guideline: 0
 bc_forms:
@@ -212,7 +209,7 @@ Start with the overview page, then learn sorting and filtering, since the other 
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Analysis Mode killed half the Excel exports on your client's shared drive](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2404641747766690790--5e5cc51257.md) (community post): "Analysis Mode is a feature that lets users group, filter, and pivot data on Business Central list pages"
+- [Analysis Mode killed half the Excel exports on your client's shared drive](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2404641747766690790--5e5cc51257.md) (community post): "Analysis Mode is a feature that lets users group, filter, and pivot data"
 - [Dynamics GP to Business Central – How to Recreate the GL Summary Enquiry using G/L Account Balance, Analysis Mode or an Analysis View](../../../posts/thedynamicsexplorer-com/8821.md) (community post): "Analysis Mode with natural language in Copilot to view GL balances"
 - [Dynamics GP to Business Central – The Arrival of Smartlist Features via “Add Fields from Related Tables in Analysis Mode”](../../../posts/thedynamicsexplorer-com/9995.md) (community post): "Add fields from related tables in Analysis mode after activating it"
 - [How Do I: Analyze List Pages and Data Using Analysis Mode in Business Central](../../../posts/thinkaboutit-be/7503.md) (community post): "Analysis Mode allows users to group, aggregate, and filter list data interactively"
@@ -224,14 +221,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 1 (BC28): Support for packaging analysis views in extensions (Create analysis views via AL)](../../../posts/yzhums-com/71094.md) (community post): "Analysis views can now be packaged in AL extensions as .analysis.json files"
 - [What's New: Enhanced Analysis Mode (2026 release wave 1)](../../../videos/Afv-r-eDt90.md) (video): "analysis mode; analysis views; al extensions; page extensions"
 - [What's New: Server and Database - New Reporting Capabilities (2023 release wave 2)](../../../videos/c3paEbmDNmM.md) (video): "Data Analysis on Queries; Server-Side Analysis Views on Queries"
-- [Deploy Analysis Views with AL Code in Business Central 2026 Wave 1 (No Manual Setup)](../../../videos/Fk6kWTe3f2Y.md) (video): "Analysis views packaged in AL extensions; Ad hoc analysis mode"
-- [Business Central v29: System Audit Fields Now Available in Analysis Mode](../../../videos/H7R_m8Ue38g.md) (video): "System audit fields as flow fields; Audit fields in analysis mode"
+- [Deploy Analysis Views with AL Code in Business Central 2026 Wave 1 (No Manual Setup)](../../../videos/Fk6kWTe3f2Y.md) (video): "Analysis views packaged in AL extensions; Copilot for Excel analysis design"
 - [What's Cooking in Business Central: Wanna Filter on Totals in Analysis Mode?](../../../videos/ijaOx9sSfkw.md) (video): "analysis mode; data analysis; filtering; totals; aggregated columns"
 - [What's Cooking in Business Central: Wanna Export Data to Excel in Analysis Mode?](../../../videos/N7RE_UVeH1c.md) (video): "Excel Export via Right-Click; Excel Export via Data Analysis Tab Menu"
 - [Profiling Your Customers](../../../videos/PrGBqzTDsLw.md) (video): "Teaching tips on query objects in analysis mode"
 - [Introducing: Analyze Data on Lists and Queries (2023 release wave 2)](../../../videos/qmLVKyHRhNc.md) (video): "Analyze data on list pages; Analyze data on query objects"
-- [What's New: Data Analysis (2025 release wave 1)](../../../videos/Rh1AFX9A1x4.md) (video): "analysis mode; related tables; data analysis; excel export; list pages"
-- [What's New: Data Analysis (2025 release wave 2)](../../../videos/SHOAw9GehdI.md) (video): "data analysis; analysis mode; pivot; date hierarchy; ad hoc analysis; server-side loading"
 - [What's new: Data Analysis (2026 release wave 2)](../../../videos/ZpzZ6El8GXY.md) (video): "System fields in analysis mode; Bookmark analysis tab"
 
 ## Business Central pages and reports

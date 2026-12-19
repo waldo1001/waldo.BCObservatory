@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.108Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -75,7 +75,7 @@ links:
   localizations: []
   videos: []
   posts:
-    - post/yzhums-com/63916
+    - post/wingate365-com/https-blog-wingate365-com-2025-05-business-central-power-pages-true-html--3e063897e5
   guidelines: []
 learn_toc_path:
   - Integration
@@ -131,6 +131,6 @@ For deployment and operations, the application lifecycle management page describ
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Dynamics 365 Business Central Blog Series: Integrate with Microsoft Dataverse](../../../../posts/yzhums-com/63916.md) (community post): "Integration table mappings can be customized and extended for virtual tables"
+- [Business Central + Power Pages = TRUE - ColorCloud 2025](../../../../posts/wingate365-com/https-blog-wingate365-com-2025-05-business-central-power-pages-true-html--3e063897e5.md) (community post): "Virtual Tables in Dataverse, supported in Power Pages, let external audiences interact with Business Central data"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

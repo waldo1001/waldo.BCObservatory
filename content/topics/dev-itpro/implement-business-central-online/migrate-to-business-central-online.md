@@ -2,7 +2,7 @@
 id: topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online
 type: topic
 title: Migrate to Business Central online
-summary: Migration of data from on-premises systems (Business Central, Dynamics NAV, GP, SL, C5) and custom SQL sources to Business Central online. It answers which migration paths exist, how to run and monitor a cloud migration, and how to troubleshoot problems and common questions.
+summary: Migration of data from on-premises and other source systems to Business Central online. It covers the migration overview, source-specific paths (Business Central on-premises, NAV, GP, SL, QuickBooks), custom SQL migrations, FAQ and troubleshooting. It answers which path to choose and how to run and fix a cloud migration.
 tier: official
 language: en
 review:
@@ -11,11 +11,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 7669a7fdc6c4ea32d64990f04bfd2105ebbf1c426a4dab7d0b389fafec2fac4a
+  input_hash: 8fd40403a0872a41e819d44dacf606112eee35b36ef76eae7921031594a08dde
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-align-table-definitions
@@ -284,16 +284,16 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-retain-permissions
-    title: Retain User Permissions During Cloud Migration
-    date: "2026-11-17"
+    url: https://learn.microsoft.com/dynamics365/business-central/ui-extensions-quickbooks-data-migration
+    title: QuickBooks Data Migration Extension
+    date: "2021-06-24"
     commit: null
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-data-upgrade
-    title: Run a Cloud Migration Data Upgrade
-    date: "2026-11-17"
+    url: https://learn.microsoft.com/dynamics365/business-central/ui-extensions-quickbooks-online-data-migration
+    title: QuickBooks Online Data Migration Extension
+    date: "2021-06-24"
     commit: null
     t: null
     quote: null
@@ -304,6 +304,16 @@ links:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/faq-migrate-data
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-troubleshooting
   objects:
+    - object/page/1808
+    - object/page/1830
+    - object/page/1911
+    - object/page/1912
+    - object/page/1913
+    - object/page/1914
+    - object/page/1915
+    - object/page/1916
+    - object/page/1918
+    - object/page/1919
     - object/page/4003
   features: []
   topics:
@@ -312,6 +322,7 @@ links:
     - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-nav
     - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp
     - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl
+    - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-quickbooks-to-business-cent
   localizations: []
   videos: []
   posts: []
@@ -326,42 +337,53 @@ children:
   - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-nav
   - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-gp
   - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-dynamics-sl
+  - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-quickbooks-to-business-cent
 coverage:
-  learn: 48
-  code: 1
+  learn: 52
+  code: 11
   video: 0
   blog: 0
   guideline: 0
 bc_forms:
+  - 1808
+  - 1830
+  - 1911
+  - 1912
+  - 1913
+  - 1914
+  - 1915
+  - 1916
+  - 1918
+  - 1919
   - 2502
   - 4003
-member_hash: bcf43ee6737135123925870af5fa294f896964a4c7c4372bbf5723ad6c088d10
+member_hash: d1fd48eca82e95af9651db48dbf22b30d1ffc5b21e25b999889676b7d45a8407
 narrative: generated
 ---
 
 # Migrate to Business Central online
 
-> Migration of data from on-premises systems (Business Central, Dynamics NAV, GP, SL, C5) and custom SQL sources to Business Central online. It answers which migration paths exist, how to run and monitor a cloud migration, and how to troubleshoot problems and common questions.
+> Migration of data from on-premises and other source systems to Business Central online. It covers the migration overview, source-specific paths (Business Central on-premises, NAV, GP, SL, QuickBooks), custom SQL migrations, FAQ and troubleshooting. It answers which path to choose and how to run and fix a cloud migration.
 
 Path: [Implement Business Central online](../implement-business-central-online.md) > Migrate to Business Central online · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This area covers moving data and workloads into Business Central online. An overview page describes the supported paths: full data migration with the cloud migration tool, configuration packages, templates, custom SQL migration, and reimplementation from Business Central 14. It also covers the benefits of moving to the cloud.
-
-Four subtopics cover the source systems: Business Central on-premises, Dynamics NAV, Dynamics GP and Dynamics SL. The on-premises, GP and SL subtopics follow a similar sequence of planning and preparation, cloud migration setup, data replication, data upgrade and completion. The NAV subtopic covers the route through BC14 and converting C/AL customizations to AL extensions.
-
-Three pages in this hub apply across sources. One explains custom migration from any SQL source, with no-code mappings, custom migration apps, or extending the BC14 reimplementation tool. One is an FAQ on requirements, limits and the integration runtime. One is a troubleshooting guide. Start with the overview to pick a path, then go to the subtopic for your source system.
+This section explains how to move data from an existing system into Business Central online. The overview page lists the supported sources: on-premises Business Central, Dynamics GP, Dynamics SL, Dynamics NAV and Dynamics C5. It also describes the migration options: the cloud migration tool, configuration packages, templates, custom SQL migration and the Business Central 14 reimplementation route.
+ 
+Each source has its own subtopic. On-premises Business Central, GP and SL follow a similar sequence: plan and prepare, set up cloud migration, replicate data, upgrade data, and complete the migration. NAV goes through BC14 and includes converting C/AL customizations to AL extensions. QuickBooks uses data migration extensions for Desktop and Online, plus a payroll file import extension.
+ 
+Start with the overview to pick a path, then open the subtopic for your source. Use the custom SQL page if your source is not covered. Use the FAQ for requirements, limits and the integration runtime, and the troubleshooting page when a migration fails.
 
 ## Key points
 
-- The overview lists the supported sources: Business Central on-premises, Dynamics GP, SL, NAV and C5.
-- Migration options include the cloud migration tool, configuration packages, templates, custom SQL migration and BC14 reimplementation.
-- On-premises, GP and SL migrations follow the same stages: prepare, set up cloud migration, replicate data, upgrade data, complete.
-- Dynamics NAV migrates through BC14, and C/AL customizations must be converted to AL extensions.
-- Custom SQL migration offers no-code table, replication and setup mappings, or a custom migration app built on the provider and table mapping interfaces.
-- The FAQ covers system requirements, data limits, SQL connection strings, the self-hosted integration runtime, the intelligent cloud permission set, extension data migration and data compression.
-- Troubleshooting checks SQL Server compatibility level, change tracking, migration user permissions, integration runtime setup, company name validation and Tenant Media table monitoring (version 25.0).
+- The overview covers migration from on-premises Business Central, Dynamics GP, SL, NAV and C5, and the options for each: cloud migration tool, configuration packages, templates, custom SQL migration.
+- On-premises Business Central, GP and SL migrations follow the same stages: prepare, set up cloud migration, replicate data, upgrade data, complete.
+- NAV migration goes through BC14 and requires converting C/AL customizations to AL extensions.
+- QuickBooks Desktop and QuickBooks Online each have a data migration extension. A separate extension imports QuickBooks Payroll files.
+- Custom migration from any SQL source can use no-code table, replication and setup mappings, custom migration apps with provider and table mapping interfaces, or an extended BC14 reimplementation tool.
+- The FAQ covers system requirements, data limits, SQL connection strings, the self-hosted integration runtime, Azure Data Factory, the intelligent cloud permission set and data compression.
+- Troubleshooting checks SQL Server compatibility level, change tracking, migration user permissions, integration runtime setup, company name validation and Tenant Media table monitoring (version 25.0 is mentioned).
 
 ## Subtopics
 
@@ -369,6 +391,7 @@ Three pages in this hub apply across sources. One explains custom migration from
 - [Migrate from Dynamics NAV](migrate-to-business-central-online/migrate-from-dynamics-nav.md) (2 pages)
 - [Migrate from Dynamics GP](migrate-to-business-central-online/migrate-from-dynamics-gp.md) (16 pages)
 - [Migrate from Dynamics SL](migrate-to-business-central-online/migrate-from-dynamics-sl.md) (13 pages)
+- [Migrate from QuickBooks to Business Central](migrate-to-business-central-online/migrate-from-quickbooks-to-business-cent.md) (4 pages)
 
 ## More Learn pages
 
@@ -417,6 +440,16 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 The pages, reports and queries this hub's Learn pages name (ms.search.form, API reference), joined to the code by exact object id (data/index/docs-objects.json); a page shows the table it runs on.
 
 - [Page 4003 "Intelligent Cloud Management"](../../../objects/page/4003.md) · captioned "Cloud Migration Management" · on [Table 4001 "Hybrid Replication Summary"](../../../objects/table/4001.md)
+- [Page 1808 "Data Migration Wizard"](../../../objects/page/1808.md) · captioned "Data Migration" · on [Table 1800 "Data Migrator Registration"](../../../objects/table/1800.md) · via [Migrate from QuickBooks to Business Central](migrate-to-business-central-online/migrate-from-quickbooks-to-business-cent.md)
+- [Page 1830 "MS - QBO Data Migration"](../../../objects/page/1830.md) · captioned "QuickBooks Online Migration Setup" · via [Migrate from QuickBooks to Business Central](migrate-to-business-central-online/migrate-from-quickbooks-to-business-cent.md)
+- [Page 1911 "MigrationQB AccountTable"](../../../objects/page/1911.md) · captioned "Account Table" · on [Table 1911 "MigrationQB Account"](../../../objects/table/1911.md) · via [Migrate from QuickBooks to Business Central](migrate-to-business-central-online/migrate-from-quickbooks-to-business-cent.md)
+- [Page 1912 "MigrationQB CustomerTable"](../../../objects/page/1912.md) · captioned "Customer Table" · on [Table 1912 "MigrationQB Customer"](../../../objects/table/1912.md) · via [Migrate from QuickBooks to Business Central](migrate-to-business-central-online/migrate-from-quickbooks-to-business-cent.md)
+- [Page 1913 "MigrationQB CustomerTrans"](../../../objects/page/1913.md) · captioned "Customer Transactions" · on [Table 1913 "MigrationQB CustomerTrans"](../../../objects/table/1913.md) · via [Migrate from QuickBooks to Business Central](migrate-to-business-central-online/migrate-from-quickbooks-to-business-cent.md)
+- [Page 1914 "MigrationQB VendorTable"](../../../objects/page/1914.md) · captioned "Vendor Table" · on [Table 1914 "MigrationQB Vendor"](../../../objects/table/1914.md) · via [Migrate from QuickBooks to Business Central](migrate-to-business-central-online/migrate-from-quickbooks-to-business-cent.md)
+- [Page 1915 "MigrationQB VendorTrans"](../../../objects/page/1915.md) · captioned "Vendor Transactions" · on [Table 1915 "MigrationQB VendorTrans"](../../../objects/table/1915.md) · via [Migrate from QuickBooks to Business Central](migrate-to-business-central-online/migrate-from-quickbooks-to-business-cent.md)
+- [Page 1916 "MigrationQB ItemTable"](../../../objects/page/1916.md) · captioned "Item Table" · on [Table 1916 "MigrationQB Item"](../../../objects/table/1916.md) · via [Migrate from QuickBooks to Business Central](migrate-to-business-central-online/migrate-from-quickbooks-to-business-cent.md)
+- [Page 1918 "MigrationQB Posting Accounts"](../../../objects/page/1918.md) · captioned "Posting Accounts" · on [Table 1918 "MigrationQB Account Setup"](../../../objects/table/1918.md) · via [Migrate from QuickBooks to Business Central](migrate-to-business-central-online/migrate-from-quickbooks-to-business-cent.md)
+- [Page 1919 "MigrationQB Default Accounts"](../../../objects/page/1919.md) · captioned "QuickBooks Migration Setup" · via [Migrate from QuickBooks to Business Central](migrate-to-business-central-online/migrate-from-quickbooks-to-business-cent.md)
 
 Learn also names 1 object with no object page: page/2502.
 

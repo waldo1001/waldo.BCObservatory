@@ -2,7 +2,7 @@
 id: topic/dev-itpro/implement-business-central-online
 type: topic
 title: Implement Business Central online
-summary: "Implementing Business Central online: planning guides, the Success by Design lifecycle, initial setup and add-in deployment, user onboarding tools, and migration of on-premises data to the cloud. It answers how to plan, scope, prepare, onboard and migrate."
+summary: "Implementing Business Central online: planning guides, the Success by Design lifecycle, initial setup and add-in deployment, user onboarding tools for partners, and data migration from on-premises and other systems. It answers how to plan, prepare, onboard and migrate to the cloud."
 tier: official
 language: en
 review:
@@ -11,11 +11,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 1f0c3c92fc8057dc4f19eab135a6d992230cf668b985015081af6b543a46eb02
+  input_hash: 210c3dae28a7c9295e0625d6cfb7c43fa45eb48a3c1353bfc1318712092491b6
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-align-table-definitions
@@ -308,6 +308,16 @@ links:
     - object/page/1799
     - object/page/1800
     - object/page/1807
+    - object/page/1808
+    - object/page/1830
+    - object/page/1911
+    - object/page/1912
+    - object/page/1913
+    - object/page/1914
+    - object/page/1915
+    - object/page/1916
+    - object/page/1918
+    - object/page/1919
     - object/page/4003
     - object/page/4750
     - object/page/4751
@@ -335,8 +345,8 @@ children:
   - topic/dev-itpro/implement-business-central-online/onboard-users
   - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online
 coverage:
-  learn: 67
-  code: 14
+  learn: 71
+  code: 24
   video: 0
   blog: 0
   guideline: 0
@@ -346,6 +356,16 @@ bc_forms:
   - 1799
   - 1800
   - 1807
+  - 1808
+  - 1830
+  - 1911
+  - 1912
+  - 1913
+  - 1914
+  - 1915
+  - 1916
+  - 1918
+  - 1919
   - 2502
   - 4003
   - 4750
@@ -356,38 +376,39 @@ bc_forms:
   - 8615
   - 8620
   - 8632
-member_hash: 89a12f1ef60bbcc0460e9c1af1a418dd6911f0d0117c268a8e79e6084609e57f
+member_hash: 0c819d2fff29c10bec25e686355603ccb40b70ac034acfa831e6dc6f9c47f12f
 narrative: generated
 ---
 
 # Implement Business Central online
 
-> Implementing Business Central online: planning guides, the Success by Design lifecycle, initial setup and add-in deployment, user onboarding tools, and migration of on-premises data to the cloud. It answers how to plan, scope, prepare, onboard and migrate.
+> Implementing Business Central online: planning guides, the Success by Design lifecycle, initial setup and add-in deployment, user onboarding tools for partners, and data migration from on-premises and other systems. It answers how to plan, prepare, onboard and migrate to the cloud.
 
 Path: Implement Business Central online · tier official · system none · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is for practitioners and partners who plan and run a Business Central online implementation, whether it is a new setup, a replacement of another application, or a migration of an existing solution. Three own guides frame the work: a business process planning guide, an implementation and migration guide, and an implementation lifecycle guide.
+This section is the starting point for a Business Central online implementation. Three own guides cover the planning side: a business process planning guide that maps catalog processes to functional areas, an implementation and migration guide, and an implementation lifecycle guide built on the Success by Design framework.
 
-The lifecycle guide uses the Success by Design framework with the stages Discover, Initiate, Implement, Prepare, and Operate. The process planning guide maps Dynamics 365 catalog processes to functional areas and helps define scope and acceptance criteria. The implementation and migration guide ties planning, data migration, testing, and go-live preparation together.
+Three subtopics cover execution. Prepare Business Central covers setup tasks, configuration packages, and deployment of the Excel and Outlook add-ins. Onboard users covers the tools partners use to help new users become productive. Migrate to Business Central online covers moving data from on-premises and other source systems, with the largest set of pages.
 
-Three subtopics cover the detail. Prepare Business Central covers setup tasks, configuration packages, and Excel and Outlook add-in deployment. Onboard users covers the Welcome banner, checklists, teaching tips, and tours. Migrate to Business Central online covers moving data from on-premises systems and custom SQL sources. Start with the lifecycle guide, then move to the subtopic that matches your current stage.
+Start with the lifecycle guide to structure the project, use the process planning guide to define scope and acceptance criteria, then move to preparation, onboarding and migration pages as the project needs them.
 
 ## Key points
 
-- The Implementation Lifecycle Guide structures work with Success by Design: Discover, Initiate, Implement, Prepare, Operate.
-- The Business Process Planning Guide maps Dynamics 365 catalog processes to finance, purchasing, sales, inventory, manufacturing, projects, and service management, and supports scope, acceptance criteria, and gap analysis.
-- The Implementation and Migration Guide covers environment planning, user permissions, testing strategy, data migration, and go-live preparation.
-- Prepare Business Central covers setup tasks, configuration packages, Excel and Outlook add-in deployment, network preparation for the Excel Add-In, and the Recommended Apps extension.
-- Onboard users covers the Welcome banner, checklist, teaching tips, in-app tours, SignupContext trials, onboarding telemetry, and recommended apps.
-- Migrate to Business Central online covers migration from Business Central, Dynamics NAV, GP, SL, C5, and custom SQL sources, including running, monitoring, and troubleshooting a cloud migration.
+- The lifecycle guide uses Success by Design with stages Discover, Initiate, Implement, Prepare, and Operate.
+- The business process planning guide maps Dynamics 365 catalog processes to finance, purchasing, sales, inventory, manufacturing, projects, and service management.
+- The planning guide helps define scope, acceptance criteria, gap analysis, and data migration planning.
+- The implementation and migration guide covers planning, data migration, testing, go-live preparation, environment planning, and user permissions.
+- Prepare Business Central covers setup tasks, configuration packages, Excel and Outlook add-in deployment, and network preparation for the Excel Add-In.
+- Onboarding tools include the Welcome banner, checklist, teaching tips, in-app tours, SignupContext trials, onboarding telemetry, and recommended apps.
+- Migration covers source-specific paths for Business Central on-premises, NAV, GP, SL, and QuickBooks, plus custom SQL migrations, FAQ and troubleshooting.
 
 ## Subtopics
 
 - [Prepare Business Central](implement-business-central-online/prepare-business-central.md) (10 pages)
 - [Onboard users](implement-business-central-online/onboard-users.md) (7 pages)
-- [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md) (48 pages)
+- [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md) (52 pages)
 
 ## More Learn pages
 
@@ -404,6 +425,16 @@ The pages, reports and queries this hub's Learn pages name (ms.search.form, API 
 - [Page 1799 "Data Migration Overview"](../../objects/page/1799.md) · on [Table 1799 "Data Migration Status"](../../objects/table/1799.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
 - [Page 1800 "Configuration Package Files"](../../objects/page/1800.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
 - [Page 1807 "Data Migration Settings"](../../objects/page/1807.md) · on [Table 1806 "Data Migration Setup"](../../objects/table/1806.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
+- [Page 1808 "Data Migration Wizard"](../../objects/page/1808.md) · captioned "Data Migration" · on [Table 1800 "Data Migrator Registration"](../../objects/table/1800.md) · via [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md)
+- [Page 1830 "MS - QBO Data Migration"](../../objects/page/1830.md) · captioned "QuickBooks Online Migration Setup" · via [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md)
+- [Page 1911 "MigrationQB AccountTable"](../../objects/page/1911.md) · captioned "Account Table" · on [Table 1911 "MigrationQB Account"](../../objects/table/1911.md) · via [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md)
+- [Page 1912 "MigrationQB CustomerTable"](../../objects/page/1912.md) · captioned "Customer Table" · on [Table 1912 "MigrationQB Customer"](../../objects/table/1912.md) · via [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md)
+- [Page 1913 "MigrationQB CustomerTrans"](../../objects/page/1913.md) · captioned "Customer Transactions" · on [Table 1913 "MigrationQB CustomerTrans"](../../objects/table/1913.md) · via [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md)
+- [Page 1914 "MigrationQB VendorTable"](../../objects/page/1914.md) · captioned "Vendor Table" · on [Table 1914 "MigrationQB Vendor"](../../objects/table/1914.md) · via [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md)
+- [Page 1915 "MigrationQB VendorTrans"](../../objects/page/1915.md) · captioned "Vendor Transactions" · on [Table 1915 "MigrationQB VendorTrans"](../../objects/table/1915.md) · via [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md)
+- [Page 1916 "MigrationQB ItemTable"](../../objects/page/1916.md) · captioned "Item Table" · on [Table 1916 "MigrationQB Item"](../../objects/table/1916.md) · via [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md)
+- [Page 1918 "MigrationQB Posting Accounts"](../../objects/page/1918.md) · captioned "Posting Accounts" · on [Table 1918 "MigrationQB Account Setup"](../../objects/table/1918.md) · via [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md)
+- [Page 1919 "MigrationQB Default Accounts"](../../objects/page/1919.md) · captioned "QuickBooks Migration Setup" · via [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md)
 - [Page 4003 "Intelligent Cloud Management"](../../objects/page/4003.md) · captioned "Cloud Migration Management" · on [Table 4001 "Hybrid Replication Summary"](../../objects/table/4001.md) · via [Migrate to Business Central online](implement-business-central-online/migrate-to-business-central-online.md)
 - [Page 4750 "Recommended Apps List"](../../objects/page/4750.md) · captioned "Recommended Apps" · on [Table 4750 "Recommended Apps"](../../objects/table/4750.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)
 - [Page 4751 "Recommended App Card"](../../objects/page/4751.md) · on [Table 4750 "Recommended Apps"](../../objects/table/4750.md) · via [Prepare Business Central](implement-business-central-online/prepare-business-central.md)

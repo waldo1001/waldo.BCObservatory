@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.017Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -93,6 +93,7 @@ links:
   videos:
     - video/6lUli23t3fU
     - video/7lxkboRGw28
+    - video/BOY2442wHSc
     - video/cnIJZ2Ozcxs
     - video/DpYJOkwKxTY
     - video/kJfGIKor3VA
@@ -111,7 +112,7 @@ children: []
 coverage:
   learn: 8
   code: 1
-  video: 6
+  video: 7
   blog: 2
   guideline: 0
 bc_forms:
@@ -165,7 +166,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Quick Tip: How Can You Download the Standard Business Central Power BI Reports?](../../../../posts/thinkaboutit-be/7943.md) (community post): "Standard Power BI reports for Business Central are available through official Microsoft Power BI template apps"
 - [Business Central 2025 wave 2 (BC27): Access open-sourced Power BI apps](../../../../posts/yzhums-com/68178.md) (community post): "open-sources Power BI apps for sales, purchasing, and projects"
 - [What's New: Power BI for Projects and Inventory (2025 release wave 2)](../../../../videos/6lUli23t3fU.md) (video): "Project Power BI App Open Source; Project Profitability Analysis"
-- [20261109 - Not a Developer No Problem! Deploy & Embed Power BI Apps in Business Central](../../../../videos/7lxkboRGw28.md) (video): "Power BI apps for Business Central; Five-click deployment"
+- [20261109 - Not a Developer No Problem! Deploy & Embed Power BI Apps in Business Central](../../../../videos/7lxkboRGw28.md) (video): "Power BI apps for Business Central; Five-click deployment for Business Central Power BI apps"
+- [Connect Power BI Telemetry Apps to Read your Business Central Telemetry Data (2023)](../../../../videos/BOY2442wHSc.md) (video): "Power BI Telemetry Apps for Business Central; Data Connection Configuration for Power BI"
 - [What's New: Enhanced Subscription Billing Analytics (2026 release wave 1)](../../../../videos/cnIJZ2Ozcxs.md) (video): "Unified Power BI Subscription Billing UI"
 - [What's New: Power BI Reporting for Business Central - New Apps (2024 release wave 2)](../../../../videos/DpYJOkwKxTY.md) (video): "Power BI Apps for Inventory; Demo Data for Power BI; Subscription Billing App"
 - [What's New:Drill-Back and Dynamic Dimension Name Support in Power BI Apps for Business Central(2025)](../../../../videos/kJfGIKor3VA.md) (video): "Drill-back from Power BI to Business Central; Dynamic dimension naming in Power BI apps"

@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/15050",
+  "input_hash": "8ffa4c68c4da184ff86a5f44949db1d73b7ebb874308294cb273271af5a26017",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-19T01:04:22.329Z",
+  "issues": [
+    "Files touch 14 layers (APAC, BE, CH, DACH, ES, FI, GB, IT, NA, NL, NO, RU, SE, W1), not 15.",
+    "Claims of 'all supported countries' and 'purchase order' specifically are not supported; the PR says purchase documents in general."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.026161,
+    "changes_in_call": 6
+  }
+}

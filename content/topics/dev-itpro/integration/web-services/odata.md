@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.929Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -139,6 +139,7 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/demiliani-com/11654
     - post/thinkaboutit-be/7061
     - post/yzhums-com/48974
   guidelines: []
@@ -157,7 +158,7 @@ coverage:
   learn: 14
   code: 0
   video: 0
-  blog: 2
+  blog: 3
   guideline: 0
 bc_forms: []
 member_hash: 874d34634bbd909ee523fecd2937970ee08aa309c231c470480275a3dd3e1034
@@ -214,6 +215,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12324 Obsolete Http Web Request Mgt. usage in public API (webhooks, OData)](../../../../changes/bcapps/12324.md) (code change): "ODataUtility CreateMetadataWebRequest is pending obsolete; build requests with native HttpClient"
 - [#8051 [Edit in Excel] Expose ExternalizeODataObjectName and add Page Control Field publisher](../../../../changes/bcapps/8051.md) (code change): "Edit in Excel codeunit now exposes a public procedure for OData object name conversion"
 - [#8742 Enhance SharePoint error handling and add tests](../../../../changes/bcapps/8742.md) (code change): "OData verbose error responses to show meaningful error messages"
+- [Dynamics 365 Business Central 2025 Wave 1 release: the state of SOAP deprecation.](../../../../posts/demiliani-com/11654.md) (community post): "Custom OData endpoints for UI pages continue working in version 26"
 - [Quick Tip: Say Goodbye to OData on Microsoft Pages in Business Central 2027 Wave 1 (version 30.0)](../../../../posts/thinkaboutit-be/7061.md) (community post): "Microsoft no longer allows exposing Microsoft-authored pages as OData endpoints"
 - [Dynamics 365 Business Central: How to use the OData V4 IN operator in web service queries](../../../../posts/yzhums-com/48974.md) (community post): "OData V4 IN operator simplifies web service queries in Business Central"
 

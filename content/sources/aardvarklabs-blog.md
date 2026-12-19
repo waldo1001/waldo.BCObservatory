@@ -2,7 +2,7 @@
 id: source/aardvarklabs-blog
 type: source
 title: Aardvark Labs
-summary: "Aardvark Labs (Marcel Chabot): 91 posts in the knowledge base, 2025-04-18 to 2026-12-11, mostly about development, integration, copilot."
+summary: "Aardvark Labs (Marcel Chabot): 92 posts in the knowledge base, 2025-04-18 to 2026-12-18, mostly about development, integration, copilot."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T00:15:19.223Z"
+  at: "2026-12-19T00:11:37.593Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 62c50e9411c9beacdfe73f5d1f8e0e371d544b6088393b8e8af2e547cf52027c
+  input_hash: b8bcde4c044ff970525d09126bfae2a6a8297f7cef0677d39b7f380340afc326
 evidence:
   - kind: blog
     url: https://aardvarklabs.blog
@@ -124,6 +124,7 @@ links:
     - post/aardvarklabs-blog/4198
     - post/aardvarklabs-blog/4234
     - post/aardvarklabs-blog/4257
+    - post/aardvarklabs-blog/4054
   guidelines: []
 source_id: aardvarklabs-blog
 kind: blog
@@ -131,24 +132,24 @@ url: https://aardvarklabs.blog
 author: Marcel Chabot
 mvp: false
 full_text: false
-item_count: 91
+item_count: 92
 footprint:
   systems:
     - id: development
-      weight: 103
+      weight: 105
     - id: integration
       weight: 45
     - id: copilot
       weight: 39
     - id: platform
-      weight: 36
+      weight: 37
     - id: administration
       weight: 17
     - id: reporting
-      weight: 15
+      weight: 16
   topics:
     - id: al development
-      weight: 22
+      weight: 23
     - id: copilot
       weight: 10
     - id: al code
@@ -194,12 +195,12 @@ footprint:
       weight: 2
   features: []
 first_item: "2025-04-18"
-last_item: "2026-12-11"
+last_item: "2026-12-18"
 ---
 
 # Aardvark Labs
 
-> Aardvark Labs (Marcel Chabot): 91 posts in the knowledge base, 2025-04-18 to 2026-12-11, mostly about development, integration, copilot.
+> Aardvark Labs (Marcel Chabot): 92 posts in the knowledge base, 2025-04-18 to 2026-12-18, mostly about development, integration, copilot.
 
 [https://aardvarklabs.blog](https://aardvarklabs.blog) · blog · tier community
 
@@ -207,12 +208,12 @@ last_item: "2026-12-11"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (103) | al development (22) | table Customer (7) |
+| development (105) | al development (23) | table Customer (7) |
 | integration (45) | copilot (10) | page Customer Card (5) |
 | copilot (39) | al code (8) | table Sales Header (5) |
-| platform (36) | api (6) | table Vendor (3) |
+| platform (37) | api (6) | table Vendor (3) |
 | administration (17) | json (6) | codeunit ARD_CashFlowAgentFactory (2) |
-| reporting (15) | ai agents (5) | codeunit ARD_CashFlowAgentKPILogging (2) |
+| reporting (16) | ai agents (5) | codeunit ARD_CashFlowAgentKPILogging (2) |
 |  | automation (5) | codeunit ARD_CashFlowAgentMetadata (2) |
 |  | azure openai (5) | codeunit ARD_CashFlowAgentSetup (2) |
 |  | security (5) | codeunit ARD_IsolatedStorageWrapper (2) |
@@ -230,10 +231,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ************* 13
 - 2026-Q2: *************** 15
 - 2026-Q3: ************* 13
-- 2026-Q4: *********** 11
+- 2026-Q4: ************ 12
 
 ## Most recent
 
+- [Business Central Query ReadState Explained: SQL Locking, Use Cases, and the New ReadCommitted Option](../posts/aardvarklabs-blog/4054.md) (2026-12-18)
 - [Business Central’s New Match Production Configuration Feature Explained](../posts/aardvarklabs-blog/4257.md) (2026-12-11)
 - [Extension Management Is Moving: What Business Central Administrators Need to Know](../posts/aardvarklabs-blog/4234.md) (2026-12-04)
 - [Boosting Software Development with AI: Manage Your Agents](../posts/aardvarklabs-blog/4198.md) (2026-11-27)
@@ -253,6 +255,5 @@ Items per quarter, oldest first:
 - [Advanced JSON Management for Business Central Developers](../posts/aardvarklabs-blog/2812.md) (2026-08-21)
 - [Getting Started with AI for Rapid Software Development for Business Central](../posts/aardvarklabs-blog/3060.md) (2026-08-14)
 - [Background Page Tasks in Business Central Explained](../posts/aardvarklabs-blog/3837.md) (2026-08-07)
-- [Essential Guides to Data Imports in Business Central](../posts/aardvarklabs-blog/2333.md) (2026-07-31)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

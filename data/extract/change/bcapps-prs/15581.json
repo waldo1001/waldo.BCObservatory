@@ -6,12 +6,12 @@
   "systems_joined": [
     "finance"
   ],
-  "summary": "Data permission errors when validating IRS Forms have been fixed by restoring scoped access for IRIS validation and using indirect permissions during tax-year conversion.",
+  "summary": "Fixes permission errors in IRS Forms for users with restricted table permissions. IRIS validation again uses scoped Read access to the user's parameters, and tax-year conversion uses existing indirect Read/Modify rights when updating posted records.",
   "key_points": [
-    "IRIS validation now uses scoped Read access instead of bypassing permissions",
+    "IRIS validation restores scoped Read access to the user's parameters",
     "Tax-year conversion uses existing indirect Read/Modify rights to update posted records",
     "Fixes failures for users with restricted table permissions",
-    "No changes to public interfaces or permissions framework"
+    "Only compilation was verified; restricted-user runtime tests were not run"
   ],
   "change_kind": "fix",
   "behavior_change": true,

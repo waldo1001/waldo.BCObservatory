@@ -1,0 +1,30 @@
+{
+  "item_id": "blog/yzhums-com/22831",
+  "page_id": "post/yzhums-com/22831",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "warning",
+      "quote": "RecordRef.Modify(true) executes the table's OnModify trigger, but it does not replace field validation.",
+      "objects": [],
+      "events": [
+        "OnModify"
+      ],
+      "versions": []
+    },
+    {
+      "kind": "warning",
+      "quote": "Use the field name, not the field caption: The FieldName parameter refers to the actual field name defined in AL.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005612,
+    "posts_in_call": 4
+  }
+}

@@ -6,7 +6,7 @@
   "systems_joined": [
     "purchasing"
   ],
-  "summary": "Fixed a bug where tax modifications on the Purchase Statistics page were not retained in the Canadian version when opened from a new purchase invoice before saving.",
+  "summary": "In the Canadian version, a new purchase invoice with sales tax now opens the sales-tax Statistics page instead of page 161, so tax changes are used in posting. The visibility flag is now recalculated in OnAfterGetCurrRecord on the Purchase Invoice and Purchase Invoices pages.",
   "key_points": [
     "Tax Area Code changes now properly trigger a recalculation of which Statistics page is shown",
     "Moved the flag update from OnOpenPage to OnAfterGetCurrRecord on both page 51 and page 9308",

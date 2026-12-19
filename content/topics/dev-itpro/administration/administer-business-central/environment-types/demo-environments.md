@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -59,7 +59,8 @@ links:
   topics:
     - topic/dev-itpro/administration/administer-business-central/environment-types
   localizations: []
-  videos: []
+  videos:
+    - video/q2Fu_dqn2qo
   posts:
     - post/yzhums-com/72433
   guidelines: []
@@ -74,7 +75,7 @@ children: []
 coverage:
   learn: 4
   code: 2
-  video: 0
+  video: 1
   blog: 1
   guideline: 0
 bc_forms:
@@ -149,6 +150,7 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [How to create a new Demo & Trial Business Central tenant via Microsoft Demo eXperiences (MDX) – formerly CDX](../../../../../posts/yzhums-com/72433.md) (community post): "Creating a trial Business Central tenant via Microsoft Demo eXperiences"
+- [What's New: Enhanced Demo Data (2026 release wave 1)](../../../../../videos/q2Fu_dqn2qo.md) (video): "Enhanced Demo Data; Fixed Assets Transaction Demo Data; demo tool"
 
 ## Business Central pages and reports
 

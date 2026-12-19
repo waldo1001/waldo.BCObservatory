@@ -2,7 +2,7 @@
 id: topic/business-central/business-functionality/online-store-with-shopify
 type: topic
 title: Online store with Shopify
-summary: "Shopify Connector for Business Central: setup, synchronization of items, inventory, prices, customers, orders, transactions and payouts, plus POS, tax matching, background jobs, troubleshooting, support and technical FAQ. It answers how to connect a shop and keep data in sync."
+summary: "Shopify Connector for Business Central: setup, synchronization of items, inventory, prices, customers, orders, transactions and payouts, plus POS, background jobs, tax matching, troubleshooting, support and technical FAQ. It answers how to connect a shop, configure each sync and fix sync problems."
 tier: official
 language: en
 system: integration
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: fc672e569028e877682e89c2b6c4df1014ebe1f72b28096b7a08f0a87e87cdb9
+  input_hash: 17a56fda95ba3e103e43e3c792ae467f3ef4a3df4294f8ac0a5756fe550a4324
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/shopify/adopt-business-central
@@ -84,14 +84,14 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-orders
     title: Synchronize and fulfill sales orders
-    date: "2026-10-14"
+    date: "2026-12-17"
     commit: null
     t: null
     quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-customers
     title: Synchronize customers and companies
-    date: "2026-12-01"
+    date: "2026-12-17"
     commit: null
     t: null
     quote: null
@@ -126,7 +126,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/shopify/troubleshoot
     title: Troubleshooting the Shopify and Business Central synchronization
-    date: "2026-10-14"
+    date: "2026-12-18"
     commit: null
     t: null
     quote: null
@@ -283,28 +283,28 @@ narrative: generated
 
 # Online store with Shopify
 
-> Shopify Connector for Business Central: setup, synchronization of items, inventory, prices, customers, orders, transactions and payouts, plus POS, tax matching, background jobs, troubleshooting, support and technical FAQ. It answers how to connect a shop and keep data in sync.
+> Shopify Connector for Business Central: setup, synchronization of items, inventory, prices, customers, orders, transactions and payouts, plus POS, background jobs, tax matching, troubleshooting, support and technical FAQ. It answers how to connect a shop, configure each sync and fix sync problems.
 
 Path: [Business functionality](../business-functionality.md) > Online store with Shopify · tier official · system integration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-The Shopify Connector links one or more Shopify stores with Business Central so products, inventory, customers, orders, fulfillments, transactions and payouts are managed in one place. The overview page describes the scope, and the "Get started" subtopic covers prerequisites, installation, OAuth connection, a Shopify test account, and adopting the connector for an existing store.
+The Shopify Connector links one or more Shopify stores to Business Central, so ecommerce data is managed in one place. It synchronizes products, inventory, customers and companies, orders, fulfillments, transactions and payouts. The overview page describes the scope, and the getting started subtopic covers prerequisites, installation, OAuth connection, a Shopify test account and adopting the connector for an existing store.
 
-After setup, the "Set up and use the Shopify Connector" walkthrough ties the flows together. Dedicated pages then cover each area: items, inventory, prices, customers and companies (DTC and B2B), sales orders and fulfillment, and transactions and payouts. Shopify POS and Shopify Tax Matching (AI suggestions for tax jurisdictions on US orders) are separate pages.
+After setup, each data area has its own page: items, prices, inventory, customers and companies, sales orders and fulfillment, and transactions and payouts. The general "Set up and use" page walks through these flows, including B2B. Further pages cover Shopify POS, Shopify Tax Matching for US orders, and running syncs in the background or on a schedule with Job Queue Entries.
 
-For operations, use the page on background and recurring syncs with Job Queue Entries, and the troubleshooting page for logging, skipped records and access tokens. The technical FAQ explains API versioning and extensibility, and the support page lists support paths. Start with the overview and getting started, then go to the area page you need.
+For operations, the troubleshooting page covers logging, skipped records, data capture, sync reset and access tokens. The support page lists support paths and community resources. The technical FAQ covers API versioning and the extensibility surface. Start with the overview and getting started pages, then follow the sync pages in the order you need them.
 
 ## Key points
 
-- Connector syncs products, inventory, customers, orders, fulfillments, transactions and payouts, with support for multiple stores.
-- Getting started covers prerequisites, installation, OAuth connection, a Shopify test account, and adopting an existing store.
-- Item sync is bidirectional (To Shopify / From Shopify), with SKU mapping, auto-creation of unknown items and item templates.
-- Inventory sync sends stock levels from Business Central to Shopify, manually or on a schedule, with location and variant filters.
-- Customer sync supports DTC and B2B companies, mapping by email/phone or bill-to address, and auto-creation of unknown customers and companies.
-- Order sync includes import settings, location, shipment and payment mapping, fulfillment, returns/refunds and tax handling.
-- Background syncs use the Run Syncs in Background toggle and Job Queue Entries; troubleshooting uses Logging Mode, Skipped Records and request IDs.
-- Shopify Tax Matching uses AI to suggest tax jurisdictions for unmatched tax lines on US orders, with per-shop review modes and approval before sales documents are created.
+- Supports multiple stores, with bidirectional product sync, inventory level sync, customer and company sync, sales order import and fulfillment tracking.
+- Getting started covers prerequisites, installation, OAuth connection, a Shopify test account and adopting an existing store.
+- Item sync is configured by direction (To Shopify or From Shopify), SKU mapping, auto-creation of unknown items and item templates.
+- Order sync settings include Auto Sync Orders, currency handling (presentment currency), Auto Create Sales Documents and Use Shopify Order No.
+- Customer sync uses a Customer Mapping Type, Auto Create Unknown Customers and customer or company template codes, for DTC and B2B.
+- Syncs can run in the background or on a schedule using the Run Syncs in Background toggle and Job Queue Entries, monitored through Job Queue Log Entries and Shopify Skipped Records.
+- Shopify Tax Matching uses AI to suggest tax jurisdictions for unmatched tax lines on US orders. It is set up per shop with review modes and needs approval before sales documents are created.
+- The technical FAQ describes the Shopify GraphQL Admin API, quarterly API version updates, public façade codeunits, integration events and extensible enums.
 
 ## Subtopics
 
@@ -321,9 +321,8 @@ For operations, use the page on background and recurring syncs with Job Queue En
 - [Shopify Connector overview](https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-connector-overview): Learn how the Shopify Connector synchronizes products, inventory, customers, orders, and transactions between Shopify and Business Central.
 - [Support for the Shopify Connector](https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-support): Support options related to the Shopify Connector.
 - [Synchronize and fulfill sales orders](https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-orders): Set up and run import and processing of sales orders from Shopify.
-  - In the observatory: [Page 130 "Posted Sales Shipment"](../../../objects/page/130.md)
+  - In the observatory: [Page 1 "Company Information"](../../../objects/page/1.md), [Page 130 "Posted Sales Shipment"](../../../objects/page/130.md), [Page 461 "Inventory Setup"](../../../objects/page/461.md)
 - [Synchronize customers and companies](https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-customers): Import customers and companies from or export to Shopify.
-  - In the observatory: [Page 1 "Company Information"](../../../objects/page/1.md), [Page 21 "Customer Card"](../../../objects/page/21.md)
 - [Synchronize inventory with Shopify](https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-inventory): Set up and run inventory synchronization between Business Central and Shopify, including location mapping and fulfillment strategies.
 - [Synchronize items with Shopify](https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-items): Set up and run synchronizations of items, products, images, and variants between Shopify and Business Central.
 - [Synchronize prices with Shopify](https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-prices): Set up and manage price synchronization between Business Central and Shopify, including B2B pricing, market-specific pricing, and how tax settings affect exported prices.
@@ -331,7 +330,7 @@ For operations, use the page on background and recurring syncs with Job Queue En
 - [Synchronize transactions and payouts](https://learn.microsoft.com/dynamics365/business-central/shopify/transactions-and-payouts): Set up and run import of transactions and payouts from Shopify.
   - In the observatory: [Page 255 "Cash Receipt Journal"](../../../objects/page/255.md)
 - [Troubleshooting the Shopify and Business Central synchronization](https://learn.microsoft.com/dynamics365/business-central/shopify/troubleshoot): Learn what to do if something goes wrong when you synchronize data between Shopify and Business Central.
-  - In the observatory: [Page 2500 "Extension Management"](../../../objects/page/2500.md), [Table 5107 "Sales Header Archive"](../../../objects/table/5107.md), [Table 5108 "Sales Line Archive"](../../../objects/table/5108.md)
+  - In the observatory: [Table 5107 "Sales Header Archive"](../../../objects/table/5107.md), [Table 5108 "Sales Line Archive"](../../../objects/table/5108.md)
 - [Working with Shopify POS](https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-pos): Special notes related to Shopify as a Sales Channel.
 
 ## Videos, posts and code changes
@@ -344,7 +343,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9317 [Shopify] Add Companies to Shopify navigation menu](../../../changes/bcapps/9317.md) (code change): "The Shopify Companies list is now accessible from the Shopify navigation group"
 - [#9581 [Shopify] Add Unlisted to Status for Created Products and update status tooltip](../../../changes/bcapps/9581.md) (code change): "Add Unlisted to Status for Created Products and update status tooltip"
 - [#9959 [Shopify] Add catalog filters to Sync Catalog Prices report](../../../changes/bcapps/9959.md) (code change): "Sync Catalog Prices report now supports filtering by individual catalogs"
-- [What's New: Shopify Connector B2B Functionality (2024 release wave 1)](../../../videos/3tmaVpPTQLw.md) (video): "B2B on Shopify Platform; B2B Customizable Buying Experience; B2B Business Central Integration"
+- [What's New: Shopify Connector B2B Functionality (2024 release wave 1)](../../../videos/3tmaVpPTQLw.md) (video): "Shopify connector B2B functionality order editing and company synchronization"
 - [What's New in Shopify Connector: Shopify B2B Companies and Company Locations (2025 release wave 1)](../../../videos/BwBR8JwwQa4.md) (video): "Shopify B2B company locations import; Tax ID automatic entity mapping"
 
 ## Business Central pages and reports

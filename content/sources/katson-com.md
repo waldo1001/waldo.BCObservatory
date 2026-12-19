@@ -2,7 +2,7 @@
 id: source/katson-com
 type: source
 title: Katson.com
-summary: "Katson.com (Dmitry Katson, MVP): 7 posts in the knowledge base, 2025-11-05 to 2026-12-14, mostly about development, copilot, integration."
+summary: "Katson.com (Dmitry Katson, MVP): 8 posts in the knowledge base, 2025-11-05 to 2026-12-18, mostly about copilot, development, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T00:16:07.874Z"
+  at: "2026-12-19T00:11:37.593Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 9bc528165e710394d9c60857f4bb0924b5633395546ab0dad8de052d63234bca
+  input_hash: e939951a48a019141b70070aab3c3fbbe391c06c955fd4ffe1a2b6794eaa0b55
 evidence:
   - kind: blog
     url: https://katson.com
@@ -40,6 +40,7 @@ links:
     - post/katson-com/5026
     - post/katson-com/5556
     - post/katson-com/5562
+    - post/katson-com/5614
   guidelines: []
 source_id: katson-com
 kind: blog
@@ -47,16 +48,16 @@ url: https://katson.com
 author: Dmitry Katson
 mvp: true
 full_text: false
-item_count: 7
+item_count: 8
 footprint:
   systems:
-    - id: development
-      weight: 9
     - id: copilot
-      weight: 8
-    - id: integration
-      weight: 3
+      weight: 10
+    - id: development
+      weight: 10
     - id: platform
+      weight: 4
+    - id: integration
       weight: 3
     - id: administration
       weight: 1
@@ -65,9 +66,13 @@ footprint:
       weight: 2
     - id: ai agents
       weight: 2
+    - id: ai development toolkit
+      weight: 2
     - id: business central api
       weight: 2
     - id: copilots
+      weight: 2
+    - id: custom agents
       weight: 2
     - id: mcp
       weight: 2
@@ -75,23 +80,23 @@ footprint:
       weight: 2
     - id: setup
       weight: 2
-    - id: agentic coding
-      weight: 1
-    - id: agentic development
-      weight: 1
-    - id: ai automation
+    - id: agent design experience
       weight: 1
   objects:
+    - id: other Agent Design Experience
+      weight: 1
+    - id: other Agent Task Log
+      weight: 1
     - id: page Model Context Protocol (MCP) Server Configurations
       weight: 1
   features: []
 first_item: "2025-11-05"
-last_item: "2026-12-14"
+last_item: "2026-12-18"
 ---
 
 # Katson.com
 
-> Katson.com (Dmitry Katson, MVP): 7 posts in the knowledge base, 2025-11-05 to 2026-12-14, mostly about development, copilot, integration.
+> Katson.com (Dmitry Katson, MVP): 8 posts in the knowledge base, 2025-11-05 to 2026-12-18, mostly about copilot, development, platform.
 
 [https://katson.com](https://katson.com) · blog · tier community
 
@@ -99,16 +104,16 @@ last_item: "2026-12-14"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (9) | agents (2) | page Model Context Protocol (MCP) Server Configurations (1) |
-| copilot (8) | ai agents (2) |  |
+| copilot (10) | agents (2) | other Agent Design Experience (1) |
+| development (10) | ai agents (2) | other Agent Task Log (1) |
+| platform (4) | ai development toolkit (2) | page Model Context Protocol (MCP) Server Configurations (1) |
 | integration (3) | business central api (2) |  |
-| platform (3) | copilots (2) |  |
-| administration (1) | mcp (2) |  |
+| administration (1) | copilots (2) |  |
+|  | custom agents (2) |  |
+|  | mcp (2) |  |
 |  | prompt engineering (2) |  |
 |  | setup (2) |  |
-|  | agentic coding (1) |  |
-|  | agentic development (1) |  |
-|  | ai automation (1) |  |
+|  | agent design experience (1) |  |
 
 ## Flight path
 
@@ -118,10 +123,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ** 2
 - 2026-Q2: * 1
 - 2026-Q3: * 1
-- 2026-Q4: ** 2
+- 2026-Q4: *** 3
 
 ## Most recent
 
+- [Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It](../posts/katson-com/5614.md) (2026-12-18)
 - [Copilots & Agents for BC #4: Trust, but Test](../posts/katson-com/5562.md) (2026-12-14)
 - [Copilots & Agents for BC #3: The Agenda Won’t Build Itself](../posts/katson-com/5556.md) (2026-12-11)
 - [How to Connect Business Central MCP to Claude Desktop](../posts/katson-com/5026.md) (2026-07-17)

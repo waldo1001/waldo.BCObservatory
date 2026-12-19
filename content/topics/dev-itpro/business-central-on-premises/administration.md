@@ -2,7 +2,7 @@
 id: topic/dev-itpro/business-central-on-premises/administration
 type: topic
 title: Administration
-summary: "Administration for Business Central on-premises covers the tools and setup tasks for running a deployment: Administration Shell and Administration Center, server, web server and database configuration, encryption, session timeout, monitoring, and integrations with Entra ID, Key Vaults, Excel, Outlook and Dynamics 365 Sales. It answers how-to questions about configuring and operating on-premises environments."
+summary: "Administration of Business Central on-premises: the Administration Shell and Administration Center tool, server, web server and database configuration, authentication, encryption, session timeout, monitoring, and setup of Entra ID, Key Vault, Excel and Outlook add-ins. It answers how-to and where-to-configure questions for on-premises admins."
 tier: official
 language: en
 system: administration
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 19ee2c3eb0f2bce63aaac05b81e75510f6206d86c34054c066013bc201b550a0
+  input_hash: ea157768be81f2210913f45f9b7c255a23f510a1bbac5db39c6bf74e785e971b
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-azure-ad-overview
@@ -43,6 +43,13 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/server-instance-settings
     title: Business Central Server instance settings
     date: "2026-09-18"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/troubleshoot-slow-server-startup
+    title: Business Central Server Startup Stuck in StartPending
+    date: "2026-12-16"
     commit: null
     t: null
     quote: null
@@ -327,7 +334,7 @@ children:
   - topic/dev-itpro/business-central-on-premises/administration/monitoring-business-central-server
   - topic/dev-itpro/business-central-on-premises/administration/analyzing-database-performance
 coverage:
-  learn: 38
+  learn: 39
   code: 3
   video: 0
   blog: 1
@@ -336,39 +343,39 @@ bc_forms:
   - 8700
   - 8705
   - 9521
-member_hash: f3ddfee2ef8d202adeeda888ed9159d1f3346fd2472a38379eb07ec04de221b7
+member_hash: 71bbb384a1249ad11a6080512af4caa15c4112d260024fd2568f538e2b7bb03e
 narrative: generated
 ---
 
 # Administration
 
-> Administration for Business Central on-premises covers the tools and setup tasks for running a deployment: Administration Shell and Administration Center, server, web server and database configuration, encryption, session timeout, monitoring, and integrations with Entra ID, Key Vaults, Excel, Outlook and Dynamics 365 Sales. It answers how-to questions about configuring and operating on-premises environments.
+> Administration of Business Central on-premises: the Administration Shell and Administration Center tool, server, web server and database configuration, authentication, encryption, session timeout, monitoring, and setup of Entra ID, Key Vault, Excel and Outlook add-ins. It answers how-to and where-to-configure questions for on-premises admins.
 
 Path: [Business Central on-premises](../business-central-on-premises.md) > Administration · tier official · system administration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is for administrators of on-premises Business Central. It covers the management tools (the Administration Shell with PowerShell cmdlets, and the Administration Center snap-in), plus configuration of each tier: the server instance, the IIS web server, and the SQL Server database. Further subtopics cover user authentication, monitoring server performance and events, and finding slow SQL queries.
+This section is for administrators who install and run Business Central on-premises. It covers the tools for managing deployments (the Administration Shell with PowerShell cmdlets, and the Administration Center snap-in for server instances, tenants and remote servers) and the configuration of each tier: the server instance, the IIS web server (navsettings.json), and the SQL Server database.
 
-Several standalone pages cover specific tasks: database authentication with SQL Server, session timeout settings, and data encryption keys. Other pages cover integrations. These include registering the deployment in Microsoft Entra ID, setting up App Key Vaults, the Excel add-in, the Outlook add-ins, and preparing Dynamics 365 Sales.
+Own pages cover cross-cutting tasks: database authentication with SQL Server, data encryption keys (one key per tenant, with export, import and delete), session timeout settings, and registering the deployment in Microsoft Entra ID. Registration is the base for Power BI, Universal Print, and the Excel and Outlook add-ins. Further pages cover App Key Vaults and preparing Dynamics 365 Sales for integration.
 
-Start with the Administration Shell or Administration Center page to learn how instances are managed. Then follow the server, web server and database configuration subtopics. Do the Entra ID registration before the Power BI, Universal Print, Excel and similar integrations.
+Subtopics go deeper on user authentication, server, web server and database configuration, monitoring with performance counters and events, and finding slow SQL queries. A good start is the Administration Shell or Administration Center page, then the configuration subtopic for the tier you need to change.
 
 ## Key points
 
-- The Administration Shell offers PowerShell cmdlets for server instances, web server instances, databases, users and extensions, and the pages mention PowerShell 7 support.
-- The Administration Center Tool is an MMC snap-in for creating server instances, managing tenants and connecting to remote servers.
-- Database authentication uses SQL Server authentication and encryption key setup, for single-tenant and multitenant deployments.
-- Session timeout is controlled by settings such as ClientServicesIdleClientTimeout, SessionTimeout, ClientServicesReconnectPeriod and ClientServicesKeepAliveInterval.
-- Each tenant supports one encryption key, which you can export, import or delete.
-- Registering in Microsoft Entra ID (application registration, client secret, API permissions) is needed for Power BI, Universal Print and the Excel and Outlook add-ins.
-- App Key Vaults need Azure Key Vault, an Entra app, permissions (RBAC or access policy) and a certificate thumbprint on the server instance.
-- The Outlook add-ins (Contact Insights, Document View) can be deployed centrally, individually by automation, or manually to Exchange Online or Exchange Server.
+- Administration Shell offers PowerShell cmdlets for server instances, web server instances, databases, users and extensions, with PowerShell 7 support noted (version 28, 2026 release wave 1).
+- Administration Center is an MMC snap-in to create and manage server instances, tenants and multiple remote servers.
+- Database authentication uses SQL Server authentication with an encryption key, for single-tenant and multitenant setups (version 20).
+- Each tenant supports one encryption key, managed through export, import and delete.
+- Session timeout is controlled by ClientServicesIdleClientTimeout, SessionTimeout, ClientServicesReconnectPeriod and ClientServicesKeepAliveInterval.
+- Entra ID registration (client secret, API permissions) is required for Power BI, Universal Print and the Excel and Outlook add-ins.
+- Outlook add-ins (Contact Insights, Document View) can be deployed centrally, automatically per user, or manually to Exchange Online or Exchange Server.
+- App Key Vaults need Azure Key Vault, an Entra app, permissions, and a server instance configured with a certificate thumbprint and client credentials.
 
 ## Subtopics
 
 - [Configuring user authentication](administration/configuring-user-authentication.md) (5 pages)
-- [Configuring Business Central server](administration/configuring-business-central-server.md) (2 pages)
+- [Configuring Business Central server](administration/configuring-business-central-server.md) (3 pages)
 - [Configuring Business Central web server](administration/configuring-business-central-web-server.md) (2 pages)
 - [Configuring Business Central database](administration/configuring-business-central-database.md) (6 pages)
 - [Monitoring Business Central server](administration/monitoring-business-central-server.md) (10 pages)

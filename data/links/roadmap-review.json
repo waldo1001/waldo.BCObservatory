@@ -759,418 +759,418 @@
     "573305": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-extend-edocuments.md@f944ee279eac90a3": {
         "verdict": "drop",
-        "reason": "General extensibility framework page; nothing about EDI order exchange.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "General extensibility framework page for e-documents; it doesn't mention EDI or order exchange.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-23-3.md@70390aec75891c1f": {
         "verdict": "drop",
-        "reason": "Older update notes about NemHandel e-invoicing, not EDI exchange.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older update about NemHandel e-invoicing, which is unrelated to EDI document exchange.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-24-2.md@962969ff0786b0c6": {
         "verdict": "drop",
-        "reason": "Older update notes; e-document matching is a different capability.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older update; e-documents matching is a different capability.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-1.md@61057c2e42803890": {
         "verdict": "drop",
-        "reason": "Older e-document features (PEPPOL reminders and the like), not EDI orders or remittance.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older e-document improvements (PEPPOL reminders and similar), not EDI order exchange.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-2.md@0dbe130864423696": {
         "verdict": "drop",
-        "reason": "Older e-document features (connectors, attachments), not EDI.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older e-document updates about attachments and providers, not EDI.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-27-5.md@a0bf3303b97edaeb": {
         "verdict": "drop",
-        "reason": "Service participants setup is a different, earlier feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Service participants setup is a separate feature; EDI isn't described.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-smb-docs/business-central/about-validated-localization-apps.md@627c0f6fe53723f9": {
         "verdict": "drop",
-        "reason": "General localization app guidance.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "General guidance on building localization apps.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-smb-docs/business-central/across-about-the-data-exchange-framework.md@e76d3804aaca5d25": {
         "verdict": "drop",
-        "reason": "Legacy Data Exchange Framework, not EDI in e-documents.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older Data Exchange Framework, not the EDI extension of e-documents.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-smb-docs/business-central/across-data-exchange.md@771a6926fe2ab76e": {
         "verdict": "drop",
-        "reason": "General legacy data exchange page.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "General data exchange page, unrelated to the new EDI capability.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-smb-docs/business-central/across-exchange-data.md@f3940c8e910022e6": {
         "verdict": "drop",
-        "reason": "General legacy data exchange page.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "General data exchange overview.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-smb-docs/business-central/across-how-to-create-workflows.md@070211fb696158eb": {
         "verdict": "drop",
-        "reason": "General workflow page.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "General workflow page; it only mentions e-document workflows.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-smb-docs/business-central/across-how-to-set-up-a-document-exchange-service.md@ba3d8e6b05978d23": {
         "verdict": "drop",
-        "reason": "Legacy document exchange service (Tradeshift).",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Legacy Tradeshift document exchange service.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-smb-docs/business-central/across-how-to-set-up-electronic-document-sending-and-receiving.md@f5d101469ae69330": {
         "verdict": "drop",
-        "reason": "Legacy PEPPOL sending setup from before the e-documents framework.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Legacy PEPPOL sending and receiving setup from before 2023 release wave 2.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-smb-docs/business-central/finance-how-use-edocuments-purchase.md@ab487be007bf7eab": {
         "verdict": "drop",
-        "reason": "Existing purchase e-invoice receiving, not EDI order exchange.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Covers receiving e-invoices in purchasing, not EDI order exchange.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/Australia/how-to-au-einvoice.md@35d0a52097a28558": {
         "verdict": "drop",
         "reason": "Australian e-invoicing localization.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/Denmark/ui-extensions-oioubl.md@fca2029c672fcdb5": {
         "verdict": "drop",
-        "reason": "Danish OIOUBL invoicing, a different capability.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Danish OIOUBL invoicing extension.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-smb-docs/business-central/purchasing-how-to-receive-and-convert-electronic-documents.md@3a1c6efe0ed2277c": {
         "verdict": "drop",
         "reason": "Legacy receiving of PEPPOL invoices.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "docs/learn-smb-docs/business-central/sales-how-to-send-electronic-documents.md@ba45b6374806874a": {
         "verdict": "drop",
         "reason": "Legacy sending of PEPPOL invoices.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "at": "2026-12-19T01:01:13.585Z"
       },
-      "video/07G7aC14Y_w#0@6ffab374fa16452e": {
+      "video/07G7aC14Y_w#0@a435fed3d053198a": {
         "verdict": "keep",
-        "reason": "Introduces EDI exchange of orders through the e-documents framework.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Announces EDI order exchange built on the e-documents framework.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
-      "video/07G7aC14Y_w#1@6ffab374fa16452e": {
+      "video/07G7aC14Y_w#1@a435fed3d053198a": {
         "verdict": "keep",
-        "reason": "Shows the purchase order EDI document type, which is part of order exchange.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Shows purchase orders being sent as EDI e-documents.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
-      "video/07G7aC14Y_w#12@6ffab374fa16452e": {
+      "video/07G7aC14Y_w#12@a435fed3d053198a": {
         "verdict": "keep",
-        "reason": "Shows navigation links between EDI purchase orders and the sales orders they create.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Shows the linkage between EDI purchase orders and the sales orders they create.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
-      "video/07G7aC14Y_w#2@6ffab374fa16452e": {
+      "video/07G7aC14Y_w#2@a435fed3d053198a": {
         "verdict": "keep",
-        "reason": "Shows a sales order being created automatically from an incoming EDI purchase order.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Shows sales orders being created automatically from incoming EDI purchase orders.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
-      "video/07G7aC14Y_w#3@6ffab374fa16452e": {
+      "video/07G7aC14Y_w#3@a435fed3d053198a": {
         "verdict": "keep",
-        "reason": "Shows the order response step of EDI order exchange.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Shows the order response step of the EDI order exchange.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
-      "video/07G7aC14Y_w#4@6ffab374fa16452e": {
+      "video/07G7aC14Y_w#4@a435fed3d053198a": {
         "verdict": "keep",
-        "reason": "Shows sending remittance advice, which the feature names.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Shows sending remittance advice, which the feature explicitly includes.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
-      "video/07G7aC14Y_w#5@6ffab374fa16452e": {
+      "video/07G7aC14Y_w#5@a435fed3d053198a": {
         "verdict": "keep",
-        "reason": "Shows a setting for the inbound/outbound direction of EDI documents.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Shows the inbound/outbound direction setting for EDI exchanges.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
-      "video/07G7aC14Y_w#6@6ffab374fa16452e": {
+      "video/07G7aC14Y_w#6@a435fed3d053198a": {
         "verdict": "keep",
-        "reason": "Shows electronic identifiers used to match buyers and sellers in EDI.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Shows electronic identifier setup used for EDI matching.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
-      "video/07G7aC14Y_w#7@6ffab374fa16452e": {
+      "video/07G7aC14Y_w#7@a435fed3d053198a": {
         "verdict": "keep",
         "reason": "Shows item reference matching for EDI exchanges.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "at": "2026-12-19T01:01:13.585Z"
       },
-      "video/07G7aC14Y_w#8@6ffab374fa16452e": {
+      "video/07G7aC14Y_w#8@a435fed3d053198a": {
         "verdict": "keep",
-        "reason": "Shows the log for each EDI exchange.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Shows logging of each EDI exchange.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
-      "video/07G7aC14Y_w#9@6ffab374fa16452e": {
+      "video/07G7aC14Y_w#9@a435fed3d053198a": {
         "verdict": "keep",
-        "reason": "Shows Peppol as the underlying format for EDI exchange.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Explains that the Peppol format underlies EDI exchange, as the feature describes.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/gVjrKPHlrgM#2@e1be53a19e117b49": {
         "verdict": "drop",
-        "reason": "ZUGFeRD format, a different capability.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "ZUGFeRD format is a different capability.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/gVjrKPHlrgM#3@e1be53a19e117b49": {
         "verdict": "drop",
-        "reason": "ZUGFeRD inbound processing, a different capability.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "ZUGFeRD inbound processing is a different capability.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/hba7KVWrIwY#0@ad901bf414543abf": {
         "verdict": "drop",
-        "reason": "Earlier connectors feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older connectors feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/hba7KVWrIwY#5@ad901bf414543abf": {
         "verdict": "drop",
-        "reason": "Earlier Peppol invoicing format, not EDI.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older Peppol format showcase, not EDI.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/hba7KVWrIwY#7@ad901bf414543abf": {
         "verdict": "drop",
-        "reason": "Avalara integration, a different feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Avalara integration is a different capability.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/hba7KVWrIwY#8@ad901bf414543abf": {
         "verdict": "drop",
-        "reason": "Earlier document sending profile feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older document sending profile feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/hba7KVWrIwY#9@ad901bf414543abf": {
         "verdict": "drop",
-        "reason": "Earlier scheduled import feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older scheduled import feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/hL4PUhjyhNY#1@60eda977e3628143": {
         "verdict": "drop",
-        "reason": "Earlier Peppol invoicing format availability.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older global Peppol format, not EDI.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/hL4PUhjyhNY#2@60eda977e3628143": {
         "verdict": "drop",
         "reason": "German localization.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/hL4PUhjyhNY#3@60eda977e3628143": {
         "verdict": "drop",
-        "reason": "German localization.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "German-specific field requirement.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/hL4PUhjyhNY#4@60eda977e3628143": {
         "verdict": "drop",
-        "reason": "German localization.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "German-specific customer card setting.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/hL4PUhjyhNY#5@60eda977e3628143": {
         "verdict": "drop",
-        "reason": "Spanish localization.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Spanish invoicing format.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/hL4PUhjyhNY#6@60eda977e3628143": {
         "verdict": "drop",
-        "reason": "Spanish localization.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Spanish credit memo requirement.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/hL4PUhjyhNY#7@60eda977e3628143": {
         "verdict": "drop",
-        "reason": "Australia/New Zealand localization.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Australia and New Zealand localization.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/hL4PUhjyhNY#8@60eda977e3628143": {
         "verdict": "drop",
-        "reason": "PDF/A support, a different feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "PDF/A support is a different capability.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/hL4PUhjyhNY#9@60eda977e3628143": {
         "verdict": "drop",
-        "reason": "Connectors, a different feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older connectors feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/kAFdLxb2ghc#0@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Earlier core app.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Introduction of the older e-documents core app.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/kAFdLxb2ghc#1@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Earlier access point integration.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older access point integration app.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/kAFdLxb2ghc#10@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Earlier workflow automation.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older workflow automation feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/kAFdLxb2ghc#11@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Earlier line matching feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older line matching feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/kAFdLxb2ghc#13@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Earlier purchase order update feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older purchase order update feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/kAFdLxb2ghc#14@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Earlier sales invoice export.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older sales invoice export feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/kAFdLxb2ghc#16@bf7dce2ae3450790": {
         "verdict": "drop",
         "reason": "General framework extensibility.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/kAFdLxb2ghc#17@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "General format interface.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older format interface.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/kAFdLxb2ghc#18@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "General integration interface.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older integration interface.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/kAFdLxb2ghc#2@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Earlier data exchange definition feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older data exchange definition feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/kAFdLxb2ghc#23@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "General audit trail.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older audit trail feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/kAFdLxb2ghc#26@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Dashboard, a different feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older dashboard feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/kAFdLxb2ghc#8@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "General framework introduction from an earlier release.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "General introduction of the original framework.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/kAFdLxb2ghc#9@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Earlier Peppol invoicing service.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older Peppol service feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/QGIr_XPp8lk#0@19e7b6e06b0b453d": {
         "verdict": "drop",
-        "reason": "Interface changes, a different feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Developer interface change, not EDI.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/QGIr_XPp8lk#1@19e7b6e06b0b453d": {
         "verdict": "drop",
-        "reason": "Interface changes, a different feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Developer interface change, not EDI.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/QGIr_XPp8lk#2@19e7b6e06b0b453d": {
         "verdict": "drop",
-        "reason": "Interface changes, a different feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Developer interface change, not EDI.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/QGIr_XPp8lk#3@19e7b6e06b0b453d": {
         "verdict": "drop",
-        "reason": "Interface changes, a different feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Developer interface change, not EDI.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/QGIr_XPp8lk#4@19e7b6e06b0b453d": {
         "verdict": "drop",
-        "reason": "Interface changes, a different feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Developer interface change, not EDI.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/QGIr_XPp8lk#5@19e7b6e06b0b453d": {
         "verdict": "drop",
-        "reason": "Error handling improvements, a different feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Error handling improvement, not EDI.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/QGIr_XPp8lk#6@19e7b6e06b0b453d": {
         "verdict": "drop",
-        "reason": "Interface changes, a different feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Developer interface change, not EDI.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/QGIr_XPp8lk#7@19e7b6e06b0b453d": {
         "verdict": "drop",
-        "reason": "Interface changes, a different feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Developer interface change, not EDI.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/QGIr_XPp8lk#8@19e7b6e06b0b453d": {
         "verdict": "drop",
         "reason": "Avalara connector update.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/S5Xw-b8YF-c#0@b736e10676eef3c3": {
         "verdict": "drop",
-        "reason": "E-document APIs, a different feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "E-documents APIs are a different feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/S5Xw-b8YF-c#2@b736e10676eef3c3": {
         "verdict": "drop",
-        "reason": "API feature, a different feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "API feature, not EDI.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/S5Xw-b8YF-c#3@b736e10676eef3c3": {
         "verdict": "drop",
-        "reason": "Business events, a different feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Business events feature, not EDI.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/tCmDKBszA1w#0@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Earlier core app.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Introduction of the older core app.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/tCmDKBszA1w#1@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Earlier e-invoicing introduction.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older e-invoicing introduction.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/tCmDKBszA1w#10@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Earlier workflow feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older workflow feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/tCmDKBszA1w#12@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Earlier status tracking.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older status tracking feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/tCmDKBszA1w#13@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Earlier manual actions.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older manual actions feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/tCmDKBszA1w#14@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Earlier invoice receiving through a background job.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older background receiving feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/tCmDKBszA1w#15@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Earlier purchase invoice import.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older purchase invoice import feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/tCmDKBszA1w#18@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Earlier sales e-invoicing.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older sales e-invoice feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/tCmDKBszA1w#19@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Earlier credit memo handling.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older credit memo handling.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/tCmDKBszA1w#5@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Earlier messaging system for invoicing.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older access point messaging concept.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/tCmDKBszA1w#9@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "General service setup.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Older service setup feature.",
+        "at": "2026-12-19T01:01:13.585Z"
       },
       "video/zy-Tg9bBtHc#1@ad959670b89569e5": {
         "verdict": "drop",
-        "reason": "E-transfer shipments, a different feature.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "E-transfer shipments is a different extension of the framework.",
+        "at": "2026-12-19T01:01:13.585Z"
       }
     },
     "573306": {
@@ -1820,68 +1820,68 @@
     "573316": {
       "docs/learn-devitpro/dev-itpro/administration/telemetry-table-index-trace.md@575e7e33bd95bba1": {
         "verdict": "drop",
-        "reason": "Covers telemetry for index enable/disable events, not the client capability to turn SIFT indexes on or off.",
-        "at": "2026-12-18T01:01:18.079Z"
+        "reason": "Covers telemetry for index lifecycle events, not turning SIFT indexes on or off in the client.",
+        "at": "2026-12-19T01:01:04.056Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-ncci-performance.md@8a71ccefd6e44dce": {
         "verdict": "drop",
-        "reason": "About evaluating nonclustered columnstore indexes; it only mentions SIFT configuration in passing.",
-        "at": "2026-12-18T01:01:18.079Z"
+        "reason": "A general guide to NCCI performance that only mentions SIFT configuration in passing.",
+        "at": "2026-12-19T01:01:04.056Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-sift-performance.md@c01166c049c1ec99": {
         "verdict": "drop",
-        "reason": "General SIFT design and the AL MaintainSIFTIndex property, not turning SIFT on or off in the application.",
-        "at": "2026-12-18T01:01:18.079Z"
+        "reason": "General guidance on designing SIFT and the AL MaintainSIFTIndex property, not toggling SIFT in the application.",
+        "at": "2026-12-19T01:01:04.056Z"
       },
-      "video/1x3QyBX3swg#0@3bafd5ef1edf2247": {
+      "video/1x3QyBX3swg#0@8fe3d677cfd081bc": {
         "verdict": "drop",
-        "reason": "Describes the earlier hidden Index Management page for regular indexes, not SIFT toggling.",
-        "at": "2026-12-18T01:01:18.079Z"
+        "reason": "Describes the earlier index management page for regular indexes and never mentions SIFT.",
+        "at": "2026-12-19T01:01:04.056Z"
       },
-      "video/1x3QyBX3swg#1@3bafd5ef1edf2247": {
+      "video/1x3QyBX3swg#1@8fe3d677cfd081bc": {
         "verdict": "drop",
-        "reason": "Earlier enable/disable for regular indexes; SIFT is not mentioned.",
-        "at": "2026-12-18T01:01:18.079Z"
+        "reason": "Shows the earlier enable/disable for regular indexes, not SIFT indexes.",
+        "at": "2026-12-19T01:01:04.056Z"
       },
-      "video/1x3QyBX3swg#2@3bafd5ef1edf2247": {
+      "video/1x3QyBX3swg#2@8fe3d677cfd081bc": {
         "verdict": "drop",
-        "reason": "Per-company management of regular indexes from the earlier release; SIFT is not mentioned.",
-        "at": "2026-12-18T01:01:18.079Z"
+        "reason": "Covers per-company management of regular indexes from the earlier release, not SIFT.",
+        "at": "2026-12-19T01:01:04.056Z"
       },
       "video/2u5_F9Ztt7U#4@39d5ad1e3b40cdf9": {
         "verdict": "drop",
-        "reason": "General index usage insights; nothing about SIFT indexes.",
-        "at": "2026-12-18T01:01:18.079Z"
+        "reason": "Covers index usage insights in general, not turning SIFT indexes on or off.",
+        "at": "2026-12-19T01:01:04.056Z"
       },
       "video/bVPFIhkvZEA#0@842f3879d1936592": {
         "verdict": "keep",
-        "reason": "Directly announces that administrators can turn SIFT indexes on or off from the Business Central client.",
-        "at": "2026-12-18T01:01:18.079Z"
+        "reason": "Directly announces turning SIFT indexes on or off from the Business Central client.",
+        "at": "2026-12-19T01:01:04.056Z"
       },
       "video/bVPFIhkvZEA#1@842f3879d1936592": {
-        "verdict": "drop",
-        "reason": "Describes the existing Index Management page and its statistics without mentioning SIFT toggling.",
-        "at": "2026-12-18T01:01:18.079Z"
+        "verdict": "keep",
+        "reason": "This segment of the SIFT feature video demonstrates the Index Management page where administrators make the toggle.",
+        "at": "2026-12-19T01:01:04.056Z"
       },
       "video/bVPFIhkvZEA#2@842f3879d1936592": {
         "verdict": "keep",
-        "reason": "Shows the new index type column that tells SIFT indexes apart from secondary keys, which is part of the SIFT management experience.",
-        "at": "2026-12-18T01:01:18.079Z"
+        "reason": "Shows the new index type classification that identifies SIFT indexes in index management.",
+        "at": "2026-12-19T01:01:04.056Z"
       },
       "video/bVPFIhkvZEA#3@842f3879d1936592": {
-        "verdict": "drop",
-        "reason": "Company-level control of indexes in general, with no specific mention of SIFT.",
-        "at": "2026-12-18T01:01:18.079Z"
+        "verdict": "keep",
+        "reason": "This segment of the SIFT video demonstrates company-level enable/disable as part of the feature.",
+        "at": "2026-12-19T01:01:04.056Z"
       },
       "video/bVPFIhkvZEA#5@842f3879d1936592": {
         "verdict": "keep",
-        "reason": "Explains that disabling a SIFT takes effect immediately while enabling waits for the next overnight maintenance cycle.",
-        "at": "2026-12-18T01:01:18.079Z"
+        "reason": "Explains how disabling and enabling a SIFT index behaves: disabling is immediate and enabling is deferred.",
+        "at": "2026-12-19T01:01:04.056Z"
       },
       "video/IAacWsvav1E#2@c16510166e903e32": {
         "verdict": "drop",
-        "reason": "Earlier runtime toggle for regular indexes (2026 release wave 1), not SIFT indexes.",
-        "at": "2026-12-18T01:01:18.079Z"
+        "reason": "Describes the earlier 2026 release wave 1 toggle for regular indexes and does not mention SIFT.",
+        "at": "2026-12-19T01:01:04.056Z"
       }
     },
     "573317": {
@@ -2450,110 +2450,100 @@
     "573326": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-report-layout-declaration.md@b83f78298b17611c": {
         "verdict": "keep",
-        "reason": "Documents the DefaultHeaderFooterPart property and composite Word layouts with header/footer parts, the AL side of this feature.",
-        "at": "2026-12-12T01:03:07.036Z"
+        "reason": "It documents the DefaultHeaderFooterPart property and the header/footer parts of composite Word layouts, which is the developer side of this feature.",
+        "at": "2026-12-19T01:00:57.917Z"
       },
       "docs/learn-smb-docs/business-central/quick-start-reports-and-documents.md@3948d8b333cce10d": {
         "verdict": "drop",
-        "reason": "A general quick start on reports and layouts with no mention of reusable header/footer layouts.",
-        "at": "2026-12-12T01:03:07.036Z"
+        "reason": "It's a general quick start on reports and layouts with no mention of reusable header/footer layouts.",
+        "at": "2026-12-19T01:00:57.917Z"
       },
       "docs/learn-smb-docs/business-central/ui-get-started-layouts.md@eb24ffab05a007dc": {
         "verdict": "keep",
-        "reason": "Lists header/footer layouts and reusable themes as part of creating report layouts.",
-        "at": "2026-12-12T01:03:07.036Z"
+        "reason": "It lists header/footer layouts and reusable themes among the layout capabilities it covers.",
+        "at": "2026-12-19T01:00:57.917Z"
       },
       "docs/learn-smb-docs/business-central/ui-manage-report-layouts.md@b69c200c99099b4f": {
         "verdict": "keep",
-        "reason": "Describes composite layouts that combine reusable themes and headers.",
-        "at": "2026-12-12T01:03:07.036Z"
+        "reason": "It describes composite layouts that combine reusable themes and headers, which is the composable layouts feature.",
+        "at": "2026-12-19T01:00:57.917Z"
       },
       "docs/learn-smb-docs/business-central/ui-set-report-layout.md@8af529c009f2c971": {
         "verdict": "keep",
-        "reason": "Covers header/footer layouts, composite branding and per-company defaults in layout selection.",
-        "at": "2026-12-12T01:03:07.036Z"
+        "reason": "Its features include header/footer layouts and composite branding as part of choosing which layout a report uses.",
+        "at": "2026-12-19T01:00:57.917Z"
       },
       "docs/learn-smb-docs/business-central/ui-set-up-report-themes-header-footer-layouts.md@94db52fcdd96d7b2": {
         "verdict": "keep",
-        "reason": "Directly documents setting up header/footer layouts, with priority levels running from layout-specific to global defaults.",
-        "at": "2026-12-12T01:03:07.036Z"
+        "reason": "It directly covers setting up reusable header/footer layouts with priority levels from global and company defaults down to layout-specific settings.",
+        "at": "2026-12-19T01:00:57.917Z"
       },
-      "video/-vdhfNMNZQk#0@b4bdbdd3ea35ccc1": {
+      "video/-vdhfNMNZQk#0@484bb18a1442bce0": {
         "verdict": "keep",
-        "reason": "Introduces composite layouts in which header/footer layouts are reusable components applied across reports.",
-        "at": "2026-12-12T01:03:07.036Z"
+        "reason": "The video introduces splitting layouts into reusable header-footer and theme components that can be applied across reports.",
+        "at": "2026-12-19T01:00:57.917Z"
       },
-      "video/-vdhfNMNZQk#1@b4bdbdd3ea35ccc1": {
-        "verdict": "drop",
-        "reason": "Only explains the body layout and says nothing about applying headers/footers.",
-        "at": "2026-12-12T01:03:07.036Z"
-      },
-      "video/-vdhfNMNZQk#3@b4bdbdd3ea35ccc1": {
+      "video/-vdhfNMNZQk#3@484bb18a1442bce0": {
         "verdict": "keep",
-        "reason": "Shows header/footer layouts being applied at runtime, set at global, company, report or layout level.",
-        "at": "2026-12-12T01:03:07.036Z"
+        "reason": "The video shows header-footer layouts being applied at global, company, report or layout level.",
+        "at": "2026-12-19T01:00:57.917Z"
       },
-      "video/-vdhfNMNZQk#4@b4bdbdd3ea35ccc1": {
+      "video/-vdhfNMNZQk#4@484bb18a1442bce0": {
         "verdict": "keep",
-        "reason": "Explains the layered defaults for header/footer layouts at global, company, report and layout level.",
-        "at": "2026-12-12T01:03:07.036Z"
-      },
-      "video/G0avZpiDFtI#11@6046aebc307e389f": {
-        "verdict": "drop",
-        "reason": "Describes PDF post-processing, which is a different capability.",
-        "at": "2026-12-12T01:03:07.036Z"
+        "reason": "The video explains the layered defaults for header-footer layouts at global, company, report and layout level.",
+        "at": "2026-12-19T01:00:57.917Z"
       }
     },
     "573327": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-report-layout-declaration.md@b83f78298b17611c": {
         "verdict": "keep",
         "reason": "Documents the AL side of composite Word layouts: theme parts and the DefaultThemePart property.",
-        "at": "2026-12-12T01:03:06.618Z"
+        "at": "2026-12-19T01:00:48.217Z"
       },
       "docs/learn-smb-docs/business-central/ui-manage-report-layouts.md@b69c200c99099b4f": {
         "verdict": "keep",
         "reason": "Describes composite layouts that combine reusable themes, which is the capability this feature adds.",
-        "at": "2026-12-12T01:03:06.618Z"
+        "at": "2026-12-19T01:00:48.217Z"
       },
       "docs/learn-smb-docs/business-central/ui-set-report-layout.md@8af529c009f2c971": {
         "verdict": "keep",
         "reason": "Covers theme assignment and composite branding when setting the layout a report uses.",
-        "at": "2026-12-12T01:03:06.618Z"
+        "at": "2026-12-19T01:00:48.217Z"
       },
       "docs/learn-smb-docs/business-central/ui-set-up-report-themes-header-footer-layouts.md@94db52fcdd96d7b2": {
         "verdict": "keep",
         "reason": "Explains setting up report themes, with defaults resolved from layout-specific up to global level.",
-        "at": "2026-12-12T01:03:06.618Z"
+        "at": "2026-12-19T01:00:48.217Z"
       },
-      "video/-vdhfNMNZQk#0@b4bdbdd3ea35ccc1": {
+      "video/-vdhfNMNZQk#0@484bb18a1442bce0": {
         "verdict": "keep",
         "reason": "Introduces composite layouts with themes as reusable branding parts.",
-        "at": "2026-12-12T01:03:06.618Z"
+        "at": "2026-12-19T01:00:48.217Z"
       },
-      "video/-vdhfNMNZQk#2@b4bdbdd3ea35ccc1": {
+      "video/-vdhfNMNZQk#2@484bb18a1442bce0": {
         "verdict": "keep",
         "reason": "Demonstrates applying themes to body layouts at runtime.",
-        "at": "2026-12-12T01:03:06.618Z"
+        "at": "2026-12-19T01:00:48.217Z"
       },
-      "video/-vdhfNMNZQk#4@b4bdbdd3ea35ccc1": {
+      "video/-vdhfNMNZQk#4@484bb18a1442bce0": {
         "verdict": "keep",
         "reason": "Shows theme defaults at the global, company, report and layout levels.",
-        "at": "2026-12-12T01:03:06.618Z"
+        "at": "2026-12-19T01:00:48.217Z"
       },
       "video/9ZmmQEpPyB4#0@09cd6d40b87f2700": {
         "verdict": "drop",
         "reason": "Describes the older 2024 Office-themeable layouts, not composite report themes.",
-        "at": "2026-12-12T01:03:06.618Z"
+        "at": "2026-12-19T01:00:48.217Z"
       },
       "video/9ZmmQEpPyB4#2@09cd6d40b87f2700": {
         "verdict": "drop",
         "reason": "About watermarks in Word layouts, a different capability.",
-        "at": "2026-12-12T01:03:06.618Z"
+        "at": "2026-12-19T01:00:48.217Z"
       },
       "video/V8CSor5qBRE#7@54e96bd21214fb5a": {
         "verdict": "drop",
         "reason": "Describes the 2024 practice of applying Office themes inside Word layouts, not composite theme parts.",
-        "at": "2026-12-12T01:03:06.618Z"
+        "at": "2026-12-19T01:00:48.217Z"
       }
     },
     "573328": {
@@ -2740,100 +2730,100 @@
       }
     },
     "573332": {
-      "docs/learn-devitpro/dev-itpro/performance/performance-developer.md@fe5efd1826ac81ad": {
-        "verdict": "drop",
-        "reason": "General AL performance article index (versions up to 2023) with no description of storing extension fields in the base table.",
-        "at": "2026-11-30T14:55:02.370Z"
-      },
-      "video/1x3QyBX3swg#19@a139808ee668f539": {
+      "video/1x3QyBX3swg#18@8fe3d677cfd081bc": {
         "verdict": "keep",
-        "reason": "Describes merging extension fields so inserts go from two SQL inserts to one with no joins, which is this feature's runtime speed gain.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Describes the version 29 change that merges extension fields back into the base table.",
+        "at": "2026-12-19T01:00:59.133Z"
+      },
+      "video/1x3QyBX3swg#19@8fe3d677cfd081bc": {
+        "verdict": "keep",
+        "reason": "Explains the faster runtime operations that come from merging extension fields into one table.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/a1LQ3-SCtPE#0@6f1a982f8542aa47": {
         "verdict": "drop",
-        "reason": "Describes the older companion-table model (one extra table for all extensions), not storing fields in the base table.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Describes the older 2023 single companion table model, not storing all fields in the base table.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/a1LQ3-SCtPE#1@6f1a982f8542aa47": {
         "verdict": "drop",
-        "reason": "Delete speed gains come from the older companion-table model.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Delete speed gains come from the older companion table model.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/a1LQ3-SCtPE#13@6f1a982f8542aa47": {
         "verdict": "drop",
-        "reason": "AutoIncrement optimization is a different capability.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "An unrelated autoincrement optimization.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/a1LQ3-SCtPE#14@6f1a982f8542aa47": {
         "verdict": "drop",
-        "reason": "SetRange SQL query optimization is a different capability.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "An unrelated SetRange query optimization.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/a1LQ3-SCtPE#2@6f1a982f8542aa47": {
         "verdict": "drop",
-        "reason": "Insert speed gains come from the older companion-table model.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Insert speed gains come from the older companion table model.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/a1LQ3-SCtPE#3@6f1a982f8542aa47": {
         "verdict": "drop",
-        "reason": "Modify speed gains come from the older companion-table schema.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Modify speed gains come from the older companion table model.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/a1LQ3-SCtPE#4@6f1a982f8542aa47": {
         "verdict": "drop",
-        "reason": "Read speed gains come from the older companion-table model.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Read speed gains come from the older companion table model.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/a1LQ3-SCtPE#5@6f1a982f8542aa47": {
         "verdict": "drop",
-        "reason": "Database size reduction comes from the older companion-table model.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Database size savings come from the older companion table model.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/a1LQ3-SCtPE#6@6f1a982f8542aa47": {
         "verdict": "drop",
-        "reason": "Version 23 cloud migration support is for the companion-table schema, not this feature.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Cloud migration support was for the version 23 companion schema, not this feature.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/a1LQ3-SCtPE#7@6f1a982f8542aa47": {
         "verdict": "drop",
-        "reason": "Database views for ETL tools relate to the version 23 companion schema.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Database views were for the older version 23 companion schema.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/a1LQ3-SCtPE#8@6f1a982f8542aa47": {
         "verdict": "drop",
-        "reason": "SetLoadFields guidance in the context of the older companion schema.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "SetLoadFields advice applies to the older companion schema, not this feature.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/PZVTTem-nZw#0@b3ef057062462114": {
         "verdict": "keep",
-        "reason": "Explains that in BC29 extension fields are combined into one SQL table with the base table, for better performance.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "States that BC29 stores table extension fields in a single SQL table with the base table.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/PZVTTem-nZw#3@b3ef057062462114": {
         "verdict": "drop",
-        "reason": "Describes the older BC24-era compact storage in a single extra table per base table.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Describes the older BC24-era companion table storage.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/qABlX4AL3GM#0@99158a65803ff117": {
         "verdict": "keep",
-        "reason": "Explains that BC29 stores extension fields in the same table as the base table, replacing companion tables.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Announces that BC29 stores table extension fields in the same table as the base table.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/qABlX4AL3GM#2@99158a65803ff117": {
         "verdict": "keep",
-        "reason": "Describes faster data loading because all fields are now stored in a single table.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Explains the faster data loading from storing all fields in a single table.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/Sh3ySQSTw-o#3@ab5f899d72a2f29f": {
         "verdict": "keep",
-        "reason": "Announces the zero-join model where extension fields are stored on the base table.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Describes the zero-join model that stores extension fields on the base table.",
+        "at": "2026-12-19T01:00:59.133Z"
       },
       "video/Sh3ySQSTw-o#4@ab5f899d72a2f29f": {
         "verdict": "keep",
-        "reason": "Shows the speed gains on database operations that come from removing joins under the new model.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Reports the performance gains from the new table extension data model.",
+        "at": "2026-12-19T01:00:59.133Z"
       }
     },
     "573333": {
@@ -3093,108 +3083,103 @@
     "573335": {
       "docs/learn-devitpro/dev-itpro/administration/scheduled-performance-profiler-overview.md@ce3aa440da046452": {
         "verdict": "keep",
-        "reason": "The scheduled profiler Learn page lists AI agent profiling and MCP server integration as features.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "The profiler Learn page for version 29 lists AI agent profiling and MCP server integration as features.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-al-tool.md@93a59715cb771090": {
         "verdict": "keep",
-        "reason": "ALTool reference documents the performance profiling MCP proxy that lets agents profile sessions.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "The ALTool reference documents the performance profiling MCP proxy that agents use to profile.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
-      "video/0qt0Zy9ZsRo#0@f7a08b919f138d59": {
+      "video/0qt0Zy9ZsRo#0@aee2e1dc319d3c74": {
         "verdict": "drop",
-        "reason": "Describes the older interactive in-client profiler, not agent-driven profiling.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "This shows the older in-client profiler from 2024, with no AI agent involved.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
-      "video/0qt0Zy9ZsRo#1@f7a08b919f138d59": {
+      "video/0qt0Zy9ZsRo#1@aee2e1dc319d3c74": {
         "verdict": "drop",
-        "reason": "Describes 2024 scheduled profiles without any AI agent involvement.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "This describes the older scheduled profiles capability from 2024, not agent-driven profiling.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
-      "video/0qt0Zy9ZsRo#2@f7a08b919f138d59": {
+      "video/0qt0Zy9ZsRo#2@aee2e1dc319d3c74": {
         "verdict": "drop",
-        "reason": "Shows how to set up a profile schedule by hand, which is an older capability.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "This shows setting up a profile schedule by hand in the 2024 release, with no agent involved.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
-      "video/0qt0Zy9ZsRo#3@f7a08b919f138d59": {
+      "video/0qt0Zy9ZsRo#3@aee2e1dc319d3c74": {
         "verdict": "drop",
-        "reason": "Shows the Performance Profiles page in general, not agent profiling.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "This shows the older performance profiles page, with no agent involved.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
-      "video/0qt0Zy9ZsRo#4@f7a08b919f138d59": {
+      "video/0qt0Zy9ZsRo#4@aee2e1dc319d3c74": {
         "verdict": "drop",
-        "reason": "Shows call tree analysis in the existing profiler, not agent-driven analysis.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "This shows manual call tree analysis from the 2024 release, not analysis done by an agent.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
       "video/D_Lur52IrIg#15@53a30169fbe30361": {
         "verdict": "keep",
-        "reason": "Announces that coding agents can capture performance profiles through MCP tools without an active debugging session.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "It says coding agents can capture performance profiles through MCP tools without an active debugging session.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
       "video/D_Lur52IrIg#16@53a30169fbe30361": {
         "verdict": "keep",
-        "reason": "Demonstrates the profiling MCP proxy that lets agents start and monitor profiling.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "It shows the profiling MCP proxy that lets agents start and monitor profiling.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
       "video/D_Lur52IrIg#17@53a30169fbe30361": {
         "verdict": "drop",
-        "reason": "Covers the snapshot recording MCP proxy, which is a different capability from profiling.",
-        "at": "2026-12-15T00:55:25.890Z"
-      },
-      "video/M1S2_bgLd3Q#13@b48a0d1bb3ed1101": {
-        "verdict": "drop",
-        "reason": "Covers SQL call information in profiles from 2025, an older feature with no agent involvement.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "It covers the snapshot recording proxy, which is a different capability from profiling.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
       "video/mBU2Iu0urw8#13@1d8c718331f4329d": {
         "verdict": "drop",
-        "reason": "Covers MCP troubleshooting tools during debugging sessions, not profiling.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "It covers troubleshooting tools during debugging sessions, not agent-scheduled profiling.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
       "video/mBU2Iu0urw8#20@1d8c718331f4329d": {
         "verdict": "drop",
-        "reason": "Covers agent access to database statistics while debugging, not profiling capture.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "Database statistics access inside a debugging session is a different capability from profiling.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
       "video/mBU2Iu0urw8#21@1d8c718331f4329d": {
         "verdict": "drop",
-        "reason": "Covers agent stack trace analysis in the debugger, not performance profiling.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "Stack frame and variable analysis while debugging is not profiling.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
       "video/mBU2Iu0urw8#8@1d8c718331f4329d": {
         "verdict": "drop",
-        "reason": "General overview of MCP servers for AL development, too broad to tie to this feature.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "It is a general overview of MCP servers for AL development.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
       "video/MNwTt06ZxwY#21@479041a494d87db7": {
         "verdict": "drop",
-        "reason": "Covers AI evaluation tools for testing agents, which is unrelated to profiling.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "AI evaluation tools for agents are unrelated to performance profiling.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
       "video/MNwTt06ZxwY#30@479041a494d87db7": {
         "verdict": "drop",
-        "reason": "Covers an agent test toolkit extension, which is unrelated to profiling.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "The evaluation toolkit extension is unrelated to profiling.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
       "video/MNwTt06ZxwY#31@479041a494d87db7": {
         "verdict": "drop",
-        "reason": "Covers an agent test library, which is unrelated to profiling.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "The agent test library is unrelated to profiling.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
       "video/UFLo2XGGS14#0@9a29ae3529dd40c9": {
         "verdict": "keep",
-        "reason": "Describes an AI-guided workflow in which the agent coordinates profiling to investigate production problems.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "It describes the agentic loop in which an agent coordinates profiling to investigate production problems.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
       "video/UFLo2XGGS14#2@9a29ae3529dd40c9": {
         "verdict": "keep",
-        "reason": "Shows the AL tool acting as an MCP proxy that gives agents sampling profiling.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "It says the AL tool's MCP proxy enables sampling profiling for agents.",
+        "at": "2026-12-19T01:01:03.186Z"
       },
       "video/zQg48VT0crU#12@c7edd0a349fde963": {
         "verdict": "drop",
-        "reason": "Describes a developer's own custom MCP server, not Microsoft's feature.",
-        "at": "2026-12-15T00:55:25.890Z"
+        "reason": "It is a community-built custom MCP server, not the Microsoft feature.",
+        "at": "2026-12-19T01:01:03.186Z"
       }
     },
     "573336": {
@@ -4294,43 +4279,43 @@
     "573354": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-extension-advanced-example.md@910544607054113b": {
         "verdict": "drop",
-        "reason": "This is a general walkthrough for building an extension that mentions context-sensitive help, but it says nothing about reading app links through ModuleInfo.",
-        "at": "2026-12-12T01:03:04.532Z"
+        "reason": "This is a general sample-extension walkthrough that mentions context-sensitive help, but it says nothing about reading manifest links through ModuleInfo.",
+        "at": "2026-12-19T01:00:55.908Z"
       },
       "docs/learn-devitpro/dev-itpro/embedapps/embed-app-deployment-package.md@869b2aec291f73b1": {
         "verdict": "drop",
-        "reason": "This page covers manifest.json for embed app deployment packages, which is unrelated to ModuleInfo properties.",
-        "at": "2026-12-12T01:03:04.532Z"
+        "reason": "It covers manifest configuration for embed app deployment packages, which is a different topic from reading app links at runtime.",
+        "at": "2026-12-19T01:00:55.908Z"
       },
       "docs/learn-devitpro/dev-itpro/help/context-sensitive-help.md@5e655f0247fb4328": {
         "verdict": "drop",
-        "reason": "This page explains how to set help URLs in the app manifest, an older capability, not how to read them at runtime through ModuleInfo.",
-        "at": "2026-12-12T01:03:04.532Z"
+        "reason": "It explains how to set up help URLs in the manifest, an existing capability, and does not cover reading those links at runtime through ModuleInfo.",
+        "at": "2026-12-19T01:00:55.908Z"
       },
-      "video/-vCiEloR61U#0@99b25a8bd05b5d02": {
+      "video/-vCiEloR61U#0@60adb25567d041bc": {
         "verdict": "keep",
-        "reason": "It shows the new ModuleInfo property that returns the app's help link.",
-        "at": "2026-12-12T01:03:04.532Z"
+        "reason": "It demonstrates the new ModuleInfo property that returns an app's help link.",
+        "at": "2026-12-19T01:00:55.908Z"
       },
-      "video/-vCiEloR61U#1@99b25a8bd05b5d02": {
+      "video/-vCiEloR61U#1@60adb25567d041bc": {
         "verdict": "keep",
-        "reason": "It shows the new ModuleInfo property that returns the app's EULA link.",
-        "at": "2026-12-12T01:03:04.532Z"
+        "reason": "It demonstrates the new ModuleInfo property that returns an app's EULA link.",
+        "at": "2026-12-19T01:00:55.908Z"
       },
-      "video/-vCiEloR61U#2@99b25a8bd05b5d02": {
+      "video/-vCiEloR61U#2@60adb25567d041bc": {
         "verdict": "keep",
-        "reason": "It shows the new ModuleInfo property that returns the app's privacy statement link.",
-        "at": "2026-12-12T01:03:04.532Z"
+        "reason": "It demonstrates the new ModuleInfo property that returns an app's privacy statement link.",
+        "at": "2026-12-19T01:00:55.908Z"
       },
-      "video/-vCiEloR61U#3@99b25a8bd05b5d02": {
+      "video/-vCiEloR61U#3@60adb25567d041bc": {
         "verdict": "keep",
-        "reason": "It shows the new ModuleInfo property that returns the context-sensitive help URL in the user's locale.",
-        "at": "2026-12-12T01:03:04.532Z"
+        "reason": "It demonstrates the new ModuleInfo property that returns the context-sensitive help URL in the user's locale.",
+        "at": "2026-12-19T01:00:55.908Z"
       },
-      "video/-vCiEloR61U#4@99b25a8bd05b5d02": {
+      "video/-vCiEloR61U#4@60adb25567d041bc": {
         "verdict": "keep",
-        "reason": "It introduces the four new ModuleInfo properties that read app manifest metadata, which is this feature.",
-        "at": "2026-12-12T01:03:04.532Z"
+        "reason": "It introduces the four new ModuleInfo properties for reading app manifest metadata at runtime, which is this feature.",
+        "at": "2026-12-19T01:00:55.908Z"
       }
     },
     "573355": {
@@ -6553,118 +6538,108 @@
     "576789": {
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-27-1.md@9e780ad06df78933": {
         "verdict": "drop",
-        "reason": "Refers to the earlier 27.1 MCP server integration, not the expanded API and query access.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "Mentions the earlier 27.1 MCP server integration, not the API/query expansion.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-28-0.md@9c24868cf27faf7a": {
         "verdict": "drop",
-        "reason": "Generic release-overview mention of an enhanced MCP server without describing all-API or query support.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "Release overview listing only 'enhanced MCP server' is too general to tie to all-APIs or API query support.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
-      "video/0WAOtNaKjws#5@7b84cb59744f5d3c": {
+      "video/0WAOtNaKjws#5@2e9f1c299b6a572c": {
         "verdict": "drop",
-        "reason": "Describes MCP resources protocol support, a different enhancement.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "MCP resources protocol support is a different enhancement than exposing all APIs or API queries.",
+        "at": "2026-12-19T01:01:11.596Z"
+      },
+      "video/0WAOtNaKjws#6@2e9f1c299b6a572c": {
+        "verdict": "drop",
+        "reason": "Embedded file resources for large data sets is a different MCP enhancement.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/4HE3BBCcV84#0@c5fe2a2a532e1563": {
         "verdict": "keep",
-        "reason": "Announces API query support in the MCP server.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "Announces API query support in the MCP server for aggregations and analytics.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/4HE3BBCcV84#2@c5fe2a2a532e1563": {
         "verdict": "keep",
-        "reason": "Demonstrates selecting query as object type in MCP configuration with analytics API queries.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "Shows MCP configuration selecting query object type with analytics API queries.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/AMVAiPTfSrU#1@8e56bd0b31620b69": {
         "verdict": "drop",
-        "reason": "General description of the MCP server used by partners.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "General description of the MCP server for partner agents.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/C5cmG3sNjUg#0@a099f952caced881": {
         "verdict": "drop",
-        "reason": "Describes the original MCP server preview's API exposure, not the new all-Microsoft-APIs enhancement.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "Describes the original MCP server's built-in API exposure, not this update's expansion.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/GK6hM-nBYZk#1@927b08d956921338": {
         "verdict": "drop",
-        "reason": "General introduction of the MCP server from a previous wave.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "General mention of MCP server introduced in a previous wave.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/H5EuObmeF4o#1@61f95a0629a0e022": {
         "verdict": "drop",
-        "reason": "General 2025 wave 2 MCP server introduction.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "General 2025 wave 2 MCP server introduction, an older capability.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/IDYhxt-8ImI#23@ba769eb7ec4432c9": {
         "verdict": "drop",
-        "reason": "General Copilot Studio agents querying BC via MCP, not the specific enhancements.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "General Copilot Studio agents querying BC via MCP, not this feature's enhancements.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/iViHfCgL2L8#0@8dffa841e82d8436": {
         "verdict": "drop",
-        "reason": "Introductory description of the original MCP server.",
-        "at": "2026-12-17T01:01:26.376Z"
-      },
-      "video/LerAo-GGl8U#0@5a41f3a049d4ef06": {
-        "verdict": "drop",
-        "reason": "Admin MCP server is a different capability.",
-        "at": "2026-12-17T01:01:26.376Z"
-      },
-      "video/LerAo-GGl8U#8@5a41f3a049d4ef06": {
-        "verdict": "drop",
-        "reason": "Admin MCP server tool invocation, a different capability.",
-        "at": "2026-12-17T01:01:26.376Z"
-      },
-      "video/LerAo-GGl8U#9@5a41f3a049d4ef06": {
-        "verdict": "drop",
-        "reason": "Admin MCP server connection, a different capability.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "General introduction of the MCP server.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/rm-FstU_I80#0@05da79fce811fee5": {
         "verdict": "drop",
-        "reason": "General description of the MCP server.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "Generic description of the MCP server implementation.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/rm-FstU_I80#15@05da79fce811fee5": {
         "verdict": "drop",
-        "reason": "General agent queries via MCP, not API queries or all-API exposure.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "Natural language queries by agents, not API query objects or full API exposure.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/rm-FstU_I80#2@05da79fce811fee5": {
         "verdict": "drop",
-        "reason": "General MCP tools component explanation.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "Describes MCP tools component generally.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/rm-FstU_I80#22@05da79fce811fee5": {
         "verdict": "keep",
         "reason": "Shows the new capability to expose queries through MCP server configuration.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/rm-FstU_I80#23@05da79fce811fee5": {
         "verdict": "drop",
-        "reason": "Generic page/API selection in MCP configuration that existed before this enhancement.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "General page/API selection in MCP configuration, existing before this update.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/UIL8ej7mSKQ#6@4f8446f09d13e0af": {
         "verdict": "drop",
-        "reason": "General 2025 wave 2 MCP server introduction.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "General 2025 wave 2 MCP server announcement.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/V7NgFOIcGgM#4@b3bb1623a2426321": {
         "verdict": "drop",
-        "reason": "About Copilot Chat multi-source data, unrelated to MCP server enhancements.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "About Copilot Chat multi-source data, unrelated to MCP API expansion.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/zei-IszvYNU#0@6d39c72b87b567b3": {
         "verdict": "keep",
-        "reason": "Announces all Microsoft published APIs available in the MCP server.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "Announces all Microsoft published APIs now available in the MCP server.",
+        "at": "2026-12-19T01:01:11.596Z"
       },
       "video/zei-IszvYNU#2@6d39c72b87b567b3": {
         "verdict": "keep",
-        "reason": "Shows API groups for Microsoft APIs now available for MCP configuration, part of the all-APIs enhancement.",
-        "at": "2026-12-17T01:01:26.376Z"
+        "reason": "Shows API groups for configuring the newly available Microsoft APIs in MCP.",
+        "at": "2026-12-19T01:01:11.596Z"
       }
     },
     "576792": {
@@ -6781,130 +6756,130 @@
     "576815": {
       "docs/learn-devitpro/dev-itpro/administration/administration-center-api_app_management.md@12c23394d30f0b13": {
         "verdict": "keep",
-        "reason": "Admin center API reference documents PTE upload, install and scheduled installs.",
-        "at": "2026-12-13T01:04:09.080Z"
+        "reason": "API reference documents PTE upload, install and scheduled installs.",
+        "at": "2026-12-19T01:01:13.176Z"
       },
       "docs/learn-devitpro/dev-itpro/administration/telemetry-pte-upload-validation-trace.md@18e29d033fa79328": {
         "verdict": "drop",
-        "reason": "Upload validation telemetry is a different capability than admin center PTE upload/install.",
-        "at": "2026-12-13T01:04:09.080Z"
+        "reason": "Upload validation telemetry is a different capability from admin center PTE management.",
+        "at": "2026-12-19T01:01:13.176Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-deploy-tenant-customization.md@908d4537b09f54aa": {
         "verdict": "keep",
-        "reason": "Documents uploading and scheduling installation of PTE .app files through the Admin Center.",
-        "at": "2026-12-13T01:04:09.080Z"
+        "reason": "Documents uploading and scheduling PTE installation through the Admin Center.",
+        "at": "2026-12-19T01:01:13.176Z"
       },
       "video/_nmA6xJXKiY#0@0680efe64da6a600": {
         "verdict": "drop",
-        "reason": "Only viewing PTEs in admin center, the earlier 2025 wave 1 capability.",
-        "at": "2026-12-13T01:04:09.080Z"
+        "reason": "Viewing PTEs in the admin center is the earlier capability this feature builds on.",
+        "at": "2026-12-19T01:01:13.176Z"
       },
       "video/_nmA6xJXKiY#1@0680efe64da6a600": {
         "verdict": "drop",
-        "reason": "Querying installed extensions via API is the earlier capability, not upload/install.",
-        "at": "2026-12-13T01:04:09.080Z"
+        "reason": "Querying installed extensions via API is the older capability, not upload/install.",
+        "at": "2026-12-19T01:01:13.176Z"
       },
       "video/_nmA6xJXKiY#2@0680efe64da6a600": {
         "verdict": "drop",
-        "reason": "App filter dropdown belongs to the earlier PTE viewing feature.",
-        "at": "2026-12-13T01:04:09.080Z"
+        "reason": "App filter dropdown is an older viewing feature, not upload/install/schedule.",
+        "at": "2026-12-19T01:01:13.176Z"
       },
-      "video/22duXC6j_No#3@b09896ee42a0888d": {
+      "video/22duXC6j_No#3@41ac714f11b7b7c9": {
         "verdict": "drop",
-        "reason": "General app installation from admin center, not specifically PTE upload/install.",
-        "at": "2026-12-13T01:04:09.080Z"
+        "reason": "Describes general app installation from Admin Center without indicating PTE upload, likely the older global-app capability.",
+        "at": "2026-12-19T01:01:13.176Z"
       },
-      "video/22duXC6j_No#5@b09896ee42a0888d": {
+      "video/22duXC6j_No#5@41ac714f11b7b7c9": {
         "verdict": "drop",
-        "reason": "Uninstalling apps is the previously existing capability.",
-        "at": "2026-12-13T01:04:09.080Z"
+        "reason": "Uninstalling apps is an existing capability the feature explicitly predates.",
+        "at": "2026-12-19T01:01:13.176Z"
       },
       "video/3Xus5tm2xKI#0@f6ada0237cce85ee": {
         "verdict": "keep",
         "reason": "Directly shows PTE upload, install and update in the admin center.",
-        "at": "2026-12-13T01:04:09.080Z"
+        "at": "2026-12-19T01:01:13.176Z"
       },
       "video/3Xus5tm2xKI#1@f6ada0237cce85ee": {
         "verdict": "keep",
-        "reason": "Shows immediate or scheduled PTE installation options, a core part of the feature.",
-        "at": "2026-12-13T01:04:09.080Z"
+        "reason": "Shows immediate or scheduled PTE installation options.",
+        "at": "2026-12-19T01:01:13.176Z"
       },
       "video/3Xus5tm2xKI#3@f6ada0237cce85ee": {
         "verdict": "keep",
-        "reason": "Shows multiple scheduled PTE installations, part of scheduling and upcoming versions.",
-        "at": "2026-12-13T01:04:09.080Z"
+        "reason": "Shows scheduling multiple PTE installations, part of schedule management.",
+        "at": "2026-12-19T01:01:13.176Z"
       },
       "video/3Xus5tm2xKI#4@f6ada0237cce85ee": {
         "verdict": "keep",
-        "reason": "Cancelling scheduled PTE installs is part of the new schedule management.",
-        "at": "2026-12-13T01:04:09.080Z"
+        "reason": "Shows cancelling a scheduled PTE installation, part of managing scheduled installs.",
+        "at": "2026-12-19T01:01:13.176Z"
       },
       "video/3Xus5tm2xKI#5@f6ada0237cce85ee": {
         "verdict": "keep",
-        "reason": "Audit page of PTE install and scheduling operations is part of the new PTE lifecycle management.",
-        "at": "2026-12-13T01:04:09.080Z"
+        "reason": "Shows audit of PTE install and scheduling operations within the new management experience.",
+        "at": "2026-12-19T01:01:13.176Z"
       },
       "video/3Xus5tm2xKI#6@f6ada0237cce85ee": {
         "verdict": "keep",
-        "reason": "S2S permissions for admin center API PTE installation support the API automation part of the feature.",
-        "at": "2026-12-13T01:04:09.080Z"
+        "reason": "Explains simplified S2S permissions for orchestrating PTE installation via admin center APIs.",
+        "at": "2026-12-19T01:01:13.176Z"
       }
     },
     "576832": {
       "docs/learn-smb-docs/business-central/across-data-exchange.md@771a6926fe2ab76e": {
         "verdict": "drop",
-        "reason": "General overview of data exchange with no mention of French e-invoicing.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "General page on electronic data exchange with nothing specific to French e-invoicing.",
+        "at": "2026-12-19T01:01:08.168Z"
       },
       "docs/learn-smb-docs/business-central/across-how-to-set-up-a-document-exchange-service.md@ba3d8e6b05978d23": {
         "verdict": "drop",
-        "reason": "Covers the generic Tradeshift document exchange service, a different capability.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "Describes the older Tradeshift document exchange service, not the French e-invoicing feature.",
+        "at": "2026-12-19T01:01:08.168Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/France/electronic-reporting-france.md@abc6c58a9af1b9e1": {
         "verdict": "keep",
-        "reason": "Documents the French e-reporting e-document format, which is part of this feature.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "Documents the French e-reporting format that the feature uses for transactions reported through PDPs.",
+        "at": "2026-12-19T01:01:08.168Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/France/enable-electronic-invoicing-france.md@a43951203ca075e0": {
         "verdict": "keep",
-        "reason": "Documents French e-invoicing with Peppol BIS 3.0 and Factur-X, the core of this feature.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "Documents French e-invoicing with PEPPOL BIS 3.0 and Factur-X, for both sending and receiving.",
+        "at": "2026-12-19T01:01:08.168Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/France/france-local-functionality.md@804134ee4ac1d5e3": {
         "verdict": "keep",
-        "reason": "Lists French electronic invoicing (UBL 2.1 and Factur-X) and e-reporting for 2026 release wave 2.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "The France local functionality page explicitly lists e-invoicing (UBL 2.1 and Factur-X) and e-reporting for 2026 wave 2.",
+        "at": "2026-12-19T01:01:08.168Z"
       },
-      "video/07G7aC14Y_w#10@6ffab374fa16452e": {
+      "video/07G7aC14Y_w#10@a435fed3d053198a": {
         "verdict": "keep",
-        "reason": "Shows the new French e-document formats configured in the E-Document Service.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "Shows the new French e-document formats being set up in the E-Document service.",
+        "at": "2026-12-19T01:01:08.168Z"
       },
-      "video/07G7aC14Y_w#11@6ffab374fa16452e": {
+      "video/07G7aC14Y_w#11@a435fed3d053198a": {
         "verdict": "keep",
-        "reason": "Shows the French lifecycle status tracking that is part of this feature.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "Shows tracking of French lifecycle statuses linked to invoice e-documents, which is part of this feature.",
+        "at": "2026-12-19T01:01:08.168Z"
       },
       "video/hL4PUhjyhNY#1@60eda977e3628143": {
         "verdict": "drop",
-        "reason": "Covers the older global Peppol format from 2025 release wave 1, not the French localization.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "Covers the global Peppol format from 2025 wave 1, not the French localization.",
+        "at": "2026-12-19T01:01:08.168Z"
       },
       "video/N_J1HB_fUCM#9@f043d1f13254135e": {
         "verdict": "keep",
         "reason": "Announces that French e-invoicing is generally available.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "at": "2026-12-19T01:01:08.168Z"
       },
       "video/oL8OlbEoUnQ#7@ac6282ebd693e168": {
         "verdict": "keep",
-        "reason": "Announces that the French electronic invoicing feature is in progress and refers to the release plan.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "Names this French e-invoicing feature as work in progress and points to the release plan.",
+        "at": "2026-12-19T01:01:08.168Z"
       },
       "video/tCmDKBszA1w#3@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Explains the generic three-corner model from 2023, not French e-invoicing.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "Explains the three-corner model in general and has nothing specific to the French five-corner feature.",
+        "at": "2026-12-19T01:01:08.168Z"
       }
     },
     "576836": {

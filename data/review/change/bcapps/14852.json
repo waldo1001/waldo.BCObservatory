@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14852",
+  "input_hash": "b7e8d8825c2cc3aa55b5bb9cf5d52172b9d13eeb009c5de9d4b54a58f461fc3b",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-19T01:04:22.329Z",
+  "issues": [
+    "Accurate; matches the one-line changes in both create codeunits and the new tests."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.026161,
+    "changes_in_call": 6
+  }
+}

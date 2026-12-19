@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/15584",
+  "input_hash": "450a0763e6a089c2e39209051633b503671e932fa57b75ca9dbd0dd4812ef37e",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-19T01:04:25.102Z",
+  "issues": [
+    "Description only states a backport for bug 665921; the claim that it adds permission checks is not supported.",
+    "The 6 added lines are spread over two codeunits, not all in validation logic."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.019838,
+    "changes_in_call": 6
+  }
+}

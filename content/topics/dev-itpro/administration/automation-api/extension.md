@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: edd07398767903bf2fc94f34ef0b09ff192bc35ad817a8916f5df292c1ac4ce0
@@ -85,7 +85,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#11319 [MCP] Allow setting default configuration from card](../../../../changes/bcapps/11319.md) (code change): "Allow setting default configuration from card"
 - [#9569 Enforce permissions when reviewing orphaned extension data](../../../../changes/bcapps/9569.md) (code change): "Permission checks now consistently apply when marking orphaned extension data"
-- [Mastering Business Central API for App Management](../../../../posts/aardvarklabs-blog/3998.md) (community post): "automating extension management in Business Central using the Administration API"
+- [Mastering Business Central API for App Management](../../../../posts/aardvarklabs-blog/3998.md) (community post): "automating extension management in Business Central using the Administration API, including deploying .app files"
 - [Business Central 29: Manage Per-Tenant Extensions from the Admin Center](../../../../posts/thinkaboutit-be/8313.md) (community post): "Per-Tenant Extension (PTE) management to the Admin Center, allowing administrators to upload, install, update"
 - [Manage all your Apps And Updates in Admin Center for Business Central](../../../../videos/22duXC6j_No.md) (video): "admin center; app management; extensions; pte; dependencies; updates; app installation"
 - [What's new: Manage PTEs in the Admin Center (2026 release wave 2)](../../../../videos/3Xus5tm2xKI.md) (video): "pte management; app installation; app updates; admin center; deployment schedule"

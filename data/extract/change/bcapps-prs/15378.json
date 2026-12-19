@@ -8,12 +8,13 @@
   ],
   "summary": "Expense Agent now reports a provider-specific setup error when no corporate cards exist for a provider, instead of rejecting each transaction individually, with clearer guidance for administrators.",
   "key_points": [
-    "Corporate card statement parsing fails early with setup guidance when no cards are configured",
-    "Error instructs administrators to configure cards for relevant expense users",
-    "Suggests creating sample scenario for demo companies only",
-    "Allows importing matching transactions when cards exist for some users"
+    "Statement parsing stops early with a provider-specific setup error when that provider has no corporate cards",
+    "Error tells administrators to configure cards for the relevant expense users and suggests Create sample scenario for demo companies only",
+    "Cards from another provider do not satisfy the check",
+    "When only some users have cards, matching transactions still import and unmatched rows keep individual exceptions",
+    "Codeunit gains read permission on EA Corp Card; regression tests added"
   ],
-  "change_kind": "feature",
+  "change_kind": "fix",
   "behavior_change": true,
   "breaking": false,
   "obsoletions": [],

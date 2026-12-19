@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T00:56:46.694Z"
+  at: "2026-12-19T00:56:19.186Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: ff8ebb0a7ab38d30863d4a10f7b9938c0e1629a488ac447366549a56e92cd851
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/System%20Application/App/ControlAddIns/src/PageReady.ControlAddin.al
+    url: https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/System%20Application/App/ControlAddIns/src/PageReady.ControlAddin.al
     title: src/System Application/App/ControlAddIns/src/PageReady.ControlAddin.al (releases/29.x)
     date: null
-    commit: 194aaea836aeda93b83a145df699a301ed7038f1
+    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
     t: null
     quote: null
 links:
@@ -80,7 +80,7 @@ relations:
 
 > Control add-in "PageReady" in System Application (System.Utilities). Introduced in BC24, still in BC30.
 
-System Application · System.Utilities · BC24-30 · [source at 194aaea8](https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/System%20Application/App/ControlAddIns/src/PageReady.ControlAddin.al) · facts from BC29
+System Application · System.Utilities · BC24-30 · [source at 7acb6523](https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/System%20Application/App/ControlAddIns/src/PageReady.ControlAddin.al) · facts from BC29
 
 ## Across versions
 

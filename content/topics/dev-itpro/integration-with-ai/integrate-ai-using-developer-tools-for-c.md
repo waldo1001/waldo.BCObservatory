@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -204,11 +204,11 @@ links:
     - topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central
   localizations: []
   videos:
+    - video/06vgkq2EXmA
+    - video/7SSNcUMFtCw
     - video/jdevJbGgB-k
-    - video/KpQS7c6YGRo
     - video/LDzOda1IOnE
     - video/lNASlydCidI
-    - video/QCo-uIfPs9g
     - video/RfHVHa_Qiqk
   posts:
     - post/aardvarklabs-blog/1609
@@ -224,7 +224,6 @@ links:
   changes:
     - change/al-go/2413
     - change/bcapps/10205
-    - change/bcapps/10408
     - change/bcapps/11073
     - change/bcapps/12428
     - change/bcapps/15161
@@ -296,7 +295,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#2413 Only enable automatic Copilot review triggers when opted in](../../../changes/al-go/2413.md) (code change): "Automatic Copilot review workflow triggers now activate only when explicitly opted in"
 - [#10205 Deprecate Text Completion API in AI SDK (work item 621038)](../../../changes/bcapps/10205.md) (code change): "Text Completion API in the Azure OpenAI AI module is marked obsolete"
-- [#10408 Shopify Copilot Tax Matching Agent: matching engine and data model (stack 2/3)](../../../changes/bcapps/10408.md) (code change): "Registers a Copilot capability and calls GPT-4.1 to match Shopify tax"
 - [#11073 Validate image content before sending to Computer Vision](../../../changes/bcapps/11073.md) (code change): "Image Analysis Management now validates image content before sending to Computer Vision"
 - [#12428 Add Copilot feature trial interface](../../../changes/bcapps/12428.md) (code change): "Added a public Copilot feature trial interface to System Application"
 - [#15161 Add GPT-6 chat deployment getters to System Application](../../../changes/bcapps/15161.md) (code change): "System Application AI SDK now exposes getter methods for GPT-6 chat deployments"
@@ -311,11 +309,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Copilot Quota and AI consumption in Business Central.](../../../posts/demiliani-com/17710.md) (community post): "developers can use it as a pre-flight check before calling AI models"
 - [Copilot Inventory Queries](../../../posts/olofsimren-com/3585.md) (community post): "Built with the Copilot capability tools Microsoft provides for AL"
 - [Copilot in Planning Parameter Worksheet](../../../posts/olofsimren-com/3630.md) (community post): "uses Copilot powered by Azure OpenAI to suggest inventory planning parameters"
+- [Business Central Under the Hood episode 4: How we built Copilot Chat in Business Central](../../../videos/06vgkq2EXmA.md) (video): "prompt engineering; ai architecture; intent detection; data grounding"
+- [What's New: Business Central AI Resources (2025 release wave 1)](../../../videos/7SSNcUMFtCw.md) (video): "ai resources; copilot; azure openai; content safety; developer tools"
 - [Business Central Under the Hood episode 1: Developing AI in Business Central](../../../videos/jdevJbGgB-k.md) (video): "Marketing text generation; Chat Copilot for Business Central; AI developer toolkit"
-- [What's New: Marketing Text Suggestions (2023 release wave 2)](../../../videos/KpQS7c6YGRo.md) (video): "Developer Tools for Copilot in Business Central"
 - [What's New: Opening Visual Studio Code from the Web Client (2025 release wave 1)](../../../videos/LDzOda1IOnE.md) (video): "visual studio code; copilot integration; symbol search"
 - [What's New: Designing and Developing Generative AI Experiences for Your Apps (2023 Release Wave 2)](../../../videos/lNASlydCidI.md) (video): "Generative AI Developer Toolkit; Prompt Dialogue Page Type; Sparkle Image Property"
-- [What's New: Extending Copilot in Business Central (2024 Release Wave 2)](../../../videos/QCo-uIfPs9g.md) (video): "Telemetry for Copilot Features; Managed AI Resources; Temperature and Max Tokens"
 - [Business Central Under the Hood episode 8: AI Small Language Models and Fine-tuning](../../../videos/RfHVHa_Qiqk.md) (video): "small language models; fine-tuning; model distillation; phi models"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T00:56:46.694Z"
+  at: "2026-12-19T00:56:19.186Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 9526504119979f20859dc626fe0de1bb2523ce55f7dd9c34bcb9608df5cee963
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/System%20Application/App/ControlAddIns/src/WaitSpinner.ControlAddIn.al
+    url: https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/System%20Application/App/ControlAddIns/src/WaitSpinner.ControlAddIn.al
     title: src/System Application/App/ControlAddIns/src/WaitSpinner.ControlAddIn.al (releases/29.x)
     date: null
-    commit: 194aaea836aeda93b83a145df699a301ed7038f1
+    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Control add-in "WaitSpinner" in System Application (System.Apps). 1 public procedures. Present since at least BC23, still in BC30, changed in BC24.
 
-System Application · System.Apps · BC23-30 · [source at 194aaea8](https://github.com/microsoft/BCApps/blob/194aaea836aeda93b83a145df699a301ed7038f1/src/System%20Application/App/ControlAddIns/src/WaitSpinner.ControlAddIn.al) · facts from BC29
+System Application · System.Apps · BC23-30 · [source at 7acb6523](https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/System%20Application/App/ControlAddIns/src/WaitSpinner.ControlAddIn.al) · facts from BC29
 
 ## Procedures
 

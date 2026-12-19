@@ -2,22 +2,29 @@
 id: topic/dev-itpro/administration/manage-technical-support
 type: topic
 title: Manage technical support
-summary: Technical support management for Business Central covers troubleshooting tools, escalating issues to Microsoft, reporting performance problems, and reporting production outages. It answers questions about gathering diagnostics and about how admins open support requests.
+summary: "Technical support management for Business Central: troubleshooting tools, escalating issues to Microsoft, reporting performance problems, and reporting production outages. It answers questions about which diagnostic tool to use, what information to collect, and how admins open support requests."
 tier: official
 language: en
 system: administration
 review:
-  state: reviewed
-  by: opus
-  at: "2026-10-07T02:24:41.849Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 4a32238b41c6d51c654c2d7069e3d2301a93d9e202acf621129468e9457603fc
+  input_hash: 7333347253c72a34285e727d46c68261a3b4cfc0666ccbb53925ea3612ecf49a
 evidence:
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-troubleshooting-overview
+    title: Business Central Troubleshooting Tools and Guides
+    date: "2026-12-16"
+    commit: null
+    t: null
+    quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/raise-support-case
     title: Escalate support issues to Microsoft
@@ -46,20 +53,13 @@ evidence:
     commit: null
     t: null
     quote: null
-  - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-troubleshooting-overview
-    title: Troubleshooting tools and guides overview
-    date: "2026-09-18"
-    commit: null
-    t: null
-    quote: null
 links:
   learn:
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-troubleshooting-overview
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/raise-support-case
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/manage-technical-support
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/report-performance-issue
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/report-outage
-    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-troubleshooting-overview
   objects: []
   features: []
   topics:
@@ -88,30 +88,31 @@ narrative: generated
 
 # Manage technical support
 
-> Technical support management for Business Central covers troubleshooting tools, escalating issues to Microsoft, reporting performance problems, and reporting production outages. It answers questions about gathering diagnostics and about how admins open support requests.
+> Technical support management for Business Central: troubleshooting tools, escalating issues to Microsoft, reporting performance problems, and reporting production outages. It answers questions about which diagnostic tool to use, what information to collect, and how admins open support requests.
 
-Path: [Administration](../administration.md) > Manage technical support · tier official · system administration · narrative reviewed (checked by Opus)
+Path: [Administration](../administration.md) > Manage technical support · tier official · system administration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is for administrators and support staff who need to diagnose Business Central problems and, when needed, hand them to Microsoft. It has no subtopics. The five pages cover the support process and the tools used along the way.
+This section covers how to handle technical problems in Business Central, from first diagnosis to escalation. The "Managing technical support" page gives the general picture: the Help and Support page, telemetry analysis with Application Insights, sandbox environments, event recording and page inspection.
 
-Start with "Managing technical support" for the overall tools and processes: the Help and Support page, telemetry analysis, sandbox environments, Application Insights, event recording and page inspection. "Troubleshooting tools and guides overview" then points to resources for gathering information and finding causes, such as the Error dialog, Page Inspector, Event Recorder, database locks, Performance Profiler and AL Profiler.
+The troubleshooting tools and guides page lists the client and AL tools for gathering information and finding causes, such as copying error dialog details, Page Inspector, Event Recorder, database locks, Performance Profiler and AL Profiler. Use it first to decide which tool fits the problem.
 
-When a problem needs Microsoft, use "Escalate support issues to Microsoft" for submitting requests through the Partner Center or the Business Central Administration Center. Two pages cover specific cases: "Report a performance issue" explains which diagnostics to include, and "Report Customer Outages" explains how to report a production outage when users cannot sign in.
+When you cannot solve a problem yourself, the other pages cover escalation. Delegated admins can submit support requests through Partner Center or the Business Central Administration Center. Separate pages explain what to include when reporting a performance issue (profiler results, session details, telemetry logs) and how to report a production outage when users cannot sign in.
 
 ## Key points
 
-- Delegated admins can submit support requests to Microsoft through the Partner Center or the Business Central Administration Center.
-- The Help and Support page, telemetry analysis, sandbox environments and Application Insights are part of the support toolset.
-- Client troubleshooting tools include the Error dialog, Page Inspector, Event Recorder and database lock information.
-- Performance reports should include Performance Profiler results (the in-client profiler), session details such as session ID, and telemetry logs.
-- AL Profiler, snapshot debugging and telemetry are listed as deeper troubleshooting resources.
-- Production outages, where users cannot sign in, are reported with the Report Production Outage action in the admin center, which creates a support ticket.
-- Internal and delegated administrators can both report customer outages.
+- Troubleshooting tools include error dialog copy details, Page Inspector, Event Recorder, database locks, Performance Profiler and AL Profiler.
+- Telemetry through Application Insights and sandbox environments support analysis and reproduction of problems.
+- Delegated admins can submit support requests to Microsoft through Partner Center or the Business Central Administration Center.
+- Performance reports should include Performance Profiler (in-client profiler) results, session ID details, telemetry logs and any additional logging.
+- Production outages, where users cannot sign in, are reported with the Report Production Outage action in the admin center.
+- Internal and delegated administrators can use the outage action, which creates a support ticket and supports incident tracking.
+- The Help and Support page is a starting point for support management workflows.
 
 ## Learn pages
 
+- [Business Central Troubleshooting Tools and Guides](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-troubleshooting-overview): Find Business Central troubleshooting tools and guides to diagnose client errors, slow on-premises startup, performance issues, and web service failures.
 - [Escalate support issues to Microsoft](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/raise-support-case): Learn about how to escalate technical support cases on behalf of your Business Central online customers as the delegated administrator.
   - Delegated admin can submit support request to Microsoft using Partner Center or admin center.
   - Limit: Internal administrator cannot contact Microsoft directly for support.
@@ -142,7 +143,6 @@ When a problem needs Microsoft, use "Escalate support issues to Microsoft" for s
   - Step: Add the date and time when the outage began and provide consent before reporting.
   - Limit: Report Production Outage option is not available for sandbox environments.
   - After reporting, view the support ticket ID in the dialog and track progress via the Reported Outages page.
-- [Troubleshooting tools and guides overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-troubleshooting-overview): An overview of tools and processes that help troubleshoot issues in Business Central.
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
 

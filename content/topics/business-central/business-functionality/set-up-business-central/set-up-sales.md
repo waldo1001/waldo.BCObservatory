@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.800Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -247,6 +247,7 @@ links:
   localizations: []
   videos:
     - video/cc6rEVDhlzs
+    - video/I7i25zBfyEQ
     - video/tP-0VcN7fcU
   posts:
     - post/yzhums-com/77717
@@ -265,7 +266,7 @@ children:
 coverage:
   learn: 22
   code: 50
-  video: 2
+  video: 3
   blog: 1
   guideline: 0
 bc_forms:
@@ -389,6 +390,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13642 Preserve work descriptions on posted sales prepayment documents](../../../../changes/bcapps/13642.md) (code change): "Posting sales prepayment invoices and credit memos now loads the order's Work Description"
 - [Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)](../../../../posts/yzhums-com/77717.md) (community post): "Logo Position on Documents setting in Sales & Receivables Setup allows you"
 - [Comparing Classes and Templates between Dynamics SL and Dynamics 365 Business Central](../../../../videos/cc6rEVDhlzs.md) (video): "Customer templates in Business Central"
+- [Sales Order Agent for Dynamics 365 Business Central (2025)](../../../../videos/I7i25zBfyEQ.md) (video): "Agent setup and configuration; Outlook email integration for agent; Agent approval workflow"
 - [Comparing Classes and Templates between Dynamics GP and Dynamics Business Central (2024)](../../../../videos/tP-0VcN7fcU.md) (video): "Customer templates; Posting groups in customer templates"
 
 ## Business Central pages and reports

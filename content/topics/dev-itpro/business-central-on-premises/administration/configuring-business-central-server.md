@@ -2,7 +2,7 @@
 id: topic/dev-itpro/business-central-on-premises/administration/configuring-business-central-server
 type: topic
 title: Configuring Business Central server
-summary: Configuring Business Central Server covers how to change settings on an on-premises server instance and a reference of every instance setting. It answers questions about how to apply configuration changes (Setup, PowerShell, config file) and what individual settings such as authentication, security, web services, timeouts, caching and telemetry do.
+summary: Configuring Business Central Server (on-premises) covers how to change server instance settings, a reference of all instance settings by task, and troubleshooting a server stuck in StartPending. It answers questions about where and how to set parameters, what each setting does, and why startup is slow.
 tier: official
 language: en
 system: administration
@@ -12,16 +12,23 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 89c2810dc51ae1029463f325548f23015f66b3692b3e83ee3966fe6c7d53bcab
+  input_hash: 62adc96c2b157ce5e9aa89910215cbe065bb2741858f9c81a99ca6415026c034
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/server-instance-settings
     title: Business Central Server instance settings
     date: "2026-09-18"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/troubleshoot-slow-server-startup
+    title: Business Central Server Startup Stuck in StartPending
+    date: "2026-12-16"
     commit: null
     t: null
     quote: null
@@ -35,6 +42,7 @@ evidence:
 links:
   learn:
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/server-instance-settings
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/troubleshoot-slow-server-startup
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configure-server-instance
   objects: []
   features: []
@@ -55,40 +63,40 @@ toc_file: dev-itpro/TOC.md
 parent: topic/dev-itpro/business-central-on-premises/administration
 children: []
 coverage:
-  learn: 2
+  learn: 3
   code: 0
   video: 1
   blog: 2
   guideline: 0
 bc_forms: []
-member_hash: 562d262036f23f1c41c9fd17b1595b2f0acb2021cbd277e2e407bf0a38887b1e
+member_hash: d9c42c7571a4e3f231f492ad1012624741ce20710049028a6e144230c4309e13
 narrative: generated
 ---
 
 # Configuring Business Central server
 
-> Configuring Business Central Server covers how to change settings on an on-premises server instance and a reference of every instance setting. It answers questions about how to apply configuration changes (Setup, PowerShell, config file) and what individual settings such as authentication, security, web services, timeouts, caching and telemetry do.
+> Configuring Business Central Server (on-premises) covers how to change server instance settings, a reference of all instance settings by task, and troubleshooting a server stuck in StartPending. It answers questions about where and how to set parameters, what each setting does, and why startup is slow.
 
 Path: [Business Central on-premises](../../business-central-on-premises.md) > [Administration](../administration.md) > Configuring Business Central server · tier official · system administration · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section is for administrators of on-premises Business Central. It has two pages: one explains how to change server configuration, and the other is a reference of the settings you can change.
+This section is about configuring Business Central Server instances for on-premises deployments. It has no subtopics, only three pages that fit together as how-to, reference, and troubleshooting.
 
-Start with "Configure Business Central Server". It describes the three ways to set parameters after installation: the Setup tool, PowerShell cmdlets such as Set-NAVServerConfiguration, and direct edits to the CustomSettings.config file. It also explains when a server instance must be restarted and which settings update dynamically.
+Start with "Configure Business Central Server". It explains how to change settings after installation: through Setup, with PowerShell cmdlets such as Set-NAVServerConfiguration, or by editing the CustomSettings.config file. It also covers restarting the instance and which settings can be updated dynamically.
 
-Then use "Business Central Server instance settings" to look up a specific setting. The reference is organized by administrative task, including sign-in, security, file access, web service endpoints, extension deployment, debugging, background sessions, database connectivity, reporting, and upgrade preparation. It notes the versions in which settings apply.
+Then use "Business Central Server instance settings" to look up a specific setting. It is organized by administrative task, from sign-in and security to background sessions, timeouts, telemetry and upgrade preparation. If the server hangs in StartPending, the troubleshooting page walks through checking configuration and SQL connectivity, then antivirus scanning of assembly-cache folders.
 
 ## Key points
 
-- Server instances can be configured after installation through Setup, PowerShell cmdlets, or by editing configuration files.
-- Set-NAVServerConfiguration and the CustomSettings.config file are the main tools for changing parameters.
-- Some settings are dynamically updatable, while others need a server instance restart.
-- The settings reference is grouped by task: sign-in, security, file access, web service endpoints, extension deployment and debugging.
-- It also covers operations settings: scheduled tasks, background sessions, NAS automation, event delivery, server capacity, timeouts, caching and deadlock monitoring.
-- Further settings cover telemetry, AL tracing, report execution and rendering, printing, data exports and upgrade preparation.
-- Specific features include client authentication, multitenant deployment, SSL/TLS, file upload restrictions, malware scanning and OData services.
-- The settings reference mentions versions from 20 through 27, so check the version listed for a given setting.
+- Settings can be changed in three ways: Setup, PowerShell cmdlets (Set-NAVServerConfiguration), or editing CustomSettings.config.
+- Some settings are dynamically updatable. Others need a server instance restart.
+- The configuration guide mentions 2022 release wave 2 (version 21) and later.
+- The instance settings reference is grouped by task: sign-in, security, file access, web service endpoints, extension deployment and debugging.
+- It also covers scheduled tasks, background sessions, NAS automation, server capacity, database connectivity, timeouts, caching, telemetry, AL tracing, deadlock monitoring, reports and printing.
+- Highlighted features include client authentication, multitenant deployment, SSL/TLS, file upload restrictions, malware scanning and OData services.
+- For a server stuck in StartPending, check Get-NAVServerInstance, Get-NAVServerConfiguration and SQL connectivity first.
+- If the cause is still unclear, check antivirus scanning of assembly-cache folders. The page suggests the Microsoft Defender Antivirus performance analyzer and temporary diagnostic tests.
 
 ## Learn pages
 
@@ -101,6 +109,13 @@ Then use "Business Central Server instance settings" to look up a specific setti
   - ClientServicesCredentialType options are Windows, Username, NavUserPassword, AccessControlService, and None for authentication mechanisms.
   - Many settings like DefaultLanguage, DatabaseName, and SecurityProtocol cannot be updated dynamically and require server restart.
   - Limit: Some file types are prohibited by default via ClientServicesProhibitedFileTypes including exe, bat, cmd, and other executable formats.
+- [Business Central Server Startup Stuck in StartPending](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/troubleshoot-slow-server-startup): Troubleshoot Business Central Server stuck in StartPending on-premises. Check SQL settings and safely investigate antivirus-related startup delays.
+  - Status: Generally available for Business Central on-premises.
+  - Server stays in StartPending state when it cannot initialize properly, preventing user sign-in and generating connection refusal errors.
+  - Step: Check DatabaseServer, DatabaseInstance, and DatabaseName settings to confirm they point to the correct SQL Server before investigating antivirus.
+  - Antivirus software can slow startup while generating assemblies, especially after installation or updates, but StartPending alone does not confirm this cause.
+  - Step: Test antivirus impact only on approved, isolated, nonproduction machines with security administrator approval, one setting change at a time.
+  - Startup delays of 15 to 20 minutes indicate investigation is needed, but this is a troubleshooting clue, not an official timeout or expected duration.
 - [Configure Business Central Server](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/configure-server-instance): Configure and modify settings in the Setup or Installed Business Central Server using PowerShell Cmdlets.
   - Status: Available from Business Central 2022 release wave 2 (version 21) and later
   - Configuration is stored in CustomSettings.config file located at the service directory

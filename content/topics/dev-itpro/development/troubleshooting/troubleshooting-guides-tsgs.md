@@ -2,22 +2,29 @@
 id: topic/dev-itpro/development/troubleshooting/troubleshooting-guides-tsgs
 type: topic
 title: Troubleshooting guides (TSGs)
-summary: Troubleshooting guides (TSGs) for Business Central development and administration. They cover cloud migration to Business Central online, report errors and performance, and web service (OData, API, SOAP) failures. Use them to diagnose problems and find the right telemetry or debugging approach.
+summary: Troubleshooting guides (TSGs) for Business Central development and administration. They cover server startup stuck in StartPending, cloud migration problems, report errors and slow reports, and web service failures (OData, API, SOAP) with HTTP and OData error codes.
 tier: official
 language: en
 system: development
 review:
-  state: reviewed
-  by: opus
-  at: "2026-11-30T15:08:42.201Z"
+  state: unreviewed
+  by: null
+  at: null
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 45a5b38176db42eba7648edebf5d045d46c6794761f734427000ea5c63e50e53
+  input_hash: 049a238111fe8052af1bc3470414b2c0eee0e966e77b537752e96a2e9e4d9bdd
 evidence:
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/troubleshoot-slow-server-startup
+    title: Business Central Server Startup Stuck in StartPending
+    date: "2026-12-16"
+    commit: null
+    t: null
+    quote: null
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-troubleshooting
     title: Troubleshooting Cloud Migration
@@ -48,6 +55,7 @@ evidence:
     quote: null
 links:
   learn:
+    - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/troubleshoot-slow-server-startup
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-troubleshooting
     - https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-reports-troubleshooting
   objects: []
@@ -68,35 +76,39 @@ parent: topic/dev-itpro/development/troubleshooting
 children:
   - topic/dev-itpro/development/troubleshooting/troubleshooting-guides-tsgs/troubleshoot-web-services
 coverage:
-  learn: 4
+  learn: 5
   code: 0
   video: 0
   blog: 0
   guideline: 0
 bc_forms: []
-member_hash: 6f38afa944b2d93ca8dec81bee099291077c21d1b6f834e3c5289912e95d9480
+member_hash: ff6fafdce7abf709ce67f25d103c009719b2f9cbac4c6a43f4ca837792ca7502
 narrative: generated
 ---
 
 # Troubleshooting guides (TSGs)
 
-> Troubleshooting guides (TSGs) for Business Central development and administration. They cover cloud migration to Business Central online, report errors and performance, and web service (OData, API, SOAP) failures. Use them to diagnose problems and find the right telemetry or debugging approach.
+> Troubleshooting guides (TSGs) for Business Central development and administration. They cover server startup stuck in StartPending, cloud migration problems, report errors and slow reports, and web service failures (OData, API, SOAP) with HTTP and OData error codes.
 
-Path: [Development](../../development.md) > [Troubleshooting](../troubleshooting.md) > Troubleshooting guides (TSGs) · tier official · system development · narrative reviewed (checked by Opus)
+Path: [Development](../../development.md) > [Troubleshooting](../troubleshooting.md) > Troubleshooting guides (TSGs) · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-The TSGs are task-focused guides for diagnosing specific problems. Two guides sit directly in this section: one for cloud migration to Business Central online and one for reports. A subtopic covers web services.\n\nThe cloud migration guide walks through checks on the source and the migration setup: SQL Server compatibility level, change tracking, migration user permissions, integration runtime configuration and diagnostics, company name validation, data integrity requirements, and monitoring of the Tenant Media table. The page references version 25.0.\n\nThe reports guide describes how to analyze report telemetry, find the root cause of report errors or slow performance, and resolve common reporting exceptions. It touches report limits, RDL layouts, Excel and Word layouts, and debugging. The web services subtopic (2 pages) covers failed calls, HTTP status codes, OData error codes, how AL runtime exceptions map to OData errors, and which telemetry and debugging tools help find the cause.\n\nPick the guide that matches your symptom: migration, reports, or web service calls.
+This section collects step-by-step troubleshooting guides for common Business Central problems. Each guide starts from a symptom and lists what to check, in which order, and which tools or telemetry help find the cause.
+
+Three guides sit directly in the section. One covers a Business Central Server that stays in StartPending. One covers cloud migration to Business Central online. One covers report errors and slow report performance. A subtopic, Troubleshoot web services, covers failed OData, API and SOAP calls.
+
+Start with the guide that matches your symptom. For server startup, check configuration and SQL connectivity before looking at antivirus. For migration, verify SQL Server compatibility, permissions and change tracking first. For reports and web services, begin with telemetry.
 
 ## Key points
 
-- Cloud migration TSG checks SQL Server compatibility level, change tracking, and migration user permissions.
-- Cloud migration TSG also covers integration runtime setup and diagnostics, company name validation, data integrity, and Tenant Media table monitoring. The page references version 25.0.
-- Reports TSG shows how to use report telemetry to find the cause of errors and slow performance.
-- Reports TSG covers report limits, RDL layouts, Excel/Word layouts, and debugging.
-- Web services subtopic (2 pages) covers OData, API and SOAP failures.
-- Web services guides explain HTTP status codes, OData error codes, and how AL runtime exceptions map to OData errors.
-- Web services guides point to telemetry and debugging tools for finding the cause of failed calls.
+- Server stuck in StartPending: check server configuration and SQL connectivity first, using Get-NAVServerInstance, Get-NAVServerConfiguration and Get-NAVAppInfo.
+- Antivirus scanning of assembly-cache folders can delay startup. Use the Microsoft Defender Antivirus performance analyzer and temporary diagnostic tests to confirm.
+- Cloud migration guide (version 25.0) covers SQL Server compatibility level, change tracking, migration user permissions and integration runtime setup and diagnostics.
+- Migration data checks include company name validation and monitoring the Tenant Media table.
+- Report troubleshooting covers report telemetry, report limits, RDL and Excel/Word layouts, performance and debugging.
+- Web services guides cover failed calls, HTTP status codes, OData error codes and how AL runtime exceptions map to OData errors.
+- Web services guides also point to the telemetry and debugging tools that help find the cause.
 
 ## Subtopics
 
@@ -104,6 +116,13 @@ The TSGs are task-focused guides for diagnosing specific problems. Two guides si
 
 ## More Learn pages
 
+- [Business Central Server Startup Stuck in StartPending](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/troubleshoot-slow-server-startup): Troubleshoot Business Central Server stuck in StartPending on-premises. Check SQL settings and safely investigate antivirus-related startup delays.
+  - Status: Generally available for Business Central on-premises.
+  - Server stays in StartPending state when it cannot initialize properly, preventing user sign-in and generating connection refusal errors.
+  - Step: Check DatabaseServer, DatabaseInstance, and DatabaseName settings to confirm they point to the correct SQL Server before investigating antivirus.
+  - Antivirus software can slow startup while generating assemblies, especially after installation or updates, but StartPending alone does not confirm this cause.
+  - Step: Test antivirus impact only on approved, isolated, nonproduction machines with security administrator approval, one setting change at a time.
+  - Startup delays of 15 to 20 minutes indicate investigation is needed, but this is a troubleshooting clue, not an official timeout or expected duration.
 - [Troubleshooting Cloud Migration](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-troubleshooting): Learn how to troubleshoot problems that you might experience with the cloud migration to Business Central online from on-premises.
   - Prerequisite: SQL Server compatibility level on the on-premises database must be 130 or higher
   - Prerequisite: Change tracking must be enabled on the on-premises database, or migration will fail

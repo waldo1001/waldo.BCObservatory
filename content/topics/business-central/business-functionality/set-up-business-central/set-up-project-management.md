@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:25:52.101Z"
   flags: []
 generated:
-  at: "2026-10-25T17:55:54.196Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -77,6 +77,7 @@ links:
     - topic/business-central/business-functionality/set-up-business-central
   localizations: []
   videos:
+    - video/GwrMf1umTFg
     - video/wlVewBgq9-Q
   posts: []
   guidelines: []
@@ -92,7 +93,7 @@ children: []
 coverage:
   learn: 4
   code: 19
-  video: 1
+  video: 2
   blog: 0
   guideline: 0
 bc_forms:
@@ -155,6 +156,7 @@ Start with the page on resources, time sheets, and projects for an overview of t
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#10211 [master] Projects WIP related field tooltips missing broken grammar outdated terminology](../../../../changes/bcapps/10211.md) (code change): "Tooltips for WIP-related fields in the Job table were fixed"
+- [What's new in Expense Agent: Project Handling (2026 release wave 2)](../../../../videos/GwrMf1umTFg.md) (video): "Project tracking in Expense Agent web app; Project resource assignment on project card"
 - [How to Create Projects in Business Central (2025)](../../../../videos/wlVewBgq9-Q.md) (video): "project creation; project tasks; project planning lines; budget tracking; project posting groups"
 
 ## Business Central pages and reports

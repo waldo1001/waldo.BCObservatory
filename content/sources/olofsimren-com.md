@@ -2,7 +2,7 @@
 id: source/olofsimren-com
 type: source
 title: Olof Simren
-summary: "Olof Simren: 14 posts in the knowledge base, 2025-07-29 to 2026-11-05, mostly about manufacturing, administration, copilot."
+summary: "Olof Simren: 15 posts in the knowledge base, 2025-07-29 to 2026-12-18, mostly about manufacturing, administration, inventory."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-06T00:17:27.413Z"
+  at: "2026-12-19T00:11:37.593Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 9043b1dfc27700ca06474adca721c726f7a4f80ae9cfea823bd28b86e571561b
+  input_hash: 5794b2fe8e1003a73c89cfff5689ea0521da17fef6c29af2c9ccc8d93aaf324e
 evidence:
   - kind: blog
     url: https://www.olofsimren.com
@@ -47,6 +47,7 @@ links:
     - post/olofsimren-com/3885
     - post/olofsimren-com/3928
     - post/olofsimren-com/3981
+    - post/olofsimren-com/4044
   guidelines: []
 source_id: olofsimren-com
 kind: blog
@@ -54,22 +55,24 @@ url: https://www.olofsimren.com
 author: Olof Simren
 mvp: false
 full_text: false
-item_count: 14
+item_count: 15
 footprint:
   systems:
     - id: manufacturing
-      weight: 15
+      weight: 17
     - id: administration
+      weight: 6
+    - id: inventory
       weight: 6
     - id: copilot
       weight: 5
-    - id: inventory
-      weight: 5
+    - id: integration
+      weight: 4
     - id: finance
       weight: 3
-    - id: integration
-      weight: 3
   topics:
+    - id: automation
+      weight: 2
     - id: azure openai
       weight: 2
     - id: barcode scanning
@@ -78,6 +81,8 @@ footprint:
       weight: 2
     - id: copilot
       weight: 2
+    - id: manufacturing
+      weight: 2
     - id: mobile app
       weight: 2
     - id: mrp
@@ -85,10 +90,6 @@ footprint:
     - id: abc classification
       weight: 1
     - id: access control
-      weight: 1
-    - id: ai development
-      weight: 1
-    - id: ai explanation
       weight: 1
   objects:
     - id: codeunit 50100
@@ -101,28 +102,28 @@ footprint:
       weight: 1
     - id: other Copilot Inventory Queries extension
       weight: 1
+    - id: other COSMO Advanced Manufacturing Pack
+      weight: 1
+    - id: other COSMO Quality Assurance
+      weight: 1
+    - id: other COSMO Rental
+      weight: 1
     - id: other Finished Production Orders
       weight: 1
     - id: other Item Availability by Event
       weight: 1
     - id: other Item Ledger Entries
       weight: 1
-    - id: other Planning Parameter Worksheet
-      weight: 1
-    - id: other Planning Worksheet
-      weight: 1
-    - id: other Released Production Order
-      weight: 1
-    - id: other Requisition Worksheet
+    - id: other Jet Reports
       weight: 1
   features: []
 first_item: "2025-07-29"
-last_item: "2026-11-05"
+last_item: "2026-12-18"
 ---
 
 # Olof Simren
 
-> Olof Simren: 14 posts in the knowledge base, 2025-07-29 to 2026-11-05, mostly about manufacturing, administration, copilot.
+> Olof Simren: 15 posts in the knowledge base, 2025-07-29 to 2026-12-18, mostly about manufacturing, administration, inventory.
 
 [https://www.olofsimren.com](https://www.olofsimren.com) · blog · tier community
 
@@ -130,18 +131,18 @@ last_item: "2026-11-05"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| manufacturing (15) | azure openai (2) | codeunit 50100 (1) |
-| administration (6) | barcode scanning (2) | codeunit 70666591 (1) |
-| copilot (5) | compliance (2) | other BarcodeScannerProviderAddIn (1) |
-| inventory (5) | copilot (2) | other Capacity Ledger Entries (1) |
-| finance (3) | mobile app (2) | other Copilot Inventory Queries extension (1) |
-| integration (3) | mrp (2) | other Finished Production Orders (1) |
-|  | abc classification (1) | other Item Availability by Event (1) |
-|  | access control (1) | other Item Ledger Entries (1) |
-|  | ai development (1) | other Planning Parameter Worksheet (1) |
-|  | ai explanation (1) | other Planning Worksheet (1) |
-|  |  | other Released Production Order (1) |
-|  |  | other Requisition Worksheet (1) |
+| manufacturing (17) | automation (2) | codeunit 50100 (1) |
+| administration (6) | azure openai (2) | codeunit 70666591 (1) |
+| inventory (6) | barcode scanning (2) | other BarcodeScannerProviderAddIn (1) |
+| copilot (5) | compliance (2) | other Capacity Ledger Entries (1) |
+| integration (4) | copilot (2) | other Copilot Inventory Queries extension (1) |
+| finance (3) | manufacturing (2) | other COSMO Advanced Manufacturing Pack (1) |
+|  | mobile app (2) | other COSMO Quality Assurance (1) |
+|  | mrp (2) | other COSMO Rental (1) |
+|  | abc classification (1) | other Finished Production Orders (1) |
+|  | access control (1) | other Item Availability by Event (1) |
+|  |  | other Item Ledger Entries (1) |
+|  |  | other Jet Reports (1) |
 
 ## Flight path
 
@@ -152,10 +153,11 @@ Items per quarter, oldest first:
 - 2026-Q1: * 1
 - 2026-Q2: ** 2
 - 2026-Q3: ** 2
-- 2026-Q4: **** 4
+- 2026-Q4: ***** 5
 
 ## Most recent
 
+- [Business Central Case Study: Scaling Specialty Chemical Manufacturing at EFC Gases & Advanced Materials](../posts/olofsimren-com/4044.md) (2026-12-18)
 - [Shop Floor and Warehouse Mobile for Business Central](../posts/olofsimren-com/3981.md) (2026-11-05)
 - [Business Central Case Study: Engineer-to-Order Manufacturing at Zook](../posts/olofsimren-com/3928.md) (2026-10-26)
 - [Mobile Solutions for Business Central: Why the Native App Is All You Need](../posts/olofsimren-com/3885.md) (2026-10-19)

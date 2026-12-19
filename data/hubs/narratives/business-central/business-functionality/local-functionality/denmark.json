@@ -1,24 +1,24 @@
 {
   "hub_id": "topic/business-central/business-functionality/local-functionality/denmark",
-  "input_hash": "ff50e8ce66985e1febf40cf3c6d0b9df796006a89e8dfce2819d98501bd53481",
-  "summary": "Denmark local functionality in Business Central: compliance with the Danish bookkeeping act, audit exports (Regnskab Basis, SAF-T), VAT reporting, Danish banking and FIK payments, OIOUBL e-invoicing, and payroll import. It answers setup and usage questions for Danish-specific features.",
-  "overview": "The Denmark section describes the features Business Central adds for Danish businesses. The landing page frames them around the Danish bookkeeping act, which includes 5-year data retention and mandatory digital vouchers. It lists the main areas: auditing with SAF-T export, the Standard Chart of Accounts, VAT reconciliation, banking with FIK details, and OIOUBL invoicing. The page is tagged to 2026 release wave 2.\n\nFour subtopics cover the main areas: Auditing, VAT, Banking & payments, and Electronic invoicing. A separate page covers the Payroll Data Definitions (DK) extension, which imports payroll transactions from Danish payroll service providers by mapping transaction types to general ledger accounts through data exchange definitions.\n\nStart with the landing page for the compliance context. Then go to the subtopic that matches your task. For audits, set up the Danish standard chart of accounts mapping first, because both audit exports rely on it.",
+  "input_hash": "03f1f929d5a2383254c4f9c5e9954a84a85d4c7ba45cf1b792a2d109f534c860",
+  "summary": "Denmark local functionality in Business Central: Danish Bookkeeping Act compliance, audit exports (Regnskab Basis CSV, SAF-T), VAT reporting and VAT-VIES, bank and FIK payments, OIOUBL e-invoicing, and the Payroll Data Definitions (DK) extension. It answers Denmark-specific setup and reporting questions.",
+  "overview": "This section collects the features Business Central adds for Danish operations. The landing page lists the main areas: Danish Bookkeeping Act compliance, SAF-T audit file export, OIOUBL electronic invoicing, VAT-VIES reporting, e-submission of VAT return, and FIK payment details.\n\nFour subtopics go deeper: Auditing (accounting data exports), VAT (reconciliation and EU reporting), Banking & payments (Danish bank file formats and FIK matching), and Electronic invoicing (OIOUBL). One standalone page covers the Payroll Data Definitions (DK) extension, which imports payroll transactions from Danish payroll service providers.\n\nStart with the Denmark local functionality page for the overview, then go to the subtopic that matches your task. For audits, note that both exports rely on the Danish standard chart of accounts mapping, so set that up first.",
   "key_points": [
-    "Landing page ties the features to the Danish bookkeeping act: 5-year data retention and mandatory digital vouchers.",
-    "Auditing: Regnskab Basis CSV export and SAF-T export in DK 1.0 or DK 2.1, both based on the Danish standard chart of accounts mapping.",
-    "VAT: VAT Reconciliation Report, VAT registration number formatting for Intrastat, and VAT-VIES reporting with the EC Sales List.",
-    "Banking: the Payments and Reconciliations (DK) extension with supported bank file formats, plus FIK transaction text values in the payment reconciliation journal.",
+    "Auditing: export accounting data as Regnskab Basis CSV or as SAF-T in DK 1.0 or DK 2.1.",
+    "Both audit exports depend on the Danish standard chart of accounts mapping.",
+    "VAT: print the VAT Reconciliation Report, format VAT registration numbers for Intrastat, and report EU trade with the EC Sales List (VAT-VIES).",
+    "Banking: the Payments and Reconciliations (DK) extension supports Danish bank file formats for payment export and reconciliation.",
+    "FIK transaction text values appear in the payment reconciliation journal and affect matching results.",
     "Electronic invoicing: OIOUBL extension setup, customers and profiles, and creating and exporting OIOUBL XML documents for the Danish public sector.",
-    "Payroll Data Definitions (DK) imports payroll transactions using data exchange definitions and the payroll trans. import format.",
-    "Payroll import maps transaction types to general ledger accounts and works with Danish payroll service providers."
+    "Payroll Data Definitions (DK) imports payroll transactions using data exchange definitions and maps transaction types to general ledger accounts."
   ],
   "members_used": 2,
   "subtopics_used": 4,
   "prompt_version": 1,
-  "at": "2026-12-17T01:06:57.017Z",
+  "at": "2026-12-19T01:05:57.499Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.013835
+    "cost_usd": 0.01648
   }
 }

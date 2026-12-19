@@ -2,7 +2,7 @@
 id: source/yt-hougaard
 type: source
 title: Erik Hougaard
-summary: "Erik Hougaard (MVP): 28 videos in the knowledge base, 2026-09-21 to 2026-12-14, mostly about development, reporting, sales."
+summary: "Erik Hougaard (MVP): 29 videos in the knowledge base, 2026-09-21 to 2026-12-18, mostly about development, reporting, sales."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T00:16:07.874Z"
+  at: "2026-12-19T00:11:37.593Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 85e888911390646fc286930a8b298d9755462c5a509ce0cfd73265ec4a852092
+  input_hash: 541f23374303f81be9c162cbca15554eeaed846cd0086f1d75266364e4a34d57
 evidence:
   - kind: video
     url: https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw
@@ -63,6 +63,7 @@ links:
     - video/FzsedSHN6iA
     - video/eM4RyUT6DjE
     - video/4dCUyKyoWn8
+    - video/iAr5S8Qcfqg
   posts: []
   guidelines: []
 source_id: yt-hougaard
@@ -71,7 +72,7 @@ url: https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw
 author: Erik Hougaard
 mvp: true
 full_text: false
-item_count: 28
+item_count: 29
 footprint:
   systems:
     - id: development
@@ -82,9 +83,9 @@ footprint:
       weight: 3
     - id: administration
       weight: 2
-    - id: finance
+    - id: crm
       weight: 1
-    - id: integration
+    - id: finance
       weight: 1
   topics:
     - id: advanced spreadsheets
@@ -140,12 +141,12 @@ footprint:
     - id: feature/573336
       weight: 1
 first_item: "2026-09-21"
-last_item: "2026-12-14"
+last_item: "2026-12-18"
 ---
 
 # Erik Hougaard
 
-> Erik Hougaard (MVP): 28 videos in the knowledge base, 2026-09-21 to 2026-12-14, mostly about development, reporting, sales.
+> Erik Hougaard (MVP): 29 videos in the knowledge base, 2026-09-21 to 2026-12-18, mostly about development, reporting, sales.
 
 [https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw](https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw) · channel · tier community
 
@@ -157,8 +158,8 @@ last_item: "2026-12-14"
 | reporting (10) | al development (4) | page Customer (2) |
 | sales (3) | data visualization (4) | table Customer (2) |
 | administration (2) | live data (4) | table customer ledger entries (2) |
-| finance (1) | ai agent (3) | codeunit A_FirePistol (1) |
-| integration (1) | excel integration (3) | codeunit Azure blob storage code units (1) |
+| crm (1) | ai agent (3) | codeunit A_FirePistol (1) |
+| finance (1) | excel integration (3) | codeunit Azure blob storage code units (1) |
 |  | slicers (3) | codeunit caption code unit (1) |
 |  | spreadsheets (3) | codeunit codeunits (1) |
 |  | advanced spreadsheets and reporting (2) | codeunit controller in (1) |
@@ -171,7 +172,7 @@ last_item: "2026-12-14"
 Items per quarter, oldest first:
 
 - 2026-Q3: ************** 14
-- 2026-Q4: ************** 14
+- 2026-Q4: *************** 15
 
 ## Roadmap features it demonstrates
 
@@ -181,6 +182,7 @@ Items per quarter, oldest first:
 
 ## Most recent
 
+- [Introduction and walkthrough of Better CRM for Business Central](../videos/iAr5S8Qcfqg.md) (2026-12-18)
 - [Running Business Central with 400+ Apps Installed!](../videos/4dCUyKyoWn8.md) (2026-12-14)
 - [Introducing Magic Notes for Business Central](../videos/eM4RyUT6DjE.md) (2026-12-13)
 - [What happens if you install all the apps in Business Central?](../videos/FzsedSHN6iA.md) (2026-12-07)
@@ -200,6 +202,5 @@ Items per quarter, oldest first:
 - [Work with your Financial Reports in a Spreadsheet inside Business Central (Advanced Spreadsheets)](../videos/v4LXW8BO4GQ.md) (2026-09-21)
 - [Use Page Regions to Present your Reports and Data in Business Central (Advanced Spreadsheets)](../videos/5qWLFUqFsi0.md) (2026-09-21)
 - [Add a live Chart of your Spreadsheet inside Business Central (Advanced Spreadsheets and Reporting)](../videos/iqyfWujhfnE.md) (2026-09-21)
-- [Use a reporting skill to create complex Spreadsheets in Business Central (Advanced Spreadsheets)](../videos/eDi32pS8eMo.md) (2026-09-21)
 
 Source: videos of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.817Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -375,7 +375,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's new: Enhanced Financial Reporting (2026 release wave 2)](../../../../../videos/qj0VHB2Pmvc.md) (video): "financial reporting; chart of accounts; account categories; row definitions"
 - [What’s New: Financial Reporting (for Report Users) (2025 release wave 1)](../../../../../videos/RdYLc7ebNJ8.md) (video): "financial reporting; user interface; negative number formatting; pdf export"
 - [What’s New: Financial Reporting (for Report Authors) (2025 release wave 1)](../../../../../videos/RLmDGw1o_PI.md) (video): "financial reporting; report definitions; row definitions; column definitions"
-- [What's New: Enhanced Financial Reporting (2026 release wave 1)](../../../../../videos/uxQRfChp96c.md) (video): "financial reporting; tile view; report categories; lifecycle status"
+- [What's New: Enhanced Financial Reporting (2026 release wave 1)](../../../../../videos/uxQRfChp96c.md) (video): "Enhanced Financial Reporting; financial reporting; report scheduling; audit logging"
 - [Work with your Financial Reports in a Spreadsheet inside Business Central (Advanced Spreadsheets)](../../../../../videos/v4LXW8BO4GQ.md) (video): "financial reports; spreadsheet export; advanced spreadsheets; live data"
 - [Comparing Financial Reporting Tools Between Dynamics GP and Dynamics Business Central (2024)](../../../../../videos/W3xWt6j4-Ms.md) (video): "Account Schedule Row Definitions and Formulas; Account Schedule Column Layouts"
 

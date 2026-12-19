@@ -1,37 +1,37 @@
 {
   "hub_id": "topic/dev-itpro/development",
-  "input_hash": "058e8f40a4d9ebbb991b1a65cf506adb68fe442a30f8d86796618c5f4e33e7a6",
-  "summary": "Development for Business Central covers AL extension development: environment setup, the AL language, extensibility, reference docs, best practices, extension lifecycle, AL-Go DevOps and troubleshooting. It answers how to build, extend, test, deploy and diagnose extensions.",
-  "overview": "Development is the entry section for building Business Central extensions in AL with Visual Studio Code. Its own pages give an overview of developing extensions (objects such as tables, pages, codeunits and reports, table and page extensions, snippets, compiler validation and the Designer), an AL Language reference overview (data types, methods, properties, triggers, diagnostics, code analyzers), and an overview of AL-Go for GitHub.\n\nThe subtopics follow a typical path. Start with Get started and Development environment to set up VS Code, projects, sandboxes, debugging and tests. Then use The AL programming language and Programming in the AL language for syntax and how-to questions, and Extensibility to change base behavior without modifying base code.\n\nLater topics cover Rules, guidelines, and best practices, Extension lifecycle (migration, deployment, updating, hotfixing, deprecating), Data analytics and reporting, System and application reference documentation (BCApps contribution) and Troubleshooting.",
+  "input_hash": "5291897ded1afa381b4b80f021c623688e5f41b4f4ee2a020652f41c71a2e3f6",
+  "summary": "Development in Business Central covers AL programming, the VS Code development environment, extensibility, extension lifecycle, best practices, troubleshooting, data analytics, and AL-Go for GitHub DevOps. It answers how-to, syntax, setup, deployment, and diagnostic questions for building and maintaining extensions.",
+  "overview": "Development in Business Central is built around AL, the language used to write extensions in Visual Studio Code. The hub's own pages give an entry point: an overview of developing extensions in AL (extension model, table and page extensions, code snippets, compiler validation, the Designer), an AL Language reference overview (data types, methods, properties, diagnostics, code analyzers), and an overview of AL-Go for GitHub, which provides templates and actions for CI/CD, automated testing and version control.\n\nThe subtopics follow the path of a project. Get started and Development environment cover setting up VS Code, building a first extension, app.json settings, debugging, profiling and tests. The AL language sections cover syntax, objects, tables, pages, reports, events, APIs and security. Extensibility explains how to change base behavior without touching base code. Rules, guidelines and best practices, Extension lifecycle and Troubleshooting cover quality, deployment, updates and diagnosing problems.\n\nNew developers should start with Get started, then Development environment. Move on to the AL language and Extensibility sections as needed. Use the reference documentation for the System Application and Business Foundation layers, and the data analytics section for Excel layouts, queries and Power BI.",
   "key_points": [
-    "Developing extensions uses AL code and Visual Studio Code; objects include tables, pages, codeunits and reports, which can be created or extended.",
-    "Get started covers setting up VS Code and the AL Language extension, a first extension, editor tools, translations, runtime packages, ALTool and AppSource publishing.",
-    "Development environment covers app.json settings, sandboxes, compiling, debugging, profiling and automated tests.",
-    "AL Language reference includes data types, methods, properties, triggers, method attributes, AL diagnostics and code analyzers.",
-    "Extensibility covers extending tables, pages, reports, enums and permission sets, using events, client add-ins and requesting missing extensibility points.",
-    "AL-Go for GitHub provides templates and actions for CI/CD, automated testing and version control for per-tenant extensions or Marketplace apps.",
-    "Best practices cover deprecation, performance, security, telemetry and Marketplace validation.",
-    "Troubleshooting covers in-client diagnostics, AL debugging and profiling, Application Insights telemetry and troubleshooting guides."
+    "Extensions are written in AL using Visual Studio Code and the AL Language extension. Get started covers setup, a first extension, the Designer, ALTool, runtime packages, translations and AppSource publishing.",
+    "Development environment pages cover projects, workspaces, sandboxes, app.json settings, compiling, debugging, profiling and automated tests.",
+    "The AL language sections cover statements, methods, variables and types, object types, preprocessor directives, error handling, events, APIs, security and background tasks.",
+    "Extensibility covers extending tables, pages, reports, enums and permission sets, using events, building client add-ins and requesting new extensibility points.",
+    "AL-Go for GitHub offers templates and actions for CI/CD, automated testing and version control, for per-tenant extensions or Marketplace apps.",
+    "Rules and best practices cover deprecating objects, methods, symbols and external business events, plus performance, security, telemetry and Marketplace validation.",
+    "Extension lifecycle covers extension types and scopes, migration, deployment, updating, hotfixing and deprecation.",
+    "Troubleshooting covers in-client diagnostics, AL debugging and profiling, Application Insights telemetry and troubleshooting guides for slow code, locks and server startup failures."
   ],
   "members_used": 3,
   "subtopics_used": 10,
   "prompt_version": 1,
-  "at": "2026-12-18T01:07:06.938Z",
+  "at": "2026-12-19T01:06:22.906Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.017283
+    "cost_usd": 0.018761
   },
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-18T01:07:19.384Z",
+    "at": "2026-12-19T01:06:32.003Z",
     "verdict": "approve",
     "issues": [
-      "Overview phrase 'The subtopics follow a typical path' is editorial framing not stated in the sources; harmless.",
-      "Data analytics and reporting is only listed by name in the overview; a brief mention of data analysis mode, Excel layouts and Power BI embedding would make it more useful."
+      "Minor: the best-practices key point leaves out coding and testing best practices, which the subtopic summary lists.",
+      "Minor: the overview's advice to start with Get started and then Development environment is guidance, not something the sources state. It is reasonable and not misleading."
     ],
-    "input_hash": "058e8f40a4d9ebbb991b1a65cf506adb68fe442a30f8d86796618c5f4e33e7a6",
-    "cost_usd": 0.051908
+    "input_hash": "5291897ded1afa381b4b80f021c623688e5f41b4f4ee2a020652f41c71a2e3f6",
+    "cost_usd": 0.0446338
   }
 }

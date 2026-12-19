@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.816Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -189,7 +189,6 @@ links:
     - video/fIOnGEARkKs
     - video/YTA8c2XyTX4
   posts:
-    - post/wingate365-com/https-blog-wingate365-com-2025-05-business-central-power-pages-true-html--3e063897e5
     - post/yzhums-com/63916
     - post/yzhums-com/64775
     - post/yzhums-com/76918
@@ -210,6 +209,7 @@ links:
     - change/bcapps/14211
     - change/bcapps/14400
     - change/bcapps/14470
+    - change/bcapps/14855
     - change/bcapps/9127
     - change/bcapps/9322
 learn_toc_path:
@@ -224,7 +224,7 @@ coverage:
   learn: 22
   code: 1
   video: 4
-  blog: 5
+  blog: 4
   guideline: 0
 bc_forms:
   - 7214
@@ -283,17 +283,17 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14211 Bug 659659: [Master Data Management] Fix cross-environment setup wizard UX quirks](../../../changes/bcapps/14211.md) (code change): "Master Data Management setup wizard improves certificate handling"
 - [#14400 [Master Data Management] User-friendly errors for cross-environment connection and permission failures](../../../changes/bcapps/14400.md) (code change): "Cross-environment master data synchronization now provides clear error"
 - [#14470 [Master Data Management] Bug bash fixes for cross-environment synchronization](../../../changes/bcapps/14470.md) (code change): "cross-environment synchronization received security fixes addressing URL handling"
+- [#14855 Dataverse: Stop full sync review from rescheduling match-based coupling](../../../changes/bcapps/14855.md) (code change): "Dataverse full sync review no longer keeps scheduling match-based coupling"
 - [#9127 Add Dataverse Cloud endpoints override for sovereign clouds](../../../changes/bcapps/9127.md) (code change): "enable partners to override Dataverse endpoints for sovereign cloud environments"
 - [#9322 [FS Integration] SVCITEM-CUSTASSET mapping ignores "Convert to Customer Asset" flag — every Service Item synced to FS unconditionally](../../../changes/bcapps/9322.md) (code change): "Service Item synced to FS unconditionally respects the Dataverse Product setting"
-- [Business Central + Power Pages = TRUE - ColorCloud 2025](../../../posts/wingate365-com/https-blog-wingate365-com-2025-05-business-central-power-pages-true-html--3e063897e5.md) (community post): "Power Pages can let external users interact with Business Central through Dataverse Virtual Tables"
-- [Dynamics 365 Business Central Blog Series: Integrate with Microsoft Dataverse](../../../posts/yzhums-com/63916.md) (community post): "three methods to integrate Business Central with Microsoft Dataverse"
+- [Dynamics 365 Business Central Blog Series: Integrate with Microsoft Dataverse](../../../posts/yzhums-com/63916.md) (community post): "Three methods to integrate Business Central with Microsoft Dataverse"
 - [Dynamics 365 Business Central: Integrate with Microsoft Dataverse via APIs (Not using the standard Dataverse connector)](../../../posts/yzhums-com/64775.md) (community post): "Integrate Dynamics 365 Business Central with Microsoft Dataverse using direct REST APIs instead of the standard connector."
 - [Dynamics 365 Business Central: The AL Table Proxy Generator is distributed in the Microsoft.Dynamics.BusinessCentral.Development.Tools.Altpgen NuGet package (altpgen.exe missing from AL Language extension)](../../../posts/yzhums-com/76918.md) (community post): "The AL Table Proxy Generator tool generates proxy tables for integrating Microsoft Dataverse tables"
-- [Dynamics 365 Business Central: An error occurred when communicating with Dataverse (User does not have required privileges to access the org when it is in Admin Only mode)](../../../posts/yzhums-com/76990.md) (community post): "When integrating Business Central with Dataverse, users may encounter an error stating they lack required privileges"
+- [Dynamics 365 Business Central: An error occurred when communicating with Dataverse (User does not have required privileges to access the org when it is in Admin Only mode)](../../../posts/yzhums-com/76990.md) (community post): "integrating Business Central with Dataverse, users may encounter an error"
 - [What's New: Business Central Integration with Dataverse (2024 release wave 1)](../../../videos/-q8Gm7u7R2A.md) (video): "Business Central Integration with Dataverse data synchronization virtual tables data"
 - [What's New: Using Power Pages with Business Central (2024 release wave 1)](../../../videos/auoHUd24Gfw.md) (video): "Multi-company support through Dataverse shared execution variable; Anonymous read-only access for external users"
 - [What's New: Dataverse & Dynamics 365 App Integration (2023 release wave 2) Part 1](../../../videos/fIOnGEARkKs.md) (video): "Multi-company and multi-environment synchronization; Multi-currency synchronization; Virtual tables visibility"
-- [What's New: Dataverse & Dynamics 365 App Integration (2023 release wave 2) Part 2](../../../videos/YTA8c2XyTX4.md) (video): "Virtual Tables General Availability; Power Pages Support via Virtual Tables; Data Synchronization"
+- [What's New: Dataverse & Dynamics 365 App Integration (2023 release wave 2) Part 2](../../../videos/YTA8c2XyTX4.md) (video): "Virtual Tables General Availability; Power Pages Support via Virtual Tables; Data Change Events"
 
 ## Business Central pages and reports
 

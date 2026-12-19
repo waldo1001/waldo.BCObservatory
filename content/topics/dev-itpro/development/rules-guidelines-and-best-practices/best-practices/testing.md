@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -50,7 +50,7 @@ links:
     - topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices
   localizations: []
   videos:
-    - video/NE7NIjpkX3c
+    - video/MNwTt06ZxwY
   posts:
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-may-24-30-2026--fa7b3b0afa
     - post/sshadows-dk/https-sshadows-dk-blog-your-tests-all-pass--ed8005b620
@@ -135,6 +135,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [AL Runner v2.2 and v2.3: Coverage, Quick Scripts, and a Watch Mode You Can Trust](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-coverage-execute-and-a-guard-that-worked--6c4b521103.md) (community post): "code coverage reporting, a quick-script execute command for testing snippets"
 - [AL Runner: Run AL Unit Tests Without a BC Service Tier](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-run-al-tests-without-bc--693c9fd16b.md) (community post): "Test execution runs in seconds compared to 15-30 minute container-based pipelines"
 - [AL Runner: Testing Against Real Cronus Data, Debugging Restored, and Mutation-Ready Coverage](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-tests-against-cronus--822317b971.md) (community post): "testing against real Cronus data, debugging restored, and mutation-ready coverage"
-- [What's New: Prepare Your Copilot Extension - Practical Considerations (2025 release wave 1)](../../../../../videos/NE7NIjpkX3c.md) (video): "test automation; validation; Test Automation for Prompt Validation"
+- [Microsoft presents: Building and shipping agents in Business Central](../../../../../videos/MNwTt06ZxwY.md) (video): "Task simulation and testing; Agent test library; Data-driven agent test framework"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

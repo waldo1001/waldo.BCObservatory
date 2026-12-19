@@ -2,7 +2,7 @@
 id: topic/business-central/business-functionality/manufacturing/subcontracting
 type: topic
 title: Subcontracting
-summary: Subcontracting in Business Central covers manufacturing operations delegated to vendors. It answers questions about ordering subcontracted work from production order routings, managing components sent to or held at vendors, assigning item charges to receipts, and transferring WIP items between subcontractors.
+summary: "Subcontracting in Business Central covers manufacturing operations delegated to vendors: ordering subcontracted work, managing components sent to or held by vendors, assigning item charges to receipts, and transferring WIP items between subcontractors. It answers how-to and setup questions for these tasks."
 tier: official
 language: en
 system: manufacturing
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 9bb2324a342ee1363d4d926e338861194b1e564627bf8708af6a58478642e5c7
+  input_hash: 93bb4ff652c6a8a6c37f7751159001f962b9b2b334e779a175eb79dc10839ca2
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/subcontract-item-charges
@@ -35,7 +35,7 @@ evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/subcontract-order
     title: Order subcontracting
-    date: "2026-09-04"
+    date: "2026-12-18"
     commit: null
     t: null
     quote: null
@@ -182,28 +182,28 @@ narrative: generated
 
 # Subcontracting
 
-> Subcontracting in Business Central covers manufacturing operations delegated to vendors. It answers questions about ordering subcontracted work from production order routings, managing components sent to or held at vendors, assigning item charges to receipts, and transferring WIP items between subcontractors.
+> Subcontracting in Business Central covers manufacturing operations delegated to vendors: ordering subcontracted work, managing components sent to or held by vendors, assigning item charges to receipts, and transferring WIP items between subcontractors. It answers how-to and setup questions for these tasks.
 
 Path: [Business functionality](../../business-functionality.md) > [Manufacturing](../manufacturing.md) > Subcontracting · tier official · system manufacturing · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-Subcontracting lets you hand manufacturing operations to vendors. You can use basic tools, or the extended Subcontracting app, which adds a worksheet, subcontractor prices, component management, and item charges. The overview page explains this split and is the place to start.
+Subcontracting handles manufacturing operations that a vendor performs. The overview page explains the two approaches: basic tools, or the extended Subcontracting app, which adds a worksheet, subcontractor prices, component management, item charges, and location management. Start there to see which approach fits.
 
-The other pages follow the process. "Order subcontracting" shows how to create subcontracting purchase orders from production order routing operations, directly or through the subcontracting worksheet. It also covers receipt, WIP tracking, and cost posting. "Manage components in subcontracting" covers how components reach the vendor: vendor-supplied, consignment at vendor, or transfer to vendor with transfer orders, plus location assignment and returns.
+The other pages follow the process. Order subcontracting shows how to create purchase orders from the production order routing or from the subcontracting worksheet, then receive, track, and invoice the work. Manage components in subcontracting covers how components reach the vendor, including supply methods, locations, transfer orders, and returns.
 
-Two pages handle special cases. "Assign item charges to subcontracting receipts" adds costs such as transport, packaging, and testing to production order cost. "Transfer WIP items between subcontractors" covers multi-stage work where semi-finished items move between subcontractor locations.
+Two pages cover cost and multi-stage cases. Assigning item charges to subcontracting receipts adds costs such as transport, packaging, and testing to production order cost. Transferring WIP items between subcontractors records semi-finished products moving between subcontractor locations.
 
 ## Key points
 
-- Basic tools exist for subcontracting. The extended Subcontracting app adds worksheets, subcontractor prices, component management, and item charges.
-- Subcontracting purchase orders are created from production order routing operations, directly or through the subcontracting worksheet.
-- Orders support comments and attachments, WIP tracking, and cost posting through the capacity ledger.
-- Component supply methods include vendor-supplied components, consignment at vendor, and transfer to vendor. Transfer orders and location assignment handle the transfers and returns.
-- Item charges such as transport, packaging, and testing can be assigned to subcontracting receipts. They go into production order costs through capacity ledger entries, not inventory.
-- WIP transfers between subcontractors use transfer orders. They write to a Subcontractor WIP Ledger Entry table, not standard inventory entries.
-- The Transfer WIP Item flag on routing lines enables WIP transfers. Transfer modes use in-transit codes.
-- WIP quantities can be adjusted. They are cleaned up when the production order is finished.
+- Subcontracting purchase orders can be created from the production order routing or from the subcontracting worksheet.
+- The subcontracting worksheet supports batch work with the Calculate Subcontracts and Carry Out Action Message actions.
+- The Subcontracting Details FactBox and the Print Subcontractor Dispatching List help track and dispatch subcontracted work.
+- Component handling covers vendor-supplied components, consignment at vendor, transfer to vendor, location assignment, flushing methods, and returns.
+- Item charges such as transport, packaging, and testing can be assigned to subcontracting receipts using Get Receipt Lines.
+- Assigned item charges go into production order costs through capacity ledger entries, not inventory.
+- WIP transfers between subcontractors use transfer orders and the Transfer WIP Item flag on routing lines.
+- WIP transfers create Subcontractor WIP Ledger Entry records instead of standard inventory entries, and WIP quantities are cleaned up when the production order is finished.
 
 ## Learn pages
 
@@ -211,7 +211,8 @@ Two pages handle special cases. "Assign item charges to subcontracting receipts"
   - In the observatory: [Page 56 "Purchase Orders"](../../../../objects/page/56.md), [Page 5802 "Value Entries"](../../../../objects/page/5802.md), [Page 5806 "Purch. Receipt Lines"](../../../../objects/page/5806.md), [Page 9308 "Purchase Invoices"](../../../../objects/page/9308.md)
 - [Manage components in subcontracting](https://learn.microsoft.com/dynamics365/business-central/subcontract-components): Learn how component supply methods determine how you handle components, assign locations, create transfer orders and returns, and how flushing works.
   - In the observatory: [Page 9326 "Released Production Orders"](../../../../objects/page/9326.md), [Page 99000766 "Routing"](../../../../objects/page/99000766.md), [Page 99000786 "Production BOM"](../../../../objects/page/99000786.md)
-- [Order subcontracting](https://learn.microsoft.com/dynamics365/business-central/subcontract-order): Learn how to create subcontracting purchase orders from production orders or by using the subcontracting worksheet, and how to print dispatch lists.
+- [Order subcontracting](https://learn.microsoft.com/dynamics365/business-central/subcontract-order): Learn how to create, receive, and invoice subcontracting purchase orders, print dispatch lists, and undo receipts.
+  - In the observatory: [Page 145 "Posted Purchase Receipts"](../../../../objects/page/145.md), [Page 56 "Purchase Orders"](../../../../objects/page/56.md), [Page 5768 "Warehouse Receipt"](../../../../objects/page/5768.md), [Page 6510 "Item Tracking Lines"](../../../../objects/page/6510.md), [Page 9326 "Released Production Orders"](../../../../objects/page/9326.md)
 - [Subcontracting overview](https://learn.microsoft.com/dynamics365/business-central/production-how-to-subcontract-manufacturing): Get an overview of subcontracting capabilities for manufacturing, including subcontractor prices, component posting, transfer orders, and location management.
 - [Transfer WIP items between subcontractors](https://learn.microsoft.com/dynamics365/business-central/subcontract-wip-transfers): Learn how to transfer work-in-progress (WIP) items between subcontractors using transfer orders, track WIP quantities in a dedicated ledger, and adjust or clean up WIP quantities.
   - In the observatory: [Table 20560 "Subcontractor WIP Ledger Entry"](../../../../objects/table/20560.md)

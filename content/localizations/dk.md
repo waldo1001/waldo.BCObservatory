@@ -2,7 +2,7 @@
 id: localization/dk
 type: localization
 title: Denmark (DK)
-summary: Denmark (DK) localization of Business Central 29. It covers OIOUBL electronic invoicing and Nemhandel registration, electronic VAT declaration to the Danish Tax Agency, FIK payment handling, digital vouchers, Danish payroll import and C5 data migration. Use it for questions on Danish e-documents, VAT submission, bank formats and bookkeeping act support.
+summary: Denmark (DK) localization adds OIOUBL electronic invoicing, NemHandel status checks, electronic VAT return submission to the Danish Tax Agency, FIK payment matching, digital vouchers, Payroll import and a C5 data migration. Use it for questions on Danish e-invoicing, VAT submission, FIK reconciliation and migrating from C5.
 tier: official
 language: en
 tags:
@@ -11,20 +11,20 @@ tags:
 review:
   state: reviewed
   by: opus
-  at: "2026-12-17T00:54:25.656Z"
+  at: "2026-12-19T00:54:27.891Z"
   flags: []
 generated:
-  at: "2026-12-18T00:56:46.694Z"
+  at: "2026-12-19T00:56:19.186Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: 67d4ed3ea6e041b4563c3a3c821e85e8b542ef705ebbae44742e84c51b2e44c2
+  input_hash: 766e9dd675c656a27f5baba141441d5c152b4df4aa925613964249313fb9ebd8
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-dk
     date: null
-    commit: 194aaea836aeda93b83a145df699a301ed7038f1
+    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
     t: null
     quote: null
 links:
@@ -50,28 +50,28 @@ learn_folder: LocalFunctionality/Denmark
 
 # Denmark (DK)
 
-> Denmark (DK) localization of Business Central 29. It covers OIOUBL electronic invoicing and Nemhandel registration, electronic VAT declaration to the Danish Tax Agency, FIK payment handling, digital vouchers, Danish payroll import and C5 data migration. Use it for questions on Danish e-documents, VAT submission, bank formats and bookkeeping act support.
+> Denmark (DK) localization adds OIOUBL electronic invoicing, NemHandel status checks, electronic VAT return submission to the Danish Tax Agency, FIK payment matching, digital vouchers, Payroll import and a C5 data migration. Use it for questions on Danish e-invoicing, VAT submission, FIK reconciliation and migrating from C5.
 
 BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/denmark.md) · narrative reviewed (checked by Opus)
 
 ## Overview
 
-The Danish layer adds only its own objects (408) and changes no W1 object directly. The largest area is the C5 data migration toolset (121 objects). OIOUBL is the other main part. It is built from table extensions and page extensions on sales, reminder, finance charge memo, service and setup objects, plus codeunits that check, encode and export documents. E-Document codeunits handle OIOUBL import and format. OIOUBL covers sales invoices, credit memos, reminders, finance charge memos and service documents. Learn describes setting it up through profiles, customer GLN and account codes, payment terms, item charges and company information.
+The Danish layer is made up almost entirely of its own objects (408 added, none changing existing W1 objects). The largest groups are the C5 data migration and OIOUBL. The C5 migration includes migrator codeunits for customers, vendors, items, ledger accounts and ledger transactions, a wizard integration, a data loader and many C5 staging pages. OIOUBL is built from table and page extensions on sales, service, reminder and finance charge documents. It also has check and export codeunits that generate XML for invoices, credit memos, reminders and finance charge memos, plus E-Document handlers.
 
-Other local capabilities include electronic VAT declaration. Its codeunits, named "Elec. VAT Decl. ...", use the SKAT API, cryptography and Azure Key Vault, with interfaces for communication, payload builder and response. There are also Nemhandel status and registration checks, digital vouchers and an EC Sales List export file codeunit. FIK payment support has management, matching and file-reading codeunits, plus fixed-width bank export. A Danish payroll import (the Proløn data exchange XMLport) is also included.
+Finance holds the electronic VAT declaration and the ECSL export file. The VAT declaration has codeunits for creation, period retrieval, XML, cryptography, Azure Key Vault, the SKAT API, submission and status checks. It also has a setup page, a communication log page, and interfaces for communication, payload builder and response. Bank holds FIK payment handling (FIKManagement, matching of bank reconciliation and general journal lines, file reading) and fixed-width payment export. EServices also covers NemHandel registration status and the Danish digital voucher implementation. Payroll adds a Proløn import.
 
-Under Denmark local functionality, Learn documents the bookkeeping act, five-year retention, SAF-T, the Regnskab Basis export, VAT reconciliation and VAT-VIES reporting. The listed objects include none for the SAF-T or Regnskab Basis exports. Learn describes the Regnskab Basis export as using the Audit File Export app.
+Learn documents OIOUBL setup and export, NemHandel setup and registration, electronic VAT returns, SAF-T and Regnskab Basis export, FIK details, VAT reconciliation, VAT-VIES, Intrastat VAT numbers, digital vouchers, five-year retention and the standard chart of accounts.
 
 ## Key points
 
-- OIOUBL: check and export codeunits for sales invoices, credit memos, reminders, finance charge memos and service documents, with table and page extensions on the related documents and E-Document OIOUBL import and handler codeunits.
-- Customer setup for OIOUBL uses GLN, account code and profile code. Payment terms, item charges and company information also carry OIOUBL settings.
-- Electronic VAT declaration: setup page, communication logs, SKAT API, cryptography and Azure Key Vault codeunits, with interfaces for communication, payload builder and response.
-- Nemhandel: status check codeunits and an HTTP client interface, plus a registration notification on Company Information.
-- FIK: payment matching in bank reconciliation and general journal lines, FIK file reading and fixed-width bank export.
-- Digital vouchers for the Danish bookkeeping act: DK implementation and install codeunits.
-- Payroll data import for Danish providers via the Proløn data exchange XMLport and a setup page.
-- C5 data migration: migrators, a schema reader and many C5 pages and XMLports to bring C5 data into Business Central.
+- OIOUBL: XML e-documents for sales invoices, credit memos, reminders, finance charge memos and service documents, with check codeunits before export and GLN, account code and profile code on customers.
+- NemHandel: company registration status checks and a notification on Company Information, plus an E-Document OIOUBL format and import into draft.
+- Electronic VAT declaration: submission to the Danish Tax Agency VAT API with certificates, Azure Key Vault, period retrieval, communication logs and interfaces for communication, payload and response.
+- FIK: payment matching on bank reconciliation and general journal lines, with transaction texts such as Matching Amount and Duplicate FIK Number.
+- Digital vouchers and bookkeeping act: attachment enforcement by source code, five-year retention, and CVR number required before posting.
+- C5 data migration: wizard-driven import of customers, vendors, items, ledger accounts and transactions from C5.
+- Payroll Data Definitions: import of Danish payroll provider transactions (Proløn) via data exchange definitions mapped to G/L accounts.
+- Reporting on Learn: SAF-T DK 1.0 and 2.1, Regnskab Basis export, VAT reconciliation report, VAT-VIES/EC Sales List and Intrastat VAT number format.
 
 Narrative written by Sonnet from the code diff and 20 Learn page summaries. In numbers: Denmark (DK) localization of Business Central in BC29: 408 objects of its own, 0 W1 objects changed (0 fields and 0 events added). From the code; country apps outside the Base Application are not included yet.
 
@@ -88,76 +88,76 @@ Narrative written by Sonnet from the code diff and 20 Learn page summaries. In n
 | [Foundation](#foundation) | 0 | 5 | 0 |
 | [eServices](#eservices) | 0 | 4 | 0 |
 | [Payroll](#payroll) | 0 | 4 | 0 |
-| [(no namespace)](#no-namespace) | 0 | 1 | 0 |
+| (no namespace) | 0 | 1 | 0 |
 | [ExpenseAgent](#expenseagent) | 0 | 1 | 0 |
 | [Inventory](#inventory) | 0 | 1 | 0 |
 | [IO](#io) | 0 | 1 | 0 |
 
 ### DataMigration
 
-A C5 data migration toolset with migrators for customers, vendors, items, ledger accounts and ledger transactions, a schema reader, a data loader and unzip helper, and many C5 tables, pages and XMLports for the source data.
+Adds the C5 migration: staging tables, list and card pages, XMLports for each C5 file, and codeunits for unzip, schema reading, loading, and migrating customers, vendors, items, ledger accounts and transactions. It also has a dashboard, telemetry and install codeunit.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/1860 "C5 Data Migration Mgt."](../objects/codeunit/1860-dk.md) (own), [codeunit/1861 "C5 Wizard Integration"](../objects/codeunit/1861-dk.md) (own), [codeunit/1868 "C5 Data Loader"](../objects/codeunit/1868-dk.md) (own), [codeunit/1863 "C5 Schema Reader"](../objects/codeunit/1863-dk.md) (own), [codeunit/1866 "C5 CustTable Migrator"](../objects/codeunit/1866-dk.md) (own), [codeunit/1864 "C5 VendTable Migrator"](../objects/codeunit/1864-dk.md) (own), [codeunit/1867 "C5 Item Migrator"](../objects/codeunit/1867-dk.md) (own), [codeunit/1898 "C5 Install"](../objects/codeunit/1898-dk.md) (own).
+Objects: [codeunit/1860 "C5 Data Migration Mgt."](../objects/codeunit/1860-dk.md) (own), [codeunit/1861 "C5 Wizard Integration"](../objects/codeunit/1861-dk.md) (own), [codeunit/1868 "C5 Data Loader"](../objects/codeunit/1868-dk.md) (own), [codeunit/1863 "C5 Schema Reader"](../objects/codeunit/1863-dk.md) (own), [codeunit/1866 "C5 CustTable Migrator"](../objects/codeunit/1866-dk.md) (own), [codeunit/1864 "C5 VendTable Migrator"](../objects/codeunit/1864-dk.md) (own), [codeunit/1867 "C5 Item Migrator"](../objects/codeunit/1867-dk.md) (own), [codeunit/1862 "C5 LedTable Migrator"](../objects/codeunit/1862-dk.md) (own).
 
 [All 121 objects of DataMigration in the diff](?ns=DataMigration#country-diff)
 
 ### EServices
 
-OIOUBL electronic documents: check, export and encode codeunits for sales, reminder, finance charge and service documents, plus subscribers and file events. It also adds Nemhandel status management and the DK digital voucher implementation.
+Adds the OIOUBL engine: check codeunits and export codeunits for sales, service, reminder and finance charge documents, plus posting subscribers and an OIOUBL-Management codeunit. It also adds NemHandel status checking with HTTP client interfaces, and the Danish digital voucher implementation.
 
-Why: Learn explains that OIOUBL is the format required by the Danish public sector, and that Danish digital vouchers and Nemhandel registration support bookkeeping and e-invoicing duties.
+Why: Danish public sector customers require invoices, credit memos, reminders and finance charge memos in OIOUBL XML. Digital vouchers enforce attachments for bookkeeping act compliance.
 
-Objects: [codeunit/13646 "OIOUBL-Management"](../objects/codeunit/13646-dk.md) (own), [codeunit/13625 "OIOUBL-Document Encode"](../objects/codeunit/13625-dk.md) (own), [codeunit/13636 "OIOUBL-Export Sales Invoice"](../objects/codeunit/13636-dk.md) (own), [codeunit/13637 "OIOUBL-Export Sales Cr. Memo"](../objects/codeunit/13637-dk.md) (own), [codeunit/13628 "Nemhandel Status Mgt."](../objects/codeunit/13628-dk.md) (own), [codeunit/13621 "Digital Voucher DK Impl."](../objects/codeunit/13621-dk.md) (own), [codeunit/13910 "OIOUBL Format"](../objects/codeunit/13910-dk.md) (own), [codeunit/13622 "OIOUBL-Subscribers"](../objects/codeunit/13622-dk.md) (own).
+Objects: [codeunit/13625 "OIOUBL-Document Encode"](../objects/codeunit/13625-dk.md) (own), [codeunit/13636 "OIOUBL-Export Sales Invoice"](../objects/codeunit/13636-dk.md) (own), [codeunit/13637 "OIOUBL-Export Sales Cr. Memo"](../objects/codeunit/13637-dk.md) (own), [codeunit/13646 "OIOUBL-Management"](../objects/codeunit/13646-dk.md) (own), [codeunit/13628 "Nemhandel Status Mgt."](../objects/codeunit/13628-dk.md) (own), [codeunit/13658 "Http Client Nemhandel Status"](../objects/codeunit/13658-dk.md) (own), [codeunit/13621 "Digital Voucher DK Impl."](../objects/codeunit/13621-dk.md) (own), [enum/13608 "Nemhandel Company Status"](../objects/enum/13608-dk.md) (own).
 
 [All 90 objects of EServices in the diff](?ns=EServices#country-diff)
 
 ### Finance
 
-Electronic VAT declaration to the Danish Tax Agency with setup, communication logs, XML building, cryptography and Key Vault codeunits, plus ECSL export and VAT report setup. It also holds DK core install, upgrade and event subscribers.
+Adds the electronic VAT declaration: setup and communication log pages, codeunits for period retrieval, XML building, validation, submission, cryptography, Azure Key Vault and the SKAT API, with enums and three interfaces. It also adds the ECSL report export file, VAT report setup, and install and upgrade codeunits.
 
-Why: Learn says Danish companies submit VAT returns electronically through the Danish Tax Agency's VAT API using certificates.
+Why: Danish companies submit VAT returns through the Danish Tax Agency's VAT API, and the VAT-VIES report covers EU trade declarations.
 
-Objects: [codeunit/13612 "Elec. VAT Decl. SKAT API"](../objects/codeunit/13612-dk.md) (own), [codeunit/13613 "Elec. VAT Decl. Submit"](../objects/codeunit/13613-dk.md) (own), [codeunit/13606 "Elec. VAT Decl. Create"](../objects/codeunit/13606-dk.md) (own), [codeunit/13607 "Elec. VAT Decl. Cryptography"](../objects/codeunit/13607-dk.md) (own), [page/13605 "Elec. VAT Decl. Setup"](../objects/page/13605-dk.md) (own), [page/13606 "Elec. VAT Decl. Comm. Logs"](../objects/page/13606-dk.md) (own), [codeunit/13690 "MS - ECSL Report Export File"](../objects/codeunit/13690-dk.md) (own), [codeunit/13691 "Setup VAT Reports Config DK"](../objects/codeunit/13691-dk.md) (own).
+Objects: [codeunit/13613 "Elec. VAT Decl. Submit"](../objects/codeunit/13613-dk.md) (own), [codeunit/13612 "Elec. VAT Decl. SKAT API"](../objects/codeunit/13612-dk.md) (own), [codeunit/13606 "Elec. VAT Decl. Create"](../objects/codeunit/13606-dk.md) (own), [codeunit/13610 "Elec. VAT Decl. Get Periods"](../objects/codeunit/13610-dk.md) (own), [codeunit/13607 "Elec. VAT Decl. Cryptography"](../objects/codeunit/13607-dk.md) (own), [codeunit/13668 "Elec. VAT Decl. Az. Key Vault"](../objects/codeunit/13668-dk.md) (own), [page/13605 "Elec. VAT Decl. Setup"](../objects/page/13605-dk.md) (own), [page/13606 "Elec. VAT Decl. Comm. Logs"](../objects/page/13606-dk.md) (own).
 
 [All 62 objects of Finance in the diff](?ns=Finance#country-diff)
 
 ### Bank
 
-FIK payment support: management, matching of bank reconciliation and general journal lines, file reading and fixed-width bank export, with FIK fields on vendor, purchase and ledger entry tables and pages.
+Adds FIK payment handling: management and file reading codeunits, matching of bank reconciliation and general journal lines, fixed-width payment export, and extensions on vendor, purchase and ledger entry tables and pages. Permission set extensions cover the payment formats.
 
-Why: Learn describes FIK transaction texts in the payment reconciliation journal when FIK payments are applied to sales invoices.
+Why: FIK payments applied to sales invoices produce transaction texts in the payment reconciliation journal (matching, partial, excess, no match, duplicate, already paid).
 
-Objects: [codeunit/13650 "FIKManagement"](../objects/codeunit/13650-dk.md) (own), [codeunit/13651 "FIK_MatchBankRecLines"](../objects/codeunit/13651-dk.md) (own), [codeunit/13652 "FIK_MatchGenJournalLines"](../objects/codeunit/13652-dk.md) (own), [codeunit/13654 "FIK_ReadFile"](../objects/codeunit/13654-dk.md) (own), [codeunit/13653 "PaymentExportManagement"](../objects/codeunit/13653-dk.md) (own), [codeunit/13660 "Export BankData Fixed Width"](../objects/codeunit/13660-dk.md) (own), [table/13625 "FIKUplift"](../objects/table/13625-dk.md) (own), [enum/13620 "Payment Type Validation"](../objects/enum/13620-dk.md) (own).
+Objects: [codeunit/13650 "FIKManagement"](../objects/codeunit/13650-dk.md) (own), [codeunit/13651 "FIK_MatchBankRecLines"](../objects/codeunit/13651-dk.md) (own), [codeunit/13652 "FIK_MatchGenJournalLines"](../objects/codeunit/13652-dk.md) (own), [codeunit/13654 "FIK_ReadFile"](../objects/codeunit/13654-dk.md) (own), [codeunit/13653 "PaymentExportManagement"](../objects/codeunit/13653-dk.md) (own), [codeunit/13660 "Export BankData Fixed Width"](../objects/codeunit/13660-dk.md) (own), [table/13625 "FIKUplift"](../objects/table/13625-dk.md) (own), [pageextension/13620 "PaymentReconciliationJournal"](../objects/pageextension/13620-dk.md) (own).
 
 [All 51 objects of Bank in the diff](?ns=Bank#country-diff)
 
 ### Sales
 
-OIOUBL fields on sales, reminder and finance charge memo tables, and their pages, including the customer card, posted documents and the sales setup.
+Adds OIOUBL fields and page extensions on posted sales invoices and credit memos, customers, reminders, issued reminders, finance charge memos, orders and sales setup. The fields carry profile, account code and related e-document data.
 
-Why: Learn says customers need GLN, account code and profile code for OIOUBL documents sent to the public sector.
+Why: OIOUBL customer setup needs GLN, account code and profile code for public sector invoicing.
 
-Objects: [tableextension/13634 "OIOUBL-Customer"](../objects/tableextension/13634-dk.md) (own), [pageextension/13652 "OIOUBL-Customer Card"](../objects/pageextension/13652-dk.md) (own), [pageextension/13666 "OIOUBL-Sales Receivables Setup"](../objects/pageextension/13666-dk.md) (own), [tableextension/13630 "OIOUBL-Sales Invoice Header"](../objects/tableextension/13630-dk.md) (own), [tableextension/13632 "OIOUBL-Sales Cr.Memo Header"](../objects/tableextension/13632-dk.md) (own), [pageextension/13646 "OIOUBL-Posted Sales Invoice"](../objects/pageextension/13646-dk.md) (own), [tableextension/13636 "OIOUBL-Reminder Header"](../objects/tableextension/13636-dk.md) (own), [tableextension/13641 "OIOUBL-FinChrgMemoHeader"](../objects/tableextension/13641-dk.md) (own).
+Objects: [tableextension/13634 "OIOUBL-Customer"](../objects/tableextension/13634-dk.md) (own), [tableextension/13630 "OIOUBL-Sales Invoice Header"](../objects/tableextension/13630-dk.md) (own), [tableextension/13632 "OIOUBL-Sales Cr.Memo Header"](../objects/tableextension/13632-dk.md) (own), [pageextension/13652 "OIOUBL-Customer Card"](../objects/pageextension/13652-dk.md) (own), [pageextension/13666 "OIOUBL-Sales Receivables Setup"](../objects/pageextension/13666-dk.md) (own), [tableextension/13636 "OIOUBL-Reminder Header"](../objects/tableextension/13636-dk.md) (own), [tableextension/13641 "OIOUBL-FinChrgMemoHeader"](../objects/tableextension/13641-dk.md) (own), [pageextension/13655 "OIOUBL-Sales Invoice"](../objects/pageextension/13655-dk.md) (own).
 
 [All 46 objects of Sales in the diff](?ns=Sales#country-diff)
 
 ### Service
 
-OIOUBL fields on service headers, lines, posted and archived service documents and service setup, with matching page extensions.
+Extends service orders, invoices, credit memos, their posted and archived versions and Service Management Setup with OIOUBL fields.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [tableextension/13652 "OIOUBL-Service Header"](../objects/tableextension/13652-dk.md) (own), [tableextension/13654 "OIOUBL-Service Mgt. Setup"](../objects/tableextension/13654-dk.md) (own), [pageextension/13672 "OIOUBL-Service Mgt. Setup"](../objects/pageextension/13672-dk.md) (own), [pageextension/13674 "OIOUBL-Service Order"](../objects/pageextension/13674-dk.md) (own), [pageextension/13676 "OIOUBL-Service Invoice"](../objects/pageextension/13676-dk.md) (own), [pageextension/13678 "OIOUBL-Service Credit Memo"](../objects/pageextension/13678-dk.md) (own), [tableextension/13655 "OIOUBL-Service Invoice Header"](../objects/tableextension/13655-dk.md) (own), [tableextension/13657 "OIOUBL-Service Cr.Memo Header"](../objects/tableextension/13657-dk.md) (own).
+Objects: [tableextension/13652 "OIOUBL-Service Header"](../objects/tableextension/13652-dk.md) (own), [tableextension/13654 "OIOUBL-Service Mgt. Setup"](../objects/tableextension/13654-dk.md) (own), [tableextension/13655 "OIOUBL-Service Invoice Header"](../objects/tableextension/13655-dk.md) (own), [tableextension/13657 "OIOUBL-Service Cr.Memo Header"](../objects/tableextension/13657-dk.md) (own), [pageextension/13672 "OIOUBL-Service Mgt. Setup"](../objects/pageextension/13672-dk.md) (own), [pageextension/13674 "OIOUBL-Service Order"](../objects/pageextension/13674-dk.md) (own), [pageextension/13676 "OIOUBL-Service Invoice"](../objects/pageextension/13676-dk.md) (own), [pageextension/13678 "OIOUBL-Service Credit Memo"](../objects/pageextension/13678-dk.md) (own).
 
 [All 21 objects of Service in the diff](?ns=Service#country-diff)
 
 ### Foundation
 
-OIOUBL settings on payment terms, country/region and company information, with page extensions for them.
+Adds OIOUBL fields to payment terms, company information and country/region, with page extensions to edit them.
 
-Why: Learn lists payment terms and company information among the OIOUBL setup steps.
+Why: OIOUBL setup requires payment terms, company information and country data.
 
 Objects: [tableextension/13659 "OIOUBL-Company Information"](../objects/tableextension/13659-dk.md) (own), [tableextension/13640 "OIOUBL-Payment Terms"](../objects/tableextension/13640-dk.md) (own), [tableextension/13660 "OIOUBL-Country/Region"](../objects/tableextension/13660-dk.md) (own), [pageextension/13653 "OIOUBL-Payment Terms"](../objects/pageextension/13653-dk.md) (own), [pageextension/13645 "OIOUBL-Country/Regions"](../objects/pageextension/13645-dk.md) (own).
 
@@ -165,37 +165,27 @@ Objects: [tableextension/13659 "OIOUBL-Company Information"](../objects/tableext
 
 ### eServices
 
-OIOUBL integration with the E-Document framework: an OIOUBL format enum extension, an import codeunit that reads into a draft, and an event handler.
+Adds OIOUBL support to E-Documents: an OIOUBL format enum extension, an import codeunit that reads OIOUBL into a draft, and an event handler.
 
-Why: Learn describes NemHandel e-invoicing through the E-Documents connector in OIOUBL or PEPPOL BIS 3.0.
+Why: NemHandel e-invoicing through the E-Documents connector uses OIOUBL or PEPPOL BIS 3.0.
 
-Objects: [codeunit/13913 "E-Document OIOUBL Handler"](../objects/codeunit/13913-dk.md) (own), [codeunit/13911 "EDoc Import OIOUBL"](../objects/codeunit/13911-dk.md) (own), [enumextension/13910 "E-Doc. OIOUBL Format"](../objects/enumextension/13910-dk.md) (own), [enumextension/13911 "OIOUBL EDoc Read into Draft"](../objects/enumextension/13911-dk.md) (own).
+Objects: [codeunit/13911 "EDoc Import OIOUBL"](../objects/codeunit/13911-dk.md) (own), [codeunit/13913 "E-Document OIOUBL Handler"](../objects/codeunit/13913-dk.md) (own), [enumextension/13910 "E-Doc. OIOUBL Format"](../objects/enumextension/13910-dk.md) (own), [enumextension/13911 "OIOUBL EDoc Read into Draft"](../objects/enumextension/13911-dk.md) (own).
 
 [All 4 objects of eServices in the diff](?ns=eServices#country-diff)
 
 ### Payroll
 
-Import of payroll transactions from Danish payroll providers through a data exchange definition, an XMLport for Proløn, a setup page and a general journal extension.
+Adds import of Danish payroll transactions: a setup page for the payroll service, a codeunit that imports the data exchange definition, an XMLport for Proløn files, and a general journal page extension.
 
-Why: Learn says the Payroll Data Definitions extension maps transaction types to general ledger accounts.
+Why: Payroll Data Definitions (DK) maps provider transaction types to G/L accounts.
 
-Objects: [codeunit/13640 "ImportPayrollDataExchDef"](../objects/codeunit/13640-dk.md) (own), [xmlport/13600 "Data Exch. Imp.- Proløn"](../objects/xmlport/13600-dk.md) (own), [page/13640 "Setup DK Payroll Service"](../objects/page/13640-dk.md) (own), [pageextension/13641 "DK General Journal"](../objects/pageextension/13641-dk.md) (own).
+Objects: [codeunit/13640 "ImportPayrollDataExchDef"](../objects/codeunit/13640-dk.md) (own), [page/13640 "Setup DK Payroll Service"](../objects/page/13640-dk.md) (own), [xmlport/13600 "Data Exch. Imp.- Proløn"](../objects/xmlport/13600-dk.md) (own), [pageextension/13641 "DK General Journal"](../objects/pageextension/13641-dk.md) (own).
 
 [All 4 objects of Payroll in the diff](?ns=Payroll#country-diff)
 
-### (no namespace)
-
-Holds the C5 data loader status table used by the migration.
-
-Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
-
-Objects: [table/1902 "C5 Data Loader Status"](../objects/table/1902-dk.md) (own).
-
-[All 1 objects of (no namespace) in the diff](?ns=(no%20namespace)#country-diff)
-
 ### ExpenseAgent
 
-A Danish event subscriber for the expense agent.
+Adds a Danish event subscriber for the expense agent.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -205,9 +195,9 @@ Objects: [codeunit/6918 "Expense Event Subscriber DK"](../objects/codeunit/6918-
 
 ### Inventory
 
-Adds OIOUBL fields to the item charge table.
+Extends the item charge table with an OIOUBL field.
 
-Why: Learn lists item charges among the OIOUBL setup steps.
+Why: OIOUBL setup includes item charges.
 
 Objects: [tableextension/13651 "OIOUBL-Item Charge"](../objects/tableextension/13651-dk.md) (own).
 
@@ -215,7 +205,7 @@ Objects: [tableextension/13651 "OIOUBL-Item Charge"](../objects/tableextension/1
 
 ### IO
 
-Adds OIOUBL fields to the record export buffer table.
+Extends the record export buffer with an OIOUBL field used when exporting documents.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 

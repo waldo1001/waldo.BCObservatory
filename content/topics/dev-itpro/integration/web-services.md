@@ -12,7 +12,7 @@ review:
   at: "2026-11-21T01:00:51.939Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -320,15 +320,22 @@ links:
   videos:
     - video/sk5CaXnvvng
     - video/VpNQ-CYNrkM
-  posts: []
+  posts:
+    - post/aardvarklabs-blog/4082
+    - post/yzhums-com/63801
   guidelines: []
   changes:
     - change/bcapps/12324
     - change/bcapps/12326
+    - change/bcapps/12926
     - change/bcapps/13208
+    - change/bcapps/14119
+    - change/bcapps/14434
+    - change/bcapps/14484
     - change/bcapps/14500
     - change/bcapps/14501
     - change/bcapps/14650
+    - change/bcapps/14852
 learn_toc_path:
   - Integration
   - Web services
@@ -344,7 +351,7 @@ coverage:
   learn: 294
   code: 1
   video: 2
-  blog: 0
+  blog: 2
   guideline: 0
 bc_forms:
   - 812
@@ -397,10 +404,17 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#12324 Obsolete Http Web Request Mgt. usage in public API (webhooks, OData)](../../../changes/bcapps/12324.md) (code change): "Http Web Request Mgt usage is removed from webhook and OData public APIs"
 - [#12326 Migrate Doc. Exchange and OCR service callers off Http Web Request Mgt.](../../../changes/bcapps/12326.md) (code change): "Document Exchange and OCR service codeunits migrate from DotNet Http Web Request Mgt to native HttpClient"
+- [#12926 Re-land native HttpClient for OCR Service Mgt. and obsolete Http Web Request Mgt.](../../../changes/bcapps/12926.md) (code change): "OCR Service Mgt codeunit is migrated to native HttpClient with fixes"
 - [#13208 [E-Documents] XRechnung: Events to override buyer, delivery and order reference values](../../../changes/bcapps/13208.md) (code change): "integration events allow partners to override buyer, delivery, and order reference values in XRechnung"
+- [#14119 [DE] Do not require Sell-to E-Mail for ZUGFeRD and XRechnung, resolve BT-49 like the export](../../../changes/bcapps/14119.md) (code change): "ZUGFeRD and XRechnung documents can now be released and posted"
+- [#14434 [Bug][DE] ZUGFeRD export does not include document attachments (BG-24), unlike XRechnung](../../../changes/bcapps/14434.md) (code change): "ZUGFeRD export of posted sales and service invoices"
+- [#14484 [Bug][E-Document] "New from file" fails with Import Process Version 2.0: "No method to structure the received e-document has been provided"](../../../changes/bcapps/14484.md) (code change): "New from file and Replace Source Document now store the file name"
 - [#14500 Adding "Description 2" when available under ram:Description](../../../changes/bcapps/14500.md) (code change): "ZUGFeRD e-document export now writes the line's Description 2"
 - [#14501 29.x: Adding "Description 2" when available under ram:Description](../../../changes/bcapps/14501.md) (code change): "ZUGFeRD export now includes Description 2 field when available"
 - [#14650 [main] Forward-port E-Document Purchase Draft extensibility](../../../changes/bcapps/14650.md) (code change): "E-Document Purchase Draft page is now extensible"
+- [#14852 E-Documents: Keep draft net prices when the vendor uses prices including VAT](../../../changes/bcapps/14852.md) (code change): "E-document purchase drafts now preserve net prices when finished"
+- [Business Central’s New API Overview: A Modern Replacement for Web Services](../../../posts/aardvarklabs-blog/4082.md) (community post): "replacing the legacy Web Services page; SOAP endpoints are deprecated and OData is legacy"
+- [Dynamics 365 Business Central Blog Series: REST API web services (APIs)](../../../posts/yzhums-com/63801.md) (community post): "REST API web services in Dynamics 365 Business Central, including standard and automation APIs"
 - [What's New: Server and Database - More Stable Web Services (2023 release wave 2)](../../../videos/sk5CaXnvvng.md) (video): "web services; odata; edit in excel; http status codes"
 - [What's New: Web Services in Business Central (2024 release wave 1)](../../../videos/VpNQ-CYNrkM.md) (video): "web services; cookies support; http client; odata; api performance"
 

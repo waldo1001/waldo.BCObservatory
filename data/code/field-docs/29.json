@@ -3,21 +3,21 @@
     7,
     [
       1,
-      "194aaea836aeda93b83a145df699a301ed7038f1",
+      "7acb6523dc32028dcbb011b60c86c9e2626221b4",
       "5",
-      "194aaea836aeda93b83a145df699a301ed7038f1",
+      "7acb6523dc32028dcbb011b60c86c9e2626221b4",
       "5"
     ]
   ],
   "schema": "bcobs-field-docs@1",
   "major": "29",
   "stats": {
-    "tooltips": 18995,
-    "bound": 12891,
+    "tooltips": 18996,
+    "bound": 12892,
     "unparsed": 3003,
     "unmatched": 3101,
     "tables": 1097,
-    "fields": 9069
+    "fields": 9070
   },
   "tables": {
     "table/4": {
@@ -28741,6 +28741,11 @@
         "page": "page/6786",
         "control": "Sequence"
       },
+      "Tax Amount Above Threshold": {
+        "tooltip": "Specifies whether withholding tax is calculated only on the amount that exceeds the configured threshold.",
+        "page": "page/6786",
+        "control": "Tax Only Amount Above Threshold"
+      },
       "WHT Threshold Base": {
         "tooltip": "Specifies level at which the threshold is evaluated: per record/line, per document, per category in a period, or total across all categories in a period.",
         "page": "page/6786",
@@ -32061,7 +32066,7 @@
         "control": "Is Enabled"
       },
       "Source Cert. Expiration Date": {
-        "tooltip": "Specifies when the certificate that authenticates to the source environment expires. Use the Cross-Environment Setup action to upload a new certificate before this date.",
+        "tooltip": "Specifies when the certificate that authenticates to the source environment expires. Use the Cross-Environment Setup action to upload or create a new certificate before this date.",
         "page": "page/7230",
         "control": "Source Cert. Expiration Date"
       },

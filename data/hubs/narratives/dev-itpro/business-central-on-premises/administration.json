@@ -1,25 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/business-central-on-premises/administration",
-  "input_hash": "19ee2c3eb0f2bce63aaac05b81e75510f6206d86c34054c066013bc201b550a0",
-  "summary": "Administration for Business Central on-premises covers the tools and setup tasks for running a deployment: Administration Shell and Administration Center, server, web server and database configuration, encryption, session timeout, monitoring, and integrations with Entra ID, Key Vaults, Excel, Outlook and Dynamics 365 Sales. It answers how-to questions about configuring and operating on-premises environments.",
-  "overview": "This section is for administrators of on-premises Business Central. It covers the management tools (the Administration Shell with PowerShell cmdlets, and the Administration Center snap-in), plus configuration of each tier: the server instance, the IIS web server, and the SQL Server database. Further subtopics cover user authentication, monitoring server performance and events, and finding slow SQL queries.\n\nSeveral standalone pages cover specific tasks: database authentication with SQL Server, session timeout settings, and data encryption keys. Other pages cover integrations. These include registering the deployment in Microsoft Entra ID, setting up App Key Vaults, the Excel add-in, the Outlook add-ins, and preparing Dynamics 365 Sales.\n\nStart with the Administration Shell or Administration Center page to learn how instances are managed. Then follow the server, web server and database configuration subtopics. Do the Entra ID registration before the Power BI, Universal Print, Excel and similar integrations.",
+  "input_hash": "ea157768be81f2210913f45f9b7c255a23f510a1bbac5db39c6bf74e785e971b",
+  "summary": "Administration of Business Central on-premises: the Administration Shell and Administration Center tool, server, web server and database configuration, authentication, encryption, session timeout, monitoring, and setup of Entra ID, Key Vault, Excel and Outlook add-ins. It answers how-to and where-to-configure questions for on-premises admins.",
+  "overview": "This section is for administrators who install and run Business Central on-premises. It covers the tools for managing deployments (the Administration Shell with PowerShell cmdlets, and the Administration Center snap-in for server instances, tenants and remote servers) and the configuration of each tier: the server instance, the IIS web server (navsettings.json), and the SQL Server database.\n\nOwn pages cover cross-cutting tasks: database authentication with SQL Server, data encryption keys (one key per tenant, with export, import and delete), session timeout settings, and registering the deployment in Microsoft Entra ID. Registration is the base for Power BI, Universal Print, and the Excel and Outlook add-ins. Further pages cover App Key Vaults and preparing Dynamics 365 Sales for integration.\n\nSubtopics go deeper on user authentication, server, web server and database configuration, monitoring with performance counters and events, and finding slow SQL queries. A good start is the Administration Shell or Administration Center page, then the configuration subtopic for the tier you need to change.",
   "key_points": [
-    "The Administration Shell offers PowerShell cmdlets for server instances, web server instances, databases, users and extensions, and the pages mention PowerShell 7 support.",
-    "The Administration Center Tool is an MMC snap-in for creating server instances, managing tenants and connecting to remote servers.",
-    "Database authentication uses SQL Server authentication and encryption key setup, for single-tenant and multitenant deployments.",
-    "Session timeout is controlled by settings such as ClientServicesIdleClientTimeout, SessionTimeout, ClientServicesReconnectPeriod and ClientServicesKeepAliveInterval.",
-    "Each tenant supports one encryption key, which you can export, import or delete.",
-    "Registering in Microsoft Entra ID (application registration, client secret, API permissions) is needed for Power BI, Universal Print and the Excel and Outlook add-ins.",
-    "App Key Vaults need Azure Key Vault, an Entra app, permissions (RBAC or access policy) and a certificate thumbprint on the server instance.",
-    "The Outlook add-ins (Contact Insights, Document View) can be deployed centrally, individually by automation, or manually to Exchange Online or Exchange Server."
+    "Administration Shell offers PowerShell cmdlets for server instances, web server instances, databases, users and extensions, with PowerShell 7 support noted (version 28, 2026 release wave 1).",
+    "Administration Center is an MMC snap-in to create and manage server instances, tenants and multiple remote servers.",
+    "Database authentication uses SQL Server authentication with an encryption key, for single-tenant and multitenant setups (version 20).",
+    "Each tenant supports one encryption key, managed through export, import and delete.",
+    "Session timeout is controlled by ClientServicesIdleClientTimeout, SessionTimeout, ClientServicesReconnectPeriod and ClientServicesKeepAliveInterval.",
+    "Entra ID registration (client secret, API permissions) is required for Power BI, Universal Print and the Excel and Outlook add-ins.",
+    "Outlook add-ins (Contact Insights, Document View) can be deployed centrally, automatically per user, or manually to Exchange Online or Exchange Server.",
+    "App Key Vaults need Azure Key Vault, an Entra app, permissions, and a server instance configured with a certificate thumbprint and client credentials."
   ],
   "members_used": 10,
   "subtopics_used": 5,
   "prompt_version": 1,
-  "at": "2026-12-03T01:09:03.826Z",
+  "at": "2026-12-19T01:06:07.181Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.021873000000000004
+    "cost_usd": 0.021749
   }
 }

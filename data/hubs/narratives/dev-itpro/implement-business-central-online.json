@@ -1,23 +1,24 @@
 {
   "hub_id": "topic/dev-itpro/implement-business-central-online",
-  "input_hash": "1f0c3c92fc8057dc4f19eab135a6d992230cf668b985015081af6b543a46eb02",
-  "summary": "Implementing Business Central online: planning guides, the Success by Design lifecycle, initial setup and add-in deployment, user onboarding tools, and migration of on-premises data to the cloud. It answers how to plan, scope, prepare, onboard and migrate.",
-  "overview": "This section is for practitioners and partners who plan and run a Business Central online implementation, whether it is a new setup, a replacement of another application, or a migration of an existing solution. Three own guides frame the work: a business process planning guide, an implementation and migration guide, and an implementation lifecycle guide.\n\nThe lifecycle guide uses the Success by Design framework with the stages Discover, Initiate, Implement, Prepare, and Operate. The process planning guide maps Dynamics 365 catalog processes to functional areas and helps define scope and acceptance criteria. The implementation and migration guide ties planning, data migration, testing, and go-live preparation together.\n\nThree subtopics cover the detail. Prepare Business Central covers setup tasks, configuration packages, and Excel and Outlook add-in deployment. Onboard users covers the Welcome banner, checklists, teaching tips, and tours. Migrate to Business Central online covers moving data from on-premises systems and custom SQL sources. Start with the lifecycle guide, then move to the subtopic that matches your current stage.",
+  "input_hash": "210c3dae28a7c9295e0625d6cfb7c43fa45eb48a3c1353bfc1318712092491b6",
+  "summary": "Implementing Business Central online: planning guides, the Success by Design lifecycle, initial setup and add-in deployment, user onboarding tools for partners, and data migration from on-premises and other systems. It answers how to plan, prepare, onboard and migrate to the cloud.",
+  "overview": "This section is the starting point for a Business Central online implementation. Three own guides cover the planning side: a business process planning guide that maps catalog processes to functional areas, an implementation and migration guide, and an implementation lifecycle guide built on the Success by Design framework.\n\nThree subtopics cover execution. Prepare Business Central covers setup tasks, configuration packages, and deployment of the Excel and Outlook add-ins. Onboard users covers the tools partners use to help new users become productive. Migrate to Business Central online covers moving data from on-premises and other source systems, with the largest set of pages.\n\nStart with the lifecycle guide to structure the project, use the process planning guide to define scope and acceptance criteria, then move to preparation, onboarding and migration pages as the project needs them.",
   "key_points": [
-    "The Implementation Lifecycle Guide structures work with Success by Design: Discover, Initiate, Implement, Prepare, Operate.",
-    "The Business Process Planning Guide maps Dynamics 365 catalog processes to finance, purchasing, sales, inventory, manufacturing, projects, and service management, and supports scope, acceptance criteria, and gap analysis.",
-    "The Implementation and Migration Guide covers environment planning, user permissions, testing strategy, data migration, and go-live preparation.",
-    "Prepare Business Central covers setup tasks, configuration packages, Excel and Outlook add-in deployment, network preparation for the Excel Add-In, and the Recommended Apps extension.",
-    "Onboard users covers the Welcome banner, checklist, teaching tips, in-app tours, SignupContext trials, onboarding telemetry, and recommended apps.",
-    "Migrate to Business Central online covers migration from Business Central, Dynamics NAV, GP, SL, C5, and custom SQL sources, including running, monitoring, and troubleshooting a cloud migration."
+    "The lifecycle guide uses Success by Design with stages Discover, Initiate, Implement, Prepare, and Operate.",
+    "The business process planning guide maps Dynamics 365 catalog processes to finance, purchasing, sales, inventory, manufacturing, projects, and service management.",
+    "The planning guide helps define scope, acceptance criteria, gap analysis, and data migration planning.",
+    "The implementation and migration guide covers planning, data migration, testing, go-live preparation, environment planning, and user permissions.",
+    "Prepare Business Central covers setup tasks, configuration packages, Excel and Outlook add-in deployment, and network preparation for the Excel Add-In.",
+    "Onboarding tools include the Welcome banner, checklist, teaching tips, in-app tours, SignupContext trials, onboarding telemetry, and recommended apps.",
+    "Migration covers source-specific paths for Business Central on-premises, NAV, GP, SL, and QuickBooks, plus custom SQL migrations, FAQ and troubleshooting."
   ],
   "members_used": 3,
   "subtopics_used": 3,
   "prompt_version": 1,
-  "at": "2026-12-17T01:07:27.528Z",
+  "at": "2026-12-19T01:06:21.878Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.014385000000000002
+    "cost_usd": 0.013355
   }
 }

@@ -1,25 +1,25 @@
 {
   "hub_id": "topic/business-central/business-functionality/online-store-with-shopify",
-  "input_hash": "fc672e569028e877682e89c2b6c4df1014ebe1f72b28096b7a08f0a87e87cdb9",
-  "summary": "Shopify Connector for Business Central: setup, synchronization of items, inventory, prices, customers, orders, transactions and payouts, plus POS, tax matching, background jobs, troubleshooting, support and technical FAQ. It answers how to connect a shop and keep data in sync.",
-  "overview": "The Shopify Connector links one or more Shopify stores with Business Central so products, inventory, customers, orders, fulfillments, transactions and payouts are managed in one place. The overview page describes the scope, and the \"Get started\" subtopic covers prerequisites, installation, OAuth connection, a Shopify test account, and adopting the connector for an existing store.\n\nAfter setup, the \"Set up and use the Shopify Connector\" walkthrough ties the flows together. Dedicated pages then cover each area: items, inventory, prices, customers and companies (DTC and B2B), sales orders and fulfillment, and transactions and payouts. Shopify POS and Shopify Tax Matching (AI suggestions for tax jurisdictions on US orders) are separate pages.\n\nFor operations, use the page on background and recurring syncs with Job Queue Entries, and the troubleshooting page for logging, skipped records and access tokens. The technical FAQ explains API versioning and extensibility, and the support page lists support paths. Start with the overview and getting started, then go to the area page you need.",
+  "input_hash": "17a56fda95ba3e103e43e3c792ae467f3ef4a3df4294f8ac0a5756fe550a4324",
+  "summary": "Shopify Connector for Business Central: setup, synchronization of items, inventory, prices, customers, orders, transactions and payouts, plus POS, background jobs, tax matching, troubleshooting, support and technical FAQ. It answers how to connect a shop, configure each sync and fix sync problems.",
+  "overview": "The Shopify Connector links one or more Shopify stores to Business Central, so ecommerce data is managed in one place. It synchronizes products, inventory, customers and companies, orders, fulfillments, transactions and payouts. The overview page describes the scope, and the getting started subtopic covers prerequisites, installation, OAuth connection, a Shopify test account and adopting the connector for an existing store.\n\nAfter setup, each data area has its own page: items, prices, inventory, customers and companies, sales orders and fulfillment, and transactions and payouts. The general \"Set up and use\" page walks through these flows, including B2B. Further pages cover Shopify POS, Shopify Tax Matching for US orders, and running syncs in the background or on a schedule with Job Queue Entries.\n\nFor operations, the troubleshooting page covers logging, skipped records, data capture, sync reset and access tokens. The support page lists support paths and community resources. The technical FAQ covers API versioning and the extensibility surface. Start with the overview and getting started pages, then follow the sync pages in the order you need them.",
   "key_points": [
-    "Connector syncs products, inventory, customers, orders, fulfillments, transactions and payouts, with support for multiple stores.",
-    "Getting started covers prerequisites, installation, OAuth connection, a Shopify test account, and adopting an existing store.",
-    "Item sync is bidirectional (To Shopify / From Shopify), with SKU mapping, auto-creation of unknown items and item templates.",
-    "Inventory sync sends stock levels from Business Central to Shopify, manually or on a schedule, with location and variant filters.",
-    "Customer sync supports DTC and B2B companies, mapping by email/phone or bill-to address, and auto-creation of unknown customers and companies.",
-    "Order sync includes import settings, location, shipment and payment mapping, fulfillment, returns/refunds and tax handling.",
-    "Background syncs use the Run Syncs in Background toggle and Job Queue Entries; troubleshooting uses Logging Mode, Skipped Records and request IDs.",
-    "Shopify Tax Matching uses AI to suggest tax jurisdictions for unmatched tax lines on US orders, with per-shop review modes and approval before sales documents are created."
+    "Supports multiple stores, with bidirectional product sync, inventory level sync, customer and company sync, sales order import and fulfillment tracking.",
+    "Getting started covers prerequisites, installation, OAuth connection, a Shopify test account and adopting an existing store.",
+    "Item sync is configured by direction (To Shopify or From Shopify), SKU mapping, auto-creation of unknown items and item templates.",
+    "Order sync settings include Auto Sync Orders, currency handling (presentment currency), Auto Create Sales Documents and Use Shopify Order No.",
+    "Customer sync uses a Customer Mapping Type, Auto Create Unknown Customers and customer or company template codes, for DTC and B2B.",
+    "Syncs can run in the background or on a schedule using the Run Syncs in Background toggle and Job Queue Entries, monitored through Job Queue Log Entries and Shopify Skipped Records.",
+    "Shopify Tax Matching uses AI to suggest tax jurisdictions for unmatched tax lines on US orders. It is set up per shop with review modes and needs approval before sales documents are created.",
+    "The technical FAQ describes the Shopify GraphQL Admin API, quarterly API version updates, public façade codeunits, integration events and extensible enums."
   ],
   "members_used": 14,
   "subtopics_used": 1,
   "prompt_version": 1,
-  "at": "2026-12-12T01:08:25.938Z",
+  "at": "2026-12-19T01:06:06.652Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.022093
+    "cost_usd": 0.021993
   }
 }

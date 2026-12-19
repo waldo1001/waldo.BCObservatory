@@ -1,55 +1,55 @@
 {
   "schema": "bcobs-index@1",
-  "pages": 33590,
+  "pages": 33620,
   "shards": [
     {
-      "file": "pages-hubs-93f5e7cf0a7f.json",
-      "count": 1611,
-      "sha256": "93f5e7cf0a7fe77e913a17bcc63c1737e0bb2b7da0dd3cf1ee2b5e06e139843d",
+      "file": "pages-hubs-dd3ccdee077e.json",
+      "count": 1615,
+      "sha256": "dd3ccdee077ee36598efb5c25513a393c432c6ce56df6a0047b6c80f51a4bb05",
       "kind": "hubs"
     },
     {
-      "file": "pages-media-9d3a46d6befd.json",
-      "count": 3721,
-      "sha256": "9d3a46d6befd51af072f34bbf765ad23f792894d694253b1a00bbc5e2e79a955",
+      "file": "pages-media-85ba74c49bf6.json",
+      "count": 3747,
+      "sha256": "85ba74c49bf6d33b61ebb2e6ab64f3ae55aa403278c94b256188396c1781c2e0",
       "kind": "media"
     },
     {
-      "file": "pages-objects-1-bdae910a393e.json",
-      "count": 14443,
-      "sha256": "bdae910a393e068ac2fc147f5f315346b9ff944af144f8edf87015f2f6ff9782",
+      "file": "pages-objects-1-125bbe19210c.json",
+      "count": 14442,
+      "sha256": "125bbe19210c6482d9e2e1cfea79dc4272529cbc44b40b4f973ecd6dd4a823e1",
       "kind": "objects"
     },
     {
-      "file": "pages-objects-2-7ad1c2263195.json",
-      "count": 13815,
-      "sha256": "7ad1c2263195f0ac34647297d83eb7ec93e22be86a51b2703eda0804936f3207",
+      "file": "pages-objects-2-182ef64ae6a0.json",
+      "count": 13816,
+      "sha256": "182ef64ae6a0cab482dc25b81a144f679daabe9edfc79997949e6c181cd5036f",
       "kind": "objects"
     }
   ],
   "learn": {
-    "file": "learn-5bf2dd909be7.json",
-    "count": 8068,
-    "sha256": "5bf2dd909be72ccf307b7abb4fb7d805770ce557842f3e4a0625ca1a3e8acf09"
+    "file": "learn-5485d01cd5d8.json",
+    "count": 8069,
+    "sha256": "5485d01cd5d8ad955aea5031157b6b806b898d0eb5e53c50c362ecddc2782500"
   },
   "learn_facts": {
-    "file": "learn-facts-1941b080a274.json",
-    "count": 269,
-    "sha256": "1941b080a274735f67eda9b0fa78b8eb3740bd1063ec3f6214e78f8bb8e5235e"
+    "file": "learn-facts-625952b8b602.json",
+    "count": 270,
+    "sha256": "625952b8b602c031b9a29b8705d3c444f60afb28577c2ef5d7ff47de589bc4e8"
   },
   "by_type": {
     "app": 98,
-    "change": 1863,
+    "change": 1883,
     "digest": 14,
-    "feature": 135,
-    "guideline": 624,
+    "feature": 136,
+    "guideline": 626,
     "hotfix": 3,
     "localization": 22,
     "object": 28258,
-    "post": 1221,
+    "post": 1226,
     "release": 64,
     "source": 41,
-    "topic": 610,
-    "video": 637
+    "topic": 611,
+    "video": 638
   }
 }

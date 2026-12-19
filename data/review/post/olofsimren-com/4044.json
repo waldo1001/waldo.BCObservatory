@@ -1,0 +1,23 @@
+{
+  "item_id": "blog/olofsimren-com/4044",
+  "input_hash": "159e05fb9af43c8ca74778fb18115b6af507737e656e2566189c1c15454a1eb5",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-19T01:04:00.491Z",
+  "issues": [
+    "Key point 2 garbles the cylinder claim. The post says one person now runs a process in Business Central that could otherwise need a whole team. It does not describe a reduction in one person's workload.",
+    "Key point 4 credits COSMO extensions with keeping lot records and inspection dates. The post credits an integration with the quality management software for quality and lot information, and only says that cylinder history must follow each cylinder.",
+    "The summary, systems and features are supported. The COSMO apps and Jet Reports are named in the post, so they stay as 'other' objects."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.042583,
+    "posts_in_call": 4
+  }
+}

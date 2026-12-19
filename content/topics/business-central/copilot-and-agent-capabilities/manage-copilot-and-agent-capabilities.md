@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -69,7 +69,12 @@ links:
     - topic/business-central/copilot-and-agent-capabilities
   localizations: []
   videos:
+    - video/0WAOtNaKjws
+    - video/1ht5nxubZ9c
+    - video/6rm45dSB6xg
     - video/DRUr4byy8xQ
+    - video/KpQS7c6YGRo
+    - video/PB2ZG8fM3EE
   posts:
     - post/bertverbeek-nl/1263
     - post/demiliani-com/13755
@@ -102,7 +107,7 @@ children: []
 coverage:
   learn: 5
   code: 3
-  video: 1
+  video: 6
   blog: 11
   guideline: 0
 bc_forms:
@@ -170,7 +175,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to monitor User AI Consumption Data within BC (Agent consumption overview)](../../../posts/yzhums-com/72431.md) (community post): "track Copilot Credit consumption directly within the application"
 - [Business Central 2026 release wave 1 (BC28): Copilot and agent data movement across geographies](../../../posts/yzhums-com/74703.md) (community post): "controls for managing Copilot and agent data movement across Azure geographies"
 - [Dynamics 365 Business Central: How to turn off feedback on AI-generated content](../../../posts/yzhums-com/76396.md) (community post): "Administrators can disable Copilot feedback controls in Business Central"
+- [What's New: Enhanced MCP Server (2026 release wave 1)](../../../videos/0WAOtNaKjws.md) (video): "MCP Configuration Telemetry; MCP Configuration Validations"
+- [Sales Order Agent - Working with a Personal or Shared Folder (2026)](../../../videos/1ht5nxubZ9c.md) (video): "Sales Order Agent folder selection; Sales Order Agent email conversion"
+- [Expense Agent: Feedback (2026 release wave 1)](../../../videos/6rm45dSB6xg.md) (video): "In-product feedback mechanism; Contextual expense feedback; Screenshot capture"
 - [Getting Started With Agents: Agent Access Control - Permissions and Profiles (2025)](../../../videos/DRUr4byy8xQ.md) (video): "Agent access control; permissions; profiles; Sales Order Agent"
+- [What's New: Marketing Text Suggestions (2023 release wave 2)](../../../videos/KpQS7c6YGRo.md) (video): "Feature Toggle in Feature Management; Copilot and AI Capabilities Page Toggle"
+- [What's New: Autofill Fields with Copilot (2025 release wave 1)](../../../videos/PB2ZG8fM3EE.md) (video): "AI suggestions; Keyboard shortcut for autofill; Copilot support for custom fields and pages"
 
 ## Business Central pages and reports
 

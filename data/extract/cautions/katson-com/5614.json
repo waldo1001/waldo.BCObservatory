@@ -1,0 +1,21 @@
+{
+  "item_id": "blog/katson-com/5614",
+  "page_id": "post/katson-com/5614",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "gotcha",
+      "quote": "Designed agents run only in sandboxes. For production, the agent needs to live in AL.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005878,
+    "posts_in_call": 1
+  }
+}

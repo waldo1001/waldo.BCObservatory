@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:25:03.316Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -66,10 +66,8 @@ links:
     - topic/dev-itpro/integration/integrating-with-microsoft-power-platfor
   localizations: []
   videos:
-    - video/6Zb7VAvLVm4
     - video/T63y0F_38SI
     - video/V_ZyGeF5JXE
-    - video/YTA8c2XyTX4
   posts:
     - post/aardvarklabs-blog/3579
     - post/aardvarklabs-blog/3631
@@ -91,7 +89,7 @@ children: []
 coverage:
   learn: 5
   code: 0
-  video: 4
+  video: 2
   blog: 7
   guideline: 0
 bc_forms: []
@@ -137,13 +135,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Creating a Low-Cost RFID System with Business Central and Power Automate](../../../../posts/aardvarklabs-blog/3579.md) (community post): "Power Automate sits in the middle so the device avoids OAuth; its HTTP trigger"
 - [Using Power Automate for Business Central SFTP](../../../../posts/aardvarklabs-blog/3631.md) (community post): "Use Power Automate to retrieve SFTP files and post them to Business Central"
 - [Push Documents from Business Central to SFTP via Power Automate](../../../../posts/aardvarklabs-blog/3704.md) (community post): "Power Automate listens for the business event, retrieves the file and metadata"
-- [Dynamics 365 Business Central: How to disable/hide Power Automate action group for all users](../../../../posts/yzhums-com/61951.md) (community post): "Power Automate action group was introduced in BC20"
-- [Dynamics 365 Business Central Blog Series: Integrate Business Central with OneDrive](../../../../posts/yzhums-com/63749.md) (community post): "Power Automate offers no-code solutions to synchronize files and data"
-- [Dynamics 365 Business Central Blog Series: Import and Export data](../../../../posts/yzhums-com/63762.md) (community post): "Power Automate flows allow no-code data transfer between Business Central"
+- [Dynamics 365 Business Central: How to disable/hide Power Automate action group for all users](../../../../posts/yzhums-com/61951.md) (community post): "Power Automate Automate action group was introduced in BC20 on all pages"
+- [Dynamics 365 Business Central Blog Series: Integrate Business Central with OneDrive](../../../../posts/yzhums-com/63749.md) (community post): "Power Automate offers no-code solutions to synchronize files and data between OneDrive and Business Central"
+- [Dynamics 365 Business Central Blog Series: Import and Export data](../../../../posts/yzhums-com/63762.md) (community post): "Power Automate flows allow no-code data transfer between Business Central, CSV files, Google Sheets, and OneDrive"
 - [Dynamics 365 Business Central Blog Series: Handle CSV (comma-separated values) files](../../../../posts/yzhums-com/68672.md) (community post): "Power Automate can export BC data to CSV (JSON to CSV) and import CSV into BC (CSV to JSON)."
-- [What's New: Business Central Integration with Power Platform including Power BI(2024 release wave 2)](../../../../videos/6Zb7VAvLVm4.md) (video): "Power Automate New Designer Support; Copilot-Assisted Flow Building in Business Central"
-- [Introducing: Create Power Automate Flows with Copilot (2024 release wave 1)](../../../../videos/T63y0F_38SI.md) (video): "Create Power Automate Flows with Copilot; Power Automate Templates"
-- [What's New: Business Central Integration with Power Platform](../../../../videos/V_ZyGeF5JXE.md) (video): "Business Central Integration with Power Platform"
-- [What's New: Dataverse & Dynamics 365 App Integration (2023 release wave 2) Part 2](../../../../videos/YTA8c2XyTX4.md) (video): "Business Events via Power Automate; Data Change Events via Power Automate"
+- [Introducing: Create Power Automate Flows with Copilot (2024 release wave 1)](../../../../videos/T63y0F_38SI.md) (video): "Create Power Automate Flows with Copilot"
+- [What's New: Business Central Integration with Power Platform](../../../../videos/V_ZyGeF5JXE.md) (video): "power automate; approval workflows; gpt; ai builder; power pages; dataverse"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

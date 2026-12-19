@@ -2,7 +2,7 @@
 id: topic/dev-itpro/development/troubleshooting
 type: topic
 title: Troubleshooting
-summary: "Troubleshooting for Business Central development covers the tools and guides for finding and fixing problems: in-client diagnostics, AL debugging and profiling, telemetry in Application Insights, and troubleshooting guides (TSGs). It answers questions on diagnosing errors, slow performance, locks, and web service or migration failures."
+summary: "Troubleshooting for Business Central development covers tools and guides for finding and fixing problems: in-client diagnostics, AL debugging and profiling, telemetry in Application Insights, and troubleshooting guides (TSGs). It answers questions on diagnosing errors, slow code or reports, locks, and web service or server startup failures."
 tier: official
 language: en
 system: development
@@ -12,11 +12,11 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: a1844e768b2902ed61d0167950aba1e966405babd6c5797e4aabeaee5844b213
+  input_hash: 66c7a6bbd110cb253bec5a06ce85637a45c0c38de224931fc5017f22aa1124ba
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-al-profiler-overview
@@ -50,6 +50,20 @@ evidence:
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/telemetry-available-telemetry
     title: Available Business Central Telemetry
     date: "2026-11-17"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/troubleshoot-slow-server-startup
+    title: Business Central Server Startup Stuck in StartPending
+    date: "2026-12-16"
+    commit: null
+    t: null
+    quote: null
+  - kind: learn
+    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-troubleshooting-overview
+    title: Business Central Troubleshooting Tools and Guides
+    date: "2026-12-16"
     commit: null
     t: null
     quote: null
@@ -194,13 +208,6 @@ evidence:
     t: null
     quote: null
   - kind: learn
-    url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-troubleshooting-overview
-    title: Troubleshooting tools and guides overview
-    date: "2026-09-18"
-    commit: null
-    t: null
-    quote: null
-  - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/webservices/web-service-troubleshooting
     title: Troubleshooting web service errors (OData, API, and SOAP)
     date: "2024-01-10"
@@ -297,7 +304,7 @@ children:
   - topic/dev-itpro/development/troubleshooting/troubleshooting-with-telemetry
   - topic/dev-itpro/development/troubleshooting/troubleshooting-guides-tsgs
 coverage:
-  learn: 31
+  learn: 32
   code: 32
   video: 0
   blog: 2
@@ -337,44 +344,44 @@ bc_forms:
   - 9874
   - 9878
   - 9883
-member_hash: 02fb60db8d8be726a1d00cbddbe8c35231a4ebc2840f1e09c617353890f93848
+member_hash: e97c2de6f8d0d6b179d9b80506de6a5d739c9f2c19378e4e1714df8d2c47306d
 narrative: generated
 ---
 
 # Troubleshooting
 
-> Troubleshooting for Business Central development covers the tools and guides for finding and fixing problems: in-client diagnostics, AL debugging and profiling, telemetry in Application Insights, and troubleshooting guides (TSGs). It answers questions on diagnosing errors, slow performance, locks, and web service or migration failures.
+> Troubleshooting for Business Central development covers tools and guides for finding and fixing problems: in-client diagnostics, AL debugging and profiling, telemetry in Application Insights, and troubleshooting guides (TSGs). It answers questions on diagnosing errors, slow code or reports, locks, and web service or server startup failures.
 
 Path: [Development](../development.md) > Troubleshooting · tier official · system development · narrative **unreviewed** (model text not yet checked)
 
 ## Overview
 
-This section collects the resources for gathering information, identifying causes, and applying solutions when something goes wrong in Business Central. The overview page lists the main tools: error dialog inspection, Page Inspector, Event Recorder, database locks, the Performance Profiler, and the AL Profiler.
+This section collects the tools and guidance for gathering information about a problem, identifying its cause, and applying a fix. An overview page introduces the main tools: error dialog copy details, Page Inspector, Event Recorder, database locks, Performance Profiler and AL Profiler.
 
-The content is split into four subtopics. Troubleshooting in the client covers diagnostic tools inside the web client, plus customization, personalization, permissions and on-premises mobile app issues. Troubleshooting in AL is for developers and covers the AL Profiler, VS Code debugging, snapshot debugging, Page Inspection, performance tuning and printing errors. Troubleshooting with telemetry explains how to send telemetry to Azure Application Insights and analyze it. The troubleshooting guides (TSGs) give targeted steps for specific problem areas.
+The content is split by where you work. Troubleshooting in the client covers in-client diagnostics and also page customization, personalization, permissions and on-premises mobile app issues. Troubleshooting in AL is for extension developers and covers the AL Profiler, VS Code and snapshot debugging, and performance tuning. Troubleshooting with telemetry covers sending data to Azure Application Insights and analyzing it. The troubleshooting guides (TSGs) give step-by-step help for specific known failures.
 
-Start with the overview page to pick a tool. Use the client tools for quick checks on a page or error, AL tools when you can reproduce the problem in code, and telemetry when you need to see what happened in a running environment. Go to the TSGs when the problem is cloud migration, report errors or performance, or web service failures.
+Start with the overview page to pick a tool. Use the client pages for quick inspection, the AL pages when you have the code, telemetry for issues across environments over time, and the TSGs when you hit a known symptom such as a stuck server or a web service error code.
 
 ## Key points
 
-- Client tools include page inspection, error dialogs, database locks, table information, missing indexes, event discovery, report dataset export, and the Performance Profiler.
-- AL developers can use the AL Profiler, VS Code debugging, and snapshot debugging to diagnose slow code and errors.
-- Telemetry is sent to Azure Application Insights and can be analyzed with KQL or Power BI.
-- Telemetry pages cover turning it on, event lookup, setting up alerts, and using it for performance problems.
-- Troubleshooting guides (TSGs) cover cloud migration to Business Central online, report errors and performance, and web service (OData, API, SOAP) failures.
-- Client troubleshooting also covers page customization, personalization, permissions, and on-premises mobile app issues.
-- The overview page is the entry point and maps the tools to gathering information, finding causes, and fixing issues.
+- The overview page lists the main tools: error dialog copy details, Page Inspector, Event Recorder, database locks, Performance Profiler and AL Profiler.
+- Client troubleshooting also covers table information, missing indexes, event discovery and report dataset export.
+- AL troubleshooting covers the AL Profiler, VS Code debugging, snapshot debugging, Page Inspection, AL performance tuning and printing errors.
+- Telemetry goes to Azure Application Insights. Pages cover turning it on, analysis with KQL or Power BI, alerts and performance use.
+- TSGs cover server startup stuck in StartPending, cloud migration problems, and report errors and slow reports.
+- TSGs also cover web service failures (OData, API, SOAP) with HTTP and OData error codes.
+- Client pages include page customization, personalization, permissions and on-premises mobile app issues.
 
 ## Subtopics
 
 - [Troubleshooting in the client](troubleshooting/troubleshooting-in-the-client.md) (13 pages)
 - [Troubleshooting in AL](troubleshooting/troubleshooting-in-al.md) (6 pages)
 - [Troubleshooting with telemetry](troubleshooting/troubleshooting-with-telemetry.md) (7 pages)
-- [Troubleshooting guides (TSGs)](troubleshooting/troubleshooting-guides-tsgs.md) (4 pages)
+- [Troubleshooting guides (TSGs)](troubleshooting/troubleshooting-guides-tsgs.md) (5 pages)
 
 ## More Learn pages
 
-- [Troubleshooting tools and guides overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-troubleshooting-overview): An overview of tools and processes that help troubleshoot issues in Business Central.
+- [Business Central Troubleshooting Tools and Guides](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-troubleshooting-overview): Find Business Central troubleshooting tools and guides to diagnose client errors, slow on-premises startup, performance issues, and web service failures.
 
 ## Videos, posts and code changes
 

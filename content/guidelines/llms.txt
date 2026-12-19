@@ -3,7 +3,7 @@
 > Microsoft's BCQuality knowledge base for AL (microsoft/BCQuality, MIT): each rule and review skill as a page with its own text,
 > its good and bad examples, the objects and Learn pages it names and the pull requests that changed it. Frontmatter: schemas/frontmatter.guideline.json.
 
-624 rules and review skills, by domain.
+626 rules and review skills, by domain.
 
 ## performance
 
@@ -158,6 +158,7 @@
 - [Assign numbers with codeunit `"No. Series"`, not the obsolete `NoSeriesManagement`](microsoft/knowledge/data-modeling/use-no-series-codeunit-not-noseriesmanagement.md): Since 2023 release wave 1 (v22) the number-series API is codeunit 310 "No. (microsoft)
 - [Business state must have a domain owner](microsoft/knowledge/data-modeling/business-state-must-have-a-domain-owner.md): Business Central's normal successful finalization removes a non-recurring Job Queue Entry. (microsoft)
 - [Calculate a BLOB field before reading its stream](microsoft/knowledge/data-modeling/calcfields-blob-before-reading-its-stream.md): Get, Find, FindSet, and Next do not load the content of Blob fields. (microsoft)
+- [Check the original row version before saving a detached edit](microsoft/knowledge/data-modeling/check-the-original-row-version-before-saving-a-detached-edit.md): An AL page can collect edits in a temporary buffer and later use a fresh Get to update the persistent record. (microsoft)
 - [Code that calculates a unit price rounds it to the currency's Unit-Amount Rounding Precision](microsoft/knowledge/data-modeling/round-calculated-unit-prices-to-unit-amount-precision.md): Business Central rounds a unit price only where its own code computes one, above all in the standard price calculation. (microsoft)
 - [Configuration packages insert key fields first, then validate the rest in field order](microsoft/knowledge/data-modeling/config-packages-insert-key-fields-first-then-validate-by-field-order.md): Configuration packages (RapidStart) are the standard way customers load setup and master data, including the tables of an extension. (microsoft)
 - [Create master records with `Insert(true)` unless the caller does the trigger's work itself](microsoft/knowledge/data-modeling/master-data-must-be-inserted-with-trigger.md): Record.Insert() does not run OnInsert: RunTrigger defaults to false. (microsoft)
@@ -252,6 +253,7 @@
 - [Procedures that read or write IsolatedStorage must not be public](microsoft/knowledge/security/isolatedstorage-access-must-be-local-or-internal.md): IsolatedStorage partitions its data by extension: values written by one extension are unreadable to another. (microsoft)
 - [Procedures that RecordRef.Open a caller-provided table must not be public](microsoft/knowledge/security/recordref-open-with-caller-table-must-not-be-public.md): When a codeunit holds permission to system tables — directly, via a permission set granted at install, or via \[InherentPermissions\] — and exposes a public procedure that accepts a table number (or a RecordId, from which the table number is derived) and calls RecordRef.Open on it, the procedure… (microsoft)
 - [Protect sensitive data in temporary tables](microsoft/knowledge/security/protect-sensitive-data-in-temporary-tables.md): A temporary record copies data out of the source table into session memory. (microsoft)
+- [Reset keeps the company selected by ChangeCompany](microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.md): On a company-specific table, ChangeCompany redirects subsequent reads on that record variable. (microsoft)
 - [Restore the filter group after setting hidden filters, and do not reuse platform groups](microsoft/knowledge/security/restore-the-filtergroup-after-setting-hidden-filters.md): FilterGroup(N) changes the current group for every later SetRange/SetFilter on that record variable until it is changed again. (microsoft)
 - [Set secret request URIs on HttpRequestMessage](microsoft/knowledge/security/secrettext-with-httpclient.md): The secret URI API belongs to HttpRequestMessage, not HttpClient. (microsoft)
 - [Storing GetLastErrorText() in table fields is a privacy finding, not a security finding](microsoft/knowledge/security/getlasterrortext-storage-is-privacy-not-security.md): It is tempting to flag any code that calls GetLastErrorText() and writes the result into a table field (or displays it to end users) as a security issue, on the assumption that the error text might leak credentials or system internals. (microsoft)
@@ -299,7 +301,7 @@
 - [`ModuleInfo.AppVersion` changes meaning with execution context](microsoft/knowledge/upgrade/appversion-meaning-depends-on-execution-context.md): ModuleInfo.AppVersion() is the installed version during normal operation, the version being installed inside install code, and the target version inside upgrade code. (microsoft)
 - [`OnUpgradePerCompany` / `OnUpgradePerDatabase` should call helpers, not inline logic](microsoft/knowledge/upgrade/triggers-call-helpers-not-implementations.md): The OnUpgradePerCompany and OnUpgradePerDatabase triggers on an upgrade codeunit are dispatch points, not implementation slots. (microsoft)
 - [Add new enum values only at the end](microsoft/knowledge/upgrade/enum-values-additive-at-end.md): An AL enum is a fixed list of ordinal-named values. (microsoft)
-- [Control upgrade execution with upgrade tags, not version checks](microsoft/knowledge/upgrade/use-upgrade-tags-not-version-checks.md): Each piece of upgrade logic must run exactly once per company (or database) across the lifetime of an extension. (microsoft)
+- [Control upgrade execution with upgrade tags, not version checks](microsoft/knowledge/upgrade/use-upgrade-tags-not-version-checks.md): An upgrade tag records completion of a migration per company or database, not progress within it. (microsoft)
 - [Detect first install with `DataVersion() = Version.Create('0.0.0.0')`](microsoft/knowledge/upgrade/first-install-dataversion-zero-check.md): On the first install of an extension on a tenant the platform records a zero data version: AppInfo.DataVersion() returns Version.Create('0.0.0.0'). (microsoft)
 - [Give every obsolete element a reason and tag](microsoft/knowledge/upgrade/obsoletion-requires-reason-and-tag.md): AL has two obsoletion mechanisms, depending on the symbol: (microsoft)
 - [Guard every database read in upgrade code with `if`](microsoft/knowledge/upgrade/guard-database-reads.md): Inside an upgrade codeunit (or any procedure transitively invoked from OnUpgradePerCompany / OnUpgradePerDatabase), an unguarded Record.Get, Record.FindSet, or Record.FindLast raises a runtime error when the row or set is missing. (microsoft)
@@ -425,8 +427,8 @@
 
 - [`FeatureTelemetry` `CustomDimensions` follow the same privacy rules as `Session.LogMessage`](microsoft/knowledge/privacy/featuretelemetry-customdimensions-no-pii.md): Codeunit "Feature Telemetry" is the second telemetry surface in AL. (microsoft)
 - [Check the custom Privacy Notice before external data transfer](microsoft/knowledge/privacy/privacy-notice-consent-for-external-data-transfer.md): Business Central's Codeunit "Privacy Notice" creates notices and records per-integration approval. (microsoft)
+- [Classify sensitive table fields according to the data they hold](microsoft/knowledge/privacy/data-classification-required-on-pii-fields.md): DataClassification describes what a field stores. (microsoft)
 - [DataClassification is a table-field property, not a page-field property](microsoft/knowledge/privacy/data-classification-is-table-field-property.md): DataClassification is defined on table fields. (microsoft)
-- [DataClassification is required on table fields containing sensitive data](microsoft/knowledge/privacy/data-classification-required-on-pii-fields.md): DataClassification tells the platform what kind of data a table field stores so that telemetry, GDPR data-subject requests, and the platform's audit surfaces can treat it correctly. (microsoft)
 - [Displaying fields on a page (or in a UI dialog) is not a privacy concern](microsoft/knowledge/privacy/page-display-is-not-a-privacy-concern.md): Every page in Business Central — Card, List, API, ListPart, request pages — renders data to an authenticated user who has been granted permission to see it. (microsoft)
 - [Do not embed customer data in the telemetry message text](microsoft/knowledge/privacy/no-pii-in-telemetry-message-string.md): Session.LogMessage's message argument is a plain Text. (microsoft)
 - [Error dialogs emit Error method trace telemetry](microsoft/knowledge/privacy/error-vs-message-telemetry-logging.md): When Error displays a dialog, Business Central emits the RT0030 Error method trace telemetry signal. (microsoft)
@@ -441,7 +443,7 @@
 - [Registering a table does not delete anything — consider shipping a default setup](microsoft/knowledge/privacy/ship-a-default-retention-policy-setup.md): AddAllowedTable only makes a table selectable on the Retention Policies page. (microsoft)
 - [Resolve every `ToBeClassified` before release](microsoft/knowledge/privacy/resolve-tobeclassified-before-release.md): DataClassification = ToBeClassified is the sentinel value the AL compiler accepts while a developer has not yet decided what a new field actually stores. (microsoft)
 - [Review each ErrorInfo text surface by its actual exposure](microsoft/knowledge/privacy/errorinfo-telemetry-classification-and-errortype.md): Runtime 3.0 (BC 14) provides ErrorInfo.Message, DataClassification, and ErrorType. (microsoft)
-- [Table-level DataClassification is inherited by fields](microsoft/knowledge/privacy/table-level-data-classification-cascades.md): A valid table-level DataClassification is the effective default for the Normal fields declared inside that table object when they do not declare their own value, and AppSourceCop AS0016 accepts those fields rather than reporting them as unclassified. (microsoft)
+- [Table-level DataClassification is inherited by fields](microsoft/knowledge/privacy/table-level-data-classification-cascades.md): A Normal field declared directly on a table inherits its explicitly declared DataClassification unless the field overrides it. (microsoft)
 - [Treat `GetLastErrorText()` as potential customer content](microsoft/knowledge/privacy/getlasterrortext-customer-content-in-errors.md): Parameterless GetLastErrorText() can contain customer content such as field values, record keys, and file names. (microsoft)
 
 ## finance-extensions

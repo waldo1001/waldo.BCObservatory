@@ -6,13 +6,11 @@
   "systems_joined": [
     "finance"
   ],
-  "summary": "Norwegian SAF-T export functionality received feedback-driven improvements including enhanced validation checks and additional test coverage for version 1.3, 1.4, and general file generation.",
+  "summary": "Applies collected feedback to the Norwegian SAF-T export. Changes touch the SAF-T 1.3 and 1.4 file generation, the export check and export management codeunits, with added tests.",
   "key_points": [
-    "Enhanced export validation and check mechanisms in SAF-T export engine",
-    "Expanded test coverage for SAF-T 1.3 and 1.4 file generation",
-    "Added job queue and unit tests to verify export behavior",
-    "Improved test helper and XML validation logic",
-    "Applied collected feedback from production usage"
+    "Adds checks in the SAF-T Export Check codeunit",
+    "Adjusts SAF-T 1.3, 1.4 and general file generation and export management",
+    "Adds and updates tests for checks, job queue, unit and XML output"
   ],
   "change_kind": "fix",
   "behavior_change": true,

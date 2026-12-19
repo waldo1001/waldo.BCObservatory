@@ -1,0 +1,20 @@
+{
+  "item_id": "change/bcapps-prs/15002",
+  "input_hash": "5622dcf07b9cd62d8933fb17f2f22bf9f417fa146c9ec87be88978577772504d",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-19T01:04:09.804Z",
+  "issues": [
+    "The summary and key points match the description: GetLineShipmentDate was added, service invoices bypass the lookup, four tests were added, and the scope is limited to line periods.",
+    "Calling this a fix that changes behaviour without breaking anything is supported."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024974,
+    "changes_in_call": 2
+  }
+}

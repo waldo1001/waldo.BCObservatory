@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.109Z"
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -73,8 +73,7 @@ links:
   topics:
     - topic/business-central/analytics-business-intelligence-and-repo/analyze-data-in-business-intelligence-to
   localizations: []
-  videos:
-    - video/kOCiyVql0go
+  videos: []
   posts:
     - post/bertverbeek-nl/1173
     - post/demiliani-com/15981
@@ -95,7 +94,7 @@ children: []
 coverage:
   learn: 5
   code: 8
-  video: 1
+  video: 0
   blog: 4
   guideline: 0
 bc_forms:
@@ -194,7 +193,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: data mirroring to Microsoft Fabric announced.](../../../../posts/demiliani-com/15981.md) (community post): "Data mirroring for Dynamics 365 Business Central to Microsoft Fabric, enabling customers to replicate"
 - [Business Central Data Mirroring to Microsoft Fabric Is Coming](../../../../posts/thinkaboutit-be/8229.md) (community post): "synchronizes selected tables and companies to Fabric's OneLake for analytics consumption"
 - [Business Central data in Fabric: the way it should be](../../../../posts/waldo-be/318707.md) (community post): "native data mirroring to Microsoft Fabric allowing users to replicate"
-- [Introducing: Business Central Integration with Microsoft Fabric (2026 release wave 2)](../../../../videos/kOCiyVql0go.md) (video): "Business Central Fabric mirroring; Mirror database in OneLake; Multi-company Power BI apps"
 
 ## Business Central pages and reports
 

@@ -1,0 +1,25 @@
+{
+  "hub_id": "topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-quickbooks-to-business-cent",
+  "input_hash": "51deb1574c3e34f3aac554aac93eb7cd4232aaa0e5d5b3bb3608ea49365c7255",
+  "summary": "Migration from QuickBooks to Business Central online: the QuickBooks Desktop and QuickBooks Online data migration extensions, plus the QuickBooks Payroll file import extension. Answers questions about which data can be imported, what each extension requires, and where to start.",
+  "overview": "This section covers moving business data from QuickBooks into Business Central using built-in extensions. There are separate extensions for QuickBooks Desktop and QuickBooks Online, and a third extension for importing payroll transactions. Each has its own page, and a general page, \"Transfer data from a QuickBooks app\", introduces the overall approach.\n\nStart with the \"Transfer data from a QuickBooks app\" page to decide which extension fits your source system. Then read the page for that extension. The Desktop extension needs the Microsoft Data Exporter Tool and works with QuickBooks 2017 and 2018. The Online extension runs through the Data Migration assisted setup guide.\n\nIf you move from QuickBooks or outsource payroll, the Payroll file import extension brings payroll transactions into general ledger accounts. It uses .IIF files, account mapping and the general journal.",
+  "key_points": [
+    "QuickBooks Data Migration (Desktop) imports customers, vendors, items, chart of accounts and beginning balance transactions.",
+    "The Desktop extension requires the Microsoft Data Exporter Tool and works with QuickBooks 2017 and 2018.",
+    "QuickBooks Online Data Migration imports customers, vendors, items, chart of accounts and open transactions.",
+    "The Online extension runs from the Data Migration assisted setup guide and migrates full transaction amounts and on-hand inventory quantities.",
+    "The Desktop extension also covers open document migration and general ledger import.",
+    "QuickBooks Payroll File Import brings payroll transactions from .IIF files into general ledger accounts.",
+    "The payroll import uses account mapping and the general journal, and suits teams that outsource payroll but still track it internally.",
+    "The overview page 'Transfer data from a QuickBooks app' is the entry point for both Desktop and Online migration."
+  ],
+  "members_used": 4,
+  "subtopics_used": 0,
+  "prompt_version": 1,
+  "at": "2026-12-19T01:05:57.425Z",
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.012278999999999998
+  }
+}

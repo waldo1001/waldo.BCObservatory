@@ -6,7 +6,7 @@
   "systems_joined": [
     "integration"
   ],
-  "summary": "ZUGFeRD and Factur-X PDFs with embedded XML are now read directly from their embedded invoice instead of requiring Copilot, with new integration events and price-basis corrections.",
+  "summary": "With Import Process Version 2.0, ZUGFeRD and Factur-X PDFs that embed a Cross Industry Invoice are now read from the embedded XML instead of Copilot. A new integration event OnAfterGetStructureDataImplementation lets apps pick the structure implementation, and both readers now divide net price by BasisQuantity.",
   "key_points": [
     "New integration event allows handlers to select implementation based on file content",
     "ZUGFeRD and Factur-X handlers extract embedded XML instead of using Copilot",
@@ -14,7 +14,7 @@
     "Net price now correctly divided by BasisQuantity to fix per-unit calculations",
     "Automatically selected implementations are cleared and reselected when source document is replaced"
   ],
-  "change_kind": "feature",
+  "change_kind": "fix",
   "behavior_change": true,
   "breaking": false,
   "obsoletions": [],

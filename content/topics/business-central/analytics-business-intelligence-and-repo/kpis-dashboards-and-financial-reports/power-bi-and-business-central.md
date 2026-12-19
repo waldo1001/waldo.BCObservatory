@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.158Z"
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -62,7 +62,6 @@ links:
   videos:
     - video/DVgclv3alZU
     - video/F_pssS0FtUc
-    - video/fy96_jdL1PQ
     - video/hSJW3LiOBxg
   posts:
     - post/thinkaboutit-be/7226
@@ -79,7 +78,7 @@ children: []
 coverage:
   learn: 4
   code: 2
-  video: 4
+  video: 3
   blog: 3
   guideline: 0
 bc_forms:
@@ -130,7 +129,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Quick Tip: Troubleshooting Business Central Power BI Reports: My 5-Minute Checklist](../../../../posts/thinkaboutit-be/7995.md) (community post): "Most Business Central Power BI issues stem from configuration problems"
 - [What's New: Enhanced Power BI and Excel with Business Central (2026 release wave 1)](../../../../videos/DVgclv3alZU.md) (video): "Excel as Client for Power BI Semantic Models; Agentic Excel Capabilities"
 - [Get Low-Friction Go-Lives and Optimize Your Investments with Telemetry Data](../../../../videos/F_pssS0FtUc.md) (video): "power bi reporting; KPI tracking in error report; usage report"
-- [Episode 520: Reports, Dashboards, and Scorecards: A Complete Guide to Reporting in Business Central](../../../../videos/fy96_jdL1PQ.md) (video): "PowerBI Dashboards; PowerBI Scorecards; Scorecards with conditional formatting"
 - [What's New: Power BI and Reporting for Developers (2023 release wave 2)](../../../../videos/hSJW3LiOBxg.md) (video): "power bi integration; analytical reports"
 
 ## Business Central pages and reports

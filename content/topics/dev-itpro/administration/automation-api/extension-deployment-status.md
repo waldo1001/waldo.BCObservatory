@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-08T00:04:31.553Z"
+  at: "2026-12-19T01:06:39.737Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: d075b595c4c7a24e864f7f81cb2cd366e050f86394fd77625ac7155427d5f6cc
@@ -41,7 +41,8 @@ links:
     - topic/dev-itpro/administration/automation-api
   localizations: []
   videos: []
-  posts: []
+  posts:
+    - post/aardvarklabs-blog/3998
   guidelines: []
 learn_toc_path:
   - Administration
@@ -54,7 +55,7 @@ coverage:
   learn: 2
   code: 0
   video: 0
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: d075b595c4c7a24e864f7f81cb2cd366e050f86394fd77625ac7155427d5f6cc
@@ -71,5 +72,11 @@ Path: [Administration](../../administration.md) > [Automation API](../automation
 
 - [(automation API) Get extensionDeploymentStatus](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/api/dynamics_extensiondeploymentstatus_get): Gets an extension deployment status object in Dynamics 365 Business Central.
 - [extensionDeploymentStatus resource type](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/resources/dynamics_extensiondeploymentstatus): An extension deployment status object in Dynamics 365 Business Central.
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [Mastering Business Central API for App Management](../../../../posts/aardvarklabs-blog/3998.md) (community post): "Poll the app operations endpoint to track the deployment until it reports succeeded, failed or canceled"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

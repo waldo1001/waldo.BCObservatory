@@ -7,11 +7,11 @@
   "words": 1248,
   "summary": "A specialty chemical manufacturer moved from on-premises Dynamics NAV to Business Central in the cloud, using the migration to improve processes like cylinder asset management, production tracking, and traceability. The case demonstrates how ERP automation enabled a company growing from 25 to 120 employees to scale production efficiency and reduce manual work.",
   "key_points": [
-    "EFC used the NAV-to-Business Central migration to evaluate and improve existing processes rather than simply recreating them, preparing for continued growth as a new Texas facility comes online.",
-    "Cylinder management was automated using COSMO Rental, reducing one person's workload from what would require an entire team, with individual tracking of 10,000+ serialized cylinders consolidated in Business Central.",
-    "Production workflow improvements included scanner-based data capture and streamlined operator interfaces, reducing production journal processing time from 5 minutes to 30-60 seconds and achieving over 90% on-time shipping.",
-    "Quality and traceability requirements were addressed through integrations with quality management software and specialized COSMO extensions to maintain lot records, inspection dates, and service history.",
-    "The solution combines Business Central with purpose-built extensions (COSMO Advanced Manufacturing Pack, COSMO Quality Assurance, COSMO Rental, Jet Reports) rather than requiring the core ERP to handle all specialized requirements."
+    "EFC used the move from on-premises NAV to Business Central in the cloud to review its processes rather than copy them, ahead of growth from a new Texas facility.",
+    "More than 10,000 serialized reusable cylinders and their rental billing moved from separate records and Excel work into Business Central with COSMO Rental. One person now handles a process that could otherwise need a team.",
+    "Operators capture production data with scanners in streamlined interfaces, which cuts production journal verification and posting from about five minutes to 30-60 seconds. On-time shipping is now above 90%.",
+    "Business Central was integrated with EFC's quality management software so that lot history, quality information and certificates can be retrieved quickly. Inspection, retest and service history follow each cylinder.",
+    "The solution combines standard Business Central with COSMO Advanced Manufacturing Pack, COSMO Quality Assurance, COSMO Rental, Jet Reports and EFC-specific functionality."
   ],
   "systems": [
     "manufacturing",

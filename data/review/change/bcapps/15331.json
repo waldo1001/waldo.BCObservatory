@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15331",
+  "input_hash": "2cd4506e7e076000e3d75a48a41b518c1532947a2d2972c18c58daeacd8eaac2",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-19T01:04:25.102Z",
+  "issues": [
+    "Summary and key points match the description: warning skipped only when Manufacturing Setup is missing, access errors not suppressed."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.019838,
+    "changes_in_call": 6
+  }
+}

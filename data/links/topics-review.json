@@ -287,160 +287,172 @@
       }
     },
     "topic/business-central/analytics-business-intelligence-and-repo/develop-reports/develop-report-layouts": {
-      "post/yzhums-com/76231@4e5991fd3a2cec4c": {
+      "post/yzhums-com/76147@b2ee49ed72c0a8ad": {
         "verdict": "keep",
-        "reason": "Covers reusable header/footer parts for Word layouts and the new layout Subtype field, both of which are report layout design.",
-        "at": "2026-12-11T01:05:40.317Z",
-        "v": 2
-      },
-      "post/yzhums-com/76655@b5cf4ca68a7e26d4": {
-        "verdict": "keep",
-        "reason": "Covers conditional visibility (Hide If) controls for Word report layouts in the add-in.",
-        "at": "2026-12-11T01:05:40.317Z",
-        "v": 2
-      },
-      "post/yzhums-com/76696@e4984c0889c267a4": {
-        "verdict": "keep",
-        "reason": "Covers new Word add-in design components for building document report layouts.",
-        "at": "2026-12-11T01:05:40.317Z",
-        "v": 2
-      },
-      "post/yzhums-com/76763@a33ffb0a0554ffe3": {
-        "verdict": "keep",
-        "reason": "Shows how to copy an existing report layout and describes the four layout types.",
-        "at": "2026-12-11T01:05:40.317Z",
-        "v": 2
-      },
-      "video/-vdhfNMNZQk@de987b6f9a881fbe": {
-        "verdict": "keep",
-        "reason": "Demonstrates composite document layouts built from body, theme and header-footer layouts.",
-        "at": "2026-12-11T01:05:40.317Z",
-        "v": 2
-      },
-      "video/1ft4o9lQzsU@fdd473cae8cabd62": {
-        "verdict": "keep",
-        "reason": "Explains Excel report layouts in depth, including the data contract, metadata and refreshable layouts.",
-        "at": "2026-12-11T01:05:40.317Z",
-        "v": 2
-      },
-      "video/BofJJPqgrTI@4894d7fc955b1107": {
-        "verdict": "keep",
-        "reason": "Covers Excel layout development features for developers, such as translation and metadata worksheets.",
-        "at": "2026-12-11T01:05:40.317Z",
-        "v": 2
-      },
-      "video/c3paEbmDNmM@977eb0bada063fd8": {
-        "verdict": "keep",
-        "reason": "Includes new Excel layout capabilities: multiple data sheets and Power Query/Power Pivot support.",
-        "at": "2026-12-11T01:05:40.317Z",
-        "v": 2
-      },
-      "video/hn92Al_x-s8@343b353e2bf7e308": {
-        "verdict": "keep",
-        "reason": "Covers report layout development features such as Word schema export, blank layouts and the layout lifecycle.",
-        "at": "2026-12-11T01:05:40.317Z",
-        "v": 2
-      },
-      "video/PrGBqzTDsLw@d0f8a553e05a7cad": {
-        "verdict": "drop",
-        "reason": "Its subject is customer onboarding; Excel layouts are only mentioned in passing.",
-        "at": "2026-12-11T01:05:40.317Z",
-        "v": 2
-      },
-      "video/vLcb31rfZ48@9c5ff93e141babd2": {
-        "verdict": "keep",
-        "reason": "Covers designing Word layouts with the add-in's data picker, fields and repeaters.",
-        "at": "2026-12-11T01:05:40.317Z",
-        "v": 2
-      },
-      "video/XLUAuUWtJDw@8e81b5ea4ef2a7ab": {
-        "verdict": "keep",
-        "reason": "Covers Word add-in design controls, themes and header/footer templates for document layouts.",
-        "at": "2026-12-11T01:05:40.317Z",
-        "v": 2
-      },
-      "video/z7UTBiCNOo8@4dd7107140d29097": {
-        "verdict": "keep",
-        "reason": "Covers Excel layouts for built-in reports and how to customize them.",
-        "at": "2026-12-11T01:05:40.317Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/2271@93dfe5ea01bb8c7f": {
-        "verdict": "keep",
-        "reason": "Explains RDLC layout fundamentals and editing layouts with Report Builder.",
-        "at": "2026-12-11T01:05:45.010Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/3544@8a002115f54d50c4": {
-        "verdict": "keep",
-        "reason": "Covers report layout lifecycle statuses that developers use to manage layout versions.",
-        "at": "2026-12-11T01:05:45.010Z",
-        "v": 2
-      },
-      "post/miljan-rs/698@bec4356f9f787950": {
-        "verdict": "keep",
-        "reason": "Discusses page-break design techniques in Word report layouts.",
-        "at": "2026-12-11T01:05:45.010Z",
-        "v": 2
-      },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-76-barcode-fonts-in-rdl/@09588640db168705": {
-        "verdict": "keep",
-        "reason": "Shows setting barcode fonts in RDL layout text boxes.",
-        "at": "2026-12-11T01:05:45.010Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/7813@7d6e96d49e1d4db7": {
-        "verdict": "keep",
-        "reason": "Focuses on document reporting changes: the Word add-in data picker, the table builder for layouts and layout statuses.",
-        "at": "2026-12-11T01:05:45.010Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/7920@5794d3d99a4f73cf": {
-        "verdict": "drop",
-        "reason": "General 28.1 release roundup mostly about Expense Agent and other features; layout status is a minor mention covered better elsewhere.",
-        "at": "2026-12-11T01:05:45.010Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8096@af9a75e67b746936": {
-        "verdict": "keep",
-        "reason": "Advises on how to insert fields into Word layouts with the add-in data picker instead of XML mapping.",
-        "at": "2026-12-11T01:05:45.010Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8250@a0b8fca66f19c426": {
-        "verdict": "keep",
-        "reason": "Introduces composite Word document layouts built from body, theme and header/footer parts.",
-        "at": "2026-12-11T01:05:45.010Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8442@e97a951a8c1a6361": {
-        "verdict": "keep",
-        "reason": "Troubleshoots editing Word report layouts that fail because of attached template references.",
-        "at": "2026-12-11T01:05:45.010Z",
-        "v": 2
-      },
-      "post/yzhums-com/69896@8073357e89ccd37f": {
-        "verdict": "drop",
-        "reason": "About adding Notes data to a report through a report extension dataset, which the sibling dataset section covers.",
-        "at": "2026-12-11T01:05:45.010Z",
-        "v": 2
-      },
-      "post/yzhums-com/72933@aa0c90d14bf3ae5d": {
-        "verdict": "keep",
-        "reason": "Explains the lifecycle statuses for report layouts.",
-        "at": "2026-12-11T01:05:45.010Z",
-        "v": 2
-      },
-      "post/yzhums-com/76147@13623458a442687c": {
-        "verdict": "keep",
-        "reason": "Covers applying themes to Word layouts through composable layouts and layout subtypes.",
-        "at": "2026-12-11T01:05:45.010Z",
+        "reason": "Report themes applied to Word layouts are part of composable layout design.",
+        "at": "2026-12-19T01:03:32.215Z",
         "v": 2
       },
       "post/yzhums-com/76205@ee3ec203d4776f87": {
         "verdict": "keep",
-        "reason": "Explains the new Subtype property on Word layouts used for composite layouts.",
-        "at": "2026-12-11T01:05:45.010Z",
+        "reason": "Covers the new Subtype property on Word layouts, a layout development feature.",
+        "at": "2026-12-19T01:03:32.215Z",
+        "v": 2
+      },
+      "post/yzhums-com/76231@4e5991fd3a2cec4c": {
+        "verdict": "keep",
+        "reason": "Reusable header/footer layouts rely on the Word layout Subtype, which is layout development.",
+        "at": "2026-12-19T01:03:32.215Z",
+        "v": 2
+      },
+      "post/yzhums-com/76655@b5cf4ca68a7e26d4": {
+        "verdict": "keep",
+        "reason": "Conditional visibility controls in the Word add-in are used when designing Word layouts.",
+        "at": "2026-12-19T01:03:32.215Z",
+        "v": 2
+      },
+      "post/yzhums-com/76696@e4984c0889c267a4": {
+        "verdict": "keep",
+        "reason": "New Word add-in design components for building report layouts.",
+        "at": "2026-12-19T01:03:32.215Z",
+        "v": 2
+      },
+      "post/yzhums-com/76763@3f3ea1e242528a6c": {
+        "verdict": "keep",
+        "reason": "Covers layout types and copying layouts on the Report Layouts page, which is closely tied to layout work.",
+        "at": "2026-12-19T01:03:32.215Z",
+        "v": 2
+      },
+      "video/-vdhfNMNZQk@85c31ed92b12d904": {
+        "verdict": "keep",
+        "reason": "Demonstrates composite document layouts: body, theme and header-footer layouts.",
+        "at": "2026-12-19T01:03:32.215Z",
+        "v": 2
+      },
+      "video/1ft4o9lQzsU@4f9d322011c31867": {
+        "verdict": "keep",
+        "reason": "In-depth coverage of developing Excel report layouts.",
+        "at": "2026-12-19T01:03:32.215Z",
+        "v": 2
+      },
+      "video/BofJJPqgrTI@74aa8e26551819f2": {
+        "verdict": "keep",
+        "reason": "Excel layout features for developers, such as metadata and translation.",
+        "at": "2026-12-19T01:03:32.215Z",
+        "v": 2
+      },
+      "video/c3paEbmDNmM@977eb0bada063fd8": {
+        "verdict": "keep",
+        "reason": "Shows Excel layout capabilities: multiple data sheets and Power Query/Power Pivot support.",
+        "at": "2026-12-19T01:03:32.215Z",
+        "v": 2
+      },
+      "video/hn92Al_x-s8@343b353e2bf7e308": {
+        "verdict": "keep",
+        "reason": "Covers creating, updating and exporting report layouts, plus the Word report schema.",
+        "at": "2026-12-19T01:03:32.215Z",
+        "v": 2
+      },
+      "video/PrGBqzTDsLw@d0f8a553e05a7cad": {
+        "verdict": "keep",
+        "reason": "Includes a demo of Excel layouts for reports, even though the main subject is onboarding.",
+        "at": "2026-12-19T01:03:32.215Z",
+        "v": 2
+      },
+      "video/vLcb31rfZ48@93d0a53cfffa145e": {
+        "verdict": "keep",
+        "reason": "Covers designing Word layouts with the Word add-in data picker.",
+        "at": "2026-12-19T01:03:32.215Z",
+        "v": 2
+      },
+      "video/z7UTBiCNOo8@4dd7107140d29097": {
+        "verdict": "keep",
+        "reason": "Covers Excel layouts for built-in reports and customizing them.",
+        "at": "2026-12-19T01:03:32.215Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/2271@93dfe5ea01bb8c7f": {
+        "verdict": "keep",
+        "reason": "Explains RDLC layouts and how to edit them with Report Builder, which is core to developing report layouts.",
+        "at": "2026-12-19T01:03:34.832Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/3544@32784c39651d2cfd": {
+        "verdict": "keep",
+        "reason": "Covers layout lifecycle statuses that let developers manage and test layout versions.",
+        "at": "2026-12-19T01:03:34.832Z",
+        "v": 2
+      },
+      "post/miljan-rs/698@bec4356f9f787950": {
+        "verdict": "keep",
+        "reason": "Covers how to design page breaks in Word layouts and compares this with RDLC.",
+        "at": "2026-12-19T01:03:34.832Z",
+        "v": 2
+      },
+      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4594837215872264619@59a57589fa4dc9dc": {
+        "verdict": "keep",
+        "reason": "Covers composite Word layouts, including the AL Subtype, HeaderFooterPart and ThemePart properties.",
+        "at": "2026-12-19T01:03:34.832Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-76-barcode-fonts-in-rdl/@09588640db168705": {
+        "verdict": "keep",
+        "reason": "Shows a layout design technique: setting barcode fonts in RDL text boxes.",
+        "at": "2026-12-19T01:03:34.832Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7813@7d6e96d49e1d4db7": {
+        "verdict": "keep",
+        "reason": "Covers the Word add-in data picker, the Table Builder and layout statuses for building layouts.",
+        "at": "2026-12-19T01:03:34.832Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7920@5794d3d99a4f73cf": {
+        "verdict": "drop",
+        "reason": "Release roundup that is mostly about Expense Agent and other features and mentions layout status only in passing.",
+        "at": "2026-12-19T01:03:34.832Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8096@af9a75e67b746936": {
+        "verdict": "keep",
+        "reason": "Advises using the Word add-in data picker instead of the XML Mapping pane when building Word layouts.",
+        "at": "2026-12-19T01:03:34.832Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8250@2e3b6a59300a80b4": {
+        "verdict": "keep",
+        "reason": "Introduces composite Word document layouts, a new layout model.",
+        "at": "2026-12-19T01:03:34.832Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8442@e97a951a8c1a6361": {
+        "verdict": "keep",
+        "reason": "Troubleshoots an error when editing Word layouts and gives a workaround.",
+        "at": "2026-12-19T01:03:34.832Z",
+        "v": 2
+      },
+      "post/yzhums-com/69812@fdb916734121002d": {
+        "verdict": "drop",
+        "reason": "About opening report output in Excel online through the OneDrive setting, not about developing layouts.",
+        "at": "2026-12-19T01:03:34.832Z",
+        "v": 2
+      },
+      "post/yzhums-com/69896@8073357e89ccd37f": {
+        "verdict": "drop",
+        "reason": "About AL code that adds notes data to a report, which the sibling datasets section covers.",
+        "at": "2026-12-19T01:03:34.832Z",
+        "v": 2
+      },
+      "post/yzhums-com/71775@e8abc578d3010d39": {
+        "verdict": "drop",
+        "reason": "Lists which inventory reports were modernized, which is product change news rather than layout development.",
+        "at": "2026-12-19T01:03:34.832Z",
+        "v": 2
+      },
+      "post/yzhums-com/72933@42e72dd1b208d110": {
+        "verdict": "keep",
+        "reason": "Covers layout lifecycle statuses that control which layouts are available.",
+        "at": "2026-12-19T01:03:34.832Z",
         "v": 2
       }
     },
@@ -4436,130 +4448,118 @@
       }
     },
     "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr": {
-      "video/06vgkq2EXmA@415e929b6b56e8ad": {
-        "verdict": "keep",
-        "reason": "Explains how Copilot Chat in Business Central works inside: intent detection, data grounding and safety. That is the chat experience this section documents.",
-        "at": "2026-11-29T00:46:03.830Z",
-        "v": 2
-      },
-      "video/2isrH3RcSK8@35cd1d29540a4a99": {
-        "verdict": "keep",
-        "reason": "This broad launch recording covers Copilot Chat for data questions, its multilingual support and Copilot being on by default, which are part of this section's subject.",
-        "at": "2026-11-29T00:46:03.830Z",
-        "v": 2
-      },
-      "video/BofJJPqgrTI@4894d7fc955b1107": {
+      "post/demiliani-com/12439@cbcbc2474effa44a": {
         "verdict": "drop",
-        "reason": "It is about Excel report layouts and Excel's own Copilot, not Microsoft Copilot in Business Central.",
-        "at": "2026-11-29T00:46:03.830Z",
+        "reason": "This post is about the Copilot Summary FactBox, which the Summarize (preview) section next to this one documents more exactly.",
+        "at": "2026-12-19T01:03:33.178Z",
         "v": 2
       },
-      "video/lNASlydCidI@f18c09cb8ec277f1": {
-        "verdict": "drop",
-        "reason": "It is a developer toolkit for building generative AI features (prompt dialog, AI module), not the Copilot user experience this section documents.",
-        "at": "2026-11-29T00:46:03.830Z",
-        "v": 2
-      },
-      "video/mhfjycxWTyY@c13bac69b1be408f": {
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-1848764778201254677@b50dc0a1d78761fa": {
         "verdict": "keep",
-        "reason": "Covers the new Microsoft Copilot Chat experience in Business Central, including the admin settings and licensing for it.",
-        "at": "2026-11-29T00:46:03.830Z",
-        "v": 2
-      },
-      "video/TSLXzbeyE7Y@115b88135d2b7633": {
-        "verdict": "keep",
-        "reason": "Demonstrates using the new Microsoft Copilot Chat in Business Central for sales analysis and setup tasks.",
-        "at": "2026-11-29T00:46:03.830Z",
-        "v": 2
-      },
-      "video/V7NgFOIcGgM@531b8b7c4ca53dbf": {
-        "verdict": "keep",
-        "reason": "Explains how the new Microsoft Copilot Chat works: tools, citations, permissions and how it is controlled.",
-        "at": "2026-11-29T00:46:03.830Z",
-        "v": 2
-      },
-      "video/wBx8TkIHJ04@dc3d2b8dd84c6624": {
-        "verdict": "keep",
-        "reason": "Introduces Copilot Chat in Business Central, with multi-turn conversations and permission-based access to data.",
-        "at": "2026-11-29T00:46:03.830Z",
-        "v": 2
-      },
-      "video/WL3m2dffwU8@875181de76274573": {
-        "verdict": "keep",
-        "reason": "Introduces the unified Microsoft Copilot Chat in Business Central and its question answering on Business Central data.",
-        "at": "2026-11-29T00:46:03.830Z",
-        "v": 2
-      },
-      "video/YX9UfUF0EsA@59354e3647ff5480": {
-        "verdict": "keep",
-        "reason": "Presents M365 Copilot Chat in Business Central, covering data access, permissions, admin configuration and licensing.",
-        "at": "2026-11-29T00:46:03.830Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/3496@6eeadec8a4c6e41b": {
-        "verdict": "drop",
-        "reason": "Copilot Cowork skills are a Microsoft 365 Copilot capability, not the Copilot chat in Business Central.",
-        "at": "2026-11-29T00:46:09.434Z",
-        "v": 2
-      },
-      "post/demiliani-com/12439@560f52bcca4c1aad": {
-        "verdict": "drop",
-        "reason": "The Summary FactBox is documented by the sibling Summarize (preview) section.",
-        "at": "2026-11-29T00:46:09.434Z",
-        "v": 2
-      },
-      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-1848764778201254677@0690ec4825bfeb69": {
-        "verdict": "keep",
-        "reason": "Covers the unified Microsoft Copilot chat in Business Central and how to enable it.",
-        "at": "2026-11-29T00:46:09.434Z",
+        "reason": "It explains the unified Copilot chat in Business Central and how admins switch it on from the Copilot & Agent Capabilities page.",
+        "at": "2026-12-19T01:03:33.178Z",
         "v": 2
       },
       "post/thinkaboutit-be/8342@3ff8d6091deec1f5": {
         "verdict": "keep",
-        "reason": "Explores the new Microsoft Copilot chat in BC29, including permissions and verifying answers.",
-        "at": "2026-11-29T00:46:09.434Z",
+        "reason": "It explores the new unified Copilot chat in BC29: how it works, how permissions apply and how users check its answers.",
+        "at": "2026-12-19T01:03:33.178Z",
         "v": 2
       },
       "post/thinkaboutit-be/8348@6c35f85cccb4784c": {
         "verdict": "keep",
-        "reason": "Edit with Copilot extends the Copilot experience in Business Central to acting on records in natural language.",
-        "at": "2026-11-29T00:46:09.434Z",
+        "reason": "Edit with Copilot extends the Copilot chat in Business Central so users can change records in natural language.",
+        "at": "2026-12-19T01:03:33.178Z",
         "v": 2
       },
       "post/yzhums-com/65164@58b70bb97b57d7c9": {
         "verdict": "drop",
-        "reason": "Ask Learn is an AI assistant on the Microsoft Learn website, not a Copilot feature inside Business Central.",
-        "at": "2026-11-29T00:46:09.434Z",
+        "reason": "Ask Learn is an AI assistant on the Microsoft Learn website, not Copilot inside Business Central.",
+        "at": "2026-12-19T01:03:33.178Z",
         "v": 2
       },
-      "post/yzhums-com/65781@c7a43bd0a11dba53": {
+      "post/yzhums-com/65781@122a4adf915d7f1f": {
         "verdict": "keep",
-        "reason": "Covers the Copilot chat answering questions about installed add-on apps, the predecessor of this chat experience.",
-        "at": "2026-11-29T00:46:09.434Z",
+        "reason": "It covers Copilot chat in Business Central answering questions about installed add-on apps, an earlier form of the chat this section documents.",
+        "at": "2026-12-19T01:03:33.178Z",
         "v": 2
       },
       "post/yzhums-com/67542@63d1f73752e6bba5": {
         "verdict": "keep",
-        "reason": "Covers the Copilot chat's abilities to find data, give task help and explain fields, which this section's experience carries forward.",
-        "at": "2026-11-29T00:46:09.434Z",
+        "reason": "It describes what Copilot chat can do inside Business Central, including finding data, guiding tasks and explaining fields.",
+        "at": "2026-12-19T01:03:33.178Z",
         "v": 2
       },
       "post/yzhums-com/67675@4367633bdb1dbcd3": {
-        "verdict": "drop",
-        "reason": "About resizing side panes in general; pane widths aren't what this section documents.",
-        "at": "2026-11-29T00:46:09.434Z",
+        "verdict": "keep",
+        "reason": "Resizing the Copilot pane affects how users work with the Copilot chat in Business Central.",
+        "at": "2026-12-19T01:03:33.178Z",
         "v": 2
       },
       "post/yzhums-com/75811@ffb4672174d40231": {
         "verdict": "keep",
-        "reason": "Directly describes enabling and using the unified Microsoft Copilot chat in BC29.",
-        "at": "2026-11-29T00:46:09.434Z",
+        "reason": "It describes the unified Copilot chat in BC29 and its features, which is the subject of this section.",
+        "at": "2026-12-19T01:03:33.178Z",
         "v": 2
       },
       "post/yzhums-com/77170@95af7ec1608b2f30": {
         "verdict": "keep",
-        "reason": "Covers Copilot licensing bundles and Copilot built into Business Central, which ties to the section's license benefits.",
-        "at": "2026-11-29T00:46:09.434Z",
+        "reason": "It covers licensing bundles and access to Copilot directly inside Business Central, which relates to who can use the chat.",
+        "at": "2026-12-19T01:03:33.178Z",
+        "v": 2
+      },
+      "video/06vgkq2EXmA@528ea01754622423": {
+        "verdict": "keep",
+        "reason": "Explains how Copilot Chat in Business Central was designed and built, the chat capability this section documents.",
+        "at": "2026-12-19T01:03:42.873Z",
+        "v": 2
+      },
+      "video/2isrH3RcSK8@49c665d4a6153c78": {
+        "verdict": "keep",
+        "reason": "Launch event includes Copilot Chat for data inquiries and multilingual support, one part of this section.",
+        "at": "2026-12-19T01:03:42.873Z",
+        "v": 2
+      },
+      "video/mhfjycxWTyY@1585c20a53667211": {
+        "verdict": "keep",
+        "reason": "Covers the new unified Microsoft Copilot Chat experience in Business Central, including licensing and admin enablement.",
+        "at": "2026-12-19T01:03:42.873Z",
+        "v": 2
+      },
+      "video/RtG0l-4zlCI@3ebf8e4f3de3fae1": {
+        "verdict": "drop",
+        "reason": "Thin evidence about a data-editing preview; the Copilot Chat in this section is read-only, so this capability isn't documented here.",
+        "at": "2026-12-19T01:03:42.873Z",
+        "v": 2
+      },
+      "video/TSLXzbeyE7Y@f4b2f89a613e9e42": {
+        "verdict": "keep",
+        "reason": "Demonstrates the new Microsoft Copilot Chat in Business Central with sales analysis scenarios.",
+        "at": "2026-12-19T01:03:42.873Z",
+        "v": 2
+      },
+      "video/V7NgFOIcGgM@63b75175f25c6b12": {
+        "verdict": "keep",
+        "reason": "Explains how the new Microsoft Copilot Chat works: tools, agentic loop, citations, permissions.",
+        "at": "2026-12-19T01:03:42.873Z",
+        "v": 2
+      },
+      "video/wBx8TkIHJ04@dc3d2b8dd84c6624": {
+        "verdict": "keep",
+        "reason": "Introduces Copilot Chat in Business Central with multi-turn queries and permission-based filtering.",
+        "at": "2026-12-19T01:03:42.873Z",
+        "v": 2
+      },
+      "video/WL3m2dffwU8@875181de76274573": {
+        "verdict": "keep",
+        "reason": "Introduces the unified Microsoft Copilot Chat in Business Central and its data access.",
+        "at": "2026-12-19T01:03:42.873Z",
+        "v": 2
+      },
+      "video/YX9UfUF0EsA@ef862883f4584cd8": {
+        "verdict": "keep",
+        "reason": "Presents M365 Copilot Chat in Business Central, including licensing, admin control and permissions.",
+        "at": "2026-12-19T01:03:42.873Z",
         "v": 2
       }
     },
@@ -10898,136 +10898,220 @@
       }
     },
     "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al": {
+      "post/vondervoort-be/37@8af374c63aa631cd": {
+        "verdict": "drop",
+        "reason": "Conference recap focused on AI-assisted development workflows; it only mentions agents in passing and doesn't cover coding agents in AL.",
+        "at": "2026-12-19T01:03:31.776Z",
+        "v": 2
+      },
+      "post/waldo-be/318755@67865059eef8f565": {
+        "verdict": "drop",
+        "reason": "About AI coding agents debugging a test runner, not about building Business Central agents in AL.",
+        "at": "2026-12-19T01:03:31.776Z",
+        "v": 2
+      },
+      "post/wingate365-com/https://blog.wingate365.com/2026/10/directions-emea-2026-paris-the-consultant-zone-and-two-panels.html@b05d0c2fabe45625": {
+        "verdict": "drop",
+        "reason": "Conference panel announcement about AI prompts and consultant roles, not about coding agents in AL.",
+        "at": "2026-12-19T01:03:31.776Z",
+        "v": 2
+      },
+      "post/yzhums-com/71363@49fdd2195a46cc2d": {
+        "verdict": "keep",
+        "reason": "Covers the AL Agent project template for starting Business Central agent development.",
+        "at": "2026-12-19T01:03:31.776Z",
+        "v": 2
+      },
+      "video/Aqi8Uq2bQyI@b5974153f305ed28": {
+        "verdict": "drop",
+        "reason": "About Page Scripting features; agent-generated scripts are a Page Scripting capability, not agent coding in AL.",
+        "at": "2026-12-19T01:03:31.776Z",
+        "v": 2
+      },
+      "video/C5cmG3sNjUg@9142ad7cc89d8af1": {
+        "verdict": "drop",
+        "reason": "About MCP Server configuration, a capability this section doesn't document.",
+        "at": "2026-12-19T01:03:31.776Z",
+        "v": 2
+      },
+      "video/EwN3xb2q7vE@6bafb8aa93b3ab68": {
+        "verdict": "keep",
+        "reason": "Directly covers coding Business Central agents with the AI Development Toolkit's AL interfaces and APIs.",
+        "at": "2026-12-19T01:03:31.776Z",
+        "v": 2
+      },
+      "video/MNwTt06ZxwY@8d5b4fe17cc2c9e9": {
+        "verdict": "keep",
+        "reason": "Covers shipping agents via AL extensions, including the agent template, factory and metadata interfaces.",
+        "at": "2026-12-19T01:03:31.776Z",
+        "v": 2
+      },
+      "video/nbGw2g3KMXI@1f8248e7d1171cca": {
+        "verdict": "keep",
+        "reason": "Covers AL agent development: the factory codeunit, task builder codeunits and the AL agent project template.",
+        "at": "2026-12-19T01:03:31.776Z",
+        "v": 2
+      },
+      "video/WjFx9yYf1js@7a24bb789c86b0e4": {
+        "verdict": "drop",
+        "reason": "About the risks of AI-assisted vibe coding, not about building agents in AL.",
+        "at": "2026-12-19T01:03:31.776Z",
+        "v": 2
+      },
+      "video/xqwJTCPD9tA@30b12bb0b359b50c": {
+        "verdict": "drop",
+        "reason": "About integration design patterns, with AI coding agents used as tools; it isn't about coding Business Central agents.",
+        "at": "2026-12-19T01:03:31.776Z",
+        "v": 2
+      },
+      "video/zei-IszvYNU@59b00e0818711fc0": {
+        "verdict": "drop",
+        "reason": "About APIs available in the MCP Server, a capability this section doesn't document.",
+        "at": "2026-12-19T01:03:31.776Z",
+        "v": 2
+      },
       "post/aardvarklabs-blog/3060@495bc3969b0bf6e5": {
         "verdict": "drop",
-        "reason": "About AI-assisted requirements and design work, not about building Business Central agents in AL.",
-        "at": "2026-12-18T01:04:13.183Z",
+        "reason": "About using Copilot Chat to write requirements and design documents, not about building Business Central agents in AL.",
+        "at": "2026-12-19T01:03:31.880Z",
         "v": 2
       },
       "post/bertverbeek-nl/1272@5592e82161ab5c60": {
         "verdict": "keep",
-        "reason": "Shows how to create and register agents in AL code with IAgentFactory, IAgentMetadata and setup pages.",
-        "at": "2026-12-18T01:04:13.183Z",
+        "reason": "Covers creating and registering agents in AL code through IAgentFactory, IAgentMetadata and setup pages, which is the core of this section.",
+        "at": "2026-12-19T01:03:31.880Z",
         "v": 2
       },
       "post/demiliani-com/12644@6b928145814d24eb": {
         "verdict": "keep",
-        "reason": "Covers debugging agent sessions from VS Code, a developer tool for agents built in AL.",
-        "at": "2026-12-18T01:04:13.183Z",
+        "reason": "Covers debugging agent sessions from VS Code, which supports developing agents in AL.",
+        "at": "2026-12-19T01:03:31.880Z",
         "v": 2
       },
       "post/demiliani-com/13512@d4de53ff1d4f62bf": {
         "verdict": "drop",
-        "reason": "The MCP server is for AI coding assistants doing AL dev tasks, not for building Business Central agents in AL.",
-        "at": "2026-12-18T01:04:13.183Z",
+        "reason": "About an MCP server that lets AI coding assistants build AL projects, not about coding Business Central agents.",
+        "at": "2026-12-19T01:03:31.880Z",
         "v": 2
       },
       "post/demiliani-com/13814@b321b022dd9d092d": {
         "verdict": "keep",
-        "reason": "Covers Agent codeunit methods like SetModelId, used to set an agent's model from AL code.",
-        "at": "2026-12-18T01:04:13.183Z",
+        "reason": "Covers new Agent codeunit methods in AL for choosing an agent's AI model.",
+        "at": "2026-12-19T01:03:31.880Z",
         "v": 2
       },
       "post/demiliani-com/13982@a0a946e5701b63bc": {
         "verdict": "drop",
-        "reason": "General essay on the costs of AI coding help, unrelated to coding agents in AL.",
-        "at": "2026-12-18T01:04:13.183Z",
+        "reason": "General discussion of the costs of AI-assisted coding, not about building agents.",
+        "at": "2026-12-19T01:03:31.880Z",
         "v": 2
       },
       "post/demiliani-com/17529@02197b3ab0ee6596": {
         "verdict": "keep",
-        "reason": "The book includes chapters on designing custom agents and building AI in AL, which fits this section.",
-        "at": "2026-12-18T01:04:13.183Z",
+        "reason": "The book includes chapters on designing and building custom agents with AL.",
+        "at": "2026-12-19T01:03:31.880Z",
         "v": 2
       },
       "post/dvlprlife-com/https://www.dvlprlife.com/2026/08/enhance-your-al-development-with-the-al-mcp-server/@9a731a62b40514dc": {
         "verdict": "drop",
-        "reason": "About an MCP server that lets GitHub Copilot build AL projects, not about building Business Central agents.",
-        "at": "2026-12-18T01:04:13.183Z",
+        "reason": "About the AL MCP server for AI coding assistants, not about Business Central agents written in AL.",
+        "at": "2026-12-19T01:03:31.880Z",
         "v": 2
       },
       "post/freddysblog/https://freddysblog.com/2026/08/15/the-engineering-stairway-to-heaven@b352ad4f17b984cc": {
         "verdict": "drop",
-        "reason": "General essay on AI engineering practice, not about coding Business Central agents in AL.",
-        "at": "2026-12-18T01:04:13.183Z",
+        "reason": "General essay on AI engineering practice, unrelated to coding agents in AL.",
+        "at": "2026-12-19T01:03:31.880Z",
         "v": 2
       },
       "post/katson-com/4756@fe746a1e7d77237d": {
         "verdict": "drop",
-        "reason": "A method for building extensions with AI coding assistants; the agents are the dev tools, not the Business Central agent feature.",
-        "at": "2026-12-18T01:04:13.183Z",
+        "reason": "A method for working with AI coding assistants, not about building Business Central agents.",
+        "at": "2026-12-19T01:03:31.880Z",
         "v": 2
       },
       "post/katson-com/5556@11460e7b730c7b8f": {
         "verdict": "drop",
-        "reason": "About building copilots with PromptDialog and System.AI, which other copilot docs cover, not agents.",
-        "at": "2026-12-18T01:04:13.183Z",
+        "reason": "About building copilots with the AI Development Toolkit, which this agent section doesn't document.",
+        "at": "2026-12-19T01:03:31.880Z",
         "v": 2
       },
       "post/kauffmann-nl/8436@dcacce7d8104b983": {
         "verdict": "keep",
-        "reason": "Covers turning a designed agent into AL code using the Agent template, which is what this section documents.",
-        "at": "2026-12-18T01:04:23.910Z",
+        "reason": "Explains turning a designed agent into an AL project from the Agent template, which this section documents.",
+        "at": "2026-12-19T01:03:31.880Z",
         "v": 2
       },
       "post/kine-cz/https://blog.kine.cz/posts/bcdevelopmentserie-02/@6693f9aeca20750b": {
         "verdict": "drop",
-        "reason": "About using AI tools to help write BC code, not about building Business Central agents in AL.",
-        "at": "2026-12-18T01:04:23.910Z",
+        "reason": "Covers using AI tools to help write BC code, not building agents in AL as the section documents.",
+        "at": "2026-12-19T01:03:33.599Z",
         "v": 2
       },
       "post/kine-cz/https://blog.kine.cz/posts/bcdevelopmentserie-02b/@a9590d7030e3dc3d": {
         "verdict": "drop",
-        "reason": "About checking the quality of AI-generated AL code, not about coding BC agents.",
-        "at": "2026-12-18T01:04:23.910Z",
+        "reason": "Covers quality risks in AI-generated AL code, not building agents in AL.",
+        "at": "2026-12-19T01:03:33.599Z",
         "v": 2
       },
       "post/nataliekarolak-com/3995@86d3d7fd9a3178df": {
         "verdict": "drop",
-        "reason": "A BC 28 developer roundup whose 'AL coding agents' means AI coding assistants measured by BC-Bench, not agents built in AL.",
-        "at": "2026-12-18T01:04:23.910Z",
+        "reason": "A broad BC 28 what's-new post whose agent mention is BC-Bench for AI coding tools, not building agents in AL.",
+        "at": "2026-12-19T01:03:33.599Z",
         "v": 2
       },
       "post/olofsimren-com/3653@e7fefac5ccde599a": {
         "verdict": "drop",
-        "reason": "A vibe-coded audit extension; its subject is AI-assisted development, not Business Central agents.",
-        "at": "2026-12-18T01:04:23.910Z",
+        "reason": "Vibe coding a configuration audit extension is AI-assisted development, not building agents in AL.",
+        "at": "2026-12-19T01:03:33.599Z",
         "v": 2
       },
       "post/sshadows-dk/https://sshadows.dk/blog/al-lsp-for-agents/@a85ba20998c1c74a": {
         "verdict": "drop",
-        "reason": "Language-server tools for AI coding assistants, not for building BC agents in AL.",
-        "at": "2026-12-18T01:04:23.910Z",
+        "reason": "A language server tool for AI coding assistants, not the agent-building capability this section documents.",
+        "at": "2026-12-19T01:03:33.599Z",
         "v": 2
       },
       "post/stefanmaron-com/https://stefanmaron.com/posts/al-development-claude-code-multi-agent-workflow/@b67dc43eb2f9705d": {
         "verdict": "drop",
-        "reason": "A multi-agent Claude Code workflow for writing AL, not about coding Business Central agents.",
-        "at": "2026-12-18T01:04:23.910Z",
+        "reason": "A Claude Code multi-agent workflow for writing AL, not building BC agents in AL.",
+        "at": "2026-12-19T01:03:33.599Z",
         "v": 2
       },
       "post/stefanmaron-com/https://stefanmaron.com/posts/bc-code-atlas-grounded-search-for-agents/@2a63431a53ddd0cd": {
         "verdict": "drop",
-        "reason": "An MCP source-search tool for AI coding assistants, unrelated to building BC agents.",
-        "at": "2026-12-18T01:04:23.910Z",
+        "reason": "An MCP server that gives AI coding assistants Base App source, unrelated to building agents in AL.",
+        "at": "2026-12-19T01:03:33.599Z",
         "v": 2
       },
       "post/stefanmaron-com/https://stefanmaron.com/posts/claude-code-dev-container-al/@9d6f8403875c1881": {
         "verdict": "drop",
-        "reason": "A dev container setup for Claude Code, with nothing on Business Central agents.",
-        "at": "2026-12-18T01:04:23.910Z",
+        "reason": "A dev container setup for Claude Code, unrelated to building agents in AL.",
+        "at": "2026-12-19T01:03:33.599Z",
         "v": 2
       },
       "post/stefanmaron-com/https://stefanmaron.com/posts/claude-code-standalone-docker-sandbox/@d26fec2dbf7f1670": {
         "verdict": "drop",
-        "reason": "Docker sandboxing for Claude Code, not about agents built in AL.",
-        "at": "2026-12-18T01:04:23.910Z",
+        "reason": "A Docker sandbox for Claude Code, unrelated to building agents in AL.",
+        "at": "2026-12-19T01:03:33.599Z",
         "v": 2
       },
       "post/vjeko-com/https://vjeko.com/2026/06/07/from-beep-to-empty-seat-the-six-levels-of-self-driving-code/@6ae9e0614597ffbc": {
         "verdict": "drop",
-        "reason": "General essay on how much autonomy AI coding agents should have, not about Business Central agents in AL.",
-        "at": "2026-12-18T01:04:23.910Z",
+        "reason": "A general essay on autonomy levels in agentic coding, not about building agents in AL.",
+        "at": "2026-12-19T01:03:33.599Z",
+        "v": 2
+      },
+      "post/vjeko-com/https://vjeko.com/2026/07/22/what-youre-actually-saying-when-you-say-ai-doesnt-work/@17cb200d6d4e65cf": {
+        "verdict": "drop",
+        "reason": "A general essay on AI-assisted engineering disciplines, not about building agents in AL.",
+        "at": "2026-12-19T01:03:33.599Z",
+        "v": 2
+      },
+      "post/vondervoort-be/147@de942227a212ff93": {
+        "verdict": "drop",
+        "reason": "Covers the ALCops code analyzers and their MCP integration, not building agents in AL.",
+        "at": "2026-12-19T01:03:33.599Z",
         "v": 2
       }
     },

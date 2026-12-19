@@ -1,36 +1,25 @@
 {
   "hub_id": "topic/dev-itpro/integration/integrating-with-shopify",
-  "input_hash": "862621d8ff589fa553d7adfdc5a19f4ad455adba869996edb99076171e6a70c8",
-  "summary": "Integrating with Shopify covers the Shopify Connector for Business Central: setup and OAuth connection, day-to-day synchronization of items, prices, inventory, customers and orders, technical FAQ on API versions and extensibility, and troubleshooting sync problems.",
-  "overview": "This section explains how to connect Shopify online stores to Business Central with the Shopify Connector app. It has four pages and no subtopics: a getting-started page, a setup and usage walkthrough, a technical FAQ, and a troubleshooting guide.\n\nStart with \"Get started with the Shopify Connector\" for prerequisites, installation, OAuth authentication and testing strategies. Then use \"Set up and use the Shopify Connector\" for product synchronization, inventory, prices, discounts, customer import, order processing and B2B flows.\n\nUse the technical FAQ for product compatibility, supported API versions, the extensibility model and how quarterly API deprecations are handled. Use the troubleshooting page when syncs fail or data is skipped.",
+  "input_hash": "2c020e6324303c3b351f5dd5f50652c2b2da321c65014fa6d9f9a341dfb36d13",
+  "summary": "Shopify integration with Business Central through the Shopify Connector: setup and authentication, day-to-day use for products, inventory, customers, orders and B2B, technical details such as API versioning and extensibility, and troubleshooting of sync problems.",
+  "overview": "The Shopify Connector links Shopify online stores to Business Central so that items, prices, inventory, customers and orders can be synchronized. The section has four pages and no subtopics.\n\nStart with \"Get started with the Shopify Connector\". It covers prerequisites, installation, OAuth authentication and testing strategies, plus options such as automatically creating unknown items, customers and sales documents. Then use \"Set up and use the Shopify Connector\" for the working flows: product and inventory sync, customer import, order sync, price management, discounts, B2B and data import from Shopify.\n\nThe \"FAQ for technical details\" page is for developers and architects. It covers the Shopify GraphQL Admin API, how API versions are updated, and the extension points. When syncs fail or records are skipped, \"Troubleshooting the Shopify and Business Central synchronization\" explains logging, data capture, resets and access token handling.",
   "key_points": [
-    "The connector is the Shopify Connector app, installed in Business Central and connected to Shopify stores via OAuth, using offline access tokens.",
-    "Setup options include auto create unknown items, auto create unknown customers, auto create sales documents, and whether Shopify can update items.",
-    "Synchronization covers items, prices, inventory, customers and orders, plus discount configuration and B2B flows.",
-    "The technical FAQ covers the GraphQL Admin API, API versioning and quarterly API deprecation management for Business Central online, with 2026 release wave 1 and wave 2 mentioned.",
-    "Extensibility uses integration events, public façade codeunits and extensible enums.",
-    "Troubleshooting tools include Run Syncs in Background, Logging Mode, Request ID tracking, a log entry retention policy, Skipped Records tracking and Data Capture.",
-    "The troubleshooting page also covers access token management and common error scenarios with resolution steps."
+    "Setup covers prerequisites, installing the Shopify Connector app, OAuth authentication with offline access tokens, and testing strategies.",
+    "Optional settings include auto create unknown items, auto create unknown customers, auto create sales documents, and allowing Shopify to update items.",
+    "Synchronization covers items, prices, inventory, customers and orders, with discount configuration and B2B flows.",
+    "The connector uses the Shopify GraphQL Admin API, and the FAQ describes quarterly API version updates.",
+    "Extensibility includes public façade codeunits, integration events and extensible enums. Open source contributions are mentioned.",
+    "The FAQ references 2026 release wave 1 and 2026 release wave 2.",
+    "Troubleshooting covers running syncs in background, logging mode, log entry retention, skipped records tracking, data capture and sync reset.",
+    "The troubleshooting page also covers access token management and specific sync problems."
   ],
   "members_used": 4,
   "subtopics_used": 0,
   "prompt_version": 1,
-  "at": "2026-10-24T00:52:59.087Z",
+  "at": "2026-12-19T01:06:05.428Z",
   "llm": {
     "model": "claude-sonnet-5-5",
     "cached": false,
-    "cost_usd": 0.011785
-  },
-  "review": {
-    "state": "reviewed",
-    "by": "opus",
-    "at": "2026-10-24T00:56:29.802Z",
-    "verdict": "approve",
-    "issues": [
-      "Key point on the technical FAQ says 2026 release wave 1 and wave 2 are 'mentioned' without saying how they relate. This is vague but accurate, since the source gives no more detail.",
-      "The setup options (auto create unknown items/customers/sales documents, Shopify can update items) come from the getting-started page's features. Calling them general setup options is acceptable."
-    ],
-    "input_hash": "862621d8ff589fa553d7adfdc5a19f4ad455adba869996edb99076171e6a70c8",
-    "cost_usd": 0.03737120000000001
+    "cost_usd": 0.012171
   }
 }

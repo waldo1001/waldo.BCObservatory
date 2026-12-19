@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15013",
+  "input_hash": "30e18a6e0a3a67f3973dad4a1dc8c778689583429a254f341d871c2bc8592880",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-19T01:04:09.804Z",
+  "issues": [
+    "The summary's ending, 'fixing validation errors for incomplete expense documentation', goes beyond the description, which only says the 'Require Receipt No.' rule is ignored for lost or no receipts. I tightened the summary.",
+    "The key points, change kind and flags are supported by the description and file list."
+  ],
+  "applied": [
+    "summary rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.024974,
+    "changes_in_call": 2
+  }
+}

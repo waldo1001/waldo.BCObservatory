@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/14835",
+  "input_hash": "3be2bb2b44d4ce45f7ae93c4703df95284d7bb37d38673a009138dbb67bce666",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-19T01:04:25.102Z",
+  "issues": [
+    "Summary misstates the cause: a new invoice opened the wrong Statistics page (161) because the visibility flag was set only on page open; 'before saving' is not in the description."
+  ],
+  "applied": [
+    "summary rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.019838,
+    "changes_in_call": 6
+  }
+}

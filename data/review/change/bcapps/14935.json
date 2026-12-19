@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14935",
+  "input_hash": "9a16d2a18c89a2a8183258d79cb40732b96d30c72ace8f1b46a9566cddb35131",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-19T01:04:22.329Z",
+  "issues": [
+    "Accurate description of the body layout fallback fix and the added tests."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.026161,
+    "changes_in_call": 6
+  }
+}

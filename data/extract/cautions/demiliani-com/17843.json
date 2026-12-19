@@ -1,0 +1,32 @@
+{
+  "item_id": "blog/demiliani-com/17843",
+  "page_id": "post/demiliani-com/17843",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "warning",
+      "quote": "Never put passwords, API keys or other secrets in any resource folder.",
+      "objects": [],
+      "events": [],
+      "versions": [
+        "18"
+      ]
+    },
+    {
+      "kind": "gotcha",
+      "quote": "If a badly written or malicious app shares a file with the same name, its text becomes your agent's instructions.",
+      "objects": [],
+      "events": [],
+      "versions": [
+        "18"
+      ]
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005612,
+    "posts_in_call": 4
+  }
+}

@@ -6,13 +6,13 @@
   "systems_joined": [
     "purchasing"
   ],
-  "summary": "Purchase order VAT adjustment now correctly recalculates unit cost when adjusting VAT from statistics on documents with prices including VAT enabled across all supported countries and regions.",
+  "summary": "Fixes Unit Cost (LCY) being recalculated incorrectly on purchase lines after the VAT amount is adjusted from the Statistics page on documents with Prices Including VAT enabled.",
   "key_points": [
-    "Fixed unit cost recalculation logic when VAT is adjusted from statistics page",
-    "Corrects behavior for prices including VAT scenarios",
-    "Applied to Purchase Line table and Purchase Post codeunit",
-    "Changes span 15 countries and regions including W1, NA, GB, SE, NO, and others",
-    "Added regression tests to prevent future occurrence"
+    "Corrects Unit Cost (LCY) recalculation after a VAT amount adjustment from Statistics",
+    "Applies when Prices Including VAT is enabled",
+    "Changes Purchase Line table and Purch.-Post codeunit",
+    "Applied in W1 and 13 country layers",
+    "Regression test added in the document totals test codeunit"
   ],
   "change_kind": "fix",
   "behavior_change": true,
