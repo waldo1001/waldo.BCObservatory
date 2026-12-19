@@ -6,10 +6,18 @@
   "title": "[Subscription Billing] HTML-encode the text in Text Viewer",
   "url": "https://github.com/microsoft/BCApps/pull/15531",
   "published_at": "2026-12-18T09:24:06Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:17:54.075Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
     }
   },
   "input_hash": "89fcf9a6750d3cf96222adea031f25ab6c456587:c1",
@@ -29,5 +37,8 @@
     ],
     "community_contribution": false,
     "title_key": "subscription billing html encode the text in text viewer"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "08ee1fa08e2227671e46d742aaed68e6f2a6376bed706a8c0fdaff843b44261f"
 }

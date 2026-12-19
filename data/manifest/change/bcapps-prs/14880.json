@@ -6,10 +6,18 @@
   "title": "[E-Documents] XRechnung: Export the deliver-to party name (BT-70)",
   "url": "https://github.com/microsoft/BCApps/pull/14880",
   "published_at": "2026-12-18T09:24:06Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:17:53.729Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
     }
   },
   "input_hash": "41126358a811861852da433c12a8fd037fb7eed6:c1",
@@ -30,5 +38,8 @@
     ],
     "community_contribution": true,
     "title_key": "e documents xrechnung export the deliver to party name bt 70"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "f77ed787e4569772bfd648c77f05207e94cd58587ce587f9514a5b7227c1f81b"
 }

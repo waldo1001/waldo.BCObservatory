@@ -6,10 +6,18 @@
   "title": "List financial report row and column definition preview in EAP",
   "url": "https://github.com/microsoft/BCApps/pull/15348",
   "published_at": "2026-12-18T09:42:07Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:17:52.438Z",
+      "change_class": "code",
+      "files": 8,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
     }
   },
   "input_hash": "133297fa3f70d0c00940073f8ac244bf91505590:c1",
@@ -33,5 +41,8 @@
     ],
     "community_contribution": false,
     "title_key": "list financial report row and column definition preview in eap"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e84f71fcef2e781ddec58dbec0dd2abf570618fe3307716f6df2d3689700169a"
 }

@@ -6,10 +6,18 @@
   "title": "Slice 574064: Add a Manufacturing category to Manual Setup",
   "url": "https://github.com/microsoft/BCApps/pull/15473",
   "published_at": "2026-12-18T12:44:18Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:16:00.265Z",
+      "change_class": "code",
+      "files": 11,
+      "al": 8,
+      "objects": 7,
+      "unjoined": 1
     }
   },
   "input_hash": "b3e7724c645869cb52f61d59b9e85b93b8ac5928:c1",
@@ -31,5 +39,8 @@
     ],
     "community_contribution": false,
     "title_key": "slice 574064 add a manufacturing category to manual setup"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "133c2dd85e0ea7c5ff89f0eeb890f661c684ca930044b2adba866bfeb0dca9aa"
 }

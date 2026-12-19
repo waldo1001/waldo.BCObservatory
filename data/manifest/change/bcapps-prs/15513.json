@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "4e2fd308b7abe5cd7cb65871f08ba6a1c42bc527:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 15513,
@@ -28,5 +28,7 @@
     ],
     "community_contribution": false,
     "title_key": "expect httpclient invalidresponse in soap certificate tests"
-  }
+  },
+  "last_error": "fetch failed",
+  "retry_after": "2026-12-19T02:17:23.956Z"
 }

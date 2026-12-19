@@ -6,10 +6,18 @@
   "title": "feat: Add new event",
   "url": "https://github.com/microsoft/BCApps/pull/11625",
   "published_at": "2026-12-18T10:48:44Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:16:58.038Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
     }
   },
   "input_hash": "9b7bd31a37080966ce4bd2e2e4678016a02521c1:c1",
@@ -30,5 +38,8 @@
     ],
     "community_contribution": true,
     "title_key": "feat add new event"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "1407dc30a3482fb291a4479e13d506faae380c6bfbe1f7ac890fcd8de2b1b306"
 }

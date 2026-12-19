@@ -6,14 +6,22 @@
   "title": "[master] Financial void of a check posted with an alternative customer/employee posting group posts to the posting group of the customer/employee card",
   "url": "https://github.com/microsoft/BCApps/pull/15352",
   "published_at": "2026-12-17T15:03:24Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-18T00:12:27.894Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:18:03.092Z",
+      "change_class": "code",
+      "files": 20,
+      "al": 15,
+      "objects": 15,
+      "unjoined": 0
     }
   },
   "input_hash": "dbf8728e1273b4c499f88b7c83da4535aa7f4360:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 15352,
@@ -29,6 +37,7 @@
     "community_contribution": false,
     "title_key": "master financial void of a check posted with an alternative customer employee posting group posts to the posting group of the customer employee card"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-18T02:17:00.039Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "9a01f3b28acf9d57572453cf0250f58bd0ea6c887706cf140774c84af99bf15b"
 }

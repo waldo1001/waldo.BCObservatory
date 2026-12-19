@@ -6,10 +6,18 @@
   "title": "Bug 659694: Prevent Order Planning batch collisions and line number overflow",
   "url": "https://github.com/microsoft/BCApps/pull/15408",
   "published_at": "2026-12-18T12:44:19Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:16:00.040Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 5,
+      "objects": 5,
+      "unjoined": 0
     }
   },
   "input_hash": "14c6d0991c6b7d7694c3beaa63e8c47fdbd0dffc:c1",
@@ -28,5 +36,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug 659694 prevent order planning batch collisions and line number overflow"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "b871cc48f42746b76b3da420d39baf9cce2be8f9bb54a71526597cf36029bc92"
 }

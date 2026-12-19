@@ -1,0 +1,118 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12717,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12717",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-17T18:28:49Z",
+  "merge_commit_sha": "ac5951a5f54a43986ddacc330859d640011d9da7",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "Remove duplicate NL layer files",
+  "body_hash": "906fe620ed5775488559089bbcbab7a73e9c1b9f0b4238f8cccd8635ddfd5067",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/NL/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 12678,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NL/DemoTool/CreateGenBusPostingGr.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 49,
+      "class": "other"
+    },
+    {
+      "path": "src/Layers/NL/DemoTool/CreateGenProdPostingGr.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 48,
+      "class": "other"
+    },
+    {
+      "path": "src/Layers/NL/Tests/Job/JobConsumptionBasic.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 996,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/NL/Tests/Misc/MandatoryFieldsTests.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 500,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/NL/Tests/SCM-Reservation/SCMPackageTrackingFixes.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 643,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/NL/Tests/SCM-Reservation/SCMPackageTrackingPurchase.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 936,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/NL/Tests/SCM-Reservation/SCMTrackingPackageBase.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 762,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/NL/Tests/SCM/SCMItemChargeBlockedItem.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 633,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/NL/Tests/SMB/O365TotalsandInvDiscPurch.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 1643,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 10,
+    "additions": 0,
+    "deletions": 18888,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "src/Layers/NL/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

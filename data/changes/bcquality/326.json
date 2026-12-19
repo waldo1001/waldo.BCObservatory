@@ -1,0 +1,49 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 326,
+  "repo": "microsoft/BCQuality",
+  "source": "bcquality-prs",
+  "url": "https://github.com/microsoft/BCQuality/pull/326",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-18T11:02:14Z",
+  "merge_commit_sha": "1fee36f98688c11fd9067b00fcb597804ae8023e",
+  "author": "JesperSchulz",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Isolate the version-check defect in the upgrade example",
+  "body_hash": "12eb1a108c7cf11b92ee7bc0e764d280513485e69a18b8ff3528f1cf50c47165",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "microsoft/knowledge/upgrade/use-upgrade-tags-not-version-checks.bad.al",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 13,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 19,
+    "deletions": 13,
+    "al": 1
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "microsoft/knowledge/upgrade/use-upgrade-tags-not-version-checks.bad.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

@@ -1,0 +1,71 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14653,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14653",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-18T14:23:07Z",
+  "merge_commit_sha": "b7b193dd92bafbe2e65db5b93a2ab5d1108730cc",
+  "author": "MSNehaNawal",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "[main] Bug 654803 [Subcontracting] Changing vendor unexpectedly resets the worksheet Due Date",
+  "body_hash": "93dde4ecd7067699c5cd7dfe4241b4d4fb2f77ed96fcd49f77cfaabb20e0c27c",
+  "fixes_issues": [],
+  "work_items": [
+    654803
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcReqLineExtension.Codeunit.al",
+      "status": "modified",
+      "additions": 29,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcPricingTest.Codeunit.al",
+      "status": "modified",
+      "additions": 48,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 77,
+    "deletions": 0,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcReqLineExtension.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20513",
+        "type": "codeunit",
+        "id": 20513,
+        "name": "Subc. Req.Line Extension",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20513"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "manufacturing"
+  ],
+  "apps": [
+    "Subcontracting"
+  ]
+}

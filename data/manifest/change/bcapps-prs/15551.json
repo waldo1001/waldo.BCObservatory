@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "8f4410be4ecbb3734b32ac4500efcfa6a28a1069:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 15551,
@@ -29,5 +29,7 @@
     ],
     "community_contribution": false,
     "title_key": "master data management improve certificate setup flow for cross environment synchronization"
-  }
+  },
+  "last_error": "The operation was aborted due to timeout",
+  "retry_after": "2026-12-19T02:15:26.792Z"
 }

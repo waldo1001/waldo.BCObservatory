@@ -1,0 +1,1245 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15235,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15235",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-17T14:50:50Z",
+  "merge_commit_sha": "692e020a96847090dd738ea9a3955ac201541f44",
+  "author": "mynjj",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Build: scripts & configs",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Developer tools for the PA",
+  "body_hash": "0cd5e916533f9ec6537db63baa80a5522c48ea89bd44123486a392dc9c61de94",
+  "fixes_issues": [],
+  "work_items": [
+    659514
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "build/groups.json",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects.json",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps W1/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/Flows/Intake/PAWorkItemIntake.Codeunit.al",
+      "status": "modified",
+      "additions": 16,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/TestSupport/PATestFixtures.Codeunit.al",
+      "status": "modified",
+      "additions": 13,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/app.json",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/.resources/Pdfs/CreditMemoApplied.BASE.pdf",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/.resources/Pdfs/CreditMemoApplied.PRICE-ADJUSTMENT.pdf",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/.resources/Pdfs/InvoiceNewVendor.BASE.pdf",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/.resources/Pdfs/InvoiceNewVendor.OTHER-VENDOR.pdf",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/.resources/Pdfs/InvoiceNoOrder.BASE.pdf",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/.resources/Pdfs/InvoiceNoOrder.OTHER-VENDOR.pdf",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/.resources/Pdfs/InvoiceOrderMatch.BASE.pdf",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/.resources/Pdfs/InvoiceOrderMatch.NO-REFERENCE.pdf",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/.resources/Pdfs/InvoiceServiceHistory.BASE.pdf",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/.resources/Pdfs/InvoiceServiceHistory.REWORDED.pdf",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/.resources/Pdfs/InvoiceUtilityBill.BASE.pdf",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/.resources/Pdfs/InvoiceUtilityBill.TELECOM.pdf",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/ExtensionLogo.png",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/README.md",
+      "status": "added",
+      "additions": 168,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/app.json",
+      "status": "added",
+      "additions": 44,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/docs/scenario-card.png",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/docs/worksheet.png",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/Kinds/PADevGLAccountFixture.Codeunit.al",
+      "status": "added",
+      "additions": 108,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/Kinds/PADevItemFixture.Codeunit.al",
+      "status": "added",
+      "additions": 108,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/Kinds/PADevPostedInvoiceFixture.Codeunit.al",
+      "status": "added",
+      "additions": 99,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/Kinds/PADevPurchOrderFixture.Codeunit.al",
+      "status": "added",
+      "additions": 107,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/Kinds/PADevVendorFixture.Codeunit.al",
+      "status": "added",
+      "additions": 215,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevControlledFixture.Interface.al",
+      "status": "added",
+      "additions": 27,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevFixtureKey.Codeunit.al",
+      "status": "added",
+      "additions": 37,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevFixtureKind.Enum.al",
+      "status": "added",
+      "additions": 33,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevFixtureKind.Interface.al",
+      "status": "added",
+      "additions": 13,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevGLAccount.TableExt.al",
+      "status": "added",
+      "additions": 25,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevItem.TableExt.al",
+      "status": "added",
+      "additions": 25,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevPurchCrMemoHdr.TableExt.al",
+      "status": "added",
+      "additions": 25,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevPurchInvHeader.TableExt.al",
+      "status": "added",
+      "additions": 25,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevPurchLineSpec.Table.al",
+      "status": "added",
+      "additions": 75,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevPurchRcptHeader.TableExt.al",
+      "status": "added",
+      "additions": 25,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevPurchaseDocuments.Codeunit.al",
+      "status": "added",
+      "additions": 231,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevPurchaseHeader.TableExt.al",
+      "status": "added",
+      "additions": 25,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevReturnShipmentHeader.TableExt.al",
+      "status": "added",
+      "additions": 25,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevVendor.TableExt.al",
+      "status": "added",
+      "additions": 25,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevAgentVersion.Codeunit.al",
+      "status": "added",
+      "additions": 58,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevAgentViewer.Codeunit.al",
+      "status": "added",
+      "additions": 70,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevBatchSubmission.Codeunit.al",
+      "status": "added",
+      "additions": 28,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevBulkCreateTasks.Report.al",
+      "status": "added",
+      "additions": 129,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevReviewPolicy.Enum.al",
+      "status": "added",
+      "additions": 16,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevScenarioActions.Codeunit.al",
+      "status": "added",
+      "additions": 81,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevScenarioCard.Page.al",
+      "status": "added",
+      "additions": 199,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevScenarioComponents.Page.al",
+      "status": "added",
+      "additions": 84,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevScenarioRun.Table.al",
+      "status": "added",
+      "additions": 54,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevScenarioRunner.Codeunit.al",
+      "status": "added",
+      "additions": 144,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevScenarioRuns.Page.al",
+      "status": "added",
+      "additions": 101,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevScenarioWorksheet.Page.al",
+      "status": "added",
+      "additions": 289,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevScenarios.Page.al",
+      "status": "added",
+      "additions": 177,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevVariantFactBox.Page.al",
+      "status": "added",
+      "additions": 83,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Library/PADevFixtureLibrary.Codeunit.al",
+      "status": "added",
+      "additions": 186,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/CreditMemoApplied/PADevCreditMemoApplied.Codeunit.al",
+      "status": "added",
+      "additions": 82,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/CreditMemoApplied/PADevCreditMemoVariant.Enum.al",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/CreditMemoApplied/PADevCreditMemoVariant.Interface.al",
+      "status": "added",
+      "additions": 20,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/CreditMemoApplied/Variants/PADevCreditMemoBase.Codeunit.al",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/CreditMemoApplied/Variants/PADevCreditMemoPriceAdj.Codeunit.al",
+      "status": "added",
+      "additions": 26,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNewVendor/PADevInvoiceNewVendor.Codeunit.al",
+      "status": "added",
+      "additions": 73,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNewVendor/PADevNewVendorVariant.Enum.al",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNewVendor/PADevNewVendorVariant.Interface.al",
+      "status": "added",
+      "additions": 27,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNewVendor/Variants/PADevNewVendorBase.Codeunit.al",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNewVendor/Variants/PADevNewVendorOtherVendor.Codeunit.al",
+      "status": "added",
+      "additions": 33,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNoOrder/PADevInvoiceNoOrder.Codeunit.al",
+      "status": "added",
+      "additions": 73,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNoOrder/PADevInvoiceNoOrderVariant.Enum.al",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNoOrder/PADevInvoiceNoOrderVariant.Interface.al",
+      "status": "added",
+      "additions": 44,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNoOrder/Variants/PADevInvNoOrderBase.Codeunit.al",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNoOrder/Variants/PADevInvNoOrderOtherVendor.Codeunit.al",
+      "status": "added",
+      "additions": 44,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceOrderMatch/PADevInvoiceOrderMatch.Codeunit.al",
+      "status": "added",
+      "additions": 83,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceOrderMatch/PADevOrderMatchVariant.Enum.al",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceOrderMatch/PADevOrderMatchVariant.Interface.al",
+      "status": "added",
+      "additions": 20,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceOrderMatch/Variants/PADevOrderMatchBase.Codeunit.al",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceOrderMatch/Variants/PADevOrderMatchNoReference.Codeunit.al",
+      "status": "added",
+      "additions": 26,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceServiceHistory/PADevInvoiceServiceHistory.Codeunit.al",
+      "status": "added",
+      "additions": 92,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceServiceHistory/PADevServiceHistoryVariant.Enum.al",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceServiceHistory/PADevServiceHistoryVariant.Interface.al",
+      "status": "added",
+      "additions": 20,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceServiceHistory/Variants/PADevSvcHistoryBase.Codeunit.al",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceServiceHistory/Variants/PADevSvcHistoryReworded.Codeunit.al",
+      "status": "added",
+      "additions": 26,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceUtilityBill/PADevInvoiceUtilityBill.Codeunit.al",
+      "status": "added",
+      "additions": 80,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceUtilityBill/PADevUtilityBillVariant.Enum.al",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceUtilityBill/PADevUtilityBillVariant.Interface.al",
+      "status": "added",
+      "additions": 44,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceUtilityBill/Variants/PADevUtilityBillBase.Codeunit.al",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceUtilityBill/Variants/PADevUtilityBillTelecom.Codeunit.al",
+      "status": "added",
+      "additions": 50,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/PADevScenario.Enum.al",
+      "status": "added",
+      "additions": 43,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/PADevScenario.Interface.al",
+      "status": "added",
+      "additions": 31,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/PADevScenarioComponent.Table.al",
+      "status": "added",
+      "additions": 60,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/PADevScenarioComposition.Codeunit.al",
+      "status": "added",
+      "additions": 99,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/PADevScenarioDeclarations.Codeunit.al",
+      "status": "added",
+      "additions": 72,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/PADevScenarioPreparation.Codeunit.al",
+      "status": "added",
+      "additions": 114,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/PADevScenarioVariant.Table.al",
+      "status": "added",
+      "additions": 83,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/SideEffects/Kinds/PADevNewVendorSideEffect.Codeunit.al",
+      "status": "added",
+      "additions": 108,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/SideEffects/Kinds/PADevPurchDocSideEffect.Codeunit.al",
+      "status": "added",
+      "additions": 87,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/SideEffects/PADevRunSideEffect.Interface.al",
+      "status": "added",
+      "additions": 17,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/facts.py",
+      "status": "added",
+      "additions": 97,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/fixture_library.py",
+      "status": "added",
+      "additions": 90,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/generate.py",
+      "status": "added",
+      "additions": 63,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/layouts/__init__.py",
+      "status": "added",
+      "additions": 15,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/layouts/base.py",
+      "status": "added",
+      "additions": 59,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/layouts/classic.py",
+      "status": "added",
+      "additions": 80,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/layouts/minimal.py",
+      "status": "added",
+      "additions": 90,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/layouts/sidebar.py",
+      "status": "added",
+      "additions": 78,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/layouts/utility.py",
+      "status": "added",
+      "additions": 93,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/pdf_writer.py",
+      "status": "added",
+      "additions": 114,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/scenario.py",
+      "status": "added",
+      "additions": 63,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/scenarios/__init__.py",
+      "status": "added",
+      "additions": 10,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/scenarios/credit_memo_applied.py",
+      "status": "added",
+      "additions": 45,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/scenarios/invoice_new_vendor.py",
+      "status": "added",
+      "additions": 46,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/scenarios/invoice_no_order.py",
+      "status": "added",
+      "additions": 54,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/scenarios/invoice_order_match.py",
+      "status": "added",
+      "additions": 45,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/scenarios/invoice_service_history.py",
+      "status": "added",
+      "additions": 47,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/tools/dev-scenarios-pdf-gen/scenarios/invoice_utility_bill.py",
+      "status": "added",
+      "additions": 65,
+      "deletions": 0,
+      "class": "other"
+    }
+  ],
+  "totals": {
+    "files": 115,
+    "additions": 6202,
+    "deletions": 2,
+    "al": 76
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Flows/Intake/PAWorkItemIntake.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/3345",
+        "type": "codeunit",
+        "id": 3345,
+        "name": "PA Work Item Intake",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3345"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/TestSupport/PATestFixtures.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/3326",
+        "type": "codeunit",
+        "id": 3326,
+        "name": "PA Test Fixtures",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3326"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/Kinds/PADevGLAccountFixture.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/Kinds/PADevItemFixture.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/Kinds/PADevPostedInvoiceFixture.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/Kinds/PADevPurchOrderFixture.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/Kinds/PADevVendorFixture.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevControlledFixture.Interface.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevFixtureKey.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevFixtureKind.Enum.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevFixtureKind.Interface.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevGLAccount.TableExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevItem.TableExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevPurchCrMemoHdr.TableExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevPurchInvHeader.TableExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevPurchLineSpec.Table.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevPurchRcptHeader.TableExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevPurchaseDocuments.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevPurchaseHeader.TableExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevReturnShipmentHeader.TableExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevVendor.TableExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevAgentVersion.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevAgentViewer.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevBatchSubmission.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevBulkCreateTasks.Report.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevReviewPolicy.Enum.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevScenarioActions.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevScenarioCard.Page.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevScenarioComponents.Page.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevScenarioRun.Table.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevScenarioRunner.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevScenarioRuns.Page.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevScenarioWorksheet.Page.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevScenarios.Page.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Flows/PADevVariantFactBox.Page.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Library/PADevFixtureLibrary.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/CreditMemoApplied/PADevCreditMemoApplied.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/CreditMemoApplied/PADevCreditMemoVariant.Enum.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/CreditMemoApplied/PADevCreditMemoVariant.Interface.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/CreditMemoApplied/Variants/PADevCreditMemoBase.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/CreditMemoApplied/Variants/PADevCreditMemoPriceAdj.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNewVendor/PADevInvoiceNewVendor.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNewVendor/PADevNewVendorVariant.Enum.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNewVendor/PADevNewVendorVariant.Interface.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNewVendor/Variants/PADevNewVendorBase.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNewVendor/Variants/PADevNewVendorOtherVendor.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNoOrder/PADevInvoiceNoOrder.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNoOrder/PADevInvoiceNoOrderVariant.Enum.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNoOrder/PADevInvoiceNoOrderVariant.Interface.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNoOrder/Variants/PADevInvNoOrderBase.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNoOrder/Variants/PADevInvNoOrderOtherVendor.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceOrderMatch/PADevInvoiceOrderMatch.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceOrderMatch/PADevOrderMatchVariant.Enum.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceOrderMatch/PADevOrderMatchVariant.Interface.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceOrderMatch/Variants/PADevOrderMatchBase.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceOrderMatch/Variants/PADevOrderMatchNoReference.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceServiceHistory/PADevInvoiceServiceHistory.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceServiceHistory/PADevServiceHistoryVariant.Enum.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceServiceHistory/PADevServiceHistoryVariant.Interface.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceServiceHistory/Variants/PADevSvcHistoryBase.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceServiceHistory/Variants/PADevSvcHistoryReworded.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceUtilityBill/PADevInvoiceUtilityBill.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceUtilityBill/PADevUtilityBillVariant.Enum.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceUtilityBill/PADevUtilityBillVariant.Interface.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceUtilityBill/Variants/PADevUtilityBillBase.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceUtilityBill/Variants/PADevUtilityBillTelecom.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/PADevScenario.Enum.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/PADevScenario.Interface.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/PADevScenarioComponent.Table.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/PADevScenarioComposition.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/PADevScenarioDeclarations.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/PADevScenarioPreparation.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/PADevScenarioVariant.Table.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/SideEffects/Kinds/PADevNewVendorSideEffect.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/SideEffects/Kinds/PADevPurchDocSideEffect.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgentDevelopmentTools/app/src/SideEffects/PADevRunSideEffect.Interface.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "PayablesAgent"
+  ]
+}

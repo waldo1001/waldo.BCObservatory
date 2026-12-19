@@ -1,0 +1,139 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12716,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12716",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-17T20:55:17Z",
+  "merge_commit_sha": "3d18c0d439acc1883db6ae359f355bd239642399",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "Remove duplicate NA layer files",
+  "body_hash": "e70c4feee0f9ba015409a9dbaa41ee5fa4a4c3bdfe6b5de9a3ea01040f201ec7",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/NA/BaseApp/Finance/Currency/Currencies.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 570,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Inventory/Requisition/CarryOutAction.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 799,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/OtherCapabilities/Email/BaseEmailScenario.EnumExt.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 69,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/OtherCapabilities/Email/EmailScenarioMapping.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 74,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Purchases/Payables/VendEntryEdit.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 189,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Purchases/Payables/VendorLedgerEntries.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 866,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Sales/Customer/StandardStatement.Report.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 1478,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Service/Posting/ServicePost.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 929,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 8,
+    "additions": 0,
+    "deletions": 4974,
+    "al": 8
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "src/Layers/NA/BaseApp/Finance/Currency/Currencies.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Inventory/Requisition/CarryOutAction.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/OtherCapabilities/Email/BaseEmailScenario.EnumExt.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/OtherCapabilities/Email/EmailScenarioMapping.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Purchases/Payables/VendEntryEdit.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Purchases/Payables/VendorLedgerEntries.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Sales/Customer/StandardStatement.Report.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Service/Posting/ServicePost.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

@@ -2,43 +2,42 @@
   "item_id": "docs/learn-smb-docs/business-central/LocalFunctionality/Denmark/denmark-local-functionality.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/denmark-local-functionality",
   "title": "Denmark local functionality",
-  "blob": "f00fda29770b49d83ffcd95229c2acf5490965d0",
-  "summary": "Denmark local functionality in Business Central covers compliance with Danish bookkeeping act, auditing with SAF-T export, VAT reporting, banking payments with FIK details, OIOUBL electronic invoicing, and payroll data definitions.",
+  "blob": "f22fd1c50a1e0eb025e36d90e0fb83e1e8046568",
+  "summary": "Denmark local functionality in Business Central includes compliance with the Danish Bookkeeping Act, VAT reporting, OIOUBL electronic invoicing, SAF-T audit exports, and payroll data definitions tailored for Danish operations.",
   "systems": [
     "localization",
     "finance",
-    "sales"
+    "integration"
   ],
   "topics": [
     "denmark",
-    "local functionality",
     "compliance",
-    "vat",
+    "vat reporting",
     "electronic invoicing",
+    "audit",
+    "payroll",
     "oioubl",
-    "auditing"
+    "saf-t"
   ],
   "objects": [],
   "features": [
-    "Compliance with bookkeeping act",
-    "5-year data retention",
-    "Mandatory digital vouchers",
-    "SAF-T audit file export",
-    "Standard Chart of Accounts",
-    "VAT reconciliation reports",
+    "Danish Bookkeeping Act compliance",
+    "SAF-T audit file format export",
     "OIOUBL electronic invoicing",
-    "FIK payment details"
+    "VAT-VIES reporting",
+    "E-submission of VAT return",
+    "FIK payment details",
+    "Payroll data definitions",
+    "5-year data retention compliance"
   ],
-  "versions": [
-    "2026 release wave 2"
-  ],
+  "versions": [],
   "parts": 1,
   "prompt_version": 1,
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.004089,
+      "cost_usd": 0.004175,
       "pages_in_call": 1
     }
   ]

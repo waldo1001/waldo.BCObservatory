@@ -6,10 +6,18 @@
   "title": "Clarify company selection after Reset and test intentional remote reads",
   "url": "https://github.com/microsoft/BCQuality/pull/325",
   "published_at": "2026-12-18T09:55:44Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:17:48.735Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 3,
+      "objects": 0,
+      "unjoined": 3
     }
   },
   "input_hash": "ebbd45e6c72045e65228fd40a8aa3e81abfc7261:c1",
@@ -26,5 +34,8 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "clarify company selection after reset and test intentional remote reads"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d935274ec929c76b765266eba2f82820a48909233bd30992619fb530c6fea611"
 }

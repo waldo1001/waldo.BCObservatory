@@ -1,0 +1,80 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 321,
+  "repo": "microsoft/BCQuality",
+  "source": "bcquality-prs",
+  "url": "https://github.com/microsoft/BCQuality/pull/321",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-18T09:54:46Z",
+  "merge_commit_sha": "8067950784a5f07209f208961f21d085afefefdc",
+  "author": "JesperSchulz",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Clarify DataClassification inheritance and AS0016 in privacy reviews",
+  "body_hash": "a55f60ce4c540b4bb7348281ed12a929f808bb1cd5cdccb3e77581dfde153de6",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "evaluation/articles/privacy/data-classification-required-on-pii-fields.json",
+      "status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "microsoft/knowledge/privacy/data-classification-required-on-pii-fields.md",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/privacy/table-level-data-classification-cascades.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-privacy-review.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 4,
+    "additions": 21,
+    "deletions": 7,
+    "al": 3
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "microsoft/knowledge/privacy/data-classification-required-on-pii-fields.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/privacy/table-level-data-classification-cascades.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-privacy-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

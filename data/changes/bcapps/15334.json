@@ -1,0 +1,157 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15334,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15334",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-18T07:42:30Z",
+  "merge_commit_sha": "facec92124f7b6db4405455b57aaec0c4b0ed63c",
+  "author": "Shikhverma",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[main] FinRep: Dimension Perspectives feature does not work with Statistical Account",
+  "body_hash": "114db3f20d63e9094e660cdbc83a212439e22d06b3f7aaf16b83298484d1585a",
+  "fixes_issues": [],
+  "work_items": [
+    657515
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/StatisticalAccounts/app/src/StatAccFinReportingMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 23,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/StatisticalAccounts/test/src/StatisticalAccountTest.Codeunit.al",
+      "status": "modified",
+      "additions": 227,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Finance/FinancialReports/AccSchedManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 13,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Finance/FinancialReports/AccSchedManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 13,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Finance/FinancialReports/AccSchedManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 13,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Finance/FinancialReports/AccSchedManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 13,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Finance/FinancialReports/DimPerspectiveAccSchMgtHandler.Codeunit.al",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 7,
+    "additions": 310,
+    "deletions": 0,
+    "al": 6
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/StatisticalAccounts/app/src/StatAccFinReportingMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/2622",
+        "type": "codeunit",
+        "id": 2622,
+        "name": "Stat. Acc. Fin Reporting Mgt",
+        "app": "StatisticalAccounts",
+        "cc": "w1",
+        "page": "codeunit/2622"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Finance/FinancialReports/AccSchedManagement.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/8",
+        "type": "codeunit",
+        "id": 8,
+        "name": "AccSchedManagement",
+        "app": "Base Application",
+        "cc": "ca",
+        "page": "codeunit/8"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Finance/FinancialReports/AccSchedManagement.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/8",
+        "type": "codeunit",
+        "id": 8,
+        "name": "AccSchedManagement",
+        "app": "Base Application",
+        "cc": "ru",
+        "page": "codeunit/8"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Finance/FinancialReports/AccSchedManagement.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/8",
+        "type": "codeunit",
+        "id": 8,
+        "name": "AccSchedManagement",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/8"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Finance/FinancialReports/DimPerspectiveAccSchMgtHandler.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/8363",
+        "type": "codeunit",
+        "id": 8363,
+        "name": "DimPerspectiveAccSchMgtHandler",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/8363"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Layers/ES/BaseApp/Finance/FinancialReports/AccSchedManagement.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "Base Application",
+    "StatisticalAccounts"
+  ]
+}

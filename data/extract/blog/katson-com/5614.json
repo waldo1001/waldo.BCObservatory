@@ -1,0 +1,77 @@
+{
+  "item_id": "blog/katson-com/5614",
+  "url": "https://katson.com/copilots-agents-bc-6-room-3-is-overbooked-please-fix-it/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=copilots-agents-bc-6-room-3-is-overbooked-please-fix-it",
+  "title": "Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It",
+  "source": "katson-com",
+  "published_at": "2026-12-18T01:00:00.000Z",
+  "words": 1627,
+  "summary": "Custom agents in Business Central execute complex, reasoning-intensive tasks autonomously over multiple steps, unlike copilots that suggest in a single pass. The post illustrates agent development through a room planning scenario, explaining when to use agents, how to build them in the Agent Design Experience, and how to evaluate their work in the Agent Task Log.",
+  "key_points": [
+    "Agents differ from copilots: copilots suggest once and stop; agents loop, execute tools, evaluate results, and continue until a task completes or human input is needed",
+    "Agent UI is the tool - agents interact with pages, filters, fields, and actions like a user would, so developers must design pages for agent readiness rather than write callable procedures",
+    "Agent instructions are refined iteratively like AL code: remove micro-clicks, keep business meaning, and specify goals with minimal but necessary detail to avoid expensive macro-like behavior",
+    "Agents must explain every action in the Agent Task Log so business data changes remain transparent and auditable within ERP workflows",
+    "Production agents require AL implementation for versioning and upgrades; designers can convert Agent Design Experience agents to AL using an automated skill"
+  ],
+  "systems": [
+    "copilot",
+    "development",
+    "platform"
+  ],
+  "topics": [
+    "custom agents",
+    "agent design experience",
+    "copilot credits",
+    "agent task log",
+    "ai development toolkit",
+    "agentic processes",
+    "agent evaluation"
+  ],
+  "objects": [
+    {
+      "type": "codeunit",
+      "name": "test codeunit"
+    },
+    {
+      "type": "other",
+      "name": "Agent Design Experience"
+    },
+    {
+      "type": "other",
+      "name": "Agent Task Log"
+    },
+    {
+      "type": "other",
+      "name": "MCP server"
+    }
+  ],
+  "features": [
+    "Agent module in AI Development Toolkit",
+    "Agent Design Experience",
+    "Agent profile and permissions",
+    "semantic search in AL",
+    "Agent task logging",
+    "agent evaluation suite",
+    "designed agent export and AL conversion"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Copilot suggests, while Agent executes.",
+      "why_it_matters": "Fundamental distinction explaining when agents are needed - for autonomous execution over loops, not single-pass suggestions"
+    },
+    {
+      "text": "With an agent, we check the state of Business Central after it finished. Did every session get a room? Is the room large enough?",
+      "why_it_matters": "Agent evaluation validates outcomes and business state, not response text, fundamentally different from copilot testing"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.012369,
+    "posts_in_call": 1
+  }
+}

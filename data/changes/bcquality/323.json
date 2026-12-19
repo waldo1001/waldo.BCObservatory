@@ -1,0 +1,49 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 323,
+  "repo": "microsoft/BCQuality",
+  "source": "bcquality-prs",
+  "url": "https://github.com/microsoft/BCQuality/pull/323",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-18T09:54:29Z",
+  "merge_commit_sha": "65fd3678886c44eb47dfea40037b391bca1fd60f",
+  "author": "JesperSchulz",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Remove the local Label example from mechanical suggested-code fixes",
+  "body_hash": "04fa338100f93a12e885f3b1e5f829ab18ba347f1f9133387bf06406e2e0cf5b",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "microsoft/skills/review/al-code-review.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 1,
+    "deletions": 1,
+    "al": 1
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "microsoft/skills/review/al-code-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

@@ -14,16 +14,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:11:31.754Z"
+  at: "2026-12-19T00:14:09.672Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: ba7e6ecccc4251d1b718d9c31890291180305c41
+  input_hash: e43e6998ba5717bccc082f548f2a3abb18470555
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/skills/review/al-privacy-review.md
     title: "microsoft/BCQuality: AL privacy review"
-    date: "2026-12-10"
-    commit: 63d8cb1e909872e161bea39de2bd92a54fb92bd0
+    date: "2026-12-18"
+    commit: 1fee36f98688c11fd9067b00fcb597804ae8023e
     t: null
     quote: null
 links:
@@ -199,7 +199,7 @@ Output conforms to the DO output contract. Every finding this skill emits MUST s
     {
       "id": "microsoft/knowledge/privacy/data-classification-required-on-pii-fields.md",
       "severity": "major",
-      "message": "The new Customer E-Mail table field has no DataClassification property, leaving personal data unclassified.",
+      "message": "The extension classifies the customer's secondary email address as SystemMetadata. It stores customer content; use CustomerContent instead.",
       "location": {
         "file": "src/Sales/Customer.TableExt.al",
         "line": 64,
@@ -255,4 +255,4 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 
 ---
 
-From microsoft/BCQuality at 63d8cb1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 1fee36f, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

@@ -1,0 +1,144 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15408,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15408",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-18T12:44:19Z",
+  "merge_commit_sha": "14c6d0991c6b7d7694c3beaa63e8c47fdbd0dffc",
+  "author": "ChethanT",
+  "author_type": "User",
+  "labels": [
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Bug 659694: Prevent Order Planning batch collisions and line number overflow",
+  "body_hash": "328ee7e97c2f04000ccd728695003694e9555741245f68a4df52d762e6599d1e",
+  "fixes_issues": [],
+  "work_items": [
+    659694
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Planning/PlanningLineManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Requisition/OrderPlanningMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 55,
+      "deletions": 16,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Requisition/RequisitionLine.Table.al",
+      "status": "modified",
+      "additions": 87,
+      "deletions": 13,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Projects/Project/Job/PurchaseDocFromJob.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Purchases/Document/PurchDocFromSalesDoc.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM-Planning/SCMOrderPlanningIII.Codeunit.al",
+      "status": "modified",
+      "additions": 379,
+      "deletions": 24,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "additions": 531,
+    "deletions": 58,
+    "al": 5
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Planning/PlanningLineManagement.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/99000809",
+        "type": "codeunit",
+        "id": 99000809,
+        "name": "Planning Line Management",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/99000809"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Requisition/OrderPlanningMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5522",
+        "type": "codeunit",
+        "id": 5522,
+        "name": "Order Planning Mgt.",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/5522"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Requisition/RequisitionLine.Table.al",
+        "status": "modified",
+        "key": "table/246",
+        "type": "table",
+        "id": 246,
+        "name": "Requisition Line",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/246"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Projects/Project/Job/PurchaseDocFromJob.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/1018",
+        "type": "codeunit",
+        "id": 1018,
+        "name": "Purchase Doc. From Job",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/1018"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Purchases/Document/PurchDocFromSalesDoc.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/1314",
+        "type": "codeunit",
+        "id": 1314,
+        "name": "Purch. Doc. From Sales Doc.",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/1314"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "inventory",
+    "projects",
+    "purchasing"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

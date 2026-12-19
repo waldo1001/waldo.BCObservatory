@@ -6,14 +6,22 @@
   "title": "Developer tools for the PA",
   "url": "https://github.com/microsoft/BCApps/pull/15235",
   "published_at": "2026-12-17T14:50:50Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-18T00:12:27.894Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:18:04.280Z",
+      "change_class": "code",
+      "files": 115,
+      "al": 76,
+      "objects": 2,
+      "unjoined": 74
     }
   },
   "input_hash": "692e020a96847090dd738ea9a3955ac201541f44:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 15235,
@@ -31,6 +39,7 @@
     "community_contribution": false,
     "title_key": "developer tools for the pa"
   },
-  "last_error": "fetch failed",
-  "retry_after": "2026-12-18T02:17:07.855Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e54fa034baf49030388d72b941c5791ee0dabdba4127b3354c18ecfd46b7db81"
 }

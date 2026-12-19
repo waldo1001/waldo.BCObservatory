@@ -6,10 +6,18 @@
   "title": "Remove the local Label example from mechanical suggested-code fixes",
   "url": "https://github.com/microsoft/BCQuality/pull/323",
   "published_at": "2026-12-18T09:54:29Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:17:51.922Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 0,
+      "unjoined": 1
     }
   },
   "input_hash": "65fd3678886c44eb47dfea40037b391bca1fd60f:c1",
@@ -26,5 +34,8 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "remove the local label example from mechanical suggested code fixes"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "3f3583e5e7a5ab0e71c7b451896c46a069529688568f2b78e4f80c9f4af6a3e9"
 }

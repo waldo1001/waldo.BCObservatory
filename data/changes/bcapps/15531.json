@@ -1,0 +1,71 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15531,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15531",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-18T09:24:06Z",
+  "merge_commit_sha": "89fcf9a6750d3cf96222adea031f25ab6c456587",
+  "author": "dcenic",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[Subscription Billing] HTML-encode the text in Text Viewer",
+  "body_hash": "578307d188c9a0fb92ff8d817f98047ea2a28af7d4081019ef4df02126769df4",
+  "fixes_issues": [],
+  "work_items": [
+    631809
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/Subscription Billing/App/Base/Pages/TextViewer.Page.al",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subscription Billing/Test/UBB/GenericImportTest.Codeunit.al",
+      "status": "modified",
+      "additions": 23,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 37,
+    "deletions": 2,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/Subscription Billing/App/Base/Pages/TextViewer.Page.al",
+        "status": "modified",
+        "key": "page/8029",
+        "type": "page",
+        "id": 8029,
+        "name": "Text Viewer",
+        "app": "Subscription Billing",
+        "cc": "w1",
+        "page": "page/8029"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "sales"
+  ],
+  "apps": [
+    "Subscription Billing"
+  ]
+}

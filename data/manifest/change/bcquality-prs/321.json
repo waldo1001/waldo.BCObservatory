@@ -6,10 +6,18 @@
   "title": "Clarify DataClassification inheritance and AS0016 in privacy reviews",
   "url": "https://github.com/microsoft/BCQuality/pull/321",
   "published_at": "2026-12-18T09:54:46Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:17:51.177Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 3,
+      "objects": 0,
+      "unjoined": 3
     }
   },
   "input_hash": "8067950784a5f07209f208961f21d085afefefdc:c1",
@@ -26,5 +34,8 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "clarify dataclassification inheritance and as0016 in privacy reviews"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "f4c0abe9e6e9d20597edc7eb66c136df86ccdd0edef7990d43a072f083bfc666"
 }

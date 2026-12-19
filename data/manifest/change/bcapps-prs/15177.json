@@ -6,14 +6,22 @@
   "title": "[FI] Delocalize Finnish G/L Register into FI Core",
   "url": "https://github.com/microsoft/BCApps/pull/15177",
   "published_at": "2026-12-17T22:47:15Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-18T00:12:27.894Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:17:59.852Z",
+      "change_class": "code",
+      "files": 28,
+      "al": 22,
+      "objects": 3,
+      "unjoined": 19
     }
   },
   "input_hash": "ca597880f93e8b26e8368cf94835dd8d167d608c:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 15177,
@@ -29,6 +37,7 @@
     "community_contribution": false,
     "title_key": "fi delocalize finnish g l register into fi core"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-18T02:14:05.320Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "77ede9504790a0327025d6903315b88a8aaf1e79c93852a8561836a68023311d"
 }

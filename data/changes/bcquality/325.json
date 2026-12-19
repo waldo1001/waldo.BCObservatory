@@ -1,0 +1,80 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 325,
+  "repo": "microsoft/BCQuality",
+  "source": "bcquality-prs",
+  "url": "https://github.com/microsoft/BCQuality/pull/325",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-18T09:55:44Z",
+  "merge_commit_sha": "ebbd45e6c72045e65228fd40a8aa3e81abfc7261",
+  "author": "javiarmesto",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Clarify company selection after Reset and test intentional remote reads",
+  "body_hash": "af067ac63a0c44873246cd0382ff810b9e5f7d80ddb714d359f59be31cd57239",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "evaluation/articles/security/reset-keeps-the-company-selected-by-changecompany.json",
+      "status": "added",
+      "additions": 6,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.bad.al",
+      "status": "added",
+      "additions": 18,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.good.al",
+      "status": "added",
+      "additions": 19,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.md",
+      "status": "added",
+      "additions": 35,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 4,
+    "additions": 78,
+    "deletions": 0,
+    "al": 3
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.bad.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.good.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.md",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

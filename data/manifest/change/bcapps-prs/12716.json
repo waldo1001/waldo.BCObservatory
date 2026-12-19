@@ -6,14 +6,22 @@
   "title": "Remove duplicate NA layer files",
   "url": "https://github.com/microsoft/BCApps/pull/12716",
   "published_at": "2026-12-17T20:55:17Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-18T00:12:27.894Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:18:00.657Z",
+      "change_class": "code",
+      "files": 8,
+      "al": 8,
+      "objects": 0,
+      "unjoined": 8
     }
   },
   "input_hash": "3d18c0d439acc1883db6ae359f355bd239642399:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 12716,
@@ -31,6 +39,7 @@
     "community_contribution": true,
     "title_key": "remove duplicate na layer files"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-18T02:14:19.156Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "46c6c04ad2094eb4a2dfe8128b898bac40d23a41d0568420fe6f0d2d229c99a7"
 }

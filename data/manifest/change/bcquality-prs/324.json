@@ -6,10 +6,18 @@
   "title": "Check the original row version when saving a detached AL edit",
   "url": "https://github.com/microsoft/BCQuality/pull/324",
   "published_at": "2026-12-18T09:55:35Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:17:50.314Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 3,
+      "objects": 0,
+      "unjoined": 3
     }
   },
   "input_hash": "2cace5ed83238b7d3cf5a847a48452dd0bdd2f3f:c1",
@@ -26,5 +34,8 @@
     "labels": [],
     "community_contribution": false,
     "title_key": "check the original row version when saving a detached al edit"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "f53aa35e27a66edd8ec75bb30dd686f178d79b2f76906960e5295492fa5a1287"
 }

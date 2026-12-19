@@ -1,0 +1,74 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 11625,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/11625",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-18T10:48:44Z",
+  "merge_commit_sha": "9b7bd31a37080966ce4bd2e2e4678016a02521c1",
+  "author": "fridrichovsky",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "feat: Add new event",
+  "body_hash": "cef62e77c7ceebc8b31c076371f23c220b8bb2ce1ed325dbb5ba127fcba16377",
+  "fixes_issues": [
+    11020
+  ],
+  "work_items": [
+    650549
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/CZ/AdvancePaymentsLocalization/app/Src/Reports/CreateSalesAdvLetterCZZ.Report.al",
+      "status": "modified",
+      "additions": 58,
+      "deletions": 30,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 58,
+    "deletions": 30,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/CZ/AdvancePaymentsLocalization/app/Src/Reports/CreateSalesAdvLetterCZZ.Report.al",
+        "status": "modified",
+        "key": "report/31012",
+        "type": "report",
+        "id": 31012,
+        "name": "Create Sales Adv. Letter CZZ",
+        "app": "AdvancePaymentsLocalization",
+        "cc": "cz",
+        "page": "report/31012-cz"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "AdvancePaymentsLocalization"
+  ],
+  "issues": [
+    {
+      "number": 11020,
+      "title": "[Event Request] Report 31012 \"Create Sales Adv. Letter CZZ\".OnPostReport",
+      "state": "closed"
+    }
+  ]
+}

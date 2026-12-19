@@ -1,0 +1,371 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15177,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15177",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-17T22:47:15Z",
+  "merge_commit_sha": "ca597880f93e8b26e8368cf94835dd8d167d608c",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[FI] Delocalize Finnish G/L Register into FI Core",
+  "body_hash": "521c9d23f11cb052a824a1a67ba889e3ce2ac3ceb69bc070a9cc92dc21e2c8a5",
+  "fixes_issues": [],
+  "work_items": [
+    653660
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/FI/FICore/app/app.json",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/FI/FICore/app/src/Codeunits/FICoreFeatureManagement.Codeunit.al",
+      "status": "added",
+      "additions": 64,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FI/FICore/app/src/Codeunits/FICoreUpgrade.Codeunit.al",
+      "status": "added",
+      "additions": 27,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FI/FICore/app/src/Codeunits/FICoreUpgradeTags.Codeunit.al",
+      "status": "added",
+      "additions": 31,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FI/FICore/app/src/Codeunits/FICoreVIESDeclFeature.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 7,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FI/FICore/app/src/Codeunits/FIGLRegisterLauncher.Codeunit.al",
+      "status": "added",
+      "additions": 31,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FI/FICore/app/src/Codeunits/FeatureFIGLRegister.Codeunit.al",
+      "status": "added",
+      "additions": 51,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FI/FICore/app/src/EnumExtensions/FICoreFeatures.EnumExt.al",
+      "status": "added",
+      "additions": 23,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FI/FICore/app/src/PageExtensions/AccountingManagerRCFI.PageExt.al",
+      "status": "added",
+      "additions": 33,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FI/FICore/app/src/PageExtensions/BookkeeperRCFI.PageExt.al",
+      "status": "added",
+      "additions": 33,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FI/FICore/app/src/PageExtensions/CEOandPresidentRCFI.PageExt.al",
+      "status": "added",
+      "additions": 33,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FI/FICore/app/src/PageExtensions/FinanceManagerRCFI.PageExt.al",
+      "status": "added",
+      "additions": 32,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FI/FICore/app/src/PageExtensions/GLAccountCardFI.PageExt.al",
+      "status": "added",
+      "additions": 51,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FI/FICore/app/src/Permissions/FIGLRegister.PermissionSetExt.al",
+      "status": "added",
+      "additions": 22,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FI/FICore/app/src/Reports/FIGLRegister.Report.al",
+      "status": "added",
+      "additions": 185,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FI/FICore/app/src/Reports/Layouts/GLRegisterFI.rdlc",
+      "status": "added",
+      "additions": 1644,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/FI/FICore/app/src/TableExtensions/GLEntryFI.TableExt.al",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/FI/FICore/test/app.json",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/FI/FICore/test/src/FIGLRegisterFeatureHandler.Codeunit.al",
+      "status": "added",
+      "additions": 32,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/FI/FICore/test/src/FIGLRegisterReports.Codeunit.al",
+      "status": "added",
+      "additions": 973,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/FI/BaseApp/Finance/GeneralLedger/Account/GLAccountCard.Page.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FI/BaseApp/Finance/GeneralLedger/Ledger/GLEntry.Table.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FI/BaseApp/Finance/RoleCenters/AccountingManagerRoleCenter.Page.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FI/BaseApp/Finance/RoleCenters/BookkeeperRoleCenter.Page.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FI/BaseApp/Finance/RoleCenters/FinanceManagerRoleCenter.Page.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FI/BaseApp/Local/FinancialMgt/GeneralLedger/Reports/GLRegisterFI.Report.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FI/BaseApp/RoleCenters/CEOandPresidentRoleCenter.Page.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FI/Tests/Local/GLRegisterFIReports.Codeunit.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 28,
+    "additions": 3352,
+    "deletions": 7,
+    "al": 22
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/FI/FICore/app/src/Codeunits/FICoreVIESDeclFeature.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/13420",
+        "type": "codeunit",
+        "id": 13420,
+        "name": "FICore VIES Decl. Feature",
+        "app": "FICore",
+        "cc": "fi",
+        "page": "codeunit/13420-fi"
+      },
+      {
+        "path": "src/Layers/FI/BaseApp/Finance/GeneralLedger/Ledger/GLEntry.Table.al",
+        "status": "modified",
+        "key": "table/17",
+        "type": "table",
+        "id": 17,
+        "name": "G/L Entry",
+        "app": "Base Application",
+        "cc": "fi",
+        "page": "table/17"
+      },
+      {
+        "path": "src/Layers/FI/BaseApp/Local/FinancialMgt/GeneralLedger/Reports/GLRegisterFI.Report.al",
+        "status": "modified",
+        "key": "report/13400",
+        "type": "report",
+        "id": 13400,
+        "name": "G/L Register FI",
+        "app": "Base Application",
+        "cc": "fi",
+        "page": "report/13400-fi"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Apps/FI/FICore/app/src/Codeunits/FICoreFeatureManagement.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/FI/FICore/app/src/Codeunits/FICoreUpgrade.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/FI/FICore/app/src/Codeunits/FICoreUpgradeTags.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/FI/FICore/app/src/Codeunits/FIGLRegisterLauncher.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/FI/FICore/app/src/Codeunits/FeatureFIGLRegister.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/FI/FICore/app/src/EnumExtensions/FICoreFeatures.EnumExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/FI/FICore/app/src/PageExtensions/AccountingManagerRCFI.PageExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/FI/FICore/app/src/PageExtensions/BookkeeperRCFI.PageExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/FI/FICore/app/src/PageExtensions/CEOandPresidentRCFI.PageExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/FI/FICore/app/src/PageExtensions/FinanceManagerRCFI.PageExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/FI/FICore/app/src/PageExtensions/GLAccountCardFI.PageExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/FI/FICore/app/src/Permissions/FIGLRegister.PermissionSetExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/FI/FICore/app/src/Reports/FIGLRegister.Report.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/FI/FICore/app/src/TableExtensions/GLEntryFI.TableExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/FI/BaseApp/Finance/GeneralLedger/Account/GLAccountCard.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/FI/BaseApp/Finance/RoleCenters/AccountingManagerRoleCenter.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/FI/BaseApp/Finance/RoleCenters/BookkeeperRoleCenter.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/FI/BaseApp/Finance/RoleCenters/FinanceManagerRoleCenter.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/FI/BaseApp/RoleCenters/CEOandPresidentRoleCenter.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "Base Application",
+    "FICore"
+  ]
+}

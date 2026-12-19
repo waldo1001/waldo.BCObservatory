@@ -1,0 +1,213 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15473,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15473",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-18T12:44:18Z",
+  "merge_commit_sha": "b3e7724c645869cb52f61d59b9e85b93b8ac5928",
+  "author": "ChethanT",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "AL: System Application",
+    "Ownership: Needs Review",
+    "Team: Other"
+  ],
+  "community_contribution": false,
+  "title": "Slice 574064: Add a Manufacturing category to Manual Setup",
+  "body_hash": "99271e70b5e2986538a076eea2ab0652a176a7034ec14bd6f4dbd1b6dbb263eb",
+  "fixes_issues": [],
+  "work_items": [
+    574064
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Install/SubcBusinessSetupExt.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Install/SubcManualSetupUpgrade.Codeunit.al",
+      "status": "added",
+      "additions": 28,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Install/SubcUpgradeTagDefExt.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcSubcontractingUITest.Codeunit.al",
+      "status": "modified",
+      "additions": 33,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/BusinessSetupSubscribers.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/ManualSetupCategoryExt.EnumExt.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Upgrade/MfgUpgradeBaseApp.Codeunit.al",
+      "status": "modified",
+      "additions": 27,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Guided Experience/src/Guided Experience/GuidedExperience.Codeunit.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Guided Experience/src/Guided Experience/GuidedExperienceImpl.Codeunit.al",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/Test/Guided Experience/src/DuplicatedGuidedExpItem.Codeunit.al",
+      "status": "modified",
+      "additions": 63,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/System Application/Test/Guided Experience/src/TestManualSetupCategory.EnumExt.al",
+      "status": "added",
+      "additions": 16,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 11,
+    "additions": 202,
+    "deletions": 3,
+    "al": 8
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Install/SubcBusinessSetupExt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20502",
+        "type": "codeunit",
+        "id": 20502,
+        "name": "Subc. Business Setup Ext.",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20502"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Install/SubcUpgradeTagDefExt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20570",
+        "type": "codeunit",
+        "id": 20570,
+        "name": "Subc. Upgrade Tag Def. Ext.",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20570"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/BusinessSetupSubscribers.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/1876",
+        "type": "codeunit",
+        "id": 1876,
+        "name": "Business Setup Subscribers",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/1876"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/ManualSetupCategoryExt.EnumExt.al",
+        "status": "modified",
+        "key": "enumextension/1876",
+        "type": "enumextension",
+        "id": 1876,
+        "name": "Manual Setup Category Ext",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "enumextension/1876"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Upgrade/MfgUpgradeBaseApp.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/104062",
+        "type": "codeunit",
+        "id": 104062,
+        "name": "Mfg. Upgrade BaseApp",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/104062"
+      },
+      {
+        "path": "src/System Application/App/Guided Experience/src/Guided Experience/GuidedExperience.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/1990",
+        "type": "codeunit",
+        "id": 1990,
+        "name": "Guided Experience",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/1990"
+      },
+      {
+        "path": "src/System Application/App/Guided Experience/src/Guided Experience/GuidedExperienceImpl.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/1991",
+        "type": "codeunit",
+        "id": 1991,
+        "name": "Guided Experience Impl.",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/1991"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Install/SubcManualSetupUpgrade.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "administration",
+    "manufacturing",
+    "development",
+    "platform"
+  ],
+  "apps": [
+    "Base Application",
+    "Subcontracting",
+    "System Application"
+  ]
+}

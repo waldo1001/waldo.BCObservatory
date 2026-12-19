@@ -1,0 +1,91 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 9957,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/9957",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-17T15:06:29Z",
+  "merge_commit_sha": "0df5cd7b68b96380d52903cf1fa41e2e0db7aaef",
+  "author": "DhavalMore88",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "[Main]- Description field in the contact history is showing the number of the original unregistered reminder instead of the registered reminder number when using the reminder automation setup.",
+  "body_hash": "f568254b06b27a2f5cc80d4d4d826afe04a1718e79e2d2a00ead496270e9634a",
+  "fixes_issues": [],
+  "work_items": [
+    641874
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/CZ/CoreLocalizationPack/test/Src/SalesReportsCZL.Codeunit.al",
+      "status": "modified",
+      "additions": 149,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/DK/OIOUBL/app/src/Reminder/OIOUBLCreateElecReminders.Report.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NO/BaseApp/Local/EServices/EDocument/CreateElectronicReminders.Report.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 151,
+    "deletions": 2,
+    "al": 2
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/DK/OIOUBL/app/src/Reminder/OIOUBLCreateElecReminders.Report.al",
+        "status": "modified",
+        "key": "report/13632",
+        "type": "report",
+        "id": 13632,
+        "name": "OIOUBL-Create Elec. Reminders",
+        "app": "OIOUBL",
+        "cc": "dk",
+        "page": "report/13632-dk"
+      },
+      {
+        "path": "src/Layers/NO/BaseApp/Local/EServices/EDocument/CreateElectronicReminders.Report.al",
+        "status": "modified",
+        "key": "report/10642",
+        "type": "report",
+        "id": 10642,
+        "name": "Create Electronic Reminders",
+        "app": "Base Application",
+        "cc": "no",
+        "page": "report/10642-no"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "integration"
+  ],
+  "apps": [
+    "Base Application",
+    "OIOUBL"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 322,
+  "repo": "microsoft/BCQuality",
+  "source": "bcquality-prs",
+  "url": "https://github.com/microsoft/BCQuality/pull/322",
+  "base": "main",
+  "major": null,
+  "merged_at": "2026-12-18T09:54:53Z",
+  "merge_commit_sha": "a50d86141b129126f503962184959730629b2490",
+  "author": "JesperSchulz",
+  "author_type": "User",
+  "labels": [],
+  "community_contribution": false,
+  "title": "Clarify transaction boundaries and retry safety for upgrade tags",
+  "body_hash": "5b58aff839f4370395da803f7a3dfe4f1d7f3348051f421de53e64e274dca836",
+  "fixes_issues": [],
+  "work_items": [],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "evaluation/articles/upgrade/use-upgrade-tags-not-version-checks.json",
+      "status": "added",
+      "additions": 3,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "microsoft/knowledge/upgrade/use-upgrade-tags-not-version-checks.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "microsoft/skills/review/al-upgrade-review.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 18,
+    "deletions": 3,
+    "al": 2
+  },
+  "join": {
+    "major": null,
+    "commit": null,
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "microsoft/knowledge/upgrade/use-upgrade-tags-not-version-checks.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "microsoft/skills/review/al-upgrade-review.md",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

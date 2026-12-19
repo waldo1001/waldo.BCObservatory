@@ -6,10 +6,18 @@
   "title": "Issue 14151 fabric mirroring continues old workspace",
   "url": "https://github.com/microsoft/BCApps/pull/14153",
   "published_at": "2026-12-18T15:54:15Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:14:27.516Z",
+      "change_class": "code",
+      "files": 8,
+      "al": 4,
+      "objects": 4,
+      "unjoined": 0
     }
   },
   "input_hash": "5f3d519668df70abc739ecb88dc28e91b36e0bb5:c1",
@@ -31,5 +39,8 @@
     ],
     "community_contribution": true,
     "title_key": "issue 14151 fabric mirroring continues old workspace"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ed40d732024d64f58448178e5845a852c893222f56c021d7ab04cb4f48a5b964"
 }

@@ -1,0 +1,407 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14117,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14117",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-18T03:12:45Z",
+  "merge_commit_sha": "0395bef19e7437f3ce717a9f926cf9f137d05343",
+  "author": "ViditGupta1277",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Build: scripts & configs",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Bug 659454: [29.x] - Withholding tax for employees - wrong calculation",
+  "body_hash": "923f2bfa62af955acefc31517d1764f18c95bda7119b36d937955c7b194e6e2d",
+  "fixes_issues": [],
+  "work_items": [
+    659454
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "build/groups.json",
+      "status": "modified",
+      "additions": 17,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects.json",
+      "status": "modified",
+      "additions": 30,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps AT/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps BE/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps CA/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps CH/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps CZ/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps DE/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps DK/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps ES/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps FI/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps FR/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps GB/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps IS/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps MX/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps NL/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps NO/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps RU/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps SE/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps US/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps W1/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/app.json",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/app.json",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseWithholdingTax/app/src/WHTExpReportBuffer.Table.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseWithholdingTax/app/src/WHTExpReportPostHandler.Codeunit.al",
+      "status": "modified",
+      "additions": 39,
+      "deletions": 11,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseWithholdingTax/app/src/WHTExpenseCategoryMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseWithholdingTax/test/ExtensionLogo.png",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseWithholdingTax/test/app.json",
+      "status": "added",
+      "additions": 71,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseWithholdingTax/test/src/ExpenseWHTPostingTests.Codeunit.al",
+      "status": "added",
+      "additions": 244,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/WithholdingTax/Test/src/WHTEmplGroupTestSubscr.Codeunit.al",
+      "status": "added",
+      "additions": 28,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/WithholdingTax/Test/src/WHTEmployeeThresholdTests.Codeunit.al",
+      "status": "added",
+      "additions": 1014,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/WithholdingTax/app/src/Employee/Transaction/WHTEmployeeCalculation.Codeunit.al",
+      "status": "modified",
+      "additions": 387,
+      "deletions": 73,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/WithholdingTax/app/src/Employee/Transaction/WthldgTaxEmplSubscribers.Codeunit.al",
+      "status": "modified",
+      "additions": 23,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/WithholdingTax/app/src/Purchase/History/WithholdingTaxEntry.Table.al",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/WithholdingTax/app/src/Purchase/Setup/WithholdingTaxPostingSetup.Page.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/WithholdingTax/app/src/Purchase/Setup/WithholdingTaxPostingSetup.Table.al",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/WithholdingTax/app/src/Purchase/Transaction/WithholdingGenJnlLineExt.TableExt.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 37,
+    "additions": 1943,
+    "deletions": 93,
+    "al": 9
+  },
+  "join": {
+    "major": "29",
+    "commit": "7acb6523dc32028dcbb011b60c86c9e2626221b4",
+    "objects": [
+      {
+        "path": "src/Apps/W1/ExpenseWithholdingTax/app/src/WHTExpReportBuffer.Table.al",
+        "status": "modified",
+        "key": "table/7059",
+        "type": "table",
+        "id": 7059,
+        "name": "WHT Exp. Report Buffer",
+        "app": "ExpenseWithholdingTax",
+        "cc": "w1",
+        "page": "table/7059"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseWithholdingTax/app/src/WHTExpReportPostHandler.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7057",
+        "type": "codeunit",
+        "id": 7057,
+        "name": "WHT Exp. Report Post Handler",
+        "app": "ExpenseWithholdingTax",
+        "cc": "w1",
+        "page": "codeunit/7057"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseWithholdingTax/app/src/WHTExpenseCategoryMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7056",
+        "type": "codeunit",
+        "id": 7056,
+        "name": "WHT Expense Category Mgt.",
+        "app": "ExpenseWithholdingTax",
+        "cc": "w1",
+        "page": "codeunit/7056"
+      },
+      {
+        "path": "src/Apps/W1/WithholdingTax/app/src/Employee/Transaction/WHTEmployeeCalculation.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6790",
+        "type": "codeunit",
+        "id": 6790,
+        "name": "WHT Employee Calculation",
+        "app": "WithholdingTax",
+        "cc": "w1",
+        "page": "codeunit/6790"
+      },
+      {
+        "path": "src/Apps/W1/WithholdingTax/app/src/Employee/Transaction/WthldgTaxEmplSubscribers.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6791",
+        "type": "codeunit",
+        "id": 6791,
+        "name": "Wthldg Tax Empl. Subscribers",
+        "app": "WithholdingTax",
+        "cc": "w1",
+        "page": "codeunit/6791"
+      },
+      {
+        "path": "src/Apps/W1/WithholdingTax/app/src/Purchase/History/WithholdingTaxEntry.Table.al",
+        "status": "modified",
+        "key": "table/6788",
+        "type": "table",
+        "id": 6788,
+        "name": "Withholding Tax Entry",
+        "app": "WithholdingTax",
+        "cc": "w1",
+        "page": "table/6788"
+      },
+      {
+        "path": "src/Apps/W1/WithholdingTax/app/src/Purchase/Setup/WithholdingTaxPostingSetup.Page.al",
+        "status": "modified",
+        "key": "page/6786",
+        "type": "page",
+        "id": 6786,
+        "name": "Withholding Tax Posting Setup",
+        "app": "WithholdingTax",
+        "cc": "w1",
+        "page": "page/6786"
+      },
+      {
+        "path": "src/Apps/W1/WithholdingTax/app/src/Purchase/Setup/WithholdingTaxPostingSetup.Table.al",
+        "status": "modified",
+        "key": "table/6786",
+        "type": "table",
+        "id": 6786,
+        "name": "Withholding Tax Posting Setup",
+        "app": "WithholdingTax",
+        "cc": "w1",
+        "page": "table/6786"
+      },
+      {
+        "path": "src/Apps/W1/WithholdingTax/app/src/Purchase/Transaction/WithholdingGenJnlLineExt.TableExt.al",
+        "status": "modified",
+        "key": "tableextension/6793",
+        "type": "tableextension",
+        "id": 6793,
+        "name": "Withholding Gen. Jnl. Line Ext",
+        "app": "WithholdingTax",
+        "cc": "w1",
+        "page": "tableextension/6793"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance",
+    "development"
+  ],
+  "apps": [
+    "ExpenseWithholdingTax",
+    "WithholdingTax"
+  ]
+}

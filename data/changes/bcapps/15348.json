@@ -1,0 +1,120 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15348,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15348",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-18T09:42:07Z",
+  "merge_commit_sha": "133297fa3f70d0c00940073f8ac244bf91505590",
+  "author": "JesperSchulz",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "AL: System Application",
+    "AL: Tools",
+    "Build: Automation",
+    "Build: scripts & configs",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "List financial report row and column definition preview in EAP",
+  "body_hash": "c96ff620b85aa70968476b3af506dde241f6e0e86cf0a321cc8c448e615ad233",
+  "fixes_issues": [],
+  "work_items": [
+    622943
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/System Application/App/Guided Experience/Resources/EarlyAccessPreview/Images/EAPBanner.png",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other",
+      "previous_filename": "src/System Application/App/Guided Experience/Resources/EarlyAccessPreview/EAPBanner.png"
+    },
+    {
+      "path": "src/System Application/App/Guided Experience/src/Early Access Preview/EarlyAccessPreviewBanner.ControlAddin.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Guided Experience/src/Early Access Preview/startup.js",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "other"
+    },
+    {
+      "path": "src/System Application/App/Resources/EarlyAccessPreview/Catalog/EarlyAccessPreviewFeatures.json",
+      "status": "renamed",
+      "additions": 14,
+      "deletions": 0,
+      "class": "other",
+      "previous_filename": "src/System Application/App/Resources/Files/EarlyAccessPreviewFeatures.json"
+    },
+    {
+      "path": "src/System Application/App/Resources/EarlyAccessPreview/Docs/preview-financial-report-definitions.md",
+      "status": "added",
+      "additions": 29,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "src/System Application/App/Resources/EarlyAccessPreview/Images/EAPBanner.png",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other",
+      "previous_filename": "src/System Application/App/Resources/EarlyAccessPreview/EAPBanner.png"
+    },
+    {
+      "path": "src/System Application/App/Resources/EarlyAccessPreview/Video/preview-financial-report-definitions.mp4",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/System Application/App/app.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "other"
+    }
+  ],
+  "totals": {
+    "files": 8,
+    "additions": 46,
+    "deletions": 3,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/System Application/App/Guided Experience/src/Early Access Preview/EarlyAccessPreviewBanner.ControlAddin.al",
+        "status": "modified",
+        "key": "controladdin/earlyaccesspreviewbanner",
+        "type": "controladdin",
+        "id": null,
+        "name": "EarlyAccessPreviewBanner",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "controladdin/earlyaccesspreviewbanner"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "administration"
+  ],
+  "apps": [
+    "System Application"
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 12710,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/12710",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-17T16:49:44Z",
+  "merge_commit_sha": "e99d5ccab74bc18520ea040637584b25d5ecbe2f",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "ADO: Sync",
+    "From Fork",
+    "Team: Finance"
+  ],
+  "community_contribution": true,
+  "title": "Remove duplicate ES layer files",
+  "body_hash": "13c215a94c565728f93b5cd2c7e91f7a9557e2b75f4645d68c429af329493589",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/ES/BaseApp/Finance/GeneralLedger/Ledger/GLRegCustLedger.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 31,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Finance/GeneralLedger/Ledger/GLRegGenLedger.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 47,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Finance/GeneralLedger/Ledger/GLRegVendLedger.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 31,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Finance/RoleCenters/AccountantActivities.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 403,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Finance/VAT/Clause/VATClause.Table.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 419,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Finance/VAT/Clause/VATClauses.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 123,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Invoicing/O365Activities.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 666,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Purchases/History/PostedPurchaseInvoices.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 606,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Purchases/History/PurchInvHeaderEdit.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 76,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Purchases/RoleCenters/PurchaseCue.Table.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 213,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/RoleCenters/ActivitiesCue.Table.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 228,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Sales/History/PostedReturnReceiptUpdate.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 143,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Sales/RoleCenters/SOProcessorActivities.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 345,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Sales/RoleCenters/SalesCue.Table.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 525,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Service/Document/ServiceCreditMemo.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 1129,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Service/Posting/ServDocumentsMgt.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 3019,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Service/Posting/ServPostingJournalsMgt.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 706,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 17,
+    "additions": 0,
+    "deletions": 8710,
+    "al": 17
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "src/Layers/ES/BaseApp/Finance/GeneralLedger/Ledger/GLRegCustLedger.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Finance/GeneralLedger/Ledger/GLRegGenLedger.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Finance/GeneralLedger/Ledger/GLRegVendLedger.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Finance/RoleCenters/AccountantActivities.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Finance/VAT/Clause/VATClause.Table.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Finance/VAT/Clause/VATClauses.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Invoicing/O365Activities.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Purchases/History/PostedPurchaseInvoices.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Purchases/History/PurchInvHeaderEdit.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Purchases/RoleCenters/PurchaseCue.Table.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/RoleCenters/ActivitiesCue.Table.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Sales/History/PostedReturnReceiptUpdate.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Sales/RoleCenters/SOProcessorActivities.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Sales/RoleCenters/SalesCue.Table.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Service/Document/ServiceCreditMemo.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Service/Posting/ServDocumentsMgt.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Service/Posting/ServPostingJournalsMgt.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

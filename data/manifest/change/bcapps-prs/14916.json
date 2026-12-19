@@ -6,10 +6,18 @@
   "title": "[Main]- Final sales invoice uses item Gen. Prod. Posting Group on prepayment deduction line",
   "url": "https://github.com/microsoft/BCApps/pull/14916",
   "published_at": "2026-12-18T06:01:05Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:17:55.125Z",
+      "change_class": "code",
+      "files": 14,
+      "al": 12,
+      "objects": 9,
+      "unjoined": 3
     }
   },
   "input_hash": "f86109acd37e8daf9d96f3101c7493d4e3e670db:c1",
@@ -28,5 +36,8 @@
     ],
     "community_contribution": false,
     "title_key": "final sales invoice uses item gen prod posting group on prepayment deduction line"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "bfb30c9b2769903e093ed62a7e79e07b510daa71ff54361708bc67b0d96a0f24"
 }
