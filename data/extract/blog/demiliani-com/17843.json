@@ -1,0 +1,61 @@
+{
+  "item_id": "blog/demiliani-com/17843",
+  "url": "https://demiliani.com/2026/12/18/dynamics-365-business-central-sharing-packaged-resources-between-apps-in-al/",
+  "title": "Dynamics 365 Business Central: sharing packaged resources between apps in AL.",
+  "source": "demiliani-com",
+  "published_at": "2026-12-18T07:45:24.000Z",
+  "words": 2428,
+  "summary": "Starting with AL Language extension version 18, Dynamics 365 Business Central apps can now share packaged resource files with other apps through publicResourceFolders, enabling plugin-style architectures and multi-app solutions. The feature allows apps to designate files as public (readable by any app) or private (readable only by the app itself), with important security considerations around access control, validation, and AI prompt protection.",
+  "key_points": [
+    "Apps declare two types of resource folders: resourceFolders for private files and publicResourceFolders for shared files, both listed in app.json",
+    "Apps read their own files without an app ID, but access other apps' files only through their app ID and only if the files are public",
+    "Public files can be discovered by name pattern using ListAppsWithPublicResources, enabling hub-and-spoke plugin architectures",
+    "Security risks include unintended file sharing, shared files with identical names from untrusted apps, prompt injection attacks on AI features, and treating all shared content as untrusted input",
+    "AI system prompts and safety rules must remain private; shared AI content should come only from trusted apps and never be auto-discovered"
+  ],
+  "systems": [
+    "development",
+    "platform",
+    "integration"
+  ],
+  "topics": [
+    "packaged resources",
+    "app sharing",
+    "al language",
+    "multi-app solutions",
+    "security",
+    "ai prompts",
+    "plugin architecture",
+    "resource management"
+  ],
+  "objects": [],
+  "features": [
+    "Packaged resources in app packages",
+    "Public and private resource folders",
+    "Resource file sharing between apps",
+    "NavApp.GetResourceAsJson",
+    "NavApp.ListResources",
+    "NavApp.ListAppsWithPublicResources",
+    "Hub-and-spoke plugin patterns",
+    "Shared AI prompts and templates"
+  ],
+  "versions": [
+    "Business Central 2024 release wave 2",
+    "AL Language extension version 18"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "System prompts and safety rules stay private. They define what the agent may do, so nobody else should be able to change them.",
+      "why_it_matters": "This establishes the critical security principle for AI features, preventing malicious apps from altering agent behavior through shared prompts."
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.014932,
+    "posts_in_call": 1
+  }
+}

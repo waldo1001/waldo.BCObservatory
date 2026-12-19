@@ -7,7 +7,7 @@
   "url": "https://www.youtube.com/watch?v=iAr5S8Qcfqg",
   "published_at": "2026-12-18T20:30:36.000Z",
   "language": "en",
-  "state": "captioned",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
@@ -25,6 +25,49 @@
       "words": 1694,
       "lang": "en-orig",
       "kind": "auto"
+    },
+    "extracted": {
+      "at": "2026-12-19T00:12:52.148Z",
+      "path": "data/extract/video/iAr5S8Qcfqg.json",
+      "prompt": "extract-video@1",
+      "windows": 1,
+      "features": 8,
+      "quotes": 5,
+      "quotes_dropped": 0,
+      "models": [
+        "claude-haiku-4-5-20251001"
+      ],
+      "cost_usd": 0.023991
+    },
+    "summarized": {
+      "at": "2026-12-19T00:13:02.585Z",
+      "path": "data/summary/video/iAr5S8Qcfqg.json",
+      "prompt": "summarize-video@2",
+      "model": "claude-sonnet-5-5",
+      "cost_usd": 0.01939
+    },
+    "linked": {
+      "at": "2026-12-19T00:13:02.587Z",
+      "systems": [
+        "crm",
+        "integration",
+        "reporting"
+      ],
+      "topics": 10,
+      "objects_as_heard": 0
+    },
+    "reviewed": {
+      "at": "2026-12-19T00:13:15.524Z",
+      "path": "data/review/video/iAr5S8Qcfqg.json",
+      "verdict": "approve",
+      "applied": 0,
+      "rejected_edits": 0,
+      "model": "claude-opus-5-5",
+      "cost_usd": 0.077392
+    },
+    "published": {
+      "at": "2026-12-19T00:13:15.615Z",
+      "path": "content/videos/iAr5S8Qcfqg.md"
     }
   },
   "input_hash": null,
@@ -40,5 +83,10 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "b0d888af437fcbc726603dec3fd690a71f394c446e311e9de255392dd0be29a5"
+  "output_hash": "0fa0701e341267cc4800a26a41b4808d2394ac33f0b6e87f90a84b76bc9062c6",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-19T00:13:15.520Z"
+  }
 }

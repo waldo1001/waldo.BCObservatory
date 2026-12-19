@@ -1,0 +1,23 @@
+{
+  "video_id": "iAr5S8Qcfqg",
+  "item_id": "video/yt-hougaard/iAr5S8Qcfqg",
+  "flags": [],
+  "verdict": "approve",
+  "issues": [
+    "All five quotes match the transcript word for word.",
+    "The features (the Today, Pipeline, Account and Manager workspaces, email integration, Teams integration, Magic Notes and Locator) are all backed by the transcript. Status is correctly 'unclear' because the video only calls it a new app with a free cloud sandbox trial.",
+    "Minor: the email integration description says 'automatic registration', but the domain is registered by the user and only the email logging is automatic. Key point 4 already describes this correctly.",
+    "The Manager workspace says 'stock deals' because the captions do (likely 'stuck deals'). This is acceptable as transcribed."
+  ],
+  "input_hash": "c4e6ec2c29de30d539d58be5223a99fb651466e3810045f274545ba7c7fa28ab",
+  "by": "opus",
+  "at": "2026-12-19T00:13:15.520Z",
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.077392
+  }
+}

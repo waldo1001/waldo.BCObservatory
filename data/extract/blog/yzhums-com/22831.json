@@ -1,0 +1,67 @@
+{
+  "item_id": "blog/yzhums-com/22831",
+  "url": "https://yzhums.com/22831/",
+  "title": "Dynamics 365 Business Central: How to set/validate field values by their text names (Using Codeunit 701 “Data Type Management”)",
+  "source": "yzhums-com",
+  "published_at": "2026-12-18T01:53:44.000Z",
+  "words": 646,
+  "summary": "This post explains how to set and validate field values by their text names in Business Central using Codeunit 701 Data Type Management. It covers the SetFieldValue() and ValidateFieldValue() methods, their differences, and how to save changes to the database using GetRecordRef() and RecordRef.Modify().",
+  "key_points": [
+    "SetFieldValue() assigns a field value using its text name, without running field validation logic",
+    "ValidateFieldValue() assigns a field value and runs the standard field validation logic",
+    "GetRecordRef() and RecordRef.Modify(true) are needed to save changes to the database",
+    "Use field names, not captions, as the FieldName parameter",
+    "These methods enable dynamic field mappings and generic data-processing logic"
+  ],
+  "systems": [
+    "development",
+    "platform"
+  ],
+  "topics": [
+    "codeunit 701",
+    "field manipulation",
+    "data type management",
+    "dynamic fields",
+    "field validation",
+    "al development"
+  ],
+  "objects": [
+    {
+      "type": "codeunit",
+      "name": "Data Type Management"
+    }
+  ],
+  "features": [
+    "SetFieldValue() method",
+    "ValidateFieldValue() method",
+    "FindFieldByName() method",
+    "GetRecordRef() method",
+    "RecordRef.Modify() method",
+    "Dynamic field mapping",
+    "Field validation logic"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "SetFieldValue() assigns the specified value to the field. ValidateFieldValue() validates the specified value and executes the relevant field validation logic.",
+      "why_it_matters": "Understanding the core difference between the two methods helps developers choose the right one for their use case"
+    },
+    {
+      "text": "Use the field name, not the field caption: The FieldName parameter refers to the actual field name defined in AL.",
+      "why_it_matters": "This is a critical implementation detail that prevents common mistakes when using these methods"
+    },
+    {
+      "text": "Returning true does not mean the record has been saved: Both methods return a Boolean value indicating whether the field operation succeeded.",
+      "why_it_matters": "Clarifies a potential misconception that could lead to data not being persisted to the database"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.006064,
+    "posts_in_call": 1
+  }
+}

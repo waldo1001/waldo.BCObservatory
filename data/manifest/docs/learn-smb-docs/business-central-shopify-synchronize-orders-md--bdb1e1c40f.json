@@ -7,7 +7,7 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-orders",
   "published_at": "2026-12-18T14:20:15.000Z",
   "language": "en",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -19,22 +19,22 @@
       "forms": 16
     },
     "extracted": {
-      "at": "2026-10-23T22:04:12.262Z",
+      "at": "2026-12-19T00:12:57.134Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 16,
-      "cost_usd": 0
+      "objects": 21,
+      "cost_usd": 0.037159
     },
     "summarized": {
-      "at": "2026-10-23T22:04:12.263Z",
+      "at": "2026-12-19T00:12:57.135Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-23T22:04:12.264Z",
+      "at": "2026-12-19T00:12:57.136Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-23T22:04:12.266Z",
+      "at": "2026-12-19T00:12:57.136Z",
       "page": false
     }
   },
@@ -137,5 +137,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6d67c72529352742fa35a33469ddf4c627bd78c9"
+  "output_hash": "ba53694102c8e1f060351341fedd812cce21de3388cdd9ac3dc2a3b90533d512"
 }

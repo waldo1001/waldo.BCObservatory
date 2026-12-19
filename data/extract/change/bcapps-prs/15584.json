@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15584",
+  "number": 15584,
+  "title": "Bug 665921: [29.x] IRIS transmission validation fails with a User Params IRIS read-permission error",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "IRIS transmission validation error caused by user parameter read permissions is fixed by adding permission checks to the validation and reporting period setup codeunits.",
+  "key_points": [
+    "Backport addresses bug 665921 for Business Central 29.x",
+    "Fixes user parameter read-permission error in IRIS transmission",
+    "Changes are minimal, adding only 6 lines to validation logic",
+    "Applies to US IRS Forms app"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003897,
+    "changes_in_call": 6
+  }
+}

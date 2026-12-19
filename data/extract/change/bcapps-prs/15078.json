@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15078",
+  "number": 15078,
+  "title": "feedback Saf-T for No collected and merge to the main branch",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Norwegian SAF-T export functionality received feedback-driven improvements including enhanced validation checks and additional test coverage for version 1.3, 1.4, and general file generation.",
+  "key_points": [
+    "Enhanced export validation and check mechanisms in SAF-T export engine",
+    "Expanded test coverage for SAF-T 1.3 and 1.4 file generation",
+    "Added job queue and unit tests to verify export behavior",
+    "Improved test helper and XML validation logic",
+    "Applied collected feedback from production usage"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003481,
+    "changes_in_call": 6
+  }
+}

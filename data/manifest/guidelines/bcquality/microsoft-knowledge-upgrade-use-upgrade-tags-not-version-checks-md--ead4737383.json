@@ -7,19 +7,19 @@
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/upgrade/use-upgrade-tags-not-version-checks.md",
   "published_at": "2026-12-18T09:54:52.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-29T21:29:15.129Z",
-      "blob": "bb7649f5c2d1eed9ede06d9f3f5eaca7435c6cb3",
-      "words": 193,
+      "at": "2026-12-19T00:12:55.013Z",
+      "blob": "d1745a5c3d73a3f9d5ec66f288141eede6077ea0",
+      "words": 341,
       "forms": 0
     },
     "published": {
-      "at": "2026-10-29T21:29:15.400Z",
+      "at": "2026-12-19T00:12:58.911Z",
       "path": "content/guidelines/microsoft/knowledge/upgrade/use-upgrade-tags-not-version-checks.md"
     }
   },
@@ -29,7 +29,7 @@
   "meta": {
     "repo": "microsoft/BCQuality",
     "path": "microsoft/knowledge/upgrade/use-upgrade-tags-not-version-checks.md",
-    "description": "Each piece of upgrade logic must run exactly once per company (or database) across the lifetime of an extension. The platform mechanism for that is the Upgrade Tag codeunit: a procedure asks HasUpgradeTag(MyTag()) at entry, performs its work, then calls SetUpgradeTag(MyTag()) to record completion.",
+    "description": "An upgrade tag records completion of a migration per company or database, not progress within it. Subsequent upgrades see the tag and skip the work. Hand-rolled if MyApp.DataVersion().Major < N then ...",
     "ms_date": null,
     "ms_topic": null,
     "search_form": [],
@@ -39,10 +39,13 @@
       "dataversion",
       "has-upgrade-tag",
       "set-upgrade-tag",
-      "control-flow"
+      "control-flow",
+      "commit",
+      "transaction",
+      "retry"
     ],
     "ai_usage": null,
-    "words": 193,
+    "words": 341,
     "identifiers": [
       "HasUpgradeTag",
       "SetUpgradeTag"
@@ -56,7 +59,10 @@
         "dataversion",
         "has-upgrade-tag",
         "set-upgrade-tag",
-        "control-flow"
+        "control-flow",
+        "commit",
+        "transaction",
+        "retry"
       ],
       "bc_version": [
         "all"
@@ -71,11 +77,11 @@
         "all"
       ],
       "kind": "rule",
-      "summary": "Each piece of upgrade logic must run exactly once per company (or database) across the lifetime of an extension. The platform mechanism for that is the Upgrade Tag codeunit: a procedure asks HasUpgradeTag(MyTag()) at entry, performs its work, then calls SetUpgradeTag(MyTag()) to record completion."
+      "summary": "An upgrade tag records completion of a migration per company or database, not progress within it. Subsequent upgrades see the tag and skip the work. Hand-rolled if MyApp.DataVersion().Major < N then ..."
     },
     "bcq_rule": 1
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "bb7649f5c2d1eed9ede06d9f3f5eaca7435c6cb3"
+  "output_hash": "d1745a5c3d73a3f9d5ec66f288141eede6077ea0"
 }

@@ -1,0 +1,28 @@
+{
+  "video_id": "iAr5S8Qcfqg",
+  "item_id": "video/yt-hougaard/iAr5S8Qcfqg",
+  "summary": "Better CRM for Business Central is an app walkthrough covering its sales workspaces (Today, Pipeline, Account, Manager) and three ways to get data in: email integration, Teams meeting transcripts, and Magic Notes. It also covers the Locator, which suggests updates for user approval. Feature status is not stated.",
+  "overview": "Erik Hougaard introduces Better CRM, an app that adds CRM functionality to Business Central. The first part of the video walks through the workspaces: a customizable Today page, a Pipeline workspace with forecast, board, list and close date views, an Account workspace with an activity timeline, and a Manager workspace with pipeline, forecast and salesperson results.\n\nThe second part covers the problem of getting data into a CRM. The app captures emails for monitored company domains, logs Teams meeting transcripts, and offers Magic Notes, which applies extraction rules to written notes. The Locator scans emails and transcripts and proposes next steps, deals and contacts, which the user approves. The app can be tried for free in a cloud sandbox.",
+  "key_points": [
+    "The Today workspace shows deals needing attention, to-do items, recent activity and a weekly calendar. Users can change the layout and colors.",
+    "The Pipeline workspace has forecast, board, list and close date views for tracking deals by stage.",
+    "The Account workspace shows a timeline of meetings, calls, emails and notes, plus people and customer or vendor information. The Manager workspace shows pipeline by stage, forecast by close month, salesperson targets and win/loss activity.",
+    "Email integration needs domain registration and mailbox setup. Once set up, it logs incoming and outgoing emails for monitored accounts to the timeline.",
+    "Teams meeting transcripts involving monitored customers are logged automatically to the CRM timeline.",
+    "Magic Notes is a companion app. It uses extraction rules, either standard or AI-based, to create contacts, log activities and generate opportunities from written notes.",
+    "The Locator scans emails and Teams transcripts and suggests next steps, deal sizes, forecast items, calls, meetings, people and deals. It does not update anything until the user approves."
+  ],
+  "audience": [
+    "functional consultant",
+    "decision maker",
+    "administrator",
+    "end user"
+  ],
+  "extraction_hash": "394537e77788728944053cf74cba9219a75adcb000a20d267144c3e00aeddb56",
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.01939
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15013",
+  "number": 15013,
+  "title": "Deliverable 660642: Handle Receipt number required vs. no receipt",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Expense rule validation now ignores the receipt number requirement when an expense has a lost or missing receipt, fixing validation errors for incomplete expense documentation.",
+  "key_points": [
+    "Backport of receipt validation logic for Business Central 29.x",
+    "Handles cases where receipt is lost or not available",
+    "Updates Expense Rule Violation table and validation codeunit",
+    "New test coverage for receipt number requirement scenarios",
+    "Applies to Expense Agent app"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "hr"
+  ],
+  "quote": "Backport of ignoring Require Receipt No. in case of lost or no receipt.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003897,
+    "changes_in_call": 6
+  }
+}

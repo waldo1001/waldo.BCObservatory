@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15050",
+  "number": 15050,
+  "title": "[29.x][ALL-E] Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount from Statistics when Prices Including VAT is enabled.",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "purchasing"
+  ],
+  "summary": "Purchase order VAT adjustment now correctly recalculates unit cost when adjusting VAT from statistics on documents with prices including VAT enabled across all supported countries and regions.",
+  "key_points": [
+    "Fixed unit cost recalculation logic when VAT is adjusted from statistics page",
+    "Corrects behavior for prices including VAT scenarios",
+    "Applied to Purchase Line table and Purchase Post codeunit",
+    "Changes span 15 countries and regions including W1, NA, GB, SE, NO, and others",
+    "Added regression tests to prevent future occurrence"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing",
+    "finance"
+  ],
+  "quote": "Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount from Statistics when Prices Including VAT is enabled.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003481,
+    "changes_in_call": 6
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "item_id": "change/bcapps-prs/12926",
+  "number": 12926,
+  "title": "Re-land native HttpClient for OCR Service Mgt. and obsolete Http Web Request Mgt.",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "OCR Service Mgt codeunit is migrated to native HttpClient with fixes for empty response bodies and test request blocking, while Http Web Request Mgt is marked obsolete.",
+  "key_points": [
+    "Fixes empty response body issue by reading directly from HttpResponseMessage.Content",
+    "Adds HTTP request policy handler for OCR tests to allow outbound requests to localhost:8080",
+    "Adds HTTPS requirement guard to prevent sending credentials over plain HTTP",
+    "Http Web Request Mgt marked as ObsoleteState Pending for version 30.0",
+    "OCR mock service tests updated and aligned across W1, APAC and CH layers"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": true,
+  "obsoletions": [
+    {
+      "object": "Http Web Request Mgt.",
+      "member": null,
+      "replacement": "native HttpClient"
+    }
+  ],
+  "systems": [
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003897,
+    "changes_in_call": 6
+  }
+}

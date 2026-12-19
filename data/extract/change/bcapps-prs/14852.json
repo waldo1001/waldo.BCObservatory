@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14852",
+  "number": 14852,
+  "title": "E-Documents: Keep draft net prices when the vendor uses prices including VAT",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "E-document purchase drafts now preserve net prices when finished for vendors with prices including VAT enabled, preventing price recalculation errors.",
+  "key_points": [
+    "Sets Prices Including VAT to false on purchase header before lines are added",
+    "Applies to both purchase invoices and credit memos",
+    "Fixes bug AB#649811 where draft lines of 100.00 became 90.91",
+    "PEPPOL import already included this logic",
+    "New regression tests for both invoice and credit memo scenarios"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing",
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003897,
+    "changes_in_call": 6
+  }
+}

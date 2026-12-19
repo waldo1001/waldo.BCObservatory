@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/13059",
+  "number": 13059,
+  "title": "[Bug]: [Subscription Billing] Create Billing Documents assigns the document no. to Usage Data Billing rows outside the billing line period",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "Subscription Billing now correctly handles usage data billing rows by filtering them to the billing period before assigning document numbers, preventing usage outside the period from appearing on invoices that never priced them.",
+  "key_points": [
+    "Fixed stamping loops in InsertSalesLineFromTempBillingLine and InsertPurchaseLineFromTempBillingLine to filter by charge date range",
+    "Now filters Charge Start Date and Charge End Date against the billing period, matching the price calculation behavior",
+    "Prevents usage data outside the billing period from being incorrectly marked as billed",
+    "Unpicked usage now remains open for the next billing proposal",
+    "Added four comprehensive test cases verifying the fix"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003481,
+    "changes_in_call": 6
+  }
+}

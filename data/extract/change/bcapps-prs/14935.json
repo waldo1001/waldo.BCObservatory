@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14935",
+  "number": 14935,
+  "title": "Fix customer statement email body layout fallback",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "platform"
+  ],
+  "summary": "Customer Statement email body layout now correctly falls back to company settings when the customer-specific body layout is blank, fixing empty email bodies.",
+  "key_points": [
+    "Resolves customer body layout completely before rendering HTML",
+    "Falls back to company Report Selection body layout when customer layout is blank",
+    "Preserves customer overrides and disabled behavior",
+    "Fixes bug AB#659821 where customer statements had empty email bodies",
+    "Extensive test coverage added for body layout fallback scenarios"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "reporting"
+  ],
+  "quote": "Customer Statement emails can have an empty body when a customer's Document Layout row specifies a recipient but leaves the body layout blank.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003897,
+    "changes_in_call": 6
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14989",
+  "number": 14989,
+  "title": "[NO] Use Altinn 3 scopes for Electronic VAT submission authorization",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Norwegian Electronic VAT Submission now supports Altinn 3 scopes instead of the retired 2022 submission scope. The app migrates existing setups to the new authorization scopes and disables them so users must authorize again, as tokens for the old scope are incompatible with Altinn 3.",
+  "key_points": [
+    "Updated OAuth scopes from deprecated skatteetaten:mvameldinginnsending to altinn:instances.read and altinn:instances.write",
+    "Added automatic migration for existing setups that disables them to force users to re-authorize with new scopes",
+    "Upgrade runs once per company using a new upgrade tag",
+    "Fixes production telemetry-confirmed issue preventing VAT submission authorization",
+    "Added test coverage for the migration process"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003481,
+    "changes_in_call": 6
+  }
+}

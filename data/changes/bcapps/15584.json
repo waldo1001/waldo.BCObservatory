@@ -1,0 +1,81 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15584,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15584",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-18T20:37:54Z",
+  "merge_commit_sha": "7acb6523dc32028dcbb011b60c86c9e2626221b4",
+  "author": "AleksanderGladkov",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Bug 665921: [29.x] IRIS transmission validation fails with a User Params IRIS read-permission error",
+  "body_hash": "2a08c7185b1c4cc4968bafbb85c434535f34fb2712e4004360c00489b41e11ad",
+  "fixes_issues": [],
+  "work_items": [
+    665921
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/US/IRSForms/app/src/IRIS/DataCheckIRIS.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/US/IRSForms/app/src/Setup/IRSReportingPeriod.Codeunit.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 6,
+    "deletions": 0,
+    "al": 2
+  },
+  "join": {
+    "major": "29",
+    "commit": "194aaea836aeda93b83a145df699a301ed7038f1",
+    "objects": [
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/DataCheckIRIS.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10044",
+        "type": "codeunit",
+        "id": 10044,
+        "name": "Data Check IRIS",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10044-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Setup/IRSReportingPeriod.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10042",
+        "type": "codeunit",
+        "id": 10042,
+        "name": "IRS Reporting Period",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10042-us"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "IRSForms"
+  ]
+}

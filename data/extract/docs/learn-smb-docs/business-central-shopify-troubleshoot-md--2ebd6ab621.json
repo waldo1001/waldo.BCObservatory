@@ -2,8 +2,8 @@
   "item_id": "docs/learn-smb-docs/business-central/shopify/troubleshoot.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/troubleshoot",
   "title": "Troubleshooting the Shopify and Business Central synchronization",
-  "blob": "66b724d747b30fb582d3d50f859aab89db079596",
-  "summary": "Troubleshooting guide for synchronizing data between Shopify and Business Central, covering logging, error handling, data export issues, access token management, and common error scenarios with resolution steps.",
+  "blob": "8a6b9995cf92819c05756a70e45b7622abcea25b",
+  "summary": "Troubleshooting guide for Shopify and Business Central synchronization issues, covering logging, data capture, skipped records, reset procedures, access token management, and specific sync problems.",
   "systems": [
     "integration",
     "sales"
@@ -13,9 +13,9 @@
     "synchronization",
     "troubleshooting",
     "logging",
-    "error handling",
     "data sync",
-    "access token"
+    "error handling",
+    "access tokens"
   ],
   "objects": [
     {
@@ -48,15 +48,7 @@
     },
     {
       "type": "page",
-      "name": "Shopify Order"
-    },
-    {
-      "type": "page",
-      "name": "Extension Management"
-    },
-    {
-      "type": "page",
-      "name": "Extension Setting"
+      "name": "Sales Header Archive"
     },
     {
       "type": "table",
@@ -68,18 +60,16 @@
     }
   ],
   "features": [
-    "Run Syncs in Background",
-    "Logging Mode",
-    "Request ID tracking",
-    "Log entry retention policy",
-    "Skipped Records tracking",
-    "Data Capture",
-    "Reset sync",
-    "Access token rotation",
-    "HTTPClient Requests",
-    "Refund Account mapping",
-    "Tip Account mapping",
-    "Sold Gift Card Account mapping"
+    "run syncs in background",
+    "logging mode",
+    "log entry retention",
+    "skipped records tracking",
+    "data capture",
+    "sync reset",
+    "access token rotation",
+    "HTTP request permissions",
+    "shopify order import",
+    "refund creation"
   ],
   "versions": [],
   "parts": 1,
@@ -87,8 +77,8 @@
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
-      "cached": true,
-      "cost_usd": null,
+      "cached": false,
+      "cost_usd": 0.016301,
       "pages_in_call": 1
     }
   ]

@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/15109",
+  "number": 15109,
+  "title": "[Performance] Disable Sales Tax and Project related indexes in companies that don't use them",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "platform",
+    "finance"
+  ],
+  "summary": "Database indexes for sales tax and project features are disabled in companies that do not use them, improving insert performance on large ledger tables by removing unnecessary key maintenance.",
+  "key_points": [
+    "Disables project-related indexes on G/L Entry, Value Entry, and other tables in companies without jobs",
+    "Disables sales tax indexes on VAT Entry in companies without tax jurisdictions",
+    "Indexes automatically re-enable when first job or tax jurisdiction is created",
+    "Applies upgrade logic across multiple localization layers (W1, AT, BE, CH, IT, NL, NO, RU)",
+    "New feature-specific index management framework added"
+  ],
+  "change_kind": "performance",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "projects"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003897,
+    "changes_in_call": 6
+  }
+}

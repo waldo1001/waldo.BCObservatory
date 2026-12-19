@@ -6,10 +6,35 @@
   "title": "Bug 665921: [29.x] IRIS transmission validation fails with a User Params IRIS read-permission error",
   "url": "https://github.com/microsoft/BCApps/pull/15584",
   "published_at": "2026-12-18T20:37:54Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:13:01.211Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-19T00:13:21.326Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003897
+    },
+    "linked": {
+      "at": "2026-12-19T00:13:27.733Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "194aaea836aeda93b83a145df699a301ed7038f1"
+    },
+    "published": {
+      "at": "2026-12-19T00:13:27.740Z",
+      "path": "content/changes/bcapps/15584.md"
     }
   },
   "input_hash": "7acb6523dc32028dcbb011b60c86c9e2626221b4:c1",
@@ -28,5 +53,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug 665921 29 x iris transmission validation fails with a user params iris read permission error"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "c8f4741f5c17be7906a6452570b2888800691642167536fc5feeb9e9bbda8fd7"
 }

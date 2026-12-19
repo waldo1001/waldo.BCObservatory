@@ -2,26 +2,34 @@
   "item_id": "docs/learn-smb-docs/business-central/shopify/synchronize-orders.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-orders",
   "title": "Synchronize and fulfill sales orders",
-  "blob": "44a702e1386a0b8b3b1dfda1c5ba427a44f2050f",
-  "summary": "Configure and synchronize Shopify sales orders with Business Central, including order import settings, location and payment mapping, shipment fulfillment, returns/refunds processing, and tax handling.",
+  "blob": "6d67c72529352742fa35a33469ddf4c627bd78c9",
+  "summary": "Configure settings and import Shopify orders into Business Central sales documents with currency handling, automatic synchronization, shipment and payment mapping, returns/refunds processing, and tax calculation.",
   "systems": [
     "sales",
-    "integration",
-    "inventory"
+    "integration"
   ],
   "topics": [
-    "shopify connector",
+    "shopify",
     "order synchronization",
-    "sales documents",
-    "fulfillment",
+    "sales orders",
+    "currency handling",
+    "payment terms",
+    "tax",
     "returns and refunds",
-    "tax matching",
-    "currency handling"
+    "shipment fulfillment"
   ],
   "objects": [
     {
+      "type": "table",
+      "name": "Shopify Orders to Import"
+    },
+    {
       "type": "page",
       "name": "Shopify Shop Card"
+    },
+    {
+      "type": "page",
+      "name": "Shopify Order"
     },
     {
       "type": "page",
@@ -29,19 +37,7 @@
     },
     {
       "type": "page",
-      "name": "Shopify Refund"
-    },
-    {
-      "type": "page",
-      "name": "Shopify Customers"
-    },
-    {
-      "type": "page",
-      "name": "Shopify Companies"
-    },
-    {
-      "type": "page",
-      "name": "Shopify Staff Member Mapping"
+      "name": "Shopify Customer Template"
     },
     {
       "type": "page",
@@ -57,46 +53,70 @@
     },
     {
       "type": "page",
-      "name": "Posted Sales Shipment"
+      "name": "Shopify Staff Member Mapping"
     },
     {
       "type": "page",
-      "name": "Tax Match Review"
+      "name": "Shopify Refund"
+    },
+    {
+      "type": "page",
+      "name": "Shopify Companies"
+    },
+    {
+      "type": "page",
+      "name": "Shopify Company Locations"
+    },
+    {
+      "type": "page",
+      "name": "Shopify Customers"
+    },
+    {
+      "type": "page",
+      "name": "Posted Sales Shipment"
     },
     {
       "type": "page",
       "name": "Shopify Order Tax Line"
     },
     {
-      "type": "table",
-      "name": "Shopify Orders to Import"
-    },
-    {
       "type": "report",
-      "name": "Sync Orders from Shopify"
-    },
-    {
-      "type": "report",
-      "name": "Sync Shipments to Shopify"
+      "name": "Sync Order from Shopify"
     },
     {
       "type": "report",
       "name": "Sync Posted Invoices to Shopify"
+    },
+    {
+      "type": "page",
+      "name": "Shipping Charges"
+    },
+    {
+      "type": "page",
+      "name": "Company Information"
+    },
+    {
+      "type": "page",
+      "name": "Inventory Setup"
+    },
+    {
+      "type": "page",
+      "name": "Tax Lines"
     }
   ],
   "features": [
     "Auto Sync Orders",
-    "Auto Create Sales Documents",
     "Currency Handling",
-    "Shipment method mapping",
-    "Location mapping",
-    "Payment terms mapping",
-    "Staff-to-salesperson mapping",
-    "Returns and refunds processing",
-    "Shopify Tax Matching",
-    "Channel Liable Tax tracking",
-    "Gift card synchronization",
-    "Export posted sales invoices"
+    "Presentment Currency",
+    "Auto Create Sales Documents",
+    "Create Invoices From Orders",
+    "Use Shopify Order No.",
+    "Auto Release Sales Order",
+    "Archive Processed Shopify Orders",
+    "Tax Area Priority",
+    "Send Shipping Confirmation",
+    "Returns and Refunds Processing",
+    "Return Location Priority"
   ],
   "versions": [],
   "parts": 1,
@@ -104,8 +124,8 @@
   "llm": [
     {
       "model": "claude-haiku-4-5-20251001",
-      "cached": true,
-      "cost_usd": null,
+      "cached": false,
+      "cost_usd": 0.037159,
       "pages_in_call": 1
     }
   ]

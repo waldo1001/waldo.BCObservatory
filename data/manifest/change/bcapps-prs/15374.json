@@ -6,7 +6,7 @@
   "title": "[SOA] Fix incoming email contact warnings and sender display",
   "url": "https://github.com/microsoft/BCApps/pull/15374",
   "published_at": "2026-12-16T13:49:30Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
@@ -18,6 +18,23 @@
       "al": 2,
       "objects": 2,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-19T00:12:49.315Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003481
+    },
+    "linked": {
+      "at": "2026-12-19T00:12:50.380Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-19T00:12:50.388Z",
+      "path": "content/changes/bcapps/15374.md"
     }
   },
   "input_hash": "9b5b2cad18e1326284aa9ca6a52205c938acb56e:c1",
@@ -40,5 +57,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "16b80db8524df4e21e0481f43df4aa5585bc9d16d028b68c250de8aaa6af635f"
+  "output_hash": "21073a004e0350679f6373cbfc66600b7fe45c8a054e638323b559947a001a35"
 }

@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15374",
+  "number": 15374,
+  "title": "[SOA] Fix incoming email contact warnings and sender display",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Sales Order Agent incoming email review page now displays senders correctly when records are missing and suppresses duplicate contact warnings when all matching contacts resolve to the same customer.",
+  "key_points": [
+    "Fallback sender display when email sender record or address is unavailable",
+    "Suppresses duplicate-contact warning only when all matching contacts belong to the same customer",
+    "Continues warning for different customers or unlinked contacts",
+    "Reorders fields to place Cc after Customer/Contact",
+    "Preserves contact counts, explicit overrides, and reply routing"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "integration"
+  ],
+  "quote": "Do not show a duplicate-contact warning when every email-matching contact resolves to the same customer.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003481,
+    "changes_in_call": 6
+  }
+}

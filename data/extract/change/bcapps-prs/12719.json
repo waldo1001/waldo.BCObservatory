@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/12719",
+  "number": 12719,
+  "title": "Remove duplicate NZ layer files",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [],
+  "summary": "New Zealand layer now inherits redundant email-related files from the W1 source instead of maintaining duplicate copies, eliminating maintenance overhead and drift risk.",
+  "key_points": [
+    "Removed duplicate NZ layer files for EmailScenario enum extension and mapping codeunit",
+    "NZ view remains compiler-token equivalent after removing redundant copies",
+    "Reduces duplication and maintenance burden",
+    "Files are identical to W1 sources in functionality",
+    "Inheritance model now handles these sources automatically"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "localization",
+    "development"
+  ],
+  "quote": "The materialized NZ view inherits the W1 sources after the redundant layer files are removed.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003481,
+    "changes_in_call": 6
+  }
+}

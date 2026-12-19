@@ -6,7 +6,7 @@
   "title": "[29.x][ALL-E] Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount from Statistics when Prices Including VAT is enabled.",
   "url": "https://github.com/microsoft/BCApps/pull/15050",
   "published_at": "2026-12-16T13:21:03Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-17T00:11:31.754Z"
@@ -18,6 +18,23 @@
       "al": 24,
       "objects": 22,
       "unjoined": 2
+    },
+    "extracted": {
+      "at": "2026-12-19T00:12:49.317Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003481
+    },
+    "linked": {
+      "at": "2026-12-19T00:12:50.909Z",
+      "objects": 22,
+      "unjoined": 2,
+      "commit": "194aaea836aeda93b83a145df699a301ed7038f1"
+    },
+    "published": {
+      "at": "2026-12-19T00:12:50.920Z",
+      "path": "content/changes/bcapps/15050.md"
     }
   },
   "input_hash": "25631f892716446f4e51fa46b3459779ae56b54d:c1",
@@ -39,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "287c5039dadc2ffaff45ef511b25206c4be08a046cd08666a9de886c17ab85b2"
+  "output_hash": "173c87fdf758c65320528dc73b849b961c51144d03c29732c04ec2ec306c5541"
 }

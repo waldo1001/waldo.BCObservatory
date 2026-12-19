@@ -1,0 +1,282 @@
+{
+  "video_id": "iAr5S8Qcfqg",
+  "item_id": "video/yt-hougaard/iAr5S8Qcfqg",
+  "title": "Introduction and walkthrough of Better CRM for Business Central",
+  "duration_s": 682,
+  "systems": [
+    "crm",
+    "integration",
+    "reporting"
+  ],
+  "topics": [
+    "sales workspace",
+    "pipeline management",
+    "email integration",
+    "teams integration",
+    "magic notes",
+    "ai extraction",
+    "contact management",
+    "opportunity tracking",
+    "data ingestion",
+    "user customization"
+  ],
+  "chapters": [
+    {
+      "title": "Introduction to Better CRM",
+      "t_start": 0,
+      "t_end": 25.1
+    },
+    {
+      "title": "Today workspace and customization",
+      "t_start": 25.1,
+      "t_end": 101
+    },
+    {
+      "title": "Pipeline workspace and views",
+      "t_start": 101,
+      "t_end": 197.3
+    },
+    {
+      "title": "Account and manager workspaces",
+      "t_start": 197.3,
+      "t_end": 319.8
+    },
+    {
+      "title": "Data integration challenges and email setup",
+      "t_start": 319.8,
+      "t_end": 410.4
+    },
+    {
+      "title": "Teams integration and magic notes",
+      "t_start": 410.4,
+      "t_end": 515.3
+    },
+    {
+      "title": "Locator feature and AI extraction",
+      "t_start": 515.3,
+      "t_end": 643.8
+    },
+    {
+      "title": "Summary and sandbox trial",
+      "t_start": 643.8,
+      "t_end": 682
+    }
+  ],
+  "features": [
+    {
+      "name": "Today workspace",
+      "description": "A personalized sales dashboard showing deals needing attention, to-do items, recent activity, weekly calendar, and customizable layout with color options.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 38.7,
+      "t_end": 112.2,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "sales workspace",
+        "dashboard",
+        "customization",
+        "personalization"
+      ],
+      "system": "crm"
+    },
+    {
+      "name": "Pipeline workspace",
+      "description": "Multiple views for managing sales pipeline including forecast view, board view, list view, and close date view to track deals by stage and distribution.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 139,
+      "t_end": 197.3,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "pipeline",
+        "deal tracking",
+        "forecast",
+        "sales management"
+      ],
+      "system": "crm"
+    },
+    {
+      "name": "Account workspace",
+      "description": "Workspace for working with specific accounts showing recent interactions, timeline of activities, meetings, calls, emails, notes, people, and customer or vendor information.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 197.3,
+      "t_end": 279.7,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "account management",
+        "timeline",
+        "interaction logging",
+        "vendor crm"
+      ],
+      "system": "crm"
+    },
+    {
+      "name": "Manager workspace",
+      "description": "Role-based view across all sales activities showing stock deals, pipeline by stages, forecast by close month, salespeople targets, and win/loss activity.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 279.7,
+      "t_end": 319.8,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "manager view",
+        "analytics",
+        "performance tracking",
+        "team oversight"
+      ],
+      "system": "crm"
+    },
+    {
+      "name": "Email integration",
+      "description": "Automatic registration and monitoring of company domain emails with ability to capture incoming and outgoing emails related to monitored accounts and log them to CRM timeline.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 370,
+      "t_end": 447.9,
+      "is_demoed": true,
+      "caveats": [
+        "Requires domain registration configuration",
+        "Requires mailbox setup"
+      ],
+      "tags": [
+        "email tracking",
+        "data integration",
+        "communication logging"
+      ],
+      "system": "integration"
+    },
+    {
+      "name": "Teams meeting integration",
+      "description": "Automatic capture and logging of Microsoft Teams meeting transcripts involving monitored customers to the CRM timeline.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 410.4,
+      "t_end": 447.9,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "teams integration",
+        "meeting tracking",
+        "transcription"
+      ],
+      "system": "integration"
+    },
+    {
+      "name": "Magic Notes",
+      "description": "Companion app within Better CRM that uses AI to extract information from written notes by applying extraction rules to automatically create contacts, log activities, and generate opportunities.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 488.7,
+      "t_end": 541.1,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "ai extraction",
+        "notes automation",
+        "contact creation"
+      ],
+      "system": "crm"
+    },
+    {
+      "name": "Locator feature",
+      "description": "AI-powered suggestion engine that scans emails and Teams transcripts to identify and suggest next steps, deal sizes, forecast items, calls, meetings, new people, and new deals for user approval.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 570.9,
+      "t_end": 643.8,
+      "is_demoed": true,
+      "caveats": [
+        "System suggests but does not automatically update",
+        "Requires user approval"
+      ],
+      "tags": [
+        "ai suggestions",
+        "data extraction",
+        "automation"
+      ],
+      "system": "crm"
+    }
+  ],
+  "objects": [],
+  "presenters": [
+    {
+      "name": "Erik",
+      "confidence": "high"
+    }
+  ],
+  "quotes": [
+    {
+      "t": 0.5,
+      "text": "do you know that your Business Central already have a CRM system inside it?",
+      "why_it_matters": "Establishes the core value proposition that CRM functionality exists within Business Central and needs to be unlocked.",
+      "check": "exact"
+    },
+    {
+      "t": 353.5,
+      "text": "the the one of the big challenges with CRM systems are getting data into it. Uh everybody loves looking at the CRM and creating",
+      "why_it_matters": "Identifies the key problem Better CRM solves - data ingestion and maintenance are critical for CRM effectiveness.",
+      "check": "exact"
+    },
+    {
+      "t": 503.9,
+      "text": "you can define what we should by normal means or by AI means information we should extract from notes.",
+      "why_it_matters": "Shows that Magic Notes uses AI to automatically extract structured data from unstructured notes.",
+      "check": "exact"
+    },
+    {
+      "t": 594,
+      "text": "the system has located it's not going to just update the system automatically, but it's saying, hey, you have these 17 uh suggestions.",
+      "why_it_matters": "Clarifies that the locator provides suggestions requiring user approval rather than automatic updates.",
+      "check": "exact"
+    },
+    {
+      "t": 643.8,
+      "text": "We give you nice views and overviews so you can see what's going on. We give you three convenient ways to get data into",
+      "why_it_matters": "Summarizes the three primary data ingestion methods that differentiate Better CRM from traditional CRM systems.",
+      "check": "exact"
+    }
+  ],
+  "disclaimers": [
+    {
+      "t": 670.7,
+      "kind": "other",
+      "text": "You can try out the Better CRM app in a cloud sandbox uh for free."
+    }
+  ],
+  "checks": {
+    "quotes_kept": 5,
+    "quotes_dropped": 0,
+    "evidence_verified": 0,
+    "evidence_unverified": 8
+  },
+  "windows": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.023991
+    }
+  ]
+}

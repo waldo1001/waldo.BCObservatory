@@ -6,7 +6,7 @@
   "title": "[Performance] Disable Sales Tax and Project related indexes in companies that don't use them",
   "url": "https://github.com/microsoft/BCApps/pull/15109",
   "published_at": "2026-12-15T18:21:58Z",
-  "state": "fetched",
+  "state": "extracted",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -18,6 +18,13 @@
       "al": 16,
       "objects": 14,
       "unjoined": 2
+    },
+    "extracted": {
+      "at": "2026-12-19T00:13:21.327Z",
+      "prompt": "extract-change@1",
+      "kind": "performance",
+      "behavior": false,
+      "cost_usd": 0.003897
     }
   },
   "input_hash": "afc07d4e07d30239c36a5cbdbab1996b7b0ac9dd:c1",
@@ -40,5 +47,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6819da8f9e292c9a6528c110c863b27decea3ccb75fa5866d263be67b3afe732"
+  "output_hash": "d7d898de7326e2648a18019526a0a194d951db2469fb29fe17d7abc41854b7c8"
 }
