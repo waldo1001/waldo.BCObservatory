@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15500",
+  "number": 15500,
+  "title": "[Yodlee] Harden session setup",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Envestnet Yodlee Bank Feeds session handling has been moved to isolated storage alongside other service settings, with the session table marked for obsolescence.",
+  "key_points": [
+    "Session setup now uses the app's isolated storage instead of a separate table",
+    "Table 1453 is obsoleted and an upgrade step clears it",
+    "Permissions updated to reflect the storage change",
+    "Public procedures in obsoleted table retained for backward compatibility"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "integration"
+  ],
+  "quote": "Session handling now uses the app's isolated storage, alongside the app's other service settings.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003703,
+    "changes_in_call": 6
+  }
+}

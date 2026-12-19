@@ -1277,6 +1277,15 @@
       "title_key": "backport expense interim approval controls and outcomes"
     }
   ],
+  "13679": [
+    {
+      "number": 14292,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-18T07:58:17Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14292",
+      "title_key": "e document core grant execute on the status factbox pdf preview and navigate handler"
+    }
+  ],
   "13692": [
     {
       "number": 13693,
@@ -1401,6 +1410,15 @@
       "merged_at": "2026-11-19T13:40:40Z",
       "url": "https://github.com/microsoft/BCApps/pull/14258",
       "title_key": "use gpt 5 6 ceres for no series copilot"
+    }
+  ],
+  "14103": [
+    {
+      "number": 15526,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-18T13:17:31Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15526",
+      "title_key": "bug 665745 expense agent canceling a posted expense report does not add an activity history event"
     }
   ],
   "14122": [
@@ -1556,6 +1574,15 @@
       "title_key": "bug 659669 29 x icm 51000000019254 de elster rejects ustva 2026 xml export because it uses the obsolete v2023 namespace"
     }
   ],
+  "14484": [
+    {
+      "number": 15462,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-18T08:17:47Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15462",
+      "title_key": "bug 665537 29 x payables agent e doc version 2 0 no method to structure the received e document has been provided error if you import zugferd e document pdf results when using version 2 0 in the german version"
+    }
+  ],
   "14490": [
     {
       "number": 14700,
@@ -1563,6 +1590,15 @@
       "merged_at": "2026-12-01T06:22:05Z",
       "url": "https://github.com/microsoft/BCApps/pull/14700",
       "title_key": "repeated partial return posting reuses first credit memo and corrupts original order quantities"
+    }
+  ],
+  "14499": [
+    {
+      "number": 15350,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-18T08:36:18Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15350",
+      "title_key": "job queue resume interrupted finalization on task retry ab 665030"
     }
   ],
   "14527": [
@@ -1709,6 +1745,15 @@
       "title_key": "bug 659631 29 x removing one create reminder filter clears all filters and prevents further editing"
     }
   ],
+  "14852": [
+    {
+      "number": 15491,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-18T19:33:32Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15491",
+      "title_key": "bug 665653 29 x icm 21000002645543 payables agent purchase invoice total is understated when vendor has prices including vat enabled"
+    }
+  ],
   "14860": [
     {
       "number": 15159,
@@ -1835,6 +1880,33 @@
       "title_key": "expense agent test handler warm up mirrors setup wizard add applydefaultsettings"
     }
   ],
+  "15300": [
+    {
+      "number": 15439,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-18T08:48:28Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15439",
+      "title_key": "subscription billing create contract invoice fails with document is linked to a contract when the vendor has irs 1099 vendor setup us"
+    }
+  ],
+  "15347": [
+    {
+      "number": 15514,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-18T08:21:08Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15514",
+      "title_key": "fix root folder lookup by loading storage contents when the picker opens"
+    }
+  ],
+  "15403": [
+    {
+      "number": 15474,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-18T12:59:47Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15474",
+      "title_key": "e document read zugferd and factur x pdfs from embedded xml"
+    }
+  ],
   "15500": [
     {
       "number": 15502,
@@ -1842,6 +1914,15 @@
       "merged_at": "2026-12-17T14:07:17Z",
       "url": "https://github.com/microsoft/BCApps/pull/15502",
       "title_key": "yodlee harden session setup"
+    }
+  ],
+  "15531": [
+    {
+      "number": 15532,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-18T01:57:24Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15532",
+      "title_key": "subscription billing html encode the text in text viewer"
     }
   ],
   "unmatched": [
@@ -3811,6 +3892,13 @@
       "merged_at": "2026-12-17T13:38:43Z",
       "url": "https://github.com/microsoft/BCApps/pull/15400",
       "title_key": "xrechnung zugferd g l account and fixed asset lines without unit of measure code e g posted sales prepayment invoice exported with empty unitcode br cl 23 on bt 130"
+    },
+    {
+      "number": 15553,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-18T13:12:41Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15553",
+      "title_key": "master data management improve certificate setup flow for cross environment synchronization"
     }
   ]
 }

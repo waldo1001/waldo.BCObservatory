@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/14835",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main] -Tax modifications under Purchase Statistics page are not kept in the Canadian version.",
+  "url": "https://github.com/microsoft/BCApps/pull/14835",
+  "published_at": "2026-12-18T15:57:32Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    }
+  },
+  "input_hash": "d053f2b4099da5e5614a85ee222232608d63f2c9:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14835,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "d053f2b4099da5e5614a85ee222232608d63f2c9",
+    "author": "DhavalMore88",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "tax modifications under purchase statistics page are not kept in the canadian version"
+  }
+}

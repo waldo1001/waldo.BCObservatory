@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15531",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Subscription Billing] HTML-encode the text in Text Viewer",
+  "url": "https://github.com/microsoft/BCApps/pull/15531",
+  "published_at": "2026-12-18T09:24:06Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    }
+  },
+  "input_hash": "89fcf9a6750d3cf96222adea031f25ab6c456587:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15531,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "89fcf9a6750d3cf96222adea031f25ab6c456587",
+    "author": "dcenic",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "subscription billing html encode the text in text viewer"
+  }
+}

@@ -2,18 +2,21 @@
   "item_id": "docs/learn-smb-docs/business-central/shopify/shopify-faq.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-faq",
   "title": "FAQ for technical details",
-  "blob": "918ce726ac5f0d12011824c2512a92b4351df48a",
-  "summary": "Technical FAQ about the Shopify Connector covering product compatibility, supported API versions, extensibility model, and quarterly API deprecation management for Business Central online.",
+  "blob": "469148b3c6a5f2d110894140d688de3c25a017a6",
+  "summary": "Shopify Connector technical details cover supported products, API versioning, extensibility surface, and integration impact. Use this to understand connector prerequisites, API lifecycle management, and available public codeunits for extending Shopify integration.",
   "systems": [
     "integration",
-    "development"
+    "sales",
+    "platform"
   ],
   "topics": [
     "shopify connector",
     "graphql api",
     "extensibility",
     "api versioning",
-    "technical faq"
+    "codeunits",
+    "integration events",
+    "shopify synchronization"
   ],
   "objects": [
     {
@@ -30,12 +33,13 @@
     }
   ],
   "features": [
-    "GraphQL Admin API",
-    "API versioning",
-    "extensibility",
-    "integration events",
+    "Shopify GraphQL Admin API integration",
+    "quarterly API version updates",
     "public façade codeunits",
-    "extensible enums"
+    "integration events",
+    "extensible enums",
+    "open source contributions",
+    "online-only deployment"
   ],
   "versions": [
     "2026 release wave 1",
@@ -47,8 +51,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.007092,
-      "pages_in_call": 7
+      "cost_usd": 0.004974,
+      "pages_in_call": 1
     }
   ]
 }

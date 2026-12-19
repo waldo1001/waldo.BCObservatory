@@ -1,0 +1,66 @@
+{
+  "item_id": "blog/aardvarklabs-blog/4054",
+  "url": "https://aardvarklabs.blog/2026/12/18/business-central-query-readstate-explained-sql-locking-use-cases-and-the-new-readcommitted-option/",
+  "title": "Business Central Query ReadState Explained: SQL Locking, Use Cases, and the New ReadCommitted Option",
+  "source": "aardvarklabs-blog",
+  "published_at": "2026-12-18T13:00:00.000Z",
+  "words": 1098,
+  "summary": "Query objects in Business Central use the ReadState property to control SQL locking behavior when retrieving data. Business Central 2026 Wave 2 introduces ReadCommitted as a fourth option, offering a middle ground between high-performance non-locking reads and stronger consistency guarantees.",
+  "key_points": [
+    "ReadState property has four values: ReadUncommitted for maximum performance, ReadCommitted for committed data without heavy locks, ReadShared for consistent reads with shared locks, and ReadExclusive for strongest consistency with update locks",
+    "ReadCommitted is new in runtime version 18.0 and reads only committed data while using short-lived locks, making it suitable for operational lookups and validation scenarios",
+    "Each ReadState option represents different tradeoffs: ReadUncommitted is fastest but can read uncommitted data, ReadCommitted provides accuracy with moderate locking, ReadShared ensures stability but can block writers, ReadExclusive offers strongest consistency but highest blocking potential",
+    "ReadUncommitted is best for dashboards and reporting, ReadCommitted for user-facing lists requiring accuracy, ReadShared for multi-step validation, and ReadExclusive for resource allocation and reservation scenarios"
+  ],
+  "systems": [
+    "development",
+    "platform",
+    "reporting"
+  ],
+  "topics": [
+    "query objects",
+    "readstate property",
+    "sql locking",
+    "data isolation",
+    "concurrency",
+    "performance",
+    "al development"
+  ],
+  "objects": [
+    {
+      "type": "query",
+      "name": "Query"
+    }
+  ],
+  "features": [
+    "ReadUncommitted isolation level",
+    "ReadCommitted isolation level",
+    "ReadShared isolation level",
+    "ReadExclusive isolation level",
+    "SQL Server locking control",
+    "Database concurrency management"
+  ],
+  "versions": [
+    "2026 Wave 2",
+    "runtime version 18.0"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "The new ReadCommitted value lets a query read only committed data without acquiring the longer-lived locks associated with ReadShared or ReadExclusive.",
+      "why_it_matters": "Explains the core value proposition of the new ReadCommitted option as a balanced middle ground for query isolation"
+    },
+    {
+      "text": "Developers now have a full spectrum of options ranging from high-performance, non-blocking reads to transaction-sensitive locking strategies.",
+      "why_it_matters": "Demonstrates how ReadCommitted completes the ReadState options available to developers for making intentional concurrency and consistency choices"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.006895,
+    "posts_in_call": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/13878",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 651006: Validate production ID ranges across source manifests",
+  "url": "https://github.com/microsoft/BCApps/pull/13878",
+  "published_at": "2026-12-18T10:42:57Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    }
+  },
+  "input_hash": "0839fa626fdda946aef77d3e68f8644671db2683:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 13878,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "0839fa626fdda946aef77d3e68f8644671db2683",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "Build: Automation",
+      "Build: scripts & configs",
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 651006 validate production id ranges across source manifests"
+  }
+}

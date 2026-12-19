@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/14153",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Issue 14151 fabric mirroring continues old workspace",
+  "url": "https://github.com/microsoft/BCApps/pull/14153",
+  "published_at": "2026-12-18T15:54:15Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    }
+  },
+  "input_hash": "5f3d519668df70abc739ecb88dc28e91b36e0bb5:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14153,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "5f3d519668df70abc739ecb88dc28e91b36e0bb5",
+    "author": "Bertverbeek4PS",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "AL: Apps (W1)",
+      "From Fork",
+      "Team: Integrations"
+    ],
+    "community_contribution": true,
+    "title_key": "issue 14151 fabric mirroring continues old workspace"
+  }
+}

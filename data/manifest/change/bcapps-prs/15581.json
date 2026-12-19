@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15581",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Fix IRS Forms data permission errors",
+  "url": "https://github.com/microsoft/BCApps/pull/15581",
+  "published_at": "2026-12-18T23:56:07Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:12:17.359Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-19T00:12:36.808Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003703
+    },
+    "linked": {
+      "at": "2026-12-19T00:12:37.064Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-19T00:12:37.124Z",
+      "path": "content/changes/bcapps/15581.md"
+    }
+  },
+  "input_hash": "6b7fee401d83e650746d31f1f5bc37d626d90c82:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15581,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "6b7fee401d83e650746d31f1f5bc37d626d90c82",
+    "author": "AleksanderGladkov",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "fix irs forms data permission errors"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "c7422d43e27ce8c41910f18b55b388b4bbaad0a82377d77ee093b6e6e8561a5e"
+}

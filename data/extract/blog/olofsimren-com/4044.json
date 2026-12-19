@@ -1,0 +1,72 @@
+{
+  "item_id": "blog/olofsimren-com/4044",
+  "url": "https://www.olofsimren.com/business-central-case-study-scaling-specialty-chemical-manufacturing-at-efc-gases-advanced-materials/",
+  "title": "Business Central Case Study: Scaling Specialty Chemical Manufacturing at EFC Gases & Advanced Materials",
+  "source": "olofsimren-com",
+  "published_at": "2026-12-18T13:44:59.000Z",
+  "words": 1248,
+  "summary": "A specialty chemical manufacturer moved from on-premises Dynamics NAV to Business Central in the cloud, using the migration to improve processes like cylinder asset management, production tracking, and traceability. The case demonstrates how ERP automation enabled a company growing from 25 to 120 employees to scale production efficiency and reduce manual work.",
+  "key_points": [
+    "EFC used the NAV-to-Business Central migration to evaluate and improve existing processes rather than simply recreating them, preparing for continued growth as a new Texas facility comes online.",
+    "Cylinder management was automated using COSMO Rental, reducing one person's workload from what would require an entire team, with individual tracking of 10,000+ serialized cylinders consolidated in Business Central.",
+    "Production workflow improvements included scanner-based data capture and streamlined operator interfaces, reducing production journal processing time from 5 minutes to 30-60 seconds and achieving over 90% on-time shipping.",
+    "Quality and traceability requirements were addressed through integrations with quality management software and specialized COSMO extensions to maintain lot records, inspection dates, and service history.",
+    "The solution combines Business Central with purpose-built extensions (COSMO Advanced Manufacturing Pack, COSMO Quality Assurance, COSMO Rental, Jet Reports) rather than requiring the core ERP to handle all specialized requirements."
+  ],
+  "systems": [
+    "manufacturing",
+    "inventory",
+    "integration"
+  ],
+  "topics": [
+    "migration",
+    "cloud",
+    "automation",
+    "manufacturing",
+    "asset management",
+    "traceability",
+    "process improvement",
+    "rental management"
+  ],
+  "objects": [
+    {
+      "type": "other",
+      "name": "COSMO Rental"
+    },
+    {
+      "type": "other",
+      "name": "COSMO Advanced Manufacturing Pack"
+    },
+    {
+      "type": "other",
+      "name": "COSMO Quality Assurance"
+    },
+    {
+      "type": "other",
+      "name": "Jet Reports"
+    }
+  ],
+  "features": [
+    "cylinder asset tracking",
+    "rental billing automation",
+    "lot and traceability management",
+    "production order automation",
+    "scanner integration",
+    "quality management integration",
+    "manufacturing interfaces"
+  ],
+  "versions": [
+    "Dynamics NAV",
+    "Dynamics 365 Business Central"
+  ],
+  "language": "en",
+  "quotes": [],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00763,
+    "posts_in_call": 1
+  }
+}

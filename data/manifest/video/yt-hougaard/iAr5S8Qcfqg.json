@@ -1,0 +1,44 @@
+{
+  "id": "video/yt-hougaard/iAr5S8Qcfqg",
+  "pillar": "video",
+  "source": "yt-hougaard",
+  "tier": "community",
+  "title": "Introduction and walkthrough of Better CRM for Business Central",
+  "url": "https://www.youtube.com/watch?v=iAr5S8Qcfqg",
+  "published_at": "2026-12-18T20:30:36.000Z",
+  "language": "en",
+  "state": "captioned",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:12:17.467Z",
+      "captions": "auto:en-orig",
+      "duration_s": 682
+    },
+    "captioned": {
+      "at": "2026-12-19T00:12:27.567Z",
+      "path": "vault:captions/community/yt-hougaard/iAr5S8Qcfqg.vtt",
+      "vtt_sha256": "b0d888af437fcbc726603dec3fd690a71f394c446e311e9de255392dd0be29a5",
+      "segments": 54,
+      "words": 1694,
+      "lang": "en-orig",
+      "kind": "auto"
+    }
+  },
+  "input_hash": null,
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "channel_id": "UCcJCTa4PvbOQj50y_HJSxXw",
+    "duration_s": 682,
+    "captions_track": {
+      "kind": "auto",
+      "lang": "en-orig"
+    }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "b0d888af437fcbc726603dec3fd690a71f394c446e311e9de255392dd0be29a5"
+}

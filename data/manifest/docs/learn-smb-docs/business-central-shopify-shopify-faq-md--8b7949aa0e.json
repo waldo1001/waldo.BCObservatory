@@ -5,7 +5,7 @@
   "tier": "official",
   "title": "FAQ for technical details",
   "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-faq",
-  "published_at": "2026-10-01T12:49:26.000Z",
+  "published_at": "2026-12-18T14:20:15.000Z",
   "language": "en",
   "state": "published",
   "stages": {
@@ -13,32 +13,32 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:19.289Z",
-      "blob": "918ce726ac5f0d12011824c2512a92b4351df48a",
-      "words": 906,
+      "at": "2026-12-19T00:12:07.505Z",
+      "blob": "469148b3c6a5f2d110894140d688de3c25a017a6",
+      "words": 918,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T13:59:13.075Z",
+      "at": "2026-12-19T00:12:16.241Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 3,
-      "cost_usd": 0.007092
+      "cost_usd": 0.004974
     },
     "summarized": {
-      "at": "2026-10-06T13:59:13.080Z",
+      "at": "2026-12-19T00:12:16.242Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T13:59:13.080Z",
+      "at": "2026-12-19T00:12:16.244Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T13:59:13.081Z",
+      "at": "2026-12-19T00:12:16.245Z",
       "page": false
     }
   },
-  "input_hash": "918ce726ac5f0d12011824c2512a92b4351df48a",
+  "input_hash": "469148b3c6a5f2d110894140d688de3c25a017a6",
   "attempts": 0,
   "flags": [],
   "meta": {
@@ -50,7 +50,7 @@
     "search_form": [],
     "keywords": [],
     "ai_usage": null,
-    "words": 906,
+    "words": 918,
     "identifiers": [
       "MarkAsPaid",
       "CancelOrder",
@@ -65,5 +65,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "4ae4b1fa54d99bdc1df83183fffc9767a3d7962ff2018c895b89e0a641175023"
+  "output_hash": "28efe521d3f2ed368ddc07f8939cb2a572a046634869ce0199ca52c99ae51f46"
 }

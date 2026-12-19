@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/326",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "Isolate the version-check defect in the upgrade example",
+  "url": "https://github.com/microsoft/BCQuality/pull/326",
+  "published_at": "2026-12-18T11:02:14Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    }
+  },
+  "input_hash": "1fee36f98688c11fd9067b00fcb597804ae8023e:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 326,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "1fee36f98688c11fd9067b00fcb597804ae8023e",
+    "author": "JesperSchulz",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "isolate the version check defect in the upgrade example"
+  }
+}

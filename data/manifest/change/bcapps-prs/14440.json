@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/14440",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Bug][DE] XRechnung/ZUGFeRD export writes 17530101 for empty dates and omits dates equal to today",
+  "url": "https://github.com/microsoft/BCApps/pull/14440",
+  "published_at": "2026-12-18T15:54:16Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    }
+  },
+  "input_hash": "62de4038f1b4d763ba2a423f17ce51dfb352d135:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14440,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "62de4038f1b4d763ba2a423f17ce51dfb352d135",
+    "author": "miljance",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "bug de xrechnung zugferd export writes 17530101 for empty dates and omits dates equal to today"
+  }
+}

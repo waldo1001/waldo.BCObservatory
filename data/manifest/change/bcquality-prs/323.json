@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/323",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "Remove the local Label example from mechanical suggested-code fixes",
+  "url": "https://github.com/microsoft/BCQuality/pull/323",
+  "published_at": "2026-12-18T09:54:29Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    }
+  },
+  "input_hash": "65fd3678886c44eb47dfea40037b391bca1fd60f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 323,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "65fd3678886c44eb47dfea40037b391bca1fd60f",
+    "author": "JesperSchulz",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "remove the local label example from mechanical suggested code fixes"
+  }
+}

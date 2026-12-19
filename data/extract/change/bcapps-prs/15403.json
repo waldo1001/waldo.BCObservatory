@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15403",
+  "number": 15403,
+  "title": "[Bug][E-Document] ZUGFeRD and Factur-X PDFs are read with Copilot instead of their embedded XML",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "ZUGFeRD and Factur-X PDFs with embedded XML are now read directly from their embedded invoice instead of requiring Copilot, with new integration events and price-basis corrections.",
+  "key_points": [
+    "New integration event allows handlers to select implementation based on file content",
+    "ZUGFeRD and Factur-X handlers extract embedded XML instead of using Copilot",
+    "Other PDFs still use Copilot for processing",
+    "Net price now correctly divided by BasisQuantity to fix per-unit calculations",
+    "Automatically selected implementations are cleared and reselected when source document is replaced"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration",
+    "reporting"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003703,
+    "changes_in_call": 6
+  }
+}

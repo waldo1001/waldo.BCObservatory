@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15399",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Play direct EAP MP4 videos inside Business Central",
+  "url": "https://github.com/microsoft/BCApps/pull/15399",
+  "published_at": "2026-12-18T09:42:07Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    }
+  },
+  "input_hash": "f379e5dc5d2d082f79ad46a4e99724b4ea245884:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15399,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "f379e5dc5d2d082f79ad46a4e99724b4ea245884",
+    "author": "JesperSchulz",
+    "author_type": "User",
+    "labels": [
+      "AL: System Application",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "play direct eap mp4 videos inside business central"
+  }
+}

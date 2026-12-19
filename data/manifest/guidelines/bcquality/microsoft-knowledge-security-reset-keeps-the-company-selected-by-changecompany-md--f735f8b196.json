@@ -1,0 +1,80 @@
+{
+  "id": "guidelines/bcquality/microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.md",
+  "pillar": "guidelines",
+  "source": "bcquality",
+  "tier": "official",
+  "title": "Reset keeps the company selected by ChangeCompany",
+  "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.md",
+  "published_at": "2026-12-18T09:55:44.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:12:07.543Z",
+      "blob": "3a1e892557cd3c52dc6718d76d2f0ce2b4cd3771",
+      "words": 271,
+      "forms": 0
+    },
+    "published": {
+      "at": "2026-12-19T00:12:16.592Z",
+      "path": "content/guidelines/microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.md"
+    }
+  },
+  "input_hash": "3a1e892557cd3c52dc6718d76d2f0ce2b4cd3771",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "repo": "microsoft/BCQuality",
+    "path": "microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.md",
+    "description": "On a company-specific table, ChangeCompany redirects subsequent reads on that record variable. Reset() clears filters and restores the primary key, but the variable still points to the selected company.",
+    "ms_date": null,
+    "ms_topic": null,
+    "search_form": [],
+    "keywords": [
+      "changecompany",
+      "reset",
+      "company-isolation",
+      "record",
+      "cross-company",
+      "current-company"
+    ],
+    "ai_usage": null,
+    "words": 271,
+    "identifiers": [
+      "ChangeCompany"
+    ],
+    "identifiers_rule": 2,
+    "bcq": {
+      "domain": "security",
+      "keywords": [
+        "changecompany",
+        "reset",
+        "company-isolation",
+        "record",
+        "cross-company",
+        "current-company"
+      ],
+      "bc_version": [
+        "all"
+      ],
+      "technologies": [
+        "al"
+      ],
+      "countries": [
+        "w1"
+      ],
+      "application_area": [
+        "all"
+      ],
+      "kind": "rule",
+      "summary": "On a company-specific table, ChangeCompany redirects subsequent reads on that record variable. Reset() clears filters and restores the primary key, but the variable still points to the selected company."
+    },
+    "bcq_rule": 1
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "3a1e892557cd3c52dc6718d76d2f0ce2b4cd3771"
+}

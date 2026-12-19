@@ -2,80 +2,32 @@
   "item_id": "docs/learn-smb-docs/business-central/shopify/synchronize-customers.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-customers",
   "title": "Synchronize customers and companies",
-  "blob": "0f902d5299c23dad6a70ea1f1ae570b46ec98f30",
-  "summary": "The Shopify Connector synchronizes customers and companies between Shopify and Business Central, supporting DTC (direct-to-consumer) and B2B flows with configurable mapping options, auto-creation, and metafield support.",
+  "blob": "d97bf2dc9fe1c762df30687207e90deb1d706c92",
+  "summary": "Synchronize customers and companies between Shopify and Business Central for DTC and B2B operations, including customer mapping, automatic creation, and data field population.",
   "systems": [
     "integration",
     "sales",
     "crm"
   ],
   "topics": [
-    "shopify connector",
+    "shopify",
     "customer synchronization",
-    "b2b commerce",
+    "b2b",
     "dtc",
-    "company mapping",
-    "metafields"
+    "data mapping",
+    "customer import",
+    "customer export"
   ],
-  "objects": [
-    {
-      "type": "page",
-      "name": "Shopify Customers"
-    },
-    {
-      "type": "page",
-      "name": "Shopify Shop Card"
-    },
-    {
-      "type": "page",
-      "name": "Customer Setup by Country/Region"
-    },
-    {
-      "type": "page",
-      "name": "Shopify Customer Template"
-    },
-    {
-      "type": "page",
-      "name": "Shopify Tax Areas"
-    },
-    {
-      "type": "page",
-      "name": "Shopify Companies"
-    },
-    {
-      "type": "page",
-      "name": "Shopify Company Card"
-    },
-    {
-      "type": "page",
-      "name": "Shopify Company Locations"
-    },
-    {
-      "type": "page",
-      "name": "Shopify Payment Terms Mapping"
-    },
-    {
-      "type": "page",
-      "name": "Customer Card"
-    },
-    {
-      "type": "page",
-      "name": "Company Information"
-    },
-    {
-      "type": "page",
-      "name": "Shopify Metafields"
-    }
-  ],
+  "objects": [],
   "features": [
-    "DTC customer import and export",
-    "B2B company synchronization",
-    "Customer mapping by email/phone",
-    "Customer mapping by bill-to address",
-    "Auto-create unknown customers",
-    "Auto-create unknown companies",
-    "Tax area configuration",
-    "Metafield support"
+    "Customer Import from Shopify",
+    "Customer Mapping Type",
+    "Shopify Can Update Customers",
+    "Auto Create Unknown Customers",
+    "Customer/Company Template Code",
+    "Company Import from Shopify",
+    "Company Mapping Type",
+    "Company Tax ID Mapping"
   ],
   "versions": [],
   "parts": 1,
@@ -84,7 +36,7 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.019506,
+      "cost_usd": 0.017992,
       "pages_in_call": 1
     }
   ]

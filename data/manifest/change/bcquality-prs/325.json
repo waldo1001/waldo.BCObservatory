@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/325",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "Clarify company selection after Reset and test intentional remote reads",
+  "url": "https://github.com/microsoft/BCQuality/pull/325",
+  "published_at": "2026-12-18T09:55:44Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    }
+  },
+  "input_hash": "ebbd45e6c72045e65228fd40a8aa3e81abfc7261:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 325,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "ebbd45e6c72045e65228fd40a8aa3e81abfc7261",
+    "author": "javiarmesto",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "clarify company selection after reset and test intentional remote reads"
+  }
+}

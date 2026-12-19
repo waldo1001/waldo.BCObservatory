@@ -1,0 +1,43 @@
+{
+  "id": "change/bcapps-prs/14989",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[NO] Use Altinn 3 scopes for Electronic VAT submission authorization",
+  "url": "https://github.com/microsoft/BCApps/pull/14989",
+  "published_at": "2026-12-18T20:56:11Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:12:23.114Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "ae7bcfb64d4adfc8d442482cb146a3bc50c7a6af:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14989,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "ae7bcfb64d4adfc8d442482cb146a3bc50c7a6af",
+    "author": "ventselartur",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "no use altinn 3 scopes for electronic vat submission authorization"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "77fd51ace50432b4942a1d3cc079f0c4a3bd5953d11c65249d55ee636cabefe2"
+}

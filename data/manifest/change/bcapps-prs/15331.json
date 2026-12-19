@@ -6,7 +6,7 @@
   "title": "Skip production-order warning when Manufacturing Setup is missing",
   "url": "https://github.com/microsoft/BCApps/pull/15331",
   "published_at": "2026-12-17T16:32:54Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-18T00:12:27.894Z"
@@ -18,6 +18,23 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-19T00:12:36.811Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003703
+    },
+    "linked": {
+      "at": "2026-12-19T00:12:37.602Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-19T00:12:37.610Z",
+      "path": "content/changes/bcapps/15331.md"
     }
   },
   "input_hash": "407132eeaa8fc84d38aebaccd4cdda22cd31d533:c1",
@@ -41,5 +58,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "0cf0fcd06d09f1214495c4490ac9777dc7f848bd798fc5879f861ade70afe721"
+  "output_hash": "7d21864033abbb94d3ddfe475bdca2b77b1892285966c4ff45ec875f23a0fb9d"
 }

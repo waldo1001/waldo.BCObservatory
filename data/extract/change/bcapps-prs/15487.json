@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15487",
+  "number": 15487,
+  "title": "Restore No. Series Copilot chat history before retrying invalid results",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "platform"
+  ],
+  "summary": "No. Series Copilot now preserves the chat history before attempting to retry failed number series generation, restoring the full conversation and reducing HTTP 400 errors.",
+  "key_points": [
+    "Records message count before generation to enable full history restoration on failure",
+    "Removes all messages appended by rejected attempts in reverse order",
+    "Preserves original request, earlier turns, and successful completions",
+    "Includes new test coverage for retry scenarios"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "integration"
+  ],
+  "quote": "Record the message count before generation and remove everything appended by a rejected attempt, in reverse order.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003703,
+    "changes_in_call": 6
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15334",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[main] FinRep: Dimension Perspectives feature does not work with Statistical Account",
+  "url": "https://github.com/microsoft/BCApps/pull/15334",
+  "published_at": "2026-12-18T07:42:30Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    }
+  },
+  "input_hash": "facec92124f7b6db4405455b57aaec0c4b0ed63c:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15334,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "facec92124f7b6db4405455b57aaec0c4b0ed63c",
+    "author": "Shikhverma",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "finrep dimension perspectives feature does not work with statistical account"
+  }
+}

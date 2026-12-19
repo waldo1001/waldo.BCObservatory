@@ -1,0 +1,32 @@
+{
+  "id": "change/bcapps-prs/15584",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 665921: [29.x] IRIS transmission validation fails with a User Params IRIS read-permission error",
+  "url": "https://github.com/microsoft/BCApps/pull/15584",
+  "published_at": "2026-12-18T20:37:54Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    }
+  },
+  "input_hash": "7acb6523dc32028dcbb011b60c86c9e2626221b4:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15584,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "7acb6523dc32028dcbb011b60c86c9e2626221b4",
+    "author": "AleksanderGladkov",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 665921 29 x iris transmission validation fails with a user params iris read permission error"
+  }
+}

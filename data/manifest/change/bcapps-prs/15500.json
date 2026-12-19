@@ -6,7 +6,7 @@
   "title": "[Yodlee] Harden session setup",
   "url": "https://github.com/microsoft/BCApps/pull/15500",
   "published_at": "2026-12-17T15:00:39Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-18T00:12:27.894Z"
@@ -18,6 +18,23 @@
       "al": 14,
       "objects": 14,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-19T00:12:36.812Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": true,
+      "cost_usd": 0.003703
+    },
+    "linked": {
+      "at": "2026-12-19T00:12:37.854Z",
+      "objects": 14,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-19T00:12:37.865Z",
+      "path": "content/changes/bcapps/15500.md"
     }
   },
   "input_hash": "ee7e4d540b35c9e2038ee3edc65b0e033bf5c340:c1",
@@ -39,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "d592bb4e4617a1ccb9b286a2c869db1d9ccbfad93099e0837b6cc42c16ccc4c3"
+  "output_hash": "b9924827d411c95ef6a62da40a105e648f3320353216f1674b7eae9c1a1b1dda"
 }

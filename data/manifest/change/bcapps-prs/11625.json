@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/11625",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "feat: Add new event",
+  "url": "https://github.com/microsoft/BCApps/pull/11625",
+  "published_at": "2026-12-18T10:48:44Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    }
+  },
+  "input_hash": "9b7bd31a37080966ce4bd2e2e4678016a02521c1:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 11625,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "9b7bd31a37080966ce4bd2e2e4678016a02521c1",
+    "author": "fridrichovsky",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "feat add new event"
+  }
+}

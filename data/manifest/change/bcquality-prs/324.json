@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/324",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "Check the original row version when saving a detached AL edit",
+  "url": "https://github.com/microsoft/BCQuality/pull/324",
+  "published_at": "2026-12-18T09:55:35Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    }
+  },
+  "input_hash": "2cace5ed83238b7d3cf5a847a48452dd0bdd2f3f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 324,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "2cace5ed83238b7d3cf5a847a48452dd0bdd2f3f",
+    "author": "javiarmesto",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "check the original row version when saving a detached al edit"
+  }
+}

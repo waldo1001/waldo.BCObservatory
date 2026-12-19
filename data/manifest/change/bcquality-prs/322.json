@@ -1,0 +1,30 @@
+{
+  "id": "change/bcquality-prs/322",
+  "pillar": "change",
+  "source": "bcquality-prs",
+  "tier": "official",
+  "title": "Clarify transaction boundaries and retry safety for upgrade tags",
+  "url": "https://github.com/microsoft/BCQuality/pull/322",
+  "published_at": "2026-12-18T09:54:53Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    }
+  },
+  "input_hash": "a50d86141b129126f503962184959730629b2490:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 322,
+    "repo": "microsoft/BCQuality",
+    "base": "main",
+    "major": null,
+    "merge_commit_sha": "a50d86141b129126f503962184959730629b2490",
+    "author": "JesperSchulz",
+    "author_type": "User",
+    "labels": [],
+    "community_contribution": false,
+    "title_key": "clarify transaction boundaries and retry safety for upgrade tags"
+  }
+}

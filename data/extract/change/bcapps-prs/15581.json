@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15581",
+  "number": 15581,
+  "title": "Fix IRS Forms data permission errors",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Data permission errors when validating IRS Forms have been fixed by restoring scoped access for IRIS validation and using indirect permissions during tax-year conversion.",
+  "key_points": [
+    "IRIS validation now uses scoped Read access instead of bypassing permissions",
+    "Tax-year conversion uses existing indirect Read/Modify rights to update posted records",
+    "Fixes failures for users with restricted table permissions",
+    "No changes to public interfaces or permissions framework"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "IRS Forms operations can fail for users with restricted table permissions.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003703,
+    "changes_in_call": 6
+  }
+}

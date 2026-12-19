@@ -1,6 +1,45 @@
 {
   "open": [
     {
+      "number": 2512,
+      "title": "Support SHA-256 Git object IDs in AL-Go",
+      "url": "https://github.com/microsoft/AL-Go/pull/2512",
+      "base": "main",
+      "major": null,
+      "author": "frottke",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-18T15:38:28Z",
+      "updated_at": "2026-12-18T15:41:05Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2509,
+      "title": "Add onlyModifiedApps incremental builds mode",
+      "url": "https://github.com/microsoft/AL-Go/pull/2509",
+      "base": "main",
+      "major": null,
+      "author": "mazhelez",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-16T09:41:33Z",
+      "updated_at": "2026-12-18T13:20:50Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2508,
+      "title": "Add projectBuildPatterns setting for incremental project selection",
+      "url": "https://github.com/microsoft/AL-Go/pull/2508",
+      "base": "main",
+      "major": null,
+      "author": "aholstrup1",
+      "labels": [],
+      "draft": true,
+      "created_at": "2026-12-15T15:03:07Z",
+      "updated_at": "2026-12-18T12:47:55Z",
+      "community_contribution": false
+    },
+    {
       "number": 2484,
       "title": "Opt-in merge-queue baselines for PR validation",
       "url": "https://github.com/microsoft/AL-Go/pull/2484",
@@ -10,7 +49,7 @@
       "labels": [],
       "draft": false,
       "created_at": "2026-12-02T08:26:40Z",
-      "updated_at": "2026-12-17T16:08:42Z",
+      "updated_at": "2026-12-18T12:12:25Z",
       "community_contribution": false
     },
     {
@@ -37,32 +76,6 @@
       "draft": false,
       "created_at": "2026-09-28T08:59:48Z",
       "updated_at": "2026-12-17T05:32:00Z",
-      "community_contribution": false
-    },
-    {
-      "number": 2509,
-      "title": "Add onlyModifiedApps incremental builds mode",
-      "url": "https://github.com/microsoft/AL-Go/pull/2509",
-      "base": "main",
-      "major": null,
-      "author": "mazhelez",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-12-16T09:41:33Z",
-      "updated_at": "2026-12-16T18:28:24Z",
-      "community_contribution": false
-    },
-    {
-      "number": 2508,
-      "title": "Select projects matching their own fullBuildPatterns in incremental builds",
-      "url": "https://github.com/microsoft/AL-Go/pull/2508",
-      "base": "main",
-      "major": null,
-      "author": "aholstrup1",
-      "labels": [],
-      "draft": true,
-      "created_at": "2026-12-15T15:03:07Z",
-      "updated_at": "2026-12-15T16:46:23Z",
       "community_contribution": false
     },
     {
@@ -314,6 +327,17 @@
     }
   ],
   "issues": [
+    {
+      "number": 2511,
+      "title": "[Bug]: V10.1 GHE update is replacing the GH_HOST even if the update is done from Local Template",
+      "url": "https://github.com/microsoft/AL-Go/issues/2511",
+      "labels": [
+        "bug"
+      ],
+      "author": "Merc-Sagar",
+      "created_at": "2026-12-18T12:21:57Z",
+      "comments": 0
+    },
     {
       "number": 2497,
       "title": "Deploy: intermittent 422 \"The Extension cannot be unpublished because it is in use by the following tenants\" leaves the environment partly updated",

@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15378",
+  "number": 15378,
+  "title": "[Expense Agent] Explain missing corporate card setup before import",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Expense Agent now reports a provider-specific setup error when no corporate cards exist for a provider, instead of rejecting each transaction individually, with clearer guidance for administrators.",
+  "key_points": [
+    "Corporate card statement parsing fails early with setup guidance when no cards are configured",
+    "Error instructs administrators to configure cards for relevant expense users",
+    "Suggests creating sample scenario for demo companies only",
+    "Allows importing matching transactions when cards exist for some users"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "Stop corporate card statement parsing with a provider-specific setup error when no corporate cards exist for that provider.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003703,
+    "changes_in_call": 6
+  }
+}

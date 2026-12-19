@@ -1,0 +1,45 @@
+{
+  "id": "blog/aardvarklabs-blog/4054",
+  "pillar": "blog",
+  "source": "aardvarklabs-blog",
+  "tier": "community",
+  "title": "Business Central Query ReadState Explained: SQL Locking, Use Cases, and the New ReadCommitted Option",
+  "url": "https://aardvarklabs.blog/2026/12/18/business-central-query-readstate-explained-sql-locking-use-cases-and-the-new-readcommitted-option/",
+  "published_at": "2026-12-18T13:00:00.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:12:17.541Z",
+      "path": "vault:posts/aardvarklabs-blog/4054.md",
+      "words": 1098
+    },
+    "extracted": {
+      "at": "2026-12-19T00:12:28.702Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.006895
+    },
+    "summarized": {
+      "at": "2026-12-19T00:12:28.703Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-19T00:12:28.704Z"
+    },
+    "published": {
+      "at": "2026-12-19T00:12:28.834Z",
+      "path": "content/posts/aardvarklabs-blog/4054.md"
+    }
+  },
+  "input_hash": "2026-12-02T03:36:09.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e682310d6d62a96ad7faa5d7040e94fcd0650f1197b54856ae6756b54779dd8e"
+}

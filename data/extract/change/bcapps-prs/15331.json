@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15331",
+  "number": 15331,
+  "title": "Skip production-order warning when Manufacturing Setup is missing",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "Production order warning no longer fails when Manufacturing Setup record does not exist, allowing sales order entry to proceed in on-premises installations without the setup configured.",
+  "key_points": [
+    "Returns false when Manufacturing Setup is absent instead of raising an error",
+    "Warning is skipped only when setup record is missing",
+    "Existing behavior with configured setup remains unchanged",
+    "Access errors are not suppressed"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "sales"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003703,
+    "changes_in_call": 6
+  }
+}

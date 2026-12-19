@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15389",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Expense Agent] Fix corporate card navigation, creation, and validity",
+  "url": "https://github.com/microsoft/BCApps/pull/15389",
+  "published_at": "2026-12-18T14:00:06Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-19T00:11:37.593Z"
+    }
+  },
+  "input_hash": "1d4f3ffd875f92f93d917c5c4f1535923e0acd89:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15389,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "1d4f3ffd875f92f93d917c5c4f1535923e0acd89",
+    "author": "Alexander-Ya",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "expense agent fix corporate card navigation creation and validity"
+  }
+}
