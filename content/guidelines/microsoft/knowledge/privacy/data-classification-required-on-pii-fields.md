@@ -1,8 +1,8 @@
 ---
 id: guideline/microsoft/knowledge/privacy/data-classification-required-on-pii-fields
 type: guideline
-title: DataClassification is required on table fields containing sensitive data
-summary: DataClassification tells the platform what kind of data a table field stores so that telemetry, GDPR data-subject requests, and the platform's audit surfaces can treat it correctly.
+title: Classify sensitive table fields according to the data they hold
+summary: DataClassification describes what a field stores. An explicit ToBeClassified is an unresolved placeholder.
 tier: official
 language: en
 tags:
@@ -19,16 +19,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-29T21:28:44.461Z"
+  at: "2026-12-19T00:13:40.715Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 6bad6f6c83483219b39e9d1123cd8d5efcf8f59f
+  input_hash: da801592c60051716d5d0054386054f8fcb39672
 evidence:
   - kind: guideline
     url: https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/privacy/data-classification-required-on-pii-fields.md
-    title: "microsoft/BCQuality: DataClassification is required on table fields containing sensitive data"
-    date: "2026-09-09"
-    commit: a4593a1b1585a0fa663efbf39ff02c60f846d851
+    title: "microsoft/BCQuality: Classify sensitive table fields according to the data they hold"
+    date: "2026-12-18"
+    commit: 1fee36f98688c11fd9067b00fcb597804ae8023e
     t: null
     quote: null
 links:
@@ -61,25 +61,27 @@ examples: 2
 identifiers:
   - DataClassification
   - ToBeClassified
-  - SystemMetadata
   - CustomerContent
   - EndUserIdentifiableInformation
   - EndUserPseudonymousIdentifiers
   - OrganizationIdentifiableInformation
   - AccountData
+  - SystemMetadata
 ---
 
-# DataClassification is required on table fields containing sensitive data
+# Classify sensitive table fields according to the data they hold
 
-> DataClassification tells the platform what kind of data a table field stores so that telemetry, GDPR data-subject requests, and the platform's audit surfaces can treat it correctly.
+> DataClassification describes what a field stores. An explicit ToBeClassified is an unresolved placeholder.
 
 [Rule on GitHub](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/privacy/data-classification-required-on-pii-fields.md) · microsoft layer · privacy · BC all · tier official · derived
 
 ## Description
 
-`DataClassification` tells the platform what kind of data a table field stores so that telemetry, GDPR data-subject requests, and the platform's audit surfaces can treat it correctly. A field declared inside a table object can set its own value or inherit a valid table-level value; a `tableextension` has no table-level value to inherit, so every Normal field it adds must set its own. When neither scope supplies a valid classification, the field remains `ToBeClassified` — a placeholder meaning "not yet reviewed", not a safe default. Leaving a field that actually holds PII (an email address, a customer name, an employee code) as `ToBeClassified`, or classifying it as `SystemMetadata` ("no user or customer data"), are both under-classifications and privacy bugs, even though the code still compiles.
+`DataClassification` describes what a field stores. An explicit `ToBeClassified` is an unresolved placeholder. In BC 29 (runtime 18), the compiler emitted `CustomerContent` in the generated XML when a table and its Normal field both omitted the property, and when a `tableextension` omitted it on an added Normal field. That XML value does not establish AS0016 compliance.
 
 ## Best Practice
+
+Do not report a missing field property when a Normal field declared directly on a table inherits a suitable, explicitly declared table classification. In BC 29, AS0016 reported an omitted Normal-field property on a persistent table when the table's classification was absent or `ToBeClassified`. It also reported the omission on a Normal field added by a `tableextension` to a persistent table, regardless of the target table's default. AS0016 did not report those omissions on `TableType = Temporary` tables in the same check; see [table-level classification](table-level-data-classification-cascades.md).
 
 Set `DataClassification` to the value that matches the data the field actually stores. A `Customer."E-Mail"`-style field is `CustomerContent` (data belonging to the tenant's customers); a personal identifier such as an employee number or user ID is `EndUserIdentifiableInformation` or `EndUserPseudonymousIdentifiers` depending on whether it is directly identifying. A field that identifies an organization rather than a person — a company registration or VAT registration number — is `OrganizationIdentifiableInformation`, and a financial account identifier such as a bank account number or IBAN is `AccountData`. Choose the classification at field definition time — fixing it later is a schema change.
 
@@ -87,7 +89,7 @@ See sample: [`data-classification-required-on-pii-fields.good.al`](https://githu
 
 ## Anti Pattern
 
-Declaring a field that stores PII with `DataClassification = SystemMetadata` to silence the compiler warning. The field compiles but the platform now treats customer data as system metadata in telemetry, GDPR exports and admin reports.
+Classifying a customer's secondary email address as `SystemMetadata` misdescribes customer content. If the field inherits that value from its declaring table, identify the table default and the email stored in the field: the defect is an inappropriate inherited value, not a missing declaration.
 
 See sample: [`data-classification-required-on-pii-fields.bad.al`](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/privacy/data-classification-required-on-pii-fields.bad.al).
 
@@ -108,4 +110,4 @@ See sample: [`data-classification-required-on-pii-fields.bad.al`](https://github
 
 ---
 
-From microsoft/BCQuality at a4593a1, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).
+From microsoft/BCQuality at 1fee36f, MIT License, Copyright (c) 2026 Microsoft Corporation ([license](../../../LICENSE-BCQuality.txt)).

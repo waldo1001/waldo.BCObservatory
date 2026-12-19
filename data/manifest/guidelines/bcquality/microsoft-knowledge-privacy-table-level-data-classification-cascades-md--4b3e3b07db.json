@@ -7,19 +7,19 @@
   "url": "https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/privacy/table-level-data-classification-cascades.md",
   "published_at": "2026-12-18T09:54:45.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-29T21:28:50.318Z",
-      "blob": "f41dc11fd6862a2a1c3d2aabf786a573ee0d95c3",
-      "words": 281,
+      "at": "2026-12-19T00:13:51.645Z",
+      "blob": "c37b9a8b85562e44397d59ddc5899c882b73c1e7",
+      "words": 264,
       "forms": 0
     },
     "published": {
-      "at": "2026-10-29T21:28:50.452Z",
+      "at": "2026-12-19T00:13:53.388Z",
       "path": "content/guidelines/microsoft/knowledge/privacy/table-level-data-classification-cascades.md"
     }
   },
@@ -29,7 +29,7 @@
   "meta": {
     "repo": "microsoft/BCQuality",
     "path": "microsoft/knowledge/privacy/table-level-data-classification-cascades.md",
-    "description": "A valid table-level DataClassification is the effective default for the Normal fields declared inside that table object when they do not declare their own value, and AppSourceCop AS0016 accepts those fields rather than reporting them as unclassified.",
+    "description": "A Normal field declared directly on a table inherits its explicitly declared DataClassification unless the field overrides it. A Normal field added by a tableextension does not inherit the target table's value. FlowFields and FlowFilters are a separate case.",
     "ms_date": null,
     "ms_topic": null,
     "search_form": [],
@@ -43,9 +43,12 @@
       "false-positive"
     ],
     "ai_usage": null,
-    "words": 281,
+    "words": 264,
     "identifiers": [
-      "DataClassification"
+      "DataClassification",
+      "CustomerContent",
+      "ToBeClassified",
+      "AS0016"
     ],
     "identifiers_rule": 2,
     "bcq": {
@@ -72,11 +75,11 @@
         "all"
       ],
       "kind": "rule",
-      "summary": "A valid table-level DataClassification is the effective default for the Normal fields declared inside that table object when they do not declare their own value, and AppSourceCop AS0016 accepts those fields rather than reporting them as unclassified."
+      "summary": "A Normal field declared directly on a table inherits its explicitly declared DataClassification unless the field overrides it. A Normal field added by a tableextension does not inherit the target table's value. FlowFields and FlowFilters are a separate case."
     },
     "bcq_rule": 1
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "f41dc11fd6862a2a1c3d2aabf786a573ee0d95c3"
+  "output_hash": "c37b9a8b85562e44397d59ddc5899c882b73c1e7"
 }

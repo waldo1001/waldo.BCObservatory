@@ -1,12 +1,12 @@
 {
   "item_id": "docs/learn-devitpro/dev-itpro/developer/devenv-troubleshooting-overview.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-troubleshooting-overview",
-  "title": "Troubleshooting tools and guides overview",
-  "blob": "4abc450c1e0a5898eb491c43e96707bfc7dd6a73",
-  "summary": "Troubleshooting tools guide provides resources for gathering information, identifying causes, and implementing solutions for Business Central issues using client tools, AL profiling, snapshot debugging, and telemetry.",
+  "title": "Business Central Troubleshooting Tools and Guides",
+  "blob": "0b2b983a38ddf3544ee6cfc905ee338bc1a06926",
+  "summary": "Overview of Business Central troubleshooting tools and guides for gathering information, identifying causes, and implementing solutions across client tools, AL debugging, and telemetry-based approaches.",
   "systems": [
-    "administration",
     "development",
+    "administration",
     "platform"
   ],
   "topics": [
@@ -14,19 +14,19 @@
     "debugging",
     "telemetry",
     "performance",
-    "error analysis",
+    "error diagnosis",
     "profiling"
   ],
   "objects": [],
   "features": [
-    "Error dialog inspection",
+    "Error dialog copy details",
     "Page Inspector",
     "Event Recorder",
     "Database locks",
     "Performance Profiler",
     "AL Profiler",
-    "snapshot debugging",
-    "telemetry analysis"
+    "Snapshot debugging",
+    "Azure Application Insights telemetry"
   ],
   "versions": [],
   "parts": 1,
@@ -35,8 +35,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.007447,
-      "pages_in_call": 5
+      "cost_usd": 0.004525,
+      "pages_in_call": 1
     }
   ]
 }

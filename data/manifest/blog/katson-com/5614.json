@@ -7,13 +7,39 @@
   "url": "https://katson.com/copilots-agents-bc-6-room-3-is-overbooked-please-fix-it/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=copilots-agents-bc-6-room-3-is-overbooked-please-fix-it",
   "published_at": "2026-12-18T01:00:00.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:13:49.448Z",
+      "path": "vault:posts/katson-com/5614.md",
+      "words": 1627
+    },
+    "extracted": {
+      "at": "2026-12-19T00:14:07.276Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.012369
+    },
+    "summarized": {
+      "at": "2026-12-19T00:14:07.277Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-19T00:14:07.278Z"
+    },
+    "published": {
+      "at": "2026-12-19T00:14:07.293Z",
+      "path": "content/posts/katson-com/5614.md"
     }
   },
   "input_hash": null,
   "attempts": 0,
-  "flags": []
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ee902afd758512a11af42814953a760a203ab8a0332a5bcc329af572e746993a"
 }

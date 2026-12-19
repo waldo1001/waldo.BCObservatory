@@ -2,8 +2,8 @@
   "item_id": "docs/learn-smb-docs/business-central/subcontract-order.md",
   "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-order",
   "title": "Order subcontracting",
-  "blob": "35906c9a55bc459065ccbf759a3483dbb76b3764",
-  "summary": "Create and manage subcontracting purchase orders from production order routings, either directly or through a worksheet, with support for comments, attachments, WIP tracking, and cost posting.",
+  "blob": "5150aeaedfbc21a66bcdadbaa28a8b51d71b7930",
+  "summary": "Order subcontracting enables creation of purchase orders for outsourced manufacturing operations directly from production orders or via the subcontracting worksheet, with options to receive, track, and invoice subcontracted work.",
   "systems": [
     "manufacturing",
     "purchasing",
@@ -11,22 +11,48 @@
   ],
   "topics": [
     "subcontracting",
-    "purchase orders",
     "production orders",
-    "routing operations",
-    "cost accounting",
-    "warehouse receipts"
-  ],
-  "objects": [],
-  "features": [
-    "subcontracting purchase orders",
-    "routing operations",
-    "subcontracting worksheet",
-    "inventory put-away",
+    "purchase orders",
+    "manufacturing operations",
     "warehouse receipts",
-    "capacity ledger",
-    "direct costs",
-    "undo receipts"
+    "item tracking",
+    "invoicing"
+  ],
+  "objects": [
+    {
+      "type": "page",
+      "name": "Released Production Orders"
+    },
+    {
+      "type": "page",
+      "name": "Subcontracting Worksheets"
+    },
+    {
+      "type": "page",
+      "name": "Purchase Orders"
+    },
+    {
+      "type": "page",
+      "name": "Posted Purchase Receipts"
+    },
+    {
+      "type": "page",
+      "name": "Warehouse Receipt"
+    },
+    {
+      "type": "page",
+      "name": "Item Tracking Lines"
+    }
+  ],
+  "features": [
+    "Create subcontracting purchase orders from production order routing",
+    "Subcontracting worksheet with batch operations",
+    "Calculate Subcontracts action",
+    "Carry Out Action Message action",
+    "Subcontracting Details FactBox",
+    "Print Subcontractor Dispatching List",
+    "Undo subcontracting receipts",
+    "Get Receipt Lines for separate invoicing"
   ],
   "versions": [],
   "parts": 1,
@@ -35,8 +61,8 @@
     {
       "model": "claude-haiku-4-5-20251001",
       "cached": false,
-      "cost_usd": 0.01081,
-      "pages_in_call": 5
+      "cost_usd": 0.012457,
+      "pages_in_call": 1
     }
   ]
 }

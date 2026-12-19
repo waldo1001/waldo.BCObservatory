@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14835",
+  "number": 14835,
+  "title": "[Main] -Tax modifications under Purchase Statistics page are not kept in the Canadian version.",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "purchasing"
+  ],
+  "summary": "Fixed a bug where tax modifications on the Purchase Statistics page were not retained in the Canadian version when opened from a new purchase invoice before saving.",
+  "key_points": [
+    "Tax Area Code changes now properly trigger a recalculation of which Statistics page is shown",
+    "Moved the flag update from OnOpenPage to OnAfterGetCurrRecord on both page 51 and page 9308",
+    "The correct sales-tax-specific Statistics page now appears immediately after entering a Tax Area Code",
+    "On list pages, the correct Statistics action is now visible based on the selected row's tax area",
+    "Added regression test to prevent recurrence"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing"
+  ],
+  "quote": "Tax modifications under Purchase Statistics page are not kept in the Canadian version.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003274,
+    "changes_in_call": 2
+  }
+}

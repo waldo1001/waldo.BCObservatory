@@ -1,0 +1,41 @@
+{
+  "item_id": "docs/learn-devitpro/dev-itpro/administration/troubleshoot-slow-server-startup.md",
+  "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/troubleshoot-slow-server-startup",
+  "title": "Business Central Server Startup Stuck in StartPending",
+  "blob": "e03a290ddcc67dad135979c77f58aa34da861218",
+  "summary": "Troubleshoot Business Central Server startup delays when it stays in StartPending state. Check server configuration and SQL connectivity first, then investigate antivirus scanning of assembly-cache folders using performance analyzers and temporary diagnostic tests.",
+  "systems": [
+    "administration",
+    "platform",
+    "development"
+  ],
+  "topics": [
+    "server startup",
+    "troubleshooting",
+    "antivirus scanning",
+    "assembly cache",
+    "sql configuration",
+    "diagnostics"
+  ],
+  "objects": [],
+  "features": [
+    "Get-NAVServerInstance command",
+    "Get-NAVServerConfiguration command",
+    "Get-NAVAppInfo command",
+    "assembly-cache folder management",
+    "Microsoft Defender Antivirus performance analyzer",
+    "cloud-delivered protection configuration",
+    "antivirus folder exclusions"
+  ],
+  "versions": [],
+  "parts": 1,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.004748,
+      "pages_in_call": 1
+    }
+  ]
+}

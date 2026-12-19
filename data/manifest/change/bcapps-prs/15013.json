@@ -6,7 +6,7 @@
   "title": "Deliverable 660642: Handle Receipt number required vs. no receipt",
   "url": "https://github.com/microsoft/BCApps/pull/15013",
   "published_at": "2026-12-15T14:14:15Z",
-  "state": "extracted",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -25,6 +25,16 @@
       "kind": "fix",
       "behavior": true,
       "cost_usd": 0.003897
+    },
+    "linked": {
+      "at": "2026-12-19T00:13:29.099Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "194aaea836aeda93b83a145df699a301ed7038f1"
+    },
+    "published": {
+      "at": "2026-12-19T00:13:29.105Z",
+      "path": "content/changes/bcapps/15013.md"
     }
   },
   "input_hash": "f8057795a0c6b0b5ebf7f634414a69f15f4df8c3:c1",
@@ -47,5 +57,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "52facca99fe5bcacab0f1b9fc0531d302e3d44d819d4990da52a5c31488747aa"
+  "output_hash": "843e4653d7cabfa341e0018bf3ed92f1a7b12a49489c367eb0eace794b993e6d"
 }

@@ -3,14 +3,39 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "troubleshoot slow server startup",
+  "title": "Business Central Server Startup Stuck in StartPending",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/troubleshoot-slow-server-startup",
   "published_at": "2026-12-18T10:12:25.000Z",
   "language": "en",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:13:42.226Z",
+      "blob": "e03a290ddcc67dad135979c77f58aa34da861218",
+      "words": 1065,
+      "forms": 0
+    },
+    "extracted": {
+      "at": "2026-12-19T00:13:50.926Z",
+      "prompt": "extract-docs@1",
+      "parts": 1,
+      "objects": 0,
+      "cost_usd": 0.004748
+    },
+    "summarized": {
+      "at": "2026-12-19T00:13:50.927Z",
+      "from": "extract-docs"
+    },
+    "linked": {
+      "at": "2026-12-19T00:13:50.928Z",
+      "via": "topic hubs"
+    },
+    "published": {
+      "at": "2026-12-19T00:13:50.929Z",
+      "page": false
     }
   },
   "input_hash": "e03a290ddcc67dad135979c77f58aa34da861218",
@@ -18,6 +43,32 @@
   "flags": [],
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
-    "path": "dev-itpro/administration/troubleshoot-slow-server-startup.md"
-  }
+    "path": "dev-itpro/administration/troubleshoot-slow-server-startup.md",
+    "description": "Troubleshoot Business Central Server stuck in StartPending on-premises. Check SQL settings and safely investigate antivirus-related startup delays.",
+    "ms_date": "2026-12-16",
+    "ms_topic": "troubleshooting",
+    "search_form": [],
+    "keywords": [
+      "StartPending",
+      "slow startup",
+      "server startup",
+      "connection refused",
+      "antivirus",
+      "Microsoft Defender",
+      "assembly cache",
+      "on-premises"
+    ],
+    "ai_usage": "ai-assisted",
+    "words": 1065,
+    "identifiers": [
+      "StartPending",
+      "DatabaseServer",
+      "DatabaseInstance",
+      "DatabaseName"
+    ],
+    "identifiers_rule": 2
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "84f3ace3b30547c96ed293039ef7632bc4a11d82a76920ed118c15147085f1af"
 }

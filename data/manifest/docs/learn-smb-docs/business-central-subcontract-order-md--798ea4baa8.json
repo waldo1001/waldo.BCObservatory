@@ -7,34 +7,34 @@
   "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-order",
   "published_at": "2026-12-18T14:17:51.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:19.312Z",
-      "blob": "35906c9a55bc459065ccbf759a3483dbb76b3764",
-      "words": 2008,
+      "at": "2026-12-19T00:13:29.111Z",
+      "blob": "5150aeaedfbc21a66bcdadbaa28a8b51d71b7930",
+      "words": 2270,
       "forms": 4
     },
     "extracted": {
-      "at": "2026-10-06T14:01:40.445Z",
+      "at": "2026-12-19T00:13:40.708Z",
       "prompt": "extract-docs@1",
       "parts": 1,
-      "objects": 0,
-      "cost_usd": 0.01081
+      "objects": 6,
+      "cost_usd": 0.012457
     },
     "summarized": {
-      "at": "2026-10-06T14:01:40.448Z",
+      "at": "2026-12-19T00:13:40.709Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T14:01:40.448Z",
+      "at": "2026-12-19T00:13:40.710Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T14:01:40.448Z",
+      "at": "2026-12-19T00:13:40.711Z",
       "page": false
     }
   },
@@ -44,8 +44,8 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-docs",
     "path": "business-central/subcontract-order.md",
-    "description": "Learn how to create subcontracting purchase orders from production orders or by using the subcontracting worksheet, and how to print dispatch lists.",
-    "ms_date": "2026-09-04",
+    "description": "Learn how to create, receive, and invoice subcontracting purchase orders, print dispatch lists, and undo receipts.",
+    "ms_date": "2026-12-18",
     "ms_topic": "how-to",
     "search_form": [
       {
@@ -76,12 +76,12 @@
       "dispatch list",
       "worksheet"
     ],
-    "ai_usage": null,
-    "words": 2008,
+    "ai_usage": "ai-assisted",
+    "words": 2270,
     "identifiers": [],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "1be7dde5b266a6232588bb219440052f09f196c754d8c949fe57bc2575becd65"
+  "output_hash": "d5ba9117d361e2f75cbbc67c15ad1109d6cc3bf61b895a956a279e8dcd4a9b95"
 }

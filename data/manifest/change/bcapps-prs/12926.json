@@ -6,7 +6,7 @@
   "title": "Re-land native HttpClient for OCR Service Mgt. and obsolete Http Web Request Mgt.",
   "url": "https://github.com/microsoft/BCApps/pull/12926",
   "published_at": "2026-12-15T14:32:29Z",
-  "state": "extracted",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -25,6 +25,16 @@
       "kind": "refactor",
       "behavior": false,
       "cost_usd": 0.003897
+    },
+    "linked": {
+      "at": "2026-12-19T00:13:28.840Z",
+      "objects": 2,
+      "unjoined": 1,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-19T00:13:28.848Z",
+      "path": "content/changes/bcapps/12926.md"
     }
   },
   "input_hash": "8dfcb6eebeb0ed7c5f9bf96d4799f7c9fcce94e8:c1",
@@ -46,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "602a295cf0bfe6240537689b97b771f068886832ce3fb2777148c9e673fc9f5e"
+  "output_hash": "2cfb9cb22764e42028b7ea1c1eadf1b987dc68bb6ec98d2d6ccfac8230f98469"
 }

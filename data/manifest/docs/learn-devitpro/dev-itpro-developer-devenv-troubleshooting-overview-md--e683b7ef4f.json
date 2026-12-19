@@ -3,38 +3,38 @@
   "pillar": "docs",
   "source": "learn-devitpro",
   "tier": "official",
-  "title": "Troubleshooting tools and guides overview",
+  "title": "Business Central Troubleshooting Tools and Guides",
   "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-troubleshooting-overview",
   "published_at": "2026-12-18T10:12:25.000Z",
   "language": "en",
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-10-06T12:26:18.350Z",
-      "blob": "4abc450c1e0a5898eb491c43e96707bfc7dd6a73",
-      "words": 581,
+      "at": "2026-12-19T00:13:52.905Z",
+      "blob": "0b2b983a38ddf3544ee6cfc905ee338bc1a06926",
+      "words": 612,
       "forms": 0
     },
     "extracted": {
-      "at": "2026-10-06T13:34:46.166Z",
+      "at": "2026-12-19T00:14:00.291Z",
       "prompt": "extract-docs@1",
       "parts": 1,
       "objects": 0,
-      "cost_usd": 0.007447
+      "cost_usd": 0.004525
     },
     "summarized": {
-      "at": "2026-10-06T13:34:46.186Z",
+      "at": "2026-12-19T00:14:00.292Z",
       "from": "extract-docs"
     },
     "linked": {
-      "at": "2026-10-06T13:34:46.187Z",
+      "at": "2026-12-19T00:14:00.293Z",
       "via": "topic hubs"
     },
     "published": {
-      "at": "2026-10-06T13:34:46.187Z",
+      "at": "2026-12-19T00:14:00.294Z",
       "page": false
     }
   },
@@ -44,17 +44,19 @@
   "meta": {
     "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
     "path": "dev-itpro/developer/devenv-troubleshooting-overview.md",
-    "description": "An overview of tools and processes that help troubleshoot issues in Business Central.",
-    "ms_date": "2026-09-18",
+    "description": "Find Business Central troubleshooting tools and guides to diagnose client errors, slow on-premises startup, performance issues, and web service failures.",
+    "ms_date": "2026-12-16",
     "ms_topic": "overview",
     "search_form": [],
     "keywords": [],
-    "ai_usage": null,
-    "words": 581,
-    "identifiers": [],
+    "ai_usage": "ai-assisted",
+    "words": 612,
+    "identifiers": [
+      "StartPending"
+    ],
     "identifiers_rule": 2
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "857282fe42f1674d2a86879eec976344f247c554e65ca058606cb8d70e895384"
+  "output_hash": "81b4446f6d1681c7d2775c8e9081fe92c219bcc05d5185f17deb4eeba97d756b"
 }

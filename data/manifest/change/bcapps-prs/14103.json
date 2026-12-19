@@ -6,10 +6,18 @@
   "title": "[Main] - Bug 656401: [Expense Agent] Canceling a posted expense report does not add an activity-history event",
   "url": "https://github.com/microsoft/BCApps/pull/14103",
   "published_at": "2026-12-18T16:53:01Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-19T00:13:41.032Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 3,
+      "objects": 3,
+      "unjoined": 0
     }
   },
   "input_hash": "2edec09732214e873e6e41b59d3a842b56cbec16:c1",
@@ -29,5 +37,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug 656401 expense agent canceling a posted expense report does not add an activity history event"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "18ef2b0b454d996d32dc3e51247ee79a241dace7eab3b09cb57d3fe53751762c"
 }
