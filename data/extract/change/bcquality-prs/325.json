@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcquality-prs/325",
+  "number": 325,
+  "title": "Clarify company selection after Reset and test intentional remote reads",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "New security article clarifies how to distinguish legitimate cross-company lookups from unauthorized data exposure after ChangeCompany and Reset calls.",
+  "key_points": [
+    "Distinguishes unintended partner lookups from legitimate ones by analyzing entitlements",
+    "Requires checking intended company, actual company and recipient access rights",
+    "Recommends restoring current company using ChangeCompany before Reset",
+    "Applies to company-specific tables across BC versions",
+    "Includes examples of correct and incorrect patterns with evaluation registration"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "administration"
+  ],
+  "quote": "A service account can legitimately check eligibility in a partner company while the receiving portal is entitled to current-company names only.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003129,
+    "changes_in_call": 6
+  }
+}

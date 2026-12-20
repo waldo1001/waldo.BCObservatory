@@ -1,0 +1,36 @@
+{
+  "item_id": "change/bcapps-prs/15473",
+  "number": 15473,
+  "title": "Slice 574064: Add a Manufacturing category to Manual Setup",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "administration",
+    "manufacturing",
+    "development",
+    "platform"
+  ],
+  "summary": "A shared Manufacturing category is now available in Manual Setup so extensions can group manufacturing-related setup pages without creating their own categories.",
+  "key_points": [
+    "Added Manufacturing category to Manual Setup enum extension",
+    "Moved Report Selection - Production and Subcontracting App to new category from General and Uncategorized",
+    "Per-company upgrades move all matching registration versions in place",
+    "New ChangeManualSetupCategory method filters by app, page and previous category",
+    "Existing registration APIs and category numbers unchanged"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "administration"
+  ],
+  "quote": "Add a shared Manufacturing category to Manual Setup so extensions can group manufacturing pages without defining their own category.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003219,
+    "changes_in_call": 6
+  }
+}

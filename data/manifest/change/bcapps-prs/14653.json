@@ -6,7 +6,7 @@
   "title": "[main] Bug 654803 [Subcontracting] Changing vendor unexpectedly resets the worksheet Due Date",
   "url": "https://github.com/microsoft/BCApps/pull/14653",
   "published_at": "2026-12-18T14:23:07Z",
-  "state": "fetched",
+  "state": "extracted",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
@@ -18,6 +18,13 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-20T00:12:29.309Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003219
     }
   },
   "input_hash": "b7b193dd92bafbe2e65db5b93a2ab5d1108730cc:c1",
@@ -40,5 +47,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "0c890235232d7c09a294b8b4bde4e06fb95b6c2fc18d36ff62f91b485c2abcb4"
+  "output_hash": "74a2fab32445e823a5380764faec356963365a75966e46e420c6c2ffbc04d806"
 }

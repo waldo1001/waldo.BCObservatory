@@ -6,14 +6,22 @@
   "title": "[Expense Agent] Fix corporate card navigation, creation, and validity",
   "url": "https://github.com/microsoft/BCApps/pull/15389",
   "published_at": "2026-12-18T14:00:06Z",
-  "state": "discovered",
+  "state": "fetched",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
+    },
+    "fetched": {
+      "at": "2026-12-20T00:12:15.208Z",
+      "change_class": "code",
+      "files": 19,
+      "al": 16,
+      "objects": 13,
+      "unjoined": 3
     }
   },
   "input_hash": "1d4f3ffd875f92f93d917c5c4f1535923e0acd89:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 15389,
@@ -30,6 +38,7 @@
     "community_contribution": false,
     "title_key": "expense agent fix corporate card navigation creation and validity"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-19T02:14:51.646Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4475daed608ee00d14713e5e6106f9b41f703b2e584bb4c7b5c033bd7bf67026"
 }

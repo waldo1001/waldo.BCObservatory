@@ -1,0 +1,30 @@
+{
+  "item_id": "change/bcapps-prs/15531",
+  "number": 15531,
+  "title": "[Subscription Billing] HTML-encode the text in Text Viewer",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "Text Viewer in Subscription Billing now HTML-encodes text content to display markup literally instead of rendering it as HTML elements.",
+  "key_points": [
+    "Content HTML-encoded before display in textarea using Type Helper.HtmlEncode",
+    "Prevents HTML markup in texts from being interpreted as elements",
+    "Retrieved text remains unchanged; textarea decoding preserves original content"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "Text that contained HTML markup was therefore interpreted instead of shown.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003496,
+    "changes_in_call": 6
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "item_id": "change/bcquality-prs/326",
+  "number": 326,
+  "title": "Isolate the version-check defect in the upgrade example",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "The upgrade-tags example now isolates its version-check defect by dispatching from OnUpgradePerCompany to per-feature helpers, removing unintended secondary findings.",
+  "key_points": [
+    "Refactored version-check example to use helper dispatch pattern instead of inline decisions",
+    "Preserves the intended upgrade-tag violation while removing legitimate secondary findings",
+    "Helpers ensure feature A is called on 13-to-15 upgrade and both A and B on staged 13-14-15 path",
+    "Passes changed-path fixture and review contract checks",
+    "No business logic changes to documented defect"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003219,
+    "changes_in_call": 6
+  }
+}

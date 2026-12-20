@@ -1,0 +1,30 @@
+{
+  "item_id": "change/bcapps-prs/14880",
+  "number": 14880,
+  "title": "[E-Documents] XRechnung: Export the deliver-to party name (BT-70)",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "XRechnung export now includes the deliver-to party name in the XML output, matching ZUGFeRD export behavior and enabling recipient identification for goods shipped to different locations.",
+  "key_points": [
+    "Exports deliver-to party name (BT-70) in cac:Delivery/cac:DeliveryParty/cac:PartyName/cbc:Name element",
+    "Service documents covered by same change, using copied Ship-to fields",
+    "Delivery section now exports with only party name when no address details exist"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003496,
+    "changes_in_call": 6
+  }
+}

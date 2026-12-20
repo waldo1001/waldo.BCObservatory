@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14103",
+  "number": 14103,
+  "title": "[Main] - Bug 656401: [Expense Agent] Canceling a posted expense report does not add an activity-history event",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Posted expense reports can now be cancelled with an activity-history entry showing the cancellation by the Business Central user.",
+  "key_points": [
+    "Added Canceled event type to expense activity log enum",
+    "LogPostedExpenseReportCanceledEvent creates one Canceled entry with the original subject and BC user as actor",
+    "Reports without prior history receive no entry; repeat or failed cancellations log nothing",
+    "Two new tests confirm single Canceled entry appears and history is preserved",
+    "No schema or public API changes; low risk additive change"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003219,
+    "changes_in_call": 6
+  }
+}

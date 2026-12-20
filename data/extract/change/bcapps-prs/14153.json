@@ -1,0 +1,30 @@
+{
+  "item_id": "change/bcapps-prs/14153",
+  "number": 14153,
+  "title": "Issue 14151 fabric mirroring continues old workspace",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "development"
+  ],
+  "summary": "Fabric mirroring now properly resets the export connection when users select a different destination workspace, preventing continued exports to the original location.",
+  "key_points": [
+    "Destination changes in setup page, wizard, and API now explicitly reset the export connection",
+    "New test coverage for setup UI and API endpoint behaviors",
+    "Addresses inconsistent handling of workspace selection across setup interfaces"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003496,
+    "changes_in_call": 6
+  }
+}

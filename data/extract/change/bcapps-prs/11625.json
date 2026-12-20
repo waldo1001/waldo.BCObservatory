@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/11625",
+  "number": 11625,
+  "title": "feat: Add new event",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "A new event was added to the Sales Advance Letter creation report to allow skipping confirmation dialogs during automatic web order processing.",
+  "key_points": [
+    "New event enables suppression of confirmations during Sales Advance Header creation",
+    "Supports automatic processing of web orders without user interaction",
+    "Added to report 31012 in the Czech localization module",
+    "Maintains existing functionality with optional event handling"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "Our module works with web orders and this require skip confirmations during Sales Advance Header create.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003129,
+    "changes_in_call": 6
+  }
+}

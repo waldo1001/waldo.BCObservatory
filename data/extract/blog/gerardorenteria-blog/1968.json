@@ -4,35 +4,42 @@
   "title": "Visual Studio Code – versions",
   "source": "gerardorenteria-blog",
   "published_at": "2026-11-11T16:52:00.000Z",
-  "words": 13699,
-  "summary": "Summary withheld: an Opus review found that the machine-written summary did not match the post. Read the original post.",
-  "key_points": [],
+  "words": 13728,
+  "summary": "Visual Studio Code version release highlights from November 2026 backwards through November 2024, covering agent capabilities, Copilot features, chat improvements, and editor enhancements. Useful for developers tracking VS Code updates and new AI-assisted coding features.",
+  "key_points": [
+    "Agent functionality expanded with inbox mode, remote agents, automations, and session management across versions",
+    "Copilot integration evolved from basic chat to autonomous agent mode with model comparison and customization",
+    "Editor and chat UX improvements include canvases, integrated browser, terminals, and multi-window support",
+    "Local harness being deprecated in February 2027 in favor of Copilot harness",
+    "Version 1.146 (November 2026) latest with experimental inbox mode and preview chat windows"
+  ],
   "systems": [
     "development",
+    "copilot",
     "platform"
   ],
   "topics": [
-    "visual studio code",
+    "vs code",
     "agents",
     "copilot",
-    "ai development",
+    "ai",
+    "chat",
     "editor",
-    "release notes",
-    "ai features",
+    "version history",
     "development tools"
   ],
   "objects": [],
   "features": [
-    "Agent Sessions",
-    "Copilot Fusion",
-    "Model Comparison",
-    "Inbox Mode",
-    "Chat Windows",
-    "Remote Agents",
+    "Agent sessions",
+    "Copilot harness",
+    "Model comparison",
+    "Inbox mode",
+    "Chat windows",
+    "Remote agents",
     "Automations",
-    "Computer Use",
-    "Image Generation",
-    "Voice Mode"
+    "Integrated browser",
+    "Canvases",
+    "Agent plugins"
   ],
   "versions": [
     "1.146",
@@ -48,15 +55,15 @@
   "quotes": [
     {
       "text": "Move to the Copilot harness before the Local harness is removed in February 2027.",
-      "why_it_matters": "Indicates a deprecation timeline for developers to update their development environments"
+      "why_it_matters": "Critical deprecation deadline for developers currently using the local harness"
     },
     {
-      "text": "Let Copilot choose and orchestrate models, or compare models side by side.",
-      "why_it_matters": "Describes key AI capability for developers to leverage multiple language models in a single workflow"
+      "text": "Agent mode is available in VS Code Stable. Enable it by setting chat.agent.enabled",
+      "why_it_matters": "Marks the transition of autonomous agent capabilities from preview to general availability"
     },
     {
-      "text": "Let agents use desktop apps on your computer.",
-      "why_it_matters": "Represents significant expansion of agent capabilities beyond code editing into system automation"
+      "text": "This series was archived in December 2026 and is no longer updated.",
+      "why_it_matters": "Indicates this post serves as a historical reference rather than active release tracking"
     }
   ],
   "trimmed_for_policy": 0,
@@ -64,7 +71,7 @@
   "llm": {
     "model": "claude-haiku-4-5-20251001",
     "cached": false,
-    "cost_usd": 0.021674,
+    "cost_usd": 0.021651,
     "posts_in_call": 1
   }
 }

@@ -6,7 +6,7 @@
   "title": "Clarify transaction boundaries and retry safety for upgrade tags",
   "url": "https://github.com/microsoft/BCQuality/pull/322",
   "published_at": "2026-12-18T09:54:53Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
@@ -18,6 +18,23 @@
       "al": 2,
       "objects": 0,
       "unjoined": 2
+    },
+    "extracted": {
+      "at": "2026-12-20T00:12:24.043Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.003129
+    },
+    "linked": {
+      "at": "2026-12-20T00:12:26.900Z",
+      "objects": 0,
+      "unjoined": 2,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-20T00:12:28.097Z",
+      "path": "content/changes/bcquality/322.md"
     }
   },
   "input_hash": "a50d86141b129126f503962184959730629b2490:c1",
@@ -37,5 +54,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "61db25f61c6ca2171fc4e76896aaa632ba49c7f4eb32ed36ed06565e2270b9d4"
+  "output_hash": "2d6ff677e593d981e6e44e330a6b561521a6de9b4d88a8fd261a6bb82b11c431"
 }

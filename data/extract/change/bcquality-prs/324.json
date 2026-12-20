@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcquality-prs/324",
+  "number": 324,
+  "title": "Check the original row version when saving a detached AL edit",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "New data-modeling article instructs developers to verify the original row version when saving detached edits to prevent applying stale changes after concurrent updates.",
+  "key_points": [
+    "Covers explicit reject-on-change contract for detached record edits",
+    "Requires saving and checking original SystemId and SystemRowVersion before modification",
+    "Addresses concurrency issues when another session modifies the same row",
+    "Targets BC 22 and later using instance-level ReadIsolation",
+    "Includes examples of correct and incorrect patterns with evaluation registration"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "platform"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003129,
+    "changes_in_call": 6
+  }
+}

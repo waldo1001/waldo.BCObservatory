@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14653",
+  "number": 14653,
+  "title": "[main] Bug 654803 [Subcontracting] Changing vendor unexpectedly resets the worksheet Due Date",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "Changing a vendor in a subcontracting worksheet no longer unexpectedly resets the Due Date field.",
+  "key_points": [
+    "Fixed vendor change logic in subcontracting worksheet handling",
+    "Due Date is now preserved when updating vendor information",
+    "Added tests to verify Due Date retention after vendor changes",
+    "Low-risk correction to field persistence behavior"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing",
+    "manufacturing"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003219,
+    "changes_in_call": 6
+  }
+}

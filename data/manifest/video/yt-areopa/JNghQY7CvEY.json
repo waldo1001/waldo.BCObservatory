@@ -1,0 +1,44 @@
+{
+  "id": "video/yt-areopa/JNghQY7CvEY",
+  "pillar": "video",
+  "source": "yt-areopa",
+  "tier": "community",
+  "title": "20261217 - External - Co nowego w Business Central Wave 2 2026 (Business Central Polish Community)",
+  "url": "https://www.youtube.com/watch?v=JNghQY7CvEY",
+  "published_at": "2026-12-19T14:10:44.000Z",
+  "language": "en",
+  "state": "captioned",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-20T00:11:39.830Z"
+    },
+    "fetched": {
+      "at": "2026-12-20T00:12:06.421Z",
+      "captions": "auto:en-orig",
+      "duration_s": 4219
+    },
+    "captioned": {
+      "at": "2026-12-20T00:12:13.905Z",
+      "path": "vault:captions/community/yt-areopa/JNghQY7CvEY.vtt",
+      "vtt_sha256": "249a8f61745ef2020c3409875b96e5fdfdb11510364167c96d4eee7a29614e6b",
+      "segments": 318,
+      "words": 9221,
+      "lang": "en-orig",
+      "kind": "auto"
+    }
+  },
+  "input_hash": null,
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "channel_id": "UCWL0RbbT6ILzzCd6Ix7t0AQ",
+    "duration_s": 4219,
+    "captions_track": {
+      "kind": "auto",
+      "lang": "en-orig"
+    }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "249a8f61745ef2020c3409875b96e5fdfdb11510364167c96d4eee7a29614e6b"
+}

@@ -1,0 +1,340 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15389,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15389",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-18T14:00:06Z",
+  "merge_commit_sha": "1d4f3ffd875f92f93d917c5c4f1535923e0acd89",
+  "author": "Alexander-Ya",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[Expense Agent] Fix corporate card navigation, creation, and validity",
+  "body_hash": "9828aee1fb4c3c9106351ee2caceeb0e08a85af63f31cf161793ed984f6a9e9b",
+  "fixes_issues": [],
+  "work_items": [
+    665172,
+    665180,
+    665181
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/ExpenseCorporateCardsAPI.Page.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Common/Extensions/ExpenseEmployeeCard.PageExt.al",
+      "status": "added",
+      "additions": 39,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Common/Extensions/ExpenseEmployeeList.PageExt.al",
+      "status": "added",
+      "additions": 39,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EACorpCardPostImportOrch.Codeunit.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EACorpCardSelectionMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 20,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EACorpCardValidateMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 42,
+      "deletions": 10,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Pages/EACorpCardCard.Page.al",
+      "status": "modified",
+      "additions": 63,
+      "deletions": 10,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Pages/EACorpCardDetails.Page.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Pages/EACorpCardStatementTrans.Page.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Pages/EACorpCardTransList.Page.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCard.Table.al",
+      "status": "modified",
+      "additions": 91,
+      "deletions": 24,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardProvider.Table.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardTrans.Table.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/MasterData/Pages/ExpenseUsers.Page.al",
+      "status": "modified",
+      "additions": 16,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Pages/ExpenseAgentSetup.Page.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Tables/ExpenseAgentSetup.Table.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/EACorpCardResolutionTests.Codeunit.al",
+      "status": "modified",
+      "additions": 156,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/EACorpCardSelectionTests.Codeunit.al",
+      "status": "modified",
+      "additions": 168,
+      "deletions": 47,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/EACorpCardSelectionUITests.Codeunit.al",
+      "status": "modified",
+      "additions": 498,
+      "deletions": 11,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 19,
+    "additions": 1167,
+    "deletions": 127,
+    "al": 16
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/ExpenseCorporateCardsAPI.Page.al",
+        "status": "modified",
+        "key": "page/7451",
+        "type": "page",
+        "id": 7451,
+        "name": "Expense Corporate Cards API",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/7451"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EACorpCardPostImportOrch.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7423",
+        "type": "codeunit",
+        "id": 7423,
+        "name": "EA Corp Card Post Import Orch",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/7423"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EACorpCardSelectionMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7447",
+        "type": "codeunit",
+        "id": 7447,
+        "name": "EA Corp Card Selection Mgt",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/7447"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Codeunits/EACorpCardValidateMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7435",
+        "type": "codeunit",
+        "id": 7435,
+        "name": "EA Corp Card Validate Mgt",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/7435"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Pages/EACorpCardDetails.Page.al",
+        "status": "modified",
+        "key": "page/7436",
+        "type": "page",
+        "id": 7436,
+        "name": "EA Corp Card Details",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/7436"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Pages/EACorpCardStatementTrans.Page.al",
+        "status": "modified",
+        "key": "page/7446",
+        "type": "page",
+        "id": 7446,
+        "name": "EA Corp Card Statement Trans",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/7446"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Pages/EACorpCardTransList.Page.al",
+        "status": "modified",
+        "key": "page/7433",
+        "type": "page",
+        "id": 7433,
+        "name": "EA Corp Card Trans List",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/7433"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCard.Table.al",
+        "status": "modified",
+        "key": "table/7421",
+        "type": "table",
+        "id": 7421,
+        "name": "EA Corp Card",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "table/7421"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardProvider.Table.al",
+        "status": "modified",
+        "key": "table/7426",
+        "type": "table",
+        "id": 7426,
+        "name": "EA Corp Card Provider",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "table/7426"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCardTrans.Table.al",
+        "status": "modified",
+        "key": "table/7428",
+        "type": "table",
+        "id": 7428,
+        "name": "EA Corp Card Trans",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "table/7428"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/MasterData/Pages/ExpenseUsers.Page.al",
+        "status": "modified",
+        "key": "page/6951",
+        "type": "page",
+        "id": 6951,
+        "name": "Expense Users",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/6951"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Pages/ExpenseAgentSetup.Page.al",
+        "status": "modified",
+        "key": "page/6996",
+        "type": "page",
+        "id": 6996,
+        "name": "Expense Agent Setup",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/6996"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Tables/ExpenseAgentSetup.Table.al",
+        "status": "modified",
+        "key": "table/6930",
+        "type": "table",
+        "id": 6930,
+        "name": "Expense Agent Setup",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "table/6930"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Common/Extensions/ExpenseEmployeeCard.PageExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Common/Extensions/ExpenseEmployeeList.PageExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Pages/EACorpCardCard.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "ExpenseAgent"
+  ]
+}

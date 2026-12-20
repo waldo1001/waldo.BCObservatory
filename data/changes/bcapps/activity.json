@@ -1,6 +1,91 @@
 {
   "open": [
     {
+      "number": 15114,
+      "title": "Business Skills: add extension events for change validation and metadata",
+      "url": "https://github.com/microsoft/BCApps/pull/15114",
+      "base": "main",
+      "major": "30",
+      "author": "nikolakukrika",
+      "labels": [
+        "AL: Apps (W1)",
+        "AL: System Application",
+        "Team: Integrations"
+      ],
+      "draft": true,
+      "created_at": "2026-12-08T23:16:31Z",
+      "updated_at": "2026-12-19T23:51:50Z",
+      "community_contribution": false
+    },
+    {
+      "number": 12453,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 12892: Build ID 2859266",
+      "url": "https://github.com/microsoft/BCApps/pull/12453",
+      "base": "main",
+      "major": "30",
+      "author": "olprod",
+      "labels": [
+        "AL: Apps (W1)",
+        "Ownership: Needs Review",
+        "Team: Other"
+      ],
+      "draft": false,
+      "created_at": "2026-10-06T23:37:44Z",
+      "updated_at": "2026-12-19T23:37:41Z",
+      "community_contribution": false
+    },
+    {
+      "number": 9197,
+      "title": "Obsolete banking and payment functionality in FI BaseApp",
+      "url": "https://github.com/microsoft/BCApps/pull/9197",
+      "base": "main",
+      "major": "30",
+      "author": "ventselartur",
+      "labels": [
+        "AL: Apps (W1)",
+        "AL: System Application",
+        "Build: scripts & configs",
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-07-07T19:25:28Z",
+      "updated_at": "2026-12-19T23:34:17Z",
+      "community_contribution": false
+    },
+    {
+      "number": 12881,
+      "title": "Fix DST-aware date-time conversions",
+      "url": "https://github.com/microsoft/BCApps/pull/12881",
+      "base": "main",
+      "major": "30",
+      "author": "dominicstarkl",
+      "labels": [
+        "From Fork",
+        "Team: Integrations"
+      ],
+      "draft": false,
+      "created_at": "2026-10-15T07:38:08Z",
+      "updated_at": "2026-12-19T23:16:19Z",
+      "community_contribution": true
+    },
+    {
+      "number": 14885,
+      "title": "[E-Documents] XRechnung: Do not use the document no. and Pre-Assigned No. as order references",
+      "url": "https://github.com/microsoft/BCApps/pull/14885",
+      "base": "main",
+      "major": "30",
+      "author": "DanielGoehler",
+      "labels": [
+        "ADO: Sync",
+        "From Fork",
+        "Team: Integrations"
+      ],
+      "draft": false,
+      "created_at": "2026-12-03T14:13:58Z",
+      "updated_at": "2026-12-19T23:16:07Z",
+      "community_contribution": true
+    },
+    {
       "number": 14889,
       "title": "[E-Documents] XRechnung and ZUGFeRD: Take the buyer from the Bill-to customer",
       "url": "https://github.com/microsoft/BCApps/pull/14889",
@@ -14,8 +99,544 @@
       ],
       "draft": false,
       "created_at": "2026-12-03T14:44:23Z",
-      "updated_at": "2026-12-19T00:04:02Z",
+      "updated_at": "2026-12-19T23:15:54Z",
       "community_contribution": true
+    },
+    {
+      "number": 15590,
+      "title": "[Shopify] Fix payment terms for company and invoice exports",
+      "url": "https://github.com/microsoft/BCApps/pull/15590",
+      "base": "main",
+      "major": "30",
+      "author": "onbuyuka",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: Integrations"
+      ],
+      "draft": false,
+      "created_at": "2026-12-18T18:34:55Z",
+      "updated_at": "2026-12-19T23:15:42Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15593,
+      "title": "[Shopify] Preserve full product types and order names",
+      "url": "https://github.com/microsoft/BCApps/pull/15593",
+      "base": "main",
+      "major": "30",
+      "author": "onbuyuka",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: Integrations"
+      ],
+      "draft": false,
+      "created_at": "2026-12-18T19:39:19Z",
+      "updated_at": "2026-12-19T23:15:31Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15600,
+      "title": "[Shopify] Put failing refunds on hold after five attempts",
+      "url": "https://github.com/microsoft/BCApps/pull/15600",
+      "base": "main",
+      "major": "30",
+      "author": "onbuyuka",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: Integrations"
+      ],
+      "draft": false,
+      "created_at": "2026-12-18T22:23:09Z",
+      "updated_at": "2026-12-19T23:13:47Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15614,
+      "title": "[FI] Delocalize company identity and legal document reporting",
+      "url": "https://github.com/microsoft/BCApps/pull/15614",
+      "base": "main",
+      "major": "30",
+      "author": "djukicmilica",
+      "labels": [
+        "AL: Apps (W1)",
+        "Ownership: Needs Review",
+        "Team: Other"
+      ],
+      "draft": true,
+      "created_at": "2026-12-19T22:59:09Z",
+      "updated_at": "2026-12-19T23:04:31Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15510,
+      "title": "Bug 659213: [Subcontracting] Transfer order to subcontractor doesn't apply the SKU Flushing Method on Prod. Order Components",
+      "url": "https://github.com/microsoft/BCApps/pull/15510",
+      "base": "main",
+      "major": "30",
+      "author": "ChethanT",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-12-17T11:29:03Z",
+      "updated_at": "2026-12-19T22:59:34Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15521,
+      "title": "[GB] GovTalk: archive submissions without sender details and validate the endpoint",
+      "url": "https://github.com/microsoft/BCApps/pull/15521",
+      "base": "main",
+      "major": "30",
+      "author": "dcenic",
+      "labels": [
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-12-17T14:51:43Z",
+      "updated_at": "2026-12-19T22:15:07Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15567,
+      "title": "[Non-Deductible VAT] Add consolidation plan and WP02 fixtures",
+      "url": "https://github.com/microsoft/BCApps/pull/15567",
+      "base": "main",
+      "major": "30",
+      "author": "Alexander-Ya",
+      "labels": [
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-12-18T12:21:27Z",
+      "updated_at": "2026-12-19T20:13:50Z",
+      "community_contribution": false
+    },
+    {
+      "number": 12096,
+      "title": "Fix #11398: [IT] Print payment schedule on standard sales invoice",
+      "url": "https://github.com/microsoft/BCApps/pull/12096",
+      "base": "main",
+      "major": "30",
+      "author": "marcus905",
+      "labels": [
+        "From Fork",
+        "Ownership: Manual",
+        "Team: Finance",
+        "needs-approval"
+      ],
+      "draft": false,
+      "created_at": "2026-09-30T00:00:09Z",
+      "updated_at": "2026-12-19T20:13:47Z",
+      "community_contribution": true
+    },
+    {
+      "number": 14655,
+      "title": "Bug 654802: [Subcontracting] Changing worksheet vendor replaces the production location and leaves the routing subcontractor unchanged",
+      "url": "https://github.com/microsoft/BCApps/pull/14655",
+      "base": "main",
+      "major": "30",
+      "author": "ChethanT",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-11-27T13:19:50Z",
+      "updated_at": "2026-12-19T19:18:48Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15406,
+      "title": "[main] bug 663929 - Fix reopening and editing advance letter applications on posted purchase and sales invoices",
+      "url": "https://github.com/microsoft/BCApps/pull/15406",
+      "base": "main",
+      "major": "30",
+      "author": "DavidHolusa",
+      "labels": [
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-12-15T13:56:21Z",
+      "updated_at": "2026-12-19T14:31:31Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15582,
+      "title": "[MAIN] GST e-invoicing (IRN) not supported for RCM self-invoices (RCMDOM/RCMIMP)",
+      "url": "https://github.com/microsoft/BCApps/pull/15582",
+      "base": "main",
+      "major": "30",
+      "author": "Shikhverma",
+      "labels": [
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-12-18T13:54:03Z",
+      "updated_at": "2026-12-19T14:31:22Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15592,
+      "title": "[DE] Export structured payment discounts in BT-20 for XRechnung and ZUGFeRD",
+      "url": "https://github.com/microsoft/BCApps/pull/15592",
+      "base": "main",
+      "major": "30",
+      "author": "elweilando",
+      "labels": [
+        "From Fork",
+        "Team: Finance",
+        "needs-approval"
+      ],
+      "draft": false,
+      "created_at": "2026-12-18T19:17:28Z",
+      "updated_at": "2026-12-19T14:18:56Z",
+      "community_contribution": true
+    },
+    {
+      "number": 11325,
+      "title": "[Security] Retire legacy JSON helper codeunits",
+      "url": "https://github.com/microsoft/BCApps/pull/11325",
+      "base": "main",
+      "major": "30",
+      "author": "onbuyuka",
+      "labels": [
+        "AL: Apps (W1)",
+        "AL: System Application",
+        "Team: Integrations"
+      ],
+      "draft": true,
+      "created_at": "2026-09-10T13:34:40Z",
+      "updated_at": "2026-12-19T13:48:57Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15402,
+      "title": "Fix replacement Posting Date for batch-posted invoices when deferral updates are declined",
+      "url": "https://github.com/microsoft/BCApps/pull/15402",
+      "base": "main",
+      "major": "30",
+      "author": "marcus905",
+      "labels": [
+        "From Fork",
+        "Team: SCM",
+        "needs-approval"
+      ],
+      "draft": false,
+      "created_at": "2026-12-15T13:34:35Z",
+      "updated_at": "2026-12-19T13:07:40Z",
+      "community_contribution": true
+    },
+    {
+      "number": 15545,
+      "title": "[Item Tracking] Audit tracking code changes on save with indirect insert permission",
+      "url": "https://github.com/microsoft/BCApps/pull/15545",
+      "base": "main",
+      "major": "30",
+      "author": "AleksandricMarko",
+      "labels": [
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-12-17T22:14:26Z",
+      "updated_at": "2026-12-19T13:07:36Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15574,
+      "title": "Bug 665960: [Document Exchange Service] Harden setup token handling",
+      "url": "https://github.com/microsoft/BCApps/pull/15574",
+      "base": "main",
+      "major": "30",
+      "author": "dcenic",
+      "labels": [
+        "Ownership: Manual",
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-12-18T13:22:19Z",
+      "updated_at": "2026-12-19T10:09:34Z",
+      "community_contribution": false
+    },
+    {
+      "number": 14320,
+      "title": "Fix flipped RenameFile parameters in Ext. File Share Connector MoveFile",
+      "url": "https://github.com/microsoft/BCApps/pull/14320",
+      "base": "main",
+      "major": "30",
+      "author": "TGortemaker",
+      "labels": [
+        "AL: Apps (W1)",
+        "From Fork",
+        "Team: Integrations"
+      ],
+      "draft": false,
+      "created_at": "2026-11-19T09:59:35Z",
+      "updated_at": "2026-12-19T10:05:56Z",
+      "community_contribution": true
+    },
+    {
+      "number": 15597,
+      "title": "Bug 665929: Preserve financial report cell cache across row marking",
+      "url": "https://github.com/microsoft/BCApps/pull/15597",
+      "base": "main",
+      "major": "30",
+      "author": "AleksanderGladkov",
+      "labels": [
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-12-18T21:31:12Z",
+      "updated_at": "2026-12-19T02:19:52Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15563,
+      "title": "[Main]-Multiple Posting Groups functionality ruining accountability in the Spanish version - 3(e)",
+      "url": "https://github.com/microsoft/BCApps/pull/15563",
+      "base": "main",
+      "major": "30",
+      "author": "DhavalMore88",
+      "labels": [
+        "ADO: Sync",
+        "From Fork",
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-12-18T11:45:49Z",
+      "updated_at": "2026-12-19T02:15:31Z",
+      "community_contribution": true
+    },
+    {
+      "number": 15413,
+      "title": "Slice 576196: Extend the Production Definition Wizard for subcontracting purchase lines",
+      "url": "https://github.com/microsoft/BCApps/pull/15413",
+      "base": "main",
+      "major": "30",
+      "author": "ChethanT",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-12-15T15:21:19Z",
+      "updated_at": "2026-12-19T01:17:29Z",
+      "community_contribution": false
+    },
+    {
+      "number": 9048,
+      "title": "Uptake/multi order invoice source doc",
+      "url": "https://github.com/microsoft/BCApps/pull/9048",
+      "base": "main",
+      "major": "30",
+      "author": "shuyusheng",
+      "labels": [
+        "ADO: Sync",
+        "From Fork",
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-07-03T00:26:10Z",
+      "updated_at": "2026-12-19T00:39:27Z",
+      "community_contribution": true
+    },
+    {
+      "number": 9718,
+      "title": "Add unstableSince timestamp to tolerated tests",
+      "url": "https://github.com/microsoft/BCApps/pull/9718",
+      "base": "main",
+      "major": "30",
+      "author": "mazhelez",
+      "labels": [
+        "Build: scripts & configs",
+        "Ownership: Needs Review",
+        "Team: Other"
+      ],
+      "draft": false,
+      "created_at": "2026-07-24T15:31:30Z",
+      "updated_at": "2026-12-19T00:38:59Z",
+      "community_contribution": false
+    },
+    {
+      "number": 10452,
+      "title": "Remove Microsoft Managed background GuiCheck in Azure OpenAI",
+      "url": "https://github.com/microsoft/BCApps/pull/10452",
+      "base": "main",
+      "major": "30",
+      "author": "darjoo",
+      "labels": [
+        "AL: System Application",
+        "Team: Integrations"
+      ],
+      "draft": false,
+      "created_at": "2026-08-20T13:06:38Z",
+      "updated_at": "2026-12-19T00:38:39Z",
+      "community_contribution": false
+    },
+    {
+      "number": 13267,
+      "title": "[Backport 29.x] [Extensibility Request] [SCM] 2026-10-26",
+      "url": "https://github.com/microsoft/BCApps/pull/13267",
+      "base": "releases/29.x",
+      "major": "29",
+      "author": "AleksandricMarko",
+      "labels": [
+        "AL: Apps (W1)",
+        "Approved",
+        "Team: SCM",
+        "event-request",
+        "ext-backporting",
+        "request-for-external"
+      ],
+      "draft": false,
+      "created_at": "2026-10-26T14:21:09Z",
+      "updated_at": "2026-12-19T00:36:09Z",
+      "community_contribution": false
+    },
+    {
+      "number": 13320,
+      "title": "Fix merged extensibility request telemetry using main pushes",
+      "url": "https://github.com/microsoft/BCApps/pull/13320",
+      "base": "main",
+      "major": "30",
+      "author": "AleksandricMarko",
+      "labels": [
+        "Build: Automation",
+        "Ownership: Needs Review",
+        "Team: Other"
+      ],
+      "draft": false,
+      "created_at": "2026-10-27T12:02:19Z",
+      "updated_at": "2026-12-19T00:36:05Z",
+      "community_contribution": false
+    },
+    {
+      "number": 14895,
+      "title": "Expense Agent: keep employee reimbursement currency on API-created expense reports",
+      "url": "https://github.com/microsoft/BCApps/pull/14895",
+      "base": "main",
+      "major": "30",
+      "author": "alexei-dobriansky",
+      "labels": [
+        "AL: Apps (W1)",
+        "Engineering Factory",
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-12-03T15:36:39Z",
+      "updated_at": "2026-12-19T00:33:07Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15190,
+      "title": "Inventory: Supply What-If no longer lists demand that the reduced supply still covers",
+      "url": "https://github.com/microsoft/BCApps/pull/15190",
+      "base": "main",
+      "major": "30",
+      "author": "alexei-dobriansky",
+      "labels": [
+        "Engineering Factory",
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-12-09T18:15:10Z",
+      "updated_at": "2026-12-19T00:31:34Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15194,
+      "title": "[Shopify] Use GPT-6 Chat for tax matching",
+      "url": "https://github.com/microsoft/BCApps/pull/15194",
+      "base": "main",
+      "major": "30",
+      "author": "onbuyuka",
+      "labels": [
+        "Team: Integrations"
+      ],
+      "draft": false,
+      "created_at": "2026-12-09T19:43:18Z",
+      "updated_at": "2026-12-19T00:31:28Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15234,
+      "title": "Inventory: Issue order tracking action messages once per item tracking change",
+      "url": "https://github.com/microsoft/BCApps/pull/15234",
+      "base": "main",
+      "major": "30",
+      "author": "alexei-dobriansky",
+      "labels": [
+        "Engineering Factory",
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-12-10T18:42:59Z",
+      "updated_at": "2026-12-19T00:31:13Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15241,
+      "title": "[Main]Re-enable Document Attachment service posting tests",
+      "url": "https://github.com/microsoft/BCApps/pull/15241",
+      "base": "main",
+      "major": "30",
+      "author": "sanjmaurya",
+      "labels": [
+        "Ownership: Needs Review",
+        "Team: Other"
+      ],
+      "draft": false,
+      "created_at": "2026-12-11T03:41:58Z",
+      "updated_at": "2026-12-19T00:31:05Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15298,
+      "title": "Reporting: Use default document sending profile when emailing an electronic document",
+      "url": "https://github.com/microsoft/BCApps/pull/15298",
+      "base": "main",
+      "major": "30",
+      "author": "alexei-dobriansky",
+      "labels": [
+        "Engineering Factory",
+        "Team: Integrations"
+      ],
+      "draft": false,
+      "created_at": "2026-12-11T17:33:09Z",
+      "updated_at": "2026-12-19T00:30:49Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15335,
+      "title": "[29.X]-Cancel Posted Sales Credit Memo requires \"Sales Line Disc. Account\" in General Posting Setup even when Discount Posting = No Discounts and the document has no discounts",
+      "url": "https://github.com/microsoft/BCApps/pull/15335",
+      "base": "releases/29.x",
+      "major": "29",
+      "author": "neeleshsinghal",
+      "labels": [
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-12-14T11:32:34Z",
+      "updated_at": "2026-12-19T00:30:32Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15371,
+      "title": "[Main]Subcontracting] Support separate invoicing of tracked final-operation receipts",
+      "url": "https://github.com/microsoft/BCApps/pull/15371",
+      "base": "main",
+      "major": "30",
+      "author": "sanjmaurya",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-12-15T07:13:14Z",
+      "updated_at": "2026-12-19T00:30:23Z",
+      "community_contribution": false
     },
     {
       "number": 15472,
@@ -31,22 +652,6 @@
       "draft": false,
       "created_at": "2026-12-16T20:12:02Z",
       "updated_at": "2026-12-19T00:03:58Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15590,
-      "title": "[Shopify] Fix payment terms for company and invoice exports",
-      "url": "https://github.com/microsoft/BCApps/pull/15590",
-      "base": "main",
-      "major": "30",
-      "author": "onbuyuka",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: Integrations"
-      ],
-      "draft": false,
-      "created_at": "2026-12-18T18:34:55Z",
-      "updated_at": "2026-12-19T00:03:36Z",
       "community_contribution": false
     },
     {
@@ -66,89 +671,6 @@
       "community_contribution": false
     },
     {
-      "number": 15593,
-      "title": "[Shopify] Preserve full product types and order names",
-      "url": "https://github.com/microsoft/BCApps/pull/15593",
-      "base": "main",
-      "major": "30",
-      "author": "onbuyuka",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: Integrations"
-      ],
-      "draft": false,
-      "created_at": "2026-12-18T19:39:19Z",
-      "updated_at": "2026-12-19T00:03:28Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15600,
-      "title": "[Shopify] Put failing refunds on hold after five attempts",
-      "url": "https://github.com/microsoft/BCApps/pull/15600",
-      "base": "main",
-      "major": "30",
-      "author": "onbuyuka",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: Integrations"
-      ],
-      "draft": false,
-      "created_at": "2026-12-18T22:23:09Z",
-      "updated_at": "2026-12-19T00:03:18Z",
-      "community_contribution": false
-    },
-    {
-      "number": 12453,
-      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 12892: Build ID 2858240",
-      "url": "https://github.com/microsoft/BCApps/pull/12453",
-      "base": "main",
-      "major": "30",
-      "author": "olprod",
-      "labels": [
-        "AL: Apps (W1)",
-        "Ownership: Needs Review",
-        "Team: Other"
-      ],
-      "draft": false,
-      "created_at": "2026-10-06T23:37:44Z",
-      "updated_at": "2026-12-18T23:40:12Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15510,
-      "title": "Bug 659213: [Subcontracting] Transfer order to subcontractor doesn't apply the SKU Flushing Method on Prod. Order Components",
-      "url": "https://github.com/microsoft/BCApps/pull/15510",
-      "base": "main",
-      "major": "30",
-      "author": "ChethanT",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: SCM"
-      ],
-      "draft": false,
-      "created_at": "2026-12-17T11:29:03Z",
-      "updated_at": "2026-12-18T23:34:17Z",
-      "community_contribution": false
-    },
-    {
-      "number": 9197,
-      "title": "Obsolete banking and payment functionality in FI BaseApp",
-      "url": "https://github.com/microsoft/BCApps/pull/9197",
-      "base": "main",
-      "major": "30",
-      "author": "ventselartur",
-      "labels": [
-        "AL: Apps (W1)",
-        "AL: System Application",
-        "Build: scripts & configs",
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-07-07T19:25:28Z",
-      "updated_at": "2026-12-18T22:30:34Z",
-      "community_contribution": false
-    },
-    {
       "number": 15598,
       "title": "Show Payables Agent V2 readiness by company",
       "url": "https://github.com/microsoft/BCApps/pull/15598",
@@ -162,86 +684,6 @@
       "draft": true,
       "created_at": "2026-12-18T21:31:47Z",
       "updated_at": "2026-12-18T22:21:19Z",
-      "community_contribution": false
-    },
-    {
-      "number": 14655,
-      "title": "Bug 654802: [Subcontracting] Changing worksheet vendor replaces the production location and leaves the routing subcontractor unchanged",
-      "url": "https://github.com/microsoft/BCApps/pull/14655",
-      "base": "main",
-      "major": "30",
-      "author": "ChethanT",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: SCM"
-      ],
-      "draft": false,
-      "created_at": "2026-11-27T13:19:50Z",
-      "updated_at": "2026-12-18T22:09:08Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15597,
-      "title": "Bug 665929: Preserve financial report cell cache across row marking",
-      "url": "https://github.com/microsoft/BCApps/pull/15597",
-      "base": "main",
-      "major": "30",
-      "author": "AleksanderGladkov",
-      "labels": [
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-18T21:31:12Z",
-      "updated_at": "2026-12-18T22:02:41Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15413,
-      "title": "Slice 576196: Extend the Production Definition Wizard for subcontracting purchase lines",
-      "url": "https://github.com/microsoft/BCApps/pull/15413",
-      "base": "main",
-      "major": "30",
-      "author": "ChethanT",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: SCM"
-      ],
-      "draft": false,
-      "created_at": "2026-12-15T15:21:19Z",
-      "updated_at": "2026-12-18T21:39:19Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15563,
-      "title": "[Main]-Multiple Posting Groups functionality ruining accountability in the Spanish version - 3(e)",
-      "url": "https://github.com/microsoft/BCApps/pull/15563",
-      "base": "main",
-      "major": "30",
-      "author": "DhavalMore88",
-      "labels": [
-        "ADO: Sync",
-        "From Fork",
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-18T11:45:49Z",
-      "updated_at": "2026-12-18T21:19:31Z",
-      "community_contribution": true
-    },
-    {
-      "number": 15574,
-      "title": "Bug 665960: [Document Exchange Service] Harden setup token handling",
-      "url": "https://github.com/microsoft/BCApps/pull/15574",
-      "base": "main",
-      "major": "30",
-      "author": "dcenic",
-      "labels": [
-        "Ownership: Manual",
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-18T13:22:19Z",
-      "updated_at": "2026-12-18T21:09:50Z",
       "community_contribution": false
     },
     {
@@ -276,21 +718,6 @@
       "community_contribution": false
     },
     {
-      "number": 15521,
-      "title": "[GB] GovTalk: archive submissions without sender details and validate the endpoint",
-      "url": "https://github.com/microsoft/BCApps/pull/15521",
-      "base": "main",
-      "major": "30",
-      "author": "dcenic",
-      "labels": [
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-17T14:51:43Z",
-      "updated_at": "2026-12-18T20:51:19Z",
-      "community_contribution": false
-    },
-    {
       "number": 15550,
       "title": "[Main]-Multiple Posting Groups functionality ruining accountability in the Spanish version - 4(e)",
       "url": "https://github.com/microsoft/BCApps/pull/15550",
@@ -305,38 +732,6 @@
       "draft": false,
       "created_at": "2026-12-18T08:01:10Z",
       "updated_at": "2026-12-18T20:50:59Z",
-      "community_contribution": true
-    },
-    {
-      "number": 15567,
-      "title": "[Non-Deductible VAT] Add consolidation plan and WP02 fixtures",
-      "url": "https://github.com/microsoft/BCApps/pull/15567",
-      "base": "main",
-      "major": "30",
-      "author": "Alexander-Ya",
-      "labels": [
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-18T12:21:27Z",
-      "updated_at": "2026-12-18T20:50:54Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15592,
-      "title": "[DE] Export structured payment discounts in BT-20 for XRechnung and ZUGFeRD",
-      "url": "https://github.com/microsoft/BCApps/pull/15592",
-      "base": "main",
-      "major": "30",
-      "author": "elweilando",
-      "labels": [
-        "From Fork",
-        "Team: Finance",
-        "needs-approval"
-      ],
-      "draft": false,
-      "created_at": "2026-12-18T19:17:28Z",
-      "updated_at": "2026-12-18T20:31:04Z",
       "community_contribution": true
     },
     {
@@ -610,37 +1005,6 @@
       "community_contribution": false
     },
     {
-      "number": 15582,
-      "title": "[MAIN] GST e-invoicing (IRN) not supported for RCM self-invoices (RCMDOM/RCMIMP)",
-      "url": "https://github.com/microsoft/BCApps/pull/15582",
-      "base": "main",
-      "major": "30",
-      "author": "Shikhverma",
-      "labels": [
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-18T13:54:03Z",
-      "updated_at": "2026-12-18T14:45:37Z",
-      "community_contribution": false
-    },
-    {
-      "number": 12881,
-      "title": "Fix DST-aware date-time conversions",
-      "url": "https://github.com/microsoft/BCApps/pull/12881",
-      "base": "main",
-      "major": "30",
-      "author": "dominicstarkl",
-      "labels": [
-        "From Fork",
-        "Team: Integrations"
-      ],
-      "draft": false,
-      "created_at": "2026-10-15T07:38:08Z",
-      "updated_at": "2026-12-18T14:13:55Z",
-      "community_contribution": true
-    },
-    {
       "number": 15321,
       "title": "Payables Agent review parity: feedback on agent-created purchase documents, V2 cues and review instructions",
       "url": "https://github.com/microsoft/BCApps/pull/15321",
@@ -687,21 +1051,6 @@
       "draft": false,
       "created_at": "2026-12-15T12:51:12Z",
       "updated_at": "2026-12-18T13:52:43Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15545,
-      "title": "[Item Tracking] Audit tracking code changes on save with indirect insert permission",
-      "url": "https://github.com/microsoft/BCApps/pull/15545",
-      "base": "main",
-      "major": "30",
-      "author": "AleksandricMarko",
-      "labels": [
-        "Team: SCM"
-      ],
-      "draft": false,
-      "created_at": "2026-12-17T22:14:26Z",
-      "updated_at": "2026-12-18T13:35:39Z",
       "community_contribution": false
     },
     {
@@ -788,24 +1137,6 @@
       "draft": false,
       "created_at": "2026-11-23T14:55:48Z",
       "updated_at": "2026-12-18T12:56:01Z",
-      "community_contribution": true
-    },
-    {
-      "number": 14885,
-      "title": "[E-Documents] XRechnung: Do not use the document no. and Pre-Assigned No. as order references",
-      "url": "https://github.com/microsoft/BCApps/pull/14885",
-      "base": "main",
-      "major": "30",
-      "author": "DanielGoehler",
-      "labels": [
-        "ADO: Sync",
-        "From Fork",
-        "Team: Integrations",
-        "needs-approval"
-      ],
-      "draft": false,
-      "created_at": "2026-12-03T14:13:58Z",
-      "updated_at": "2026-12-18T12:53:16Z",
       "community_contribution": true
     },
     {
@@ -1039,23 +1370,6 @@
       "community_contribution": true
     },
     {
-      "number": 9718,
-      "title": "Add unstableSince timestamp to tolerated tests",
-      "url": "https://github.com/microsoft/BCApps/pull/9718",
-      "base": "main",
-      "major": "30",
-      "author": "mazhelez",
-      "labels": [
-        "Build: scripts & configs",
-        "Ownership: Needs Review",
-        "Team: Other"
-      ],
-      "draft": false,
-      "created_at": "2026-07-24T15:31:30Z",
-      "updated_at": "2026-12-18T10:52:33Z",
-      "community_contribution": false
-    },
-    {
       "number": 15508,
       "title": "[MAIN]US Inventory Valuation shows remaining quantity after drop shipments are fully reversed",
       "url": "https://github.com/microsoft/BCApps/pull/15508",
@@ -1282,204 +1596,6 @@
       "community_contribution": false
     },
     {
-      "number": 15351,
-      "title": "Stage VAT report type migration behind CLEANSCHEMA33",
-      "url": "https://github.com/microsoft/BCApps/pull/15351",
-      "base": "main",
-      "major": "30",
-      "author": "Alexander-Ya",
-      "labels": [
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-14T19:23:11Z",
-      "updated_at": "2026-12-18T08:23:48Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15511,
-      "title": "[Main]- Non-zero amount that rounds to zero renders blank and bypasses 'Show Empty Amounts As' - a cell holding 2,043.09 is blank while a genuinely empty cell shows 0.0",
-      "url": "https://github.com/microsoft/BCApps/pull/15511",
-      "base": "main",
-      "major": "30",
-      "author": "DhavalMore88",
-      "labels": [
-        "From Fork",
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-17T11:42:17Z",
-      "updated_at": "2026-12-18T08:23:44Z",
-      "community_contribution": true
-    },
-    {
-      "number": 15528,
-      "title": "PEPPOL: Embed the PDF of posted service invoices and credit memos",
-      "url": "https://github.com/microsoft/BCApps/pull/15528",
-      "base": "main",
-      "major": "30",
-      "author": "alexei-dobriansky",
-      "labels": [
-        "AL: Apps (W1)",
-        "Engineering Factory",
-        "Ownership: Needs Review",
-        "Team: Other"
-      ],
-      "draft": false,
-      "created_at": "2026-12-17T16:57:59Z",
-      "updated_at": "2026-12-18T08:19:49Z",
-      "community_contribution": false
-    },
-    {
-      "number": 10534,
-      "title": "[W1] Subscription Billing - Configurable Text for Billing Period",
-      "url": "https://github.com/microsoft/BCApps/pull/10534",
-      "base": "main",
-      "major": "30",
-      "author": "pri-kise",
-      "labels": [
-        "ADO: Sync",
-        "AL: Apps (W1)",
-        "From Fork",
-        "Team: Finance",
-        "needs-approval"
-      ],
-      "draft": false,
-      "created_at": "2026-08-22T10:15:16Z",
-      "updated_at": "2026-12-18T07:03:17Z",
-      "community_contribution": true
-    },
-    {
-      "number": 14731,
-      "title": "[Main] - Slice 617067: [Expense Management][Expense Agent][VENDOR] Splitting Expense Lines",
-      "url": "https://github.com/microsoft/BCApps/pull/14731",
-      "base": "main",
-      "major": "30",
-      "author": "ViditGupta1277",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-11-30T15:14:54Z",
-      "updated_at": "2026-12-18T06:55:14Z",
-      "community_contribution": false
-    },
-    {
-      "number": 14772,
-      "title": "[Main] - Slice 638371: [Expense Management][US][VENDOR] Employee Payment Automation with Bank Integration ACH",
-      "url": "https://github.com/microsoft/BCApps/pull/14772",
-      "base": "main",
-      "major": "30",
-      "author": "v-rohangarg20",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-01T09:27:31Z",
-      "updated_at": "2026-12-18T03:01:04Z",
-      "community_contribution": false
-    },
-    {
-      "number": 13818,
-      "title": "[Master][ALL-E] Total (LCY) on the Vendor Card FactBox is incorrectly calculated when an unposted Purchase Invoice is linked to a Purchase Order",
-      "url": "https://github.com/microsoft/BCApps/pull/13818",
-      "base": "main",
-      "major": "30",
-      "author": "sanjmaurya",
-      "labels": [
-        "Ownership: Needs Review",
-        "Team: Other"
-      ],
-      "draft": false,
-      "created_at": "2026-11-09T13:35:53Z",
-      "updated_at": "2026-12-18T00:36:44Z",
-      "community_contribution": false
-    },
-    {
-      "number": 14566,
-      "title": "Add global registration number framework and staged migration",
-      "url": "https://github.com/microsoft/BCApps/pull/14566",
-      "base": "main",
-      "major": "30",
-      "author": "Alexander-Ya",
-      "labels": [
-        "AL: Apps (W1)",
-        "Build: scripts & configs",
-        "Ownership: Needs Review",
-        "Team: Other"
-      ],
-      "draft": false,
-      "created_at": "2026-11-25T15:04:11Z",
-      "updated_at": "2026-12-18T00:35:11Z",
-      "community_contribution": false
-    },
-    {
-      "number": 14867,
-      "title": "Scope the Permissions Overview Object ID lookup to the selected type",
-      "url": "https://github.com/microsoft/BCApps/pull/14867",
-      "base": "main",
-      "major": "30",
-      "author": "darjoo",
-      "labels": [
-        "Team: Integrations"
-      ],
-      "draft": false,
-      "created_at": "2026-12-03T10:04:59Z",
-      "updated_at": "2026-12-18T00:34:32Z",
-      "community_contribution": false
-    },
-    {
-      "number": 14870,
-      "title": "Validate tenant-qualified environment links in Company Hub",
-      "url": "https://github.com/microsoft/BCApps/pull/14870",
-      "base": "main",
-      "major": "30",
-      "author": "darjoo",
-      "labels": [
-        "AL: Apps (W1)",
-        "Build: scripts & configs",
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-03T10:13:53Z",
-      "updated_at": "2026-12-18T00:34:27Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15241,
-      "title": "[Main]Re-enable Document Attachment service posting tests",
-      "url": "https://github.com/microsoft/BCApps/pull/15241",
-      "base": "main",
-      "major": "30",
-      "author": "sanjmaurya",
-      "labels": [
-        "Ownership: Needs Review",
-        "Team: Other"
-      ],
-      "draft": false,
-      "created_at": "2026-12-11T03:41:58Z",
-      "updated_at": "2026-12-18T00:32:49Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15271,
-      "title": "Fix SMTP setup permission handling",
-      "url": "https://github.com/microsoft/BCApps/pull/15271",
-      "base": "main",
-      "major": "30",
-      "author": "darjoo",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: Integrations"
-      ],
-      "draft": false,
-      "created_at": "2026-12-11T14:19:23Z",
-      "updated_at": "2026-12-18T00:32:41Z",
-      "community_contribution": false
-    },
-    {
       "number": 15273,
       "title": "Harden RapidStart configuration package schema validation",
       "url": "https://github.com/microsoft/BCApps/pull/15273",
@@ -1495,69 +1611,6 @@
       "community_contribution": false
     },
     {
-      "number": 15274,
-      "title": "Harden RapidStart configuration package schema validation",
-      "url": "https://github.com/microsoft/BCApps/pull/15274",
-      "base": "main",
-      "major": "30",
-      "author": "darjoo",
-      "labels": [
-        "Team: Integrations"
-      ],
-      "draft": false,
-      "created_at": "2026-12-11T14:22:52Z",
-      "updated_at": "2026-12-18T00:32:32Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15498,
-      "title": "[MCP] Respect Agent Tools availability in server configurations",
-      "url": "https://github.com/microsoft/BCApps/pull/15498",
-      "base": "main",
-      "major": "30",
-      "author": "divyanshukapoor",
-      "labels": [
-        "AL: System Application",
-        "Team: Integrations"
-      ],
-      "draft": false,
-      "created_at": "2026-12-17T09:10:59Z",
-      "updated_at": "2026-12-17T23:23:39Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15459,
-      "title": "[Item Tracking] Audit tracking code changes on save, not validation",
-      "url": "https://github.com/microsoft/BCApps/pull/15459",
-      "base": "main",
-      "major": "30",
-      "author": "AleksandricMarko",
-      "labels": [
-        "Team: SCM"
-      ],
-      "draft": false,
-      "created_at": "2026-12-16T13:18:46Z",
-      "updated_at": "2026-12-17T19:30:13Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15517,
-      "title": "Align posting group on project journal lines created from planning lines and warehouse activity with manual entry",
-      "url": "https://github.com/microsoft/BCApps/pull/15517",
-      "base": "main",
-      "major": "30",
-      "author": "Gummi007",
-      "labels": [
-        "From Fork",
-        "Team: SCM",
-        "needs-approval"
-      ],
-      "draft": false,
-      "created_at": "2026-12-17T14:01:34Z",
-      "updated_at": "2026-12-17T19:29:57Z",
-      "community_contribution": true
-    },
-    {
       "number": 13865,
       "title": "Backport Bug 652365 from Main to 29.x https://github.com/microsoft/BCApps/pull/12161",
       "url": "https://github.com/microsoft/BCApps/pull/13865",
@@ -1571,26 +1624,6 @@
       "draft": false,
       "created_at": "2026-11-10T08:22:29Z",
       "updated_at": "2026-12-15T14:30:28Z",
-      "community_contribution": false
-    },
-    {
-      "number": 13267,
-      "title": "[Backport 29.x] [Extensibility Request] [SCM] 2026-10-26",
-      "url": "https://github.com/microsoft/BCApps/pull/13267",
-      "base": "releases/29.x",
-      "major": "29",
-      "author": "AleksandricMarko",
-      "labels": [
-        "AL: Apps (W1)",
-        "Approved",
-        "Team: SCM",
-        "event-request",
-        "ext-backporting",
-        "request-for-external"
-      ],
-      "draft": false,
-      "created_at": "2026-10-26T14:21:09Z",
-      "updated_at": "2026-12-15T14:26:58Z",
       "community_contribution": false
     },
     {
@@ -1623,21 +1656,6 @@
       "draft": false,
       "created_at": "2026-12-11T14:20:43Z",
       "updated_at": "2026-12-15T00:39:54Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15335,
-      "title": "[29.X]-Cancel Posted Sales Credit Memo requires \"Sales Line Disc. Account\" in General Posting Setup even when Discount Posting = No Discounts and the document has no discounts",
-      "url": "https://github.com/microsoft/BCApps/pull/15335",
-      "base": "releases/29.x",
-      "major": "29",
-      "author": "neeleshsinghal",
-      "labels": [
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-14T11:32:34Z",
-      "updated_at": "2026-12-14T14:40:18Z",
       "community_contribution": false
     },
     {
@@ -1675,6 +1693,106 @@
     }
   ],
   "issues": [
+    {
+      "number": 15615,
+      "title": "[Feature]: Update manual Business Skill metadata with a revision check",
+      "url": "https://github.com/microsoft/BCApps/issues/15615",
+      "labels": [
+        "Team: Integrations"
+      ],
+      "author": "torbenmeyhoff",
+      "created_at": "2026-12-19T23:56:11Z",
+      "comments": 1
+    },
+    {
+      "number": 15613,
+      "title": "[Bug]: Reset Draft does not retain custom processing provider selection",
+      "url": "https://github.com/microsoft/BCApps/issues/15613",
+      "labels": [
+        "Ownership: Needs Review",
+        "Team: SCM"
+      ],
+      "author": "marcus905",
+      "created_at": "2026-12-19T12:56:59Z",
+      "comments": 1
+    },
+    {
+      "number": 15612,
+      "title": "[Bug]: Rereading or resetting PEPPOL drafts duplicates extracted lines, charges and attachments",
+      "url": "https://github.com/microsoft/BCApps/issues/15612",
+      "labels": [
+        "Team: Integrations"
+      ],
+      "author": "marcus905",
+      "created_at": "2026-12-19T12:56:55Z",
+      "comments": 1
+    },
+    {
+      "number": 15611,
+      "title": "[Bug]: Batch deferral date preparation does not refresh Currency Factor",
+      "url": "https://github.com/microsoft/BCApps/issues/15611",
+      "labels": [
+        "Team: SCM"
+      ],
+      "author": "marcus905",
+      "created_at": "2026-12-19T12:56:52Z",
+      "comments": 1
+    },
+    {
+      "number": 15610,
+      "title": "[Bug]: Subsequent sales orders retain original Posting Date when deferral recalculation is declined",
+      "url": "https://github.com/microsoft/BCApps/issues/15610",
+      "labels": [
+        "Team: SCM"
+      ],
+      "author": "marcus905",
+      "created_at": "2026-12-19T12:56:48Z",
+      "comments": 1
+    },
+    {
+      "number": 15609,
+      "title": "[Bug]: Subsequent credit memos retain original Posting Date when deferral recalculation is declined",
+      "url": "https://github.com/microsoft/BCApps/issues/15609",
+      "labels": [
+        "Team: SCM"
+      ],
+      "author": "marcus905",
+      "created_at": "2026-12-19T12:56:45Z",
+      "comments": 1
+    },
+    {
+      "number": 15608,
+      "title": "[Bug]: Background batch posting ignores requested Document Date replacement",
+      "url": "https://github.com/microsoft/BCApps/issues/15608",
+      "labels": [
+        "Team: SCM"
+      ],
+      "author": "marcus905",
+      "created_at": "2026-12-19T12:56:42Z",
+      "comments": 1
+    },
+    {
+      "number": 15607,
+      "title": "[Bug]: Background batch posting ignores requested VAT Date replacement",
+      "url": "https://github.com/microsoft/BCApps/issues/15607",
+      "labels": [
+        "Team: Finance"
+      ],
+      "author": "marcus905",
+      "created_at": "2026-12-19T12:56:38Z",
+      "comments": 1
+    },
+    {
+      "number": 15606,
+      "title": "[Bug]: Batch deferral recalculation fails on released purchase invoices, credit memos and return orders",
+      "url": "https://github.com/microsoft/BCApps/issues/15606",
+      "labels": [
+        "Team: SCM"
+      ],
+      "author": "marcus905",
+      "created_at": "2026-12-19T12:49:09Z",
+      "comments": 1
+    },
     {
       "number": 15599,
       "title": "[Bug]: SOA Multi Items Availability (page 4410): UOM Filter picks the wrong unit when one code is contained in another",
@@ -1717,23 +1835,13 @@
       "title": "Set OptimizeForTextSearch = true on field: Post Code of Customer and Vendor and..",
       "url": "https://github.com/microsoft/BCApps/issues/15562",
       "labels": [
+        "Approved",
         "Team: Integrations",
-        "missing-info"
+        "extensibility-enhancement"
       ],
       "author": "Pieterheinevdm",
       "created_at": "2026-12-18T11:43:04Z",
-      "comments": 2
-    },
-    {
-      "number": 15557,
-      "title": "[Bug]:  Codeunit 80 \"Sales-Post\": There is always a commit done, even if SetSuppresCommit is used",
-      "url": "https://github.com/microsoft/BCApps/issues/15557",
-      "labels": [
-        "Team: SCM"
-      ],
-      "author": "KristofVervaeke",
-      "created_at": "2026-12-18T10:01:08Z",
-      "comments": 1
+      "comments": 3
     }
   ],
   "releases": [

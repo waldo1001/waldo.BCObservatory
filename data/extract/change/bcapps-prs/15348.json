@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15348",
+  "number": 15348,
+  "title": "List financial report row and column definition preview in EAP",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "administration"
+  ],
+  "summary": "Reorganizes EAP resources into a unified folder structure and adds the preview financial report definitions feature to Early Access Preview with documentation and demo video.",
+  "key_points": [
+    "Catalog, documentation, videos, and banner resources now centralized in one EAP folder",
+    "Users can preview row definitions with selected column definitions without creating full financial reports",
+    "Includes getting-started documentation and demo video integrated through new embedded player"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "reporting",
+    "platform"
+  ],
+  "quote": "Lists Preview financial report row and column definitions in Early Access Preview.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003496,
+    "changes_in_call": 6
+  }
+}

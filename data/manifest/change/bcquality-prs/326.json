@@ -6,7 +6,7 @@
   "title": "Isolate the version-check defect in the upgrade example",
   "url": "https://github.com/microsoft/BCQuality/pull/326",
   "published_at": "2026-12-18T11:02:14Z",
-  "state": "fetched",
+  "state": "extracted",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
@@ -18,6 +18,13 @@
       "al": 1,
       "objects": 0,
       "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-20T00:12:35.764Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.003219
     }
   },
   "input_hash": "1fee36f98688c11fd9067b00fcb597804ae8023e:c1",
@@ -37,5 +44,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "77e92a9e646dc3f0ea197ebc816c8394128d60029bdf397c8a4e07deae77c772"
+  "output_hash": "713bba594a283a07abe1c716f3b49ab7ee9729ea9b26776c81e88b94c3a964e2"
 }

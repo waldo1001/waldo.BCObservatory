@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15399",
+  "number": 15399,
+  "title": "Play direct EAP MP4 videos inside Business Central",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "administration"
+  ],
+  "summary": "Adds an embedded video player that plays MP4 feature videos directly inside Business Central with standard controls, routing MP4 URLs internally and external links to browser.",
+  "key_points": [
+    "Native modal video player for MP4 files with standard playback controls",
+    "Case-insensitive MP4 URL detection routes to embedded player; YouTube and other links open externally",
+    "Shared routing for Watch Video actions and list video links"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "reporting",
+    "platform"
+  ],
+  "quote": "Play direct MP4 feature videos in a clean native EAP modal with standard video controls.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003496,
+    "changes_in_call": 6
+  }
+}

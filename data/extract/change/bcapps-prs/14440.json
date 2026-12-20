@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14440",
+  "number": 14440,
+  "title": "[Bug][DE] XRechnung/ZUGFeRD export writes 17530101 for empty dates and omits dates equal to today",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "German XRechnung and ZUGFeRD exports now correctly handle empty and today's due dates instead of writing placeholder dates or omitting them.",
+  "key_points": [
+    "Fixed empty Due Date being exported as placeholder date 17530101",
+    "Fixed Due Date equal to today being omitted from export",
+    "Changed date comparison from CalcDate to explicit empty date check",
+    "SpecifiedTradePaymentTerms element now omitted when it has no children",
+    "Added 7 new tests covering invoice and credit memo scenarios"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003129,
+    "changes_in_call": 6
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "item_id": "change/bcapps-prs/15408",
+  "number": 15408,
+  "title": "Bug 659694: Prevent Order Planning batch collisions and line number overflow",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory",
+    "projects",
+    "purchasing"
+  ],
+  "summary": "Order Planning now prevents batch collisions from sorting issues and line number overflow by using company-specific batch sequences and capacity checking before writing records.",
+  "key_points": [
+    "Replaces problematic sorting-dependent batch names (99, 100) with B-prefixed sequence names",
+    "Allocates exclusive batch or reuses existing one per company",
+    "Checks header and detail line capacity before writing; starts fresh batch if insufficient space",
+    "Prevents one user's last line number from interfering with another user's calculations",
+    "New batch names like B1 may appear in captions; existing exclusive names retained"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory",
+    "purchasing"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003219,
+    "changes_in_call": 6
+  }
+}

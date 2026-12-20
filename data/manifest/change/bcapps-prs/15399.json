@@ -6,7 +6,7 @@
   "title": "Play direct EAP MP4 videos inside Business Central",
   "url": "https://github.com/microsoft/BCApps/pull/15399",
   "published_at": "2026-12-18T09:42:07Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
@@ -18,6 +18,23 @@
       "al": 5,
       "objects": 3,
       "unjoined": 2
+    },
+    "extracted": {
+      "at": "2026-12-20T00:12:20.154Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.003496
+    },
+    "linked": {
+      "at": "2026-12-20T00:12:22.468Z",
+      "objects": 3,
+      "unjoined": 2,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-20T00:12:22.477Z",
+      "path": "content/changes/bcapps/15399.md"
     }
   },
   "input_hash": "f379e5dc5d2d082f79ad46a4e99724b4ea245884:c1",
@@ -40,5 +57,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "6fc9b58b18e2f67e80023ddc04d375e5bcea9294cd2ab8f48a6fe4a4e471b9fe"
+  "output_hash": "44acc72e83f03820aff749a2baf13b3f388651979e6b87a93f73fd4bc089f1ef"
 }

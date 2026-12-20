@@ -1,0 +1,28 @@
+{
+  "item_id": "change/bcquality-prs/323",
+  "number": 323,
+  "title": "Remove the local Label example from mechanical suggested-code fixes",
+  "repo": "microsoft/BCQuality",
+  "systems_joined": [],
+  "summary": "Removes the local Label example from code-review guidance because moving Labels is not a mechanical fix and contradicts existing style guidance.",
+  "key_points": [
+    "Local Labels are valid per existing style guidance",
+    "Moving Labels spans non-contiguous code and depends on repository conventions",
+    "Aligns suggested-code examples with the definition of mechanical fixes"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development"
+  ],
+  "quote": "That contradicts the existing style guidance and isn't a mechanical edit.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003496,
+    "changes_in_call": 6
+  }
+}

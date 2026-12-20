@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15204",
+  "number": 15204,
+  "title": "Raise routing cost events in both production order cost overloads",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Both production order cost calculation overloads now consistently raise routing cost events with access to production order line context.",
+  "key_points": [
+    "The overload including non-inventory material costs now raises routing filter and per-line cost events",
+    "Per-line event receives related Prod. Order Line for subscriber context",
+    "Ensures consistent event behavior across both CalcProdOrderLineExpCost overloads",
+    "Minor logic enhancement for manufacturing cost adjustments"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing"
+  ],
+  "quote": "The overload that includes non-inventory material cost now raises the routing-line filter and per-routing-line cost events.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003219,
+    "changes_in_call": 6
+  }
+}
