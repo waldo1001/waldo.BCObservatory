@@ -12,7 +12,7 @@ review:
   at: "2026-10-30T08:08:54.137Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -59,7 +59,6 @@ links:
   localizations: []
   videos: []
   posts:
-    - post/duiliotacconi-com/1983
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-07-july-2026-cumulative-updates-for-dynamics-365-business-central--36ef84971d
     - post/gerardorenteria-blog/13195
     - post/yzhums-com/71880
@@ -79,7 +78,7 @@ coverage:
   learn: 4
   code: 0
   video: 0
-  blog: 8
+  blog: 7
   guideline: 0
 bc_forms: []
 member_hash: a2f92bceaf479bc775b034d22d378cbefa3e722b436187aa4531b067299c5c74
@@ -118,7 +117,6 @@ This section covers moving an on-premises Business Central environment to versio
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Dynamics 365 Business Central 2026 Wave 1. What’s New in Performance.](../../../../posts/duiliotacconi-com/1983.md) (community post): "Version 28 brings back enabling and disabling indexes"
 - [July 2026 Cumulative Updates for Dynamics 365 Business Central](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-07-july-2026-cumulative-updates-for-dynamics-365-business-central--36ef84971d.md) (community post): "cumulative updates released for different release waves and versions"
 - [(2025 DEC) Cumulative Updates for Business Central](../../../../posts/gerardorenteria-blog/13195.md) (community post): "Update 26.8 released for v26 (2025 release wave 1). Update 25.14 released for v25"
 - [General Available: Dynamics 365 Business Central 2026 release wave 1 (BC28)](../../../../posts/yzhums-com/71880.md) (community post): "Business Central 2026 release wave 1 (BC28, version 28.0) is generally available"

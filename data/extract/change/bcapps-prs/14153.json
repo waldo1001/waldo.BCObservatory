@@ -6,11 +6,12 @@
   "systems_joined": [
     "development"
   ],
-  "summary": "Fabric mirroring now properly resets the export connection when users select a different destination workspace, preventing continued exports to the original location.",
+  "summary": "Changing the Fabric mirroring destination through the setup page, the setup wizard or the setup API is now handled consistently. This targets a suspected cause of mirroring continuing to export to the old workspace, which was not reproduced.",
   "key_points": [
-    "Destination changes in setup page, wizard, and API now explicitly reset the export connection",
-    "New test coverage for setup UI and API endpoint behaviors",
-    "Addresses inconsistent handling of workspace selection across setup interfaces"
+    "Destination edits on the setup page, the wizard and the API were saving new IDs without resetting the existing export connection",
+    "The handling of destination changes is aligned across all three setup entry points",
+    "The reported routing issue was not reproduced; the lifecycle gap is a suspected cause",
+    "Adds new test codeunits for the setup UI and the setup API"
   ],
   "change_kind": "fix",
   "behavior_change": true,

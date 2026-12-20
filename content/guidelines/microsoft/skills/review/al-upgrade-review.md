@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:13:32.140Z"
+  at: "2026-12-20T00:11:39.830Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 4bfd3dbfb26a1f3cc5573ea8b7d89192efc16602
@@ -42,6 +42,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/322
     - change/bcquality/314
     - change/bcquality/210
     - change/bcquality/157
@@ -253,6 +254,7 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 
 ## Changed by
 
+- [#322 Clarify transaction boundaries and retry safety for upgrade tags](../../../../changes/bcquality/322.md), 2026-12-18
 - [#314 Measure and improve how agents discover knowledge (ADO 663696)](../../../../changes/bcquality/314.md), 2026-12-10
 - [#210 knowledge(upgrade): upgrade code must not use ChangeCompany](../../../../changes/bcquality/210.md), 2026-10-02
 - [#157 18 more AL/BC patterns: data-modeling, testing, style, security, error-handling, ui, upgrade, web-services, appsource](../../../../changes/bcquality/157.md), 2026-09-29

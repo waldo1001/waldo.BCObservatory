@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/14880",
+  "input_hash": "c9689073964ad82461134eb91f28fa1e3d8d42e61350e8727d2e51249e6c96b8",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-20T00:39:59.250Z",
+  "issues": [
+    "The summary says 'different locations', but the PR is about goods delivered to a different company or a branch with its own name.",
+    "The summary does not say that the name is written only when Ship-to Name is not blank."
+  ],
+  "applied": [
+    "summary rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020914,
+    "changes_in_call": 6
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "item_id": "change/bcquality-prs/322",
+  "input_hash": "42f4539fcb3ae8423122652bd282307be517c19a880bb7d1c43ccd66bff6227f",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-20T00:39:59.250Z",
+  "issues": [
+    "Key point 1 says 'must', but the PR only makes one transaction the default and allows intermediate commits under conditions.",
+    "Key point 2 is loosely worded: the risk is writes that are durable while the tag is missing after a failure.",
+    "change_kind 'feature' is wrong. The PR corrects guidance that could lead to double conversions on retry, so it is a fix."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten",
+    "kind fix"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020914,
+    "changes_in_call": 6
+  }
+}

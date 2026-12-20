@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -81,6 +81,7 @@ links:
     - topic/dev-itpro/administration/administer-business-central/environment-types/demo-environments
   localizations: []
   videos:
+    - video/42adOzECiA0
     - video/HixajKEd-A4
     - video/qwEnuR0vgYo
   posts:
@@ -97,7 +98,7 @@ children:
 coverage:
   learn: 7
   code: 2
-  video: 2
+  video: 3
   blog: 1
   guideline: 0
 bc_forms:
@@ -172,6 +173,7 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Dynamics 365 Business Central: How to determine whether the current environment is Sandbox or Production](../../../../posts/yzhums-com/68813.md) (community post): "Determining whether a Business Central environment is Sandbox or Production"
+- [What's New: Upgrade to Preview (2025 release wave 2)](../../../../videos/42adOzECiA0.md) (video): "preview upgrade; sandbox environment; admin center; version management"
 - [What's new: Match Production Database Configuration (2026 release wave 2)](../../../../videos/HixajKEd-A4.md) (video): "sandbox configuration; production database matching; environment management"
 - [Business Central 29.0 Is GA: New Environment](../../../../videos/qwEnuR0vgYo.md) (video): "environment creation; sandbox production setup; localization; upgrade scheduling"
 

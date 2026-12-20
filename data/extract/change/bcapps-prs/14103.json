@@ -6,7 +6,7 @@
   "systems_joined": [
     "copilot"
   ],
-  "summary": "Posted expense reports can now be cancelled with an activity-history entry showing the cancellation by the Business Central user.",
+  "summary": "Cancelling a posted expense report now adds a Canceled entry to its activity history, with the Business Central user who ran the cancellation as the actor. Before this change, the history still ended at Posted.",
   "key_points": [
     "Added Canceled event type to expense activity log enum",
     "LogPostedExpenseReportCanceledEvent creates one Canceled entry with the original subject and BC user as actor",
@@ -14,7 +14,7 @@
     "Two new tests confirm single Canceled entry appears and history is preserved",
     "No schema or public API changes; low risk additive change"
   ],
-  "change_kind": "feature",
+  "change_kind": "fix",
   "behavior_change": true,
   "breaking": false,
   "obsoletions": [],

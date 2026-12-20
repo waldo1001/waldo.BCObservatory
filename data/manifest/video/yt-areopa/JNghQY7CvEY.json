@@ -7,7 +7,7 @@
   "url": "https://www.youtube.com/watch?v=JNghQY7CvEY",
   "published_at": "2026-12-19T14:10:44.000Z",
   "language": "en",
-  "state": "captioned",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-20T00:11:39.830Z"
@@ -40,5 +40,7 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "249a8f61745ef2020c3409875b96e5fdfdb11510364167c96d4eee7a29614e6b"
+  "output_hash": "249a8f61745ef2020c3409875b96e5fdfdb11510364167c96d4eee7a29614e6b",
+  "skip": "leak",
+  "skipped_at": "2026-12-20T00:18:11.646Z"
 }

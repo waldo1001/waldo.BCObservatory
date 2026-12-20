@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/15408",
+  "input_hash": "354114cf752584a29050e71608ffd41a6350dc853efb099429e67ce8d63329c7",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-20T00:39:56.869Z",
+  "issues": [
+    "Key point 1 overstates the change: existing exclusive batch names are kept, and B-prefixed names are only used for new allocations.",
+    "Key point 2 is garbled. The PR reuses an exclusive batch or allocates a B-prefixed name from a company-specific sequence.",
+    "Key points did not mention that cleanup no longer allocates a batch or deletes another user's details."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.021617,
+    "changes_in_call": 6
+  }
+}

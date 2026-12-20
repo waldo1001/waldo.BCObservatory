@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.817Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -367,11 +367,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 1 (BC28): Financial Report Statuses and Financial Report Categories](../../../../../posts/yzhums-com/71806.md) (community post): "Financial Report Statuses and Financial Report Categories to organize and manage the lifecycle of financial reports"
 - [Dynamics 365 Business Central: Scheduling Financial Reports via Email (Send Regular Financial Reports to Your Inbox) – No Customization](../../../../../posts/yzhums-com/72470.md) (community post): "scheduled distribution of financial reports via email. Users can set up recurring financial report schedules"
 - [Business Central 2026 release wave 2 (BC29): Run multiple financial reports and get a single PDF output (Combines multiple Financial Reports into a single PDF)](../../../../../posts/yzhums-com/75984.md) (community post): "Financial Report Packages consolidate multiple financial reports into one PDF document"
-- [Business Central 2026 release wave 2 (BC29): Financial report changes are now always logged](../../../../../posts/yzhums-com/76076.md) (community post): "Financial report changes are now automatically logged in the change log"
+- [Business Central 2026 release wave 2 (BC29): Financial report changes are now always logged](../../../../../posts/yzhums-com/76076.md) (community post): "Financial report changes in Business Central are now automatically logged in the change log"
 - [What's Cooking in Business Central: Sneak Peek into New Financial Reporting Enhancements (part 1)](../../../../../videos/adsSh_dm9BY.md) (video): "financial reporting; report definitions; internal description"
 - [What's Cooking in Business Central: Financial Reporting Enhancements (part 2): Telemetry](../../../../../videos/b54ehH4AlFA.md) (video): "telemetry; financial reporting; application insights; row definitions; column definitions"
 - [What's New: Financial Analytics (2025 release wave 2)](../../../../../videos/Fs90uUdWi0M.md) (video): "Dynamic date headers in financial reporting; Additional reporting currency support"
-- [What’s New: Financial Reporting (for Administrators) (2025 release wave 1)](../../../../../videos/Oxfai-_UnTI.md) (video): "financial reporting; telemetry; audit; change log; permissions"
+- [What’s New: Financial Reporting (for Administrators) (2025 release wave 1)](../../../../../videos/Oxfai-_UnTI.md) (video): "What's New: Financial Reporting (for Administrators)"
 - [What's new: Enhanced Financial Reporting (2026 release wave 2)](../../../../../videos/qj0VHB2Pmvc.md) (video): "financial reporting; chart of accounts; account categories; row definitions"
 - [What’s New: Financial Reporting (for Report Users) (2025 release wave 1)](../../../../../videos/RdYLc7ebNJ8.md) (video): "financial reporting; user interface; negative number formatting; pdf export"
 - [What’s New: Financial Reporting (for Report Authors) (2025 release wave 1)](../../../../../videos/RLmDGw1o_PI.md) (video): "financial reporting; report definitions; row definitions; column definitions"

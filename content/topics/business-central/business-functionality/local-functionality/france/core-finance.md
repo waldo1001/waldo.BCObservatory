@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:41.754Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -152,7 +152,6 @@ links:
   changes:
     - change/bcapps/11596
     - change/bcapps/11941
-    - change/bcapps/13054
     - change/bcapps/13217
     - change/bcapps/13225
     - change/bcapps/13472
@@ -235,7 +234,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#11596 [Main]Customer Direct Debit Payment Slip – SEPA File Generation Fails and Credit Memo Is Processed Incorrectly When Invoice and Credit Memo Exist for the Same Customer in the French version.](../../../../../changes/bcapps/11596.md) (code change): "SEPA File Generation Fails in the French version"
 - [#11941 Bug 651577 CompAuxNum and CompAuxLib columns should be informed for Payment Discount lines on Unapplied Entries in the French Audit File.](../../../../../changes/bcapps/11941.md) (code change): "FEC audit file export now populates CompAuxNum and CompAuxLib columns for payment discount lines"
-- [#13054 [FR] Delocalize delayed VAT and SEPA payment-slip integration](../../../../../changes/bcapps/13054.md) (code change): "Moved French delayed VAT and SEPA direct debit payment-slip features"
 - [#13217 [FR] Redirect payment management pages based on feature state](../../../../../changes/bcapps/13217.md) (code change): "BaseApp pages redirect to PaymentManagementFR pages when feature is enabled"
 - [#13225 Fix Bug 656636 CompAuxNum and CompAuxLib columns should be informed for Payment Discount lines on Unapplied Entries in the French Audit File](../../../../../changes/bcapps/13225.md) (code change): "FEC audit file export now correctly populates CompAuxNum and CompAuxLib columns"
 - [#13472 [29x] Payment Slips Summarized by Due Date are not aggregating correlative in the French version](../../../../../changes/bcapps/13472.md) (code change): "Payment slip summarization by due date now correctly aggregates"

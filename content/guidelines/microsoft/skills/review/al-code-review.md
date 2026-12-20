@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:14:14.034Z"
+  at: "2026-12-20T00:11:39.830Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 2f4c093239357591aa3504e9ae9ea01a814e7c91
@@ -36,6 +36,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/323
     - change/bcquality/299
     - change/bcquality/298
     - change/bcquality/297
@@ -423,6 +424,7 @@ invoked leaf:
 
 ## Changed by
 
+- [#323 Remove the local Label example from mechanical suggested-code fixes](../../../../changes/bcquality/323.md), 2026-12-18
 - [#299 Add AL review guidance for Finance extensions](../../../../changes/bcquality/299.md), 2026-12-08
 - [#298 Add AL guidance for data imports and document integrations](../../../../changes/bcquality/298.md), 2026-12-08
 - [#297 Add AL review guidance for manufacturing and projects](../../../../changes/bcquality/297.md), 2026-12-08

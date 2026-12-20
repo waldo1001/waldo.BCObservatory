@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.958Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -193,6 +193,7 @@ links:
     - video/xh63GaWwZqA
     - video/zQhtuFbxJm4
   posts:
+    - post/duiliotacconi-com/2290
     - post/miljan-rs/908
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-38-keep-description--56fbbccc2b
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-59-allocation-account-design--edfa12d35b
@@ -214,6 +215,7 @@ links:
     - change/bcapps/11998
     - change/bcapps/12696
     - change/bcapps/12701
+    - change/bcapps/12706
     - change/bcapps/13165
     - change/bcapps/13224
     - change/bcapps/13330
@@ -245,7 +247,7 @@ coverage:
   learn: 12
   code: 59
   video: 11
-  blog: 12
+  blog: 13
   guideline: 0
 bc_forms:
   - 1
@@ -364,6 +366,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11998 [main] It should not be possible to post invoices with a non-existing Posting Setup combination because it creates trouble with Adjust for Payment Discount.](../../../../changes/bcapps/11998.md) (code change): "validates that a General Posting Setup combination exists before posting journal invoices"
 - [#12696 Fix Norwegian SAF-T 1.30 debit and credit totals](../../../../changes/bcapps/12696.md) (code change): "debit and credit totals from actual G/L entry amounts"
 - [#12701 Remove duplicate FR customer and vendor ledger entry tables](../../../../changes/bcapps/12701.md) (code change): "Remove duplicate FR customer and vendor ledger entry tables"
+- [#12706 Remove duplicate CH layer file](../../../../changes/bcapps/12706.md) (code change): "Remove duplicate CH layer file for the GenJnlCheckLine codeunit"
 - [#13165 [Master]-"Your license does not grant you the following permissions on TableData 17 G/L Entry: Modify" if you Update Registers from G/L Registers page for old entries with G/L Register No. = 0.](../../../../changes/bcapps/13165.md) (code change): "Update Registers from G/L Registers page for old entries with G/L Register No."
 - [#13224 [29.X]-"Your license does not grant you the following permissions on TableData 17 G/L Entry: Modify" if you Update Registers from G/L Registers page for old entries with G/L Register No. = 0.](../../../../changes/bcapps/13224.md) (code change): "Running Update Registers from the G/L Registers page no longer fails with a G/L Entry Modify permission error"
 - [#13330 Bug 656921: [master] Recurring Frequency missing from Edit in Excel](../../../../changes/bcapps/13330.md) (code change): "Recurring Frequency field is now editable in Edit in Excel for recurring general journals"
@@ -374,7 +377,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14970 Align NL G/L Account omit-description field ID with W1](../../../../changes/bcapps/14970.md) (code change): "The NL localization of table 15 'G/L Account' now uses field ID 70"
 - [#15098 Update declared permissions on Review G/L Entries pages](../../../../changes/bcapps/15098.md) (code change): "Review General Ledger Entries pages now declare only the permissions they need"
 - [#15176 SAF-T: blank tax codes, VAT totals, line accounts, products, asset valuations, 2.1 checks of exported sections](../../../../changes/bcapps/15176.md) (code change): "G/L account lines always export with their own account rather than inheriting from other lines"
-- [#8959 Deliverable 638799: Spend Requests in Base App](../../../../changes/bcapps/8959.md) (code change): "General journal lines and purchase documents can reference a spend request number"
+- [#8959 Deliverable 638799: Spend Requests in Base App](../../../../changes/bcapps/8959.md) (code change): "Spend Requests allow users to create requisitions for planned expenses and link them"
 - [#9071 Merged from [28.x]The transaction cannot be completed because it will cause inconsistencies in the G/L Entry table"](../../../../changes/bcapps/9071.md) (code change): "inconsistencies in the G/L Entry table in codeunit Gen. Jnl.-Post Line"
 - [#9339 [master][Gen. Jnl.-Post Line]` Add var NextEntryNo, var NextVATEntryNo, and var NextTransactionNo to OnAfterInitGLRegister in StartPosting](../../../../changes/bcapps/9339.md) (code change): "OnAfterInitGLRegister in StartPosting gains var NextEntryNo, NextVATEntryNo"
 - [#9343 [master][Event Request] Request at table 98 "General Ledger Setup",](../../../../changes/bcapps/9343.md) (code change): "New events were added to table 98 General Ledger Setup"
@@ -384,6 +387,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9570 [Master]-Rounding Differences in ARAP with Deferrals and Non-Deductible VAT](../../../../changes/bcapps/9570.md) (code change): "Changes the core posting logic in codeunit 12"
 - [#9587 Concurrent posting for General Ledger entries](../../../../changes/bcapps/9587.md) (code change): "Modifies Gen. Jnl.-Post Line, Gen. Jnl.-Post Batch and Gen. Jnl.-Post Reverse"
 - [#57 Add source-verified Finance knowledge and review domain](../../../../changes/bcquality/57.md) (code change): "posting ledger entries, dimension sets, applying entries, due dates, reversals, journal balance"
+- [Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application](../../../../posts/duiliotacconi-com/2290.md) (community post): "hidden Use Concurrent Posting field in General Ledger Setup"
 - [Oops, I Did It Again: Reversing G/L Transactions in Business Central](../../../../posts/miljan-rs/908.md) (community post): "three methods to reverse General Ledger transactions in Business Central"
 - [BC Friday Tips #38 Keep Description](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-38-keep-description--56fbbccc2b.md) (community post): "Keep Description field preserves the description text when switching between account types"
 - [BC Friday Tips #59 Allocation Account Design](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-59-allocation-account-design--edfa12d35b.md) (community post): "Allocation Accounts automate the distribution of revenue or cost amounts through journals and documents"

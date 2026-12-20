@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:28.780Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -164,7 +164,6 @@ links:
     - change/bcapps/12142
     - change/bcapps/13868
     - change/bcapps/9598
-    - change/bcapps/9839
 learn_toc_path:
   - Business functionality
   - Local functionality
@@ -246,7 +245,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12142 [main] bug 652254 - Statutory Reporting Setup - new field for Official Name](../../../../../changes/bcapps/12142.md) (code change): "Czech statutory reporting now supports official company names"
 - [#13868 [main] bug 658615 - Fix print of VAT Statement with Opposite Sign option](../../../../../changes/bcapps/13868.md) (code change): "The Czech VAT Statement report now prints amounts with the correct sign"
 - [#9598 [main] bug 633618 - Add VAT Statement Calc. Events CZL codeunit and integrate with VAT Statement Calculation CZL](../../../../../changes/bcapps/9598.md) (code change): "VAT Statement Calculation CZL were moved to a new codeunit"
-- [#9839 [main] feature 623913 - EET 2.0](../../../../../changes/bcapps/9839.md) (code change): "Implements EET 2.0 message format and security model for Czech electronic sales registration"
 
 ## Business Central pages and reports
 

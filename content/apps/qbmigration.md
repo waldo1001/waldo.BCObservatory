@@ -2,7 +2,7 @@
 id: app/qbmigration
 type: app
 title: QBMigration
-summary: "QBMigration: 41 objects in BC29-30 (13 codeunits, 9 pages, 8 tables, 8 permission set extensions, 3 permission sets); documented by 1 Learn hub."
+summary: "QBMigration: 41 objects in BC29-30 (13 codeunits, 9 pages, 8 tables, 8 permission set extensions, 3 permission sets); documented by 2 Learn hubs."
 tier: official
 language: en
 tags:
@@ -15,10 +15,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-20T00:34:50.035Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 72a78172fd8cc31aab253c4c7c30e7806b20d524aea7499aaf8c28f8b961582f
+  input_hash: b490facf37e08acaa9202e0b2a55d1e6f47ad6e10673c016c6d51829f8881384
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/QBMigration/app
@@ -74,6 +74,7 @@ links:
   features: []
   topics:
     - topic/business-central/development-and-administration/customize-business-central/customize-with-extensions
+    - topic/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-quickbooks-to-business-cent
   localizations: []
   videos: []
   posts: []
@@ -91,14 +92,14 @@ counts:
     table: 8
     permissionsetextension: 8
     permissionset: 3
-  hubs: 1
+  hubs: 2
   videos: 0
   posts: 0
 ---
 
 # QBMigration
 
-> QBMigration: 41 objects in BC29-30 (13 codeunits, 9 pages, 8 tables, 8 permission set extensions, 3 permission sets); documented by 1 Learn hub.
+> QBMigration: 41 objects in BC29-30 (13 codeunits, 9 pages, 8 tables, 8 permission set extensions, 3 permission sets); documented by 2 Learn hubs.
 
 First-party app · folder `src/Apps/W1/QBMigration/app` · BC29-30 · system development · facts from the code pillar and the joins, nothing machine-written
 
@@ -107,6 +108,7 @@ First-party app · folder `src/Apps/W1/QBMigration/app` · BC29-30 · system dev
 The topic hubs whose Learn pages name this app's pages and reports (a table counts through the pages on it), by the number of the app's objects they document.
 
 - [Customize with extensions](../topics/business-central/development-and-administration/customize-business-central/customize-with-extensions.md) (Development and administration > Customize Business Central): 16 objects
+- [Migrate from QuickBooks to Business Central](../topics/dev-itpro/implement-business-central-online/migrate-to-business-central-online/migrate-from-quickbooks-to-business-cent.md) (Implement Business Central online > Migrate to Business Central online): 16 objects
 
 ## Objects
 

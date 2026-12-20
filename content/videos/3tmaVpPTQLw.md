@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:11:24.186Z"
   flags: []
 generated:
-  at: "2026-10-24T00:06:36.600Z"
+  at: "2026-12-20T00:37:10.477Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -168,7 +168,8 @@ evidence:
 links:
   learn: []
   objects: []
-  features: []
+  features:
+    - feature/576836
   topics: []
   localizations: []
   videos: []
@@ -249,10 +250,12 @@ features:
     verified: false
     status_source: video
   - name: B2B Business Central Integration
-    status: unclear
+    status: ga
     t: 442
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "576836"
   - name: D2C Customer Synchronization Control
     status: unclear
     t: 518
@@ -473,7 +476,7 @@ The main part is a demo of B2B with Business Central. It covers D2C customer and
 | Default Refunds and Returns Importing | status not stated | [4:08](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=248s) |
 | B2B on Shopify Platform | status not stated, demoed | [4:28](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=268s) |
 | B2B Customizable Buying Experience | status not stated, demoed | [6:24](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=384s) |
-| B2B Business Central Integration | status not stated, demoed | [7:22](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=442s) |
+| B2B Business Central Integration | generally available (roadmap [Sell to business customers on more Shopify plans with B2B company sync](../features/576836.md)), demoed | [7:22](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=442s) |
 | D2C Customer Synchronization Control | status not stated, demoed | [8:38](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=518s) |
 | B2B Company Synchronization | status not stated, demoed | [9:40](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=580s) |
 | Default Contact Permissions Configuration | status not stated, demoed | [9:40](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=580s) |
@@ -496,6 +499,8 @@ The main part is a demo of B2B with Business Central. It covers D2C customer and
 | Edit and Refund Processing for Paid Orders | status not stated, demoed | [29:05](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1745s) |
 | Edit Support for Unpaid Orders | status not stated | [29:05](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1745s) |
 | User Notification for Conflicting Documents | status not stated, demoed | [29:46](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1786s) |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## Quotes
 

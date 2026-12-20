@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:55:56.651Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -211,7 +211,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#14818 [InterCompany] Disable feature-specific indexes for tenants who don't use it](../../../../../changes/bcapps/14818.md) (code change): "IC Partner Code indexes on G/L Entry, Customer and Vendor"
 - [#15137 Bug 663627: [InterCompany] Unblock BCApps uptake - only change IC Partner Code indexes on SaaS infrastructure](../../../../../changes/bcapps/15137.md) (code change): "IC Partner Code index operations outside SaaS environments"
-- [What's New: Cross Environment Intercompany Posting and Approval for IC General Journals (2023)](../../../../../videos/QGG0dW6HqSg.md) (video): "Cross environment intercompany posting; Intercompany partner setup"
+- [What's New: Cross Environment Intercompany Posting and Approval for IC General Journals (2023)](../../../../../videos/QGG0dW6HqSg.md) (video): "Cross environment intercompany posting and approval for IC general journals"
 
 ## Business Central pages and reports
 

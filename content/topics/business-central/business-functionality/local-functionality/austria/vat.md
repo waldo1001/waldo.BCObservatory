@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:56:45.774Z"
   flags: []
 generated:
-  at: "2026-10-24T00:57:10.969Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -47,6 +47,7 @@ links:
   changes:
     - change/bcapps/11419
     - change/bcapps/12127
+    - change/bcapps/14740
 learn_toc_path:
   - Business functionality
   - Local functionality
@@ -102,5 +103,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#11419 [main] Bug 650139 The Non-Deductible VAT Amount is currently not taken into account in the VAT return Austria](../../../../../changes/bcapps/11419.md) (code change): "The Austrian VAT return report now includes non-deductible VAT amounts"
 - [#12127 [AT] VAT Statement report doesn't print the 4.9% VAT rate columns on the U30 Form](../../../../../changes/bcapps/12127.md) (code change): "VAT Statement report for Austria now correctly includes 4.9% VAT rate columns"
+- [#14740 [master]VAT-VIES Declaration XML summary report includes different UID numbers from different countries not well consolidated in the Austrian version.](../../../../../changes/bcapps/14740.md) (code change): "VAT-VIES Declaration XML report logic was updated to properly consolidate UID numbers"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

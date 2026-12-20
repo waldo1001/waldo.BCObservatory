@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:42.546Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -59,12 +59,9 @@ links:
   localizations: []
   videos: []
   posts:
-    - post/demiliani-com/17480
-    - post/dvlprlife-com/https-www-dvlprlife-com-2026-12-december-2026-cumulative-updates-for-dynamics-365-business-central--b77399cd82
     - post/gerardorenteria-blog/11452
     - post/yzhums-com/65710
     - post/yzhums-com/66403
-    - post/yzhums-com/69394
     - post/yzhums-com/71227
   guidelines: []
 learn_toc_path:
@@ -78,7 +75,7 @@ coverage:
   learn: 4
   code: 0
   video: 0
-  blog: 7
+  blog: 4
   guideline: 0
 bc_forms: []
 member_hash: 2c3b64706f9cd9e4b6ab10fed6093bacfe91675fd52b5b1bf621225f22552777
@@ -120,12 +117,9 @@ Both procedures follow the same broad flow: convert the database, publish extens
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [End of .NET 8 support and what it means for Dynamics 365 Business Central on-prem.](../../../../posts/demiliani-com/17480.md) (community post): "BC 29 natively supports .NET 10 for both Business Central Server and web server"
-- [December 2026 Cumulative Updates for Dynamics 365 Business Central](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-12-december-2026-cumulative-updates-for-dynamics-365-business-central--b77399cd82.md) (community post): "version 29.2 (Wave 2 2026), 28.8 (Wave 1 2026), and 27.14"
 - [(2025 JUL) Cumulative Updates for Business Central](../../../../posts/gerardorenteria-blog/11452.md) (community post): "Cumulative updates for Business Central replace previous updates and fix vulnerabilities"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (July, 2025)](../../../../posts/yzhums-com/65710.md) (community post): "cumulative updates for Microsoft Dynamics 365 Business Central across multiple versions"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (August, 2025)](../../../../posts/yzhums-com/66403.md) (community post): "BC26 CU04 (version 26.4) is listed for cloud and on-premises"
-- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2025)](../../../../posts/yzhums-com/69394.md) (community post): "December 2025 cumulative updates for Business Central"
-- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (March, 2026)](../../../../posts/yzhums-com/71227.md) (community post): "BC28 (2026 release wave 1) is available as public preview"
+- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (March, 2026)](../../../../posts/yzhums-com/71227.md) (community post): "BC28 (2026 release wave 1) is available as public preview for testing"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

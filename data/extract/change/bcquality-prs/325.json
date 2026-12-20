@@ -6,11 +6,11 @@
   "systems_joined": [],
   "summary": "New security article clarifies how to distinguish legitimate cross-company lookups from unauthorized data exposure after ChangeCompany and Reset calls.",
   "key_points": [
-    "Distinguishes unintended partner lookups from legitimate ones by analyzing entitlements",
-    "Requires checking intended company, actual company and recipient access rights",
-    "Recommends restoring current company using ChangeCompany before Reset",
-    "Applies to company-specific tables across BC versions",
-    "Includes examples of correct and incorrect patterns with evaluation registration"
+    "Explains that Reset does not undo ChangeCompany, so the record still points at the partner company",
+    "Reviewers must identify the intended company, the actual company and the recipient's entitlement; an unexpected value alone is not unauthorized disclosure",
+    "The corrected example restores the current company with ChangeCompany(); a separate local record variable is also valid",
+    "Adds a context-only control where the same AL code is a legitimate remote partner directory lookup",
+    "Applies to company-specific tables across BC versions"
   ],
   "change_kind": "feature",
   "behavior_change": false,

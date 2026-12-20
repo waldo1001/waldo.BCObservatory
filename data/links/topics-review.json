@@ -4054,130 +4054,166 @@
       }
     },
     "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview": {
-      "video/Fz8NLByllRc@b2aede21b05eeb79": {
+      "video/egE6UdOfar0@e5d0955ff84c71c4": {
         "verdict": "keep",
-        "reason": "Covers Expense Agent mileage allowances, a capability of the documented agent.",
-        "at": "2026-12-06T00:53:25.095Z",
+        "reason": "Introduces the Expense Agent, including setup, receipt processing and licensing.",
+        "at": "2026-12-20T00:39:10.639Z",
         "v": 2
       },
-      "video/GwrMf1umTFg@0f2d2849f34ec42d": {
+      "video/Fz8NLByllRc@b2aede21b05eeb79": {
+        "verdict": "keep",
+        "reason": "Covers how the Expense Agent handles mileage allowances.",
+        "at": "2026-12-20T00:39:10.639Z",
+        "v": 2
+      },
+      "video/GwrMf1umTFg@0f96f4111c90fc3a": {
         "verdict": "keep",
         "reason": "Covers project handling in the Expense Agent.",
-        "at": "2026-12-06T00:53:25.095Z",
+        "at": "2026-12-20T00:39:10.639Z",
         "v": 2
       },
       "video/kDixaZFPYE8@070570a075401a46": {
         "verdict": "keep",
-        "reason": "Covers Expense Agent country and language support.",
-        "at": "2026-12-06T00:53:25.095Z",
+        "reason": "Covers which countries and languages the Expense Agent supports.",
+        "at": "2026-12-20T00:39:10.639Z",
         "v": 2
       },
-      "video/M0IzeLSn7qU@0a880d0c5d8978c0": {
+      "video/M0IzeLSn7qU@6c3a3b5914229941": {
         "verdict": "keep",
-        "reason": "Covers the Expense Agent approval process improvements.",
-        "at": "2026-12-06T00:53:25.095Z",
+        "reason": "Covers improvements to the Expense Agent's approval process.",
+        "at": "2026-12-20T00:39:10.639Z",
         "v": 2
       },
       "video/o94V_lF8oNM@2f5f258c0a2f57c2": {
         "verdict": "keep",
-        "reason": "Covers Expense Agent travel and expense policy automation.",
-        "at": "2026-12-06T00:53:25.095Z",
+        "reason": "Covers how the Expense Agent checks expenses against travel and expense policies.",
+        "at": "2026-12-20T00:39:10.639Z",
+        "v": 2
+      },
+      "video/P1V4jy08YM8@47d56528114138b9": {
+        "verdict": "keep",
+        "reason": "Shows the Expense Agent configuration wizard and its settings.",
+        "at": "2026-12-20T00:39:10.639Z",
+        "v": 2
+      },
+      "video/pjML7lXSsd0@d9c0810037258280": {
+        "verdict": "keep",
+        "reason": "Covers expense management, which is the base the Expense Agent works on, including agent-driven categorization and agent report workflows.",
+        "at": "2026-12-20T00:39:10.639Z",
         "v": 2
       },
       "video/q-udoJPGUKE@16263ae56cf01a23": {
         "verdict": "keep",
-        "reason": "Demonstrates the Expense Agent web app and receipt extraction.",
-        "at": "2026-12-06T00:53:25.095Z",
+        "reason": "Demonstrates the Expense Agent web app and AI receipt extraction.",
+        "at": "2026-12-20T00:39:10.639Z",
         "v": 2
       },
-      "video/rSGCNMIBcpc@1e59d2774b2debc7": {
+      "video/rSGCNMIBcpc@6dd2afb3c151c4f5": {
         "verdict": "keep",
-        "reason": "Covers Expense Agent approval setup and workflow.",
-        "at": "2026-12-06T00:53:25.095Z",
+        "reason": "Covers approvals in the Expense Agent.",
+        "at": "2026-12-20T00:39:10.639Z",
         "v": 2
       },
       "video/s3d9vW6tuT8@db3f119e16215f5c": {
         "verdict": "keep",
-        "reason": "Covers travel requests in the Expense Agent.",
-        "at": "2026-12-06T00:53:25.095Z",
+        "reason": "Covers travel requests in the Expense Agent, which link to expense reports.",
+        "at": "2026-12-20T00:39:10.639Z",
         "v": 2
       },
       "video/tj1vvsmAMVs@71e136b968a7550d": {
         "verdict": "keep",
-        "reason": "Overview of new Expense Agent capabilities.",
-        "at": "2026-12-06T00:53:25.095Z",
+        "reason": "Gives an overview of the new Expense Agent features in 2026 release wave 2.",
+        "at": "2026-12-20T00:39:10.639Z",
         "v": 2
       },
       "video/Wc8WlLZUCJc@31383a919e466b7f": {
         "verdict": "drop",
-        "reason": "A customer AI transformation story about supplier invoicing, not the Expense Agent.",
-        "at": "2026-12-06T00:53:25.095Z",
+        "reason": "It is a partner's AI transformation story about automating supplier invoices, and it does not cover the Expense Agent.",
+        "at": "2026-12-20T00:39:10.639Z",
+        "v": 2
+      },
+      "post/freddysblog/https://freddysblog.com/2026/11/24/can-an-ai-model-be-brainwashed@a7e6f1a8670ed8a7": {
+        "verdict": "drop",
+        "reason": "Covers AI model integrity and governance of agents in general, not the Expense Agent.",
+        "at": "2026-12-20T00:39:12.734Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4301562050938159536@ba40fd0928d4beaf": {
         "verdict": "keep",
-        "reason": "Covers Expense Agent pricing and free trial, directly about this feature.",
-        "at": "2026-12-06T00:53:28.986Z",
+        "reason": "Covers Expense Agent pricing per receipt and the free trial.",
+        "at": "2026-12-20T00:39:12.734Z",
         "v": 2
       },
       "post/thinkaboutit-be/7052@324e8232522fc852": {
         "verdict": "drop",
-        "reason": "Release wave overview that never mentions the Expense Agent; its agent content belongs to sibling sections.",
-        "at": "2026-12-06T00:53:28.986Z",
+        "reason": "A release wave overview that names other Copilot features but not the Expense Agent.",
+        "at": "2026-12-20T00:39:12.734Z",
         "v": 2
       },
       "post/thinkaboutit-be/7284@8672673b06d26f9a": {
         "verdict": "drop",
-        "reason": "Covers Payables and Sales Order Agents and other updates, not the Expense Agent.",
-        "at": "2026-12-06T00:53:28.986Z",
+        "reason": "About the Payables Agent and Sales Order Agent; it does not mention the Expense Agent.",
+        "at": "2026-12-20T00:39:12.734Z",
         "v": 2
       },
       "post/thinkaboutit-be/8062@9013ebbd6e77dcea": {
         "verdict": "keep",
-        "reason": "Notes the Azure OpenAI privacy notice approval prerequisite for using Expense Agent, which is relevant to readers setting it up.",
-        "at": "2026-12-06T00:53:28.986Z",
+        "reason": "States that the Azure OpenAI privacy notice must be approved before the Expense Agent can be used, which is a setup prerequisite.",
+        "at": "2026-12-20T00:39:12.734Z",
         "v": 2
       },
       "post/thinkaboutit-be/8348@6c35f85cccb4784c": {
         "verdict": "keep",
-        "reason": "Directions recap explicitly covers the Expense Agent among its topics.",
-        "at": "2026-12-06T00:53:28.986Z",
+        "reason": "The recap explicitly covers the Expense Agent among its topics.",
+        "at": "2026-12-20T00:39:12.734Z",
         "v": 2
       },
       "post/thinkaboutit-be/8393@7c788c80868810fb": {
         "verdict": "keep",
-        "reason": "Describes new Expense Agent capability for trip-based reports with interim approvers.",
-        "at": "2026-12-06T00:53:28.986Z",
+        "reason": "Describes new Expense Agent capabilities: trip-based reports and interim approvers.",
+        "at": "2026-12-20T00:39:12.734Z",
         "v": 2
       },
-      "video/4TE8uwIi91k@1262471c4cb1ff9f": {
+      "post/thinkaboutit-be/8456@9ddc9c716a036bde": {
         "verdict": "keep",
-        "reason": "Demonstrates Expense Agent mobile app features such as receipt scanning and approval.",
-        "at": "2026-12-06T00:53:28.986Z",
+        "reason": "Details which Expense Agent capabilities are now generally available and which are new previews.",
+        "at": "2026-12-20T00:39:12.734Z",
         "v": 2
       },
-      "video/6rm45dSB6xg@97441504312ed676": {
+      "video/4TE8uwIi91k@ced98479041cb664": {
         "verdict": "keep",
-        "reason": "Shows the Expense Agent's in-product feedback experience.",
-        "at": "2026-12-06T00:53:28.986Z",
+        "reason": "Demonstrates the Expense Agent mobile app: receipt scanning, mileage and approvals.",
+        "at": "2026-12-20T00:39:12.734Z",
         "v": 2
       },
-      "video/ARKckFygbWQ@86d3efa7fbbf81f8": {
+      "video/54uIhzZq3Os@06ff17cb2ccbfed2": {
         "verdict": "keep",
-        "reason": "Demonstrates the Expense Agent web app with receipt extraction and categorization.",
-        "at": "2026-12-06T00:53:28.986Z",
+        "reason": "Shows how Expense Agent expense reports flow into dimensions, ledger entries and employee payments.",
+        "at": "2026-12-20T00:39:12.734Z",
+        "v": 2
+      },
+      "video/6rm45dSB6xg@b8aeca62ba757cab": {
+        "verdict": "keep",
+        "reason": "Shows the Expense Agent's in-product feedback feature.",
+        "at": "2026-12-20T00:39:12.734Z",
+        "v": 2
+      },
+      "video/ARKckFygbWQ@78a1b2081ecc7d85": {
+        "verdict": "keep",
+        "reason": "Demonstrates the Expense Agent web app: receipt extraction, categorization and compliance checks.",
+        "at": "2026-12-20T00:39:12.734Z",
         "v": 2
       },
       "video/cWVhWBMbXb4@af70657ee81d869b": {
         "verdict": "keep",
-        "reason": "Shows Expense Agent mileage rate setup and handling.",
-        "at": "2026-12-06T00:53:28.986Z",
+        "reason": "Covers mileage rate setup for the Expense Agent.",
+        "at": "2026-12-20T00:39:12.734Z",
         "v": 2
       },
       "video/e_x5QF0vXgs@14240eb451d3c53c": {
         "verdict": "keep",
-        "reason": "Demonstrates the Expense Agent mobile experience and AI extraction.",
-        "at": "2026-12-06T00:53:28.986Z",
+        "reason": "Demonstrates the Expense Agent mobile experience and AI extraction of expense details.",
+        "at": "2026-12-20T00:39:12.734Z",
         "v": 2
       }
     },
@@ -5842,148 +5878,130 @@
       }
     },
     "topic/dev-itpro/administration/monitor-and-analyze-telemetry": {
-      "post/waldo-be/318423@8115c5a0b7062319": {
+      "post/yzhums-com/63913@f5bb7e13bd149f43": {
         "verdict": "keep",
-        "reason": "It describes a tool for analyzing Business Central telemetry with KQL, which works with what this section documents.",
-        "at": "2026-12-09T01:02:49.061Z",
+        "reason": "Among auditing methods it covers field monitoring telemetry sent to Application Insights, which is part of telemetry by area.",
+        "at": "2026-12-20T00:39:12.467Z",
         "v": 2
       },
-      "post/waldo-be/318571@112fb57861415620": {
-        "verdict": "keep",
-        "reason": "It discusses how to analyze telemetry effectively with AI and KQL, which is a practice for monitoring and analyzing telemetry.",
-        "at": "2026-12-09T01:02:49.061Z",
+      "post/yzhums-com/67105@2b7fc6b65db7d5da": {
+        "verdict": "drop",
+        "reason": "Retrieving database storage usage via the Admin Center API belongs to the Admin center section, not telemetry.",
+        "at": "2026-12-20T00:39:12.467Z",
         "v": 2
       },
-      "post/yzhums-com/63913@edf0712566cee338": {
+      "video/7rIHz0zrgWU@f9c507eeae00251c": {
         "verdict": "keep",
-        "reason": "It covers sending field monitoring telemetry to Application Insights for reports and alerts, which is part of this section's telemetry by area.",
-        "at": "2026-12-09T01:02:49.061Z",
+        "reason": "Covers new telemetry signals, KQL and Power BI telemetry analysis.",
+        "at": "2026-12-20T00:39:12.467Z",
         "v": 2
       },
-      "video/BOY2442wHSc@8508cbb93942b3b1": {
+      "video/BOY2442wHSc@a5ab3a0309df3c69": {
         "verdict": "keep",
-        "reason": "It shows how to connect the Power BI telemetry apps to Application Insights to analyze Business Central telemetry.",
-        "at": "2026-12-09T01:02:49.061Z",
+        "reason": "Shows connecting Power BI telemetry apps to Business Central telemetry in Application Insights.",
+        "at": "2026-12-20T00:39:12.467Z",
         "v": 2
       },
-      "video/F_pssS0FtUc@84ca3bd20d9a156f": {
+      "video/F_pssS0FtUc@d08dc9a22690e250": {
         "verdict": "keep",
-        "reason": "It demonstrates the telemetry setup, the usage and error reports, and the Power BI telemetry apps.",
-        "at": "2026-12-09T01:02:49.061Z",
+        "reason": "Discusses using Business Central telemetry and the usage Power BI app to monitor and analyze usage and errors.",
+        "at": "2026-12-20T00:39:12.467Z",
         "v": 2
       },
       "video/hS8yWS3bxWE@e74c801186863ae3": {
         "verdict": "keep",
-        "reason": "It covers new telemetry signals that belong to telemetry by area.",
-        "at": "2026-12-09T01:02:49.061Z",
+        "reason": "Describes new telemetry signals such as financial reporting and client add-in telemetry.",
+        "at": "2026-12-20T00:39:12.467Z",
         "v": 2
       },
-      "video/j5XkX9mv6H8@0cd8a7a4dd38716f": {
+      "video/j5XkX9mv6H8@2b1750f50867af73": {
         "verdict": "keep",
-        "reason": "It shows how to turn on Application Insights telemetry for online environments, which is core to this section.",
-        "at": "2026-12-09T01:02:49.061Z",
+        "reason": "Demonstrates enabling telemetry to Application Insights for online environments.",
+        "at": "2026-12-20T00:39:12.467Z",
         "v": 2
       },
       "video/MYZOkoSmtZ0@c7672740d4fcd159": {
         "verdict": "keep",
-        "reason": "It covers setting up Application Insights to store Business Central telemetry.",
-        "at": "2026-12-09T01:02:49.061Z",
-        "v": 2
-      },
-      "video/oF_wSP0xrSQ@93a34cd6438269bf": {
-        "verdict": "keep",
-        "reason": "It automates analysis of Business Central telemetry with KQL queries on lock timeout events.",
-        "at": "2026-12-09T01:02:49.061Z",
+        "reason": "Covers setting up Application Insights to store Business Central telemetry.",
+        "at": "2026-12-20T00:39:12.467Z",
         "v": 2
       },
       "video/sZ7wMU1Uxio@6149b0c7f60346f6": {
         "verdict": "keep",
-        "reason": "It covers configuring the Power BI telemetry app used to analyze telemetry.",
-        "at": "2026-12-09T01:02:49.061Z",
-        "v": 2
-      },
-      "video/uv2NsSD5P7U@47ecd25d9553e2be": {
-        "verdict": "drop",
-        "reason": "Its subject is update management, which the admin center section documents; telemetry changes are only a minor part.",
-        "at": "2026-12-09T01:02:49.061Z",
+        "reason": "Configures dataset properties of the Power BI telemetry app used to analyze telemetry.",
+        "at": "2026-12-20T00:39:12.467Z",
         "v": 2
       },
       "video/VX_aPhcsIOc@2053b8d2a073f926": {
         "verdict": "keep",
-        "reason": "It covers controlling telemetry ingestion costs with daily caps and usage views.",
-        "at": "2026-12-09T01:02:49.061Z",
+        "reason": "Covers controlling Application Insights costs for Business Central telemetry.",
+        "at": "2026-12-20T00:39:12.467Z",
         "v": 2
       },
-      "post/demiliani-com/13096@c2f9319b6b9140a9": {
+      "post/demiliani-com/13096@a8c832a33637b107": {
         "verdict": "keep",
-        "reason": "Uses Page View telemetry as one of the ways to measure client-side performance.",
-        "at": "2026-12-09T01:02:51.832Z",
+        "reason": "Uses Page View telemetry to measure client-side performance, which is part of telemetry monitoring.",
+        "at": "2026-12-20T00:39:14.489Z",
         "v": 2
       },
-      "post/demiliani-com/13254@8a585f9f86b28ffc": {
+      "post/demiliani-com/13254@66f52196f1762923": {
         "verdict": "drop",
-        "reason": "Explains how to read the Database Wait Statistics page in the client, not how to monitor or analyze telemetry.",
-        "at": "2026-12-09T01:02:51.832Z",
+        "reason": "Covers the Database Wait Statistics page in the client, not telemetry; it doesn't mention telemetry signals or analysis.",
+        "at": "2026-12-20T00:39:14.489Z",
         "v": 2
       },
-      "post/demiliani-com/13369@93fc38ce7f153a18": {
+      "post/demiliani-com/13369@0810f1bf204aca75": {
         "verdict": "keep",
-        "reason": "Covers the new deviceHardware data in page view telemetry and KQL queries that analyze it.",
-        "at": "2026-12-09T01:02:51.832Z",
+        "reason": "Analyses the new hardware and network data in page view telemetry with KQL.",
+        "at": "2026-12-20T00:39:14.489Z",
         "v": 2
       },
-      "post/duiliotacconi-com/1537@6c9973173596aa6c": {
+      "post/duiliotacconi-com/1501@3cd5740b03164ff3": {
         "verdict": "keep",
-        "reason": "Uses KQL queries on telemetry, including signal LC0159, to analyze when hotfixes are deployed.",
-        "at": "2026-12-09T01:02:51.832Z",
+        "reason": "Investigates client crashes with the RT0030 Error Dialog telemetry signal and dashboards.",
+        "at": "2026-12-20T00:39:14.489Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/1537@3f92f1eabcc5b4e6": {
+        "verdict": "keep",
+        "reason": "Uses telemetry (the LC0159 signal and KQL queries) to analyse when hotfixes are deployed.",
+        "at": "2026-12-20T00:39:14.489Z",
         "v": 2
       },
       "post/duiliotacconi-com/1925@50f9f535e2f559c9": {
         "verdict": "keep",
-        "reason": "Explains how to interpret wait statistics telemetry and analyze exported telemetry data.",
-        "at": "2026-12-09T01:02:51.832Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/1983@2d6547854af9e065": {
-        "verdict": "drop",
-        "reason": "Mainly about enabling and disabling indexes in the UI; telemetry is only mentioned in passing.",
-        "at": "2026-12-09T01:02:51.832Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/2001@5529d302a898d9f4": {
-        "verdict": "drop",
-        "reason": "About index management statistics, not telemetry.",
-        "at": "2026-12-09T01:02:51.832Z",
+        "reason": "Explains how to read and analyse the wait statistics data emitted as telemetry.",
+        "at": "2026-12-20T00:39:14.489Z",
         "v": 2
       },
       "post/duiliotacconi-com/2074@6fa17ac89cad59bd": {
         "verdict": "keep",
-        "reason": "Covers the new sqlServerSessionId in RT0005 and RT0013 telemetry and how to use it to investigate blocking sessions.",
-        "at": "2026-12-09T01:02:51.832Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/2238@6636f0b014aceae0": {
-        "verdict": "keep",
-        "reason": "Uses telemetry queries to analyze upgrades and introduces the new LC0065 telemetry event.",
-        "at": "2026-12-09T01:02:51.832Z",
+        "reason": "Covers the new sqlServerSessionId in RT0005 and RT0013 telemetry for investigating blocking sessions.",
+        "at": "2026-12-20T00:39:14.489Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2025/august-2025-auckland-d365-bc-user-group-event/@c183443f062059d7": {
         "verdict": "drop",
-        "reason": "A user group event recap with no telemetry content.",
-        "at": "2026-12-09T01:02:51.832Z",
+        "reason": "A personal reflection on a user-group event, with nothing about telemetry.",
+        "at": "2026-12-20T00:39:14.489Z",
         "v": 2
       },
       "post/thinkaboutit-be/8428@f1304f86e761f24d": {
         "verdict": "drop",
-        "reason": "About update failures and the admin center Operations log, not telemetry.",
-        "at": "2026-12-09T01:02:51.832Z",
+        "reason": "About troubleshooting a failed update from the admin center operations log, not telemetry.",
+        "at": "2026-12-20T00:39:14.489Z",
         "v": 2
       },
-      "post/waldo-be/317845@491d234240c181f4": {
+      "post/waldo-be/318423@8115c5a0b7062319": {
         "verdict": "keep",
-        "reason": "A third-party app that extends Business Central telemetry with custom events and dashboards.",
-        "at": "2026-12-09T01:02:51.832Z",
+        "reason": "A tool for analysing Business Central telemetry with KQL and AI.",
+        "at": "2026-12-20T00:39:14.489Z",
+        "v": 2
+      },
+      "post/waldo-be/318571@112fb57861415620": {
+        "verdict": "keep",
+        "reason": "Discusses how to analyse telemetry effectively with the BC Telemetry Buddy tool.",
+        "at": "2026-12-20T00:39:14.489Z",
         "v": 2
       }
     },
@@ -11478,226 +11496,82 @@
       }
     },
     "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol": {
-      "post/wingate365-com/https://blog.wingate365.com/2026/02/ai-context-is-king-bc-mcp-for-mcs.html@89136b019b4a0bb0": {
-        "verdict": "keep",
-        "reason": "Discusses Business Central's built-in MCP server for connecting AI agents to business data.",
-        "at": "2026-12-12T01:05:42.285Z",
-        "v": 2
-      },
-      "post/wingate365-com/https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html@ae122a52ae89f159": {
-        "verdict": "keep",
-        "reason": "Explains building plugins on the BC MCP server and Data Query Tools, with security practices.",
-        "at": "2026-12-12T01:05:42.285Z",
-        "v": 2
-      },
-      "post/yzhums-com/65908@464ac535a8d14ee6": {
-        "verdict": "drop",
-        "reason": "Broad release-plan overview that only mentions the MCP server in passing.",
-        "at": "2026-12-12T01:05:42.285Z",
-        "v": 2
-      },
-      "post/yzhums-com/68873@7f0c9e06a68d0709": {
-        "verdict": "keep",
-        "reason": "Walks through the MCP server preview, its configuration page, and connecting it to Copilot Studio.",
-        "at": "2026-12-12T01:05:42.285Z",
-        "v": 2
-      },
-      "post/yzhums-com/76419@32a9281915939cca": {
-        "verdict": "keep",
-        "reason": "Covers Data Query Tools for the MCP Server and its configuration page.",
-        "at": "2026-12-12T01:05:42.285Z",
-        "v": 2
-      },
-      "video/0WAOtNaKjws@6336e3bb9c3176d3": {
-        "verdict": "keep",
-        "reason": "Shows MCP server enhancements: configuration validation, import/export, connection strings and telemetry.",
-        "at": "2026-12-12T01:05:42.285Z",
-        "v": 2
-      },
-      "video/4HE3BBCcV84@584615ab819be746": {
-        "verdict": "keep",
-        "reason": "Shows exposing API queries through the MCP server configuration.",
-        "at": "2026-12-12T01:05:42.285Z",
-        "v": 2
-      },
-      "video/AMVAiPTfSrU@dc8a2f18240d5977": {
-        "verdict": "keep",
-        "reason": "Partner agents built with Copilot Studio on the Business Central MCP server.",
-        "at": "2026-12-12T01:05:42.285Z",
-        "v": 2
-      },
-      "video/C5cmG3sNjUg@c70c22608fd80a1f": {
-        "verdict": "keep",
-        "reason": "Advanced MCP server topics: configurations, dynamic tools and discover additional objects.",
-        "at": "2026-12-12T01:05:42.285Z",
-        "v": 2
-      },
-      "video/EpDIrJE0HzA@ebe048c15fb47045": {
-        "verdict": "keep",
-        "reason": "Builds a Copilot Studio agent using the BC MCP server and MCP Configurations page.",
-        "at": "2026-12-12T01:05:42.285Z",
-        "v": 2
-      },
-      "video/I7i25zBfyEQ@11b5dfdbb39e0b85": {
-        "verdict": "drop",
-        "reason": "About the Sales Order Agent, not MCP integration.",
-        "at": "2026-12-12T01:05:42.285Z",
-        "v": 2
-      },
-      "video/iViHfCgL2L8@86bf1ad9e4406c42": {
-        "verdict": "keep",
-        "reason": "Introduces the BC MCP server, its default and custom configurations, and its feature switch.",
-        "at": "2026-12-12T01:05:42.285Z",
-        "v": 2
-      },
-      "video/K8nFVw5M-Po@643e82f9b7c66777": {
-        "verdict": "drop",
-        "reason": "About AI-assisted AL coding; its MCP content is developer-tooling servers, not the BC MCP server integration.",
-        "at": "2026-12-12T01:05:42.285Z",
-        "v": 2
-      },
       "post/aardvarklabs-blog/2724@6f31f2aba49d5296": {
         "verdict": "keep",
         "reason": "Explains setting up and scoping a Business Central MCP server configuration and using it from Copilot Studio.",
-        "at": "2026-12-12T01:05:43.042Z",
+        "at": "2026-12-20T00:39:24.217Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3775@c390ca64ad894053": {
         "verdict": "keep",
-        "reason": "Step-by-step guide to connecting an MCP client to the Business Central MCP server.",
-        "at": "2026-12-12T01:05:43.042Z",
+        "reason": "Step-by-step guide to connecting an MCP client to the Business Central MCP server, including the Entra ID setup.",
+        "at": "2026-12-20T00:39:24.217Z",
         "v": 2
       },
       "post/bertverbeek-nl/1183@a5254da3e6ac76f2": {
         "verdict": "keep",
-        "reason": "Shows pro-code agents connecting to the Business Central MCP server endpoint.",
-        "at": "2026-12-12T01:05:43.042Z",
+        "reason": "Shows how to connect pro-code agents to the Business Central MCP server endpoint.",
+        "at": "2026-12-20T00:39:24.217Z",
         "v": 2
       },
-      "post/demiliani-com/13470@a1d813e0c76fec27": {
+      "post/demiliani-com/13470@7c4b76ebef83e8ec": {
         "verdict": "keep",
-        "reason": "Builds MCP servers for Business Central through Logic Apps, a related way to integrate with MCP (kept on the benefit of the doubt).",
-        "at": "2026-12-12T01:05:43.042Z",
+        "reason": "Covers MCP servers that expose Business Central data to AI agents; a related integration approach, kept because in doubt.",
+        "at": "2026-12-20T00:39:24.217Z",
         "v": 2
       },
-      "post/demiliani-com/17653@632b03cbe7fe9c56": {
+      "post/demiliani-com/17795@d0a74e50aa2dba37": {
         "verdict": "keep",
-        "reason": "Covers MCP server configurations, permissions and default settings in Business Central.",
-        "at": "2026-12-12T01:05:43.042Z",
+        "reason": "Discusses how the Business Central MCP server and its configuration page work, and proposes extending them with events.",
+        "at": "2026-12-20T00:39:24.217Z",
         "v": 2
       },
-      "post/gerardorenteria-blog/12682@a8ed3154f01d1017": {
+      "post/gerardorenteria-blog/12682@4938f40a0e0d7f45": {
         "verdict": "keep",
-        "reason": "AboutText describes APIs to AI as tool descriptions when they're exposed through MCP configurations.",
-        "at": "2026-12-12T01:05:43.042Z",
+        "reason": "The AboutText property describes APIs to AI assistants when they are exposed through the MCP server.",
+        "at": "2026-12-20T00:39:24.217Z",
         "v": 2
       },
       "post/katson-com/4678@a3f83ee5aa9a245f": {
         "verdict": "keep",
-        "reason": "Covers connecting external agents to the Business Central MCP server, including the configuration page and the proxy.",
-        "at": "2026-12-12T01:05:43.042Z",
+        "reason": "Covers the prerequisites, MCP Server Configuration and proxy setup for connecting external agents to the Business Central MCP server.",
+        "at": "2026-12-20T00:39:24.217Z",
         "v": 2
       },
       "post/katson-com/5026@35368743dd31b1d6": {
         "verdict": "keep",
-        "reason": "Sets up Business Central's native MCP server with Claude Desktop.",
-        "at": "2026-12-12T01:05:43.042Z",
+        "reason": "Guide to enabling the native Business Central MCP server and connecting Claude Desktop to it.",
+        "at": "2026-12-20T00:39:24.217Z",
         "v": 2
       },
       "post/kauffmann-nl/8436@dcacce7d8104b983": {
         "verdict": "drop",
-        "reason": "About the Agent Design Experience, which the sibling agents section documents.",
-        "at": "2026-12-12T01:05:43.042Z",
+        "reason": "About the Agent Design Experience, which the sibling agents section documents, not MCP.",
+        "at": "2026-12-20T00:39:24.217Z",
         "v": 2
       },
       "post/thinkaboutit-be/8342@3ff8d6091deec1f5": {
         "verdict": "drop",
-        "reason": "Mainly about Copilot Chat in BC29; the MCP server comes up only in passing.",
-        "at": "2026-12-12T01:05:43.042Z",
+        "reason": "Mainly about the new Copilot Chat; the MCP server is only mentioned in passing.",
+        "at": "2026-12-20T00:39:24.217Z",
         "v": 2
       },
       "post/thinkaboutit-be/8359@9f29599dde1118ff": {
         "verdict": "drop",
         "reason": "Conference recap on Cowork, agentic development and Fabric, not MCP integration.",
-        "at": "2026-12-12T01:05:43.042Z",
+        "at": "2026-12-20T00:39:24.217Z",
         "v": 2
       },
       "post/thinkaboutit-be/8400@1ab9c41d9b5c1104": {
         "verdict": "keep",
-        "reason": "Describes new MCP server data query tools and configuration sections.",
-        "at": "2026-12-12T01:05:43.042Z",
+        "reason": "Covers the new MCP server data query tools and changes to MCP Server Configuration.",
+        "at": "2026-12-20T00:39:24.217Z",
         "v": 2
       },
       "post/waldo-be/318371@d9867fe74d0246db": {
         "verdict": "drop",
-        "reason": "About a telemetry analysis tool that happens to use MCP, not the Business Central MCP server integration.",
-        "at": "2026-12-12T01:05:43.042Z",
-        "v": 2
-      },
-      "video/LerAo-GGl8U@70e03a2380982175": {
-        "verdict": "keep",
-        "reason": "Covers MCP fundamentals, authentication and connecting the Business Central admin MCP server in VS Code and Copilot Studio, which is close to MCP integration.",
-        "at": "2026-12-12T01:05:44.149Z",
-        "v": 2
-      },
-      "video/nMiLzdfidos@8494b174a0fd749e": {
-        "verdict": "drop",
-        "reason": "A general AL language release video where the AL MCP server is a minor developer-tool item better suited to the developer tools for Copilot section.",
-        "at": "2026-12-12T01:05:44.149Z",
-        "v": 2
-      },
-      "video/nPF84Ufkn4k@dee0569db1149362": {
-        "verdict": "drop",
-        "reason": "Mainly about the agent runtime, with MCP tool integration as a side point; the agents section is a better fit.",
-        "at": "2026-12-12T01:05:44.149Z",
-        "v": 2
-      },
-      "video/q3xnjJD32kk@d6afbea658279351": {
-        "verdict": "keep",
-        "reason": "Shows new Business Central MCP server query tools, configuration and security settings.",
-        "at": "2026-12-12T01:05:44.149Z",
-        "v": 2
-      },
-      "video/qs1cg-GoDeQ@2c99113c6f4f213d": {
-        "verdict": "keep",
-        "reason": "Shows the MCP server's data tools, configuration UI and security toggle for agents.",
-        "at": "2026-12-12T01:05:44.149Z",
-        "v": 2
-      },
-      "video/rm-FstU_I80@c4c82c464717997a": {
-        "verdict": "keep",
-        "reason": "Covers configuring the Business Central MCP server and connecting it to Copilot Studio and VS Code in depth.",
-        "at": "2026-12-12T01:05:44.149Z",
-        "v": 2
-      },
-      "video/U1dAdtUjidc@f1feb58ebcfa1e28": {
-        "verdict": "keep",
-        "reason": "Shows the Admin Center MCP server and its authentication, which relate to MCP integration with Business Central.",
-        "at": "2026-12-12T01:05:44.149Z",
-        "v": 2
-      },
-      "video/UFLo2XGGS14@672e6d5f3019befa": {
-        "verdict": "drop",
-        "reason": "About the agentic developer loop and debugging or profiling tools for AL developers rather than integrating with the Business Central MCP server.",
-        "at": "2026-12-12T01:05:44.149Z",
-        "v": 2
-      },
-      "video/V7NgFOIcGgM@63b75175f25c6b12": {
-        "verdict": "drop",
-        "reason": "About the Copilot Chat experience in Business Central; the MCP server appears only as the technology underneath it.",
-        "at": "2026-12-12T01:05:44.149Z",
-        "v": 2
-      },
-      "video/yIYUCSK0Bh4@86b6c5254c903ff8": {
-        "verdict": "drop",
-        "reason": "About benchmarking AL coding agents; AL-MCP is mentioned only in passing.",
-        "at": "2026-12-12T01:05:44.149Z",
-        "v": 2
-      },
-      "video/zei-IszvYNU@19317a001c979c22": {
-        "verdict": "keep",
-        "reason": "Shows adding Microsoft API groups as tools in the MCP server configuration.",
-        "at": "2026-12-12T01:05:44.149Z",
+        "reason": "About a telemetry analysis tool with its own bundled MCP tool, not the Business Central MCP integration.",
+        "at": "2026-12-20T00:39:24.217Z",
         "v": 2
       }
     },
@@ -12576,94 +12450,124 @@
       }
     },
     "topic/dev-itpro/performance": {
-      "post/demiliani-com/13096@c2f9319b6b9140a9": {
+      "post/demiliani-com/12820@141c1dafbaf6b046": {
         "verdict": "keep",
-        "reason": "Covers client-side UI performance factors and how to measure them, which is part of Business Central performance.",
-        "at": "2026-12-09T01:03:01.658Z",
+        "reason": "It covers improvements in SQL Server 2025 that affect how Business Central on-premises performs, such as locking, query optimization and indexes.",
+        "at": "2026-12-20T00:39:12.343Z",
         "v": 2
       },
-      "post/demiliani-com/13254@8a585f9f86b28ffc": {
+      "post/demiliani-com/13096@a8c832a33637b107": {
         "verdict": "keep",
-        "reason": "Explains the Database Wait Statistics page, a tool for diagnosing performance.",
-        "at": "2026-12-09T01:03:01.658Z",
+        "reason": "It explains how network latency, the browser and local hardware affect UI performance, and how to measure them.",
+        "at": "2026-12-20T00:39:12.343Z",
         "v": 2
       },
-      "post/demiliani-com/13369@93fc38ce7f153a18": {
+      "post/demiliani-com/13254@66f52196f1762923": {
         "verdict": "keep",
-        "reason": "Uses page view telemetry on network and hardware to diagnose slow pages.",
-        "at": "2026-12-09T01:03:01.658Z",
+        "reason": "It explains how to read the Database Wait Statistics page to find performance bottlenecks.",
+        "at": "2026-12-20T00:39:12.343Z",
         "v": 2
       },
-      "post/demiliani-com/17552@b36e7d019e4ec65d": {
+      "post/demiliani-com/13369@0810f1bf204aca75": {
         "verdict": "keep",
-        "reason": "Matching a sandbox's database to production allows realistic performance testing with the Performance Toolkit.",
-        "at": "2026-12-09T01:03:01.658Z",
+        "reason": "It uses page view telemetry to tell slow networks apart from slow code.",
+        "at": "2026-12-20T00:39:12.343Z",
         "v": 2
       },
       "post/duiliotacconi-com/1457@4876ff8966589696": {
         "verdict": "keep",
-        "reason": "Discusses performance features, including less-locking posting and FlowField optimization, and how to resolve deadlocks.",
-        "at": "2026-12-09T01:03:01.658Z",
+        "reason": "It reports results from real performance features: less-locking inventory posting and FlowField optimization.",
+        "at": "2026-12-20T00:39:12.343Z",
         "v": 2
       },
       "post/duiliotacconi-com/1624@a371d282bf3e4643": {
         "verdict": "keep",
-        "reason": "Reviews the performance enhancements in version 27, such as FlowField SQL optimization and lock timeout functions.",
-        "at": "2026-12-09T01:03:01.658Z",
+        "reason": "It reviews the performance improvements in version 27, including SQL optimization and new AL functions.",
+        "at": "2026-12-20T00:39:12.343Z",
         "v": 2
       },
-      "post/duiliotacconi-com/1983@2d6547854af9e065": {
+      "post/duiliotacconi-com/2001@03f77c45ce380b75": {
         "verdict": "keep",
-        "reason": "Covers enabling and disabling indexes in the client to tune database performance.",
-        "at": "2026-12-09T01:03:01.658Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/2001@5529d302a898d9f4": {
-        "verdict": "keep",
-        "reason": "Explains index management and its statistics for performance tuning.",
-        "at": "2026-12-09T01:03:01.658Z",
+        "reason": "It explains index management, a feature for tuning database performance.",
+        "at": "2026-12-20T00:39:12.343Z",
         "v": 2
       },
       "post/duiliotacconi-com/2074@6fa17ac89cad59bd": {
         "verdict": "keep",
-        "reason": "Uses telemetry to trace the sessions behind blocking and lock timeouts, which is performance troubleshooting.",
-        "at": "2026-12-09T01:03:01.658Z",
+        "reason": "It shows how to use telemetry to find blocking sessions and fix lock timeouts.",
+        "at": "2026-12-20T00:39:12.343Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/2238@915382d137016084": {
+        "verdict": "keep",
+        "reason": "It looks at why upgrades run slowly and how wide tables and BLOB storage hurt performance.",
+        "at": "2026-12-20T00:39:12.343Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/2290@e8d26bfd71d27c26": {
+        "verdict": "keep",
+        "reason": "It reviews the application performance improvements in v29, covering concurrent posting and locking.",
+        "at": "2026-12-20T00:39:12.343Z",
+        "v": 2
+      },
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-4052415603111434126@dc48e1bcbe3932d1": {
+        "verdict": "keep",
+        "reason": "Covers managing and disabling database indexes to improve write performance, a database performance topic.",
+        "at": "2026-12-20T00:39:14.208Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-53-areopa-webinars/@e53839ec71b426d1": {
         "verdict": "drop",
-        "reason": "A general advert for a webinar series; it teaches no specific performance content.",
-        "at": "2026-12-09T01:03:01.658Z",
+        "reason": "A general promotion of a webinar series; performance appears only as one listed topic.",
+        "at": "2026-12-20T00:39:14.208Z",
         "v": 2
       },
-      "post/waldo-be/317739@5b3804a03ad435cc": {
-        "verdict": "keep",
-        "reason": "Shows managing sessions and matching them to database locks to resolve performance issues.",
-        "at": "2026-12-09T01:03:01.658Z",
+      "post/yzhums-com/67105@2b7fc6b65db7d5da": {
+        "verdict": "drop",
+        "reason": "About getting storage capacity figures through the Admin Center API, which is administration rather than performance.",
+        "at": "2026-12-20T00:39:14.208Z",
         "v": 2
       },
-      "post/yzhums-com/77070@e05570bb46fed031": {
+      "post/yzhums-com/68765@203e835e6027b1df": {
         "verdict": "keep",
-        "reason": "Matching a sandbox's database to production allows accurate performance testing.",
-        "at": "2026-12-09T01:03:01.658Z",
+        "reason": "Covers the Performance Profiler and profiler schedules, which are core performance tooling.",
+        "at": "2026-12-20T00:39:14.208Z",
+        "v": 2
+      },
+      "post/yzhums-com/71379@0f6af1b96816a567": {
+        "verdict": "keep",
+        "reason": "Covers viewing index details and turning off indexes to improve write performance.",
+        "at": "2026-12-20T00:39:14.208Z",
+        "v": 2
+      },
+      "post/yzhums-com/75894@764282841ea271bf": {
+        "verdict": "keep",
+        "reason": "Covers managing SIFT indexes, which affect FlowField and query performance.",
+        "at": "2026-12-20T00:39:14.208Z",
         "v": 2
       },
       "video/LW2JNV01sJo@f498c3ed6e27ea82": {
         "verdict": "keep",
-        "reason": "Microsoft's initiative on optimizing Business Central performance.",
-        "at": "2026-12-09T01:03:01.658Z",
+        "reason": "Discusses a performance optimization initiative for Business Central.",
+        "at": "2026-12-20T00:39:14.208Z",
+        "v": 2
+      },
+      "video/qTZ3g75n9lk@d29e2c4588cf7d22": {
+        "verdict": "keep",
+        "reason": "Mostly about infrastructure, but it also covers read-only replicas, database access intent, auto-scaling and automatic indexing, which are performance topics.",
+        "at": "2026-12-20T00:39:14.208Z",
         "v": 2
       },
       "video/snVsG69X-kw@96bf3633cbaa6ef7": {
         "verdict": "keep",
-        "reason": "Covers cloud scalability, the performance profiler, the database locks and missing-indexes pages, and performance telemetry.",
-        "at": "2026-12-09T01:03:01.658Z",
+        "reason": "Covers scalability, the in-client profiler, the database locks page, the missing indexes page and telemetry for performance.",
+        "at": "2026-12-20T00:39:14.208Z",
         "v": 2
       },
       "video/XcQFvNnKpxk@41bd29e0fe59a068": {
         "verdict": "keep",
-        "reason": "Shows performance testing with the Performance Toolkit (BCPT) before go-live.",
-        "at": "2026-12-09T01:03:01.658Z",
+        "reason": "Shows performance testing with the Performance Toolkit, which is documented under performance.",
+        "at": "2026-12-20T00:39:14.208Z",
         "v": 2
       }
     },

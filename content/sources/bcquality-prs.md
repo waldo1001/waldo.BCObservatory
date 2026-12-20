@@ -2,7 +2,7 @@
 id: source/bcquality-prs
 type: source
 title: microsoft/BCQuality pull requests
-summary: "microsoft/BCQuality pull requests: 141 code changes in the knowledge base, 2026-07-09 to 2026-12-16, mostly about development, platform, copilot."
+summary: "microsoft/BCQuality pull requests: 147 code changes in the knowledge base, 2026-07-09 to 2026-12-18, mostly about development, platform, copilot."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T00:12:27.894Z"
+  at: "2026-12-20T00:11:39.830Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 0e1c4670b7f31790bc01e05a4de709f41432a4473f20e3d413247bcfa075793f
+  input_hash: 609f28930670449d792b01f1b682fa9573f90b1b689a86ecaf90cf935ab0e6d9
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged
@@ -176,47 +176,53 @@ links:
     - change/bcquality/316
     - change/bcquality/293
     - change/bcquality/300
+    - change/bcquality/323
+    - change/bcquality/321
+    - change/bcquality/322
+    - change/bcquality/324
+    - change/bcquality/325
+    - change/bcquality/326
 source_id: bcquality-prs
 kind: github-pr
 url: https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 141
+item_count: 147
 footprint:
   systems:
     - id: development
-      weight: 251
+      weight: 263
     - id: platform
-      weight: 31
+      weight: 33
     - id: copilot
       weight: 18
+    - id: administration
+      weight: 11
     - id: integration
       weight: 11
-    - id: administration
-      weight: 9
     - id: reporting
       weight: 7
   topics:
     - id: main
-      weight: 141
+      weight: 147
     - id: feature
-      weight: 84
+      weight: 86
     - id: fix
-      weight: 32
+      weight: 34
     - id: other
-      weight: 18
+      weight: 19
     - id: refactor
-      weight: 7
+      weight: 8
   objects: []
   features: []
 first_item: "2026-07-09"
-last_item: "2026-12-16"
+last_item: "2026-12-18"
 ---
 
 # microsoft/BCQuality pull requests
 
-> microsoft/BCQuality pull requests: 141 code changes in the knowledge base, 2026-07-09 to 2026-12-16, mostly about development, platform, copilot.
+> microsoft/BCQuality pull requests: 147 code changes in the knowledge base, 2026-07-09 to 2026-12-18, mostly about development, platform, copilot.
 
 [https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCQuality/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -224,11 +230,11 @@ last_item: "2026-12-16"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (251) | main (141) |  |
-| platform (31) | feature (84) |  |
-| copilot (18) | fix (32) |  |
-| integration (11) | other (18) |  |
-| administration (9) | refactor (7) |  |
+| development (263) | main (147) |  |
+| platform (33) | feature (86) |  |
+| copilot (18) | fix (34) |  |
+| administration (11) | other (19) |  |
+| integration (11) | refactor (8) |  |
 | reporting (7) |  |  |
 
 ## Flight path
@@ -236,10 +242,16 @@ last_item: "2026-12-16"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 77
-- 2026-Q4: **************************************** 64
+- 2026-Q4: **************************************** 70
 
 ## Most recent
 
+- [#326 Isolate the version-check defect in the upgrade example](../changes/bcquality/326.md) (2026-12-18)
+- [#325 Clarify company selection after Reset and test intentional remote reads](../changes/bcquality/325.md) (2026-12-18)
+- [#324 Check the original row version when saving a detached AL edit](../changes/bcquality/324.md) (2026-12-18)
+- [#322 Clarify transaction boundaries and retry safety for upgrade tags](../changes/bcquality/322.md) (2026-12-18)
+- [#321 Clarify DataClassification inheritance and AS0016 in privacy reviews](../changes/bcquality/321.md) (2026-12-18)
+- [#323 Remove the local Label example from mechanical suggested-code fixes](../changes/bcquality/323.md) (2026-12-18)
 - [#300 Complete the AL feature design maps and cross-domain links](../changes/bcquality/300.md) (2026-12-16)
 - [#293 Add an experimental AL feature design skill](../changes/bcquality/293.md) (2026-12-16)
 - [#316 Clarify leaf report shape in DO and domain/snapshot discovery in READ (lands #315)](../changes/bcquality/316.md) (2026-12-10)
@@ -254,11 +266,5 @@ Items per quarter, oldest first:
 - [#298 Add AL guidance for data imports and document integrations](../changes/bcquality/298.md) (2026-12-08)
 - [#297 Add AL review guidance for manufacturing and projects](../changes/bcquality/297.md) (2026-12-08)
 - [#292 Refactor review fixtures into article-local registrations](../changes/bcquality/292.md) (2026-12-01)
-- [#291 Document external business event transaction behavior](../changes/bcquality/291.md) (2026-11-30)
-- [#279 knowledge(testing): a changed permission set needs a test that runs an allowed operation under it](../changes/bcquality/279.md) (2026-11-30)
-- [#290 Attachment cleanup by document type](../changes/bcquality/290.md) (2026-11-30)
-- [#289 workflow-library-registration](../changes/bcquality/289.md) (2026-11-30)
-- [#277 knowledge: translations, assisted setup, API queries, and a new xmlport domain](../changes/bcquality/277.md) (2026-11-19)
-- [#276 Minor consistency fixes: bc-version format, CI permissions, community skill retrieval](../changes/bcquality/276.md) (2026-11-19)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

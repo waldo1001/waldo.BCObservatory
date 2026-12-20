@@ -8,10 +8,9 @@
   ],
   "summary": "Changing a vendor in a subcontracting worksheet no longer unexpectedly resets the Due Date field.",
   "key_points": [
-    "Fixed vendor change logic in subcontracting worksheet handling",
-    "Due Date is now preserved when updating vendor information",
-    "Added tests to verify Due Date retention after vendor changes",
-    "Low-risk correction to field persistence behavior"
+    "Changing the vendor on a subcontracting worksheet line no longer resets its Due Date",
+    "The fix is in the Subc. Req.Line Extension codeunit",
+    "Adds a test for the vendor change scenario"
   ],
   "change_kind": "fix",
   "behavior_change": true,

@@ -10,11 +10,11 @@
   ],
   "summary": "Order Planning now prevents batch collisions from sorting issues and line number overflow by using company-specific batch sequences and capacity checking before writing records.",
   "key_points": [
-    "Replaces problematic sorting-dependent batch names (99, 100) with B-prefixed sequence names",
-    "Allocates exclusive batch or reuses existing one per company",
-    "Checks header and detail line capacity before writing; starts fresh batch if insufficient space",
-    "Prevents one user's last line number from interfering with another user's calculations",
-    "New batch names like B1 may appear in captions; existing exclusive names retained"
+    "Reuses the user's exclusive batch, or allocates a new B-prefixed name from a company-specific sequence and skips names that already exist",
+    "Fixes the case where batches 99 and 100 sort so that 99 comes last and an occupied batch gets reused",
+    "Checks line number capacity for pending headers and details before writing, and starts a fresh batch if they do not fit",
+    "Cleanup no longer allocates a batch or deletes another user's details",
+    "New batch names like B1 may show up in captions and filters; existing exclusive names are kept"
   ],
   "change_kind": "fix",
   "behavior_change": true,

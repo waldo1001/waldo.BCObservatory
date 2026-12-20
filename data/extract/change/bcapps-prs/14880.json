@@ -6,7 +6,7 @@
   "systems_joined": [
     "integration"
   ],
-  "summary": "XRechnung export now includes the deliver-to party name in the XML output, matching ZUGFeRD export behavior and enabling recipient identification for goods shipped to different locations.",
+  "summary": "The XRechnung export now writes the deliver-to party name (BT-70) from the Ship-to Name of posted sales and service invoices and credit memos when it is not blank, as the ZUGFeRD export already does. A document that has only a Ship-to Name now exports cac:Delivery containing just the delivery party.",
   "key_points": [
     "Exports deliver-to party name (BT-70) in cac:Delivery/cac:DeliveryParty/cac:PartyName/cbc:Name element",
     "Service documents covered by same change, using copied Ship-to fields",

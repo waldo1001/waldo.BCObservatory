@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:56:19.186Z"
+  at: "2026-12-20T00:32:34.765Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 218c7a8118b61d1afcb362e140056d612cfba5b979997aadc8d5db048f6e4ead
+  input_hash: 9cfd57065a95b6b872253e97b027507b43a9eb8dfec1605250a256820a1ad631
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/System%20Application/App/Guided%20Experience/src/Early%20Access%20Preview/EarlyAccessPreviewBanner.ControlAddin.al
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15348
 object_type: controladdin
 object_id: null
 name: EarlyAccessPreviewBanner
@@ -77,6 +79,10 @@ relations:
 > Control add-in "EarlyAccessPreviewBanner" in System Application (System.Environment.Configuration). Introduced in BC28, still in BC30.
 
 System Application · System.Environment.Configuration · BC28-30 · [source at 7acb6523](https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/System%20Application/App/Guided%20Experience/src/Early%20Access%20Preview/EarlyAccessPreviewBanner.ControlAddin.al) · facts from BC29
+
+## Recent changes
+
+- 2026-12-18 [#15348 List financial report row and column definition preview in EAP](../../changes/bcapps/15348.md) (main, BC30, feature)
 
 ## Across versions
 

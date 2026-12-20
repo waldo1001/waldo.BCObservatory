@@ -6,11 +6,11 @@
   "systems_joined": [],
   "summary": "The upgrade-tags example now isolates its version-check defect by dispatching from OnUpgradePerCompany to per-feature helpers, removing unintended secondary findings.",
   "key_points": [
-    "Refactored version-check example to use helper dispatch pattern instead of inline decisions",
-    "Preserves the intended upgrade-tag violation while removing legitimate secondary findings",
-    "Helpers ensure feature A is called on 13-to-15 upgrade and both A and B on staged 13-14-15 path",
-    "Passes changed-path fixture and review contract checks",
-    "No business logic changes to documented defect"
+    "The bad example now dispatches from OnUpgradePerCompany to one helper per feature instead of making DataVersion decisions inline",
+    "Removes the legitimate second finding under triggers-call-helpers-not-implementations",
+    "Keeps the intended defect: a direct 13 to 15 upgrade calls only A, while going through 14 calls A and then B",
+    "The codeunit title no longer names the preferred solution",
+    "Expected IDs, scoring and the clean control are unchanged"
   ],
   "change_kind": "refactor",
   "behavior_change": false,

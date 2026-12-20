@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.768Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -305,8 +305,7 @@ links:
     - topic/business-central/development-and-administration
     - topic/business-central/development-and-administration/customize-business-central/customize-with-extensions
   localizations: []
-  videos:
-    - video/XNfgf7tCeaw
+  videos: []
   posts:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-d365-business-central-why-is-my-job-queue-tasks-cue-in-red--5ef8045384
     - post/yzhums-com/66714
@@ -324,7 +323,7 @@ children:
 coverage:
   learn: 30
   code: 65
-  video: 1
+  video: 0
   blog: 5
   guideline: 0
 bc_forms:
@@ -498,7 +497,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central Blog Series: Customize the Role Center](../../../posts/yzhums-com/69067.md) (community post): "AL Role Center customization, the error caused by OnAction triggers"
 - [Dynamics 365 Business Central: How to simply back up and transfer your workflows to another environment](../../../posts/yzhums-com/74599.md) (community post): "Export workflows as XML files from the Workflows page using the Export to File action"
 - [Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)](../../../posts/yzhums-com/75960.md) (community post): "clear all customized pages for a Business Central profile"
-- [Overview of Customer and Partner Onboarding Journeys](../../../videos/XNfgf7tCeaw.md) (video): "embedded buying experience; dynamic data loading for new company"
 
 ## Business Central pages and reports
 

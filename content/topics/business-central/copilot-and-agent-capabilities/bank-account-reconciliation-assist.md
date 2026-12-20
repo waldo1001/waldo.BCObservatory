@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:16.844Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -49,6 +49,8 @@ links:
   changes:
     - change/bcapps/10090
     - change/bcapps/13303
+    - change/bcapps/14878
+    - change/bcapps/15401
 learn_toc_path:
   - Copilot and agent capabilities
   - Bank account reconciliation assist
@@ -103,7 +105,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10090 [Bank Acc. Reconciliation with Copilot] Read the functional part of the prompt from .resources and safety clause from Key Vault](../../../changes/bcapps/10090.md) (code change): "Bank account reconciliation with Copilot now loads the functional part of AI prompts"
 - [#13303 [Bank. Acc. Reconciliation with Copilot] Implement ability to switch LLM with a simple configuration change](../../../changes/bcapps/13303.md) (code change): "Bank Account Reconciliation with Copilot now supports switching between different LLM models"
-- [Simplify Bank Reconciliation with Copilot in Dynamics 365 Business Central (2024)](../../../videos/4Te11l2BxmQ.md) (video): "Copilot for Bank Reconciliation; GL Account Suggestions; Recurring Payment Pattern Recognition"
-- [Introducing: Bank Account Reconciliation Assistance with Copilot (2023 release wave 2)](../../../videos/jhfwx1K0I7Y.md) (video): "Bank Account Reconciliation Assistance with Copilot"
+- [#14878 Bank Rec. with Copilot: Don't fail match proposals when no unmatched lines remain](../../../changes/bcapps/14878.md) (code change): "Bank reconciliation with Copilot now gracefully handles the case"
+- [#15401 [Bank. Acc. Reconciliation with Copilot] Support GPT-6 chat in the model switch and make it the default](../../../changes/bcapps/15401.md) (code change): "Bank Account Reconciliation with Copilot now supports GPT-6 chat model"
+- [Simplify Bank Reconciliation with Copilot in Dynamics 365 Business Central (2024)](../../../videos/4Te11l2BxmQ.md) (video): "Simplify Bank Reconciliation with Copilot in Dynamics 365"
+- [Introducing: Bank Account Reconciliation Assistance with Copilot (2023 release wave 2)](../../../videos/jhfwx1K0I7Y.md) (video): "Bank Account Reconciliation Assistance with Copilot 2023 release"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

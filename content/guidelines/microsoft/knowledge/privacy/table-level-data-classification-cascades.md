@@ -20,7 +20,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:13:53.350Z"
+  at: "2026-12-20T00:11:39.830Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: c37b9a8b85562e44397d59ddc5899c882b73c1e7
@@ -44,6 +44,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/321
     - change/bcquality/174
     - change/bcquality/131
     - change/bcquality/92
@@ -109,6 +110,7 @@ Reporting `ToBeClassified` just because the field property is absent, or dismiss
 
 ## Changed by
 
+- [#321 Clarify DataClassification inheritance and AS0016 in privacy reviews](../../../../changes/bcquality/321.md), 2026-12-18
 - [#174 Make BCQuality documentation easier for partners to get started](../../../../changes/bcquality/174.md), 2026-09-09
 - [#131 Correct table-level data classification guidance](../../../../changes/bcquality/131.md), 2026-08-18
 - [#92 Correct security and privacy knowledge guidance](../../../../changes/bcquality/92.md), 2026-07-14

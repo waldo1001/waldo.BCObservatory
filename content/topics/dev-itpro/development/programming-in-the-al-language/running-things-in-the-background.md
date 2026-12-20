@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -172,8 +172,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#237 knowledge(data-modeling): keep business state independent of Job Queue lifetime](../../../../changes/bcquality/237.md) (code change): "Deleting a Job Queue Entry can lose business state"
 - [Background Page Tasks in Business Central Explained](../../../../posts/aardvarklabs-blog/3837.md) (community post): "Background page tasks enable pages to automatically refresh themselves or trigger actions"
 - [Dynamics 365 Business Central: the mistery around the “Parallel Session Management” codeunit.](../../../../posts/demiliani-com/13961.md) (community post): "Codeunit 490 (Parallel Session Management) is an on-premises job scheduler that fans work across multiple sessions"
-- [If You Can't Make It Fast, Make It Feel Fast](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-bc-background-processing-make-it-feel-fast--2f2ea5c72a.md) (community post): "four background processing tools (Page Background Tasks, StartSession, TaskScheduler, and Job Queue)"
+- [If You Can't Make It Fast, Make It Feel Fast](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-bc-background-processing-make-it-feel-fast--2f2ea5c72a.md) (community post): "four background processing tools (Page Background Tasks, StartSession"
 - [20260223 - If You Can’t Make It Fast, Make It Feel Fast](../../../../videos/D7GxnNiGQ14.md) (video): "If You Can't Make It Fast, Make It Feel Fast background processing"
-- [What's New: Enhancements to Job Queue (2024 release wave 2)](../../../../videos/fHi8ohBlZro.md) (video): "Job Queue Category Code Queueing; Waiting Status for Queued Jobs"
+- [What's New: Enhancements to Job Queue (2024 release wave 2)](../../../../videos/fHi8ohBlZro.md) (video): "job queue; category code; background tasks; task scheduling; queue management"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

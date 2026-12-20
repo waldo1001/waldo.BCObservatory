@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/14103",
+  "input_hash": "99ca2c08a6b8df52bc6d19e30024bd745e96101d1ed3d961779caa709bac012e",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-20T00:39:55.914Z",
+  "issues": [
+    "The summary suggests cancelling posted reports is new. Cancellation already existed; the change only adds the missing activity-history entry.",
+    "This is a bug fix (Bug 656401), not a feature."
+  ],
+  "applied": [
+    "summary rewritten",
+    "kind fix"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022696,
+    "changes_in_call": 6
+  }
+}

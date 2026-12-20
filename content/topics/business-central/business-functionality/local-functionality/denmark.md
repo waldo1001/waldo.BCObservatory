@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -143,6 +143,7 @@ links:
   localizations: []
   videos:
     - video/205F8ljmInU
+    - video/hcu7T3qLdDA
   posts: []
   guidelines: []
 learn_toc_path:
@@ -159,7 +160,7 @@ children:
 coverage:
   learn: 15
   code: 5
-  video: 1
+  video: 2
   blog: 0
   guideline: 0
 bc_forms:
@@ -218,6 +219,7 @@ Start with the Denmark local functionality page for the overview, then go to the
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [What's New: The Danish Bookkeeping Act (2023 release wave 2)](../../../../videos/205F8ljmInU.md) (video): "danish bookkeeping act; audit trail; saf-t export; digital vouchers"
+- [What's New: The Danish Bookkeeping Act (2024 release wave 1)](../../../../videos/hcu7T3qLdDA.md) (video): "The Danish Bookkeeping Act 2024 release wave 1 SAF-T"
 
 ## Business Central pages and reports
 

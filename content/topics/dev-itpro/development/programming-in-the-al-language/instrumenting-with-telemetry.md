@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.034Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -91,8 +91,8 @@ links:
   videos:
     - video/b54ehH4AlFA
     - video/lpwDSdEJrIQ
+    - video/oF_wSP0xrSQ
     - video/sk5CaXnvvng
-    - video/tDcT_51ktqo
   posts:
     - post/demiliani-com/17710
     - post/waldo-be/317845
@@ -187,7 +187,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Handling Business Central Telemetry like a boss: iFacto Telemetry – Pt. 3](../../../../posts/waldo-be/317845.md) (community post): "extends Business Central's built-in telemetry capabilities by adding custom events to track missing indexes"
 - [What's Cooking in Business Central: Financial Reporting Enhancements (part 2): Telemetry](../../../../videos/b54ehH4AlFA.md) (video): "Financial Report Creation Telemetry; Row Definition Telemetry; Column Definition Telemetry"
 - [Business Central Under the Hood episode 5: How To Make Your AL Code Super Fast](../../../../videos/lpwDSdEJrIQ.md) (video): "telemetry; performance testing; Telemetry monitoring for long-running queries"
+- [I Built an AI That Turns Business Central Telemetry Into GitHub Issues (Automatically)](../../../../videos/oF_wSP0xrSQ.md) (video): "telemetry; application insights; kql queries; logic app; ai analysis"
 - [What's New: Server and Database - More Stable Web Services (2023 release wave 2)](../../../../videos/sk5CaXnvvng.md) (video): "telemetry; error handling; delta links; http client"
-- [What's New: Server and Database - A Faster Runtime (2023 release wave 2)](../../../../videos/tDcT_51ktqo.md) (video): "Exclusive Time Telemetry; Session Creation Performance Improvement"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

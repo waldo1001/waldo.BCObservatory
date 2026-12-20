@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011817000000000001
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-20T00:41:22.228Z",
+    "verdict": "approve",
+    "issues": [
+      "Tooltip support for migrated help comes only from a feature tag on the help migration page; the narrative's wording ('including tooltip support', 'with tooltip support') is acceptable but should not be expanded into specifics.",
+      "Lifecycle policy, listed in the Deployment subtopic summary, appears in key points but not in the overview; minor omission, not an error."
+    ],
+    "input_hash": "7ca27278510ad84b8180eaabfb905dac1fcc19a4bd8c8ee79c52c3178df453ff",
+    "cost_usd": 0.034532
   }
 }

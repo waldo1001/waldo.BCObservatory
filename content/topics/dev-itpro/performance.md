@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3c132f98db248cb597b6542b46c3cf41dc0905fc13766ee01ca7d1390c61ca68
@@ -81,26 +81,28 @@ links:
   localizations: []
   videos:
     - video/LW2JNV01sJo
+    - video/qTZ3g75n9lk
     - video/snVsG69X-kw
     - video/XcQFvNnKpxk
   posts:
-    - post/aardvarklabs-blog/4257
+    - post/demiliani-com/12820
     - post/demiliani-com/13096
     - post/demiliani-com/13254
     - post/demiliani-com/13369
     - post/duiliotacconi-com/1457
     - post/duiliotacconi-com/1624
-    - post/duiliotacconi-com/1983
     - post/duiliotacconi-com/2001
     - post/duiliotacconi-com/2074
+    - post/duiliotacconi-com/2238
+    - post/duiliotacconi-com/2290
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c
-    - post/yzhums-com/67105
     - post/yzhums-com/68765
     - post/yzhums-com/71379
     - post/yzhums-com/75894
   guidelines: []
   changes:
     - change/al-go/2444
+    - change/bcapps/15109
 learn_toc_path:
   - Performance
 toc_file: dev-itpro/TOC.md
@@ -109,7 +111,7 @@ children: []
 coverage:
   learn: 7
   code: 0
-  video: 3
+  video: 4
   blog: 14
   guideline: 0
 bc_forms: []
@@ -140,21 +142,23 @@ Path: Performance · tier official · system platform · no narrative yet
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#2444 Implement retry logic for GitHub App token requests to handle transient errors](../../changes/al-go/2444.md) (code change): "Implement retry logic for GitHub App token requests to handle transient errors"
-- [Business Central’s New Match Production Configuration Feature Explained](../../posts/aardvarklabs-blog/4257.md) (community post): "enabling more realistic performance testing and load validation"
+- [#15109 [Performance] Disable Sales Tax and Project related indexes in companies that don't use them](../../changes/bcapps/15109.md) (code change): "improving insert performance on large ledger tables by removing unnecessary key maintenance"
+- [Dynamics 365 Business Central on-premises and SQL Server 2025.](../../posts/demiliani-com/12820.md) (community post): "enhanced columnstore indexes, improved locking and query optimization"
 - [Dynamics 365 Business Central UI performance: what about the browser and the local machine?](../../posts/demiliani-com/13096.md) (community post): "Business Central UI performance depends on network latency, browser capabilities, and local machine hardware"
-- [Dynamics 365 Business Central: understanding the Database Wait Statistics page.](../../posts/demiliani-com/13254.md) (community post): "Understanding wait categories helps identify performance bottlenecks like CPU pressure, lock contention, or I/O delays"
+- [Dynamics 365 Business Central: understanding the Database Wait Statistics page.](../../posts/demiliani-com/13254.md) (community post): "The Database Wait Statistics page shows how Azure SQL database time is spent waiting for resources"
 - [Dynamics 365 Business Central: monitoring your customer’s network speed from telemetry.](../../posts/demiliani-com/13369.md) (community post): "These metrics help diagnose whether slow page performance is caused by client infrastructure issues"
 - [Dynamics 365 Business Central 2025 Wave 1 (26.x): real values to upgrade](../../posts/duiliotacconi-com/1457.md) (community post): "introduces a less-locking inventory posting engine and optimizes FlowField calculations on pages"
 - [Dynamics 365 Business Central 2025 Wave 2. What’s New in Performance.](../../posts/duiliotacconi-com/1624.md) (community post): "performance gains are cumulative across versions"
-- [Dynamics 365 Business Central 2026 Wave 1. What’s New in Performance.](../../posts/duiliotacconi-com/1983.md) (community post): "enable or disable database indexes directly in the UI"
-- [Index Management with Dynamics 365 Business Central 2026 Wave 1](../../posts/duiliotacconi-com/2001.md) (community post): "disable and enable indexes on demand, allowing organizations to improve write performance"
+- [Index Management with Dynamics 365 Business Central 2026 Wave 1](../../posts/duiliotacconi-com/2001.md) (community post): "ability to disable and enable indexes on demand, allowing organizations to improve write performance"
 - [Use sqlServerSessionId to spot on blocking sessions in Dynamics 365 Business Central 2026 Wave 1](../../posts/duiliotacconi-com/2074.md) (community post): "can be traced through RT0005 to find the offending AL session and method"
+- [About Online Upgrades to Dynamics 365 Business Central 2026 Wave 2 (v29)](../../posts/duiliotacconi-com/2238.md) (community post): "Version 29 upgrades are slower than prior versions because of table extensions"
+- [Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application](../../posts/duiliotacconi-com/2290.md) (community post): "performance-related application changes in Business Central 2026 Wave 2"
 - [Manage Database Index Usage in Business Central.](../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c.md) (community post): "Disabling indexes reduces storage usage and improves insert/update/delete performance"
-- [Dynamics 365 Business Central: How to get database usage through API](../../posts/yzhums-com/67105.md) (community post): "Business Central has a 80 GB base storage limit plus per-user allowance"
 - [Dynamics 365 Business Central Blog Series: Performance Profiler](../../posts/yzhums-com/68765.md) (community post): "Profiler Schedules in BC25 enable easier setup of in-client performance profiling"
 - [Business Central 2026 release wave 1 (BC28): Manage database index usage and cost per company (View index and Turn off indexes)](../../posts/yzhums-com/71379.md) (community post): "selectively disable non-unique indexes per company to reduce storage costs and improve write performance"
 - [Business Central 2026 release wave 2 (BC29): Administrators can turn SIFT (SumIndexField Technology) indexes on/off](../../posts/yzhums-com/75894.md) (community post): "SIFT indexes optimize performance of FlowFields and query results"
 - [Meet the OptimAL Performance Initiative](../../videos/LW2JNV01sJo.md) (video): "performance optimization; continuous improvement; proactive management; code modernization"
+- [20261207 - Inside the Engine Room Demystifying Business Central Online Infrastructure](../../videos/qTZ3g75n9lk.md) (video): "Service fabric microservices platform; Global Azure infrastructure scale; Data center regional rollout"
 - [Business Central Under the Hood episode 3: How Many Users Can Business Central Handle in the Cloud?](../../videos/snVsG69X-kw.md) (video): "User scalability in Business Central cloud"
 - [What's New: Performance Testing before Go-Live with Performance Toolkit (2023 release wave 2)](../../videos/XcQFvNnKpxk.md) (video): "Performance Testing before Go-Live with Performance Toolkit"
 

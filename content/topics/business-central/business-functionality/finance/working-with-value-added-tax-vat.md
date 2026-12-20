@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.893Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -207,6 +207,7 @@ links:
   posts:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-prices-incl-vat-prod-posting-group--3b717ab825
     - post/thedynamicsexplorer-com/9815
+    - post/thinkaboutit-be/8456
   guidelines: []
   changes:
     - change/bcapps/10098
@@ -228,10 +229,8 @@ links:
     - change/bcapps/12119
     - change/bcapps/12141
     - change/bcapps/12474
-    - change/bcapps/12813
     - change/bcapps/12982
     - change/bcapps/13015
-    - change/bcapps/13054
     - change/bcapps/13085
     - change/bcapps/13216
     - change/bcapps/13243
@@ -265,7 +264,7 @@ coverage:
   learn: 15
   code: 60
   video: 2
-  blog: 2
+  blog: 3
   guideline: 0
 bc_forms:
   - 7
@@ -403,10 +402,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12119 Fixing an APAC-specific issue with applying a posted sales credit memo when using unrealized VAT (GST)](../../../../changes/bcapps/12119.md) (code change): "An infinite loop when applying a posted sales credit memo with unrealized VAT (GST)"
 - [#12141 [Master]-Incorrect project ledger costs when non-deductible VAT is posted to a foreign-currency project](../../../../changes/bcapps/12141.md) (code change): "Fixed incorrect project ledger costs when posting non-deductible VAT to a foreign-currency project"
 - [#12474 [Master]-Non-Deductible Reverse-Charge VAT Correction Is Posted to Purchase VAT Account Instead of Payment Discount Account.](../../../../changes/bcapps/12474.md) (code change): "When posting non-deductible reverse-charge VAT corrections with payment discounts"
-- [#12813 [GB] Fix reverse charge VAT sales posting](../../../../changes/bcapps/12813.md) (code change): "GB reverse-charge VAT sales posting now correctly handles"
 - [#12982 [29x][All-e]Since Business Central 28.4, we have observed changed behaviour when the VAT Prod](../../../../changes/bcapps/12982.md) (code change): "VAT Product Posting Group behavior was corrected in Sales Line handling"
 - [#13015 Bug/648925 VAT charged in Sales Invoice with Cash Basis (Unrealized VAT) is not paid on Sales Credit Note applied to that Posted Sales Invoice if we use a similar Cash Basis VAT Prod Posting Group in the Mexican version - regression.](../../../../changes/bcapps/13015.md) (code change): "VAT charged in Sales Invoice with Cash Basis is not paid on Sales Credit Note"
-- [#13054 [FR] Delocalize delayed VAT and SEPA payment-slip integration](../../../../changes/bcapps/13054.md) (code change): "Delayed VAT recognition and percentage validation now run through"
 - [#13085 [Main]- Since Business Central 28.4, we have observed changed behaviour when the VAT Prod.](../../../../changes/bcapps/13085.md) (code change): "VAT Rate Change Conversion codeunit fixes a behavior change"
 - [#13216 Fix VAT adjustment register](../../../../changes/bcapps/13216.md) (code change): "Fix VAT adjustment register. Fixes how the VAT adjustment register is handled"
 - [#13243 [main] Wrong Financial entries in Import Duty GST Calculation](../../../../changes/bcapps/13243.md) (code change): "Fixed incorrect GST and import duty financial entries when invoicing"
@@ -430,6 +427,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9734 [Master]-Performance issue when calculating the VAT advance return / VAT statement (Base Application, German environment) - Copy](../../../../changes/bcapps/9734.md) (code change): "performance issue when calculating the VAT advance return"
 - [Change Behaviour on VAT Prod. Posting Group - Prices Incl. VAT in v28.2](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-prices-incl-vat-prod-posting-group--3b717ab825.md) (community post): "VAT Product Posting Group changes; Prices Incl. VAT; vat; pricing"
 - [Dynamics 365 Business Central – How to change the VAT amount on a Purchase Invoice or Purchase Order](../../../../posts/thedynamicsexplorer-com/9815.md) (community post): "Adjusting VAT amounts on purchase invoices and orders when Business Central's calculations differ"
+- [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.2?](../../../../posts/thinkaboutit-be/8456.md) (community post): "VAT reporting and improved duplicate detection"
 - [Introducing: Multiple VAT Numbers for Customers (2024 release wave 2)](../../../../videos/fdzTWZyT6mI.md) (video): "Multiple VAT Numbers for Customers (2024 release wave 2). Topics: multiple vat numbers; customers; vat registration"
 - [What's New: VAT Date in Business Central (2023 release wave 2)](../../../../videos/MWXwtRr6-Wk.md) (video): "VAT Date in Business Central; VAT Date field; VAT setup"
 

@@ -1,27 +1,24 @@
 {
   "week": "2026-W51",
-  "input_hash": "63612536f94895f64cee76a4a819ccf0764bc609c86d034f6af14d40f4a4a0ef",
-  "text": "For Norway, #14989 moves Electronic VAT submission to Altinn 3 scopes, migrates existing setups and disables them, so users must authorize again. Permission fixes for US IRS Forms landed as #15581, with the 29.x backport #15584. Bank Feeds with Yodlee moves session handling to isolated storage and marks the session table for obsolescence (#15500). In e-documents, #15403 reads ZUGFeRD and Factur-X PDFs from their embedded XML under Import Process Version 2.0, and #14484 fixes \"New from file\" there. German export fixes cover per-line shipment dates (#15002, #15418), empty unit codes (#14988) and the Sell-to E-Mail requirement (#14119). Posting and inventory fixes include #15324 (a race in concurrent inventory posting), #15092 (rejecting off-precision transfer quantities), #15416 (project planning line overflow) and #15050 (Unit Cost (LCY) with Prices Including VAT). On the Copilot and agent side, #15487 and #14878 fix retries and match proposals, #15401 makes GPT-6 the default for bank reconciliation, and #15206 adopts platform quota APIs. Extensibility grew through new or newly exposed events in #13214, #15197, #15127 and #15390, and a public procedure pair in #11028. Housekeeping included #12234, which obsoletes five manufacturing report layouts for removal in 30.0, duplicate layer file removals (#12708, #12720, #12719, #12715, #12707, #12703, #12706) and moves off XML DOM Management (#12651, #12635, #12634, #12632).",
-  "changes": 71,
+  "input_hash": "8c6cf1f36cedf171ec11c0e44e20818458f3e4642917c0a82d14d53f85a03d80",
+  "text": "The most visible changes this week are fixes that alter runtime behaviour. For permissions and security, #15581 restores scoped Read access in IRS Forms IRIS validation, with the 29.x backport in #15584, while #15417 gives the Sales Order Agent Modify rights on Application Area Setup and #15500 moves Yodlee session data to isolated storage and marks the session table obsolete. Norway's Electronic VAT now uses Altinn 3 scopes (#14989), and existing setups are disabled so users must authorize again. German e-documents received several XRechnung and ZUGFeRD fixes: #15002 and #15418 keep per-line shipment dates, #14440 corrects empty and same-day dates, #14988 covers missing unit codes, #14119 drops the Sell-to E-Mail requirement, and #14880 exports BT-70. Posting and inventory fixes include #15324 for a race in concurrent inventory posting, #15092 for off-precision transfer quantities, and #15050 for Unit Cost (LCY) on purchase lines. Order Planning (#15408) and project planning (#15416) now guard against line number overflow. Subscription Billing received #13059, #15300 and #15531. On the extensibility side, #13214, #15197 and #15390 add events, and #12234 obsoletes five manufacturing report layouts for removal in 30.0. Several layer cleanups, such as #12708 and #12720, remove duplicate files.",
+  "changes": 80,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.07496399999999999,
-  "at": "2026-12-19T00:11:37.593Z",
+  "cost_usd": 0.082316,
+  "at": "2026-12-20T00:11:39.830Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-19T01:05:01.332Z",
-    "verdict": "fix",
+    "at": "2026-12-20T00:40:27.246Z",
+    "verdict": "approve",
     "issues": [
-      "\"Copilot and agent fixes\" mislabels two items: #15401 is a feature (GPT-6 support, now the default for bank reconciliation with Copilot) and #15206 is a refactor (adopts the platform's consumption and quota APIs). The bare list also gave readers no idea what each pull request did.",
-      "#15197 does not add a new event. It changes the existing OnBeforeGetSubcontractor event from internal to integration, so the text now says \"new or newly exposed events\".",
-      "#15500: the summary says the Yodlee session table is \"marked for obsolescence\", so the text now uses that wording instead of saying the table is obsolete.",
-      "Some phrases were trimmed so the paragraph stays within 220 words."
+      "#14880 is a feature (it now exports BT-70), not a fix, but the paragraph groups it under 'several XRechnung and ZUGFeRD fixes'. Minor.",
+      "#15197 doesn't add a new event. It changes the existing OnBeforeGetSubcontractor event from internal to integration, so 'add or expose events' would be more accurate.",
+      "The Subscription Billing sentence lists #13059, #15300 and #15531 without saying what they do (usage data billing rows filtered to the billing period, a Create Contract Invoice failure with IRS 1099 vendors, and HTML-encoding in Text Viewer). A short gloss would make it more useful."
     ],
-    "input_hash": "63612536f94895f64cee76a4a819ccf0764bc609c86d034f6af14d40f4a4a0ef",
-    "cost_usd": 0.21859599999999998,
-    "applied": [
-      "text"
-    ],
+    "input_hash": "8c6cf1f36cedf171ec11c0e44e20818458f3e4642917c0a82d14d53f85a03d80",
+    "cost_usd": 0.19242,
+    "applied": [],
     "rejected_edits": []
   }
 }

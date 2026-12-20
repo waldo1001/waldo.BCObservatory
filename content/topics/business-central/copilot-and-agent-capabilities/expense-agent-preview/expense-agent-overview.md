@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -61,11 +61,7 @@ links:
     - topic/business-central/copilot-and-agent-capabilities/expense-agent-preview
   localizations: []
   videos:
-    - video/_Bv3VX-kkpo
-    - video/4TE8uwIi91k
-    - video/ARKckFygbWQ
     - video/cVfZoDwKYpI
-    - video/egE6UdOfar0
     - video/Hct_HE0KzEc
     - video/M0IzeLSn7qU
     - video/q-udoJPGUKE
@@ -111,7 +107,7 @@ children: []
 coverage:
   learn: 4
   code: 3
-  video: 10
+  video: 6
   blog: 2
   guideline: 0
 bc_forms:
@@ -185,11 +181,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15226 [Expense Agent] Lost receipt under the no-receipt limit, and payment changes on manual-expense report lines](../../../../changes/bcapps/15226.md) (code change): "Lost receipt declarations under the no-receipt limit are now preserved when users manually declare them"
 - [Quick Tip: What’s in Business Central Update 28.1](../../../../posts/thinkaboutit-be/7920.md) (community post): "Expense Agent automates receipt extraction, categorization, per diem calculation"
 - [Quick Tip: What’s in Business Central Update 28.3](../../../../posts/thinkaboutit-be/8022.md) (community post): "Expense Agent adds support for Danish, French, Spanish languages with German coming soon"
-- [What's New: User Experience Enhancements (2025 release wave 2)](../../../../videos/_Bv3VX-kkpo.md) (video): "sales order agent; agent instructions; agent assistant instructions"
-- [What's new in Expense Agent: Mobile App ( Preview) (2026 release wave 2)](../../../../videos/4TE8uwIi91k.md) (video): "Receipt scanning with auto capture; Bulk receipt upload; Mileage expense creation"
-- [Expense Agent: Web App Experience (2026 release wave 1)](../../../../videos/ARKckFygbWQ.md) (video): "receipt capture; receipt extraction; automatic categorization; itemization; compliance rules"
 - [Microsoft presents: Behind the scenes of how we build the new Expense Agent](../../../../videos/cVfZoDwKYpI.md) (video): "Expense Agent; Receipt Extraction via AI; Mileage Expense Calculation"
-- [Introducing: Expense Agent in Business Central (2026 release wave 1)](../../../../videos/egE6UdOfar0.md) (video): "Introducing: Expense Agent in Business Central (2026 release wave 1)"
 - [Episode 516: Business Central Is Transforming Business Management: Insights from Mike Morton](../../../../videos/Hct_HE0KzEc.md) (video): "Expense Agent; Natural Language Invoice Processing; AI-Enhanced Payables Processing"
 - [What's new in Expense Agent: Improved Approval Process (2026 release wave 2)](../../../../videos/M0IzeLSn7qU.md) (video): "What's new in Expense Agent: Improved Approval Process"
 - [Introducing: Web App for Expense Agent (2026 release wave 1)](../../../../videos/q-udoJPGUKE.md) (video): "Web App for Expense Agent; AI Receipt Extraction; Automatic Expense Report Creation"

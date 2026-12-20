@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.108Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -84,11 +84,18 @@ links:
     - video/EpDIrJE0HzA
     - video/GeT5E_f9A9Q
     - video/iViHfCgL2L8
+    - video/K8nFVw5M-Po
     - video/LerAo-GGl8U
+    - video/nMiLzdfidos
+    - video/nPF84Ufkn4k
+    - video/oF_wSP0xrSQ
     - video/q3xnjJD32kk
     - video/qs1cg-GoDeQ
     - video/rm-FstU_I80
     - video/U1dAdtUjidc
+    - video/UFLo2XGGS14
+    - video/V7NgFOIcGgM
+    - video/yIYUCSK0Bh4
     - video/zei-IszvYNU
   posts:
     - post/aardvarklabs-blog/2724
@@ -102,6 +109,7 @@ links:
     - post/thinkaboutit-be/8400
     - post/wingate365-com/https-blog-wingate365-com-2026-02-ai-context-is-king-bc-mcp-for-mcs-html--94f99e5d2a
     - post/wingate365-com/https-blog-wingate365-com-2026-11-m365-cowork-plugins-for-business-central-and-everything-else-html--12b022f1c2
+    - post/yzhums-com/65908
     - post/yzhums-com/68873
     - post/yzhums-com/76419
   guidelines: []
@@ -114,8 +122,8 @@ children: []
 coverage:
   learn: 6
   code: 3
-  video: 13
-  blog: 13
+  video: 20
+  blog: 14
   guideline: 0
 bc_forms:
   - 8350
@@ -173,6 +181,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 29: What’s New in the MCP Server?](../../../posts/thinkaboutit-be/8400.md) (community post): "new MCP server Data Query Tools that let AI agents dynamically construct and execute AL queries"
 - [AI context is king - BC MCP for MCS Agents - London D365PPUG - Feb 2026](../../../posts/wingate365-com/https-blog-wingate365-com-2026-02-ai-context-is-king-bc-mcp-for-mcs-html--94f99e5d2a.md) (community post): "Business Central now has a built-in MCP (Model Context Protocol) server"
 - [M365 Cowork Plugins for Business Central and Everything Else](../../../posts/wingate365-com/https-blog-wingate365-com-2026-11-m365-cowork-plugins-for-business-central-and-everything-else-html--12b022f1c2.md) (community post): "build custom plugins using the BC MCP server and Azure Function wrappers"
+- [The release plan for Dynamics 365 Business Central 2025 release wave 2 (BC27) is available now!!!](../../../posts/yzhums-com/65908.md) (community post): "MCP server for AI agents. Country updates add more regions"
 - [Business Central 2025 wave 2 (BC27.1): Connect AI agents to Business Central through MCP server (Dynamics 365 Business Central MCP)](../../../posts/yzhums-com/68873.md) (community post): "Connect AI agents to Business Central through MCP server"
 - [Business Central 2026 release wave 2 (BC29): Run data queries with MCP Server (no APIs required)](../../../posts/yzhums-com/76419.md) (community post): "Data Query Tools is a new preview feature that adds system tools"
 - [What's New: Enhanced MCP Server (2026 release wave 1)](../../../videos/0WAOtNaKjws.md) (video): "Enhanced MCP Server; mcp resources; embedded resources; mcp hosts"
@@ -182,11 +191,18 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Build an Agent in Microsoft Copilot Studio for Business Central (2025)](../../../videos/EpDIrJE0HzA.md) (video): "Copilot Studio agents for Business Central; Model Context Protocol (MCP) server for Business Central"
 - [Introducing MCP Server Configurations for Business Central (Part 2)](../../../videos/GeT5E_f9A9Q.md) (video): "mcp server; configurations; agent permissions; api pages; dynamic tool mode; bound actions; security"
 - [Introducing MCP Server for Business Central (Part 1)](../../../videos/iViHfCgL2L8.md) (video): "MCP Server for Business Central; Copilot Studio Integration"
+- [Business Central Under the Hood Special Edition: The Future of AL with Vibe Coding](../../../videos/K8nFVw5M-Po.md) (video): "vibe coding; ai-assisted development; Model Context Protocol Integration"
 - [Microsoft presents: Next level administration skills with the admin MCP server and agents](../../../videos/LerAo-GGl8U.md) (video): "Admin MCP Server for Business Central; Model Context Protocol"
+- [What's New: AL Language (2026 release wave 1)](../../../videos/nMiLzdfidos.md) (video): "AL MCP server for non-VS Code agents; Automated agentic pipelines with AL MCP"
+- [Business Central Under the Hood episode 13: Inside the Agent Runtime](../../../videos/nPF84Ufkn4k.md) (video): "MCP Tools Integration for Agents; Cross-Task Memory for Agents; Agent Knowledge Base Integration"
+- [I Built an AI That Turns Business Central Telemetry Into GitHub Issues (Automatically)](../../../videos/oF_wSP0xrSQ.md) (video): "AI analysis; github integration; infrastructure as code; bicep; yaml"
 - [What's new: MCP Server (2026 release wave 2)](../../../videos/q3xnjJD32kk.md) (video): "MCP Server; query tools; data analysis; MCP query data access without APIs"
 - [What's new: MCP Server (2026 release wave 2)](../../../videos/qs1cg-GoDeQ.md) (video): "mcp server; data tools; query tool; agents"
 - [20260831 - Business Central MCP Server, standard and custom](../../../videos/rm-FstU_I80.md) (video): "model context protocol; mcp server; copilot studio; business central integration"
 - [What's New: Admin Center MCP Server (2026 release wave 1)](../../../videos/U1dAdtUjidc.md) (video): "Admin Center MCP Server; Environment Management via Natural Language"
+- [What's new: Agentic Developer Loop (2026 release wave 2)](../../../videos/UFLo2XGGS14.md) (video): "Agentic developer loop; Snapshot debugging MCP; AL tool as MCP proxy"
+- [What's new: Demystifying the New Microsoft Copilot Chat in Business Central (2026 release wave 2)](../../../videos/V7NgFOIcGgM.md) (video): "MCP Server Technology; Extension Guidelines for Copilot"
+- [Microsoft presents: BC-Bench: Can coding agents solve real-world AL tasks?](../../../videos/yIYUCSK0Bh4.md) (video): "AL-MCP for coding agents; Multi-run metrics for coding agents; Bug fixing agent evaluation"
 - [MCP Server and All Microsoft API's (2026 release wave 1)](../../../videos/zei-IszvYNU.md) (video): "MCP Server and All Microsoft API's; Add tools by API group in MCP configuration; MCP server support"
 
 ## Business Central pages and reports

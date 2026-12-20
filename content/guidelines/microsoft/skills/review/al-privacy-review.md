@@ -14,7 +14,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:14:09.672Z"
+  at: "2026-12-20T00:11:39.830Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: e43e6998ba5717bccc082f548f2a3abb18470555
@@ -43,6 +43,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/321
     - change/bcquality/314
     - change/bcquality/177
     - change/bcquality/179
@@ -242,6 +243,7 @@ If the validator cannot run, check these rules and the DO contract by hand. Eith
 
 ## Changed by
 
+- [#321 Clarify DataClassification inheritance and AS0016 in privacy reviews](../../../../changes/bcquality/321.md), 2026-12-18
 - [#314 Measure and improve how agents discover knowledge (ADO 663696)](../../../../changes/bcquality/314.md), 2026-12-10
 - [#177 Add retention policy knowledge to the privacy domain](../../../../changes/bcquality/177.md), 2026-10-05
 - [#179 Add bounded knowledge retrieval](../../../../changes/bcquality/179.md), 2026-09-11

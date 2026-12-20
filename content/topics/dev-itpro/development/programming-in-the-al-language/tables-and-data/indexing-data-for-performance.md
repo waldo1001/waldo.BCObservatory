@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -106,7 +106,6 @@ links:
     - post/aardvarklabs-blog/4056
     - post/demiliani-com/12836
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-483274250682537951--01a78739b7
-    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3728891053687741480--7cb5bca9a9
     - post/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97
     - post/yzhums-com/76518
   guidelines: []
@@ -114,6 +113,7 @@ links:
     - change/bcapps/13952
     - change/bcapps/13953
     - change/bcapps/14818
+    - change/bcapps/15109
     - change/bcquality/198
     - change/bcquality/226
 learn_toc_path:
@@ -128,7 +128,7 @@ coverage:
   learn: 9
   code: 0
   video: 4
-  blog: 6
+  blog: 5
   guideline: 0
 bc_forms: []
 member_hash: 35d16713950930e7d6df2a51e27b0d618b69b36f632ac1361932d9d0e629cddb
@@ -179,15 +179,15 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13952 Add key on Email Message Attachment Data to speed up email deletion](../../../../../changes/bcapps/13952.md) (code change): "Adds an index on the Data media field to avoid full table scans"
 - [#13953 Add key on Email Message Attachment Data to speed up email deletion (backport to releases/29.x)](../../../../../changes/bcapps/13953.md) (code change): "Adds a key on the Data (Media) field of the Email Message Attachment table"
 - [#14818 [InterCompany] Disable feature-specific indexes for tenants who don't use it](../../../../../changes/bcapps/14818.md) (code change): "IC Partner Code indexes when the IC Partner table is empty"
+- [#15109 [Performance] Disable Sales Tax and Project related indexes in companies that don't use them](../../../../../changes/bcapps/15109.md) (code change): "Database indexes for sales tax and project features are disabled in companies that do not use them"
 - [#198 Add BC performance knowledge from OptimAL learnings](../../../../../changes/bcquality/198.md) (code change): "workload-based and overlapping indexes, buffered inserts, aggregate-before-write"
 - [#226 Performance knowledge: justify low-selectivity fields in key columns](../../../../../changes/bcquality/226.md) (code change): "low-selectivity fields in table keys requiring evidence such as filtered reads"
 - [Smarter Keys, Better Performance: Exploring Business Central v29 Index Updates](../../../../../posts/aardvarklabs-blog/4056.md) (community post): "administrators to manage indexes and SIFT keys directly through the Index Management page"
 - [Dynamics 365 Business Central: use sequential GUIDs when possible.](../../../../../posts/demiliani-com/12836.md) (community post): "Sequential GUIDs provide significant performance advantages over random GUIDs"
 - [BC 29 lets a single index span base table and table extension fields](../../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-483274250682537951--01a78739b7.md) (community post): "table extension keys to span both base table and extension fields in a single index"
-- [Business Central 2026 Release Wave 2: Turn SIFT Indexes On or Off](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3728891053687741480--7cb5bca9a9.md) (community post): "SIFT indexes maintain pre-calculated aggregate information using SQL indexed views"
 - [Planning Table Indexes for the Best Performance](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97.md) (community post): "table indexes in Business Central: clustered and non-clustered indexes, covering indexes"
 - [Business Central 2026 release wave 2 (BC29): AL developers can turn indexes on/off in AL code](../../../../../posts/yzhums-com/76518.md) (community post): "AL developers can now programmatically enable and disable database indexes"
-- [Microsoft presents: Index management](../../../../../videos/1x3QyBX3swg.md) (video): "Index management; sql server indexes; storage optimization; index usage statistics"
+- [Microsoft presents: Index management](../../../../../videos/1x3QyBX3swg.md) (video): "index management; sql server indexes; storage optimization; index usage statistics"
 - [Business Central: Turn SIFT Indexes on or Off](../../../../../videos/bVPFIhkvZEA.md) (video): "Turn SIFT Indexes on or off from Business Central client"
 - [What’s New: Data Search Improvements (For Developers) (2024 release wave 2)](../../../../../videos/lH2Z4xfdhmY.md) (video): "Modern search; full-text search; optimized for text search property"
 - [What's new: Server and Database (2026 release wave 2)](../../../../../videos/Sh3ySQSTw-o.md) (video): "Runtime-controlled index enablement; Cross-table indexes"

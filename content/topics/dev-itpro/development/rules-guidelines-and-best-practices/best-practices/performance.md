@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -55,17 +55,18 @@ links:
     - post/demiliani-com/14031
     - post/duiliotacconi-com/1850
     - post/duiliotacconi-com/1894
+    - post/duiliotacconi-com/1983
+    - post/duiliotacconi-com/2001
     - post/duiliotacconi-com/2149
+    - post/duiliotacconi-com/2290
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3728891053687741480--7cb5bca9a9
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5876765753602227342--dc85fd75c1
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-6265805346314332006--6288317504
-    - post/stefanmaron-com/https-stefanmaron-com-posts-bc-background-processing-make-it-feel-fast--2f2ea5c72a
     - post/stefanmaron-com/https-stefanmaron-com-posts-modify-deserves-the-same-rule-as-validate--71cb43acff
     - post/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-30-dataaccessintent--bb244afad1
     - post/thinkaboutit-be/7846
     - post/waldo-be/317845
-    - post/waldo-be/318212
     - post/yzhums-com/67343
     - post/yzhums-com/67858
     - post/yzhums-com/68433
@@ -76,6 +77,7 @@ links:
     - change/al-go/2501
     - change/bcapps/12186
     - change/bcapps/12609
+    - change/bcapps/15109
     - change/bcquality/134
     - change/bcquality/135
     - change/bcquality/148
@@ -99,7 +101,7 @@ coverage:
   learn: 2
   code: 0
   video: 5
-  blog: 22
+  blog: 23
   guideline: 0
 bc_forms: []
 member_hash: 87e0401ecfb45548d0ce9048fe69d8ae348b7da98d89e7045ac6d9370b225de2
@@ -143,8 +145,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#2229 Surface empty BCPT results as a warning instead of silent success](../../../../../changes/al-go/2229.md) (code change): "BCPT performance tests produce a results file with no entries"
 - [#2501 Fix incremental builds not reusing baseline artifacts for root project (.)](../../../../../changes/al-go/2501.md) (code change): "incremental builds not reusing baseline artifacts for root project"
-- [#12186 Set several fields in one ModifyAll call](../../../../../changes/bcapps/12186.md) (code change): "Consecutive ModifyAll calls on the same filtered record are merged into a single call"
+- [#12186 Set several fields in one ModifyAll call](../../../../../changes/bcapps/12186.md) (code change): "Consecutive ModifyAll calls on the same filtered record merged"
 - [#12609 Confirm before deleting attachments from an unfiltered Doc. Attachment List Factbox](../../../../../changes/bcapps/12609.md) (code change): "A confirmation dialog now prevents accidental bulk deletion of attachments"
+- [#15109 [Performance] Disable Sales Tax and Project related indexes in companies that don't use them](../../../../../changes/bcapps/15109.md) (code change): "improving insert performance on large ledger tables by removing unnecessary key maintenance"
 - [#134 knowledge(performance): add community rules for performance](../../../../../changes/bcquality/134.md) (code change): "16 community performance rules for Business Central to BCQuality"
 - [#135 Correct severe misconception about SetCurrentKey in the knowledge base](../../../../../changes/bcquality/135.md) (code change): "SetCurrentKey generates ORDER BY clauses, not SQL index hints"
 - [#148 Add Job Queue reliability and scheduling guidance](../../../../../changes/bcquality/148.md) (code change): "idempotency requirements, UI independence, failure propagation, category-based serialization"
@@ -163,21 +166,22 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: AL transaction isolation levels and cache usage.](../../../../../posts/demiliani-com/14031.md) (community post): "Record.ReadIsolation sets the isolation level for reads on a specific record instance"
 - [Rec.Truncate in AL](../../../../../posts/duiliotacconi-com/1850.md) (community post): "Truncating a whole table without filters is far faster than DeleteAll"
 - [FlowFields with same filters and table in a single OUTER APPLY](../../../../../posts/duiliotacconi-com/1894.md) (community post): "removes duplicate data retrieval and changes the execution plan"
+- [Dynamics 365 Business Central 2026 Wave 1. What’s New in Performance.](../../../../../posts/duiliotacconi-com/1983.md) (community post): "ability to enable or disable database indexes directly in the UI"
+- [Index Management with Dynamics 365 Business Central 2026 Wave 1](../../../../../posts/duiliotacconi-com/2001.md) (community post): "ability to disable and enable indexes on demand, allowing organizations to improve write performance"
 - [Partial Record vs NST Caching : the strange case of Calculate Low Level Code](../../../../../posts/duiliotacconi-com/2149.md) (community post): "Partial record optimization using SetLoadFields can unexpectedly cause performance regressions"
-- [Business Central 2026 Release Wave 2: Turn SIFT Indexes On or Off](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3728891053687741480--7cb5bca9a9.md) (community post): "administrators can now turn SIFT indexes on or off directly in the application"
+- [Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application](../../../../../posts/duiliotacconi-com/2290.md) (community post): "enable concurrent inventory posting and Job Queue background posting"
+- [Business Central 2026 Release Wave 2: Turn SIFT Indexes On or Off](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3728891053687741480--7cb5bca9a9.md) (community post): "administrators can now turn SIFT indexes on or off"
 - [Business Central 29.0: Major Change to Table Extensions and SQL Storage.](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5876765753602227342--dc85fd75c1.md) (community post): "can improve query performance, and requires developers to avoid direct SQL"
 - [Business Central 29: How Many Fields Can a Table Really Have?](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-6265805346314332006--6288317504.md) (community post): "new BC 29 compiler warning signals when tables approach SQL extensibility"
-- [If You Can't Make It Fast, Make It Feel Fast](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-bc-background-processing-make-it-feel-fast--2f2ea5c72a.md) (community post): "making users wait for work that needs no input from them is a design choice"
 - [I Can Turn Off My Code. I Can't Turn Off Yours.](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-modify-deserves-the-same-rule-as-validate--71cb43acff.md) (community post): "merging three Modify calls per line into one gave about 20% speedup"
 - [Planning Table Indexes for the Best Performance](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97.md) (community post): "Every added index increases insert or update time by 10-20% and can raise deadlock risk"
 - [BC Friday Tips #30 DataAccessIntent](../../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-30-dataaccessintent--bb244afad1.md) (community post): "DataAccessIntent property signals the server to use a replica database"
 - [Quick Tip: CalcFields vs SetAutoCalcFields in AL](../../../../../posts/thinkaboutit-be/7846.md) (community post): "SetAutoCalcFields is scoped to the record variable, not the table"
 - [Handling Business Central Telemetry like a boss: iFacto Telemetry – Pt. 3](../../../../../posts/waldo-be/317845.md) (community post): "Performance tracking via start/stop markers on custom methods enables comparison of execution duration"
-- [Troubleshooting Series – Ep3 – Missing Indexes](../../../../../posts/waldo-be/318212.md) (community post): "Troubleshooting missing indexes in Business Central SaaS environments requires understanding"
 - [Business Central 2025 wave 2 (BC27): Truncating table data with new AL method (procedure Truncate)](../../../../../posts/yzhums-com/67343.md) (community post): "improves performance over row-by-row DeleteAll operations by locking the table"
 - [Business Central 2025 wave 2 (BC27): Add LockTimeoutDuration allow increasing/lowering lock timeout instead of only disabling/enabling it (New Database.LockTimeoutDuration Method)](../../../../../posts/yzhums-com/67858.md) (community post): "developers can raise or lower the timeout instead of only switching it on or off"
 - [Business Central 2025 wave 2 (BC27): Create a new sequential unique GUID (Guid.CreateSequentialGuid Method)](../../../../../posts/yzhums-com/68433.md) (community post): "Sequential GUIDs perform better when used as table keys"
-- [Business Central 2026 release wave 2 (BC29): Faster data loading with improved data model for table extensions (all fields on an AL table are stored in the same table)](../../../../../posts/yzhums-com/76505.md) (community post): "consolidates all table extension fields into a single physical database table instead of companion tables, eliminating SQL JOINs"
+- [Business Central 2026 release wave 2 (BC29): Faster data loading with improved data model for table extensions (all fields on an AL table are stored in the same table)](../../../../../posts/yzhums-com/76505.md) (community post): "consolidates all table extension fields into a single physical database table"
 - [Concurrency in Business Central: Parallel processes without deadlocks and timeouts](../../../../../videos/-_TaZY2Clh0.md) (video): "Concurrency in Business Central: Parallel processes without deadlocks"
 - [Business Central Under the Hood episode 12: Evolving AL for Performance](../../../../../videos/1xdpUmeun-s.md) (video): "performance optimization; data transfer; set load fields"
 - [Business Central: Turn SIFT Indexes on or Off](../../../../../videos/bVPFIhkvZEA.md) (video): "index management; database performance; aggregate calculations"

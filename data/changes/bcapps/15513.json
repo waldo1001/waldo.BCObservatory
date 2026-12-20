@@ -1,0 +1,39 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15513,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15513",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-18T10:39:53Z",
+  "merge_commit_sha": "4e2fd308b7abe5cd7cb65871f08ba6a1c42bc527",
+  "author": "JesperSchulz",
+  "author_type": "User",
+  "labels": [
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Expect HttpClient InvalidResponse in SOAP certificate tests",
+  "body_hash": "d67066512c039d13c243eed4f9dca961d44cd20f62fcd4688e6f57f904e171e9",
+  "fixes_issues": [],
+  "work_items": [
+    665366
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 5,
+    "deletions": 7,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

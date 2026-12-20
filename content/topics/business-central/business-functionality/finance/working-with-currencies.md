@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:21:31.746Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -44,6 +44,7 @@ links:
     - topic/business-central/business-functionality/finance
   localizations: []
   videos:
+    - video/pjML7lXSsd0
     - video/u1oO9MEg9kc
     - video/yLKISB83KW8
   posts:
@@ -88,7 +89,7 @@ children: []
 coverage:
   learn: 2
   code: 2
-  video: 2
+  video: 3
   blog: 4
   guideline: 0
 bc_forms:
@@ -159,9 +160,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [🌍 Amount Conversion to Favorite Currencies in Business Central](../../../../posts/gerardorenteria-blog/15515.md) (community post): "An extension that displays amount conversions to user-selected favorite currencies"
 - [How to Add Currency Symbols to Numeric Fields in Business Central.](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-1716125815035715885--34eb3d4362.md) (community post): "configurable currency symbols on numeric fields to help finance users"
 - [Dynamics 365 Business Central: Regarding the issue where the Source Currency Amount in G/L Entry differs from the pre-posting Amount in BC27](../../../../posts/yzhums-com/69290.md) (community post): "When posting general journal lines with foreign currencies in BC27, the Source Currency Amount field"
-- [Business Central 2026 release wave 1 (BC28): Show Currency Symbol/Code and Currency Symbol Position](../../../../posts/yzhums-com/74649.md) (community post): "Show Currency setting and a Currency Symbol Position setting to General Ledger Setup"
+- [Business Central 2026 release wave 1 (BC28): Show Currency Symbol/Code and Currency Symbol Position](../../../../posts/yzhums-com/74649.md) (community post): "Show Currency setting and a Currency Symbol Position setting to General Ledger"
+- [Introducing: Expense Management (2026 release wave 1)](../../../../videos/pjML7lXSsd0.md) (video): "Multi-currency expense conversion"
 - [What's New: Financial Management - G/L Account Revaluations (2024 release wave 1)](../../../../videos/u1oO9MEg9kc.md) (video): "GL Account Revaluation; currency revaluation; exchange rate adjustments"
-- [Set Up Your Local Currency (2024)](../../../../videos/yLKISB83KW8.md) (video): "Local currency; lcy code; general ledger setup; currency setup; configuration"
+- [Set Up Your Local Currency (2024)](../../../../videos/yLKISB83KW8.md) (video): "Local Currency Setup; LCY Code Configuration; Local Currency Symbol Configuration"
 
 ## Business Central pages and reports
 

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -71,6 +71,7 @@ links:
   videos:
     - video/0WAOtNaKjws
     - video/1ht5nxubZ9c
+    - video/4nFViDASGhg
     - video/6rm45dSB6xg
     - video/DRUr4byy8xQ
     - video/KpQS7c6YGRo
@@ -107,7 +108,7 @@ children: []
 coverage:
   learn: 5
   code: 3
-  video: 6
+  video: 7
   blog: 11
   guideline: 0
 bc_forms:
@@ -177,6 +178,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to turn off feedback on AI-generated content](../../../posts/yzhums-com/76396.md) (community post): "Administrators can disable Copilot feedback controls in Business Central"
 - [What's New: Enhanced MCP Server (2026 release wave 1)](../../../videos/0WAOtNaKjws.md) (video): "MCP Configuration Telemetry; MCP Configuration Validations"
 - [Sales Order Agent - Working with a Personal or Shared Folder (2026)](../../../videos/1ht5nxubZ9c.md) (video): "Sales Order Agent folder selection; Sales Order Agent email conversion"
+- [What's New: Sales Order Agent Enhancements (2025 release wave 2)](../../../videos/4nFViDASGhg.md) (video): "Agent settings autonomous processing capable to promise"
 - [Expense Agent: Feedback (2026 release wave 1)](../../../videos/6rm45dSB6xg.md) (video): "In-product feedback mechanism; Contextual expense feedback; Screenshot capture"
 - [Getting Started With Agents: Agent Access Control - Permissions and Profiles (2025)](../../../videos/DRUr4byy8xQ.md) (video): "Agent access control; permissions; profiles; Sales Order Agent"
 - [What's New: Marketing Text Suggestions (2023 release wave 2)](../../../videos/KpQS7c6YGRo.md) (video): "Feature Toggle in Feature Management; Copilot and AI Capabilities Page Toggle"

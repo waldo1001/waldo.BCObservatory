@@ -7,12 +7,12 @@ tier: official
 language: en
 system: integration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-20T00:41:23.654Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -510,7 +510,7 @@ narrative: generated
 
 > Integration in Business Central: how to connect it with other systems through web services and APIs, events, Microsoft 365, Dataverse, Power Platform, Fabric, Azure, infrastructure services, Shopify, Dynamics 365 Sales and Field Service. It helps choose an integration approach and find setup and troubleshooting guidance.
 
-Path: Integration · tier official · system integration · narrative **unreviewed** (model text not yet checked)
+Path: Integration · tier official · system integration · narrative reviewed (checked by Opus)
 
 ## Overview
 

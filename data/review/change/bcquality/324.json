@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcquality-prs/324",
+  "input_hash": "d3e4aec6173ab194a5e70248f5e32dfc7c2004fab788f75edf65c3216d77ae97",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-20T00:39:56.869Z",
+  "issues": [
+    "Key point 2 says the article requires the SystemId and SystemRowVersion check. It is the example's approach, and the article leaves room for equivalent concurrency strategies."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.021617,
+    "changes_in_call": 6
+  }
+}

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.158Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -61,7 +61,6 @@ links:
   localizations: []
   videos:
     - video/DVgclv3alZU
-    - video/F_pssS0FtUc
     - video/hSJW3LiOBxg
   posts:
     - post/thinkaboutit-be/7226
@@ -78,7 +77,7 @@ children: []
 coverage:
   learn: 4
   code: 2
-  video: 3
+  video: 2
   blog: 3
   guideline: 0
 bc_forms:
@@ -128,7 +127,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Which Power BI License Do You Need for Business Central?](../../../../posts/thinkaboutit-be/7753.md) (community post): "Power BI Pro is required for any practical use of Power BI with Business Central"
 - [Quick Tip: Troubleshooting Business Central Power BI Reports: My 5-Minute Checklist](../../../../posts/thinkaboutit-be/7995.md) (community post): "Most Business Central Power BI issues stem from configuration problems"
 - [What's New: Enhanced Power BI and Excel with Business Central (2026 release wave 1)](../../../../videos/DVgclv3alZU.md) (video): "Excel as Client for Power BI Semantic Models; Agentic Excel Capabilities"
-- [Get Low-Friction Go-Lives and Optimize Your Investments with Telemetry Data](../../../../videos/F_pssS0FtUc.md) (video): "power bi reporting; KPI tracking in error report; usage report"
 - [What's New: Power BI and Reporting for Developers (2023 release wave 2)](../../../../videos/hSJW3LiOBxg.md) (video): "power bi integration; analytical reports"
 
 ## Business Central pages and reports

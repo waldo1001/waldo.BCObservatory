@@ -6,11 +6,11 @@
   "systems_joined": [],
   "summary": "New data-modeling article instructs developers to verify the original row version when saving detached edits to prevent applying stale changes after concurrent updates.",
   "key_points": [
-    "Covers explicit reject-on-change contract for detached record edits",
-    "Requires saving and checking original SystemId and SystemRowVersion before modification",
-    "Addresses concurrency issues when another session modifies the same row",
-    "Targets BC 22 and later using instance-level ReadIsolation",
-    "Includes examples of correct and incorrect patterns with evaluation registration"
+    "Covers an explicit reject-on-change contract for detached record edits",
+    "The example saves the original SystemId and SystemRowVersion and checks both after reading for update at confirmation",
+    "An update lock taken at save time cannot recover the version the user originally edited",
+    "Leaves room for equivalent concurrency strategies, deliberately merged edits and ordinary bound pages",
+    "The example targets BC 22 and later because it uses instance-level ReadIsolation"
   ],
   "change_kind": "feature",
   "behavior_change": false,

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.833Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -441,7 +441,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central – Three ways to post Sales Ledger Cash Receipts in Business Central](../../../../posts/thedynamicsexplorer-com/10232.md) (community post): "application of cash to invoices"
 - [Dynamics 365 Business Central – Why isn’t Payment Tolerance being taken automatically in the Cash Receipt Journal?](../../../../posts/thedynamicsexplorer-com/37202.md) (community post): "Payment Tolerance in Business Central can automatically write off small remaining invoice balances"
 - [Dynamics 365 Business Central: How to show a warning about low inventory on a sales document (Prohibit users from adding sales lines with low inventory)](../../../../posts/yzhums-com/63644.md) (community post): "show a warning about low inventory on a sales document"
-- [Dynamics 365 Business Central: Manage credit limits (Warnings and Workflow)](../../../../posts/yzhums-com/69215.md) (community post): "Managing credit limits in Business Central involves setting maximum credit amounts"
+- [Dynamics 365 Business Central: Manage credit limits (Warnings and Workflow)](../../../../posts/yzhums-com/69215.md) (community post): "Credit Limit field on customer cards specifies maximum credit before warnings"
 - [Comparing Entering Customer Cash Receipts in Dynamics SL to Dynamics 365 Business Central](../../../../videos/6WVsS3j-HTw.md) (video): "Comparing Entering Customer Cash Receipts in Dynamics SL"
 - [Comparing entering Customer Cash Receipts in Dynamics GP to Dynamics 365 Business Central (2024)](../../../../videos/Dkd8_cGzIvc.md) (video): "Cash receipts; customer payments; customer receivables; invoice application"
 - [Comparing Trial Balance and Aging Reports between Dynamics SL and Dynamics 365 Business Central](../../../../videos/O2RPBlr_GiE.md) (video): "aging reports; accounts receivable aging; aged accounts receivable report"

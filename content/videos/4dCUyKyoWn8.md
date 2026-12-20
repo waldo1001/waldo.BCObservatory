@@ -25,7 +25,7 @@ review:
   at: "2026-12-15T00:19:47.449Z"
   flags: []
 generated:
-  at: "2026-12-15T00:56:01.681Z"
+  at: "2026-12-20T00:37:10.477Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -74,7 +74,8 @@ links:
     - object/page/22
     - object/table/36
     - object/page/9510
-  features: []
+  features:
+    - feature/573313
   topics: []
   localizations: []
   videos: []
@@ -205,10 +206,12 @@ features:
     verified: false
     status_source: video
   - name: Generic field tooltips
-    status: unclear
+    status: ga
     t: 912
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573313"
   - name: Setup page not found handling
     status: unclear
     t: 966
@@ -332,7 +335,7 @@ He then checks the effects. Role centers get cluttered by apps adding content to
 | Extension field accumulation in tables | status not stated, demoed | [12:24](https://www.youtube.com/watch?v=4dCUyKyoWn8&t=744s) |
 | Page extensions on customer card | status not stated, demoed | [9:49](https://www.youtube.com/watch?v=4dCUyKyoWn8&t=589s) |
 | App installation hang and system cache recomputation | status not stated, demoed | [7:31](https://www.youtube.com/watch?v=4dCUyKyoWn8&t=451s) |
-| Generic field tooltips | status not stated, demoed | [15:12](https://www.youtube.com/watch?v=4dCUyKyoWn8&t=912s) |
+| Generic field tooltips | generally available (roadmap [Actions on reports and pages can now inherit tooltips](../features/573313.md)), demoed | [15:12](https://www.youtube.com/watch?v=4dCUyKyoWn8&t=912s) |
 | Setup page not found handling | status not stated, demoed | [16:06](https://www.youtube.com/watch?v=4dCUyKyoWn8&t=966s) |
 | Single record card auto-insert | status not stated, demoed | [17:17](https://www.youtube.com/watch?v=4dCUyKyoWn8&t=1037s) |
 | Sales order extended information and collapsed lines | status not stated, demoed | [17:30](https://www.youtube.com/watch?v=4dCUyKyoWn8&t=1050s) |
@@ -342,6 +345,8 @@ He then checks the effects. Role centers get cluttered by apps adding content to
 | Incompatible field requirements across apps | status not stated | [25:49](https://www.youtube.com/watch?v=4dCUyKyoWn8&t=1549s) |
 | Continuous update loop detection | status not stated, demoed | [26:47](https://www.youtube.com/watch?v=4dCUyKyoWn8&t=1607s) |
 | App-induced posting functionality disruption | status not stated, demoed | [28:01](https://www.youtube.com/watch?v=4dCUyKyoWn8&t=1681s) |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

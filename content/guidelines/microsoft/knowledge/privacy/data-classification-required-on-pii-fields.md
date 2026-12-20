@@ -19,7 +19,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:13:40.715Z"
+  at: "2026-12-20T00:11:39.830Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: da801592c60051716d5d0054386054f8fcb39672
@@ -42,6 +42,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/321
     - change/bcquality/174
     - change/bcquality/131
     - change/bcquality/102
@@ -104,6 +105,7 @@ See sample: [`data-classification-required-on-pii-fields.bad.al`](https://github
 
 ## Changed by
 
+- [#321 Clarify DataClassification inheritance and AS0016 in privacy reviews](../../../../changes/bcquality/321.md), 2026-12-18
 - [#174 Make BCQuality documentation easier for partners to get started](../../../../changes/bcquality/174.md), 2026-09-09
 - [#131 Correct table-level data classification guidance](../../../../changes/bcquality/131.md), 2026-08-18
 - [#102 Privacy DataClassification fixes + keep Label-scope findings at minor](../../../../changes/bcquality/102.md), 2026-07-14

@@ -21,7 +21,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:12:36.745Z"
+  at: "2026-12-20T00:11:39.830Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 200b0954a5c9bd5063b5a7ddafca51c8cfa0621b
@@ -43,7 +43,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/324
 repo_path: microsoft/knowledge/data-modeling/check-the-original-row-version-before-saving-a-detached-edit.md
 layer: microsoft
 kind: rule
@@ -101,6 +102,10 @@ See sample: [`check-the-original-row-version-before-saving-a-detached-edit.bad.a
 ## Names
 
 - [ErrorInfo.SystemId(\[Guid\]) Method](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/methods-auto/errorinfo/errorinfo-systemid-method) (names SystemId)
+
+## Changed by
+
+- [#324 Check the original row version when saving a detached AL edit](../../../../changes/bcquality/324.md), 2026-12-18
 
 ---
 

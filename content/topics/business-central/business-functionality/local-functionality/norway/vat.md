@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:02:46.153Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -95,6 +95,8 @@ links:
   changes:
     - change/bcapps/11629
     - change/bcapps/14826
+    - change/bcapps/14989
+    - change/bcapps/15078
 learn_toc_path:
   - Business functionality
   - Local functionality
@@ -192,6 +194,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#11629 Fix Norwegian SAF-T 1.30 export issues](../../../../../changes/bcapps/11629.md) (code change): "Norwegian SAF-T 1.30 export now correctly reports header versions"
 - [#14826 Downport Saf-T for No to 29.x](../../../../../changes/bcapps/14826.md) (code change): "Norwegian SAF-T export functionality for version 1.4 is backported to BC29"
+- [#14989 [NO] Use Altinn 3 scopes for Electronic VAT submission authorization](../../../../../changes/bcapps/14989.md) (code change): "Norwegian Electronic VAT Submission now supports Altinn 3 scopes"
+- [#15078 feedback Saf-T for No collected and merge to the main branch](../../../../../changes/bcapps/15078.md) (code change): "Applies collected feedback to the Norwegian SAF-T export"
 
 ## Business Central pages and reports
 

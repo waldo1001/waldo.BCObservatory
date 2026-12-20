@@ -1,0 +1,20 @@
+{
+  "item_id": "change/bcapps-prs/15399",
+  "input_hash": "84b5bf7d3c4fe5a349202a7be8d5d9a3bb991caba6d52fc0ac49219ceef15ff3",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-20T00:39:59.250Z",
+  "issues": [
+    "Summary and key points are supported by the description.",
+    "The page does not mention that a link to open the video in the browser appears only when playback fails. This is a minor omission."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020914,
+    "changes_in_call": 6
+  }
+}

@@ -22,7 +22,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:12:58.887Z"
+  at: "2026-12-20T00:11:39.830Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: d1745a5c3d73a3f9d5ec66f288141eede6077ea0
@@ -44,6 +44,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcquality/322
     - change/bcquality/174
 repo_path: microsoft/knowledge/upgrade/use-upgrade-tags-not-version-checks.md
 layer: microsoft
@@ -108,6 +109,7 @@ An intervening `Commit()` in the migration or a helper is a reason to inspect re
 
 ## Changed by
 
+- [#322 Clarify transaction boundaries and retry safety for upgrade tags](../../../../changes/bcquality/322.md), 2026-12-18
 - [#174 Make BCQuality documentation easier for partners to get started](../../../../changes/bcquality/174.md), 2026-09-09
 
 ---

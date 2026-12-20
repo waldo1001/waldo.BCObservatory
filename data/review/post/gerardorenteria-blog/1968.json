@@ -1,11 +1,13 @@
 {
   "item_id": "blog/gerardorenteria-blog/1968",
-  "input_hash": "b3f3d7a96ec01ded6836d785f28ce15a376831529960d22acef3e65013d06eb1",
+  "input_hash": "853aeeb0d4baee41e36e5b7c3cb5b1f675f2465c4ca41cc34b72d943ea2d17e9",
   "verdict": "reject",
   "by": "opus",
-  "at": "2026-11-16T00:57:59.246Z",
+  "at": "2026-12-20T00:39:32.946Z",
   "issues": [
-    "The post is a changelog of VS Code release highlights. It never mentions Business Central or AL development, so it is not about Business Central."
+    "The post only lists Visual Studio Code release highlights, from version 1.146 back to 1.96, with no mention of Business Central, AL or any BC-specific tooling.",
+    "The page itself matches the post: the summary, key points, versions and all three quotes can be found in the text. It is rejected only because the topic is outside Business Central.",
+    "The 'development', 'copilot' and 'platform' system tags come from general VS Code and GitHub Copilot features, not from anything about Business Central."
   ],
   "applied": [
     "summary and key points withheld"
@@ -15,7 +17,7 @@
   "llm": {
     "model": "claude-opus-5-5",
     "cached": false,
-    "cost_usd": 0.068019,
-    "posts_in_call": 3
+    "cost_usd": 0.115224,
+    "posts_in_call": 1
   }
 }

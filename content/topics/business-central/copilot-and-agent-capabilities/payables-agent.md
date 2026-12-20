@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -89,7 +89,6 @@ links:
     - change/bcapps/13361
     - change/bcapps/14329
     - change/bcapps/14442
-    - change/bcapps/8959
     - change/bcapps/9572
 learn_toc_path:
   - Copilot and agent capabilities
@@ -152,7 +151,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13361 Foundation for Payables Agent V2.0](../../../changes/bcapps/13361.md) (code change): "Payables Agent v2.0, a rewrite in which the agent works directly on purchase invoices"
 - [#14329 Optimizing check for PA eligibility](../../../changes/bcapps/14329.md) (code change): "The Payables Agent eligibility check now uses a more efficient query strategy"
 - [#14442 Offer the Payables Agent again in a company recreated with the same name](../../../changes/bcapps/14442.md) (code change): "The Payables Agent is now offered again in the plus menu when a company is recreated"
-- [#8959 Deliverable 638799: Spend Requests in Base App](../../../changes/bcapps/8959.md) (code change): "The feature is delivered early so the Expense Agent team can build Travel Requisitions on it"
 - [#9572 Obsolete E-Document Purchase Order Matching Copilot](../../../changes/bcapps/9572.md) (code change): "Obsolete E-Document Purchase Order Matching Copilot. The five E-Document Purchase Order Matching Copilot objects are marked obsolete"
 - [Dynamics 365 Business Central: introducing the Payables Agent.](../../../posts/demiliani-com/12076.md) (community post): "Payables Agent automates AP workflows by retrieving vendor invoices from email"
 - [Quick Tip: Business Central Update 27.3 – What’s New](../../../posts/thinkaboutit-be/7496.md) (community post): "Payables Agent now matches purchase invoices to orders intelligently"

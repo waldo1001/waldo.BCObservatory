@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.015483
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-20T00:41:25.742Z",
+    "verdict": "approve",
+    "issues": [
+      "Overview opens with 'This section is the entry point...', which is close to the banned 'This hub' phrasing; consider 'Get started is the entry point...'.",
+      "The closing reading-order advice (functionality overview, then Try or Buy, then Quick starts) is the writer's own suggestion, not something stated in the inputs. It is harmless.",
+      "The Buy key point mirrors the Buy source summary, which overlaps heavily with Try (trial paths, initial setup). It is faithful to the inputs."
+    ],
+    "input_hash": "78e5a7847015a1ad37dcf9d6b14bfd346a50633c2d8833e9a3c58b67b91edc07",
+    "cost_usd": 0.049024
   }
 }

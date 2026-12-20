@@ -8,10 +8,9 @@
   ],
   "summary": "Both production order cost calculation overloads now consistently raise routing cost events with access to production order line context.",
   "key_points": [
-    "The overload including non-inventory material costs now raises routing filter and per-line cost events",
-    "Per-line event receives related Prod. Order Line for subscriber context",
-    "Ensures consistent event behavior across both CalcProdOrderLineExpCost overloads",
-    "Minor logic enhancement for manufacturing cost adjustments"
+    "The CalcProdOrderLineExpCost overload that includes non-inventory material cost now raises the routing-line filter and per-routing-line cost events",
+    "The per-routing-line event now also receives the related Prod. Order Line",
+    "Both overloads now raise routing cost events consistently for subscribers"
   ],
   "change_kind": "feature",
   "behavior_change": true,

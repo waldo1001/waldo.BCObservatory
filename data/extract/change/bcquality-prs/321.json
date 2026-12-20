@@ -4,7 +4,7 @@
   "title": "Clarify DataClassification inheritance and AS0016 in privacy reviews",
   "repo": "microsoft/BCQuality",
   "systems_joined": [],
-  "summary": "Privacy guidance clarified that missing field-level DataClassification is not itself a privacy defect when inheritance applies, and field extensions require explicit classification.",
+  "summary": "Privacy guidance now says a missing field-level DataClassification is not a defect in itself when a Normal field inherits a suitable table classification. Fields added by a tableextension do not inherit. The articles separate BC 29 compiler XML from AppSourceCop AS0016 findings, and the review skill example now flags a wrong SystemMetadata value.",
   "key_points": [
     "Normal fields inherit suitable table-level DataClassification declarations",
     "Fields added by tableextension do not inherit target table defaults",
@@ -12,7 +12,7 @@
     "Distinguishes BC 29 compiler XML generation from AppSourceCop AS0016 behavior",
     "Temporary tables emit same XML values without AS0016 findings"
   ],
-  "change_kind": "feature",
+  "change_kind": "other",
   "behavior_change": false,
   "breaking": false,
   "obsoletions": [],

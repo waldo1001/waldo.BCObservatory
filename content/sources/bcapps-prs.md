@@ -2,7 +2,7 @@
 id: source/bcapps-prs
 type: source
 title: microsoft/BCApps pull requests
-summary: "microsoft/BCApps pull requests: 1688 code changes in the knowledge base, 2026-07-07 to 2026-12-18, mostly about development, finance, integration."
+summary: "microsoft/BCApps pull requests: 1702 code changes in the knowledge base, 2026-07-07 to 2026-12-18, mostly about development, finance, integration."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:11:37.593Z"
+  at: "2026-12-20T00:11:39.830Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 910d2aa1b6929e43e77bfda8180faa512a375a03f36fd099ba1a5f5059c6c47b
+  input_hash: 109b23af534f9fc4f1c1563fd20c0be1dac53fdd3796a235b01519de0e5d5b47
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
@@ -1719,7 +1719,21 @@ links:
     - change/bcapps/12234
     - change/bcapps/13214
     - change/bcapps/15416
+    - change/bcapps/15334
+    - change/bcapps/14880
+    - change/bcapps/15531
+    - change/bcapps/15348
+    - change/bcapps/15399
+    - change/bcapps/11625
+    - change/bcapps/15473
+    - change/bcapps/15408
+    - change/bcapps/15204
+    - change/bcapps/15389
+    - change/bcapps/14653
+    - change/bcapps/14153
+    - change/bcapps/14440
     - change/bcapps/14835
+    - change/bcapps/14103
     - change/bcapps/15584
     - change/bcapps/14989
     - change/bcapps/15581
@@ -1729,30 +1743,30 @@ url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 1688
+item_count: 1702
 footprint:
   systems:
     - id: development
-      weight: 679
+      weight: 682
     - id: finance
-      weight: 658
+      weight: 662
     - id: integration
-      weight: 501
+      weight: 505
     - id: inventory
-      weight: 331
+      weight: 335
     - id: sales
-      weight: 303
+      weight: 305
     - id: copilot
-      weight: 300
+      weight: 304
   topics:
     - id: bc30
-      weight: 1522
+      weight: 1536
     - id: main
-      weight: 1522
+      weight: 1536
     - id: fix
-      weight: 1064
+      weight: 1071
     - id: feature
-      weight: 453
+      weight: 460
     - id: bc29
       weight: 166
     - id: releases/29.x
@@ -1774,20 +1788,20 @@ footprint:
       weight: 26
     - id: table Expense Report Line
       weight: 26
-    - id: permissionset Expense Management - Objects
-      weight: 24
     - id: table Expense Agent Setup
+      weight: 25
+    - id: codeunit Export XRechnung Document
+      weight: 24
+    - id: page Expense Agent Setup
+      weight: 24
+    - id: permissionset Expense Management - Objects
       weight: 24
     - id: table Purchase Line
       weight: 24
-    - id: page Expense Agent Setup
+    - id: codeunit Export ZUGFeRD Document
       weight: 23
     - id: permissionset Expense Agent - Objects
       weight: 23
-    - id: codeunit Export XRechnung Document
-      weight: 22
-    - id: codeunit Export ZUGFeRD Document
-      weight: 22
     - id: table Expense
       weight: 22
   features: []
@@ -1797,7 +1811,7 @@ last_item: "2026-12-18"
 
 # microsoft/BCApps pull requests
 
-> microsoft/BCApps pull requests: 1688 code changes in the knowledge base, 2026-07-07 to 2026-12-18, mostly about development, finance, integration.
+> microsoft/BCApps pull requests: 1702 code changes in the knowledge base, 2026-07-07 to 2026-12-18, mostly about development, finance, integration.
 
 [https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -1805,17 +1819,17 @@ last_item: "2026-12-18"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (679) | bc30 (1522) | codeunit Gen. Jnl.-Post Line (37) |
-| finance (658) | main (1522) | page Expense Agent Setup Wizard (31) |
-| integration (501) | fix (1064) | table Expense Report Header (26) |
-| inventory (331) | feature (453) | table Expense Report Line (26) |
-| sales (303) | bc29 (166) | permissionset Expense Management - Objects (24) |
-| copilot (300) | releases/29.x (166) | table Expense Agent Setup (24) |
-|  | refactor (77) | table Purchase Line (24) |
-|  | performance (45) | page Expense Agent Setup (23) |
-|  | codeunit gen. jnl.-post line (31) | permissionset Expense Agent - Objects (23) |
-|  | other (28) | codeunit Export XRechnung Document (22) |
-|  |  | codeunit Export ZUGFeRD Document (22) |
+| development (682) | bc30 (1536) | codeunit Gen. Jnl.-Post Line (37) |
+| finance (662) | main (1536) | page Expense Agent Setup Wizard (31) |
+| integration (505) | fix (1071) | table Expense Report Header (26) |
+| inventory (335) | feature (460) | table Expense Report Line (26) |
+| sales (305) | bc29 (166) | table Expense Agent Setup (25) |
+| copilot (304) | releases/29.x (166) | codeunit Export XRechnung Document (24) |
+|  | refactor (77) | page Expense Agent Setup (24) |
+|  | performance (45) | permissionset Expense Management - Objects (24) |
+|  | codeunit gen. jnl.-post line (31) | table Purchase Line (24) |
+|  | other (28) | codeunit Export ZUGFeRD Document (23) |
+|  |  | permissionset Expense Agent - Objects (23) |
 |  |  | table Expense (22) |
 
 ## Flight path
@@ -1823,29 +1837,29 @@ last_item: "2026-12-18"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 882
-- 2026-Q4: **************************************** 806
+- 2026-Q4: **************************************** 820
 
 ## Most recent
 
 - [#15581 Fix IRS Forms data permission errors](../changes/bcapps/15581.md) (2026-12-18)
 - [#14989 [NO] Use Altinn 3 scopes for Electronic VAT submission authorization](../changes/bcapps/14989.md) (2026-12-18)
 - [#15584 Bug 665921: [29.x] IRIS transmission validation fails with a User Params IRIS read-permission error](../changes/bcapps/15584.md) (2026-12-18)
+- [#14103 [Main] - Bug 656401: [Expense Agent] Canceling a posted expense report does not add an activity-history event](../changes/bcapps/14103.md) (2026-12-18)
 - [#14835 [Main] -Tax modifications under Purchase Statistics page are not kept in the Canadian version.](../changes/bcapps/14835.md) (2026-12-18)
+- [#14440 [Bug][DE] XRechnung/ZUGFeRD export writes 17530101 for empty dates and omits dates equal to today](../changes/bcapps/14440.md) (2026-12-18)
+- [#14153 Issue 14151 fabric mirroring continues old workspace](../changes/bcapps/14153.md) (2026-12-18)
+- [#14653 [main] Bug 654803 [Subcontracting] Changing vendor unexpectedly resets the worksheet Due Date](../changes/bcapps/14653.md) (2026-12-18)
+- [#15389 [Expense Agent] Fix corporate card navigation, creation, and validity](../changes/bcapps/15389.md) (2026-12-18)
+- [#15204 Raise routing cost events in both production order cost overloads](../changes/bcapps/15204.md) (2026-12-18)
+- [#15408 Bug 659694: Prevent Order Planning batch collisions and line number overflow](../changes/bcapps/15408.md) (2026-12-18)
+- [#15473 Slice 574064: Add a Manufacturing category to Manual Setup](../changes/bcapps/15473.md) (2026-12-18)
+- [#11625 feat: Add new event](../changes/bcapps/11625.md) (2026-12-18)
+- [#15399 Play direct EAP MP4 videos inside Business Central](../changes/bcapps/15399.md) (2026-12-18)
+- [#15348 List financial report row and column definition preview in EAP](../changes/bcapps/15348.md) (2026-12-18)
+- [#15531 [Subscription Billing] HTML-encode the text in Text Viewer](../changes/bcapps/15531.md) (2026-12-18)
+- [#14880 [E-Documents] XRechnung: Export the deliver-to party name (BT-70)](../changes/bcapps/14880.md) (2026-12-18)
+- [#15334 [main] FinRep: Dimension Perspectives feature does not work with Statistical Account](../changes/bcapps/15334.md) (2026-12-18)
 - [#15416 Bug 646955: Prevent project planning line number overflow during journal posting](../changes/bcapps/15416.md) (2026-12-17)
 - [#13214 [E-Documents] ZUGFeRD: Events to override buyer and delivery values and to extend ApplicableHeaderTradeDelivery](../changes/bcapps/13214.md) (2026-12-17)
-- [#12234 Manufacturing internal new body layouts and obsolete current](../changes/bcapps/12234.md) (2026-12-17)
-- [#12708 Remove duplicate DACH layer files](../changes/bcapps/12708.md) (2026-12-17)
-- [#15487 Restore No. Series Copilot chat history before retrying invalid results](../changes/bcapps/15487.md) (2026-12-17)
-- [#15331 Skip production-order warning when Manufacturing Setup is missing](../changes/bcapps/15331.md) (2026-12-17)
-- [#15500 [Yodlee] Harden session setup](../changes/bcapps/15500.md) (2026-12-17)
-- [#15378 [Expense Agent] Explain missing corporate card setup before import](../changes/bcapps/15378.md) (2026-12-17)
-- [#15403 [Bug][E-Document] ZUGFeRD and Factur-X PDFs are read with Copilot instead of their embedded XML](../changes/bcapps/15403.md) (2026-12-17)
-- [#15390 [MAIN] TDS rounding mechanism -Required document-wise not line wise](../changes/bcapps/15390.md) (2026-12-16)
-- [#15206 [Agent] Uptake platform consumption summaries and quota APIs](../changes/bcapps/15206.md) (2026-12-16)
-- [#15078 feedback Saf-T for No collected and merge to the main branch](../changes/bcapps/15078.md) (2026-12-16)
-- [#15428 [Manufacturing] Quantity field is now available in Production BOM lines](../changes/bcapps/15428.md) (2026-12-16)
-- [#15275 [Main] Allocation Accounts produce inconsistent results in purchase header and posted entries.](../changes/bcapps/15275.md) (2026-12-16)
-- [#12720 Remove duplicate RU layer files](../changes/bcapps/12720.md) (2026-12-16)
-- [#12715 Remove duplicate IT layer files](../changes/bcapps/12715.md) (2026-12-16)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

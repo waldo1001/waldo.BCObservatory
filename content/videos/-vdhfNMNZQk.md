@@ -23,7 +23,7 @@ review:
   at: "2026-10-07T22:44:21.395Z"
   flags: []
 generated:
-  at: "2026-12-19T01:01:13.591Z"
+  at: "2026-12-20T00:37:10.477Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -93,7 +93,6 @@ links:
     - feature/573320
     - feature/573326
     - feature/573327
-    - feature/573328
     - feature/573330
     - feature/573331
   topics: []
@@ -173,7 +172,6 @@ features:
     verified: false
     status_source: roadmap
     roadmap_ids:
-      - "573328"
       - "573330"
       - "573331"
   - name: Managed theme and header-footer layouts page
@@ -270,7 +268,7 @@ It shows defaults set at global, company, report and specific layout level, and 
 | Theme application | generally available (roadmap [Brand document reports with report themes](../features/573327.md)), demoed | [1:27](https://www.youtube.com/watch?v=-vdhfNMNZQk&t=87s) |
 | Header-footer layout application | generally available (roadmap [Reuse header/footer layouts across document reports](../features/573326.md)), demoed | [1:27](https://www.youtube.com/watch?v=-vdhfNMNZQk&t=87s) |
 | Layered layout defaults | generally available (roadmap [Reuse header/footer layouts across document reports](../features/573326.md), [Brand document reports with report themes](../features/573327.md)), demoed | [4:03](https://www.youtube.com/watch?v=-vdhfNMNZQk&t=243s) |
-| Custom theme and header-footer layouts | generally available (roadmap [Design document reports with the updated Word add-in](../features/573328.md), [Design document report themes with the updated Word add-in](../features/573330.md), [Design header/footer layouts for document reports with the updated Word add-in](../features/573331.md)) | [4:57](https://www.youtube.com/watch?v=-vdhfNMNZQk&t=297s) |
+| Custom theme and header-footer layouts | generally available (roadmap [Design document report themes with the updated Word add-in](../features/573330.md), [Design header/footer layouts for document reports with the updated Word add-in](../features/573331.md)) | [4:57](https://www.youtube.com/watch?v=-vdhfNMNZQk&t=297s) |
 | Managed theme and header-footer layouts page | status not stated | [5:13](https://www.youtube.com/watch?v=-vdhfNMNZQk&t=313s) |
 | Shipped themes | status not stated, demoed | [6:55](https://www.youtube.com/watch?v=-vdhfNMNZQk&t=415s) |
 | Feature management for composite layouts | status not stated, demoed | [9:35](https://www.youtube.com/watch?v=-vdhfNMNZQk&t=575s) |

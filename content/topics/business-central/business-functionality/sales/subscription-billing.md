@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.703Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -483,7 +483,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14676 [29.x][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version 29 - Regression.](../../../../changes/bcapps/14676.md) (code change): "Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount"
 - [#14717 [29.x]Sales Quote for Subscription Billing report layout incorrectly includes the Quote Variant Lines in Subscription Totals in the Switzerland version.](../../../../changes/bcapps/14717.md) (code change): "Sales Quote for Subscription Billing report layout incorrectly includes"
 - [Business Central Launch Event 2024 Release Wave 2 - Recording of Live Opening](../../../../videos/2isrH3RcSK8.md) (video): "Subscription billing; Power BI reports expansion"
-- [20261012 - Unlocking Subscription Billing in Dynamics 365 Business Central](../../../../videos/5xeATIUFiGg.md) (video): "subscription billing; recurring invoicing; contract management; revenue deferrals"
+- [20261012 - Unlocking Subscription Billing in Dynamics 365 Business Central](../../../../videos/5xeATIUFiGg.md) (video): "subscription billing recurring invoicing contract management revenue deferrals"
 - [What's New: Subscription Billing (2024 release wave 2)](../../../../videos/jJxBswIy_Xw.md) (video): "subscription billing; recurring invoicing; service commitments; deferrals; revenue recognition"
 - [Subscription Billing](../../../../videos/ywyaIenKix8.md) (video): "Subscription billing; recurring billing; revenue recognition; usage-based billing"
 

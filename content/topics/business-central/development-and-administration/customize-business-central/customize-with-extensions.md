@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.781Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -510,7 +510,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2025 wave 1 (BC26.3): Chat with Copilot to learn how to use installed add-on apps](../../../../posts/yzhums-com/65781.md) (community post): "Copilot can now answer questions about ISV add-on apps installed in Business Central"
 - [Dynamics 365 Business Central: How to show Experience Tier (Essential or Premium) on the Companies (list page)](../../../../posts/yzhums-com/69023.md) (community post): "A page extension on Companies adds a read-only Experience column"
 - [Does Dynamics 365 Business Central support browser-based translation (e.g., Microsoft Translator in Edge browser)?](../../../../posts/yzhums-com/74800.md) (community post): "Business Central supports multiple languages through installed language packs available on Marketplace"
-- [Running Business Central with 400+ Apps Installed!](../../../../videos/4dCUyKyoWn8.md) (video): "table extensions; app conflicts; compilation cache; field visibility"
+- [Running Business Central with 400+ Apps Installed!](../../../../videos/4dCUyKyoWn8.md) (video): "app installations; multitenant architecture; performance; role center pollution"
 - [What happens if you install all the apps in Business Central?](../../../../videos/FzsedSHN6iA.md) (video): "app installation; appsource; dependency resolution; extension behavior"
 
 ## Business Central pages and reports

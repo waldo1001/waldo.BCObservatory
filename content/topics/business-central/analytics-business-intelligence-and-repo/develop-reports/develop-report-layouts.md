@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.993Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -111,6 +111,7 @@ links:
     - video/c3paEbmDNmM
     - video/hn92Al_x-s8
     - video/PrGBqzTDsLw
+    - video/rAaUiKByyEE
     - video/vLcb31rfZ48
     - video/z7UTBiCNOo8
   posts:
@@ -141,7 +142,7 @@ children: []
 coverage:
   learn: 9
   code: 7
-  video: 8
+  video: 9
   blog: 16
   guideline: 0
 bc_forms:
@@ -219,6 +220,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Server and Database - New Reporting Capabilities (2023 release wave 2)](../../../../videos/c3paEbmDNmM.md) (video): "Excel Layout Multiple Data Sheets; Excel Power Query and Power Pivot Support"
 - [What’s New: Reporting Features (For Developers and Consultants) (2024 release wave 2)](../../../../videos/hn92Al_x-s8.md) (video): "Export Report Schema for Word; Create Blank Report Layouts; Update and Export Layout"
 - [Profiling Your Customers](../../../../videos/PrGBqzTDsLw.md) (video): "Excel layouts for reports"
+- [What's New: Sales Analytics (2025 release wave 2)](../../../../videos/rAaUiKByyEE.md) (video): "Excel layouts for analytical reports; Word layouts for analytical reports"
 - [What's New: Document Reporting (2025 release wave 2)](../../../../videos/vLcb31rfZ48.md) (video): "Document Reporting; word layouts; word addin; content controls"
 - [What's Cooking in Business Central: Excel Reports that Become Generally Available](../../../../videos/z7UTBiCNOo8.md) (video): "Excel Layouts for Built-in Reports; Report Customization in Excel"
 

@@ -1,0 +1,42 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 13878,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/13878",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-18T10:42:57Z",
+  "merge_commit_sha": "0839fa626fdda946aef77d3e68f8644671db2683",
+  "author": "ChethanT",
+  "author_type": "User",
+  "labels": [
+    "Build: Automation",
+    "Build: scripts & configs",
+    "Ownership: Needs Review",
+    "Team: Other"
+  ],
+  "community_contribution": false,
+  "title": "Bug 651006: Validate production ID ranges across source manifests",
+  "body_hash": "05c7ae53f029869159493467483212348b3f61657f7db12fabe41838cd85532f",
+  "fixes_issues": [],
+  "work_items": [
+    651006
+  ],
+  "change_class": "build",
+  "files": [],
+  "totals": {
+    "files": 4,
+    "additions": 547,
+    "deletions": 99,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

@@ -19,7 +19,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:12:16.361Z"
+  at: "2026-12-20T00:11:39.830Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3a1e892557cd3c52dc6718d76d2f0ce2b4cd3771
@@ -40,7 +40,8 @@ links:
   videos: []
   posts: []
   guidelines: []
-  changes: []
+  changes:
+    - change/bcquality/325
 repo_path: microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.md
 layer: microsoft
 kind: rule
@@ -93,6 +94,10 @@ See sample: [`reset-keeps-the-company-selected-by-changecompany.bad.al`](https:/
 
 - [Good: reset-keeps-the-company-selected-by-changecompany.good.al](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.good.al)
 - [Bad: reset-keeps-the-company-selected-by-changecompany.bad.al](https://github.com/microsoft/BCQuality/blob/main/microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.bad.al)
+
+## Changed by
+
+- [#325 Clarify company selection after Reset and test intentional remote reads](../../../../changes/bcquality/325.md), 2026-12-18
 
 ---
 

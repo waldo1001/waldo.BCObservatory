@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:06.850Z"
   flags: []
 generated:
-  at: "2026-10-24T00:57:10.969Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -269,6 +269,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/12703
 learn_toc_path:
   - Business functionality
   - Local functionality
@@ -349,6 +351,12 @@ Start with the landing page for orientation. Then go to the subtopic that matche
 ## More Learn pages
 
 - [Belgium local functionality](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Belgium/belgium-local-functionality): The following articles describe the various local functionalities in the Belgian version of Business Central.
+
+## Videos, posts and code changes
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [#12703 Remove duplicate BE layer files](../../../../changes/bcapps/12703.md) (code change): "Duplicate Belgium layer files that were compiler-token equivalent to their W1 counterparts were removed"
 
 ## Business Central pages and reports
 

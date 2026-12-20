@@ -1,0 +1,121 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15551,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15551",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-18T13:14:28Z",
+  "merge_commit_sha": "8f4410be4ecbb3734b32ac4500efcfa6a28a1069",
+  "author": "dcenic",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[Master Data Management] Improve certificate setup flow for cross-environment synchronization",
+  "body_hash": "a771453d77c12886c939d2ef6d4cd11ab7bdd1018d8e33f82860c0ac06612999",
+  "fixes_issues": [],
+  "work_items": [
+    665732
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/MasterDataManagement/app/src/pages/MDMConnectionDetails.Page.al",
+      "status": "modified",
+      "additions": 138,
+      "deletions": 12,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/MasterDataManagement/app/src/pages/MasterDataManagementSetup.Page.al",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/MasterDataManagement/app/src/tables/MasterDataManagementSetup.Table.al",
+      "status": "modified",
+      "additions": 165,
+      "deletions": 9,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/MasterDataManagement/test library/src/LibraryMasterDataMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 36,
+      "deletions": 2,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/MasterDataManagement/test library/src/MDMTestPagingConfig.Codeunit.al",
+      "status": "modified",
+      "additions": 73,
+      "deletions": 3,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/MasterDataManagement/test/src/MDMCrossEnvConsumerTests.Codeunit.al",
+      "status": "modified",
+      "additions": 356,
+      "deletions": 1,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "additions": 782,
+    "deletions": 28,
+    "al": 3
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/MasterDataManagement/app/src/pages/MDMConnectionDetails.Page.al",
+        "status": "modified",
+        "key": "page/7232",
+        "type": "page",
+        "id": 7232,
+        "name": "MDM Connection Details",
+        "app": "MasterDataManagement",
+        "cc": "w1",
+        "page": "page/7232"
+      },
+      {
+        "path": "src/Apps/W1/MasterDataManagement/app/src/pages/MasterDataManagementSetup.Page.al",
+        "status": "modified",
+        "key": "page/7230",
+        "type": "page",
+        "id": 7230,
+        "name": "Master Data Management Setup",
+        "app": "MasterDataManagement",
+        "cc": "w1",
+        "page": "page/7230"
+      },
+      {
+        "path": "src/Apps/W1/MasterDataManagement/app/src/tables/MasterDataManagementSetup.Table.al",
+        "status": "modified",
+        "key": "table/7230",
+        "type": "table",
+        "id": 7230,
+        "name": "Master Data Management Setup",
+        "app": "MasterDataManagement",
+        "cc": "w1",
+        "page": "table/7230"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "integration"
+  ],
+  "apps": [
+    "MasterDataManagement"
+  ]
+}

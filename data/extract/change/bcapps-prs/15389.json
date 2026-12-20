@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15389",
+  "number": 15389,
+  "title": "[Expense Agent] Fix corporate card navigation, creation, and validity",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Corporate card setup and management in Expense Agent is improved with new navigation shortcuts, better card ID layout, automatic numbering, and stricter date validation to exclude invalid cards from resolution.",
+  "key_points": [
+    "Added direct Corporate Cards actions to Expense Users, Employee Card, and Employee List pages for quick access",
+    "Reorganized card fields with Card ID first, combined provider and identification digits, and added number-series support",
+    "Automatically generate card IDs when provider is selected while preserving manual numbering options",
+    "Reject invalid date ranges (Valid To before Valid From) during validation and prevent expired or not-yet-valid cards from being used",
+    "Standardized terminology and improved help text for card identification and transaction details"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "Improve corporate card setup and management in Expense Agent: Add promoted Corporate Cards actions to Expense Users, Employee Card, and Employee List.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003425,
+    "changes_in_call": 2
+  }
+}

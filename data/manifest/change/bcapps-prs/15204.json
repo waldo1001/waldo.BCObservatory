@@ -6,7 +6,7 @@
   "title": "Raise routing cost events in both production order cost overloads",
   "url": "https://github.com/microsoft/BCApps/pull/15204",
   "published_at": "2026-12-18T12:45:35Z",
-  "state": "extracted",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
@@ -25,6 +25,16 @@
       "kind": "feature",
       "behavior": true,
       "cost_usd": 0.003219
+    },
+    "linked": {
+      "at": "2026-12-20T00:12:36.712Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-20T00:12:36.720Z",
+      "path": "content/changes/bcapps/15204.md"
     }
   },
   "input_hash": "f001f10f7205e1fa794b5022380f4838b4e8ce16:c1",
@@ -48,5 +58,10 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "c2653d65bd607641c754e13f2cc801e2b2018d4d34d864236fd9f293f90344e9"
+  "output_hash": "17bb9c556a30d8894b29d50a15f9420573da14e660f83a71b9a2b0e4a465acdb",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-20T00:39:55.914Z"
+  }
 }

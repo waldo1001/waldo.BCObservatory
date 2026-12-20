@@ -4,15 +4,14 @@
   "title": "Clarify transaction boundaries and retry safety for upgrade tags",
   "repo": "microsoft/BCQuality",
   "systems_joined": [],
-  "summary": "Upgrade guidance clarified to keep data writes and completion tags in one transaction to prevent retries from applying in-place conversions twice.",
+  "summary": "Upgrade guidance now says to keep a migration's writes and its upgrade tag in one transaction by default, because tagging after a commit could let a retry apply an in-place conversion twice. The upgrade review skill now follows intervening Commit calls through helpers.",
   "key_points": [
-    "SetUpgradeTag must be called in the same transaction as the work being migrated",
-    "Prevents duplication of migrations if intermediate commits occur and tag write fails",
-    "Allows intermediate commits only when partial results are safe and retries can handle them",
-    "Upgrade review skill now traces intervening Commit calls without flagging them as defects",
-    "Applies to all upgrade contexts using the existing upgrade-tag guidance"
+    "By default, write the data and call SetUpgradeTag in the same transaction",
+    "Committing before the tag can leave writes durable with no tag, so a retry may convert data twice",
+    "Intermediate commits are acceptable only if partial results are safe to expose and retries skip completed chunks or can safely repeat everything",
+    "Upgrade review skill traces Commit calls through helpers and does not treat a Commit alone as a defect"
   ],
-  "change_kind": "feature",
+  "change_kind": "fix",
   "behavior_change": false,
   "breaking": false,
   "obsoletions": [],

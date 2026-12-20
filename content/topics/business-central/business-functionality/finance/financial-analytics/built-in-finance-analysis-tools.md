@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:25:16.803Z"
   flags: []
 generated:
-  at: "2026-11-21T01:00:52.651Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -107,6 +107,7 @@ links:
   changes:
     - change/bcapps/10179
     - change/bcapps/12213
+    - change/bcapps/15334
 learn_toc_path:
   - Business functionality
   - Finance
@@ -206,7 +207,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10179 [master] Financial Report Recalculate clears Global Dimension filters](../../../../../changes/bcapps/10179.md) (code change): "Recalculating a financial report no longer clears Global Dimension filters"
 - [#12213 [Financial Reports] Add row and column definition preview](../../../../../changes/bcapps/12213.md) (code change): "Financial report row and column definitions now include preview capability"
-- [What's New: Enhanced Financial Analytics (2026 release wave 1)](../../../../../videos/fxrVyBD8UoU.md) (video): "Enhanced Financial Analytics, Trial Balance Reports, Out-of-Box Analysis Views"
+- [#15334 [main] FinRep: Dimension Perspectives feature does not work with Statistical Account](../../../../../changes/bcapps/15334.md) (code change): "Statistical accounts can now use Dimension Perspectives in financial reports"
+- [What's New: Enhanced Financial Analytics (2026 release wave 1)](../../../../../videos/fxrVyBD8UoU.md) (video): "Enhanced Financial Analytics 2026 release wave 1 trial balance"
 
 ## Business Central pages and reports
 

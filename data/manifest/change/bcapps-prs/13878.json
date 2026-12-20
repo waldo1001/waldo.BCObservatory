@@ -6,7 +6,7 @@
   "title": "Bug 651006: Validate production ID ranges across source manifests",
   "url": "https://github.com/microsoft/BCApps/pull/13878",
   "published_at": "2026-12-18T10:42:57Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
@@ -33,5 +33,7 @@
     "title_key": "bug 651006 validate production id ranges across source manifests"
   },
   "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-19T02:17:03.450Z"
+  "retry_after": null,
+  "skip": "non-code",
+  "skipped_at": "2026-12-20T00:13:01.397Z"
 }

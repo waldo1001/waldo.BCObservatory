@@ -12,7 +12,7 @@ review:
   at: "2026-12-18T01:07:23.554Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -856,6 +856,8 @@ links:
     - video/lcpk-gPfGQU
     - video/N_J1HB_fUCM
     - video/pE19K17wpgI
+    - video/pjML7lXSsd0
+    - video/rSGCNMIBcpc
   posts:
     - post/thinkaboutit-be/8393
     - post/yzhums-com/73165
@@ -865,6 +867,7 @@ links:
     - change/bcapps/11138
     - change/bcapps/11150
     - change/bcapps/14061
+    - change/bcapps/15390
     - change/bcapps/9275
     - change/bcapps/9311
     - change/bcapps/9341
@@ -893,7 +896,7 @@ children:
 coverage:
   learn: 258
   code: 523
-  video: 5
+  video: 7
   blog: 2
   guideline: 0
 bc_forms:
@@ -1498,6 +1501,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11138 [29.x][Bug Fix] Fix recurring journal background posting for IRS 1099 invoice lines (US)](../../../changes/bcapps/11138.md) (code change): "IRS 1099 subscribers no longer call Modify(true) on journal lines during validation"
 - [#11150 Deliverable 638799: Requisitions in Base App: Missed dataclassification on user field](../../../changes/bcapps/11150.md) (code change): "A missing data classification attribute was restored on a user field"
 - [#14061 [MAIN] Fix TDS calculation on multi-line purchase invoices (Bug 659187)](../../../changes/bcapps/14061.md) (code change): "TDS was calculated only on the later invoice line once the annual threshold"
+- [#15390 [MAIN] TDS rounding mechanism -Required document-wise not line wise](../../../changes/bcapps/15390.md) (code change): "Integration events were added to India TDS and Tax Engine to enable"
 - [#9275 [ALAppExtensions #30250] Matrix Management: reorder OnFormatRoundingFactor Signature](../../../changes/bcapps/9275.md) (code change): "Parameter order of OnAfterSetAmountDecimal event changed to put AmountDecimal first"
 - [#9311 Withholding Tax for Employee](../../../changes/bcapps/9311.md) (code change): "Withholding tax support for employee transactions has been added"
 - [#9341 [main][Change Request] Page 8901 - Add empty "layout" to the RoleCenter](../../../changes/bcapps/9341.md) (code change): "Empty layout section added to the Finance Manager Role Center"
@@ -1509,6 +1513,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Excise Taxes Framework (2025 release wave 2)](../../../videos/lcpk-gPfGQU.md) (video): "Excise Tax Framework; Excise Journal; Excise Tax Registration Transaction Logs"
 - [What's new in Finance: Overview (2026 release wave 2)](../../../videos/N_J1HB_fUCM.md) (video): "Topics: excise taxes; self-billing; withholding taxes; cross environment master data; peppol"
 - [What's New: Using Enforced Digital Vouchers (2023 release wave 2)](../../../videos/pE19K17wpgI.md) (video): "Enforced Digital Vouchers; Automatic Digital Voucher Generation;"
+- [Introducing: Expense Management (2026 release wave 1)](../../../videos/pjML7lXSsd0.md) (video): "Per diem configuration by location; Expense payment methods; Expense categories"
+- [Expense Agent: Approvals (2026 release wave 1)](../../../videos/rSGCNMIBcpc.md) (video): "Approver email notification; Report review and receipt inspection"
 
 ## Business Central pages and reports
 

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.111Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -73,7 +73,8 @@ links:
   localizations: []
   videos:
     - video/OvI9jaA1mJY
-  posts: []
+  posts:
+    - post/yzhums-com/65768
   guidelines: []
   changes:
     - change/bcapps/10425
@@ -85,6 +86,7 @@ links:
     - change/bcapps/13717
     - change/bcapps/14420
     - change/bcapps/14574
+    - change/bcapps/14891
     - change/bcapps/9051
     - change/bcapps/9356
     - change/bcapps/9674
@@ -102,7 +104,7 @@ coverage:
   learn: 5
   code: 6
   video: 1
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 389
@@ -162,11 +164,13 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13717 [Main]- Export Electronic Payments: one vendor's missing email can clear another vendor's Document No.](../../../../../changes/bcapps/13717.md) (code change): "Export Electronic Payments: one vendor's missing email can clear another vendor's Document No"
 - [#14420 [Main]-Export Electronic Payments: one vendor's missing email can clear another vendor's Document No.](../../../../../changes/bcapps/14420.md) (code change): "exporting electronic payments could incorrectly clear one vendor's Document No."
 - [#14574 [Main]ERM Purchase Payables.UnreliazedGainLossEntrieAreClearWhenUsingMultiplePostingGroups fails (G/L account not balanced)- #13241](../../../../../changes/bcapps/14574.md) (code change): "payment and invoice used different vendor posting groups"
+- [#14891 Bank: Keep automatic matches when Apply Automatically runs again](../../../../../changes/bcapps/14891.md) (code change): "Automatic bank payment matching now deletes previous journal applications"
 - [#9051 [639592][ALAppExtensions #30277][Event Request] Codeunit 426 "Payment Tolerance Management" OnPmtTolGenJnlOnAfterCheckConditions](../../../../../changes/bcapps/9051.md) (code change): "Codeunit 426 Payment Tolerance Management exposes event allowing subscribers to modify general journal lines"
 - [#9356 [Main]-Payment XML file generated from EB Payment Journal upon selecting "FCY Symbol" includes currency text](../../../../../changes/bcapps/9356.md) (code change): "Payment XML files exported from EB Payment Journal now correctly exclude currency text"
 - [#9674 Fix missing table permissions on Stale Check action in Check Management Subscriber](../../../../../changes/bcapps/9674.md) (code change): "Stale Check action was failing due to missing Modify permissions"
 - [#9789 [Main]-Payment discount tolerance is doubled when posting a vendor payment](../../../../../changes/bcapps/9789.md) (code change): "payment discount tolerance was calculated twice for vendor payments"
 - [#9880 [Bug Fix] #620132: Prevent IRS 1099 data on vendor ledger entries of non-1099 vendors](../../../../../changes/bcapps/9880.md) (code change): "Prevent IRS 1099 data on vendor ledger entries of non-1099 vendors"
+- [Dynamics 365 Business Central: A simple Date Formula testing tool](../../../../../posts/yzhums-com/65768.md) (community post): "Date Formula testing tool for Dynamics 365 Business Central helps developers test payment due date"
 - [What's New: Payables Agent (2026 release wave 1)](../../../../../videos/OvI9jaA1mJY.md) (video): "Invoice matching; E-documents; Inbound e-documents list enhancements"
 
 ## Business Central pages and reports

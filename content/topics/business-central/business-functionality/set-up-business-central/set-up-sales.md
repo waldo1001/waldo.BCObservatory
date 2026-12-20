@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.800Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -250,6 +250,7 @@ links:
     - video/I7i25zBfyEQ
     - video/tP-0VcN7fcU
   posts:
+    - post/yzhums-com/64277
     - post/yzhums-com/77717
   guidelines: []
   changes:
@@ -267,7 +268,7 @@ coverage:
   learn: 22
   code: 50
   video: 3
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 7
@@ -388,6 +389,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#12538 Remove CLEAN27 for Create Item from Item No. setup fields](../../../../changes/bcapps/12538.md) (code change): "Removes CLEAN27 code for the Create Item from Item No. fields in tables 311 and 312"
 - [#13642 Preserve work descriptions on posted sales prepayment documents](../../../../changes/bcapps/13642.md) (code change): "Posting sales prepayment invoices and credit memos now loads the order's Work Description"
+- [Business Central 2025 wave 1 (BC26): Edit price lists in Excel (New sales pricing experience)](../../../../posts/yzhums-com/64277.md) (community post): "Edit in Excel action now available on Sales Price List page"
 - [Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)](../../../../posts/yzhums-com/77717.md) (community post): "Logo Position on Documents setting in Sales & Receivables Setup allows you"
 - [Comparing Classes and Templates between Dynamics SL and Dynamics 365 Business Central](../../../../videos/cc6rEVDhlzs.md) (video): "Customer templates in Business Central"
 - [Sales Order Agent for Dynamics 365 Business Central (2025)](../../../../videos/I7i25zBfyEQ.md) (video): "Agent setup and configuration; Outlook email integration for agent; Agent approval workflow"

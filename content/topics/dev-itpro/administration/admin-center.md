@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.754Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -263,6 +263,7 @@ links:
     - video/_6bYqpKzL8s
     - video/_nmA6xJXKiY
     - video/-uAvdZAWWwI
+    - video/j5XkX9mv6H8
     - video/kAwI0EGSyls
     - video/KNy2KujjheU
     - video/qYW5wo0fKgA
@@ -301,7 +302,7 @@ children:
 coverage:
   learn: 31
   code: 0
-  video: 10
+  video: 11
   blog: 19
   guideline: 0
 bc_forms: []
@@ -493,6 +494,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Upgrade Business Central Sandbox to Preview Version](../../../videos/_6bYqpKzL8s.md) (video): "Schedule preview version update from admin center"
 - [Introducing: PTEs in Admin Center (2025 release wave 1)](../../../videos/_nmA6xJXKiY.md) (video): "Uninstall Apps from Admin Center"
 - [Transfer Environments](../../../videos/-uAvdZAWWwI.md) (video): "environment transfers; tenant admin center; entra tenant consolidation; environment operations"
+- [Enable Telemetry in Online Business Central Environments](../../../videos/j5XkX9mv6H8.md) (video): "Enable Telemetry in Online Business Central Environments"
 - [What's new: Governance & Administration (2024 release wave 1)](../../../videos/kAwI0EGSyls.md) (video): "environment transfer between tenants; Deleted environment recovery; administrator role"
 - [What's new: Database Export Enhancements (2026 release wave 2)](../../../videos/KNy2KujjheU.md) (video): "Database export; admin center; operations page; reliability; visibility"
 - [What's Cooking in Business Central: Early Access Preview](../../../videos/qYW5wo0fKgA.md) (video): "sandbox environments; admin center; version 28.0"

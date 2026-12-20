@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:03:14.731Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -128,6 +128,6 @@ Start with "Manage Interactions with Your Contacts" for the overview of template
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Introducing Magic Notes for Business Central](../../../../videos/eM4RyUT6DjE.md) (video): "Magic Notes for Business Central. Topics: notes; mentions; links; formatting"
+- [Introducing Magic Notes for Business Central](../../../../videos/eM4RyUT6DjE.md) (video): "Magic Notes app; Note flow awareness; Rich text formatting"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

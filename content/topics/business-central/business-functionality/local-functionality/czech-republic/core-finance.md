@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:55.264Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -141,6 +141,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcapps/11625
     - change/bcapps/12134
     - change/bcapps/13107
     - change/bcapps/13631
@@ -150,6 +151,7 @@ links:
     - change/bcapps/14684
     - change/bcapps/14726
     - change/bcapps/15214
+    - change/bcapps/9839
 learn_toc_path:
   - Business functionality
   - Local functionality
@@ -218,6 +220,7 @@ This section collects the Czech localization pages for core finance. Several cov
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#11625 feat: Add new event](../../../../../changes/bcapps/11625.md) (code change): "new event was added to the Sales Advance Letter creation"
 - [#12134 [main] bug 652313 - Add Approvals Management integration to compensation, payment order and cash document processing](../../../../../changes/bcapps/12134.md) (code change): "Approvals Management integration was added to compensation, payment order, and cash document processing in Czech"
 - [#13107 CZ Registration No. verification must do integrity and schema check of the response](../../../../../changes/bcapps/13107.md) (code change): "CZ Registration No. verification must do integrity and schema check"
 - [#13631 [main] bug 646068 - Add support for disabling incremental exchange gain/loss posting in General Ledger Setup](../../../../../changes/bcapps/13631.md) (code change): "Czech localization now allows disabling incremental exchange gain/loss posting"
@@ -227,5 +230,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14684 [main] bug 661269 - Add Acknowledgement Code field to Posted Wdrl Cash Document report](../../../../../changes/bcapps/14684.md) (code change): "Affects Czech localization for cash desk withdrawal documents"
 - [#14726 [main] bug 661276 - EET Entry Card page editability](../../../../../changes/bcapps/14726.md) (code change): "EET Entry Card now allows users to correct specific fields on entries"
 - [#15214 [main] bug 663903 - Fix Payment Order Approval Workflow Steps](../../../../../changes/bcapps/15214.md) (code change): "Czech payment order approval workflow now sets status to Approved"
+- [#9839 [main] feature 623913 - EET 2.0](../../../../../changes/bcapps/9839.md) (code change): "EET 2.0 message format and security model for Czech electronic sales registration"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

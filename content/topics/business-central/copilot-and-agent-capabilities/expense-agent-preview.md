@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -115,25 +115,29 @@ links:
   localizations: []
   videos:
     - video/4TE8uwIi91k
+    - video/54uIhzZq3Os
     - video/6rm45dSB6xg
     - video/ARKckFygbWQ
     - video/cWVhWBMbXb4
     - video/e_x5QF0vXgs
+    - video/egE6UdOfar0
     - video/Fz8NLByllRc
     - video/GwrMf1umTFg
     - video/kDixaZFPYE8
     - video/M0IzeLSn7qU
     - video/o94V_lF8oNM
+    - video/P1V4jy08YM8
+    - video/pjML7lXSsd0
     - video/q-udoJPGUKE
     - video/rSGCNMIBcpc
     - video/s3d9vW6tuT8
     - video/tj1vvsmAMVs
   posts:
-    - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241
     - post/thinkaboutit-be/8062
     - post/thinkaboutit-be/8348
     - post/thinkaboutit-be/8393
+    - post/thinkaboutit-be/8456
   guidelines: []
   changes:
     - change/bcapps/10461
@@ -173,6 +177,7 @@ links:
     - change/bcapps/14314
     - change/bcapps/14389
     - change/bcapps/14405
+    - change/bcapps/14527
     - change/bcapps/14528
     - change/bcapps/14598
     - change/bcapps/14706
@@ -193,7 +198,7 @@ children:
 coverage:
   learn: 11
   code: 3
-  video: 14
+  video: 18
   blog: 5
   guideline: 0
 bc_forms:
@@ -287,6 +292,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14314 Update expense category and subcategory descriptions](../../../changes/bcapps/14314.md) (code change): "Expense category and subcategory descriptions are clarified"
 - [#14389 [Main] - Slice 641538: [Expense Agent][VENDOR] Travel Request Approvals](../../../changes/bcapps/14389.md) (code change): "Expense Agent gains a travel request approval workflow"
 - [#14405 [Expense Agent] Renumber codeunits that collide with deprecated country apps](../../../changes/bcapps/14405.md) (code change): "Three Expense Agent codeunits are renumbered from 6913-6915 to 6923-6925"
+- [#14527 Don't reuse a Payables Agent user that has no permissions in the company](../../../changes/bcapps/14527.md) (code change): "Don't reuse a Payables Agent user that has no permissions"
 - [#14528 Deliverable 660629: [29.x] BCApps part of No Receipt expenses](../../../changes/bcapps/14528.md) (code change): "Expense Agent now allows users to submit expenses with missing original receipts"
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../changes/bcapps/14598.md) (code change): "Corporate card transactions can now be added to expense reports"
 - [#14706 [main] Clarify Expense Agent evaluation wording](../../../changes/bcapps/14706.md) (code change): "clarified that evaluation processing is subject to change"
@@ -297,23 +303,27 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14840 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../changes/bcapps/14840.md) (code change): "Part of the Expense Agent app on BC29"
 - [#15021 [Expense Agent] Do not reuse an agent without access to the current company](../../../changes/bcapps/15021.md) (code change): "Expense Agent setup now validates company access when reusing an existing agent"
 - [#15105 Bug 662975: [Expense Agent Bugbash] Use 'Lost Receipt' instead of 'No Receipt'](../../../changes/bcapps/15105.md) (code change): "Terminology in the Expense Agent has been updated to use 'Lost Receipt'"
-- [Can an AI model be brainwashed?](../../../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (community post): "A compromised agent in Business Central could change vendor bank accounts, approve invoices"
 - [Expense Agent just got half as expensive, and you can now try it for free](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241.md) (community post): "Expense Agent pricing is cut in half to 25 Copilot Credits"
 - [Quick Tip: What’s in Business Central Update 28.4](../../../posts/thinkaboutit-be/8062.md) (community post): "Payables Agent known senders to skip redundant email classification"
 - [Directions EMEA 2026, Day 1: Copilot Moves from Answers to Actions](../../../posts/thinkaboutit-be/8348.md) (community post): "It also covers Business Skills, the Expense Agent and what AI interaction means"
 - [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?](../../../posts/thinkaboutit-be/8393.md) (community post): "Expense Agent for trip-based reports with interim approver support"
-- [What's new in Expense Agent: Mobile App ( Preview) (2026 release wave 2)](../../../videos/4TE8uwIi91k.md) (video): "expense agent; mobile app; receipt scanning; mileage tracking; offline mode"
+- [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.2?](../../../posts/thinkaboutit-be/8456.md) (community post): "Expense Agent capabilities are now generally available: AI-driven approvals, automatic expense reports"
+- [What's new in Expense Agent: Mobile App ( Preview) (2026 release wave 2)](../../../videos/4TE8uwIi91k.md) (video): "What's new in Expense Agent: Mobile App ( Preview)"
+- [Expense Agent: Finance Controlling (2026 release wave 1)](../../../videos/54uIhzZq3Os.md) (video): "Expense Agent: Finance Controlling (2026 release wave 1)"
 - [Expense Agent: Feedback (2026 release wave 1)](../../../videos/6rm45dSB6xg.md) (video): "Expense Agent: Feedback; agent; user experience; contextual feedback"
-- [Expense Agent: Web App Experience (2026 release wave 1)](../../../videos/ARKckFygbWQ.md) (video): "Web app experience for expense agent; Automatic receipt data extraction"
+- [Expense Agent: Web App Experience (2026 release wave 1)](../../../videos/ARKckFygbWQ.md) (video): "Expense Agent: Web App Experience (2026 release wave 1)"
 - [What's new in Expense Agent: Improved Mileage Handling (2026 release wave 2)](../../../videos/cWVhWBMbXb4.md) (video): "Improved Mileage Handling; date-range mileage allowances"
 - [Expense Agent: Mobile Experience (2026 release wave 1)](../../../videos/e_x5QF0vXgs.md) (video): "Expense Agent: Mobile Experience; AI extraction of expense details"
+- [Introducing: Expense Agent in Business Central (2026 release wave 1)](../../../videos/egE6UdOfar0.md) (video): "Expense Agent in Business Central 2026 release wave 1"
 - [Expense Agent: Mileage Allowances (2026 release wave 1)](../../../videos/Fz8NLByllRc.md) (video): "Mileage allowances; expense agent; route selection; distance calculation"
 - [What's new in Expense Agent: Project Handling (2026 release wave 2)](../../../videos/GwrMf1umTFg.md) (video): "expense agent; project tracking; project assignment; resource assignment in Expense Agent"
 - [Expense Agent: Countries and Languages (2026 release wave 1)](../../../videos/kDixaZFPYE8.md) (video): "Expense Agent multilingual support; Expense Agent geographic expansion"
 - [What's new in Expense Agent: Improved Approval Process (2026 release wave 2)](../../../videos/M0IzeLSn7qU.md) (video): "AI-driven approval policies; Enhanced approval history and audit trail"
 - [What's new in Expense Agent: Travel and Expense Policy Automation (2026 release wave 2)](../../../videos/o94V_lF8oNM.md) (video): "What's new in Expense Agent: Travel and Expense Policy Automation"
+- [Expense Agent: Configuration (2026 release wave 1)](../../../videos/P1V4jy08YM8.md) (video): "Expense Agent: Configuration (2026 release wave 1)"
+- [Introducing: Expense Management (2026 release wave 1)](../../../videos/pjML7lXSsd0.md) (video): "Expense Agent with AI-driven categorization; Expense collection and itemization"
 - [Introducing: Web App for Expense Agent (2026 release wave 1)](../../../videos/q-udoJPGUKE.md) (video): "Introducing: Web App for Expense Agent expense agent; web app; ai extraction"
-- [Expense Agent: Approvals (2026 release wave 1)](../../../videos/rSGCNMIBcpc.md) (video): "Expense Agent: Approvals; Default approver setup; Per-user approver override"
+- [Expense Agent: Approvals (2026 release wave 1)](../../../videos/rSGCNMIBcpc.md) (video): "Expense Agent policies; Enhanced approval workflows"
 - [What's new in Expense Agent: Use Travel Request (2026 release wave 2)](../../../videos/s3d9vW6tuT8.md) (video): "What's new in Expense Agent: Use Travel Request"
 - [What's new in Expense Agent: Overview (2026 release wave 2)](../../../videos/tj1vvsmAMVs.md) (video): "What's new in Expense Agent: Overview (2026 release wave 2)"
 

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:22:53.100Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -88,6 +88,8 @@ links:
     - post/olofsimren-com/3779
     - post/yzhums-com/71039
   guidelines: []
+  changes:
+    - change/bcapps/8959
 learn_toc_path:
   - Business functionality
   - General business functionality
@@ -154,10 +156,11 @@ Start with "Using approval workflows" for the concepts, then go to "Approve or r
   - In the observatory: [Page 1501 "Workflow"](../../../../../objects/page/1501.md)
 - [Using approval workflows](https://learn.microsoft.com/dynamics365/business-central/across-use-workflows): Set up and use workflows to connect business-process tasks such as automatic posting or requesting and granting approval for new records.
 
-## Videos and posts
+## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#8959 Deliverable 638799: Spend Requests in Base App](../../../../../changes/bcapps/8959.md) (code change): "Still incomplete: approvals, an amount check at posting and a report layout are missing"
 - [Approval Workflows for Item Journals and Requisition Worksheets](../../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-5164599344222477027--9edacb0c44.md) (community post): "approval workflows for item journals, requisition worksheets, and planning worksheets"
 - [Approval Workflows in Planning Worksheet](../../../../../posts/olofsimren-com/3779.md) (community post): "approval workflow support to planning, requisition, and subcontracting worksheets"
 - [Business Central 2026 release wave 1 (BC28): Include approvals for requisition worksheets and item journals in your workflows (New standard workflows)](../../../../../posts/yzhums-com/71039.md) (community post): "extends approval workflows to item journals and requisition/planning worksheets"

@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:56:40.130Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -53,7 +53,6 @@ links:
   posts: []
   guidelines: []
   changes:
-    - change/bcapps/13054
     - change/bcapps/13217
 learn_toc_path:
   - Business functionality
@@ -111,7 +110,6 @@ Start with the FEC export page if you face a tax audit, with the XML page if you
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#13054 [FR] Delocalize delayed VAT and SEPA payment-slip integration](../../../../../changes/bcapps/13054.md) (code change): "Delocalize delayed VAT and SEPA payment-slip integration"
 - [#13217 [FR] Redirect payment management pages based on feature state](../../../../../changes/bcapps/13217.md) (code change): "French payment management pages now redirect based on feature state"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

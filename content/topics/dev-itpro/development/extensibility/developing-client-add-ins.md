@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:59.414Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -50,6 +50,7 @@ links:
     - post/yzhums-com/70008
     - post/yzhums-com/74975
     - post/yzhums-com/75704
+    - post/yzhums-com/77915
   guidelines: []
 learn_toc_path:
   - Development
@@ -62,7 +63,7 @@ coverage:
   learn: 2
   code: 0
   video: 2
-  blog: 5
+  blog: 6
   guideline: 0
 bc_forms: []
 member_hash: 3d20b4404dfd3d105a8c3efeda9a8cb0aeb66c7a3cac01e9f0546de2b6c119f3
@@ -107,6 +108,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: Add a Scan Barcode action and scan multiple/Continious scanning (Invoke barcode scanning programmatically from AL)](../../../../posts/yzhums-com/70008.md) (community post): "invoke barcode scanning programmatically from AL"
 - [Dynamics 365 Business Central: Add a calculator to the sales order page](../../../../posts/yzhums-com/74975.md) (community post): "add a calculator control to the sales order page using control add-in objects built with AL and JavaScript"
 - [Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in](../../../../posts/yzhums-com/75704.md) (community post): "Building a custom tree navigation menu in Business Central using a Control Add-in"
+- [Dynamics 365 Business Central: How to create a Sales Order Kanban Board using Control Add-in (Drag & Drop)](../../../../posts/yzhums-com/77915.md) (community post): "Learn how to build a Sales Order Kanban Board in Business Central using a Control Add-in"
 - [Building the World's Best ControlAddIn for AL code in Business Central](../../../../videos/CBRjbRd7uLM.md) (video): "Building the World's Best ControlAddIn for AL code in Business Central"
 - [What's new: Business Central Mobile App and Barcode Scanning (2024 release wave 1)](../../../../videos/W2yhU8eXT5w.md) (video): "Control Addin; control add-in API for barcode scanning; Location provider via control add-in"
 

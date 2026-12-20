@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -139,6 +139,7 @@ links:
   localizations: []
   videos:
     - video/asSSBl8Cj34
+    - video/W_gve2ty7VM
   posts:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-37-inherent-permissions--d71a425273
     - post/yzhums-com/22035
@@ -167,7 +168,7 @@ children: []
 coverage:
   learn: 14
   code: 0
-  video: 1
+  video: 2
   blog: 8
   guideline: 0
 bc_forms: []
@@ -252,5 +253,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: Make sure to generate the permission set file before installing your extension](../../../../../posts/yzhums-com/69809.md) (community post): "Permission set files must be generated for AL extensions so non-Super"
 - [Dynamics 365 Business Central: How to easily prevent users from adding or modifying Links and Notes (Making Links and Notes Read-Only)](../../../../../posts/yzhums-com/72087.md) (community post): "Excluding Insert, Modify, and Delete permissions on RecordLinks makes Links and Notes read-only"
 - [What's Cooking in Business Central: Replace Permission Sets Upon Import](../../../../../videos/asSSBl8Cj34.md) (video): "Replace permission sets upon import; Import permission sets action"
+- [What's New: AL-Go for GitHub on Security (2025 release wave 1)](../../../../../videos/W_gve2ty7VM.md) (video): "al-go; github; azure trusted signing; github app authentication; security"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

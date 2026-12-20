@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15334",
+  "number": 15334,
+  "title": "[main] FinRep: Dimension Perspectives feature does not work with Statistical Account",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Fixes Dimension Perspectives in financial reports so that it works with Statistical Accounts. The change touches the Stat. Acc. Fin Reporting Mgt codeunit, AccSchedManagement in the W1, ES, NA and RU layers, and DimPerspectiveAccSchMgtHandler, and adds tests.",
+  "key_points": [
+    "Dimension Perspectives in financial reports now work for statistical account rows",
+    "Stat. Acc. Fin Reporting Mgt codeunit updated",
+    "AccSchedManagement updated in the W1, ES, NA and RU base app layers",
+    "DimPerspectiveAccSchMgtHandler updated",
+    "New tests added to the Statistical Account test codeunit"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "reporting"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003425,
+    "changes_in_call": 2
+  }
+}

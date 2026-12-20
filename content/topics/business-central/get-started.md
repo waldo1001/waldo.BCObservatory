@@ -6,12 +6,12 @@ summary: "Getting started with Business Central: the business functionality it s
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-20T00:41:25.742Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -493,7 +493,7 @@ narrative: generated
 
 > Getting started with Business Central: the business functionality it supports, free trial and first setup, quick start guides, learning resources, everyday use, troubleshooting FAQs, and help and support. It answers onboarding, trial, initial setup, and basic how-to questions.
 
-Path: Get started · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: Get started · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:56:07.048Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-20T00:41:26.908Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -67,7 +67,6 @@ links:
   localizations: []
   videos:
     - video/205F8ljmInU
-    - video/hcu7T3qLdDA
   posts: []
   guidelines: []
 learn_toc_path:
@@ -81,7 +80,7 @@ children: []
 coverage:
   learn: 5
   code: 0
-  video: 2
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -131,7 +130,6 @@ The pages follow the order of the work. Start with the overview and the extensio
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [What's New: The Danish Bookkeeping Act (2023 release wave 2)](../../../../../videos/205F8ljmInU.md) (video): "e-invoicing for denmark; digital voucher storage for five years"
-- [What's New: The Danish Bookkeeping Act (2024 release wave 1)](../../../../../videos/hcu7T3qLdDA.md) (video): "danish bookkeeping act; saf-t; certification; audit file export"
 
 ## Business Central pages and reports
 

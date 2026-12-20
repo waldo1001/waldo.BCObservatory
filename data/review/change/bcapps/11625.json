@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/11625",
+  "input_hash": "015ee01b0c985d3b63605a3136b101c0431745675a45c1dd85071031ea133b5d",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-20T00:39:56.869Z",
+  "issues": [
+    "Supported by the description and the single changed report. The event name is not given, so it is fine that the page does not name it."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.021617,
+    "changes_in_call": 6
+  }
+}
