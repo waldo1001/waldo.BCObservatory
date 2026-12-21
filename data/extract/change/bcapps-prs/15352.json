@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15352",
+  "number": 15352,
+  "title": "[master] Financial void of a check posted with an alternative customer/employee posting group posts to the posting group of the customer/employee card",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Fixed check void posting to use the posting group from the original check instead of always using the customer or employee card posting group when a check was posted with an alternative posting group.",
+  "key_points": [
+    "Preserves alternative posting group during financial void operations",
+    "Corrects posting to use original check posting group instead of card defaults",
+    "Updates Check Management and General Journal posting codeunits",
+    "Adds test scenarios for multiple posting groups"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "Financial void of a check posted with an alternative customer/employee posting group posts to the posting group of the customer/employee card",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004088,
+    "changes_in_call": 6
+  }
+}

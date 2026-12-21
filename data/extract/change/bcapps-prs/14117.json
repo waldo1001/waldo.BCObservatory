@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/14117",
+  "number": 14117,
+  "title": "Bug 659454: [29.x] - Withholding tax for employees - wrong calculation",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance",
+    "development"
+  ],
+  "summary": "Withholding tax calculation for employees is corrected to apply only above configured thresholds and to use consistent period totals across journal lines.",
+  "key_points": [
+    "Added 'Tax Only Amount Above Threshold' setting to withholding tax posting setup",
+    "Both G/L and employee sides now use the same period total calculated from each line's original amount",
+    "Period-threshold calculations now consistent regardless of journal account order or expense report line sequence",
+    "Comprehensive regression tests added for employee withholding tax scenarios",
+    "Expense lines are included in period total calculations"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "hr"
+  ],
+  "quote": "Employee withholding tax was charged on the full amount instead of only the amount above the threshold.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004109,
+    "changes_in_call": 6
+  }
+}

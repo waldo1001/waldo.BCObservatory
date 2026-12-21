@@ -1,0 +1,38 @@
+{
+  "item_id": "change/bcapps-prs/14787",
+  "number": 14787,
+  "title": "[Backport 29.x] [Extensibility Request] [SCM] 2026-12-01",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "purchasing",
+    "sales",
+    "manufacturing",
+    "warehouse",
+    "inventory"
+  ],
+  "summary": "Extensibility requests for manufacturing, warehouse, and purchasing features are backported to Business Central 29.x, adding events and modifiable fields across multiple localized versions.",
+  "key_points": [
+    "Backports twelve extensibility requests covering subcontracting, quality management, and warehouse operations",
+    "Adds extensibility points to production order components, purchase headers, warehouse activities, and posting codeunits",
+    "Changes affect W1 (worldwide) and multiple localized versions including ES, IT, RU",
+    "Addresses GitHub issues and pull requests for external customization",
+    "No breaking changes to existing functionality"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "warehouse",
+    "purchasing"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003836,
+    "changes_in_call": 6
+  }
+}

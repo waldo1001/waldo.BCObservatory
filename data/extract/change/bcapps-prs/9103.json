@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/9103",
+  "number": 9103,
+  "title": "Add missing var modifier to OnCalculatePreciseCostAmountsOnAfterFilterOpenInboundItemLedgerEntry",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "The OnCalculatePreciseCostAmountsOnAfterFilterOpenInboundItemLedgerEntry event now passes its record parameter by reference so subscriber filters actually apply to the cost calculation.",
+  "key_points": [
+    "Added missing var modifier to event parameter so subscriber-applied filters are not discarded",
+    "Aligns event signature with analogous filter hooks and sibling events in the same codeunit",
+    "Change applied to W1 and identical RU and APAC layer copies",
+    "New regression test verifies subscriber filters on open inbound entries are respected",
+    "No existing subscribers in repository; external subscribers will require parameter signature update"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": true,
+  "obsoletions": [],
+  "systems": [
+    "inventory"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005754,
+    "changes_in_call": 2
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/15574",
+  "number": 15574,
+  "title": "Bug 665960: [Document Exchange Service] Harden setup token handling",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration",
+    "administration"
+  ],
+  "summary": "Document Exchange Service setup now restricts token access and clears stored OAuth tokens when the service is disabled or endpoints change, requiring re-authorization upon re-enablement.",
+  "key_points": [
+    "D365 TEAM MEMBER permission downgraded to read-only on Doc. Exch. Service Setup; write access retained for administrators",
+    "Stored tokens (access, refresh, ID, subject, issued at, expired) are cleared when service is disabled or any endpoint URL changes",
+    "Test Connection action disabled while service is not enabled; CheckConnection validates service is enabled",
+    "Re-enabling service triggers new authorization flow to obtain fresh tokens",
+    "Extensive test coverage added for token clearing scenarios and permission behavior"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "integration"
+  ],
+  "quote": "Hardens how the Document Exchange Service setup handles its stored OAuth tokens",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005754,
+    "changes_in_call": 2
+  }
+}

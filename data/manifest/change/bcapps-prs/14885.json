@@ -1,0 +1,45 @@
+{
+  "id": "change/bcapps-prs/14885",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[E-Documents] XRechnung: Do not use the document no. and Pre-Assigned No. as order references",
+  "url": "https://github.com/microsoft/BCApps/pull/14885",
+  "published_at": "2026-12-20T15:14:15Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-21T00:12:34.708Z"
+    },
+    "fetched": {
+      "at": "2026-12-21T00:13:01.514Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "312406233f2e7e0e1bebc3f971acf71e486aea57:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14885,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "312406233f2e7e0e1bebc3f971acf71e486aea57",
+    "author": "DanielGoehler",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: Integrations"
+    ],
+    "community_contribution": true,
+    "title_key": "e documents xrechnung do not use the document no and pre assigned no as order references"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "bbd1c7b5da33f85777741571bca1bfa342d4ace915384d6938f9777947c401fe"
+}

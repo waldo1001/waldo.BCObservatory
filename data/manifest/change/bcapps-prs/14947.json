@@ -6,7 +6,7 @@
   "title": "[29x]-Fix Invoice Discount Test",
   "url": "https://github.com/microsoft/BCApps/pull/14947",
   "published_at": "2026-12-15T12:50:36Z",
-  "state": "fetched",
+  "state": "extracted",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -18,6 +18,13 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-21T00:13:21.157Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": false,
+      "cost_usd": 0.003836
     }
   },
   "input_hash": "67fdbfad6fa831a01cb0ecc600dd23895bcff506:c1",
@@ -39,5 +46,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "4142fbad71b7021f0affee88c26c0effad5c6933c6f29b2b4c9ba7e4aab02ffe"
+  "output_hash": "1d7d9c7aa9a7e664c135b18c1707f518337c2fdd1ff2d125ead5e73ba71897bb"
 }

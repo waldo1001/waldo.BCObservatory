@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14916",
+  "number": 14916,
+  "title": "[Main]- Final sales invoice uses item Gen. Prod. Posting Group on prepayment deduction line",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "Fixed sales invoice posting to ensure the final invoice correctly applies the item's General Product Posting Group to prepayment deduction lines instead of using an incorrect group.",
+  "key_points": [
+    "Corrects posting group selection for prepayment deduction lines in final sales invoices",
+    "Ensures item General Product Posting Group is properly applied",
+    "Updates Sales-Post codeunit across all localization layers",
+    "Includes test coverage in prepayment test suites"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales"
+  ],
+  "quote": "Final sales invoice uses item Gen. Prod. Posting Group on prepayment deduction line",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004088,
+    "changes_in_call": 6
+  }
+}

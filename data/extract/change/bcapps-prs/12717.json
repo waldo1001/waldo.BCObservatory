@@ -1,0 +1,29 @@
+{
+  "item_id": "change/bcapps-prs/12717",
+  "number": 12717,
+  "title": "Remove duplicate NL layer files",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [],
+  "summary": "Ten redundant NL layer source files are removed because they are compiler-token equivalent to W1 counterparts, reducing maintenance overhead.",
+  "key_points": [
+    "Removed 10 redundant NL layer files that duplicated W1 sources",
+    "Materialized NL view inherits W1 sources directly after redundant files removed",
+    "Reduces maintenance burden and risk of files drifting apart",
+    "Compiler-token equivalence verified between NL and W1"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "localization"
+  ],
+  "quote": "The NL layer contains country or region sources that are compiler-token equivalent to their W1 counterparts.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004109,
+    "changes_in_call": 6
+  }
+}

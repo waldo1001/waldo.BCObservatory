@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15235",
+  "number": 15235,
+  "title": "Developer tools for the PA",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Added a comprehensive developer toolkit for the Payables Agent including scenario management, test fixtures, and tools for testing and debugging agent workflows.",
+  "key_points": [
+    "Introduces PayablesAgentDevelopmentTools app with fixtures and scenario runners",
+    "Provides reusable test data fixtures for vendors, items, and purchase documents",
+    "Includes scenario management pages and workflow execution tools",
+    "Covers multiple testing scenarios including invoice matching and credit memo workflows"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "copilot"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004088,
+    "changes_in_call": 6
+  }
+}

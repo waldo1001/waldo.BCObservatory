@@ -1,0 +1,39 @@
+{
+  "item_id": "change/bcapps-prs/12620",
+  "number": 12620,
+  "title": "Migrate SOAP Web Service Request Mgt. off DotNet HTTP (GetWebResponse/GetWebResponseError callers)",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance",
+    "integration"
+  ],
+  "summary": "Migrated SOAP Web Service Request Management from deprecated DotNet HTTP calls to native AL HttpClient while preserving SOAP envelope handling, authentication, and error processing.",
+  "key_points": [
+    "Replaces DotNet HttpWebRequest and WebException with native HttpClient",
+    "Preserves SOAP envelope, authentication, and error fault parsing",
+    "Adds public procedures GetFaultResponseContent and GetFaultResponseStatusCode",
+    "Updates currency exchange rate service integration and test suites"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": true,
+  "obsoletions": [
+    {
+      "object": "SOAP Web Service Request Mgt.",
+      "member": null,
+      "replacement": "GetFaultResponseContent and GetFaultResponseStatusCode procedures"
+    }
+  ],
+  "systems": [
+    "integration",
+    "finance"
+  ],
+  "quote": "Part of removing DotNet HTTP from the Base App. Migrates callers of `Web Request Helper.GetWebResponse` / `GetWebResponseError`",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004088,
+    "changes_in_call": 6
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/9957",
+  "number": 9957,
+  "title": "[Main]- Description field in the contact history is showing the number of the original unregistered reminder instead of the registered reminder number when using the reminder automation setup.",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Fixed the contact history description field to display the registered reminder number instead of the original unregistered reminder number when using reminder automation setup.",
+  "key_points": [
+    "Corrects description field content in contact history for automated reminders",
+    "Shows registered reminder number instead of unregistered reminder number",
+    "Updates both OIOUBL and local reminder creation reports",
+    "Includes test coverage for the fix"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "Description field in the contact history is showing the number of the original unregistered reminder instead of the registered reminder number",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004088,
+    "changes_in_call": 6
+  }
+}

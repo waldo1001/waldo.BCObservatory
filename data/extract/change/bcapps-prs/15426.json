@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15426",
+  "number": 15426,
+  "title": "[29.x]Allocation Accounts produce inconsistent results in purchase header and posted entries.",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Resolved inconsistency in allocation accounts where purchase header and posted entry calculations were producing different results.",
+  "key_points": [
+    "Fixes allocation account calculation logic in purchase posting",
+    "Aligns purchase header and posted entry allocation amounts",
+    "Updates Purchase Allocation Account Management codeunit",
+    "Adds comprehensive test coverage for E2E allocation account scenarios"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "purchasing"
+  ],
+  "quote": "Allocation Accounts produce inconsistent results in purchase header and posted entries.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004088,
+    "changes_in_call": 6
+  }
+}

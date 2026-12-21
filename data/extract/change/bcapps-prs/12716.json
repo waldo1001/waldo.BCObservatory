@@ -1,0 +1,29 @@
+{
+  "item_id": "change/bcapps-prs/12716",
+  "number": 12716,
+  "title": "Remove duplicate NA layer files",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [],
+  "summary": "Nine redundant NA layer source files are removed because they are compiler-token equivalent to W1 counterparts, reducing maintenance overhead.",
+  "key_points": [
+    "Removed 9 redundant NA layer files that duplicated W1 sources",
+    "Materialized NA view inherits W1 sources directly after redundant files removed",
+    "Reduces maintenance burden and risk of files drifting apart",
+    "Compiler-token equivalence verified between NA and W1"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "localization"
+  ],
+  "quote": "The NA layer contains country or region sources that are compiler-token equivalent to their W1 counterparts.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004109,
+    "changes_in_call": 6
+  }
+}

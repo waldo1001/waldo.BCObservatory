@@ -6,7 +6,7 @@
   "title": "Bug 659454: [29.x] - Withholding tax for employees - wrong calculation",
   "url": "https://github.com/microsoft/BCApps/pull/14117",
   "published_at": "2026-12-18T03:12:45Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
@@ -18,6 +18,23 @@
       "al": 9,
       "objects": 9,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-21T00:13:15.882Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004109
+    },
+    "linked": {
+      "at": "2026-12-21T00:13:16.668Z",
+      "objects": 9,
+      "unjoined": 0,
+      "commit": "7acb6523dc32028dcbb011b60c86c9e2626221b4"
+    },
+    "published": {
+      "at": "2026-12-21T00:13:16.713Z",
+      "path": "content/changes/bcapps/14117.md"
     }
   },
   "input_hash": "0395bef19e7437f3ce717a9f926cf9f137d05343:c1",
@@ -41,5 +58,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "c5cb44171f5b1f6e431eda3884f619d0e428283005265d1f56a40725c459ed45"
+  "output_hash": "eccc72d443409d3f806cebb68e160052a3d9f21fc5ab12b5a56549247ff2ad4f"
 }

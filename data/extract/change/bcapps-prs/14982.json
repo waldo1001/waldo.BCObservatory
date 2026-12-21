@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14982",
+  "number": 14982,
+  "title": "[Main] - Bug 651044: [Expense Agent] Enforce attestation statement rule violation",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Expense reports now enforce a rule violation when Anti-Corruption Attestation is enabled but the attestation statement is empty, clearing automatically when the statement is provided.",
+  "key_points": [
+    "Empty attestation statements trigger a rule violation on expense report lines when attestation is selected",
+    "Revalidation occurs when either attestation field changes, showing or clearing the violation immediately",
+    "Setup wizard and field labels updated to clarify this behavior",
+    "Four AL tests added covering violation detection, resolution, and release behavior",
+    "No schema or upgrade changes; uses existing expense-line rule mechanism"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "When Anti-Corruption Attestation is selected, an empty Attestation Statement now creates a rule violation on the expense report lines.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003836,
+    "changes_in_call": 6
+  }
+}

@@ -6,7 +6,7 @@
   "title": "[SOA] Fail fast after technical item search errors",
   "url": "https://github.com/microsoft/BCApps/pull/14725",
   "published_at": "2026-12-15T12:48:39Z",
-  "state": "fetched",
+  "state": "extracted",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -18,6 +18,13 @@
       "al": 3,
       "objects": 3,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-21T00:13:21.158Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003836
     }
   },
   "input_hash": "24dbfc97db61f487ee84de00f6817256077e7ae8:c1",
@@ -40,5 +47,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "f45da8a176b9c8253495cbf06b67eaae0a3edff240d0c71f7bc08157cafa170d"
+  "output_hash": "f1aa15a5bd5e7bad5584733b3f190b5d99b629c3f2462cd7f7ae59f78ef25d2b"
 }

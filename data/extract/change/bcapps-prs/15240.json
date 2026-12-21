@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15240",
+  "number": 15240,
+  "title": "[Shopify] Preserve credit for returns before payment capture",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Credit memos for Shopify returns before payment capture now preserve the merchandise credit instead of incorrectly adding a balancing refund account line that reduces the total to zero.",
+  "key_points": [
+    "Detects pre-capture returns by checking for successful authorization with no subsequent capture or sale in transaction history",
+    "Preserves merchandise credit in credit memos for such returns rather than offsetting it",
+    "Added seven regression tests covering both currency modes and boundary conditions",
+    "No changes to schema, API, or permissions"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": "A return before payment capture can have a nonzero merchandise credit but no cash refund.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003836,
+    "changes_in_call": 6
+  }
+}

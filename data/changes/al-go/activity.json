@@ -1,6 +1,58 @@
 {
   "open": [
     {
+      "number": 2516,
+      "title": "VersioningStrategy 3 doesn't work in Pull Request builds",
+      "url": "https://github.com/microsoft/AL-Go/pull/2516",
+      "base": "main",
+      "major": null,
+      "author": "FreundDK",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-20T20:46:59Z",
+      "updated_at": "2026-12-20T21:35:25Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2514,
+      "title": "Add a projects parameter to GetArtifactsForDeployment",
+      "url": "https://github.com/microsoft/AL-Go/pull/2514",
+      "base": "main",
+      "major": null,
+      "author": "FreundDK",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-20T20:21:08Z",
+      "updated_at": "2026-12-20T21:24:27Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2515,
+      "title": "Dependency tree gets wrong when two projects built the same app",
+      "url": "https://github.com/microsoft/AL-Go/pull/2515",
+      "base": "main",
+      "major": null,
+      "author": "FreundDK",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-20T20:36:05Z",
+      "updated_at": "2026-12-20T21:13:29Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2409,
+      "title": "Include agentic workflows when updating system files from AL-Go or indirect templates",
+      "url": "https://github.com/microsoft/AL-Go/pull/2409",
+      "base": "main",
+      "major": null,
+      "author": "freddydk",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-10-20T06:18:38Z",
+      "updated_at": "2026-12-20T19:42:51Z",
+      "community_contribution": false
+    },
+    {
       "number": 2512,
       "title": "Support SHA-256 Git object IDs in AL-Go",
       "url": "https://github.com/microsoft/AL-Go/pull/2512",
@@ -209,19 +261,6 @@
       "community_contribution": false
     },
     {
-      "number": 2409,
-      "title": "Include agentic workflows when updating system files from AL-Go or indirect templates",
-      "url": "https://github.com/microsoft/AL-Go/pull/2409",
-      "base": "main",
-      "major": null,
-      "author": "freddydk",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-10-20T06:18:38Z",
-      "updated_at": "2026-11-24T14:52:54Z",
-      "community_contribution": false
-    },
-    {
       "number": 2176,
       "title": "Publish to environment error preference",
       "url": "https://github.com/microsoft/AL-Go/pull/2176",
@@ -327,6 +366,17 @@
     }
   ],
   "issues": [
+    {
+      "number": 2517,
+      "title": "[Bug]: VersioningStrategy 3 doesn't work in Pull Request builds",
+      "url": "https://github.com/microsoft/AL-Go/issues/2517",
+      "labels": [
+        "bug"
+      ],
+      "author": "FreundDK",
+      "created_at": "2026-12-20T20:52:21Z",
+      "comments": 0
+    },
     {
       "number": 2511,
       "title": "[Bug]: V10.1 GHE update is replacing the GH_HOST even if the update is done from Local Template",

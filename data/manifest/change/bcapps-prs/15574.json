@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15574",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 665960: [Document Exchange Service] Harden setup token handling",
+  "url": "https://github.com/microsoft/BCApps/pull/15574",
+  "published_at": "2026-12-20T20:49:18Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-21T00:12:34.708Z"
+    },
+    "fetched": {
+      "at": "2026-12-21T00:13:01.388Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 4,
+      "objects": 4,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-21T00:13:11.936Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.005754
+    },
+    "linked": {
+      "at": "2026-12-21T00:13:12.428Z",
+      "objects": 4,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-21T00:13:12.597Z",
+      "path": "content/changes/bcapps/15574.md"
+    }
+  },
+  "input_hash": "c592ca7918f100ecfa49b47484c2846d65dcfcc7:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15574,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "c592ca7918f100ecfa49b47484c2846d65dcfcc7",
+    "author": "dcenic",
+    "author_type": "User",
+    "labels": [
+      "Ownership: Manual",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 665960 document exchange service harden setup token handling"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "27462c49558c1e6a1d9097c9915c149b51008ffb501ea6bbe1a997e48db25039"
+}

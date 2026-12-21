@@ -6,7 +6,7 @@
   "title": "[Main]- Description field in the contact history is showing the number of the original unregistered reminder instead of the registered reminder number when using the reminder automation setup.",
   "url": "https://github.com/microsoft/BCApps/pull/9957",
   "published_at": "2026-12-17T15:06:29Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-18T00:12:27.894Z"
@@ -18,6 +18,23 @@
       "al": 2,
       "objects": 2,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-21T00:13:17.463Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004088
+    },
+    "linked": {
+      "at": "2026-12-21T00:13:18.474Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-21T00:13:18.499Z",
+      "path": "content/changes/bcapps/9957.md"
     }
   },
   "input_hash": "0df5cd7b68b96380d52903cf1fa41e2e0db7aaef:c1",
@@ -41,5 +58,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "754770819bcf8dfed446754e3799a1b0d9a31e8210d69b5a9c7c5ce11f900d77"
+  "output_hash": "e0e2432451e3752f3b5e6e46c3a59d322542a72f46f4dbb26ea91c90170f897f"
 }

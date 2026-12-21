@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15177",
+  "number": 15177,
+  "title": "[FI] Delocalize Finnish G/L Register into FI Core",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Finnish G/L Register report is moved from FI BaseApp layer into the FI Core app with consolidated feature management and routing while preserving report behavior.",
+  "key_points": [
+    "G/L Register report and supporting infrastructure moved to FI Core with feature routing and upgrade metadata",
+    "Feature management, feature enum, and upgrade orchestration consolidated into shared FI Core objects",
+    "Five Role Center entry points use the same launcher codeunit for consistent navigation",
+    "Existing VIES helper API and feature-specific Data Update adapter remain independent",
+    "14 test scenarios cover parity, filters, ordering, permissions, rendering, and GL/VIES isolation"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "Move the Finnish G/L Register from FI BaseApp into the existing FI Core app while preserving report behavior.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004109,
+    "changes_in_call": 6
+  }
+}

@@ -6,7 +6,7 @@
   "title": "Migrate SOAP Web Service Request Mgt. off DotNet HTTP (GetWebResponse/GetWebResponseError callers)",
   "url": "https://github.com/microsoft/BCApps/pull/12620",
   "published_at": "2026-12-15T14:03:09Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -18,10 +18,27 @@
       "al": 2,
       "objects": 2,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-21T00:13:17.465Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.004088
+    },
+    "linked": {
+      "at": "2026-12-21T00:13:19.038Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-21T00:13:19.063Z",
+      "path": "content/changes/bcapps/12620.md"
     }
   },
   "input_hash": "68bdda93261b1f1dddca9c6ac1b857dc42f59c6f:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 12620,
@@ -38,7 +55,7 @@
     "community_contribution": false,
     "title_key": "migrate soap web service request mgt off dotnet http getwebresponse getwebresponseerror callers"
   },
-  "last_error": "LLM call failed after 3 attempts (change/bcapps-prs/12620): claude error (success): You've hit your session limit · resets 4:50am (Europe/Brussels)",
-  "retry_after": "2026-12-16T02:20:48.021Z",
-  "output_hash": "8d5e135a618002d5f46a8a75e1d73d52378c493db2bc96e79eaa96a3241194d5"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "f7324a1764e0e313bc74783cb65998d083d400f2f376db6747963ee3e766e3fa"
 }

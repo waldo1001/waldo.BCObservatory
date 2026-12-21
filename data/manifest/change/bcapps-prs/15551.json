@@ -6,7 +6,7 @@
   "title": "[Master Data Management] Improve certificate setup flow for cross-environment synchronization",
   "url": "https://github.com/microsoft/BCApps/pull/15551",
   "published_at": "2026-12-18T13:14:28Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-19T00:11:37.593Z"
@@ -18,6 +18,23 @@
       "al": 3,
       "objects": 3,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-21T00:13:15.881Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.004109
+    },
+    "linked": {
+      "at": "2026-12-21T00:13:16.666Z",
+      "objects": 3,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-21T00:13:16.711Z",
+      "path": "content/changes/bcapps/15551.md"
     }
   },
   "input_hash": "8f4410be4ecbb3734b32ac4500efcfa6a28a1069:c1",
@@ -40,5 +57,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "3c17d304fc8ed61e8a759ab8dfd0db55181cb72e7300aa3281fcff3b91b3305f"
+  "output_hash": "8d528be8841d6eea5a2addb668fd1d01a5b7e3ef5cb26e67e6321ee2ed69acd8"
 }

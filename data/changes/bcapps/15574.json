@@ -1,0 +1,133 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15574,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15574",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-20T20:49:18Z",
+  "merge_commit_sha": "c592ca7918f100ecfa49b47484c2846d65dcfcc7",
+  "author": "dcenic",
+  "author_type": "User",
+  "labels": [
+    "Ownership: Manual",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Bug 665960: [Document Exchange Service] Harden setup token handling",
+  "body_hash": "8a55049a1425badfe5819b349fe599057e7ed5cd6b875f466bc6ae761cd1656e",
+  "fixes_issues": [],
+  "work_items": [
+    665960
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/BaseApp/Permissions/d365teammember.permissionset.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/eServices/EDocument/DocExchServiceMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/eServices/EDocument/DocExchServiceSetup.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/eServices/EDocument/DocExchServiceSetup.Table.al",
+      "status": "modified",
+      "additions": 29,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/Integration/TestDocExchServiceSetup.Codeunit.al",
+      "status": "modified",
+      "additions": 202,
+      "deletions": 3,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/W1/Tests/MOCKSERVICETESTS-Internal/DocExchTests.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "additions": 243,
+    "deletions": 10,
+    "al": 4
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Permissions/d365teammember.permissionset.al",
+        "status": "modified",
+        "key": "permissionset/7931",
+        "type": "permissionset",
+        "id": 7931,
+        "name": "D365 TEAM MEMBER",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "permissionset/7931"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/eServices/EDocument/DocExchServiceMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/1410",
+        "type": "codeunit",
+        "id": 1410,
+        "name": "Doc. Exch. Service Mgt.",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/1410"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/eServices/EDocument/DocExchServiceSetup.Page.al",
+        "status": "modified",
+        "key": "page/1275",
+        "type": "page",
+        "id": 1275,
+        "name": "Doc. Exch. Service Setup",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/1275"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/eServices/EDocument/DocExchServiceSetup.Table.al",
+        "status": "modified",
+        "key": "table/1275",
+        "type": "table",
+        "id": 1275,
+        "name": "Doc. Exch. Service Setup",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/1275"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "integration",
+    "administration"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

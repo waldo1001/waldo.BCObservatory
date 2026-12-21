@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/14947",
+  "number": 14947,
+  "title": "[29x]-Fix Invoice Discount Test",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Invoice discount test for the Spanish localization is fixed to resolve validation failures in purchase invoice scenarios.",
+  "key_points": [
+    "Addresses invoice discount test failures in Spanish purchase order processing",
+    "Adds comprehensive test coverage for invoice discount calculations",
+    "Affects the allocation account management for purchases",
+    "Specific to ES localization layer"
+  ],
+  "change_kind": "fix",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003836,
+    "changes_in_call": 6
+  }
+}

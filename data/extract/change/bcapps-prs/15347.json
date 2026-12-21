@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15347",
+  "number": 15347,
+  "title": "Fix Root Folder lookup by loading external storage contents when the picker opens",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "platform"
+  ],
+  "summary": "The storage browser now loads external file contents during page opening rather than before showing the modal dialog, preventing transaction errors when setting up document attachments.",
+  "key_points": [
+    "Moves initial folder enumeration from before RunModal to OnOpenPage event",
+    "Prevents 'Form.RunModal is not allowed in write transactions' errors during Root Folder lookup",
+    "Applies to folder, file, and Save As lookups while keeping nonmodal account browsing unchanged",
+    "Added tests for first-time setup and folder persistence",
+    "No new schema, production commits, or permission changes"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003836,
+    "changes_in_call": 6
+  }
+}
