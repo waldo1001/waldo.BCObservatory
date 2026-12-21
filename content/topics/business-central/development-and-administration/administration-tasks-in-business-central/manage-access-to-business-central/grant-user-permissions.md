@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.256Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -70,7 +70,6 @@ links:
     - post/yzhums-com/73365
   guidelines: []
   changes:
-    - change/bcapps/10449
     - change/bcapps/13435
     - change/bcapps/14288
     - change/bcapps/9599
@@ -154,7 +153,6 @@ Then use "Define granular permissions" when the standard permission sets are not
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10449 Remove permission set ref and move the Page Inspector changes to BCApps](../../../../../changes/bcapps/10449.md) (code change): "Removes references to the soon-to-be-obsoleted table from three permission sets"
 - [#13435 Adding Work Type read permissions](../../../../../changes/bcapps/13435.md) (code change): "Added missing Work Type read permissions to Time Sheets"
 - [#14288 Grant report layout override permissions for non-SUPER users](../../../../../changes/bcapps/14288.md) (code change): "Grant report layout override permissions for non-SUPER users"
 - [#9599 Add event subscriber for OpenPermissionSetPage](../../../../../changes/bcapps/9599.md) (code change): "enables programmatic opening of the permission set details card based on client signals"

@@ -10,13 +10,12 @@
     "warehouse",
     "inventory"
   ],
-  "summary": "Extensibility requests for manufacturing, warehouse, and purchasing features are backported to Business Central 29.x, adding events and modifiable fields across multiple localized versions.",
+  "summary": "Backports twelve extensibility requests to the releases/29.x branch, adding extensibility points in Base Application objects across W1 and many country layers, plus Subcontracting and Quality Management codeunits.",
   "key_points": [
-    "Backports twelve extensibility requests covering subcontracting, quality management, and warehouse operations",
-    "Adds extensibility points to production order components, purchase headers, warehouse activities, and posting codeunits",
-    "Changes affect W1 (worldwide) and multiple localized versions including ES, IT, RU",
-    "Addresses GitHub issues and pull requests for external customization",
-    "No breaking changes to existing functionality"
+    "Backports twelve extensibility requests linked to GitHub issues and original PRs",
+    "Touches Purchase Header, Sales-Post, Purch.-Post, Prod. Order Component, Warehouse Activity Line, Create Pick and Replan Production Order",
+    "Also changes Subcontracting and Quality Management codeunits",
+    "Country layers including APAC, BE, CH, ES, IT, NA, RU and others receive the same changes"
   ],
   "change_kind": "feature",
   "behavior_change": false,

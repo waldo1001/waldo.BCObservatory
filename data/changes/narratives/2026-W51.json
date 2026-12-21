@@ -1,23 +1,21 @@
 {
   "week": "2026-W51",
-  "input_hash": "8c6cf1f36cedf171ec11c0e44e20818458f3e4642917c0a82d14d53f85a03d80",
-  "text": "The most visible changes this week are fixes that alter runtime behaviour. For permissions and security, #15581 restores scoped Read access in IRS Forms IRIS validation, with the 29.x backport in #15584, while #15417 gives the Sales Order Agent Modify rights on Application Area Setup and #15500 moves Yodlee session data to isolated storage and marks the session table obsolete. Norway's Electronic VAT now uses Altinn 3 scopes (#14989), and existing setups are disabled so users must authorize again. German e-documents received several XRechnung and ZUGFeRD fixes: #15002 and #15418 keep per-line shipment dates, #14440 corrects empty and same-day dates, #14988 covers missing unit codes, #14119 drops the Sell-to E-Mail requirement, and #14880 exports BT-70. Posting and inventory fixes include #15324 for a race in concurrent inventory posting, #15092 for off-precision transfer quantities, and #15050 for Unit Cost (LCY) on purchase lines. Order Planning (#15408) and project planning (#15416) now guard against line number overflow. Subscription Billing received #13059, #15300 and #15531. On the extensibility side, #13214, #15197 and #15390 add events, and #12234 obsoletes five manufacturing report layouts for removal in 30.0. Several layer cleanups, such as #12708 and #12720, remove duplicate files.",
+  "input_hash": "b1714a95e6d0b0dc760414fc026ace193537c983c06cc0841d82fc9449369da1",
+  "text": "Several fixes this week change behaviour around security and authorization. #15574 clears stored Document Exchange OAuth tokens when the service is disabled or its URLs change, and #15500 moves Yodlee session data to isolated storage and marks the session table for obsolescence. #14989 moves Norwegian Electronic VAT to Altinn 3 scopes, so existing setups are disabled and users must authorize again. IRS Forms permission errors are fixed in #15581 and backported in #15584. Posting and costing fixes include #14916 for the prepayment deduction line, #15352 for check voids, #15050 for Unit Cost (LCY), #15324 for a race in Item Jnl.-Post Line, and #15092, which now rejects off-precision transfer quantities. Number overflow is guarded in Order Planning (#15408) and project planning lines (#15416). German e-documents get several XRechnung and ZUGFeRD fixes (#15002, #15418, #14988, #14440, #14119), plus BT-70 export in #14880 and embedded XML reading in #15403. New features include a Manufacturing category in Manual Setup (#15473), password-protected certificates for Master Data Management (#15551), and an embedded video player for early access features (#15399). Expense Agent and Sales Order Agent also got fixes, for example #15405 and #14725. BCQuality added guidance articles such as #322 and #324.",
   "changes": 80,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.082316,
-  "at": "2026-12-20T00:11:39.830Z",
+  "cost_usd": 0.083222,
+  "at": "2026-12-21T00:12:34.708Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-20T00:40:27.246Z",
+    "at": "2026-12-21T00:47:00.451Z",
     "verdict": "approve",
     "issues": [
-      "#14880 is a feature (it now exports BT-70), not a fix, but the paragraph groups it under 'several XRechnung and ZUGFeRD fixes'. Minor.",
-      "#15197 doesn't add a new event. It changes the existing OnBeforeGetSubcontractor event from internal to integration, so 'add or expose events' would be more accurate.",
-      "The Subscription Billing sentence lists #13059, #15300 and #15531 without saying what they do (usage data billing rows filtered to the billing period, a Create Contract Invoice failure with IRS 1099 vendors, and HTML-encoding in Text Viewer). A short gloss would make it more useful."
+      "Minor: #15408 also prevents Order Planning batch collisions, not only line number overflow; the paragraph simplifies this but is not wrong."
     ],
-    "input_hash": "8c6cf1f36cedf171ec11c0e44e20818458f3e4642917c0a82d14d53f85a03d80",
-    "cost_usd": 0.19242,
+    "input_hash": "b1714a95e6d0b0dc760414fc026ace193537c983c06cc0841d82fc9449369da1",
+    "cost_usd": 0.186076,
     "applied": [],
     "rejected_edits": []
   }

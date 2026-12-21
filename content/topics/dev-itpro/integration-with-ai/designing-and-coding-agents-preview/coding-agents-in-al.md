@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -90,15 +90,22 @@ links:
     - topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview
   localizations: []
   videos:
+    - video/aNRzlbxVPWE
     - video/EwN3xb2q7vE
+    - video/LuAHCXiwYn4
     - video/MNwTt06ZxwY
     - video/nbGw2g3KMXI
+    - video/Z0K38pXvjWk
   posts:
     - post/bertverbeek-nl/1272
     - post/demiliani-com/12644
     - post/demiliani-com/13814
     - post/demiliani-com/17529
+    - post/jeremyvyska-com/https-jeremyvyska-com-2026-02-10-building-at-scale-long-running-ai-agents-for-real-development--5216a7f1e1
+    - post/jeremyvyska-com/https-jeremyvyska-com-2026-10-25-fall-2026-agentic-development-classes--bd5f244068
     - post/kauffmann-nl/8436
+    - post/nataliekarolak-com/3653
+    - post/thinkaboutit-be/8132
     - post/yzhums-com/71363
   guidelines: []
   changes:
@@ -194,8 +201,8 @@ children: []
 coverage:
   learn: 8
   code: 0
-  video: 3
-  blog: 6
+  video: 6
+  blog: 10
   guideline: 0
 bc_forms: []
 member_hash: 69eac98ac3509b30b15900079714f9d3546b4ea11aac6d5b7228ce8677ee298c
@@ -334,10 +341,17 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: debugging agent sessions.](../../../../posts/demiliani-com/12644.md) (community post): "ability to debug agent sessions directly from Visual Studio Code"
 - [Dynamics 365 Business Central: new model choice in Agent definition.](../../../../posts/demiliani-com/13814.md) (community post): "new Agent codeunit methods: SetModelId, SetModelIdToAuto, GetModelId"
 - [Copilots and agents for Dynamics 365 Business Central: our new book is out!](../../../../posts/demiliani-com/17529.md) (community post): "covering copilots, agents, and various implementation approaches using AL"
+- [Building at Scale: Long-Running AI Agents for Real Development](../../../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-02-10-building-at-scale-long-running-ai-agents-for-real-development--5216a7f1e1.md) (community post): "Building, Reviewing, Improving workflow. It covers choosing models by task type"
+- [Fall 2026 Agentic Development Classes: Copilot Refresh, Claude Code, and BCQuality](../../../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-10-25-fall-2026-agentic-development-classes--bd5f244068.md) (community post): "Claude Code setup and plan-build-verify loop, and BCQuality structured layers"
 - [Designing Agents for Business Central](../../../../posts/kauffmann-nl/8436.md) (community post): "creating an AL project with the Agent template, and either following the README instructions"
+- [Docs: What’s new in BC 27 for developers](../../../../posts/nataliekarolak-com/3653.md) (community post): "automation APIs for feature management, enhanced text/record operations"
+- [BCQuality: A Shared Quality Bar for AL Code, Built for Agents](../../../../posts/thinkaboutit-be/8132.md) (community post): "BCQuality is Microsoft's open repository of quality knowledge for AL code"
 - [Business Central 2026 release wave 1 (BC28): New template for getting started with creating agents](../../../../posts/yzhums-com/71363.md) (community post): "the AL Language extension adds an Agent template to the AL: New Project command"
+- [Getting Started With Agent Testing: How to Write Agent Evals in AL (Part 2)](../../../../videos/aNRzlbxVPWE.md) (video): "Agent evaluation; logging and validation"
 - [What's New: Coding Business Central Agents with AI Development Toolkit](../../../../videos/EwN3xb2q7vE.md) (video): "agent development; al coding; agent interfaces; task management"
+- [Swappable Claude Profiles: Per-Project Configs via Container Mounting (Part 3)](../../../../videos/LuAHCXiwYn4.md) (video): "AL repository summarizer agent"
 - [Microsoft presents: Building and shipping agents in Business Central](../../../../videos/MNwTt06ZxwY.md) (video): "Agent creation and configuration; Manage user access for agents; Profiles and permissions configuration"
 - [20260713 - From Zero to Agent Building agents in Business Central](../../../../videos/nbGw2g3KMXI.md) (video): "Agent task builder codeunit; Agent task message builder codeunit; AL Agent Development"
+- [Business Central: ToolTip Property Now Available on Pages](../../../../videos/Z0K38pXvjWk.md) (video): "AI agent tooltip support"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -4,12 +4,12 @@
   "title": "Remove duplicate NA layer files",
   "repo": "microsoft/BCApps",
   "systems_joined": [],
-  "summary": "Nine redundant NA layer source files are removed because they are compiler-token equivalent to W1 counterparts, reducing maintenance overhead.",
+  "summary": "Redundant NA layer source files that are compiler-token equivalent to their W1 counterparts are removed, so the NA view now inherits the W1 sources. This reduces maintenance and drift risk.",
   "key_points": [
-    "Removed 9 redundant NA layer files that duplicated W1 sources",
-    "Materialized NA view inherits W1 sources directly after redundant files removed",
-    "Reduces maintenance burden and risk of files drifting apart",
-    "Compiler-token equivalence verified between NA and W1"
+    "Removed eight NA layer files duplicating W1 sources, including Currencies, Carry Out Action, Service-Post and Standard Statement",
+    "Materialized NA view inherits the W1 sources",
+    "Reduces maintenance overhead and risk of drift",
+    "NA view verified compiler-token equivalent to W1"
   ],
   "change_kind": "refactor",
   "behavior_change": false,

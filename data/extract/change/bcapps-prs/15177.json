@@ -6,13 +6,13 @@
   "systems_joined": [
     "finance"
   ],
-  "summary": "Finnish G/L Register report is moved from FI BaseApp layer into the FI Core app with consolidated feature management and routing while preserving report behavior.",
+  "summary": "The Finnish G/L Register report moves from the FI BaseApp layer into the FI Core app behind a feature switch, with shared feature management and upgrade objects. The legacy FI BaseApp implementation is obsoleted under CLEAN30 and report behavior is preserved.",
   "key_points": [
-    "G/L Register report and supporting infrastructure moved to FI Core with feature routing and upgrade metadata",
-    "Feature management, feature enum, and upgrade orchestration consolidated into shared FI Core objects",
-    "Five Role Center entry points use the same launcher codeunit for consistent navigation",
-    "Existing VIES helper API and feature-specific Data Update adapter remain independent",
-    "14 test scenarios cover parity, filters, ordering, permissions, rendering, and GL/VIES isolation"
+    "Report, unchanged RDLC, supporting key and five page entry points moved into FI Core with FIGLRegister routing",
+    "All four Role Centers use the same launcher codeunit",
+    "Feature management, feature enum, upgrade orchestration and upgrade tags consolidated into shared FI Core objects; VIES helper API kept",
+    "Legacy FI BaseApp implementation obsoleted under CLEAN30",
+    "14 test scenarios cover parity, filters, ordering, permissions, rendering, routing and GL/VIES isolation"
   ],
   "change_kind": "refactor",
   "behavior_change": false,

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -97,6 +97,7 @@ links:
     - change/bcapps/14839
     - change/bcapps/14884
     - change/bcapps/15226
+    - change/bcapps/9910
 learn_toc_path:
   - Copilot and agent capabilities
   - Expense Agent (preview)
@@ -179,6 +180,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14839 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../../changes/bcapps/14839.md) (code change): "Create Expense GL Account codeunit in the Expense Agent app now applies safer filtering"
 - [#14884 [Expense Agent] Replace the receipt of a corporate card expense](../../../../changes/bcapps/14884.md) (code change): "Expense Agent now supports replacing receipts on corporate card expenses"
 - [#15226 [Expense Agent] Lost receipt under the no-receipt limit, and payment changes on manual-expense report lines](../../../../changes/bcapps/15226.md) (code change): "Lost receipt declarations under the no-receipt limit are now preserved when users manually declare them"
+- [#9910 [SOA] Move attachment processing to direct model reading](../../../../changes/bcapps/9910.md) (code change): "Sales Order Agent now processes PDF and image attachments directly with GPT-4.1 mini"
 - [Quick Tip: What’s in Business Central Update 28.1](../../../../posts/thinkaboutit-be/7920.md) (community post): "Expense Agent automates receipt extraction, categorization, per diem calculation"
 - [Quick Tip: What’s in Business Central Update 28.3](../../../../posts/thinkaboutit-be/8022.md) (community post): "Expense Agent adds support for Danish, French, Spanish languages with German coming soon"
 - [Microsoft presents: Behind the scenes of how we build the new Expense Agent](../../../../videos/cVfZoDwKYpI.md) (video): "Expense Agent; Receipt Extraction via AI; Mileage Expense Calculation"

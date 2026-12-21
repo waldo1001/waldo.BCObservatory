@@ -12,7 +12,7 @@ review:
   at: "2026-12-08T01:05:57.495Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -341,6 +341,7 @@ links:
   videos:
     - video/hn92Al_x-s8
     - video/M1S2_bgLd3Q
+    - video/TY82NR2hGEg
     - video/W003w36Isto
   posts:
     - post/bccaptain-com-au/https-bccaptain-com-au-2026-11-22-bc-word-layout-mcp-2-1-0--f0536bec81
@@ -351,7 +352,6 @@ links:
     - post/yzhums-com/62513
     - post/yzhums-com/63559
     - post/yzhums-com/65570
-    - post/yzhums-com/66542
     - post/yzhums-com/69019
     - post/yzhums-com/69896
     - post/yzhums-com/70137
@@ -367,7 +367,6 @@ links:
     - change/bcapps/11137
     - change/bcapps/11211
     - change/bcapps/9428
-    - change/bcapps/9433
     - change/bcapps/9453
     - change/bcapps/9949
     - change/bcquality/183
@@ -388,8 +387,8 @@ children:
 coverage:
   learn: 54
   code: 13
-  video: 3
-  blog: 16
+  video: 4
+  blog: 15
   guideline: 0
 bc_forms:
   - 21
@@ -483,8 +482,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11137 Composite Report Parts: seed via a report extension instead of install/upgrade code](../../../../changes/bcapps/11137.md) (code change): "Report extension replaces SeedPart-based install/upgrade code for seeding header/footer designs"
 - [#11211 [Bug 649379] Composite layout stress-test fixes, part resolution source and status action captions](../../../../changes/bcapps/11211.md) (code change): "Fixes composite report layout defects: a new layout can no longer overwrite one with the same name"
 - [#9428 637301 Report layout override lifecycle](../../../../changes/bcapps/9428.md) (code change): "Report layout overrides for extension-installed layouts now write Tenant Report Layout Override"
-- [#9433 636017 Move Item Price List and Res. Price List report action tooltip…](../../../../changes/bcapps/9433.md) (code change): "Report action tooltips for Item Price List and Res. Price List reports are moved"
-- [#9453 [Bug 642248] Header/Footer Theme Assignment: persist selected layout (missing Rec.Modify)](../../../../changes/bcapps/9453.md) (code change): "A data-persistence bug on the Header/Footer Theme Assignment page is fixed by adding a missing Rec.Modify() call"
+- [#9453 [Bug 642248] Header/Footer Theme Assignment: persist selected layout (missing Rec.Modify)](../../../../changes/bcapps/9453.md) (code change): "Header/Footer Theme Assignment page is fixed by adding a missing Rec.Modify() call"
 - [#9949 [Bug 645022] UI improvements for report themes and header/footers (composite layout)](../../../../changes/bcapps/9949.md) (code change): "UI improvements for report themes and header/footers (composite layout)"
 - [#183 Add reporting review guidance and evaluation fixtures](../../../../changes/bcquality/183.md) (code change): "Nine reporting rules and guidance articles have been added to the BCQuality"
 - [#230 Knowledge: report layouts and dataset contract, query join and grouping defaults](../../../../changes/bcquality/230.md) (code change): "report layouts and dataset contract, query join and grouping defaults"
@@ -496,7 +494,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2025 wave 1 (BC26): Running objects in actions defaults to UI descriptors on target object](../../../../posts/yzhums-com/62513.md) (community post): "Reports now have a ToolTip property"
 - [Dynamics 365 Business Central: Save a document as a Word attachment (Attach as Word) – Customization](../../../../posts/yzhums-com/63559.md) (community post): "demonstrates two approaches to save Business Central documents as Word attachments instead of PDF files"
 - [Dynamics 365 Business Central Blog Series: Adding Barcodes](../../../../posts/yzhums-com/65570.md) (community post): "barcode generation in reports, barcode scanning through AL code, printing barcodes from production orders"
-- [Dynamics 365 Business Central: What does the category (Lists, Tasks, Administration, Archive……) mean when searching from Tell Me? (Usage Category)](../../../../posts/yzhums-com/66542.md) (community post): "reports and queries appear when users search via Tell Me in Business Central"
 - [Dynamics 365 Business Central: Set a PDF password for the report (Password protect the document using a user and admin passwords) – No control add-in and APIs](../../../../posts/yzhums-com/69019.md) (community post): "OnPreRendering report trigger enables developers to add PDF password protection"
 - [Dynamics 365 Business Central: How to add Notes (System Parts) from FactBox to a report](../../../../posts/yzhums-com/69896.md) (community post): "retrieve Notes stored in the Record Link system table and display them in Business Central reports"
 - [Dynamics 365 Business Central: Adding comments to Factbox/Report (Displaying Comments in a FactBox/Report)](../../../../posts/yzhums-com/70137.md) (community post): "display sales comment lines directly as dataitems linked to the header in printed reports"
@@ -506,6 +503,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 2 (BC29): Use cross-platform report layout paths (forward slashes or backslashes)](../../../../posts/yzhums-com/76319.md) (community post): "report layout and analysis view paths to use either forward or backward slashes"
 - [What’s New: Reporting Features (For Developers and Consultants) (2024 release wave 2)](../../../../videos/hn92Al_x-s8.md) (video): "report layouts; word documents; excel reports; metadata; named formulas"
 - [What's New: Server and Database (2025 release wave 2)](../../../../videos/M1S2_bgLd3Q.md) (video): "document reporting; pdf accessibility; tooltips on report data"
+- [What's New: Business Central Developer Tools (2023 release wave 2)](../../../../videos/TY82NR2hGEg.md) (video): "AL Doc reference documentation tool; XML documentation comments in AL"
 - [What's New: Reporting (For Developers) (2025 release wave 1)](../../../../videos/W003w36Isto.md) (video): "Obsolete report layouts using AL; Word layout date/time hierarchy"
 
 ## Business Central pages and reports

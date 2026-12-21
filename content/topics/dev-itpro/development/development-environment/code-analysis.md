@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 61e2a4d07f1a0d5d0861caf2b89566311e9d4f58e240af3c6531aff87ef76f16
@@ -96,12 +96,10 @@ links:
   topics:
     - topic/dev-itpro/development/development-environment
   localizations: []
-  videos: []
-  posts:
-    - post/waldo-be/318335
+  videos:
+    - video/TY82NR2hGEg
+  posts: []
   guidelines: []
-  changes:
-    - change/bcapps/11260
 learn_toc_path:
   - Development
   - Development environment
@@ -112,8 +110,8 @@ children: []
 coverage:
   learn: 9
   code: 0
-  video: 0
-  blog: 1
+  video: 1
+  blog: 0
   guideline: 0
 bc_forms: []
 member_hash: 61e2a4d07f1a0d5d0861caf2b89566311e9d4f58e240af3c6531aff87ef76f16
@@ -138,11 +136,10 @@ Path: [Development](../../development.md) > [Development environment](../develop
 - [Using the code analysis tool](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-using-code-analysis-tool): Using static code analysis tool on an AL project.
 - [Using the code analysis tools with the ruleset](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-using-code-analysis-tool-with-rule-set): Configuring and using a custom ruleset on an AL project.
 
-## Videos, posts and code changes
+## Videos and posts
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#11260 Ruleset hardening: promote four legacy warning rules to Error](../../../../changes/bcapps/11260.md) (code change): "Ruleset hardening: promote four legacy warning rules to Error"
-- [Troubleshooting Series – Ep4 – Event Recorder](../../../../posts/waldo-be/318335.md) (community post): "Event Recorder captures events in order of execution"
+- [What's New: Business Central Developer Tools (2023 release wave 2)](../../../../videos/TY82NR2hGEg.md) (video): "DevOps syntax highlighting; Namespaces in AL language"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

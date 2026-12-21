@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.879Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -158,6 +158,7 @@ links:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-how-to-write-error-messages-that-help--6e1cc8407f
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-77-testfield-show-record-action--16034e644a
     - post/yzhums-com/66277
+    - post/yzhums-com/68174
     - post/yzhums-com/75574
   guidelines: []
   changes:
@@ -177,7 +178,7 @@ coverage:
   learn: 16
   code: 0
   video: 3
-  blog: 8
+  blog: 9
   guideline: 0
 bc_forms: []
 member_hash: 5f28cfcbe8ab1c64bbdc1ec42f2d716b7ab875888435183319b893b988efe312
@@ -232,12 +233,13 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#211 knowledge(error-handling): a bare [TryFunction] call propagates its error](../../../../changes/bcquality/211.md) (code change): "bare calls to TryFunction procedures propagate errors rather than suppressing them"
 - [#99 Add lifecycle error and privacy knowledge](../../../../changes/bcquality/99.md) (code change): "covering try-function semantics, upgrade phase data writes, install-versus-upgrade dispatch logic, ErrorInfo privacy"
 - [Why your Business Central job queue needs idempotent external effects when integrating external systems.](../../../../posts/demiliani-com/14203.md) (community post): "AL transaction rollback does not undo external API calls"
-- [📖 Improving the error experience in BC with contextual links 📢](../../../../posts/gerardorenteria-blog/12030.md) (community post): "contextual help URLs for common errors. Custom ForwardLinks can be added"
+- [📖 Improving the error experience in BC with contextual links 📢](../../../../posts/gerardorenteria-blog/12030.md) (community post): "Forward Links feature provides contextual help URLs for common errors"
 - [🔧 Transforming BC Error Handling with Smart Recommendations 📝](../../../../posts/gerardorenteria-blog/12238.md) (community post): "Event Subscribers intercept Business Central errors, validate tag matches, and invoke the ErrorMessageFix interface"
 - [When “Errors” Don’t Stop the Process: A Hidden Risk in Business Central](../../../../posts/miljan-rs/966.md) (community post): "ErrorBehavior::Collect allows code to continue after errors"
 - [How to Write Error Messages That Help](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-how-to-write-error-messages-that-help--6e1cc8407f.md) (community post): "Error messages significantly impact user experience in enterprise software"
 - [BC Friday Tips #77 TestField Show Record Action](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-77-testfield-show-record-action--16034e644a.md) (community post): "TestField automatically adds a Show Record button to error dialogs"
 - [Dynamics 365 Business Central: Regarding the default field name/table name in the error message thrown by Record.TestField Method](../../../../posts/yzhums-com/66277.md) (community post): "Record.TestField Method validates that a field is not empty"
+- [Business Central 2025 wave 2 (BC27): App version in “Copy error details”/”Share details via”](../../../../posts/yzhums-com/68174.md) (community post): "extension version numbers in error details when users copy or share error information"
 - [Dynamics 365 Business Central: GetLastErrorCode, GetLastErrorText and GetLastErrorCallStack Methods](../../../../posts/yzhums-com/75574.md) (community post): "GetLastErrorCode retrieves the error classification and GetLastErrorText"
 - [20261026 - The Rollback That Wasn’t Transaction & Error Handling](../../../../videos/a3j6JjyWDv0.md) (video): "Transaction & Error Handling. Topics: transaction handling; error handling; rollback behavior"
 - [Use Actionable Error Messages to Unblock Users](../../../../videos/LohKv5znIaY.md) (video): "error handling; onboarding; actionable errors"

@@ -4712,100 +4712,100 @@
       }
     },
     "topic/business-central/copilot-and-agent-capabilities/sales-order-agent": {
-      "video/4nFViDASGhg@5166ba4c88b9db3f": {
+      "video/4nFViDASGhg@98ea1c8f26b8a0c6": {
         "verdict": "keep",
-        "reason": "Covers Sales Order Agent enhancements such as attachment analysis, custom instructions and availability checks.",
-        "at": "2026-11-27T01:02:53.962Z",
+        "reason": "Covers Sales Order Agent enhancements such as attachment analysis, custom instructions and autonomous processing.",
+        "at": "2026-12-21T00:45:57.330Z",
         "v": 2
       },
-      "video/7QJeTXzZaEk@674c6da7912ceaf9": {
+      "video/7QJeTXzZaEk@a544c58c0c7b7119": {
         "verdict": "keep",
-        "reason": "Walks through trying the Sales Order Agent, including setting up the email account it uses.",
-        "at": "2026-11-27T01:02:53.962Z",
+        "reason": "Walks through test-driving the Sales Order Agent, including how it connects to a shared mailbox.",
+        "at": "2026-12-21T00:45:57.330Z",
         "v": 2
       },
-      "video/I7i25zBfyEQ@11b5dfdbb39e0b85": {
+      "video/I7i25zBfyEQ@7bf470fdfa747866": {
         "verdict": "keep",
-        "reason": "Shows how to set up the Sales Order Agent and how it creates quotes and handles approvals.",
-        "at": "2026-11-27T01:02:53.962Z",
+        "reason": "Shows how the Sales Order Agent is set up, how it creates quotes and how its work is approved.",
+        "at": "2026-12-21T00:45:57.330Z",
         "v": 2
       },
       "video/j6gadQyB4gM@8fb817ca9982b064": {
         "verdict": "keep",
-        "reason": "Shows a Sales Order Agent setting: custom email signatures.",
-        "at": "2026-11-27T01:02:53.962Z",
+        "reason": "Covers custom email signatures, a Sales Order Agent setting.",
+        "at": "2026-12-21T00:45:57.330Z",
         "v": 2
       },
       "video/kwGEoxN46hk@675e51dcbcbf050b": {
         "verdict": "keep",
         "reason": "Shows how to set up several Sales Order Agents to run in parallel.",
-        "at": "2026-11-27T01:02:53.962Z",
+        "at": "2026-12-21T00:45:57.330Z",
         "v": 2
       },
-      "video/Qmd6_5vYKDg@81383fd0445b8e2e": {
+      "video/Qmd6_5vYKDg@42d2a923260a5c8f": {
         "verdict": "keep",
-        "reason": "Shows how the Sales Order Agent finds the items customers ask for in emails.",
-        "at": "2026-11-27T01:02:53.962Z",
+        "reason": "Shows how the Sales Order Agent finds and matches items when it processes emails.",
+        "at": "2026-12-21T00:45:57.330Z",
         "v": 2
       },
-      "video/UIL8ej7mSKQ@9471b69503614429": {
+      "video/UIL8ej7mSKQ@c17c9a4e48f54578": {
         "verdict": "keep",
-        "reason": "A release overview whose main content is Sales Order Agent features, such as email processing, shipping addresses and delivery dates.",
-        "at": "2026-11-27T01:02:53.962Z",
+        "reason": "This release overview covers several Sales Order Agent features in detail, including email processing, delivery dates and natural-language guidance.",
+        "at": "2026-12-21T00:45:57.330Z",
         "v": 2
       },
-      "video/XhO4oFmoh1M@53b72a1b71d3270d": {
+      "video/XhO4oFmoh1M@387a1012343b69b5": {
         "verdict": "keep",
-        "reason": "Introduces the Sales Order Agent and covers its configuration, task pane, permissions and quote creation.",
-        "at": "2026-11-27T01:02:53.962Z",
+        "reason": "Introduces the Sales Order Agent and how to configure it, set its permissions and use it.",
+        "at": "2026-12-21T00:45:57.330Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2965@a38109fce595bda0": {
         "verdict": "drop",
-        "reason": "Custom AI agents built for marketing campaigns; the sales orders are only where its own AL code runs, not the Sales Order Agent.",
-        "at": "2026-11-27T01:02:57.425Z",
+        "reason": "Describes a custom-built AI campaign agent that modifies sales orders, not the Sales Order Agent this section documents.",
+        "at": "2026-12-21T00:46:01.009Z",
         "v": 2
       },
       "post/demiliani-com/11739@d2a01470befed8d3": {
         "verdict": "keep",
-        "reason": "Explains what the Sales Order Agent does and how its billing and environment linking work.",
-        "at": "2026-11-27T01:02:57.425Z",
+        "reason": "Explains the Sales Order Agent's email quote processing and its billing setup and costs.",
+        "at": "2026-12-21T00:46:01.009Z",
         "v": 2
       },
-      "post/wingate365-com/https://blog.wingate365.com/2025/05/lets-setup-sales-order-agent-in.html@4c72f3d0373765dd": {
+      "post/wingate365-com/https://blog.wingate365.com/2025/05/lets-setup-sales-order-agent-in.html@9388c6253e11960e": {
         "verdict": "keep",
-        "reason": "Recaps a session that demoed setting up and running the Sales Order Agent.",
-        "at": "2026-11-27T01:02:57.425Z",
+        "reason": "Recaps a session demonstrating Sales Order Agent setup and live order processing.",
+        "at": "2026-12-21T00:46:01.009Z",
         "v": 2
       },
       "post/wingate365-com/https://blog.wingate365.com/2025/12/ask-ai-about-dynamics-licensing.html@ccd469fb4452222b": {
         "verdict": "keep",
-        "reason": "Covers the Sales Order Agent's capabilities and the licensing and Copilot Credits it requires.",
-        "at": "2026-11-27T01:02:57.425Z",
+        "reason": "Covers Sales Order Agent capabilities and the licensing/Copilot Credits needed to use it.",
+        "at": "2026-12-21T00:46:01.009Z",
         "v": 2
       },
       "post/yzhums-com/68482@75dc3fca129f91e9": {
-        "verdict": "keep",
-        "reason": "Explains how the Sales Order Agent icon appears and how to hide it by deactivating the capability.",
-        "at": "2026-11-27T01:02:57.425Z",
+        "verdict": "drop",
+        "reason": "About deactivating capabilities on the Copilot & agent capabilities page, which the sibling Manage Copilot and agent capabilities section documents more exactly.",
+        "at": "2026-12-21T00:46:01.009Z",
         "v": 2
       },
-      "video/_JkZCp64jNw@6bfe3f7d02e70327": {
+      "video/_JkZCp64jNw@35ccd72dde971d1e": {
         "verdict": "keep",
-        "reason": "Launch event that demos Sales Order Agent features such as item availability, email insights and PDF preview.",
-        "at": "2026-11-27T01:02:57.425Z",
+        "reason": "Launch event shows multiple Sales Order Agent features such as item availability, email insights and auto-create customer.",
+        "at": "2026-12-21T00:46:01.009Z",
         "v": 2
       },
-      "video/1ht5nxubZ9c@806ec6ced3da77bc": {
+      "video/1ht5nxubZ9c@05b86a8ff1291efc": {
         "verdict": "keep",
-        "reason": "Shows how to configure the Sales Order Agent's mailbox folder, personal or shared.",
-        "at": "2026-11-27T01:02:57.425Z",
+        "reason": "Demonstrates configuring the Sales Order Agent's personal or shared mailbox folder.",
+        "at": "2026-12-21T00:46:01.009Z",
         "v": 2
       },
-      "video/2ujWYYecA2c@3f5290c61e1b5834": {
+      "video/2ujWYYecA2c@26d5960da09f7108": {
         "verdict": "keep",
-        "reason": "Walkthrough of setting up and testing the Sales Order Agent, including its review and availability options.",
-        "at": "2026-11-27T01:02:57.425Z",
+        "reason": "Walks through Sales Order Agent setup and the Try it out testing experience.",
+        "at": "2026-12-21T00:46:01.009Z",
         "v": 2
       }
     },
@@ -6602,44 +6602,98 @@
     "topic/dev-itpro/development": {
       "post/aardvarklabs-blog/4177@afd250dfae2d6a81": {
         "verdict": "keep",
-        "reason": "A VS Code extension for exploring and analysing AL codebases is a development environment tool.",
-        "at": "2026-11-30T15:06:24.598Z",
+        "reason": "A VS Code extension for analysing AL code works with the AL development environment this section documents.",
+        "at": "2026-12-21T00:46:09.567Z",
         "v": 2
       },
       "post/dvlprlife-com/https://www.dvlprlife.com/2026/07/weekly-review-business-central-al-development-june-28-july-4-2026/@47a92fdf99c0025c": {
         "verdict": "keep",
-        "reason": "Covers AL development topics such as PageBackgroundTask, page extensions and AI-assisted AL workflows.",
-        "at": "2026-11-30T15:06:24.598Z",
+        "reason": "A roundup of AL development topics such as page background tasks and page extensions, which fall under AL programming and extensibility.",
+        "at": "2026-12-21T00:46:09.567Z",
         "v": 2
       },
       "post/gerardorenteria-blog/10927@ecef96b1dc0d31e1": {
         "verdict": "drop",
-        "reason": "A list of community feature requests across product areas, not an explanation of development topics the section documents.",
-        "at": "2026-11-30T15:06:24.598Z",
+        "reason": "A monthly list of community feature ideas across all product areas that explains nothing the development documentation covers.",
+        "at": "2026-12-21T00:46:09.567Z",
         "v": 2
       },
       "post/gerardorenteria-blog/13675@23274fa78ce59328": {
+        "verdict": "keep",
+        "reason": "Shows an AL extension that adds fields, factboxes and report changes, which is extensibility the section documents.",
+        "at": "2026-12-21T00:46:09.567Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/14469@0d0c72712ef3362a": {
+        "verdict": "keep",
+        "reason": "Git version control is a development tool used alongside the AL development environment; kept despite thin evidence.",
+        "at": "2026-12-21T00:46:09.567Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/14585@8ce647bc51cf43e2": {
         "verdict": "drop",
-        "reason": "The post's subject is a financial-report notes feature, not how to develop or extend; that belongs with financial reporting.",
-        "at": "2026-11-30T15:06:24.598Z",
+        "reason": "A list of community feature suggestions rather than an explanation of anything the development docs cover.",
+        "at": "2026-12-21T00:46:09.567Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/1968@d91b73bd6c9f52ac": {
+        "verdict": "keep",
+        "reason": "VS Code is the documented AL development environment, so a post on its versions relates to it.",
+        "at": "2026-12-21T00:46:09.567Z",
+        "v": 2
+      },
+      "post/jeremyvyska-com/https://jeremyvyska.com/2025/08/20/building-ai-infrastructure-that-actually-works/@17097b45a7f937a6": {
+        "verdict": "drop",
+        "reason": "About team AI adoption and MCP setup in general, which this section does not document.",
+        "at": "2026-12-21T00:46:09.567Z",
+        "v": 2
+      },
+      "post/jeremyvyska-com/https://jeremyvyska.com/2025/08/26/from-individual-success-to-team-transformation/@6fc96b7925654eb5": {
+        "verdict": "drop",
+        "reason": "About organizational AI adoption and governance, which the Development section does not document.",
+        "at": "2026-12-21T00:46:10.878Z",
+        "v": 2
+      },
+      "post/jeremyvyska-com/https://jeremyvyska.com/2025/09/22/bc-code-intelligence-launch-announcement/@61a513e013906a78": {
+        "verdict": "keep",
+        "reason": "A VS Code extension that supports AL development with ALGuidelines-based best practices, which fits the section's development environment and guidelines topics.",
+        "at": "2026-12-21T00:46:10.878Z",
+        "v": 2
+      },
+      "post/jeremyvyska-com/https://jeremyvyska.com/2025/10/22/introducing-nubimancy-where-fantasy-storytelling-meets-real-business-central-development/@e1a81bb2f0a6cc58": {
+        "verdict": "keep",
+        "reason": "An educational project that demonstrates real AL patterns and best practices, which fits the AL programming and guidelines topics.",
+        "at": "2026-12-21T00:46:10.878Z",
+        "v": 2
+      },
+      "post/jeremyvyska-com/https://jeremyvyska.com/2026/03/01/agentic-development-training-spring-summer-2026/@213311286d1848f1": {
+        "verdict": "keep",
+        "reason": "Discusses workflows for AI-assisted (agentic) AL development; a borderline, mostly promotional keep.",
+        "at": "2026-12-21T00:46:10.878Z",
+        "v": 2
+      },
+      "post/jeremyvyska-com/https://jeremyvyska.com/2026/03/30/agentic-development-training-beginner-recording-now-available-plus-whats-coming-next/@36b7dc08d727d570": {
+        "verdict": "keep",
+        "reason": "Covers training on automated, agent-driven Business Central development workflows; a borderline, mostly promotional keep.",
+        "at": "2026-12-21T00:46:10.878Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-62-vs-code-al-themes/@515eb7601df9149e": {
         "verdict": "keep",
-        "reason": "Explains a feature of the AL Language extension in the development environment.",
-        "at": "2026-11-30T15:06:24.598Z",
+        "reason": "Covers the built-in themes of the AL Language extension, which is part of the development environment.",
+        "at": "2026-12-21T00:46:10.878Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/projects/al-pocket-tools/@935273519c46afe5": {
         "verdict": "keep",
-        "reason": "A VS Code utility extension that streamlines AL development workflow tasks.",
-        "at": "2026-11-30T15:06:24.598Z",
+        "reason": "A VS Code utility extension for AL development tasks such as launch.json handling and version updates.",
+        "at": "2026-12-21T00:46:10.878Z",
         "v": 2
       },
-      "video/mnxOSl1Y9PI@089d509598986664": {
+      "video/nMiLzdfidos@7de923170320d356": {
         "verdict": "keep",
-        "reason": "Walks through updates to the developer documentation, including AL, extensibility, reporting and troubleshooting.",
-        "at": "2026-11-30T15:06:24.598Z",
+        "reason": "Covers new AL language and tooling features, which are core to this section.",
+        "at": "2026-12-21T00:46:10.878Z",
         "v": 2
       }
     },
@@ -11496,82 +11550,238 @@
       }
     },
     "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol": {
+      "post/waldo-be/318371@d9867fe74d0246db": {
+        "verdict": "drop",
+        "reason": "A separate MCP tool for querying telemetry with KQL; it doesn't use or document Business Central's MCP server integration.",
+        "at": "2026-12-21T00:46:03.018Z",
+        "v": 2
+      },
+      "post/wingate365-com/https://blog.wingate365.com/2026/02/ai-context-is-king-bc-mcp-for-mcs.html@89136b019b4a0bb0": {
+        "verdict": "keep",
+        "reason": "Discusses Business Central's built-in MCP server for giving AI tools business context.",
+        "at": "2026-12-21T00:46:03.018Z",
+        "v": 2
+      },
+      "post/wingate365-com/https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html@ae122a52ae89f159": {
+        "verdict": "keep",
+        "reason": "Explains building plugins on top of the BC MCP server and Data Query Tools, including security.",
+        "at": "2026-12-21T00:46:03.018Z",
+        "v": 2
+      },
+      "post/yzhums-com/65908@464ac535a8d14ee6": {
+        "verdict": "drop",
+        "reason": "Broad release-wave overview where the MCP server is only one line among many unrelated features.",
+        "at": "2026-12-21T00:46:03.018Z",
+        "v": 2
+      },
+      "post/yzhums-com/68873@7f0c9e06a68d0709": {
+        "verdict": "keep",
+        "reason": "Covers the BC MCP server preview, its configuration page, tool permissions and Copilot Studio connection.",
+        "at": "2026-12-21T00:46:03.018Z",
+        "v": 2
+      },
+      "post/yzhums-com/76419@32a9281915939cca": {
+        "verdict": "keep",
+        "reason": "Covers Data Query Tools added to the BC MCP server and its configuration.",
+        "at": "2026-12-21T00:46:03.018Z",
+        "v": 2
+      },
+      "video/0WAOtNaKjws@2d40ee24a2f7a28a": {
+        "verdict": "keep",
+        "reason": "Shows new MCP server capabilities such as configuration validation, import/export and resources.",
+        "at": "2026-12-21T00:46:03.018Z",
+        "v": 2
+      },
+      "video/4HE3BBCcV84@944fb5679e7d1142": {
+        "verdict": "keep",
+        "reason": "Shows exposing API queries through the MCP server configuration.",
+        "at": "2026-12-21T00:46:03.018Z",
+        "v": 2
+      },
+      "video/AMVAiPTfSrU@dc8a2f18240d5977": {
+        "verdict": "keep",
+        "reason": "Partner agents built with Copilot Studio using the Business Central MCP server.",
+        "at": "2026-12-21T00:46:03.018Z",
+        "v": 2
+      },
+      "video/C5cmG3sNjUg@9142ad7cc89d8af1": {
+        "verdict": "keep",
+        "reason": "Advanced topics on BC MCP server configurations, dynamic tools and API page tools.",
+        "at": "2026-12-21T00:46:03.018Z",
+        "v": 2
+      },
+      "video/EpDIrJE0HzA@ebe048c15fb47045": {
+        "verdict": "keep",
+        "reason": "Builds a Copilot Studio agent through the BC MCP server and the MCP Configurations page.",
+        "at": "2026-12-21T00:46:03.018Z",
+        "v": 2
+      },
+      "video/GeT5E_f9A9Q@6729dad8efe9fc13": {
+        "verdict": "keep",
+        "reason": "Covers MCP server configurations, dynamic tool mode, bound actions and the authentication model.",
+        "at": "2026-12-21T00:46:03.018Z",
+        "v": 2
+      },
+      "video/iViHfCgL2L8@86bf1ad9e4406c42": {
+        "verdict": "keep",
+        "reason": "Introduces the BC MCP server, its default read-only configuration and Copilot Studio integration.",
+        "at": "2026-12-21T00:46:03.018Z",
+        "v": 2
+      },
       "post/aardvarklabs-blog/2724@6f31f2aba49d5296": {
         "verdict": "keep",
-        "reason": "Explains setting up and scoping a Business Central MCP server configuration and using it from Copilot Studio.",
-        "at": "2026-12-20T00:39:24.217Z",
+        "reason": "Covers setting up and scoping a Business Central MCP server configuration and connecting it from Copilot Studio.",
+        "at": "2026-12-21T00:46:03.117Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3775@c390ca64ad894053": {
         "verdict": "keep",
-        "reason": "Step-by-step guide to connecting an MCP client to the Business Central MCP server, including the Entra ID setup.",
-        "at": "2026-12-20T00:39:24.217Z",
+        "reason": "Step-by-step guide to connecting Claude Desktop to the Business Central MCP server.",
+        "at": "2026-12-21T00:46:03.117Z",
         "v": 2
       },
       "post/bertverbeek-nl/1183@a5254da3e6ac76f2": {
         "verdict": "keep",
-        "reason": "Shows how to connect pro-code agents to the Business Central MCP server endpoint.",
-        "at": "2026-12-20T00:39:24.217Z",
+        "reason": "Shows pro-code agents authenticating to and using the Business Central MCP server endpoint.",
+        "at": "2026-12-21T00:46:03.117Z",
         "v": 2
       },
       "post/demiliani-com/13470@7c4b76ebef83e8ec": {
         "verdict": "keep",
-        "reason": "Covers MCP servers that expose Business Central data to AI agents; a related integration approach, kept because in doubt.",
-        "at": "2026-12-20T00:39:24.217Z",
+        "reason": "Builds MCP servers that give AI agents access to Business Central data, which works alongside MCP integration.",
+        "at": "2026-12-21T00:46:03.117Z",
         "v": 2
       },
       "post/demiliani-com/17795@d0a74e50aa2dba37": {
         "verdict": "keep",
-        "reason": "Discusses how the Business Central MCP server and its configuration page work, and proposes extending them with events.",
-        "at": "2026-12-20T00:39:24.217Z",
+        "reason": "Discusses how the Business Central MCP server exposes tools, its configuration page and a proposed events extension.",
+        "at": "2026-12-21T00:46:03.117Z",
         "v": 2
       },
       "post/gerardorenteria-blog/12682@4938f40a0e0d7f45": {
         "verdict": "keep",
-        "reason": "The AboutText property describes APIs to AI assistants when they are exposed through the MCP server.",
-        "at": "2026-12-20T00:39:24.217Z",
+        "reason": "AboutText property describes APIs to AI assistants when they are exposed through the MCP server configuration.",
+        "at": "2026-12-21T00:46:03.117Z",
+        "v": 2
+      },
+      "post/jeremyvyska-com/https://jeremyvyska.com/2025/08/20/building-ai-infrastructure-that-actually-works/@17097b45a7f937a6": {
+        "verdict": "drop",
+        "reason": "Generic MCP use for Azure DevOps and team AI infrastructure, not Business Central's MCP integration.",
+        "at": "2026-12-21T00:46:03.117Z",
         "v": 2
       },
       "post/katson-com/4678@a3f83ee5aa9a245f": {
         "verdict": "keep",
-        "reason": "Covers the prerequisites, MCP Server Configuration and proxy setup for connecting external agents to the Business Central MCP server.",
-        "at": "2026-12-20T00:39:24.217Z",
+        "reason": "Covers connecting external agents to the Business Central MCP server via a proxy, including prerequisites and the configuration page.",
+        "at": "2026-12-21T00:46:03.117Z",
         "v": 2
       },
       "post/katson-com/5026@35368743dd31b1d6": {
         "verdict": "keep",
-        "reason": "Guide to enabling the native Business Central MCP server and connecting Claude Desktop to it.",
-        "at": "2026-12-20T00:39:24.217Z",
+        "reason": "Covers Entra registration, enabling the Business Central MCP server and connecting Claude Desktop.",
+        "at": "2026-12-21T00:46:03.117Z",
         "v": 2
       },
       "post/kauffmann-nl/8436@dcacce7d8104b983": {
         "verdict": "drop",
-        "reason": "About the Agent Design Experience, which the sibling agents section documents, not MCP.",
-        "at": "2026-12-20T00:39:24.217Z",
+        "reason": "About the Agent Design Experience, which the sibling section on designing and coding agents documents.",
+        "at": "2026-12-21T00:46:03.117Z",
         "v": 2
       },
       "post/thinkaboutit-be/8342@3ff8d6091deec1f5": {
         "verdict": "drop",
         "reason": "Mainly about the new Copilot Chat; the MCP server is only mentioned in passing.",
-        "at": "2026-12-20T00:39:24.217Z",
+        "at": "2026-12-21T00:46:03.117Z",
         "v": 2
       },
       "post/thinkaboutit-be/8359@9f29599dde1118ff": {
         "verdict": "drop",
-        "reason": "Conference recap on Cowork, agentic development and Fabric, not MCP integration.",
-        "at": "2026-12-20T00:39:24.217Z",
+        "reason": "Conference recap on Cowork, agentic AL development and Fabric with no MCP content.",
+        "at": "2026-12-21T00:46:03.117Z",
         "v": 2
       },
       "post/thinkaboutit-be/8400@1ab9c41d9b5c1104": {
         "verdict": "keep",
-        "reason": "Covers the new MCP server data query tools and changes to MCP Server Configuration.",
-        "at": "2026-12-20T00:39:24.217Z",
+        "reason": "Describes new MCP server data query tools and changes to the MCP Server Configuration page.",
+        "at": "2026-12-21T00:46:03.117Z",
         "v": 2
       },
-      "post/waldo-be/318371@d9867fe74d0246db": {
+      "video/K8nFVw5M-Po@643e82f9b7c66777": {
         "verdict": "drop",
-        "reason": "About a telemetry analysis tool with its own bundled MCP tool, not the Business Central MCP integration.",
-        "at": "2026-12-20T00:39:24.217Z",
+        "reason": "Its subject is vibe coding and AI-assisted AL development; the MCP servers it shows are developer-tooling servers, not the Business Central MCP integration this section documents.",
+        "at": "2026-12-21T00:46:08.652Z",
+        "v": 2
+      },
+      "video/LerAo-GGl8U@3e42e2e73ea543d2": {
+        "verdict": "keep",
+        "reason": "Covers a Business Central MCP server, including MCP fundamentals, authentication and connecting it from Copilot Studio and VS Code.",
+        "at": "2026-12-21T00:46:08.652Z",
+        "v": 2
+      },
+      "video/LuAHCXiwYn4@9b82df1936e2c49c": {
+        "verdict": "drop",
+        "reason": "About per-project Claude profiles and container setup; MCP appears only as local dev-tool configuration.",
+        "at": "2026-12-21T00:46:08.652Z",
+        "v": 2
+      },
+      "video/nPF84Ufkn4k@dee0569db1149362": {
+        "verdict": "drop",
+        "reason": "About the agent runtime, which the sibling section on designing agents covers; MCP is only a passing feature.",
+        "at": "2026-12-21T00:46:08.652Z",
+        "v": 2
+      },
+      "video/oF_wSP0xrSQ@bd9aeb8602154b06": {
+        "verdict": "drop",
+        "reason": "Turns telemetry into GitHub issues with no Model Context Protocol content.",
+        "at": "2026-12-21T00:46:08.652Z",
+        "v": 2
+      },
+      "video/q3xnjJD32kk@d6afbea658279351": {
+        "verdict": "keep",
+        "reason": "Demonstrates the Business Central MCP server's query tools, configuration and security settings.",
+        "at": "2026-12-21T00:46:08.652Z",
+        "v": 2
+      },
+      "video/qs1cg-GoDeQ@2c99113c6f4f213d": {
+        "verdict": "keep",
+        "reason": "Covers the Business Central MCP server's data tools and configuration UI for agents.",
+        "at": "2026-12-21T00:46:08.652Z",
+        "v": 2
+      },
+      "video/rm-FstU_I80@c4c82c464717997a": {
+        "verdict": "keep",
+        "reason": "Explains the Business Central MCP server end to end: configuration, exposed APIs and connecting from Copilot Studio and VS Code.",
+        "at": "2026-12-21T00:46:08.652Z",
+        "v": 2
+      },
+      "video/U1dAdtUjidc@fe90da256814909e": {
+        "verdict": "keep",
+        "reason": "Shows the Admin Center MCP server for Business Central, an MCP integration with authentication setup.",
+        "at": "2026-12-21T00:46:08.652Z",
+        "v": 2
+      },
+      "video/UFLo2XGGS14@672e6d5f3019befa": {
+        "verdict": "drop",
+        "reason": "About AL developer tools (snapshot debugging and profiling through the AL MCP proxy), not the Business Central MCP integration.",
+        "at": "2026-12-21T00:46:08.652Z",
+        "v": 2
+      },
+      "video/V7NgFOIcGgM@63b75175f25c6b12": {
+        "verdict": "drop",
+        "reason": "Its subject is Copilot Chat in Business Central; MCP is mentioned only as the technology underneath it.",
+        "at": "2026-12-21T00:46:08.652Z",
+        "v": 2
+      },
+      "video/yIYUCSK0Bh4@86b6c5254c903ff8": {
+        "verdict": "drop",
+        "reason": "Its subject is benchmarking coding agents; AL-MCP is a minor aside.",
+        "at": "2026-12-21T00:46:08.652Z",
+        "v": 2
+      },
+      "video/zei-IszvYNU@59b00e0818711fc0": {
+        "verdict": "keep",
+        "reason": "Shows how to configure the Business Central MCP server to add tools by Microsoft API group.",
+        "at": "2026-12-21T00:46:08.652Z",
         "v": 2
       }
     },

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 1d6937bc7522f4fcd17782da067506160a0f9765f6b2c87c2ea479425c455483
@@ -325,8 +325,7 @@ links:
   localizations: []
   videos:
     - video/zei-IszvYNU
-  posts:
-    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-introducing-bc-mission-control--6418abfaea
+  posts: []
   guidelines: []
 learn_toc_path:
   - Administration
@@ -355,7 +354,7 @@ coverage:
   learn: 55
   code: 0
   video: 1
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms: []
 member_hash: 1d6937bc7522f4fcd17782da067506160a0f9765f6b2c87c2ea479425c455483
@@ -407,7 +406,6 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Introducing BC Mission Control](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-introducing-bc-mission-control--6418abfaea.md) (community post): "Uses Business Central Admin Center and Automation APIs for cloud management"
 - [MCP Server and All Microsoft API's (2026 release wave 1)](../../../videos/zei-IszvYNU.md) (video): "All Microsoft published APIs available in MCP server; API groups for automation, e-document"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

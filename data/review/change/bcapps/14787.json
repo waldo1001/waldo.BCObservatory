@@ -1,0 +1,24 @@
+{
+  "item_id": "change/bcapps-prs/14787",
+  "input_hash": "3776cb8a2bf6bff693c3ca1cdee9145ec17e034d5f04fec43444216b6d97a9be",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-21T00:46:41.516Z",
+  "issues": [
+    "'Modifiable fields' is not supported by the description; only extensibility requests/events are indicated.",
+    "'No breaking changes' key point is not stated in the PR.",
+    "Sales posting and NA Customer Credit Information are also touched, not only manufacturing, warehouse and purchasing."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.026501,
+    "changes_in_call": 6
+  }
+}

@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-11T00:15:48.880Z"
+  at: "2026-12-21T00:12:34.708Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 7af3f9700836f1531dad12e2d32398bf4277df3310d179cd92ef879bff67dc20
@@ -29,7 +29,6 @@ links:
   learn: []
   objects: []
   features:
-    - feature/574126
     - feature/576789
     - feature/578068
   topics: []
@@ -123,8 +122,6 @@ footprint:
     - id: codeunit Contoso Bank Helper
       weight: 1
   features:
-    - id: feature/574126
-      weight: 1
     - id: feature/576789
       weight: 1
     - id: feature/578068
@@ -168,7 +165,6 @@ Items per quarter, oldest first:
 
 ## Roadmap features it demonstrates
 
-- [Data mirroring to Microsoft Fabric](../features/574126.md): in preview, GA 2027-04, 1 video
 - [Envision and design AI agents in Business Central](../features/578068.md): Copilot and agents, in preview, GA 2027-04, 1 video
 - [Unlock more Business Central data with MCP server enhancements](../features/576789.md): Copilot and agents, generally available, GA 2026-06, 1 video
 

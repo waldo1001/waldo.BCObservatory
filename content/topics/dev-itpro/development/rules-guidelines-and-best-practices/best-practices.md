@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -150,18 +150,15 @@ links:
     - post/nataliekarolak-com/4271
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3697577773817687094--e070102696
     - post/stefanmaron-com/https-stefanmaron-com-posts-introducing-the-no-shortcuts-series-the-100-correct-way-to-develop-for-b--ea07ff0b07
-    - post/thinkaboutit-be/8132
     - post/yzhums-com/75344
   guidelines: []
   changes:
     - change/bcapps/11870
     - change/bcquality/108
     - change/bcquality/114
-    - change/bcquality/119
     - change/bcquality/130
     - change/bcquality/132
     - change/bcquality/133
-    - change/bcquality/135
     - change/bcquality/175
     - change/bcquality/183
     - change/bcquality/196
@@ -184,7 +181,7 @@ coverage:
   learn: 16
   code: 0
   video: 0
-  blog: 6
+  blog: 5
   guideline: 0
 bc_forms: []
 member_hash: d54dbc1a2d56ac92cf9e30a1282d4f9552789eb1ca150bc791a53e6f6698fc2e
@@ -235,11 +232,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11870 Reduce allocations in the "Export to Execl" scenario](../../../../changes/bcapps/11870.md) (code change): "The Export to Excel scenario now allocates less memory by reusing objects"
 - [#108 Complete AL review knowledge readiness](../../../../changes/bcquality/108.md) (code change): "AL review knowledge expanded with new guidance on telemetry, Query objects, AppSource, breaking changes, and security"
 - [#114 Document the skill-vs-knowledge boundary so BC facts land in knowledge files](../../../../changes/bcquality/114.md) (code change): "Skills should contain mechanics while knowledge files hold Business Central facts"
-- [#119 Add batch-2 FP guards: sentence-case action captions + PK Get is transaction-cached](../../../../changes/bcquality/119.md) (code change): "Action captions that express imperative commands should use sentence case"
 - [#130 knowledge(performance): align SetLoadFields placement with AL Guidelines](../../../../changes/bcquality/130.md) (code change): "align SetLoadFields placement with AL Guidelines by placing filters before SetLoadFields"
 - [#132 Refine self-improvement review guidance](../../../../changes/bcquality/132.md) (code change): "BCQuality guidance refined to reduce false positives in event handling, UI testing, performance analysis"
 - [#133 Add TransferFields SkipFieldsNotMatchingType guidance](../../../../changes/bcquality/133.md) (code change): "Good pattern: use explicit field-by-field mapping with Evaluate for type conversions to fail loudly"
-- [#135 Correct severe misconception about SetCurrentKey in the knowledge base](../../../../changes/bcquality/135.md) (code change): "Using SetCurrentKey when sorting is unnecessary hurts performance"
 - [#175 9 AL/BC patterns: document distribution, price calculation & barcode extensibility](../../../../changes/bcquality/175.md) (code change): "Nine new AL/BC patterns document best practices for document distribution"
 - [#183 Add reporting review guidance and evaluation fixtures](../../../../changes/bcquality/183.md) (code change): "Included bad and good AL code samples for each rule to guide developers"
 - [#196 Strengthen review contracts and add AL reliability guidance](../../../../changes/bcquality/196.md) (code change): "Strengthen review contracts and add AL reliability guidance. Adds seven AL reliability rules"
@@ -250,7 +245,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Get the new BCQuality plugin for VS Code!](../../../../posts/nataliekarolak-com/4271.md) (community post): "helps AI agents and AL developers generate better code for Business Central"
 - [How to Migrate Business Central Table Fields from Integer to BigInteger.](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3697577773817687094--e070102696.md) (community post): "compiler warns when a BigInteger field is narrowed to Integer"
 - [Introducing the “No Shortcuts” Series: The 100% Correct Way to Develop for Business Central](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-introducing-the-no-shortcuts-series-the-100-correct-way-to-develop-for-b--ea07ff0b07.md) (community post): "best practices for Business Central AL development that prioritizes maintainability"
-- [BCQuality: A Shared Quality Bar for AL Code, Built for Agents](../../../../posts/thinkaboutit-be/8132.md) (community post): "organizes domain-specific rules in markdown files filtered by BC version"
 - [Dynamics 365 Business Central: Suggested Abbreviations](../../../../posts/yzhums-com/75344.md) (community post): "Gives file-naming abbreviations for AL object types"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

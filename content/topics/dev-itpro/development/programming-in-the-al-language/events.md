@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -116,7 +116,7 @@ links:
   videos:
     - video/P-7dYVfB73E
   posts:
-    - post/gerardorenteria-blog/12030
+    - post/yzhums-com/72288
   guidelines: []
   changes:
     - change/bcapps/14738
@@ -196,7 +196,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#152 knowledge(events): ChangeCompany leaves triggers and trigger-event subscribers running in the calling company](../../../../changes/bcquality/152.md) (code change): "ChangeCompany does not move trigger execution context to the target company"
 - [#228 Knowledge: isolated events, FilterGroup scope, BLOB CalcFields and stream text encoding](../../../../changes/bcquality/228.md) (code change): "Isolated events are only isolated outside a write transaction"
 - [#291 Document external business event transaction behavior](../../../../changes/bcquality/291.md) (code change): "external business event notifications are sent only after commit and are lost on rollback"
-- [📖 Improving the error experience in BC with contextual links 📢](../../../../posts/gerardorenteria-blog/12030.md) (community post): "Event Subscribers to complement Microsoft's standard links, helping users solve"
+- [Dynamics 365 Business Central: How to display a custom Application Version (e.g., from W1 28.0 to YUN ZHU 28.0)](../../../../posts/yzhums-com/72288.md) (community post): "Subscribe to the GetApplicationVersion event in codeunit 2000000001 Version Triggers to customize"
 - [Business Central Under the Hood episode 6: We Have Too Many Events!](../../../../videos/P-7dYVfB73E.md) (video): "Integration Events; extensibility; interfaces"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

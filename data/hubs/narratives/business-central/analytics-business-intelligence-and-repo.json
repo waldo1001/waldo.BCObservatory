@@ -21,5 +21,19 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.014345
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-21T00:47:50.207Z",
+    "verdict": "approve",
+    "issues": [
+      "The overview says the KPIs, dashboards, and financial reports subtopic is for \"financial statements\". The summaries only mention financial reports built from row and column definitions, so \"financial reports\" would be the more accurate word.",
+      "Grouping readers into business user, report consumer, developer and data engineer is the writer's own framing. The overview page only mentions reports for different organizational roles. This is acceptable as navigation advice.",
+      "Key point 2 about Power BI is thin. It could mention that Power BI apps are covered under the KPIs, dashboards, and financial reports subtopic.",
+      "Minor: the narrative leaves out two things covered by the Built-in reports subtopic: the Notification Email report and report generation telemetry."
+    ],
+    "input_hash": "daf7799d013366c8e90427d41c111d1932db4af340b5e3ad7b387b1560547257",
+    "cost_usd": 0.04306
   }
 }

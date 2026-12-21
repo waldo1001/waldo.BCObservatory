@@ -8,13 +8,13 @@
   ],
   "summary": "Expense reports now enforce a rule violation when Anti-Corruption Attestation is enabled but the attestation statement is empty, clearing automatically when the statement is provided.",
   "key_points": [
-    "Empty attestation statements trigger a rule violation on expense report lines when attestation is selected",
-    "Revalidation occurs when either attestation field changes, showing or clearing the violation immediately",
-    "Setup wizard and field labels updated to clarify this behavior",
-    "Four AL tests added covering violation detection, resolution, and release behavior",
-    "No schema or upgrade changes; uses existing expense-line rule mechanism"
+    "Selecting Anti-Corruption Attestation with an empty Attestation Statement now raises a rule violation on expense report lines",
+    "Changing either header field revalidates the lines, so the violation appears or clears right away",
+    "Setup wizard and field captions reworded to describe the enforcement",
+    "Four AL tests added: violation, resolving it by entering a statement, clearing the attestation, and release with rules disabled",
+    "Upgrade codeunit and setup codeunit adjusted alongside the rule check"
   ],
-  "change_kind": "feature",
+  "change_kind": "fix",
   "behavior_change": true,
   "breaking": false,
   "obsoletions": [],

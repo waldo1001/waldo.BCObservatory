@@ -1679,68 +1679,73 @@
     "573313": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-adding-tooltips.md@b3f648851ceba0d8": {
         "verdict": "drop",
-        "reason": "Covers table-to-page field tooltip inheritance, which is a different capability from actions inheriting page or report tooltips.",
-        "at": "2026-12-18T01:01:28.115Z"
+        "reason": "Covers table-to-page field tooltip inheritance, not actions inheriting tooltips from pages or reports.",
+        "at": "2026-12-21T00:43:43.021Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-extension-example.md@0180c947b8f42bdb": {
         "verdict": "drop",
         "reason": "A general extension walkthrough that only mentions tooltips in passing.",
-        "at": "2026-12-18T01:01:28.115Z"
+        "at": "2026-12-21T00:43:43.021Z"
       },
       "docs/learn-devitpro/dev-itpro/help/writing-guide.md@61388f242b7a2c10": {
         "verdict": "drop",
-        "reason": "A general authoring guide that does not describe action tooltip inheritance.",
-        "at": "2026-12-18T01:01:28.115Z"
+        "reason": "A general authoring guide with nothing about tooltip inheritance into actions.",
+        "at": "2026-12-21T00:43:43.021Z"
+      },
+      "video/4dCUyKyoWn8#5@1fb5287556431334": {
+        "verdict": "drop",
+        "reason": "Complains about generic field tooltips, which is unrelated to action tooltip inheritance.",
+        "at": "2026-12-21T00:43:43.021Z"
       },
       "video/D_Lur52IrIg#9@53a30169fbe30361": {
         "verdict": "keep",
-        "reason": "Directly shows actions inheriting their tooltip from the page's ToolTip property.",
-        "at": "2026-12-18T01:01:28.115Z"
+        "reason": "Directly explains that actions inherit their tooltip from the page's ToolTip property.",
+        "at": "2026-12-21T00:43:43.021Z"
       },
       "video/eUkx_VCcyoU#6@3d2207f3004d963c": {
         "verdict": "keep",
-        "reason": "Describes report tooltips that page actions can inherit, which is the report half of this feature.",
-        "at": "2026-12-18T01:01:28.115Z"
+        "reason": "Report tooltips that page actions can inherit are part of this feature.",
+        "at": "2026-12-21T00:43:43.021Z"
       },
       "video/lofGuQRe1BM#6@d75de812a6d47cf9": {
         "verdict": "drop",
-        "reason": "Covers query tooltips, a different capability.",
-        "at": "2026-12-18T01:01:28.115Z"
+        "reason": "Query tooltips are a different capability.",
+        "at": "2026-12-21T00:43:43.021Z"
       },
       "video/M1S2_bgLd3Q#9@4a2e204c7c0b67a3": {
         "verdict": "drop",
-        "reason": "Covers report columns inheriting tooltips from table fields, not actions inheriting object tooltips.",
-        "at": "2026-12-18T01:01:28.115Z"
+        "reason": "Report columns inheriting tooltips from table fields is a different capability.",
+        "at": "2026-12-21T00:43:43.021Z"
       },
       "video/OLN-2Ec2GMM#6@50bc73296c535701": {
         "verdict": "drop",
-        "reason": "Covers table-to-page field tooltip inheritance, a different and older capability.",
-        "at": "2026-12-18T01:01:28.115Z"
+        "reason": "Table-to-page field tooltip inheritance is a different, earlier capability.",
+        "at": "2026-12-21T00:43:43.021Z"
       },
       "video/tDcT_51ktqo#0@4d7203852c19dccc": {
         "verdict": "drop",
-        "reason": "Covers tooltips in ErrorInfo AddAction, which is unrelated to inheritance.",
-        "at": "2026-12-18T01:01:28.115Z"
+        "reason": "Tooltips on ErrorInfo AddAction are unrelated to page or report tooltip inheritance.",
+        "at": "2026-12-21T00:43:43.021Z"
       },
       "video/tzeO0mc8RJo#2@ea0c0b45d432501a": {
         "verdict": "drop",
-        "reason": "Covers table-level field tooltips reused on pages, a different capability.",
-        "at": "2026-12-18T01:01:28.115Z"
+        "reason": "Table tooltips reused on pages is a different capability.",
+        "at": "2026-12-21T00:43:43.021Z"
       },
       "video/Z0K38pXvjWk#0@dfc97e4e7cb85b9a": {
         "verdict": "keep",
-        "reason": "Explains the page-level ToolTip property, so tooltips are defined on the page instead of on each action, which is the basis of this feature.",
-        "at": "2026-12-18T01:01:28.115Z"
+        "reason": "The page-level ToolTip property, defined once instead of on each action, is the basis of this feature.",
+        "at": "2026-12-21T00:43:43.021Z"
       },
       "video/Z0K38pXvjWk#1@dfc97e4e7cb85b9a": {
         "verdict": "keep",
-        "reason": "Directly describes actions inheriting tooltips from the page object.",
-        "at": "2026-12-18T01:01:28.115Z"
+        "reason": "Shows actions inheriting tooltips from the page object when they don't define their own.",
+        "at": "2026-12-21T00:43:43.021Z"
       },
       "video/Z0K38pXvjWk#2@dfc97e4e7cb85b9a": {
         "verdict": "keep",
-        "reason": "Explains how a page-level tooltip carries over to every place the page is referenced, which is the benefit this feature describes.",
-        "at": "2026-12-18T01:01:28.115Z"
+        "reason": "Explains how page-level tooltips give the same text wherever the page is referenced, which is the benefit this feature describes.",
+        "at": "2026-12-21T00:43:43.021Z"
       }
     },
     "573314": {
@@ -1768,115 +1773,115 @@
     "573315": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-protected-variables.md@da9c07fceaf7890a": {
         "verdict": "drop",
-        "reason": "Protected variables are a different capability, unrelated to indexes across extensions.",
-        "at": "2026-12-17T01:01:23.421Z"
+        "reason": "Protected variables are a different capability and have nothing to do with indexes.",
+        "at": "2026-12-21T00:43:39.748Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-table-keys.md@99a6b1f290768b0c": {
         "verdict": "drop",
-        "reason": "General table keys page; its text does not describe keys spanning base and extension fields.",
-        "at": "2026-12-17T01:01:23.421Z"
+        "reason": "This general Learn page on table keys never mentions keys that span base table and extension fields.",
+        "at": "2026-12-21T00:43:39.748Z"
       },
-      "video/1x3QyBX3swg#18@3bafd5ef1edf2247": {
+      "video/1x3QyBX3swg#18@8fe3d677cfd081bc": {
         "verdict": "keep",
-        "reason": "Explains that merging extension fields into the base table makes it possible to create keys on extension fields.",
-        "at": "2026-12-17T01:01:23.421Z"
+        "reason": "It says merging extension fields into the base table in version 29 allows creating keys on extension fields.",
+        "at": "2026-12-21T00:43:39.748Z"
       },
       "video/a1LQ3-SCtPE#9@6f1a982f8542aa47": {
         "verdict": "drop",
-        "reason": "Describes an older SetLoadFields-style method, not cross-extension indexes.",
-        "at": "2026-12-17T01:01:23.421Z"
+        "reason": "The SetLoadFields method for base table owners is a different, older capability.",
+        "at": "2026-12-21T00:43:39.748Z"
       },
       "video/D_Lur52IrIg#8@53a30169fbe30361": {
         "verdict": "keep",
-        "reason": "Directly describes SQL indexes that combine base table fields with extension fields.",
-        "at": "2026-12-17T01:01:23.421Z"
+        "reason": "It directly describes SQL indexes that combine base table fields with extension fields.",
+        "at": "2026-12-21T00:43:39.748Z"
       },
       "video/PZVTTem-nZw#1@b3ef057062462114": {
         "verdict": "keep",
-        "reason": "Shows keys in BC29 that combine base table fields with extension fields.",
-        "at": "2026-12-17T01:01:23.421Z"
+        "reason": "It announces keys that combine base table fields with extension fields in BC29.",
+        "at": "2026-12-21T00:43:39.748Z"
       },
       "video/qABlX4AL3GM#1@99158a65803ff117": {
         "verdict": "keep",
-        "reason": "States that developers can define indexes spanning base and extension table fields.",
-        "at": "2026-12-17T01:01:23.421Z"
+        "reason": "It states that developers can define indexes spanning fields from a base table and its extensions.",
+        "at": "2026-12-21T00:43:39.748Z"
       },
       "video/Sh3ySQSTw-o#7@ab5f899d72a2f29f": {
         "verdict": "keep",
-        "reason": "Announces that indexes can now span base table and extension fields.",
-        "at": "2026-12-17T01:01:23.421Z"
+        "reason": "It states that indexes can now span both base table and extension fields.",
+        "at": "2026-12-21T00:43:39.748Z"
       },
       "video/TH70oJI4Ae0#1@7e32b56dd30bdd3c": {
         "verdict": "drop",
-        "reason": "Covers only the new storage model and performance, not defining cross-extension indexes.",
-        "at": "2026-12-17T01:01:23.421Z"
+        "reason": "It covers only the storage model change and its performance gain, with no mention of keys or indexes.",
+        "at": "2026-12-21T00:43:39.748Z"
       }
     },
     "573316": {
       "docs/learn-devitpro/dev-itpro/administration/telemetry-table-index-trace.md@575e7e33bd95bba1": {
         "verdict": "drop",
         "reason": "Covers telemetry for index lifecycle events, not turning SIFT indexes on or off in the client.",
-        "at": "2026-12-19T01:01:04.056Z"
+        "at": "2026-12-21T00:43:31.588Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-ncci-performance.md@8a71ccefd6e44dce": {
         "verdict": "drop",
         "reason": "A general guide to NCCI performance that only mentions SIFT configuration in passing.",
-        "at": "2026-12-19T01:01:04.056Z"
+        "at": "2026-12-21T00:43:31.588Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-sift-performance.md@c01166c049c1ec99": {
         "verdict": "drop",
         "reason": "General guidance on designing SIFT and the AL MaintainSIFTIndex property, not toggling SIFT in the application.",
-        "at": "2026-12-19T01:01:04.056Z"
+        "at": "2026-12-21T00:43:31.588Z"
       },
       "video/1x3QyBX3swg#0@8fe3d677cfd081bc": {
         "verdict": "drop",
         "reason": "Describes the earlier index management page for regular indexes and never mentions SIFT.",
-        "at": "2026-12-19T01:01:04.056Z"
+        "at": "2026-12-21T00:43:31.588Z"
       },
       "video/1x3QyBX3swg#1@8fe3d677cfd081bc": {
         "verdict": "drop",
         "reason": "Shows the earlier enable/disable for regular indexes, not SIFT indexes.",
-        "at": "2026-12-19T01:01:04.056Z"
+        "at": "2026-12-21T00:43:31.588Z"
       },
       "video/1x3QyBX3swg#2@8fe3d677cfd081bc": {
         "verdict": "drop",
         "reason": "Covers per-company management of regular indexes from the earlier release, not SIFT.",
-        "at": "2026-12-19T01:01:04.056Z"
+        "at": "2026-12-21T00:43:31.588Z"
       },
-      "video/2u5_F9Ztt7U#4@39d5ad1e3b40cdf9": {
+      "video/2u5_F9Ztt7U#4@c5dc5f69fe2bd156": {
         "verdict": "drop",
         "reason": "Covers index usage insights in general, not turning SIFT indexes on or off.",
-        "at": "2026-12-19T01:01:04.056Z"
+        "at": "2026-12-21T00:43:31.588Z"
       },
       "video/bVPFIhkvZEA#0@842f3879d1936592": {
         "verdict": "keep",
         "reason": "Directly announces turning SIFT indexes on or off from the Business Central client.",
-        "at": "2026-12-19T01:01:04.056Z"
+        "at": "2026-12-21T00:43:31.588Z"
       },
       "video/bVPFIhkvZEA#1@842f3879d1936592": {
         "verdict": "keep",
         "reason": "This segment of the SIFT feature video demonstrates the Index Management page where administrators make the toggle.",
-        "at": "2026-12-19T01:01:04.056Z"
+        "at": "2026-12-21T00:43:31.588Z"
       },
       "video/bVPFIhkvZEA#2@842f3879d1936592": {
         "verdict": "keep",
         "reason": "Shows the new index type classification that identifies SIFT indexes in index management.",
-        "at": "2026-12-19T01:01:04.056Z"
+        "at": "2026-12-21T00:43:31.588Z"
       },
       "video/bVPFIhkvZEA#3@842f3879d1936592": {
         "verdict": "keep",
         "reason": "This segment of the SIFT video demonstrates company-level enable/disable as part of the feature.",
-        "at": "2026-12-19T01:01:04.056Z"
+        "at": "2026-12-21T00:43:31.588Z"
       },
       "video/bVPFIhkvZEA#5@842f3879d1936592": {
         "verdict": "keep",
         "reason": "Explains how disabling and enabling a SIFT index behaves: disabling is immediate and enabling is deferred.",
-        "at": "2026-12-19T01:01:04.056Z"
+        "at": "2026-12-21T00:43:31.588Z"
       },
       "video/IAacWsvav1E#2@c16510166e903e32": {
         "verdict": "drop",
         "reason": "Describes the earlier 2026 release wave 1 toggle for regular indexes and does not mention SIFT.",
-        "at": "2026-12-19T01:01:04.056Z"
+        "at": "2026-12-21T00:43:31.588Z"
       }
     },
     "573317": {
@@ -1951,138 +1956,143 @@
     "573319": {
       "docs/learn-smb-docs/business-central/ad-hoc-analysis-projects.md@b7ee7138f6716f0b": {
         "verdict": "drop",
-        "reason": "About ad-hoc analysis of project data in general; it doesn't mention bookmarking.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Covers ad-hoc project data analysis in general, with no mention of bookmarking.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "docs/learn-smb-docs/business-central/analysis-mode.md@675e6a4f9d6c79ee": {
         "verdict": "keep",
-        "reason": "Explicitly documents bookmarking analysis views to the Role Center.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Documents bookmarking analysis views to the Role Center.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "docs/learn-smb-docs/business-central/projects-analytics-overview.md@00c75a9bad57aa97": {
         "verdict": "drop",
-        "reason": "A general overview of project analytics with no bookmarking capability.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "General project analytics overview.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "docs/learn-smb-docs/business-central/reports-adhoc-analysis.md@2e1e4f73c3f7a9ff": {
         "verdict": "drop",
-        "reason": "A general overview of ad hoc analysis methods; it doesn't cover bookmarking.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "General ad hoc analysis overview, with no mention of bookmarking.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "docs/learn-smb-docs/business-central/reports-bi-reporting.md@f3dfb7a07e262e7f": {
         "verdict": "drop",
-        "reason": "A general overview of analytics and reporting.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "General analytics overview.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/_JkZCp64jNw#44@c0755ded5fa23f3c": {
         "verdict": "drop",
-        "reason": "About a Power BI immersive page type, which is a different capability.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About the Power BI immersive page type, a different capability.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
-      "video/6Zb7VAvLVm4#10@b9887273d2e63e7a": {
+      "video/2uXVammbab0#5@0769c94bf6237fed": {
         "verdict": "drop",
-        "reason": "About bookmarking Power BI report pages, not list views or analysis tabs.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About Copilot generating analysis tabs, not bookmarking them.",
+        "at": "2026-12-21T00:43:47.458Z"
+      },
+      "video/6Zb7VAvLVm4#10@45c3f67a6fb3ed05": {
+        "verdict": "drop",
+        "reason": "About bookmarking Power BI report pages, a different and older capability.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/eg3FRViYFNM#22@d05e01a59a7879b6": {
         "verdict": "drop",
-        "reason": "Says analysis tabs are generally available, an older capability with no bookmarking.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About analysis tabs becoming generally available, not bookmarking.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/fJGY6d-2lO8#3@c874b42cdab7ad7f": {
         "verdict": "drop",
-        "reason": "About shipping analysis views with AL apps, a different capability.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About shipping analysis views with AL apps, not bookmarking.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/Fk6kWTe3f2Y#0@bffa3ee261937977": {
         "verdict": "drop",
-        "reason": "About packaging analysis views in AL extensions, not bookmarking.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About packaging analysis views in AL extensions, a different capability.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/Fk6kWTe3f2Y#1@bffa3ee261937977": {
         "verdict": "drop",
-        "reason": "About exporting analysis views as JSON, not bookmarking.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About exporting analysis views to JSON, a different capability.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/Fk6kWTe3f2Y#10@bffa3ee261937977": {
         "verdict": "drop",
-        "reason": "About the export and import cycle for analysis view definitions, not bookmarking.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About the export/import cycle for AL, a different capability.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/Fk6kWTe3f2Y#6@bffa3ee261937977": {
         "verdict": "drop",
         "reason": "About deploying analysis views across environments, not bookmarking.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/fxrVyBD8UoU#2@726c7ded049d3be9": {
         "verdict": "drop",
-        "reason": "About out-of-the-box finance analysis views, a different capability.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About out-of-the-box finance analysis views, not bookmarking.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/jqVt0hYDfz0#0@60ef0d58483cee2a": {
         "verdict": "drop",
-        "reason": "About delivering analysis tabs through AL extensions, not bookmarking.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About delivering analysis views in AL extensions, a different capability.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/jqVt0hYDfz0#2@60ef0d58483cee2a": {
         "verdict": "drop",
-        "reason": "About AL syntax for adding analysis views, not bookmarking.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About the AL definition_file syntax, a different capability.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/jqVt0hYDfz0#3@60ef0d58483cee2a": {
         "verdict": "drop",
-        "reason": "About assigning analysis views to profiles through page customization, which is AL delivery rather than Role Center bookmarks.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About adding analysis views to profiles through AL page customizations, not bookmarking them to the role center.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/mHrY_OI0qNo#0@c0100273a04ea3b9": {
         "verdict": "drop",
         "reason": "About Copilot analysis assist, a different capability.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/mHrY_OI0qNo#1@c0100273a04ea3b9": {
         "verdict": "drop",
         "reason": "About the Copilot analyze list action, a different capability.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/mHrY_OI0qNo#2@c0100273a04ea3b9": {
         "verdict": "drop",
-        "reason": "About Copilot draft tab management, a different capability.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About managing Copilot draft tabs, a different capability.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/mHrY_OI0qNo#4@c0100273a04ea3b9": {
         "verdict": "drop",
         "reason": "About the Copilot prompt guide, a different capability.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/mHrY_OI0qNo#5@c0100273a04ea3b9": {
         "verdict": "drop",
         "reason": "About Copilot grouping and pivoting, a different capability.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/qmLVKyHRhNc#1@17d24da57923e110": {
         "verdict": "drop",
-        "reason": "About saving the analysis menu's open or closed state, not bookmarking.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About keeping the analysis menu state per list page, not bookmarking.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/qmLVKyHRhNc#9@17d24da57923e110": {
         "verdict": "drop",
-        "reason": "About sharing analysis definitions through links, not bookmarking to the Role Center.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "About sharing analysis links, not bookmarking.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/ZpzZ6El8GXY#1@0b984cdcd651aeb9": {
         "verdict": "keep",
-        "reason": "Demonstrates bookmarking an analysis tab to the Role Center.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Shows bookmarking analysis tabs to the role center.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/ZpzZ6El8GXY#2@0b984cdcd651aeb9": {
         "verdict": "keep",
-        "reason": "Demonstrates bookmarking list views to the Role Center.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Shows bookmarking list views to the role center.",
+        "at": "2026-12-21T00:43:47.458Z"
       },
       "video/ZpzZ6El8GXY#4@0b984cdcd651aeb9": {
         "verdict": "keep",
-        "reason": "Demonstrates adding bookmarked analysis tabs and list views to profiles.",
-        "at": "2026-11-30T14:55:02.320Z"
+        "reason": "Shows adding bookmarked analysis tabs and list views to profiles.",
+        "at": "2026-12-21T00:43:47.458Z"
       }
     },
     "573320": {
@@ -2691,17 +2701,27 @@
       }
     },
     "573330": {
+      "video/-vdhfNMNZQk#5@484bb18a1442bce0": {
+        "verdict": "drop",
+        "reason": "Describes creating custom themes through the UI and AL code, not the Word add-in's sample documents controls.",
+        "at": "2026-12-21T00:43:37.096Z"
+      },
       "video/XLUAuUWtJDw#8@e7f553357ebd0c18": {
         "verdict": "keep",
-        "reason": "The video segment shows the Word add-in's theme sample documents (invoice, pick list, outstanding orders) used to design report themes, which is exactly what this feature adds.",
-        "at": "2026-11-30T14:55:02.392Z"
+        "reason": "Shows the Word add-in's theme sample documents (invoice, pick list, outstanding orders), which is the exact capability this feature adds.",
+        "at": "2026-12-21T00:43:37.096Z"
       }
     },
     "573331": {
+      "video/-vdhfNMNZQk#5@484bb18a1442bce0": {
+        "verdict": "drop",
+        "reason": "It covers creating header-footer layouts from a management page or AL code as part of composite layouts, not designing them with the Word add-in's sample controls.",
+        "at": "2026-12-21T00:43:42.260Z"
+      },
       "video/XLUAuUWtJDw#9@e7f553357ebd0c18": {
         "verdict": "keep",
-        "reason": "The video segment shows the pre-built header/footer layout samples and how to design custom header/footer layouts with the Word add-in, which is the capability this feature adds.",
-        "at": "2026-11-30T14:55:02.393Z"
+        "reason": "It shows the pre-built header/footer layout samples and how to design custom ones in the Word add-in, which is what this feature adds.",
+        "at": "2026-12-21T00:43:42.260Z"
       }
     },
     "573332": {
@@ -2804,265 +2824,265 @@
     "573333": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-httpclient-mock-outbound-calls.md@99838c799bf0b9a8": {
         "verdict": "drop",
-        "reason": "HttpClient mocking is a different, earlier testing capability.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Covers mocking HttpClient calls in tests, an older and separate capability.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-testing-reports.md@9a02b3e8012a25b4": {
         "verdict": "drop",
-        "reason": "Report dataset testing is not about data-driven tests or test handlers.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Covers testing report datasets, not data-driven tests or test handlers.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-testrunner-codeunits.md@65278af81d435d78": {
         "verdict": "drop",
-        "reason": "Test runner codeunits are an existing capability, not the new test handlers or data sources.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Covers the older test runner codeunits, not the new test handlers or data sources.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
-      "video/9CW5mydS9Vs#9@feb00f8c7eb93a7b": {
+      "video/9CW5mydS9Vs#9@a0d4332f2584b146": {
         "verdict": "keep",
-        "reason": "Announces native data-driven tests that use test data source attributes, which is the core of this feature.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Announces native data-driven AL tests with test data source attributes.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/aNRzlbxVPWE#11@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "YAML setup data for agent evals belongs to the agent test library, not native AL data-driven tests.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "About YAML setup data for agent evals, a separate framework.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/aNRzlbxVPWE#12@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "Field defaulting in test libraries has nothing to do with this feature.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "About test library field defaulting for agent tests, not this feature.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/aNRzlbxVPWE#13@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "Suite setup caching for agent evals is a code pattern in the agent test library, not the test handler feature.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Suite setup caching in the agent eval framework, not the new test handlers.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/aNRzlbxVPWE#19@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "Public methods of the agent test library are unrelated to this feature.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "About public methods of the agent test library, unrelated to this feature.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/aNRzlbxVPWE#2@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "YAML-driven agent evals are a separate, existing framework.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "About YAML-driven agent evals, not native data-driven AL tests.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/aNRzlbxVPWE#3@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "Describes customizing the agent eval framework in general terms, not this feature.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Describes the agent eval building blocks in general terms.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/aNRzlbxVPWE#4@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "YAML syntax for agent tests is not the native data source feature.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "About the YAML syntax for agent tests, a different capability.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/D_Lur52IrIg#12@53a30169fbe30361": {
         "verdict": "keep",
-        "reason": "Shows the new test source pattern, where one test method iterates over reusable data rows.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Shows the new data-driven test pattern iterating one test over reusable data rows.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/D_Lur52IrIg#13@53a30169fbe30361": {
         "verdict": "keep",
-        "reason": "Shows the test handler interface and its lifecycle hooks.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Explains the test handler interface and its lifecycle hooks.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/EurgqGU1jG0#0@0b4fc6080227f3dd": {
         "verdict": "drop",
         "reason": "A code coverage design pattern, not this feature.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/EurgqGU1jG0#4@0b4fc6080227f3dd": {
         "verdict": "drop",
-        "reason": "A pattern of interfaces and enums, not test data sources or test handlers.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "A context interfaces design pattern, unrelated to this feature.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/EurgqGU1jG0#7@0b4fc6080227f3dd": {
         "verdict": "drop",
-        "reason": "Stubs and spies are general testing techniques.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Covers stubs and spies as test doubles, a general technique.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/EurgqGU1jG0#8@0b4fc6080227f3dd": {
         "verdict": "drop",
-        "reason": "Environment stubs are a general testing technique, not this feature.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Covers environment stubs, a general testing technique.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/hNom9ZZuca0#0@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Announces data-driven testing in AL.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Announces data-driven testing in AL with multiple data sets per test method.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/hNom9ZZuca0#2@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Shows how data-driven tests work in the VS Code test explorer, which is part of the feature.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Shows data-driven tests running in the VS Code test explorer, part of the feature.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/hNom9ZZuca0#4@bd852cf9e2d2f847": {
         "verdict": "keep",
         "reason": "Explains test handlers for setup and teardown at several levels.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/hNom9ZZuca0#5@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Explains opt-in test handlers, which are declared through a codeunit property.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Explains opt-in test handlers declared through the test handlers property.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/hNom9ZZuca0#6@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Explains default (global) test handlers.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Explains default global test handlers, part of this feature.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/hNom9ZZuca0#7@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Explains the ITestHandler interface and its hooks.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Documents the ITestHandler interface and its lifecycle hooks.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/hNom9ZZuca0#8@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Explains the TestHandlers property used to register handlers.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Documents the TestHandlers property used to register handlers.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/hNom9ZZuca0#9@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Shows test handlers conditionally skipping test cases, which is one of their behaviors.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "Shows test handlers skipping test cases, one of the handler's behaviors.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/JI9OpaBx0nk#0@a857513fe5e00429": {
         "verdict": "drop",
-        "reason": "The HTTP client handler is a different, earlier capability.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "HTTP client handler mocking from 2025, a different capability.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/JI9OpaBx0nk#1@a857513fe5e00429": {
         "verdict": "drop",
-        "reason": "The HTTP client handler attribute belongs to the earlier HTTP mocking feature.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "The HttpClientHandler attribute belongs to the older HTTP mocking feature.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/JI9OpaBx0nk#2@a857513fe5e00429": {
         "verdict": "drop",
-        "reason": "The HandlerFunctions attribute for HTTP mocking is a different feature.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "The HandlerFunctions attribute for HTTP mocking is a different capability.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/JI9OpaBx0nk#4@a857513fe5e00429": {
         "verdict": "drop",
-        "reason": "The HTTP mocking fall-through mechanism is not part of this feature.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "The HTTP mock fall-through mechanism is a different capability.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/MNwTt06ZxwY#32@479041a494d87db7": {
         "verdict": "drop",
-        "reason": "Data-driven agent tests use the AI test framework, not native AL data sources.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "About data-driven agent tests in the AI test toolkit, not native AL data sources.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/MNwTt06ZxwY#34@479041a494d87db7": {
         "verdict": "drop",
-        "reason": "The AI test type codeunit is a different capability.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "About AI test type codeunits, a different capability.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/MNwTt06ZxwY#35@479041a494d87db7": {
         "verdict": "drop",
-        "reason": "The AI test type property is a different capability.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "About the AI test type property, not this feature.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/MNwTt06ZxwY#36@479041a494d87db7": {
         "verdict": "drop",
-        "reason": "The agent test context codeunit belongs to the agent test framework.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "About the agent test context codeunit, which belongs to the agent test framework.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/MNwTt06ZxwY#39@479041a494d87db7": {
         "verdict": "drop",
-        "reason": "The data-driven agent test framework is the existing AI test tool, not this AL language feature.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "About the agent test framework's data sets, not native data-driven AL tests.",
+        "at": "2026-12-21T00:43:57.603Z"
       },
       "video/V4zCPAsYi_Y#3@ec76ded076c19424": {
         "verdict": "drop",
-        "reason": "The YAML and XML agent test structure is a different framework.",
-        "at": "2026-12-17T01:01:17.910Z"
+        "reason": "About YAML and XML configuration for agent tests, a separate framework.",
+        "at": "2026-12-21T00:43:57.603Z"
       }
     },
     "573334": {
       "docs/learn-devitpro/dev-itpro/al-go/algo-overview.md@cb2abc6b9c4ed34b": {
         "verdict": "drop",
-        "reason": "This is a general AL-Go overview that never mentions ALTool test execution.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "General AL-Go overview; doesn't describe ALTool running tests from the command line.",
+        "at": "2026-12-21T00:43:44.861Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-al-tool-package.md@2e6063c8ebd32a90": {
         "verdict": "drop",
-        "reason": "It describes ALTool compiling and packaging but not running tests or JSON test results.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "Describes ALTool compile and packaging in general, with no mention of running tests or JSON test results.",
+        "at": "2026-12-21T00:43:44.861Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-httpclient-mock-outbound-calls.md@99838c799bf0b9a8": {
         "verdict": "drop",
-        "reason": "HttpClient mocking is a different testing capability.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "About mocking HTTP calls during tests, which is a different capability.",
+        "at": "2026-12-21T00:43:44.861Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-testrunner-codeunits.md@65278af81d435d78": {
         "verdict": "drop",
-        "reason": "Test runner codeunits are an older, separate mechanism, not ALTool command-line test runs.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "Test runner codeunits are an older AL testing capability, not ALTool command-line test execution.",
+        "at": "2026-12-21T00:43:44.861Z"
       },
       "video/4mD9R50V134#4@ab9044335fe96dc7": {
         "verdict": "drop",
-        "reason": "It covers the older ALTool subcommands such as compile, with no mention of test execution.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "Covers earlier ALTool subcommands like compile, not running tests.",
+        "at": "2026-12-21T00:43:44.861Z"
       },
       "video/5GoAzII20L0#1@62f7adcd2b6ba101": {
         "verdict": "drop",
-        "reason": "The page script replayer is a different CI/CD testing tool.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "Page script replayer is a different CI/CD testing tool.",
+        "at": "2026-12-21T00:43:44.861Z"
       },
-      "video/6B6F38AswE8#2@79acf2641cbbf8d6": {
+      "video/6B6F38AswE8#2@e94cebcd8c239f42": {
         "verdict": "drop",
-        "reason": "It is about AL-Go running tests on online environments, not ALTool.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "AL-Go running tests on online environments is a different capability.",
+        "at": "2026-12-21T00:43:44.861Z"
       },
-      "video/9CW5mydS9Vs#17@feb00f8c7eb93a7b": {
+      "video/9CW5mydS9Vs#17@a0d4332f2584b146": {
         "verdict": "drop",
-        "reason": "Running tests through the MCP server is the dependency this feature removes, so it is a different capability.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "Test execution through the MCP server is the alternative this feature removes the need for.",
+        "at": "2026-12-21T00:43:44.861Z"
       },
       "video/aNRzlbxVPWE#14@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "This is an agent eval helper method and has nothing to do with this feature.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "Agent eval helper method, unrelated to ALTool test execution.",
+        "at": "2026-12-21T00:43:44.861Z"
       },
       "video/aNRzlbxVPWE#18@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "Agent eval log downloads are a different capability.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "Agent eval log downloads, not ALTool test results.",
+        "at": "2026-12-21T00:43:44.861Z"
       },
       "video/hNom9ZZuca0#3@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "It shows tests being run through the AL tool, not only VS Code, which is part of this feature.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "Describes running tests via the AL tool outside VS Code, which is part of this feature.",
+        "at": "2026-12-21T00:43:44.861Z"
       },
       "video/JI9OpaBx0nk#5@a857513fe5e00429": {
         "verdict": "drop",
-        "reason": "The HTTP request policy property is a different capability.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "HTTP request policy for tests is a different capability.",
+        "at": "2026-12-21T00:43:44.861Z"
       },
       "video/JI9OpaBx0nk#8@a857513fe5e00429": {
         "verdict": "drop",
-        "reason": "The block outbound requests policy only mentions CI/CD in passing and is a different capability.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "Blocking outbound requests is a different capability; CI/CD is only mentioned in passing.",
+        "at": "2026-12-21T00:43:44.861Z"
       },
       "video/mBU2Iu0urw8#11@1d8c718331f4329d": {
         "verdict": "drop",
-        "reason": "Publishing and debugging tools are not command-line test execution.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "Publishing and debugging agent tools, not command-line test execution.",
+        "at": "2026-12-21T00:43:44.861Z"
       },
       "video/mBU2Iu0urw8#12@1d8c718331f4329d": {
         "verdict": "drop",
-        "reason": "These test tools work with the VS Code test runner, not ALTool from the command line.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "Test tools tied to the VS Code test runner, not ALTool command-line runs.",
+        "at": "2026-12-21T00:43:44.861Z"
       },
       "video/mBU2Iu0urw8#9@1d8c718331f4329d": {
         "verdict": "drop",
-        "reason": "This is an agent build tool and does not involve test execution.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "Build agent tool, not test execution.",
+        "at": "2026-12-21T00:43:44.861Z"
       },
       "video/V4zCPAsYi_Y#7@ec76ded076c19424": {
         "verdict": "drop",
-        "reason": "A PowerShell test runner module is a different mechanism from ALTool.",
-        "at": "2026-12-20T00:36:53.854Z"
+        "reason": "A PowerShell test runner module is a different tool from ALTool.",
+        "at": "2026-12-21T00:43:44.861Z"
       }
     },
     "573335": {
@@ -4306,128 +4326,133 @@
     "573355": {
       "docs/learn-smb-docs/business-central/contoso-coffee/warehousing/warehouse-basic-flow-putaway-pick.md@d1b678be6153cbc8": {
         "verdict": "drop",
-        "reason": "Generic basic warehouse walkthrough with no subcontracting content.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "General basic warehouse walkthrough with no subcontracting content.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "docs/learn-smb-docs/business-central/design-details-internal-warehouse-flows.md@c412faa6a2d32b89": {
         "verdict": "drop",
-        "reason": "General internal warehouse flows for production, not subcontracting inventory activities.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "General internal warehouse flows for production; it doesn't cover subcontracting inventory activities.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/India/Subcontracting-001-Basic-Setup.md@ddda647782044ca6": {
         "verdict": "drop",
-        "reason": "India subcontracting setup via delivery challans is a different capability.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "India subcontracting setup with delivery challans is a different capability.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/India/Subcontracting-Transactions.md@bf41dd65c488058c": {
         "verdict": "drop",
-        "reason": "India localization subcontracting order creation, not inventory put-aways/picks.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "India subcontracting order creation; no inventory put-away or pick.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "docs/learn-smb-docs/business-central/projects-assemble-to-project.md@c358aa8d5760d294": {
         "verdict": "drop",
         "reason": "Assemble to project is unrelated.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "docs/learn-smb-docs/business-central/quality-inspect-subcontracted-output.md@4f858839e58b56c6": {
         "verdict": "drop",
         "reason": "Quality inspection of subcontracted operations is a different capability.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "docs/learn-smb-docs/business-central/subcontract-wip-transfers.md@bb0504f850b7c050": {
         "verdict": "keep",
-        "reason": "Documents inventory pick and put-away for WIP transfers, part of this feature.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Documents inventory picks and put-aways for WIP transfers, which is part of this feature.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "docs/learn-smb-docs/business-central/walkthrough-picking-and-shipping-in-basic-warehousing.md@991db4828147de6b": {
         "verdict": "drop",
-        "reason": "Generic inventory pick walkthrough without subcontracting.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Generic inventory pick walkthrough with no subcontracting content.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "docs/learn-smb-docs/business-central/walkthrough-receiving-and-putting-away-in-basic-warehousing.md@2acfb14d3d0f0b6e": {
         "verdict": "drop",
-        "reason": "Generic inventory put-away walkthrough without subcontracting.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Generic inventory put-away walkthrough with no subcontracting content.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "docs/learn-smb-docs/business-central/warehouse-how-to-assign-default-bins-to-items.md@aa7a85c345cebe25": {
         "verdict": "drop",
-        "reason": "Default bins topic is too general.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Default bin setup is too general.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "video/8KMcu4B_eTk#14@3343297810912637": {
         "verdict": "drop",
-        "reason": "Older 2023 basic warehouse enhancements unrelated to subcontracting.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Older basic warehouse enhancements, not subcontracting.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "video/8KMcu4B_eTk#2@3343297810912637": {
         "verdict": "drop",
-        "reason": "Bin policy features for basic warehouse, a different capability.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Older bin policy features for basic warehouse.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "video/8KMcu4B_eTk#4@3343297810912637": {
         "verdict": "drop",
         "reason": "Picking by bin ranking is a different capability.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "at": "2026-12-21T00:43:57.997Z"
+      },
+      "video/H5EuObmeF4o#38@61f95a0629a0e022": {
+        "verdict": "drop",
+        "reason": "General subcontracting overview with no inventory activities.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "video/pEXl-POet_4#0@5c03a39aba154132": {
         "verdict": "drop",
-        "reason": "Directed put-away and pick for projects is unrelated.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Directed put-away and pick for projects is a different capability.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "video/QdWPlIV3Avk#13@0e5828006312b06c": {
         "verdict": "drop",
-        "reason": "WIP item in routing setup, not inventory activities.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "WIP item in routing setup; it doesn't cover inventory activities.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "video/QdWPlIV3Avk#14@0e5828006312b06c": {
         "verdict": "drop",
-        "reason": "Transfer order creation to subcontractor, not inventory pick/put-away.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Transfer orders to subcontractors, without inventory picks or put-aways.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "video/QdWPlIV3Avk#19@0e5828006312b06c": {
         "verdict": "drop",
-        "reason": "Warehouse receipts for subcontracting is a different receiving method.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Warehouse receipts for subcontracting are a different method.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "video/QdWPlIV3Avk#20@0e5828006312b06c": {
         "verdict": "keep",
-        "reason": "Shows creating inventory put-aways from subcontracting orders at basic warehouse locations.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Shows creating an inventory put-away from subcontracting orders at basic warehouse locations.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "video/QdWPlIV3Avk#22@0e5828006312b06c": {
         "verdict": "keep",
-        "reason": "Names inventory put-away as a subcontracting receiving method with serial number support.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Lists inventory put-away as a receiving method for subcontracting.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "video/QdWPlIV3Avk#3@0e5828006312b06c": {
         "verdict": "drop",
-        "reason": "General warehouse integration statement, too broad to tell.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Too general a statement about warehouse integration.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "video/sqjb_gsXqM8#14@937f145bc7fbdda4": {
         "verdict": "drop",
-        "reason": "Mentions subcontracting warehouse receipts, not inventory put-aways.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Covers subcontracting warehouse receipts, not inventory activities.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "video/vnaySMIKnp8#0@a7e146f44890ab03": {
         "verdict": "drop",
-        "reason": "Warehouse put-away for production output is a different capability.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Warehouse put-away for production output is a different, earlier feature.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "video/vnaySMIKnp8#2@a7e146f44890ab03": {
         "verdict": "drop",
-        "reason": "Put-away worksheet for production orders is a different capability.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Put-away worksheet for production orders is unrelated to subcontracting.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "video/WACQbAEVOJg#1@c2f396c7fd85751d": {
         "verdict": "keep",
-        "reason": "Announces inventory put-away for subcontracted operations for last and non-last operations.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Announces inventory put-away for subcontracted operations, covering both last and non-last operations.",
+        "at": "2026-12-21T00:43:57.997Z"
       },
       "video/WACQbAEVOJg#9@c2f396c7fd85751d": {
         "verdict": "drop",
-        "reason": "Inventory activities for general partial transfers, not specific to WIP subcontracting transfers.",
-        "at": "2026-12-01T01:04:45.800Z"
+        "reason": "Inventory activities for partial transfers in general, with no subcontracting or WIP content.",
+        "at": "2026-12-21T00:43:57.997Z"
       }
     },
     "573356": {
@@ -7166,138 +7191,128 @@
     "577820": {
       "docs/learn-devitpro/dev-itpro/ai/transparency-note-dev-tools-for-copilot.md@c413c1392f82cdf4": {
         "verdict": "drop",
-        "reason": "General transparency note on the developer tools; it doesn't describe the managed AI resources.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "General transparency note on the developer tools; doesn't describe the Microsoft-managed AI resources.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/ai-build-capability-in-al.md@c681fcb116ecc2a2": {
-        "verdict": "keep",
-        "reason": "It documents the billing type and Microsoft Billed option, which are part of using Business Central AI resources.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "verdict": "drop",
+        "reason": "General guide to building a Copilot capability; the billing type it covers is a separate capability.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/ai-build-experience-overview.md@2576783d3dcb1b3b": {
         "verdict": "drop",
-        "reason": "General introduction to building generative AI experiences; it doesn't cover managed AI resources.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "General introduction to building generative AI features; doesn't describe the managed AI resources.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/ai-dev-tools-resources.md@42c5d7d1d5305c0f": {
         "verdict": "keep",
-        "reason": "Dedicated page on Business Central AI resources, including SetManagedResourceAuthorization and the bring-your-own subscription option.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "Documents Business Central AI resources, bringing your own subscription, billing and SetManagedResourceAuthorization.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-2.md@0dbe130864423696": {
         "verdict": "keep",
-        "reason": "Release notes that list 'AI resources for Copilot extensions' as a feature change.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "Release update lists AI resources for Copilot extensions as a shipped feature.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-28-5.md@1f8b96ba32919878": {
         "verdict": "keep",
-        "reason": "Update notes that announce 'Use AI resources for Copilot extensions'.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "Release update lists 'Use AI resources for Copilot extensions' as a feature change.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "docs/learn-smb-docs/business-central/privacy-connected-services.md@51e35a341fc7f684": {
         "verdict": "drop",
-        "reason": "About trial features and privacy notices, which is unrelated to AI resources for extensions.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "About trial features and privacy notices, a different topic.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
-      "video/2isrH3RcSK8#37@ba45964ebbcb0f20": {
+      "video/7SSNcUMFtCw#0@2201b5ded023b8ec": {
         "verdict": "keep",
-        "reason": "Announces Microsoft-managed AI resources for ISVs in place of their own subscriptions.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "Announces Microsoft-managed Azure OpenAI resources for publishers, with consumption billing.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
-      "video/7SSNcUMFtCw#0@dd0e0c84b59b3cf2": {
+      "video/7SSNcUMFtCw#3@2201b5ded023b8ec": {
         "verdict": "keep",
-        "reason": "Explains the managed Azure OpenAI resources and how customers are billed for them.",
-        "at": "2026-12-18T01:01:37.782Z"
-      },
-      "video/7SSNcUMFtCw#12@dd0e0c84b59b3cf2": {
-        "verdict": "keep",
-        "reason": "Covers which models the AI resources support.",
-        "at": "2026-12-18T01:01:37.782Z"
-      },
-      "video/7SSNcUMFtCw#3@dd0e0c84b59b3cf2": {
-        "verdict": "keep",
-        "reason": "Demonstrates the SetManagedResourceAuthorization method for using the AI resources.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "Shows the SetManagedResourceAuthorization function for using Business Central AI resources.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "video/H5EuObmeF4o#10@61f95a0629a0e022": {
-        "verdict": "keep",
-        "reason": "Billing type configuration that depends on which AI resource is used ties to how AI resources are billed.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "verdict": "drop",
+        "reason": "Covers the Copilot billing type setting, a separate capability.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "video/H5EuObmeF4o#11@61f95a0629a0e022": {
         "verdict": "keep",
-        "reason": "Covers the managed resource authorization and the option to use your own Azure OpenAI subscription.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "Explains using the default AI resources through SetManagedResourceAuthorization or bringing your own subscription.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "video/juUBVPfIp8A#2@194c16f48e83d419": {
         "verdict": "keep",
-        "reason": "Describes the new SetManagedResourceAuthorization signature that no longer needs subscription details, as mentioned in the feature.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "Describes the 2026 wave 1 change: the new SetManagedResources signature without subscription details.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "video/lNASlydCidI#1@10fc5f06ecc25b6c": {
         "verdict": "drop",
-        "reason": "General 2023 toolkit introduction that predates managed AI resources.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "Older 2023 developer toolkit announcement, not the managed AI resources.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "video/lNASlydCidI#16@10fc5f06ecc25b6c": {
         "verdict": "drop",
-        "reason": "General AI module overview, not about managed resources.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "Describes the general AI module, not the managed AI resources.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "video/lNASlydCidI#17@10fc5f06ecc25b6c": {
         "verdict": "drop",
         "reason": "Capability registration is a different capability.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "video/lNASlydCidI#18@10fc5f06ecc25b6c": {
         "verdict": "drop",
-        "reason": "Text completion API in general, not about managed resources.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "Text completion API is a different, older capability.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "video/lNASlydCidI#19@10fc5f06ecc25b6c": {
         "verdict": "drop",
-        "reason": "Chat completion API in general, not about managed resources.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "Chat completion API is a different, older capability.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "video/lNASlydCidI#20@10fc5f06ecc25b6c": {
         "verdict": "drop",
-        "reason": "Embeddings API in general, not about managed resources.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "Embeddings support is a different, older capability.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "video/NE7NIjpkX3c#0@a90c113e7663d347": {
         "verdict": "keep",
-        "reason": "Shows extensions running in a sandbox on Microsoft AI resources without the partner managing models.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "Shows running Copilot extensions on Microsoft AI resources without managing models or deployments.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "video/NE7NIjpkX3c#1@a90c113e7663d347": {
-        "verdict": "drop",
-        "reason": "Too general about shared infrastructure to tie it to the AI resources feature.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "verdict": "keep",
+        "reason": "Explains partners reaching LLMs through Microsoft's shared infrastructure; borderline because the text is general.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "video/QCo-uIfPs9g#9@42af5f0eb0b83cbd": {
         "verdict": "keep",
-        "reason": "Shows managed resource authorization that removes the need for a custom Azure subscription.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "Announces managed resource authorization, which removes the need for partners' own Azure subscriptions.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "video/ytYKvn2MiGs#12@a0ff1c570b9986ff": {
         "verdict": "keep",
-        "reason": "Introduces managed shared AI resources so partners don't need their own Azure OpenAI accounts.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "Describes the managed, shared AI resources that remove the need for partners' own Azure OpenAI accounts.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "video/ytYKvn2MiGs#13@a0ff1c570b9986ff": {
         "verdict": "drop",
-        "reason": "The AI credit currency is a different governance concept.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "AI credit currency is a different governance concept.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "video/ytYKvn2MiGs#14@a0ff1c570b9986ff": {
         "verdict": "drop",
-        "reason": "Operational limits on AI credits are a different governance mechanism.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "Fair-use operational limits for AI credits are a different governance capability.",
+        "at": "2026-12-21T00:43:52.382Z"
       },
       "video/ytYKvn2MiGs#15@a0ff1c570b9986ff": {
         "verdict": "drop",
-        "reason": "Quota entitlements are a different capacity model.",
-        "at": "2026-12-18T01:01:37.782Z"
+        "reason": "AI quota entitlements are a different licensing capability.",
+        "at": "2026-12-21T00:43:52.382Z"
       }
     },
     "577878": {

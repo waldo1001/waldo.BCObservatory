@@ -12,7 +12,7 @@ review:
   at: "2026-12-18T01:07:23.554Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -859,6 +859,7 @@ links:
     - video/pjML7lXSsd0
     - video/rSGCNMIBcpc
   posts:
+    - post/gerardorenteria-blog/14585
     - post/thinkaboutit-be/8393
     - post/yzhums-com/73165
   guidelines: []
@@ -897,7 +898,7 @@ coverage:
   learn: 258
   code: 523
   video: 7
-  blog: 2
+  blog: 3
   guideline: 0
 bc_forms:
   - 1
@@ -1506,6 +1507,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9311 Withholding Tax for Employee](../../../changes/bcapps/9311.md) (code change): "Withholding tax support for employee transactions has been added"
 - [#9341 [main][Change Request] Page 8901 - Add empty "layout" to the RoleCenter](../../../changes/bcapps/9341.md) (code change): "Empty layout section added to the Finance Manager Role Center"
 - [#9391 [Master] - Slice 616928: [Expense Management] [App part] Expense Managements Travel Requisitions 💸](../../../changes/bcapps/9391.md) (code change): "Expense Management adds travel requisition support: new API pages"
+- [New Application Ideas of Dynamics 365 Business Central (2026 MAR)](../../../posts/gerardorenteria-blog/14585.md) (community post): "Finance ideas include closing retained earnings by business unit and adding subscription contracts"
 - [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?](../../../posts/thinkaboutit-be/8393.md) (community post): "new features in finance (cross-environment master data management, fixed asset journal approvals"
 - [Business Central 2026 release wave 1 (BC28.1): Expense Management module (Manage employee expenses)](../../../posts/yzhums-com/73165.md) (community post): "new native Expense Management module that enables employees to create, submit, and track expense reports"
 - [Introducing: Withholding Taxes (2026 release wave 1)](../../../videos/d4mYltz4Zwg.md) (video): "Withholding Tax Posting Groups Configuration; Vendor Withholding Tax Enablement"

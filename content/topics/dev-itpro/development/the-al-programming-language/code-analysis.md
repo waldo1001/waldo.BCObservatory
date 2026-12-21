@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3ee08ce36ed002f91ed98ef858f5a1924674bfb16cf4f0159250341b35e40911
@@ -84,13 +84,11 @@ links:
     - video/lH2Z4xfdhmY
   posts:
     - post/gerardorenteria-blog/11565
+    - post/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122
     - post/stefanmaron-com/https-stefanmaron-com-posts-introducing-alcops--dd54d0b34f
     - post/vondervoort-be/24
   guidelines: []
   changes:
-    - change/al-go/2257
-    - change/al-go/2283
-    - change/al-go/2300
     - change/al-go/2323
     - change/al-go/2330
     - change/al-go/2331
@@ -127,7 +125,7 @@ coverage:
   learn: 7
   code: 0
   video: 1
-  blog: 3
+  blog: 4
   guideline: 0
 bc_forms: []
 member_hash: 3ee08ce36ed002f91ed98ef858f5a1924674bfb16cf4f0159250341b35e40911
@@ -154,12 +152,9 @@ Path: [Development](../../development.md) > [The AL programming language](../the
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#2257 Test Result Analyzer fails if no stack trace is available](../../../../changes/al-go/2257.md) (code change): "Test Result Analyzer to handle XML elements without stack traces"
-- [#2283 Fix issue 2267: appsourcecop.json is not created for testapps](../../../../changes/al-go/2283.md) (code change): "AppSourceCop analyzer was applied to test apps but configuration file"
-- [#2300 Make failOn: newWarning work with workspace compilation](../../../../changes/al-go/2300.md) (code change): "failOn: newWarning setting now detects newly introduced AL compiler warnings"
-- [#2323 Fix enableCodeAnalyzersOnTestApps not disabling customCodeCops in workspace compilation](../../../../changes/al-go/2323.md) (code change): "Fix enableCodeAnalyzersOnTestApps not disabling customCodeCops in workspace compilation"
-- [#2330 Emit valid SARIF URIs for AL code analysis paths containing spaces](../../../../changes/al-go/2330.md) (code change): "Emit valid SARIF URIs for AL code analysis paths containing spaces"
-- [#2331 Support trackALAlertsInGitHub for workspace compilation build path](../../../../changes/al-go/2331.md) (code change): "Support trackALAlertsInGitHub for workspace compilation build path"
+- [#2323 Fix enableCodeAnalyzersOnTestApps not disabling customCodeCops in workspace compilation](../../../../changes/al-go/2323.md) (code change): "Workspace compilation now correctly disables custom code analyzers when enableCodeAnalyzersOnTestApps is false"
+- [#2330 Emit valid SARIF URIs for AL code analysis paths containing spaces](../../../../changes/al-go/2330.md) (code change): "ProcessALCodeAnalysisLogs now properly URI-encodes file paths with spaces in SARIF output"
+- [#2331 Support trackALAlertsInGitHub for workspace compilation build path](../../../../changes/al-go/2331.md) (code change): "AL-Go now produces error log files during workspace compilation when GitHub code scanning alerts"
 - [#2402 Move Copilot review engine into AL-Go](../../../../changes/al-go/2402.md) (code change): "New SetupBCQuality action installs and filters the BCQuality plugin"
 - [#10086 Make AA0194 an error in the base ruleset](../../../../changes/bcapps/10086.md) (code change): "Make AA0194 an error in the base ruleset"
 - [#10251 Ruleset hardening: promote 5 rules from Warning to Error](../../../../changes/bcapps/10251.md) (code change): "Five analyzer rules were promoted back to Error by removing their overrides"
@@ -183,6 +178,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#273 knowledge(style): SetFilter date operands as replacement values; product name via ProductName](../../../../changes/bcquality/273.md) (code change): "Two new code style rules guide developers to use replacement values"
 - [#54 Emit human-readable domain label on review findings](../../../../changes/bcquality/54.md) (code change): "BCQuality review leaves now set an optional human-readable domain label"
 - [AL Language extension for Microsoft Dynamics 365 Business Central version 16.2.1869542 (New version)](../../../../posts/gerardorenteria-blog/11565.md) (community post): "Analyzer rule additions validate field classifications (AS0138, AS0139, PTE0026)"
+- [BC Code Intelligence: Your New VS Code AI Development Partner](../../../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122.md) (community post): "code quality; performance optimization; security; testing; alguidelines"
 - [Introducing ALCops — LinterCop's Next Chapter](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-introducing-alcops--dd54d0b34f.md) (community post): "splits code analysis into six domain-specific analyzers"
 - [Rethinking LinterCop: Preparing for the Next Chapter](../../../../posts/vondervoort-be/24.md) (community post): "code analyzer for AL, faces architectural limitations that require fundamental redesign"
 - [What’s New: Data Search Improvements (For Developers) (2024 release wave 2)](../../../../videos/lH2Z4xfdhmY.md) (video): "al development; set filter method; double and operator"

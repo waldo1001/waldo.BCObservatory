@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -352,6 +352,7 @@ links:
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-7756402263170151476--0af9b880b1
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-83-record-isdirty--62bcf5d8a3
     - post/thinkaboutit-be/7609
+    - post/yzhums-com/22831
     - post/yzhums-com/31884
     - post/yzhums-com/64478
     - post/yzhums-com/70625
@@ -360,9 +361,9 @@ links:
   changes:
     - change/bcapps/10255
     - change/bcapps/10486
+    - change/bcapps/12634
     - change/bcapps/13999
     - change/bcapps/7938
-    - change/bcapps/9168
     - change/bcquality/203
     - change/bcquality/228
 learn_toc_path:
@@ -384,7 +385,7 @@ coverage:
   learn: 56
   code: 24
   video: 1
-  blog: 14
+  blog: 15
   guideline: 0
 bc_forms:
   - 16
@@ -462,9 +463,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10255 Add expense activity history foundation](../../../../changes/bcapps/10255.md) (code change): "New append-only activity log table records expense report lifecycle events"
 - [#10486 [Quality Management] Use Bin code selection for transfer disposition in workflow response](../../../../changes/bcapps/10486.md) (code change): "The Quality Management transfer disposition now uses the bin"
+- [#12634 Migrate Questionnaire Management off XML DOM Management](../../../../changes/bcapps/12634.md) (code change): "Questionnaire management migrates from DotNet XML DOM to native AL XML types"
 - [#13999 Intrastat export XML performance improvement](../../../../changes/bcapps/13999.md) (code change): "buffers Data Exch. Field rows in memory and reads from the temporary table instead of querying the database"
 - [#7938 Bugs/632378 make quality inspection gen rule warning actionable](../../../../changes/bcapps/7938.md) (code change): "making the Quality Management inspection generation rule warning actionable"
-- [#9168 [QM] Fix internal put-away from Quality Inspection sourcing wrong bin](../../../../changes/bcapps/9168.md) (code change): "Internal put-away disposition from Quality Inspection now resolves the source bin"
 - [#203 knowledge(data-modeling): Prices Including VAT decides the basis of sales/purchase/service line amounts](../../../../changes/bcquality/203.md) (code change): "Prices Including VAT header flag affects the basis of line amount fields in sales, purchase, and service documents"
 - [#228 Knowledge: isolated events, FilterGroup scope, BLOB CalcFields and stream text encoding](../../../../changes/bcquality/228.md) (code change): "Call CalcFields on a BLOB before reading its stream"
 - [How to Work with JSON in Business Central’s AL Code](../../../../posts/aardvarklabs-blog/1826.md) (community post): "working with JSON in Business Central AL involves understanding JSON structures; parse incoming JSON data"
@@ -477,10 +478,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [How to Group and Consolidate General Journal Lines Using Query Object in Business Central.](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-7756402263170151476--0af9b880b1.md) (community post): "consolidate General Journal Lines in Business Central using Query Objects"
 - [BC Friday Tips #83 Check Whether a Record Has Changed](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-83-record-isdirty--62bcf5d8a3.md) (community post): "Record.IsDirty() method detects whether a record has been modified"
 - [Introducing AL Table Visualizer: An Interactive ER Diagram for Your Business Central Tables](../../../../posts/thinkaboutit-be/7609.md) (community post): "generates interactive ER diagrams from Business Central table definitions"
+- [Dynamics 365 Business Central: How to set/validate field values by their text names (Using Codeunit 701 “Data Type Management”)](../../../../posts/yzhums-com/22831.md) (community post): "set and validate field values by their text names in Business Central using Codeunit 701"
 - [Dynamics 365 Business Central: Quickly get next Sequence/Entry Number (without using FindLast -> Entry No. + 1)](../../../../posts/yzhums-com/31884.md) (community post): "retrieve the next sequence or entry number for ledger tables in Business Central"
 - [Dynamics 365 Business Central: How to quickly check if a field is a primary key field](../../../../posts/yzhums-com/64478.md) (community post): "how to check in AL whether a field belongs to a table's primary key"
 - [Dynamics 365 Business Central: How to check whether a field is a Normal field via AL (IsNormalField)](../../../../posts/yzhums-com/70625.md) (community post): "IsNormalField method in Codeunit 423 to determine whether a field"
-- [Business Central 2026 release wave 2 (BC29): New “Recent Record” virtual table (2000000174)](../../../../posts/yzhums-com/76509.md) (community post): "Recent Record virtual table tracks records most recently accessed by the current user"
+- [Business Central 2026 release wave 2 (BC29): New “Recent Record” virtual table (2000000174)](../../../../posts/yzhums-com/76509.md) (community post): "Virtual table 2000000174 tracks the records most recently accessed by the current user"
 - [What's New: Server and Database - A Faster Data Stack (2023 release wave 2)](../../../../videos/a1LQ3-SCtPE.md) (video): "New companion table schema for table extensions"
 
 ## Business Central pages and reports

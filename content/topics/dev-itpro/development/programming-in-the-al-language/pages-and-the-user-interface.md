@@ -12,7 +12,7 @@ review:
   at: "2026-12-11T01:08:02.861Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -317,9 +317,7 @@ links:
     - topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/developing-for-the-business-central-mobi
   localizations: []
   videos:
-    - video/iHgaNJucyvI
     - video/ugHFHtSxTlw
-    - video/Z0K38pXvjWk
   posts:
     - post/demiliani-com/12498
     - post/gerardorenteria-blog/12961
@@ -358,7 +356,7 @@ children:
 coverage:
   learn: 69
   code: 0
-  video: 3
+  video: 1
   blog: 12
   guideline: 0
 bc_forms: []
@@ -430,8 +428,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2025 wave 2 (BC27): Support for new ExtendedDataType value: Document (display/preview a PDF as a portrait image in FactBox)](../../../../posts/yzhums-com/68077.md) (community post): "ExtendedDataType value called Document for Media and MediaSet fields, enabling portrait-oriented content like PDFs to be displayed"
 - [Dynamics 365 Business Central: Add a calculator to the sales order page](../../../../posts/yzhums-com/74975.md) (community post): "Control add-ins are inserted into pages using the usercontrol keyword"
 - [Dynamics 365 Business Central: How to add a Signature Pad to the Sales Order page (Capture and Save Customer Signatures)](../../../../posts/yzhums-com/75073.md) (community post): "Adding a signature pad to the Sales Order page in Business Central using control add-in objects"
-- [What's new: Add existing table fields to pages (2023 release wave 2)](../../../../videos/iHgaNJucyvI.md) (video): "Add existing table fields to pages; Enhanced field discovery with tooltips"
 - [Business Central Under the Hood episode 7: Designing Business Central's UI, From Concept To Code](../../../../videos/ugHFHtSxTlw.md) (video): "ui design; user experience; ux; design process; fluent design language; figma"
-- [Business Central: ToolTip Property Now Available on Pages](../../../../videos/Z0K38pXvjWk.md) (video): "ToolTip property on page objects; Action tooltip inheritance"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

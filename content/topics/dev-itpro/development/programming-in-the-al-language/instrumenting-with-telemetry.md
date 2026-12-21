@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.034Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -95,6 +95,7 @@ links:
     - video/sk5CaXnvvng
   posts:
     - post/demiliani-com/17710
+    - post/katson-com/5556
     - post/waldo-be/317845
   guidelines: []
   changes:
@@ -118,7 +119,7 @@ coverage:
   learn: 8
   code: 0
   video: 4
-  blog: 2
+  blog: 3
   guideline: 0
 bc_forms: []
 member_hash: 700c86efba6976ff1f579dab7d994f43d63ff87525ee22bc8315bb5d045228dd
@@ -175,7 +176,7 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#2392 AL-Go Telemetry Enhancements: repository fork and hosting information](../../../../changes/al-go/2392.md) (code change): "AL-Go telemetry now captures whether a repository is a fork and its GitHub hosting type"
+- [#2392 AL-Go Telemetry Enhancements: repository fork and hosting information](../../../../changes/al-go/2392.md) (code change): "AL-Go telemetry now captures whether a repository is a fork"
 - [#2395 Prevent workflow telemetry failures from failing the workflow](../../../../changes/al-go/2395.md) (code change): "WorkflowPostProcess telemetry failures no longer cause the entire workflow to fail"
 - [#12432 [AB#647643] Retain remote files and safely retire verified local references](../../../../changes/bcapps/12432.md) (code change): "Removes unused deletion telemetry and updates the README configuration guidance"
 - [#14812 Fix report filename pattern identity metadata (AB#661303)](../../../../changes/bcapps/14812.md) (code change): "identity metadata with DataCaptionFields and FieldGroups to provide descriptive display"
@@ -184,6 +185,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9094 Add shared CompanyMetadata data source for report layouts](../../../../changes/bcapps/9094.md) (code change): "shared CompanyMetadata data source is now available for report layouts"
 - [#9949 [Bug 645022] UI improvements for report themes and header/footers (composite layout)](../../../../changes/bcapps/9949.md) (code change): "Telemetry no longer includes the raw user-entered layout description"
 - [Copilot Quota and AI consumption in Business Central.](../../../../posts/demiliani-com/17710.md) (community post): "telemetry signals 0000LT4 and RT0055 track consumption"
+- [Copilots & Agents for BC #3: The Agenda Won’t Build Itself](../../../../posts/katson-com/5556.md) (community post): "AI usage requires cost monitoring through token counting and telemetry tracking"
 - [Handling Business Central Telemetry like a boss: iFacto Telemetry – Pt. 3](../../../../posts/waldo-be/317845.md) (community post): "extends Business Central's built-in telemetry capabilities by adding custom events to track missing indexes"
 - [What's Cooking in Business Central: Financial Reporting Enhancements (part 2): Telemetry](../../../../videos/b54ehH4AlFA.md) (video): "Financial Report Creation Telemetry; Row Definition Telemetry; Column Definition Telemetry"
 - [Business Central Under the Hood episode 5: How To Make Your AL Code Super Fast](../../../../videos/lpwDSdEJrIQ.md) (video): "telemetry; performance testing; Telemetry monitoring for long-running queries"

@@ -6,7 +6,7 @@
   "title": "StefanMaron/MSDyn365BC.Sandbox.Code.History w1-28 (BC28)",
   "url": "https://github.com/StefanMaron/MSDyn365BC.Sandbox.Code.History/tree/w1-28",
   "published_at": null,
-  "state": "extracted",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -38,19 +38,19 @@
       }
     },
     "linked": {
-      "at": "2026-12-20T00:30:21.475Z",
+      "at": "2026-12-21T00:37:23.078Z",
       "graph": {
         "major": "28",
         "written": true,
-        "edges": 10875,
+        "edges": 10876,
         "unresolved": 1255,
         "key": "1:8ee3d6ba8dd0:apps:7ef7110d",
-        "ms": 853980
+        "ms": 1232462
       },
       "graph_key": "1:8ee3d6ba8dd0:apps:7ef7110d"
     },
     "published": {
-      "at": "2026-12-20T00:30:21.477Z"
+      "at": "2026-12-21T00:37:23.080Z"
     }
   },
   "input_hash": "a6ed6d4ea18288544a46e4f224b8cb768792ec66:x5:c007a153a",
@@ -63,5 +63,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "a6ed6d4ea18288544a46e4f224b8cb768792ec66"
+  "output_hash": "392124dcc1c1e9864ac795fd0bd44b6942022f8139461605895b4be4fca0ad18"
 }

@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/15177",
+  "input_hash": "6a0ef3983a050ff5b51f1b4ce1aad6128a1c5368dff99a72ef9b6ed8a66fb4f0",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-21T00:46:42.085Z",
+  "issues": [
+    "Description says all four Role Centers use the same launcher codeunit; five page entry points include the G/L Account Card.",
+    "Page omits that the legacy FI BaseApp implementation is obsoleted under CLEAN30."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.029454,
+    "changes_in_call": 6
+  }
+}

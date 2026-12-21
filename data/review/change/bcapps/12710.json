@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/12710",
+  "input_hash": "f3426068781a13100f220e4e5f8451107c46eda7b5db70ffcf79243a5c5e82aa",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-21T00:46:29.481Z",
+  "issues": [
+    "Summary and key points match the description and the 17 removed ES files. Refactor with no behaviour change is supported."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.023291,
+    "changes_in_call": 6
+  }
+}

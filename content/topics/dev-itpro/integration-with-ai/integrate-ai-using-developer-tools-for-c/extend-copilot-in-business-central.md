@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:18:27.474Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -143,7 +143,6 @@ links:
   posts:
     - post/aardvarklabs-blog/1816
     - post/aardvarklabs-blog/2759
-    - post/nataliekarolak-com/3653
     - post/thinkaboutit-be/8204
   guidelines: []
   changes:
@@ -161,7 +160,7 @@ coverage:
   learn: 15
   code: 0
   video: 5
-  blog: 4
+  blog: 3
   guideline: 0
 bc_forms: []
 member_hash: 2ff560236f34656dcd4015f51cfddab4d5ae4484d1dfe47d2ddcd8d76f8788c0
@@ -209,7 +208,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#229 Knowledge: Community Copilot domain (System.AI features) and review skill](../../../../changes/bcquality/229.md) (code change): "Community Copilot articles with good and bad samples: capability registration on install"
 - [Creating Data Driven Text with AI in Business Central](../../../../posts/aardvarklabs-blog/1816.md) (community post): "build a Copilot in Business Central that generates personalized reminder text for overdue customer balances"
 - [Using CoPilot to Upgrade Service Notes for Invoices in Business Central AL](../../../../posts/aardvarklabs-blog/2759.md) (community post): "implementing a Copilot prompt dialog that generates formatted HTML summaries"
-- [Docs: What’s new in BC 27 for developers](../../../../posts/nataliekarolak-com/3653.md) (community post): "improved Copilot integration; Summary system part customization for Copilot"
 - [Quick Tip: What’s in Business Central Update 28.5?](../../../../posts/thinkaboutit-be/8204.md) (community post): "Developers can now build Copilot extensions using Microsoft-managed Azure OpenAI resources"
 - [Business Central Under the Hood episode 1: Developing AI in Business Central](../../../../videos/jdevJbGgB-k.md) (video): "Few-shot learning prompting technique; Chain of Thought prompting; Function calling"
 - [What's New: Designing and Developing Generative AI Experiences for Your Apps (2023 Release Wave 2)](../../../../videos/lNASlydCidI.md) (video): "Azure OpenAI Text Completion; Azure OpenAI Chat Completions; Embeddings with Azure OpenAI"

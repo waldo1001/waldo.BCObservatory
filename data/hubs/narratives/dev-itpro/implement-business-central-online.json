@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013355
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-21T00:47:49.947Z",
+    "verdict": "approve",
+    "issues": [
+      "The suggested reading order in the overview (lifecycle guide first, then the process planning guide, then the subtopics) is the writer's own advice, not something the sources say. It's reasonable and harmless.",
+      "The Prepare Business Central key point leaves out the Recommended Apps extension for partners, which that subtopic's summary includes. The onboarding key point mentions recommended apps, so this is only a minor gap."
+    ],
+    "input_hash": "210c3dae28a7c9295e0625d6cfb7c43fa45eb48a3c1353bfc1318712092491b6",
+    "cost_usd": 0.041583999999999996
   }
 }

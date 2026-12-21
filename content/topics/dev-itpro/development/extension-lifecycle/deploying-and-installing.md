@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -78,20 +78,14 @@ links:
     - video/JKsLjwSh0SQ
     - video/xr8C3c6WhOI
   posts:
-    - post/aardvarklabs-blog/4023
     - post/demiliani-com/12422
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2501623073598492643--ce507d65a8
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-85-schedule-pte-extension-updates--b3aee1ab46
-    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-introducing-bc-mission-control--6418abfaea
-    - post/yzhums-com/69809
     - post/yzhums-com/69918
-    - post/yzhums-com/76570
   guidelines: []
   changes:
-    - change/al-go/2376
     - change/al-go/2407
     - change/al-go/2465
-    - change/bcapps/10046
     - change/bcapps/11065
     - change/bcapps/12626
     - change/bcapps/13558
@@ -107,7 +101,7 @@ coverage:
   learn: 6
   code: 0
   video: 3
-  blog: 8
+  blog: 4
   guideline: 0
 bc_forms: []
 member_hash: 659e40a27cf83dd47d095cf06e5ddc91324a34d494c1df16216ce90809e92d5d
@@ -151,22 +145,16 @@ For publishers and resellers, one page covers maintaining Marketplace apps and p
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#2376 fix: modified files with umlauts](../../../../changes/al-go/2376.md) (code change): "Incremental build detection now finds project and app paths that contain umlauts"
 - [#2407 Enable AL-Go for GitHub on GitHub Enterprise Cloud with data residency](../../../../changes/al-go/2407.md) (code change): "AL-Go for GitHub now supports GitHub Enterprise Cloud with dynamic host resolution"
 - [#2465 De-duplicate library app dependencies when delivering app source apps.](../../../../changes/al-go/2465.md) (code change): "AL-Go now removes duplicate library app dependencies when delivering app source apps"
-- [#10046 Obsolete objects and add deprecation notices for PTE upload/install in Extension Management](../../../../changes/bcapps/10046.md) (code change): "Legacy SaaS PTE upload actions, pages, public codeunit methods are marked pending obsolete"
 - [#11065 Open installation status after AppSource install failure](../../../../changes/bcapps/11065.md) (code change): "Failed AppSource installations now display a prompt to open installation status"
 - [#12626 Fix AppSource product details opening in write transactions](../../../../changes/bcapps/12626.md) (code change): "Changed from Page.RunModal() to Page.Run() to avoid write transaction conflicts"
 - [#13558 Add logging table management during installation and upgrade processes](../../../../changes/bcapps/13558.md) (code change): "Add logging table management during installation and upgrade processes"
 - [#14619 [Fabric] Fix installation with an existing upgrade tag](../../../../changes/bcapps/14619.md) (code change): "Fabric installation now guards the database upgrade tag insert to prevent duplicate-key errors"
-- [Automate Business Central Extension Deployment with PowerShell and the Admin API](../../../../posts/aardvarklabs-blog/4023.md) (community post): "script handles dependency resolution by extracting metadata from .app files"
 - [Dynamics 365 Business Central on-premises: accessing embedded in-app resources from runtime packages.](../../../../posts/demiliani-com/12422.md) (community post): "Extensions can declare resource folders using the resourceFolders property in app.json"
 - [How I Recreated the Extension Upload Experience in Business Central](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2501623073598492643--ce507d65a8.md) (community post): "The PTE Extension Management app provides an upload page with deployment scheduling"
 - [BC Friday Tips #85 Schedule PTE Extension Updates from the Admin Centre](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-85-schedule-pte-extension-updates--b3aee1ab46.md) (community post): "Business Central automatically deploys extensions during the scheduled window"
-- [Introducing BC Mission Control](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-introducing-bc-mission-control--6418abfaea.md) (community post): "extension deployment, and app updates"
-- [Dynamics 365 Business Central: Make sure to generate the permission set file before installing your extension](../../../../posts/yzhums-com/69809.md) (community post): "production deployments will fail validation if permissions are missing"
 - [Dynamics 365 Business Central: Cancelling a scheduled PTE update install (Next Major/Next Minor)](../../../../posts/yzhums-com/69918.md) (community post): "cancelling a scheduled app update when deploying to the next version"
-- [Business Central 2026 release wave 2 (BC29): Retained DEV extensions (DEV extensions remain installed during environment update)](../../../../posts/yzhums-com/76570.md) (community post): "DEV extensions published from VS Code are no longer uninstalled"
 - [How I reduced my on-prem pipeline from 138 to 17 builds of Business Central](../../../../videos/gGgIx5EOXTE.md) (video): "on-prem; runtime apps; emit version; pipeline optimization"
 - [What's New in AL: Dependency Publishing (2024 release wave 2)](../../../../videos/JKsLjwSh0SQ.md) (video): "Dependency Publishing Options - Default"
 - [What's New : AL-Go for GitHub on Quality and Testability (2025 release wave 1)](../../../../videos/xr8C3c6WhOI.md) (video): "Exclude Apps by ID During Deployment"

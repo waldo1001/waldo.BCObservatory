@@ -6,12 +6,12 @@ summary: "Implementing Business Central online: planning guides, the Success by 
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-21T00:47:49.947Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -384,7 +384,7 @@ narrative: generated
 
 > Implementing Business Central online: planning guides, the Success by Design lifecycle, initial setup and add-in deployment, user onboarding tools for partners, and data migration from on-premises and other systems. It answers how to plan, prepare, onboard and migrate to the cloud.
 
-Path: Implement Business Central online · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: Implement Business Central online · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

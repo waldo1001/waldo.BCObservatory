@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/15551",
+  "input_hash": "ad19c92ab169356fc28e9a5bae5946ca8b1f1aec09e8a18041ab9c968a281159",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-21T00:46:42.085Z",
+  "issues": [
+    "Key point 4 says production environments automatically create certificates; in fact the user is prompted when choosing Next with a new client secret, and the default answer is No."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.029454,
+    "changes_in_call": 6
+  }
+}

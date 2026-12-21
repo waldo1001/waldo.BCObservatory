@@ -6,12 +6,12 @@
   "systems_joined": [
     "finance"
   ],
-  "summary": "Invoice discount test for the Spanish localization is fixed to resolve validation failures in purchase invoice scenarios.",
+  "summary": "Fixes a failing invoice discount validation in the ES localization for 29.x by changing the Purchase Alloc. Acc. Mgt. codeunit and updating the ES purchase invoice tests.",
   "key_points": [
-    "Addresses invoice discount test failures in Spanish purchase order processing",
-    "Adds comprehensive test coverage for invoice discount calculations",
-    "Affects the allocation account management for purchases",
-    "Specific to ES localization layer"
+    "Tracks an autodetected failed BCApps validation for release 29.x",
+    "Changes ES Purchase Alloc. Acc. Mgt. codeunit 2679",
+    "Updates ES ERM Purchase Invoice test codeunit",
+    "Specific to the ES localization layer"
   ],
   "change_kind": "fix",
   "behavior_change": false,

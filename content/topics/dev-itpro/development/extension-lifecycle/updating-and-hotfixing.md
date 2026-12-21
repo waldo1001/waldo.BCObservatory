@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -80,6 +80,7 @@ links:
     - post/yzhums-com/69918
   guidelines: []
   changes:
+    - change/al-go/2327
     - change/bcapps/13558
     - change/bcapps/14616
     - change/bcquality/210
@@ -140,6 +141,7 @@ Start with the lifecycle page for the overall model. Then read the upgrade page 
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#2327 Add doNotPerformUpgrade setting and enhance upgrade warning messages](../../../../changes/al-go/2327.md) (code change): "New doNotPerformUpgrade boolean setting allows users to bypass the upgrade phase"
 - [#13558 Add logging table management during installation and upgrade processes](../../../../changes/bcapps/13558.md) (code change): "The install and upgrade codeunits were changed to set this up"
 - [#14616 [MCP] Repair orphaned configuration tools during upgrade](../../../../changes/bcapps/14616.md) (code change): "Repair orphaned configuration tools during upgrade"
 - [#210 knowledge(upgrade): upgrade code must not use ChangeCompany](../../../../changes/bcquality/210.md) (code change): "upgrade code must not use ChangeCompany. New quality rule and knowledge article prevent upgrade code from using ChangeCompany"

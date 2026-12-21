@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:55:18.690Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -102,8 +102,7 @@ links:
     - topic/dev-itpro/development/development-environment
     - topic/dev-itpro/development/development-environment/configure-the-development-environment/json-files
   localizations: []
-  videos:
-    - video/TY82NR2hGEg
+  videos: []
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-8858724149942666914--7e2682363b
     - post/yzhums-com/64148
@@ -119,7 +118,7 @@ children:
 coverage:
   learn: 10
   code: 0
-  video: 1
+  video: 0
   blog: 2
   guideline: 0
 bc_forms: []
@@ -169,7 +168,6 @@ Start with the AL Language extension configuration page to learn the available s
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Business Central is transitioning to .NET 10](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-8858724149942666914--7e2682363b.md) (community post): "AL Language extension requires .NET 10 and now uses"
-- [How to connect to Dynamics 365 Business Central On-Premises in VS Code (Use the On-Premises version for customization)](../../../../posts/yzhums-com/64148.md) (community post): "configure VS Code to connect to a Business Central On-Premises environment"
-- [What's New: Business Central Developer Tools (2023 release wave 2)](../../../../videos/TY82NR2hGEg.md) (video): "AL language extension; pre-release versions; linux support; wsl; namespaces"
+- [How to connect to Dynamics 365 Business Central On-Premises in VS Code (Use the On-Premises version for customization)](../../../../posts/yzhums-com/64148.md) (community post): "configure VS Code to connect to a Business Central On-Premises environment for AL development"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

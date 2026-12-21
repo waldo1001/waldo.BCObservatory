@@ -8,11 +8,11 @@
   ],
   "summary": "The Sales Order Agent now fails fast and shows a clear error after the first technical item search failure rather than repeating failed readiness checks for each item.",
   "key_points": [
-    "Session-local failure state prevents repeated technical errors during item searches",
-    "Users receive immediate technical error message directing them to retry later or contact support",
-    "Agent instructions updated to request assistance instead of reporting items as missing",
-    "Failure state resets during task initialization allowing retries on reinitialization",
-    "No schema changes; existing no-result handling and five-minute polling remain intact"
+    "After the first technical item-search failure, later searches in the same session fail immediately",
+    "Error message advises retrying later or contacting an administrator; original call stack kept in telemetry",
+    "Agent instructions updated to request assistance instead of reporting unchecked items as missing",
+    "Failure state resets during task initialization so a reinitialized task can retry",
+    "No-result handling and five-minute readiness polling unchanged; no schema changes"
   ],
   "change_kind": "fix",
   "behavior_change": true,

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -62,6 +62,7 @@ links:
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-june-21-27-2026--a323467e2a
     - post/jeremyvyska-com/1449
     - post/nataliekarolak-com/3494
+    - post/yzhums-com/20603
   guidelines: []
   changes:
     - change/bcapps/11609
@@ -69,6 +70,7 @@ links:
     - change/bcapps/12078
     - change/bcapps/9700
     - change/bcquality/105
+    - change/bcquality/119
     - change/bcquality/128
     - change/bcquality/136
     - change/bcquality/147
@@ -93,7 +95,7 @@ coverage:
   learn: 4
   code: 0
   video: 0
-  blog: 3
+  blog: 4
   guideline: 0
 bc_forms: []
 member_hash: ba956ebb86ef285878ddc0a53474259a24c07dfcd7d43b7bbd61833d0d693b78
@@ -140,8 +142,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12078 [29.x]Reduce allocations in the "Export to Execl" scenario (#11870)](../../../../../changes/bcapps/12078.md) (code change): "Reuses the default CellDecorator instead of creating new instances for each column-row combination"
 - [#9700 Rename TempCustomMigrationTableBuffer back to CustomMigrationTableBuffer](../../../../../changes/bcapps/9700.md) (code change): "Removes the Temp prefix that violated AA0237 on a non-temporary variable"
 - [#105 Promote validated community knowledge](../../../../../changes/bcquality/105.md) (code change): "Community AL best practice articles are promoted to Microsoft-endorsed knowledge"
+- [#119 Add batch-2 FP guards: sentence-case action captions + PK Get is transaction-cached](../../../../../changes/bcquality/119.md) (code change): "Action captions that express imperative commands should use sentence case"
 - [#128 knowledge: improve review precision from BCApps PR 10080 feedback](../../../../../changes/bcquality/128.md) (code change): "Two knowledge articles revised after maintainers gave thumbs-down feedback"
-- [#136 Add community knowledge: AL boolean operators do not short-circuit](../../../../../changes/bcquality/136.md) (code change): "AL boolean operators do not short-circuit"
+- [#136 Add community knowledge: AL boolean operators do not short-circuit](../../../../../changes/bcquality/136.md) (code change): "AL gives no short-circuit guarantee for and, or or xor"
 - [#147 ShowMandatory + OnQueryClosePage Check](../../../../../changes/bcquality/147.md) (code change): "Two new UI community knowledge articles with code examples demonstrate best practices"
 - [#193 Clarify locale-safe DateFormula Evaluate inputs](../../../../../changes/bcquality/193.md) (code change): "Clarify locale-safe DateFormula Evaluate inputs. Adds a Microsoft Style article"
 - [#225 Performance and style knowledge: compute Role Center headlines in the background; build client links with GetUrl](../../../../../changes/bcquality/225.md) (code change): "links into the running environment's client should come from GetUrl"
@@ -155,5 +158,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Weekly Review: Business Central AL Development – June 21–27, 2026](../../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-june-21-27-2026--a323467e2a.md) (community post): "Moving older AL apps to namespaces improves object clarity, reduces naming friction"
 - [BC Code Intelligence: Your New VS Code AI Development Partner](../../../../../posts/jeremyvyska-com/1449.md) (community post): "BC-specific guidance from 14 specialized AI experts covering architecture, coding, debugging, testing, security"
 - [How to write good tooltips as a BC developer](../../../../../posts/nataliekarolak-com/3494.md) (community post): "following patterns like starting with Specifies"
+- [Dynamics 365 Business Central: 5 ways to check whether a string starts or ends with specific text in AL](../../../../../posts/yzhums-com/20603.md) (community post): "StartsWith() and EndsWith() are the recommended standard methods for simple"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

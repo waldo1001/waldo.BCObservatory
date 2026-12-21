@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -109,10 +109,10 @@ links:
   posts:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-68-always-use-field-validation--cd6c5b4b3a
     - post/waldo-be/317951
+    - post/waldo-be/318335
     - post/yzhums-com/63559
     - post/yzhums-com/69356
     - post/yzhums-com/72250
-    - post/yzhums-com/72288
     - post/yzhums-com/74172
     - post/yzhums-com/74973
   guidelines: []
@@ -219,7 +219,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#8771 Add OnBeforeFilterRemovedSourceRecords integration event in Email Impl](../../../../changes/bcapps/8771.md) (code change): "Adds an OnBeforeFilterRemovedSourceRecords integration event with an IsHandled guard"
 - [#9077 [Quality Management] Bug 620326: Reset IsChangingStatus on handled Reopen/Finish early-exit](../../../../changes/bcapps/9077.md) (code change): "Quality Management's Reopen/Finish procedures now properly reset the IsChangingStatus flag"
 - [#9225 [Extensibility][SubscriptionBilling]: Make usage data billing filtering extensible in SetUsageDataBillingFilters](../../../../changes/bcapps/9225.md) (code change): "Added OnAfterSetUsageDataBillingFilters integration event for extensibility"
-- [#9637 [Event Requests] Add integration events across base app and SMTP module](../../../../changes/bcapps/9637.md) (code change): "adding new integration events or extra parameters on existing ones"
+- [#9637 [Event Requests] Add integration events across base app and SMTP module](../../../../changes/bcapps/9637.md) (code change): "Ten partner event requests were implemented adding new integration events"
 - [#9950 [Master] - Bug 645038 Withholding Tax entries from a previous posting preview appear on unrelated documents (e.g. expense report)](../../../../changes/bcapps/9950.md) (code change): "Withholding Tax entries from a previous posting preview appear on unrelated documents"
 - [#139 knowledge(breaking-changes): adding a parameter to an event publisher is not a signature break](../../../../changes/bcquality/139.md) (code change): "Event subscribers bind to publishers by parameter name, not by position"
 - [#144 Avoid Public Event publisher](../../../../changes/bcquality/144.md) (code change): "event publishers local or internal instead of public"
@@ -231,11 +231,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#98 Add P0 event and interface compatibility knowledge](../../../../changes/bcquality/98.md) (code change): "Event parameter compatibility rules clarified: local/internal subscribers bind by name"
 - [BC Friday Tips #68 Always Use Field Validation](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-68-always-use-field-validation--cd6c5b4b3a.md) (community post): "Other apps can subscribe to field validation events in the extension model"
 - [Obsoleted and “no longer invoked” events in v26 Business Central](../../../../posts/waldo-be/317951.md) (community post): "82 obsoleted events from the legacy invoice posting system"
+- [Troubleshooting Series – Ep4 – Event Recorder](../../../../posts/waldo-be/318335.md) (community post): "Event Recorder captures events in order of execution with event type"
 - [Dynamics 365 Business Central: Save a document as a Word attachment (Attach as Word) – Customization](../../../../posts/yzhums-com/63559.md) (community post): "Event subscribers can hook into OnBeforeSaveReportAsPDF and OnBeforeSaveAttachment to modify the standard behavior"
 - [Dynamics 365 Business Central: How to automatically archive sales orders via AL (For example, Archive on Order Release)](../../../../posts/yzhums-com/69356.md) (community post): "subscribing to the release event and calling the ArchiveManagement codeunit"
 - [Dynamics 365 Business Central: How to set Company Badge (System Indicator) via AL Code – Automatically set Company Badge](../../../../posts/yzhums-com/72250.md) (community post): "subscribe to the GetSystemIndicator business event to set company badges programmatically"
-- [Dynamics 365 Business Central: How to display a custom Application Version (e.g., from W1 28.0 to YUN ZHU 28.0)](../../../../posts/yzhums-com/72288.md) (community post): "Subscribe to the GetApplicationVersion event in codeunit"
 - [Dynamics 365 Business Central: How to flow/pass custom field values from Sales Order to Production Order](../../../../posts/yzhums-com/74172.md) (community post): "Subscribe to standard events without modifying core codeunit logic"
-- [Dynamics 365 Business Central: How to add a setup to the Manual Setup (1875, List) page](../../../../posts/yzhums-com/74973.md) (community post): "Subscribe to the OnRegisterManualSetup event to add new"
+- [Dynamics 365 Business Central: How to add a setup to the Manual Setup (1875, List) page](../../../../posts/yzhums-com/74973.md) (community post): "Subscribe to the OnRegisterManualSetup event to add new manual setups to the Manual Setup page"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

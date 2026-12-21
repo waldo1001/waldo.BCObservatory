@@ -12,7 +12,7 @@ review:
   at: "2026-12-14T00:44:19.285Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -324,7 +324,6 @@ links:
     - video/qlFEdXPjX6A
   posts:
     - post/gerardorenteria-blog/10701
-    - post/nataliekarolak-com/3653
     - post/stefanmaron-com/https-stefanmaron-com-posts-al-language-tests-executable-spec--79efdf9030
   guidelines: []
 learn_toc_path:
@@ -341,7 +340,7 @@ coverage:
   learn: 45
   code: 0
   video: 1
-  blog: 3
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: dc77893b4664aae97ffd100f26ecf3c5de655899ad5186dcfe50dc0d23450399
@@ -399,7 +398,6 @@ Start with "Programming in AL" for the basics, then move to the statements and m
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [AL Language extension for Microsoft Dynamics 365 Business Central version 15.0.1433841 (New version)](../../../posts/gerardorenteria-blog/10701.md) (community post): "The AL Language extension version 15.0 introduces implicit conversion between Record and RecordRef"
-- [Docs: What’s new in BC 27 for developers](../../../posts/nataliekarolak-com/3653.md) (community post): "New AL methods for GUID creation, truncate operations, text manipulation"
 - [AL Language Tests: An Executable Spec for How BC Actually Behaves](../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-language-tests-executable-spec--79efdf9030.md) (community post): "executable specification of AL language behavior by running tests"
 - [What's New: AL Language (2025 release wave 2)](../../../videos/qlFEdXPjX6A.md) (video): "AL Language (2025 release wave 2). Topics: al language; allowing customizations; mask type"
 

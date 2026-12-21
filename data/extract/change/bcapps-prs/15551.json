@@ -8,11 +8,11 @@
   ],
   "summary": "Master Data Management certificate setup now requires password-protected certificates and allows Business Central to generate self-signed certificates for secure cross-environment synchronization.",
   "key_points": [
-    "Only password-protected certificates (.pfx files) are accepted; unencrypted private keys are rejected",
-    "Business Central can generate self-signed RSA 2048/SHA-256 certificates valid for one year",
-    "Generated certificate password is stored encrypted and never shown; only public certificate is downloaded",
-    "Production environments can automatically create certificates instead of using client secrets",
-    "Public certificates can be downloaded via new action on setup page and wizard link"
+    "Only password-protected .pfx certificates are accepted; a .pfx with a private key readable without a password is rejected",
+    "Business Central can create a self-signed RSA 2048/SHA-256 certificate valid for one year",
+    "The generated certificate's password is stored with SetEncrypted and never shown; only the public .cer is downloaded",
+    "In online production environments, choosing Next with a new client secret asks whether to create a certificate instead (default No)",
+    "New Download public certificate action on the setup page and link in the wizard; public part kept in Isolated Storage, no table field added"
   ],
   "change_kind": "feature",
   "behavior_change": true,

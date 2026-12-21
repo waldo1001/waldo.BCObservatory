@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:57:09.736Z"
   flags: []
 generated:
-  at: "2026-12-11T01:08:04.134Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -51,10 +51,12 @@ links:
   guidelines: []
   changes:
     - change/al-go/2304
-    - change/al-go/2327
-    - change/al-go/2343
+    - change/al-go/2334
     - change/al-go/2367
+    - change/al-go/2376
     - change/al-go/2382
+    - change/al-go/2451
+    - change/al-go/2460
 learn_toc_path:
   - Development
   - Get started
@@ -107,11 +109,13 @@ Start with the package page to see how to get the tools, then use the command-li
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#2304 Support framework-dependent (flat) AL Language extension layout](../../../../changes/al-go/2304.md) (code change): "Get-ALTool probes nested bin/win32 or bin/linux paths first"
-- [#2327 Add doNotPerformUpgrade setting and enhance upgrade warning messages](../../../../changes/al-go/2327.md) (code change): "AL-Go pipeline now supports skipping the upgrade phase"
-- [#2343 RunTests action](../../../../changes/al-go/2343.md) (code change): "RunTests action that runs tests with AlTool (al runtests)"
+- [#2304 Support framework-dependent (flat) AL Language extension layout](../../../../changes/al-go/2304.md) (code change): "AL-Go now supports framework-dependent AL Language extensions with flat internal layout"
+- [#2334 Handle app names with underscores correctly for reference documentation](../../../../changes/al-go/2334.md) (code change): "AL-Go now handles underscores in app names consistently with AlDoc"
 - [#2367 Enhance NuGet feed selection to support pre-release packages](../../../../changes/al-go/2367.md) (code change): "AL-Go now supports pre-release NuGet packages by adding an `-allowPrerelease` suffix"
-- [#2382 Fix dependency artifact pattern for branch names with glob-special characters](../../../../changes/al-go/2382.md) (code change): "Fixed a bug where dependency artifact downloads failed silently"
+- [#2376 fix: modified files with umlauts](../../../../changes/al-go/2376.md) (code change): "Incremental build detection now finds project and app paths that contain umlauts"
+- [#2382 Fix dependency artifact pattern for branch names with glob-special characters](../../../../changes/al-go/2382.md) (code change): "dependency artifact downloads failed silently when branch names contained special characters"
+- [#2451 Add missing settings to JSON schema](../../../../changes/al-go/2451.md) (code change): "AL-Go settings JSON schema now defines settings that were documented"
+- [#2460 Fix non-ASCII characters in generated release notes](../../../../changes/al-go/2460.md) (code change): "Release notes generation now preserves non-ASCII characters like umlauts"
 - [Dynamics 365 Business Central: using AL MCP Server from GitHub Copilot CLI.](../../../../posts/demiliani-com/13882.md) (community post): "AL MCP Server exposes AL development tools through the Model Context Protocol"
 - [Docs: What’s new in BC 28 for developers](../../../../posts/nataliekarolak-com/3995.md) (community post): "MCP tooling grows, including an Admin Center API MCP server usable from VS Code"
 - [Microsoft Ships an AL MCP Server. So Why Did I Build My Own?](../../../../posts/sshadows-dk/https-sshadows-dk-blog-bc-toolbox-vs-microsoft-mcp--e9364890ee.md) (community post): "Microsoft's AL MCP Server covers the writing half build, compile, publish, symbols"

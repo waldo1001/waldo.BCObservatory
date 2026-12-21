@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/14916",
+  "input_hash": "18f264b839f1149f37e29f57227811d5877f1f7a23d5a129ba388075d760c601",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-21T00:46:42.085Z",
+  "issues": [
+    "Summary inverts the bug: the title describes the faulty behavior (final invoice uses the item Gen. Prod. Posting Group on the prepayment deduction line), so the fix stops that rather than ensuring it.",
+    "Change touches 12 country/W1 layers, not necessarily all localization layers."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.029454,
+    "changes_in_call": 6
+  }
+}

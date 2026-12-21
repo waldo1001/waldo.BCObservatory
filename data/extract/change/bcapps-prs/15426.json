@@ -8,10 +8,9 @@
   ],
   "summary": "Resolved inconsistency in allocation accounts where purchase header and posted entry calculations were producing different results.",
   "key_points": [
-    "Fixes allocation account calculation logic in purchase posting",
-    "Aligns purchase header and posted entry allocation amounts",
-    "Updates Purchase Allocation Account Management codeunit",
-    "Adds comprehensive test coverage for E2E allocation account scenarios"
+    "Addresses inconsistent allocation account results between the purchase header and posted entries",
+    "Modifies Purchase Alloc. Acc. Mgt. (codeunit 2679) in the W1 and ES layers",
+    "Adds end-to-end allocation account tests in the W1, IT, NL and NO layers"
   ],
   "change_kind": "fix",
   "behavior_change": true,

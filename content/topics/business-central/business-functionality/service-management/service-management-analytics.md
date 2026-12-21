@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.716Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -328,7 +328,8 @@ links:
     - topic/business-central/business-functionality/service-management
     - topic/business-central/business-functionality/service-management/service-management-analytics/service-management-reports
   localizations: []
-  videos: []
+  videos:
+    - video/7v0jxCl_WR8
   posts: []
   guidelines: []
 learn_toc_path:
@@ -342,7 +343,7 @@ children:
 coverage:
   learn: 38
   code: 35
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -419,6 +420,12 @@ The Service management reports subtopic has 37 reference pages. They cover servi
 
 - [Service statistics](https://learn.microsoft.com/dynamics365/business-central/service-service-statistics): Get a quick overview of the contents and statistics of service documents such as orders, quotes, invoices, credit memos, service lines, and more.
   - In the observatory: [Page 5914 "Service Order Statistics"](../../../../objects/page/5914.md), [Page 5982 "Service Item Statistics"](../../../../objects/page/5982.md), [Page 5983 "Service Item Trendscape"](../../../../objects/page/5983.md), [Page 6032 "Service Shipment Statistics"](../../../../objects/page/6032.md), [Page 6033 "Service Invoice Statistics"](../../../../objects/page/6033.md), [Page 6034 "Service Credit Memo Statistics"](../../../../objects/page/6034.md)
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [What's New: Service Management Demo Data (2023 release wave 2)](../../../../videos/7v0jxCl_WR8.md) (video): "Service Hours Registration; Service Order Posting - Ship and Invoice"
 
 ## Business Central pages and reports
 

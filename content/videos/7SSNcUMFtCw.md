@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T22:56:08.282Z"
   flags: []
 generated:
-  at: "2026-12-13T01:04:38.648Z"
+  at: "2026-12-21T00:43:58.002Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -310,12 +310,10 @@ features:
     verified: false
     status_source: video
   - name: AI Resources model availability
-    status: preview
+    status: unclear
     t: 1111
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "577820"
+    status_source: video
   - name: Embeddings support
     status: announced
     t: 1136
@@ -425,7 +423,7 @@ It then covers how developers use them. The set managed resource authorization f
 | Azure OpenAI Deployments code unit | status not stated | [9:18](https://www.youtube.com/watch?v=7SSNcUMFtCw&t=558s) |  |
 | Data source capabilities in AI Resources | status not stated | [13:32](https://www.youtube.com/watch?v=7SSNcUMFtCw&t=812s) |  |
 | Non-OpenAI models support | status not stated | [14:00](https://www.youtube.com/watch?v=7SSNcUMFtCw&t=840s) |  |
-| AI Resources model availability | preview (roadmap [Use AI resources for your Copilot extensions](../features/577820.md)) | [18:31](https://www.youtube.com/watch?v=7SSNcUMFtCw&t=1111s) |  |
+| AI Resources model availability | status not stated | [18:31](https://www.youtube.com/watch?v=7SSNcUMFtCw&t=1111s) |  |
 | Embeddings support | announced | [18:56](https://www.youtube.com/watch?v=7SSNcUMFtCw&t=1136s) | "we do not support uh embeddings although we have plans in probably next release uh in a you know half a year to a" ([18:56](https://www.youtube.com/watch?v=7SSNcUMFtCw&t=1136s)) |
 
 A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.

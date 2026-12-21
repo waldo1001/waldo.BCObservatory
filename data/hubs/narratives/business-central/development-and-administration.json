@@ -5,13 +5,13 @@
   "overview": "This section covers running and extending Business Central. Its own pages give entry points: administering online tenants (user management, licensing, environment updates, telemetry, delegated partner access), configuring Copilot and agent capabilities, developing extensions in AL with Visual Studio Code, performance guidance, and a list of deprecated features by release wave.\n\nSubtopics go deeper. Administration tasks covers permissions, user settings, company creation, job queues, web services, printers, languages and indexes. Customize Business Central covers profiles, personalization, Premium vs Essentials and extensions. Two smaller subtopics cover one-way master data sync from a source company to subsidiaries, and migration of on-premises data (Business Central, Dynamics GP, SL, NAV, C5) to Business Central online.\n\nStart with the Administration of Business Central Online page for tenant-level work, or Developing extensions in AL for development. Check the deprecated features page before planning upgrades or integrations.",
   "key_points": [
     "Online administration covers user management, permission assignment, licensing, environment updates, telemetry and delegated partner administration.",
-    "Copilot and agent capabilities can be activated or deactivated per feature, access is granted through permissions, and data movement across geographies can be allowed (Business Central version 29).",
-    "AL extension development uses Visual Studio Code and covers tables, pages, codeunits and reports, with table and page extensions, snippets and compiler validation.",
+    "Copilot and agent capabilities can be turned on or off for each feature. User access is granted through permissions, and data movement across geographies can be allowed. The page is tagged for Business Central version 29.",
+    "AL extension development uses Visual Studio Code. It covers tables, pages, codeunits and reports, plus table and page extensions, code snippets and compiler validation.",
     "The performance pages cover the Performance toolkit extension, page caching and performance monitoring for consultants, developers and administrators.",
-    "The deprecated features page lists removals by release wave (2019 to 2027), such as the AMC Fundamentals app, Peppol formats, finance reports API, and API v1.0 to v2.0.",
+    "The deprecated features page lists removals and replacements by release wave (2019 to 2027). Examples include the AMC Fundamentals app replacement, the Peppol BIS 3.0 migration, removal of the finance reports API, and the move from API v1.0 to v2.0.",
     "Administration tasks (34 pages) include access and permissions, company creation, job queues, web services, printers, languages and indexes.",
     "Master data sync is one-way from a source company to subsidiaries, with table and field configuration, coupling, monitoring and troubleshooting.",
-    "Cloud migration supports Business Central, Dynamics GP, SL, NAV and C5 sources, with GP data mapping and guidance for running and monitoring a migration."
+    "Cloud migration supports Business Central, Dynamics GP, SL, NAV and C5 as sources. It includes GP data mapping and guidance for running and monitoring a migration."
   ],
   "members_used": 6,
   "subtopics_used": 4,
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.016883000000000002
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-21T00:47:53.245Z",
+    "verdict": "fix",
+    "issues": [
+      "Copilot key point: the source tags the whole Configure Copilot and agent capabilities page with Business Central version 29. The narrative ties that version to the data movement setting alone, which goes further than the source. Reworded so the version applies to the page.",
+      "Deprecated features key point: the source describes 'removals and replacements', and several of the listed items are replacements or migrations (AMC Fundamentals app replacement, Peppol BIS 3.0 migration, API v1.0 to v2.0 migration), not plain removals. Reworded to match.",
+      "Minor: the hub's own page also mentions deployment options, Power Platform integration, AL-Go for GitHub and learning paths. These are not covered, but leaving them out is acceptable."
+    ],
+    "input_hash": "535d37b31b06d5000c8a85ae0a2b6b50c97eeb0fa84168cd6260a97d5081e21a",
+    "cost_usd": 0.058684
   }
 }

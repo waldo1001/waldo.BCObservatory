@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -140,7 +140,7 @@ links:
     - post/thinkaboutit-be/8456
   guidelines: []
   changes:
-    - change/bcapps/10461
+    - change/bcapps/10631
     - change/bcapps/11040
     - change/bcapps/11375
     - change/bcapps/11740
@@ -255,7 +255,7 @@ Start with the overview and the setup page if you are configuring the agent. End
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10461 [SOA] Uptake Agent Task Message Failed status for outbound replies](../../../changes/bcapps/10461.md) (code change): "Sales Order Agent now marks outbound replies as Failed when they exhaust their retry budget"
+- [#10631 Integration/main to releases 29.x 31a860b5](../../../changes/bcapps/10631.md) (code change): "Expense Agent gains policy evaluation tables, pages, enums and APIs"
 - [#11040 [Agent Archiving] Payables and Expense agent implementation for IAgentArchiving](../../../changes/bcapps/11040.md) (code change): "Payables and Expense agents now implement the IAgentArchiving interface"
 - [#11375 Obsolete GPT-5.5 chat and add GPT-5.6 Ceres deployments](../../../changes/bcapps/11375.md) (code change): "Sales Order Agent attachment extraction and item search now use them"
 - [#11740 Bug 636971: [Expense Agent] EA Scheduler Task table grows unbounded with no cleanup or UI visibility](../../../changes/bcapps/11740.md) (code change): "The Expense Agent now calls an existing cleanup function"

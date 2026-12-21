@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/9103",
+  "input_hash": "0b151aeba21d94ed5abb1d78bbe6d7b27413b318439ebd3b1bc2d099b6271974",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-21T00:46:27.777Z",
+  "issues": [
+    "breaking=true is not supported. The description says the repo sets AppSourceCop rule AS0077 to None on main because adding var to an event parameter is allowed there. The change is main-only and is not backported.",
+    "Key point 5 claims external subscribers must update their signature. Nothing given supports this, so the point is reworded."
+  ],
+  "applied": [
+    "key points rewritten",
+    "breaking false"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.037884,
+    "changes_in_call": 2
+  }
+}

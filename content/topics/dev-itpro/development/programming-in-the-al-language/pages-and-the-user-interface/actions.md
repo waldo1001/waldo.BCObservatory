@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.992Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -175,7 +175,7 @@ Two release-specific pages complete the area: the modern action bar became the d
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#10979 [Master] Promote Excise Taxes action on Item card](../../../../../changes/bcapps/10979.md) (code change): "Excise Taxes action is now more prominent on the Item Card"
-- [Dynamics 365 Business Central: How to hide/disable New, Edit (Edit List), and Delete actions on the page](../../../../../posts/yzhums-com/56521.md) (community post): "Setting InsertAllowed, ModifyAllowed and DeleteAllowed to false removes the actions"
+- [Dynamics 365 Business Central: How to hide/disable New, Edit (Edit List), and Delete actions on the page](../../../../../posts/yzhums-com/56521.md) (community post): "hide or disable the New, Edit (Edit List), and Delete actions in Business Central pages"
 - [Business Central 2025 wave 1 (BC26): Running objects in actions defaults to UI descriptors on target object](../../../../../posts/yzhums-com/62513.md) (community post): "Running objects in actions defaults to UI descriptors on target object"
 - [Dynamics 365 Business Central: Overview of all available action (button) icons/images](../../../../../posts/yzhums-com/64155.md) (community post): "action button icons from the Dynamics 365 Business Central Action icon library"
 

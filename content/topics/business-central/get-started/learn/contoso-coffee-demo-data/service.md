@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.212Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -49,7 +49,8 @@ links:
   topics:
     - topic/business-central/get-started/learn/contoso-coffee-demo-data
   localizations: []
-  videos: []
+  videos:
+    - video/7v0jxCl_WR8
   posts: []
   guidelines: []
 learn_toc_path:
@@ -63,7 +64,7 @@ children: []
 coverage:
   learn: 3
   code: 0
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms: []
@@ -102,5 +103,11 @@ Start with the introduction to set up the demo data, then pick the walkthrough t
   - In the observatory: [Page 6000 "Dispatch Board"](../../../../../objects/page/6000.md), [Page 6005 "Resource Allocations"](../../../../../objects/page/6005.md), [Page 9319 "Service Invoices"](../../../../../objects/page/9319.md), [Page 9321 "Service Contracts"](../../../../../objects/page/9321.md)
 - [Walkthrough of Service Orders for Service Items](https://learn.microsoft.com/dynamics365/business-central/contoso-coffee/service/service-basic-flow-order): Use Contoso Coffee demo data to create a service order, lend and receive a loaner, record repair work, and post and invoice the service order.
   - In the observatory: [Page 5915 "Service Tasks"](../../../../../objects/page/5915.md), [Page 5978 "Posted Service Invoice"](../../../../../objects/page/5978.md), [Page 9318 "Service Orders"](../../../../../objects/page/9318.md)
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [What's New: Service Management Demo Data (2023 release wave 2)](../../../../../videos/7v0jxCl_WR8.md) (video): "Service Management Demo Data (2023 release wave 2)"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -16,14 +16,8 @@
   ],
   "change_kind": "refactor",
   "behavior_change": false,
-  "breaking": true,
-  "obsoletions": [
-    {
-      "object": "SOAP Web Service Request Mgt.",
-      "member": null,
-      "replacement": "GetFaultResponseContent and GetFaultResponseStatusCode procedures"
-    }
-  ],
+  "breaking": false,
+  "obsoletions": [],
   "systems": [
     "integration",
     "finance"

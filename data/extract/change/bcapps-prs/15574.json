@@ -7,7 +7,7 @@
     "integration",
     "administration"
   ],
-  "summary": "Document Exchange Service setup now restricts token access and clears stored OAuth tokens when the service is disabled or endpoints change, requiring re-authorization upon re-enablement.",
+  "summary": "Document Exchange Service setup now clears stored OAuth tokens when the service is disabled or the Service, Auth or Token URL changes. D365 TEAM MEMBER gets read-only access to the setup table, and Test Connection requires the service to be enabled.",
   "key_points": [
     "D365 TEAM MEMBER permission downgraded to read-only on Doc. Exch. Service Setup; write access retained for administrators",
     "Stored tokens (access, refresh, ID, subject, issued at, expired) are cleared when service is disabled or any endpoint URL changes",

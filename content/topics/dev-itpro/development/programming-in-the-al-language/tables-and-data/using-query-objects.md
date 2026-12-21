@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -126,6 +126,7 @@ links:
   posts:
     - post/aardvarklabs-blog/1822
     - post/aardvarklabs-blog/2017
+    - post/aardvarklabs-blog/4054
     - post/yzhums-com/68075
     - post/yzhums-com/75265
   guidelines: []
@@ -141,7 +142,7 @@ coverage:
   learn: 9
   code: 24
   video: 1
-  blog: 4
+  blog: 5
   guideline: 0
 bc_forms:
   - 16
@@ -217,6 +218,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Business Central Queries: Simplifying Complex Data](../../../../../posts/aardvarklabs-blog/1822.md) (community post): "Query objects let AL developers combine and filter data from several tables"
 - [Step-by-Step Guide to Business Central API Queries](../../../../../posts/aardvarklabs-blog/2017.md) (community post): "Query objects configured with API settings APIGroup, APIPublisher, APIVersion"
+- [Business Central Query ReadState Explained: SQL Locking, Use Cases, and the New ReadCommitted Option](../../../../../posts/aardvarklabs-blog/4054.md) (community post): "Query objects in Business Central use the ReadState property to control SQL locking"
 - [Business Central 2025 wave 2 (BC27): Date methods behavior on blank Date and DataTime fields when retrieving date data in queries](../../../../../posts/yzhums-com/68075.md) (community post): "how date methods return values for blank Date and DateTime fields in queries"
 - [Dynamics 365 Business Central Blog Series: Query Object Examples & Use Cases](../../../../../posts/yzhums-com/75265.md) (community post): "Query objects combine data from multiple tables into unified datasets"
 - [What's New: Server and Database - New Reporting Capabilities (2023 release wave 2)](../../../../../videos/c3paEbmDNmM.md) (video): "Data Analysis on Queries; Server-Side Analysis Views on Queries"

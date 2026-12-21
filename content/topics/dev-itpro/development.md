@@ -12,7 +12,7 @@ review:
   at: "2026-12-19T01:06:32.003Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -395,12 +395,18 @@ links:
     - topic/dev-itpro/development/extension-lifecycle
     - topic/dev-itpro/development/troubleshooting
   localizations: []
-  videos: []
+  videos:
+    - video/nMiLzdfidos
   posts:
     - post/aardvarklabs-blog/4177
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-07-weekly-review-business-central-al-development-june-28-july-4-2026--3ba0f69570
-    - post/gerardorenteria-blog/14585
+    - post/gerardorenteria-blog/13675
+    - post/gerardorenteria-blog/14469
     - post/gerardorenteria-blog/1968
+    - post/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122
+    - post/jeremyvyska-com/https-jeremyvyska-com-2025-10-22-introducing-nubimancy-where-fantasy-storytelling-meets-real-busines--aa3832556d
+    - post/jeremyvyska-com/https-jeremyvyska-com-2026-03-01-agentic-development-training-spring-summer-2026--c7a78a86a6
+    - post/jeremyvyska-com/https-jeremyvyska-com-2026-03-30-agentic-development-training-beginner-recording-now-available-plus--4942197c10
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-62-vs-code-al-themes--b6e93a2c5d
     - post/thatnavguy-com/https-thatnavguy-com-projects-al-pocket-tools--9c3084464c
   guidelines: []
@@ -413,6 +419,7 @@ links:
     - change/bcapps/11002
     - change/bcapps/12187
     - change/bcapps/12517
+    - change/bcapps/12721
     - change/bcapps/13759
     - change/bcapps/8745
     - change/bcapps/9351
@@ -439,8 +446,8 @@ children:
 coverage:
   learn: 524
   code: 78
-  video: 0
-  blog: 6
+  video: 1
+  blog: 11
   guideline: 0
 bc_forms:
   - 16
@@ -592,6 +599,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11002 [Master] - Slice 626305: [Excise Tax][VENDOR] Improving Excise Duty Calculation](../../changes/bcapps/11002.md) (code change): "Excise duty calculation now supports specific-per-unit, ad valorem"
 - [#12187 Restore parent table relations for Comment Line configuration imports](../../changes/bcapps/12187.md) (code change): "table extension with twelve conditional table relations restores Comment Line"
 - [#12517 Suppress AS0099 for existing extension field IDs](../../changes/bcapps/12517.md) (code change): "Added AS0099 suppression pragmas for 70 existing extension fields"
+- [#12721 Remove duplicate SE layer files](../../changes/bcapps/12721.md) (code change): "Remove duplicate SE layer files. Redundant SE layer"
 - [#13759 [Layers, Apps] Remove CLEAN27 obsolete code](../../changes/bcapps/13759.md) (code change): "Obsolete code guarded by CLEAN27 preprocessor tags is removed"
 - [#8745 Bug 640098: Make Table Information Cache refresh resilient to duplicate table numbers](../../changes/bcapps/8745.md) (code change): "Table Information Cache refresh now aggregates metrics when duplicate table numbers are encountered"
 - [#9351 [master]Subscription Billing: O(N²) contract-renewal detection in Sales-Post subscribers slows posting (~28% of batch CPU)](../../changes/bcapps/9351.md) (code change): "Contract renewal detection in the Sales-Post subscribers was reworked"
@@ -602,10 +610,16 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#87 Fix knowledge corpus integrity issues](../../changes/bcquality/87.md) (code change): "Dead knowledge and sample references in skill documentation were replaced with canonical current articles"
 - [Building the AL Exploration Tool I Always Wanted](../../posts/aardvarklabs-blog/4177.md) (community post): "A developer shares how they built a VS Code extension for exploring AL codebases visually"
 - [Weekly Review: Business Central AL Development – June 28–July 4, 2026](../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-07-weekly-review-business-central-al-development-june-28-july-4-2026--3ba0f69570.md) (community post): "This weekly review curates Business Central AL development posts"
-- [New Application Ideas of Dynamics 365 Business Central (2026 MAR)](../../posts/gerardorenteria-blog/14585.md) (community post): "Development ideas include native AL support for SQL READPAST"
-- [Visual Studio Code – versions](../../posts/gerardorenteria-blog/1968.md) (community post): "visual studio code; agents; copilot; ai development; editor"
+- [📝 Adding Notes to Financial Report Lines 📊](../../posts/gerardorenteria-blog/13675.md) (community post): "AL extension adds line-level notes to financial reports; new fields added"
+- [GIT](../../posts/gerardorenteria-blog/14469.md) (community post): "git; version control; git releases; development tools"
+- [Visual Studio Code – versions](../../posts/gerardorenteria-blog/1968.md) (community post): "vs code; agents; copilot; ai; chat; editor; version history; development tools"
+- [BC Code Intelligence: Your New VS Code AI Development Partner](../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122.md) (community post): "AI-assisted development through 14 specialized domain experts, structured methodologies"
+- [Introducing Nubimancy: Where Fantasy Storytelling Meets Real Business Central Development](../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-10-22-introducing-nubimancy-where-fantasy-storytelling-meets-real-busines--aa3832556d.md) (community post): "real Business Central development, creating a fully functional BC partner ecosystem"
+- [Agentic Development Training Spring/Summer 2026](../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-03-01-agentic-development-training-spring-summer-2026--c7a78a86a6.md) (community post): "developers need workflows built for BC agentic development workflows rather than generic"
+- [Agentic Development Training: Beginner Recording Now Available — Plus What’s Coming Next](../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-03-30-agentic-development-training-beginner-recording-now-available-plus--4942197c10.md) (community post): "building first automated Business Central development workflows"
 - [BC Friday Tips #62 VS Code AL Themes](../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-62-vs-code-al-themes--b6e93a2c5d.md) (community post): "The AL Language extension in VS Code includes built-in themes called Business Central Light and Business Central Dark"
 - [AL Pocket Tools](../../posts/thatnavguy-com/https-thatnavguy-com-projects-al-pocket-tools--9c3084464c.md) (community post): "provides utilities for Dynamics 365 Business Central developers"
+- [What's New: AL Language (2026 release wave 1)](../../videos/nMiLzdfidos.md) (video): "AL Language (2026 release wave 1). Topics: json support; data transfer; namespaces"
 
 ## Business Central pages and reports
 

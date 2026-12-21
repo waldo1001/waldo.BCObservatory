@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/15426",
+  "input_hash": "047fcad1a1cea3fde36f41c17ce0d4f9c59126795288703429539f7f19fd9ac9",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-21T00:46:29.481Z",
+  "issues": [
+    "The key points claim calculation logic and aligned amounts, but the PR only gives the bug title with no detail on the logic.",
+    "'Comprehensive' test coverage overstates it. Tests were added to the W1, IT, NL and NO layers.",
+    "The codeunit changes are in the W1 and ES layers."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.023291,
+    "changes_in_call": 6
+  }
+}

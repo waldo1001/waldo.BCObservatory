@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -289,9 +289,10 @@ links:
   posts:
     - post/demiliani-com/12116
     - post/demiliani-com/12123
+    - post/demiliani-com/17843
+    - post/yzhums-com/76570
   guidelines: []
   changes:
-    - change/al-go/2441
     - change/bcapps/12671
     - change/bcapps/13720
     - change/bcapps/13739
@@ -316,7 +317,7 @@ coverage:
   learn: 35
   code: 0
   video: 5
-  blog: 2
+  blog: 4
   guideline: 0
 bc_forms:
   - 149000
@@ -377,7 +378,6 @@ Start with the lifecycle overview, then read extension types and scope to see wh
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#2441 Skip test projects when determining release artifacts](../../../changes/al-go/2441.md) (code change): "Skip test projects when determining release artifacts. The DetermineArtifactsForRelease action"
 - [#12671 Fix extension settings actions and repeated marketplace installation](../../../changes/bcapps/12671.md) (code change): "extension lifecycle actions like Uninstall, and prevents repeated marketplace installation prompts"
 - [#13720 Split the MS-STD configuration package into functional-area packages](../../../changes/bcapps/13720.md) (code change): "MS-STD configuration package is split into nine functional-area packages"
 - [#13739 [Master]-Sales/Purchase Price List activation allows Duplicate Lines when the Price List is Inactive.](../../../changes/bcapps/13739.md) (code change): "Price list activation no longer allows duplicate lines when the list was inactive"
@@ -387,6 +387,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#93 Fix lifecycle compatibility guidance](../../../changes/bcquality/93.md) (code change): "Knowledge articles and samples on error handling, events, interfaces, upgrade, testing, web services"
 - [Dynamics 365 Business Central: automatic PTE unpublishing after update.](../../../posts/demiliani-com/12116.md) (community post): "automatically unpublishes PTE versions that are no longer installed once a newer version"
 - [Dynamics 365 Business Central on-prem: be careful when referencing .NET assemblies across versions.](../../../posts/demiliani-com/12123.md) (community post): "Extensions must be compiled with .NET Standard assemblies when published to service tiers"
+- [Dynamics 365 Business Central: sharing packaged resources between apps in AL.](../../../posts/demiliani-com/17843.md) (community post): "apps can now share packaged resource files with other apps through publicResourceFolders"
+- [Business Central 2026 release wave 2 (BC29): Retained DEV extensions (DEV extensions remain installed during environment update)](../../../posts/yzhums-com/76570.md) (community post): "DEV extensions published from VS Code are no longer uninstalled when an environment is updated"
 - [AL Go for GitHub February Office Hour](../../../videos/dSPRY1_f1S0.md) (video): "Private repository support in AL-Go"
 - [What's New: AL-Go for GitHub on Build and Performance (2025 release wave 1)](../../../videos/Gjs00Wy0HlI.md) (video): "What's New: AL-Go for GitHub on Build and Performance"
 - [AL-Go for Github May Office Hour](../../../videos/vDGrVHQHLA0.md) (video): "AL-Go for Github May Office Hour"

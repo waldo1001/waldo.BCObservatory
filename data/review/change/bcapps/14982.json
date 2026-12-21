@@ -1,0 +1,24 @@
+{
+  "item_id": "change/bcapps-prs/14982",
+  "input_hash": "7182e6dcb68af9c460aaadfb70f60f5eef08dc7b18d6ffb7352bc748c54d33ed",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-21T00:46:27.777Z",
+  "issues": [
+    "The PR is labelled as a bug (Bug 651044), so the change kind should be fix, not feature.",
+    "Key point 5 says there are no schema or upgrade changes. The description says that, but the file list contradicts it: UpgradeExpenseAgentSetup gains 23 lines and the setup table is modified. The point is removed.",
+    "The summary and the other key points are supported by the description."
+  ],
+  "applied": [
+    "key points rewritten",
+    "kind fix"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.037884,
+    "changes_in_call": 2
+  }
+}

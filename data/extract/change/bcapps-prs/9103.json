@@ -8,15 +8,15 @@
   ],
   "summary": "The OnCalculatePreciseCostAmountsOnAfterFilterOpenInboundItemLedgerEntry event now passes its record parameter by reference so subscriber filters actually apply to the cost calculation.",
   "key_points": [
-    "Added missing var modifier to event parameter so subscriber-applied filters are not discarded",
-    "Aligns event signature with analogous filter hooks and sibling events in the same codeunit",
-    "Change applied to W1 and identical RU and APAC layer copies",
-    "New regression test verifies subscriber filters on open inbound entries are respected",
-    "No existing subscribers in repository; external subscribers will require parameter signature update"
+    "Added the missing var modifier on the record parameter so filters set by subscribers are no longer lost",
+    "Signature now matches sibling events and the analogous OnExcludeOpenOutbndCostsOnAfterOpenItemLedgEntrySetFilters hook",
+    "Applied to the W1, RU and APAC copies of ItemCostManagement",
+    "Regression test in SCMAvgCostCalc (W1 and CZ) checks that average cost reflects only the filtered inbound entry",
+    "Targets main only and should not be backported to release branches"
   ],
   "change_kind": "fix",
   "behavior_change": true,
-  "breaking": true,
+  "breaking": false,
   "obsoletions": [],
   "systems": [
     "inventory"

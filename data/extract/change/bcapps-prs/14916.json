@@ -6,12 +6,12 @@
   "systems_joined": [
     "sales"
   ],
-  "summary": "Fixed sales invoice posting to ensure the final invoice correctly applies the item's General Product Posting Group to prepayment deduction lines instead of using an incorrect group.",
+  "summary": "Fixes a bug where posting the final sales invoice used the item's Gen. Prod. Posting Group on the prepayment deduction line. Sales-Post is updated in W1 and several country layers, and prepayment tests are updated.",
   "key_points": [
-    "Corrects posting group selection for prepayment deduction lines in final sales invoices",
-    "Ensures item General Product Posting Group is properly applied",
-    "Updates Sales-Post codeunit across all localization layers",
-    "Includes test coverage in prepayment test suites"
+    "Fixes the posting group used on prepayment deduction lines of the final sales invoice",
+    "Final invoice no longer takes the item Gen. Prod. Posting Group for the deduction line",
+    "Sales-Post codeunit updated in W1 and 11 country layers",
+    "ERM Prepayment tests updated in W1 and RU"
   ],
   "change_kind": "fix",
   "behavior_change": true,

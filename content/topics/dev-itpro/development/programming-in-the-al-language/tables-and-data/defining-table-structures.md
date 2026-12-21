@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T21:13:11.962Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -87,7 +87,6 @@ links:
     - video/qABlX4AL3GM
     - video/TH70oJI4Ae0
   posts:
-    - post/aardvarklabs-blog/2827
     - post/duiliotacconi-com/2201
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3697577773817687094--e070102696
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-55-captionclass--dc79ed3961
@@ -125,7 +124,7 @@ coverage:
   learn: 7
   code: 0
   video: 4
-  blog: 13
+  blog: 12
   guideline: 0
 bc_forms: []
 member_hash: f4fef1b2446c586c258d687af1fd453a03d9d093168b44db9f072869a19e2480
@@ -182,7 +181,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#208 2 AL/BC patterns: TableRelation field length and RecordRef.Open Temp parameter](../../../../../changes/bcquality/208.md) (code change): "Table relation fields shorter than their target compile cleanly but fail at runtime"
 - [#237 knowledge(data-modeling): keep business state independent of Job Queue lifetime](../../../../../changes/bcquality/237.md) (code change): "storing it on business-owned records rather than relying on Job Queue Entry existence"
 - [#256 Fixtures: make two samples comply with the sibling articles they trip](../../../../../changes/bcquality/256.md) (code change): "upgrade tag in the InitValue good sample is now registered"
-- [How to Use Concealed Text Fields in Business Central AL](../../../../../posts/aardvarklabs-blog/2827.md) (community post): "apply the MaskType property to Code, Text, Decimal, and Integer fields"
 - [Debunking Myths related to Table Structure in Dynamics 365 Business Central 2026 Wave 2](../../../../../posts/duiliotacconi-com/2201.md) (community post): "field count limits (1018 fields), SQL Server 8KB record size constraints"
 - [How to Migrate Business Central Table Fields from Integer to BigInteger.](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3697577773817687094--e070102696.md) (community post): "migrate table fields from Integer to BigInteger without data loss during upgrades"
 - [BC Friday Tips #55 CaptionClass](../../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-55-captionclass--dc79ed3961.md) (community post): "CaptionClass property enables dynamic captions that adapt based on data"

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.018Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -113,6 +113,7 @@ links:
     - video/hba7KVWrIwY
     - video/hL4PUhjyhNY
   posts:
+    - post/gerardorenteria-blog/14585
     - post/thinkaboutit-be/8393
   guidelines: []
   changes:
@@ -137,7 +138,7 @@ coverage:
   learn: 8
   code: 16
   video: 6
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 42
@@ -215,6 +216,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9648 [master]-[BE] [PEPPOL] There is a problem between the totals on the invoice printout and the XML PEPPOL with Payment discount](../../../../changes/bcapps/9648.md) (code change): "Fixed discrepancy between invoice printout and PEPPOL XML totals"
 - [#9749 OIOUBL fixes after schematron update](../../../../changes/bcapps/9749.md) (code change): "OIOUBL export now correctly handles discounts by reporting them with proper VAT categories"
 - [#9878 Add buyer order reference to ZUGFeRD export](../../../../changes/bcapps/9878.md) (code change): "ZUGFeRD export now includes the buyer order reference"
+- [New Application Ideas of Dynamics 365 Business Central (2026 MAR)](../../../../posts/gerardorenteria-blog/14585.md) (community post): "Localization ideas include Swiss eBill direct debit integration and embedding ZUGFeRD attachments"
 - [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?](../../../../posts/thinkaboutit-be/8393.md) (community post): "e-documents (self-billing)"
 - [What's new in E-Documents: Overview (2026 release wave 2)](../../../../videos/07G7aC14Y_w.md) (video): "EDI functionality in Business Central; Purchase order EDI document type; Sales order automatic creation from EDI"
 - [What's New: E-Documents Connectors (2025 release wave 1)](../../../../videos/GM0DNxu39LM.md) (video): "E-Documents Connectors; connectors; appsource; electronic invoicing; integration setup"

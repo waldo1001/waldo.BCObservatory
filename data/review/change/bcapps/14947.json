@@ -1,0 +1,24 @@
+{
+  "item_id": "change/bcapps-prs/14947",
+  "input_hash": "9d6c565177fb25fd901b47b2568db607398056abfbf5300d63e8e114b51bf181",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-21T00:46:41.516Z",
+  "issues": [
+    "Not only a test fix: production codeunit Purchase Alloc. Acc. Mgt. in the ES layer gets +60 lines.",
+    "'Purchase order processing' and 'comprehensive test coverage for invoice discount calculations' are not supported; the test file is ERM Purchase Invoice.",
+    "Nature of the production change is not described, so behavior impact is uncertain."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.026501,
+    "changes_in_call": 6
+  }
+}

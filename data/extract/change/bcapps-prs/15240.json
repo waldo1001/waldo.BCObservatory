@@ -8,10 +8,11 @@
   ],
   "summary": "Credit memos for Shopify returns before payment capture now preserve the merchandise credit instead of incorrectly adding a balancing refund account line that reduces the total to zero.",
   "key_points": [
-    "Detects pre-capture returns by checking for successful authorization with no subsequent capture or sale in transaction history",
-    "Preserves merchandise credit in credit memos for such returns rather than offsetting it",
-    "Added seven regression tests covering both currency modes and boundary conditions",
-    "No changes to schema, API, or permissions"
+    "Detects a pre-capture return when a successful positive authorization exists at or before the return and no successful capture or sale exists at or before it",
+    "Also requires no refund transactions or refunded amounts; other refund scenarios keep existing balancing",
+    "Credit memo keeps the merchandise credit instead of adding an offsetting Refund Account line",
+    "Seven regression tests cover both currency modes and the guard boundaries",
+    "No schema, API or permission changes; existing zero-total credit memos are not repaired"
   ],
   "change_kind": "fix",
   "behavior_change": true,

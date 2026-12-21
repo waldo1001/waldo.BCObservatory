@@ -22,7 +22,7 @@ review:
   at: "2026-10-07T23:01:05.629Z"
   flags: []
 generated:
-  at: "2026-10-24T00:06:36.600Z"
+  at: "2026-12-21T00:43:58.002Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -95,7 +95,8 @@ evidence:
 links:
   learn: []
   objects: []
-  features: []
+  features:
+    - feature/573384
   topics: []
   localizations: []
   videos: []
@@ -144,10 +145,12 @@ features:
     verified: true
     status_source: video
   - name: Running Tests on Online Environments
-    status: announced
+    status: ga
     t: 266
     verified: true
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573384"
   - name: Move Away from BC Container Helper
     status: announced
     t: 322
@@ -217,9 +220,11 @@ It then walks through indirect templates for customer-specific customizations, N
 |---|---|---|---|
 | Indirect Templates and Customizations | status not stated | [2:04](https://www.youtube.com/watch?v=6B6F38AswE8&t=124s) |  |
 | NuGet Support - Generate and Publish Runtime Packages | announced | [4:06](https://www.youtube.com/watch?v=6B6F38AswE8&t=246s) | "that is big on the agenda for Al go for GitHub in the future" ([4:26](https://www.youtube.com/watch?v=6B6F38AswE8&t=266s)) |
-| Running Tests on Online Environments | announced | [4:26](https://www.youtube.com/watch?v=6B6F38AswE8&t=266s) | "another thing we're working on is running tests and Page scripting tests on online environments" ([4:26](https://www.youtube.com/watch?v=6B6F38AswE8&t=266s)) |
+| Running Tests on Online Environments | generally available (roadmap [Page Scripting enters General Availability](../features/573384.md)) | [4:26](https://www.youtube.com/watch?v=6B6F38AswE8&t=266s) | "another thing we're working on is running tests and Page scripting tests on online environments" ([4:26](https://www.youtube.com/watch?v=6B6F38AswE8&t=266s)) |
 | Move Away from BC Container Helper | announced | [5:22](https://www.youtube.com/watch?v=6B6F38AswE8&t=322s) | "we will be moving away from BC from using BC container helper in Al go for GitHub" ([5:43](https://www.youtube.com/watch?v=6B6F38AswE8&t=343s)) |
 | Security Recommendations Implementation | status not stated | [1:26](https://www.youtube.com/watch?v=6B6F38AswE8&t=86s) |  |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## Quotes
 

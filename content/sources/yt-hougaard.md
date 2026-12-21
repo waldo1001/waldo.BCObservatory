@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-20T00:11:39.830Z"
+  at: "2026-12-21T00:12:34.708Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 541f23374303f81be9c162cbca15554eeaed846cd0086f1d75266364e4a34d57
@@ -29,7 +29,6 @@ links:
   learn: []
   objects: []
   features:
-    - feature/573313
     - feature/573315
     - feature/573332
     - feature/573336
@@ -136,8 +135,6 @@ footprint:
     - id: codeunit Quake engine
       weight: 1
   features:
-    - id: feature/573313
-      weight: 1
     - id: feature/573315
       weight: 1
     - id: feature/573332
@@ -182,7 +179,6 @@ Items per quarter, oldest first:
 
 ## Roadmap features it demonstrates
 
-- [Actions on reports and pages can now inherit tooltips](../features/573313.md): Development, generally available, GA 2026-10, 1 video
 - [Audit AL app accessibility and debugging boundaries](../features/573336.md): Development, generally available, GA 2026-10, 1 video
 - [Developers can define indexes that span fields from a base table and its table extensions](../features/573315.md): Development, generally available, GA 2026-10, 1 video
 - [Faster data loading with improved data model for table extensions](../features/573332.md): Service and platform, generally available, GA 2026-10, 1 video

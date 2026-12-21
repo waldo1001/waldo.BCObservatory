@@ -12,7 +12,7 @@ review:
   at: "2026-12-06T00:54:52.153Z"
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -313,7 +313,11 @@ links:
   localizations: []
   videos:
     - video/q9Q1fOA0818
-  posts: []
+  posts:
+    - post/jeremyvyska-com/https-jeremyvyska-com-2026-02-10-building-at-scale-long-running-ai-agents-for-real-development--5216a7f1e1
+    - post/jeremyvyska-com/https-jeremyvyska-com-2026-03-01-agentic-development-training-spring-summer-2026--c7a78a86a6
+    - post/jeremyvyska-com/https-jeremyvyska-com-2026-03-30-agentic-development-training-beginner-recording-now-available-plus--4942197c10
+    - post/jeremyvyska-com/https-jeremyvyska-com-2026-10-25-fall-2026-agentic-development-classes--bd5f244068
   guidelines: []
 learn_toc_path:
   - Integration with AI
@@ -328,7 +332,7 @@ coverage:
   learn: 56
   code: 3
   video: 1
-  blog: 0
+  blog: 4
   guideline: 0
 bc_forms:
   - 8350
@@ -373,6 +377,10 @@ For connecting outside tools, the Model Context Protocol pages describe the Busi
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [Building at Scale: Long-Running AI Agents for Real Development](../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-02-10-building-at-scale-long-running-ai-agents-for-real-development--5216a7f1e1.md) (community post): "long-running agentic mode to build a 38-app Business Central ecosystem"
+- [Agentic Development Training Spring/Summer 2026](../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-03-01-agentic-development-training-spring-summer-2026--c7a78a86a6.md) (community post): "agentic development training program in two phases: three online levels"
+- [Agentic Development Training: Beginner Recording Now Available — Plus What’s Coming Next](../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-03-30-agentic-development-training-beginner-recording-now-available-plus--4942197c10.md) (community post): "building first automated Business Central development workflows"
+- [Fall 2026 Agentic Development Classes: Copilot Refresh, Claude Code, and BCQuality](../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-10-25-fall-2026-agentic-development-classes--bd5f244068.md) (community post): "agentic development classes for Business Central developers: a VS Code GitHub Copilot"
 - [Microsoft Dynamics 365 Business Central](../../videos/q9Q1fOA0818.md) (video): "ai integration; Dynamics 365 Copilot; Automated workflows; Real-time insights"
 
 ## Business Central pages and reports

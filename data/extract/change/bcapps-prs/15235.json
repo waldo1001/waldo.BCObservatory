@@ -6,12 +6,13 @@
   "systems_joined": [
     "copilot"
   ],
-  "summary": "Added a comprehensive developer toolkit for the Payables Agent including scenario management, test fixtures, and tools for testing and debugging agent workflows.",
+  "summary": "Adds a PayablesAgentDevelopmentTools app for the Payables Agent team. It lets developers organize and run test scenarios and choose which PA version to use. It is dev tooling only and is not installed in builds.",
   "key_points": [
-    "Introduces PayablesAgentDevelopmentTools app with fixtures and scenario runners",
-    "Provides reusable test data fixtures for vendors, items, and purchase documents",
-    "Includes scenario management pages and workflow execution tools",
-    "Covers multiple testing scenarios including invoice matching and credit memo workflows"
+    "New PayablesAgentDevelopmentTools app with fixtures for vendors, items, G/L accounts and purchase documents",
+    "Pages and a runner to organize and execute scenarios, plus bulk task creation",
+    "Lets developers select the PA version to use",
+    "Scenario catalog covers invoice order matching, invoices without an order, new vendor invoices, service history and applied credit memos",
+    "Small supporting changes to PA Work Item Intake and PA Test Fixtures in the Payables Agent app"
   ],
   "change_kind": "feature",
   "behavior_change": false,

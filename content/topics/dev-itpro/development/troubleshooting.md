@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -289,7 +289,6 @@ links:
   videos: []
   posts:
     - post/stefanmaron-com/https-stefanmaron-com-posts-fixing-al-debugger-linux-wayland--13617af244
-    - post/yzhums-com/68174
   guidelines: []
   changes:
     - change/bcquality/260
@@ -307,7 +306,7 @@ coverage:
   learn: 32
   code: 32
   video: 0
-  blog: 2
+  blog: 1
   guideline: 0
 bc_forms:
   - 119
@@ -389,7 +388,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#260 Fix al-knowledge follow-ups and document the skill](../../../changes/bcquality/260.md) (code change): "Updated documentation to include al-knowledge skill in capability lists and troubleshooting guidance"
 - [Fixing AL Language Extension Debugger on Linux with Wayland/Hyprland](../../../posts/stefanmaron-com/https-stefanmaron-com-posts-fixing-al-debugger-linux-wayland--13617af244.md) (community post): "The AL Language Extension debugger fails on Linux with Wayland/Hyprland"
-- [Business Central 2025 wave 2 (BC27): App version in “Copy error details”/”Share details via”](../../../posts/yzhums-com/68174.md) (community post): "extension version numbers in error details when users copy or share"
 
 ## Business Central pages and reports
 

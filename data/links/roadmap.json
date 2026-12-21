@@ -33723,10 +33723,10 @@
     "video/6B6F38AswE8": {
       "kind": "video",
       "key": "video/6B6F38AswE8",
-      "hash": "79acf2641cbbf8d6d2b9a4db8d173bc57ccc38b43966f691c7a393a9d4262ced",
+      "hash": "e94cebcd8c239f42f8129ac5176cebd3dbf4b7b0cfd348f685a5045bb8a9c70f",
       "video_id": "6B6F38AswE8",
       "title": "What's Next: AL-Go for GitHub (2025 release wave 1)",
-      "at": "2026-12-13T01:03:42.676Z",
+      "at": "2026-12-21T00:43:11.217Z",
       "matches": [
         {
           "feature": 2,
@@ -33747,10 +33747,10 @@
     "video/6bX7Ab4KYMA": {
       "kind": "video",
       "key": "video/6bX7Ab4KYMA",
-      "hash": "2c094014a0c242d334f7ff03bc57f2ad2d0f80f4df8d3c6856ef58159910546d",
+      "hash": "a95373a56ba168dae184ec241372127682793756f2c942f79e704ea3f3629dc7",
       "video_id": "6bX7Ab4KYMA",
       "title": "What's New: Cloud Migration Tooling (2026 release wave 1)",
-      "at": "2026-12-13T01:03:48.700Z",
+      "at": "2026-12-21T00:43:13.573Z",
       "matches": []
     },
     "video/6d6iajwQQ-c": {
@@ -33808,10 +33808,10 @@
     "video/6dEZQlmBlyI": {
       "kind": "video",
       "key": "video/6dEZQlmBlyI",
-      "hash": "bfe37371a54a3c82960bd7b124c56c8a8f6761eb8bbaf9862ecb77d962db9219",
+      "hash": "b0bb35de46435758f8c61fc82fea312f66b5839c30b6c388a3b0d5cacfd923df",
       "video_id": "6dEZQlmBlyI",
       "title": "Use Data from a Report inside your Spreadsheet with Business Central  (Advanced Spreadsheets)",
-      "at": "2026-11-09T00:40:22.743Z",
+      "at": "2026-12-21T00:43:11.448Z",
       "matches": []
     },
     "video/6lUli23t3fU": {
@@ -33844,19 +33844,19 @@
     "video/6sH2u4jt-ow": {
       "kind": "video",
       "key": "video/6sH2u4jt-ow",
-      "hash": "edcd602facbc283b5f8c582cd5af129a11fe4d698055c4a642427776506b48bf",
+      "hash": "182a87826efe88aa32422db409f8eb26df49b9a3cd03ef46ee03025eb55a7744",
       "video_id": "6sH2u4jt-ow",
       "title": "What's Cooking in Business Central: Storing Document Attachments outside the Database",
-      "at": "2026-12-13T01:03:47.750Z",
+      "at": "2026-12-21T00:43:12.137Z",
       "matches": []
     },
     "video/6SyNNeHQDUo": {
       "kind": "video",
       "key": "video/6SyNNeHQDUo",
-      "hash": "245f56723bfa4840b969ff3a92ced8fd94331b1fce2e26231ad4326e5bbcca93",
+      "hash": "c8a1dbca817e2e2717aeb5e8c9daff032eadd16b2ebdcb4957ece5a0b4043acf",
       "video_id": "6SyNNeHQDUo",
       "title": "What's New: Co-Development Initiative (2024 release wave 2)",
-      "at": "2026-12-13T01:03:46.316Z",
+      "at": "2026-12-21T00:43:10.909Z",
       "matches": []
     },
     "video/6vHJQggN4F4": {
@@ -33880,10 +33880,10 @@
     "video/6Zb7VAvLVm4": {
       "kind": "video",
       "key": "video/6Zb7VAvLVm4",
-      "hash": "b9887273d2e63e7a649b969f0b21aef67d9d25783429dd735354694ac1b81a00",
+      "hash": "45c3f67a6fb3ed0553c686045092358db791c3175a6731286e17aaf44ee0428b",
       "video_id": "6Zb7VAvLVm4",
       "title": "What's New: Business Central Integration with Power Platform including Power BI(2024 release wave 2)",
-      "at": "2026-11-17T00:54:19.152Z",
+      "at": "2026-12-21T00:43:12.849Z",
       "matches": [
         {
           "feature": 10,
@@ -33906,118 +33906,46 @@
     "video/7lxkboRGw28": {
       "kind": "video",
       "key": "video/7lxkboRGw28",
-      "hash": "0b9ad3b637df9282d6f1349a76f838902e83ad9e274881133ba4f365ae45ee83",
+      "hash": "2e0ec9ebe50073213546c56bdf0563a9ace0566f22ac1682391f88c553eb7c90",
       "video_id": "7lxkboRGw28",
       "title": "20261109 - Not a Developer No Problem! Deploy & Embed Power BI Apps in Business Central",
-      "at": "2026-12-14T00:39:40.124Z",
-      "matches": [
-        {
-          "feature": 28,
-          "name": "Business Central mirroring to Fabric",
-          "t": 2868,
-          "roadmap_id": "574126",
-          "quote": "New feature that enables mirroring Business Central data to Microsoft Fabric"
-        },
-        {
-          "feature": 29,
-          "name": "Fabric mirrored database setup",
-          "t": 2963,
-          "roadmap_id": "574126",
-          "quote": "Mirrored database feature within Fabric integration requires Fabric capacity availability"
-        },
-        {
-          "feature": 30,
-          "name": "Multi-company reporting with Fabric",
-          "t": 3025,
-          "roadmap_id": "574126",
-          "quote": "Fabric integration enables multi-company reporting from a single installed app"
-        },
-        {
-          "feature": 31,
-          "name": "Fabric table mirroring selectivity",
-          "t": 3129,
-          "roadmap_id": "574126",
-          "quote": "Fabric mirroring allows selective mirroring of specific Business Central tables"
-        }
-      ]
+      "at": "2026-12-21T00:43:18.236Z",
+      "matches": []
     },
     "video/7muCHEF593Q": {
       "kind": "video",
       "key": "video/7muCHEF593Q",
-      "hash": "4b0b74db8e44e6970b441bea90b6bb0332f2451cf3db737eeb8e833601b566af",
+      "hash": "358a14967c5d74392f6998416e62afb0421b6ba7fbd4251b4b37ac545da0974f",
       "video_id": "7muCHEF593Q",
       "title": "How to Access All Features in Business Central (2025)",
-      "at": "2026-12-14T00:39:40.970Z",
+      "at": "2026-12-21T00:43:18.996Z",
       "matches": []
     },
     "video/7QJeTXzZaEk": {
       "kind": "video",
       "key": "video/7QJeTXzZaEk",
-      "hash": "3e02642f608465f94f1026da34bbb891602cfd2b2ab4edea175cb6d41f2cb1e1",
+      "hash": "bf9a970da05c577b901a3fc90f2cb6d0b185178373dfa96b3558c549d3cbc137",
       "video_id": "7QJeTXzZaEk",
       "title": "Getting Started With Agents: Test Drive the Sales Order Agent (2025)",
-      "at": "2026-12-13T01:03:48.264Z",
-      "matches": [
-        {
-          "feature": 0,
-          "name": "Sales Order Agent",
-          "t": 5,
-          "roadmap_id": "578068",
-          "quote": "AI agent that monitors a shared mailbox for sales quote requests, automatically reads email details"
-        },
-        {
-          "feature": 0,
-          "name": "Sales Order Agent",
-          "t": 5,
-          "roadmap_id": "578065",
-          "quote": "Sales Order Agent. An AI agent that monitors a shared mailbox for sales quote requests"
-        },
-        {
-          "feature": 1,
-          "name": "Email Account Integration",
-          "t": 90,
-          "roadmap_id": "578065",
-          "quote": "Business Central email account creation wizard that connects shared mailboxes"
-        },
-        {
-          "feature": 1,
-          "name": "Email Account Integration",
-          "t": 90,
-          "roadmap_id": "578068",
-          "quote": "Business Central email account creation wizard that connects shared mailboxes or Microsoft 365 accounts"
-        },
-        {
-          "feature": 3,
-          "name": "Payables Agent",
-          "t": 5,
-          "roadmap_id": "576776",
-          "quote": "Payables Agent. A companion AI agent for accounts payable processing"
-        },
-        {
-          "feature": 3,
-          "name": "Payables Agent",
-          "t": 5,
-          "roadmap_id": "576777",
-          "quote": "Payables Agent. A companion AI agent for accounts payable processing"
-        }
-      ]
+      "at": "2026-12-21T00:43:15.781Z",
+      "matches": []
     },
     "video/7rIHz0zrgWU": {
       "kind": "video",
       "key": "video/7rIHz0zrgWU",
-      "hash": "cbd2528c288ec2c5240ba79864f014fdf0b39c525c430866af8447c2fe728f57",
+      "hash": "e2b2b6e8b2e5ead30d8fbeaa18fecbeb29b2a2513f6ec3e59c9cff5845b71005",
       "video_id": "7rIHz0zrgWU",
       "title": "What's New: Telemetry (2023 release wave 2)",
-      "at": "2026-12-14T00:39:41.210Z",
+      "at": "2026-12-21T00:43:18.160Z",
       "matches": []
     },
     "video/7SSNcUMFtCw": {
       "kind": "video",
       "key": "video/7SSNcUMFtCw",
-      "hash": "dd0e0c84b59b3cf2655d5748efe8c654b3eefe6ec3b97959ce4265db30de0fd9",
+      "hash": "2201b5ded023b8ec48b474fe286b85d52a09e580325637b7a43d8b1729095f4b",
       "video_id": "7SSNcUMFtCw",
       "title": "What's New: Business Central AI Resources (2025 release wave 1)",
-      "at": "2026-12-13T01:03:51.888Z",
+      "at": "2026-12-21T00:43:18.382Z",
       "matches": [
         {
           "feature": 0,
@@ -34032,41 +33960,34 @@
           "t": 489,
           "roadmap_id": "577820",
           "quote": "AL code function that allows developers to use Business Central AI resources"
-        },
-        {
-          "feature": 12,
-          "name": "AI Resources model availability",
-          "t": 1111,
-          "roadmap_id": "577820",
-          "quote": "Production-ready models available are GPT-4o and GPT-4o mini"
         }
       ]
     },
     "video/7v0jxCl_WR8": {
       "kind": "video",
       "key": "video/7v0jxCl_WR8",
-      "hash": "82bb6a150d25cbbae3e3cb545b125c8fbb0b9ac6d69de3fe4ea93996793de181",
+      "hash": "265b174b93fad5c89124fe886c9ab70fdd6a834a76ee19b417fb218bcbd7320b",
       "video_id": "7v0jxCl_WR8",
       "title": "What's New: Service Management Demo Data (2023 release wave 2)",
-      "at": "2026-12-14T00:39:40.480Z",
+      "at": "2026-12-21T00:43:20.896Z",
       "matches": []
     },
     "video/8037fdtrU1o": {
       "kind": "video",
       "key": "video/8037fdtrU1o",
-      "hash": "66daa6525a9d41f52b83bf11e5bb6725923f8536112c109073ed72f8b8d62e90",
+      "hash": "053309682b9b8415e759621a274fbd02d4b3877b678a2367cc79fd1a43fb1ddd",
       "video_id": "8037fdtrU1o",
       "title": "What's New: Contoso Demo Tool (2025 release wave 1)",
-      "at": "2026-12-14T00:39:41.374Z",
+      "at": "2026-12-21T00:43:19.777Z",
       "matches": []
     },
     "video/88s0QjsaCUQ": {
       "kind": "video",
       "key": "video/88s0QjsaCUQ",
-      "hash": "ad336135ffc40521b0592bebffae5eab0f339cf1617509d83e4ea23d9bb5c675",
+      "hash": "08b5b2763c9c034ca16f6601635d4d4e3230a629f854a0b3380452ae4332d95a",
       "video_id": "88s0QjsaCUQ",
       "title": "Understanding the Sign Up Context and Using it for Profiling Customers",
-      "at": "2026-11-17T00:54:32.297Z",
+      "at": "2026-12-21T00:43:24.860Z",
       "matches": []
     },
     "video/8C9JmtHdExM": {
@@ -34167,10 +34088,10 @@
     "video/8t3WaWh7K9Y": {
       "kind": "video",
       "key": "video/8t3WaWh7K9Y",
-      "hash": "39e1664a605c929bfc5414d513e6d60ff8e34faf45b3e29f0a034ca488968a09",
+      "hash": "c9ac24d7a51baec04da1d802742816d253450d0d8b00d7c7b28cece0a8c934e1",
       "video_id": "8t3WaWh7K9Y",
       "title": "What's New in AL: Easy Access to Source Code with Open In VS Code and GitHub Projects (2024)",
-      "at": "2026-12-14T00:39:42.307Z",
+      "at": "2026-12-21T00:43:25.520Z",
       "matches": []
     },
     "video/8VRtBLNAOiI": {
@@ -34214,19 +34135,19 @@
     "video/9-eo7b2xg8Q": {
       "kind": "video",
       "key": "video/9-eo7b2xg8Q",
-      "hash": "4a4518bfc3037f04c413e672f68a630e1cefbc12c882e91392331c1a5bade62c",
+      "hash": "01af68331fd180eb110d57a64e781279f65fecb709892b7a72eb10b9338f304d",
       "video_id": "9-eo7b2xg8Q",
       "title": "The \"Continue\" Keyword Finally Comes to AL — 3 Practical Examples (BC 2025 Wave 1)",
-      "at": "2026-11-10T00:51:10.514Z",
+      "at": "2026-12-21T00:43:25.042Z",
       "matches": []
     },
     "video/94Lqd7Ap8YQ": {
       "kind": "video",
       "key": "video/94Lqd7Ap8YQ",
-      "hash": "cdda36f683068704cf9e7f67b134cadec69afd86ba785d56c19c0f2fe76bd99a",
+      "hash": "8ee4ad8ceb214027ebd0e8e51179c053f292b7d6e40e3cccc110822f76bf32b5",
       "video_id": "94Lqd7Ap8YQ",
       "title": "#BCTalent and AI: A Partner’s Guide",
-      "at": "2026-11-18T00:52:56.324Z",
+      "at": "2026-12-21T00:43:25.604Z",
       "matches": []
     },
     "video/9cOdjHU15rE": {
@@ -34256,24 +34177,24 @@
     "video/9CW5mydS9Vs": {
       "kind": "video",
       "key": "video/9CW5mydS9Vs",
-      "hash": "feb00f8c7eb93a7bad920c926e608831cceeba2d4ab2fb6b98722c91cd0747d0",
+      "hash": "a0d4332f2584b146997f30f88c6faf5c14aa2d4036b510e35c885052bfd28d08",
       "video_id": "9CW5mydS9Vs",
       "title": "Microsoft presents: Tests, dependencies, runners and evals for BC applications",
-      "at": "2026-12-14T00:39:47.313Z",
+      "at": "2026-12-21T00:43:26.508Z",
       "matches": [
         {
           "feature": 9,
           "name": "Native data-driven test support",
           "t": 1506,
           "roadmap_id": "573333",
-          "quote": "Native data-driven test support in AL with test data source attributes"
+          "quote": "Coming feature for native support of data-driven tests in AL with test data source attributes"
         },
         {
           "feature": 17,
           "name": "MCP server for test execution",
           "t": 2299,
           "roadmap_id": "573334",
-          "quote": "MCP server for test execution enables test execution through an MCP server"
+          "quote": "Enables test execution through an MCP server, allowing tools other than VS Code to run tests"
         }
       ]
     },
@@ -34348,19 +34269,19 @@
     "video/9i6hVsw9x_U": {
       "kind": "video",
       "key": "video/9i6hVsw9x_U",
-      "hash": "c7403521aefd2f648261534c5dde1667693599f76e762e05fe84a44cdc9113e0",
+      "hash": "e8afb635994a00a861945dc9420e0bad07dbc9c293bb11688c3279fe28362fcd",
       "video_id": "9i6hVsw9x_U",
       "title": "AppSource App Previews",
-      "at": "2026-12-14T00:39:48.783Z",
+      "at": "2026-12-21T00:43:31.367Z",
       "matches": []
     },
     "video/9PWBpwv4LhQ": {
       "kind": "video",
       "key": "video/9PWBpwv4LhQ",
-      "hash": "efd287872bf59ed071bf30aa816bd91ad50e2292e4018c198898e5c703410cec",
+      "hash": "75054d7acc2c9a40ff1d6446735427d43cc5ee4c6a44729d8fe67a6be5a21c15",
       "video_id": "9PWBpwv4LhQ",
       "title": "What's New: Resource Governance for Business Central Online (2023 release wave 2)",
-      "at": "2026-12-14T00:39:47.621Z",
+      "at": "2026-12-21T00:43:27.423Z",
       "matches": []
     },
     "video/9X-IWRkI2GM": {

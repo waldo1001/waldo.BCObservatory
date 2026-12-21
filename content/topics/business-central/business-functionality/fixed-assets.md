@@ -12,7 +12,7 @@ review:
   at: "2026-12-14T00:44:21.066Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -537,7 +537,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10337 Let subscribers override the half-year new year date in SetHalfYearConventionMethod](../../../changes/bcapps/10337.md) (code change): "half-year depreciation calculations by adding a trailing var parameter"
 - [#10613 [Master] - Slice 640775: [Sustainability] Reverse Sustainability part when reverse in GL Entries](../../../changes/bcapps/10613.md) (code change): "the fixed asset's Acquisition Total CO2e nets to zero"
-- [#11715 Slice 440258: Fixed Asset Journal Approval](../../../changes/bcapps/11715.md) (code change): "Fixed Asset Journal entries can now be approved through the approval workflow"
+- [#11715 Slice 440258: Fixed Asset Journal Approval](../../../changes/bcapps/11715.md) (code change): "Fixed Asset Journal entries can now be approved through the approval workflow system"
 - [#12160 Deliverable 617319: Move French accelerated depreciation to W1 base application](../../../changes/bcapps/12160.md) (code change): "French accelerated depreciation functionality is now part of the standard W1 base application"
 - [#13171 [Fixed Assets] Prevent change of FA Posting group after acquisition and FA journal cancellation line with empty Document No.](../../../changes/bcapps/13171.md) (code change): "FA Posting Group field is now protected after acquisition posting"
 - [#13340 [Master]-FA Posting Group is not updated in the Fixed Asset List after being changed on the Fixed Asset Card.](../../../changes/bcapps/13340.md) (code change): "Fixed Asset Card page now properly updates the Fixed Asset List"

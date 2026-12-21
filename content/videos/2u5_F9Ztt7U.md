@@ -23,7 +23,7 @@ review:
   at: "2026-10-07T22:48:32.947Z"
   flags: []
 generated:
-  at: "2026-12-20T00:37:10.477Z"
+  at: "2026-12-21T00:43:58.002Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -83,7 +83,6 @@ links:
   learn: []
   objects: []
   features:
-    - feature/573316
     - feature/573320
     - feature/576789
     - feature/576841
@@ -153,12 +152,10 @@ features:
     verified: false
     status_source: video
   - name: Index Usage Insights and Management
-    status: ga
+    status: unclear
     t: 281
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573316"
+    status_source: video
   - name: AL Analysis View Definitions in Apps
     status: unclear
     t: 347
@@ -277,7 +274,7 @@ It describes memory work (a new platform codeunit for base64 conversion with str
 | File Support Using MCP Resources | generally available (roadmap [Unlock more Business Central data with MCP server enhancements](../features/576789.md)) | [1:28](https://www.youtube.com/watch?v=2u5_F9Ztt7U&t=88s) |
 | Reduced Memory Footprint Per Tenant | status not stated | [1:52](https://www.youtube.com/watch?v=2u5_F9Ztt7U&t=112s) |
 | Platform Codeunit for Base64 Conversion | status not stated | [2:24](https://www.youtube.com/watch?v=2u5_F9Ztt7U&t=144s) |
-| Index Usage Insights and Management | generally available (roadmap [Administrators can turn SIFT indexes on/off](../features/573316.md)) | [4:41](https://www.youtube.com/watch?v=2u5_F9Ztt7U&t=281s) |
+| Index Usage Insights and Management | status not stated | [4:41](https://www.youtube.com/watch?v=2u5_F9Ztt7U&t=281s) |
 | AL Analysis View Definitions in Apps | status not stated | [5:47](https://www.youtube.com/watch?v=2u5_F9Ztt7U&t=347s) |
 | Word Add-in for Document Reports Enhancement | status not stated | [6:44](https://www.youtube.com/watch?v=2u5_F9Ztt7U&t=404s) |
 | Layout Lifecycle Control for Report Layouts | generally available (roadmap [Control the lifecycle of all report layouts](../features/573320.md)) | [7:29](https://www.youtube.com/watch?v=2u5_F9Ztt7U&t=449s) |

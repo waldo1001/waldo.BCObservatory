@@ -6,12 +6,12 @@ summary: What's new and planned in Business Central covers release notes for the
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-21T00:47:51.630Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -332,7 +332,7 @@ narrative: generated
 
 > What's new and planned in Business Central covers release notes for the 2026 release wave 2 updates (29.0, 29.1, 29.2) and an archive of earlier updates from 15.2 to 28.5. It answers which update introduced or changed a feature, hotfix, localization, deprecation or upgrade path.
 
-Path: What's new and planned · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: What's new and planned · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

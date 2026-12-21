@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -155,9 +155,12 @@ links:
     - topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices
   localizations: []
   videos: []
-  posts: []
+  posts:
+    - post/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122
+    - post/jeremyvyska-com/https-jeremyvyska-com-2025-10-22-introducing-nubimancy-where-fantasy-storytelling-meets-real-busines--aa3832556d
   guidelines: []
   changes:
+    - change/bcapps/11260
     - change/bcapps/9865
     - change/bcapps/9905
     - change/bcquality/146
@@ -177,7 +180,7 @@ coverage:
   learn: 18
   code: 0
   video: 0
-  blog: 0
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: 4979a3896af56c53fabbbd3034128fe2c3944b724b622cdae25f374405683066
@@ -221,6 +224,7 @@ The Best practices subtopic (16 pages) covers the wider development lifecycle. T
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#11260 Ruleset hardening: promote four legacy warning rules to Error](../../../changes/bcapps/11260.md) (code change): "The repository ruleset now treats AS0103, PTE0004, AS0011 and AA0136 as errors"
 - [#9865 [Main] - 'Greater Than' Withholding Tax Calculation Rule is not app…](../../../changes/bcapps/9865.md) (code change): "The withholding tax calculation now respects the configured calculation rule"
 - [#9905 [Bug][SubscriptionBilling] Contract lines of type G/L Account never post to the selected G/L account](../../../changes/bcapps/9905.md) (code change): "Contract lines of type G/L Account now post to the G/L account specified on the line"
 - [#146 knowledge: three false-positive guards from BCApps PR 10277, 10278 and 10346](../../../changes/bcquality/146.md) (code change): "AppSource affix requirement now correctly scoped to apps with AppSourceCop enabled"
@@ -229,5 +233,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#157 18 more AL/BC patterns: data-modeling, testing, style, security, error-handling, ui, upgrade, web-services, appsource](../../../changes/bcquality/157.md) (code change): "BCQuality adds 18 new knowledge articles covering data modeling, testing, style, security, error handling"
 - [#276 Minor consistency fixes: bc-version format, CI permissions, community skill retrieval](../../../changes/bcquality/276.md) (code change): "Minor consistency improvements to quality rules documentation"
 - [#281 fix: align READ domain examples and the event parameter addition article](../../../changes/bcquality/281.md) (code change): "corrected guidance on event parameter additions to align with AppSourceCop"
+- [BC Code Intelligence: Your New VS Code AI Development Partner](../../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122.md) (community post): "guidance for performance optimization, architecture review, security audits"
+- [Introducing Nubimancy: Where Fantasy Storytelling Meets Real Business Central Development](../../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-10-22-introducing-nubimancy-where-fantasy-storytelling-meets-real-busines--aa3832556d.md) (community post): "working AL code following ALGuidelines and BC standards across multiple domains"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

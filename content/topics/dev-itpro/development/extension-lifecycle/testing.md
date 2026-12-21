@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -110,10 +110,10 @@ links:
     - post/stefanmaron-com/https-stefanmaron-com-posts-weekly-recap-2026-08-14--fcd92522cc
     - post/thinkaboutit-be/8418
     - post/wingate365-com/https-blog-wingate365-com-2025-10-south-coast-summit-2025-ai-driven-page-html--8f5384bed0
-    - post/yzhums-com/65533
   guidelines: []
   changes:
     - change/al-go/2343
+    - change/al-go/2441
     - change/al-go/2457
     - change/al-go/2479
     - change/al-go/2485
@@ -144,7 +144,7 @@ coverage:
   learn: 8
   code: 0
   video: 9
-  blog: 11
+  blog: 10
   guideline: 0
 bc_forms:
   - 149000
@@ -200,9 +200,10 @@ Two pages cover wider concerns. The App Testing FAQ describes what to test befor
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#2343 RunTests action](../../../../changes/al-go/2343.md) (code change): "new RunTests action that runs tests with AlTool"
-- [#2457 Fixing codeunit discovery on PowerShell 5 for RunTests action.](../../../../changes/al-go/2457.md) (code change): "Fixed codeunit discovery in the RunTests action"
-- [#2479 Harden PR file validation and refresh E2E coverage](../../../../changes/al-go/2479.md) (code change): "PR file validation in VerifyPRChanges.ps1 is tightened"
+- [#2343 RunTests action](../../../../changes/al-go/2343.md) (code change): "RunTests action that runs tests with AlTool"
+- [#2441 Skip test projects when determining release artifacts](../../../../changes/al-go/2441.md) (code change): "skip test projects when searching for release artifacts"
+- [#2457 Fixing codeunit discovery on PowerShell 5 for RunTests action.](../../../../changes/al-go/2457.md) (code change): "Fixed codeunit discovery in the RunTests action that was failing on PowerShell"
+- [#2479 Harden PR file validation and refresh E2E coverage](../../../../changes/al-go/2479.md) (code change): "PR file validation in VerifyPRChanges.ps1 is tightened. Regression cases are added"
 - [#2485 Recognize Application Test Library dependencies](../../../../changes/al-go/2485.md) (code change): "Application Test Library is now detected as a valid test dependency"
 - [#10055 Fix: migrating a document attachment deletes shared Tenant Media](../../../../changes/bcapps/10055.md) (code change): "Introduces three new unit tests verifying shared media protection"
 - [#10065 [Quality Management] Quality Inspection User assignment fixes](../../../../changes/bcapps/10065.md) (code change): "Tests for user assignment added to the misc test codeunit"
@@ -230,7 +231,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Weekly Recap: August 7-14](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-weekly-recap-2026-08-14--fcd92522cc.md) (community post): "AL Runner shipped 85 PRs fixing emulation-to-real-BC divergences in rename propagation"
 - [Business Central 29: What’s New in Page Scripting?](../../../../posts/thinkaboutit-be/8418.md) (community post): "Page Scripting integrates with CI/CD pipelines and complements AL automated tests"
 - [South Coast Summit 2025 - AI-Driven Page Scripting: Practical Use Cases for Dynamics 365](../../../../posts/wingate365-com/https-blog-wingate365-com-2025-10-south-coast-summit-2025-ai-driven-page-html--8f5384bed0.md) (community post): "structured approach to using AI for creating and scaling page scripting test automation"
-- [Dynamics 365 Business Central: Automatically enable Allow HttpClient Requests after custom extension/app installation](../../../../posts/yzhums-com/65533.md) (community post): "an install codeunit can read the current module info and set the flag on install"
 - [What's New: Run Page Scripts in CICD Pipelines (2024 release wave 2)](../../../../videos/5GoAzII20L0.md) (video): "Page scripting; automated testing; ci/cd pipelines"
 - [What's Next: AL-Go for GitHub (2025 release wave 1)](../../../../videos/6B6F38AswE8.md) (video): "AL-Go for GitHub security indirect templates nuget testing devops"
 - [Microsoft presents: Tests, dependencies, runners and evals for BC applications](../../../../videos/9CW5mydS9Vs.md) (video): "deterministic testing; propagated dependencies; application test library"

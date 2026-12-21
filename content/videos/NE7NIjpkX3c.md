@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T22:59:25.993Z"
   flags: []
 generated:
-  at: "2026-10-25T12:48:45.251Z"
+  at: "2026-12-21T00:43:58.002Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -203,10 +203,12 @@ features:
     roadmap_ids:
       - "577820"
   - name: Shared Infrastructure for Copilot
-    status: unclear
+    status: preview
     t: 86
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "577820"
   - name: GPT-4o and GPT-4o Mini Model Access
     status: unclear
     t: 138
@@ -367,7 +369,7 @@ The rest covers practical considerations. Model versions change behavior and are
 | Feature | Status | At |
 |---|---|---|
 | Copilot Extension Cloud Deployment | preview (roadmap [Use AI resources for your Copilot extensions](../features/577820.md)) | [0:05](https://www.youtube.com/watch?v=NE7NIjpkX3c&t=5s) |
-| Shared Infrastructure for Copilot | status not stated | [1:26](https://www.youtube.com/watch?v=NE7NIjpkX3c&t=86s) |
+| Shared Infrastructure for Copilot | preview (roadmap [Use AI resources for your Copilot extensions](../features/577820.md)) | [1:26](https://www.youtube.com/watch?v=NE7NIjpkX3c&t=86s) |
 | GPT-4o and GPT-4o Mini Model Access | status not stated | [2:18](https://www.youtube.com/watch?v=NE7NIjpkX3c&t=138s) |
 | Azure OpenAI Abstraction Layer | status not stated | [2:58](https://www.youtube.com/watch?v=NE7NIjpkX3c&t=178s) |
 | Additional Models Coming When Capacity Available | status not stated | [3:18](https://www.youtube.com/watch?v=NE7NIjpkX3c&t=198s) |

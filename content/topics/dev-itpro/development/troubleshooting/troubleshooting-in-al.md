@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -76,9 +76,9 @@ links:
   videos: []
   posts:
     - post/nataliekarolak-com/3628
+    - post/waldo-be/318335
     - post/yzhums-com/64942
     - post/yzhums-com/68854
-    - post/yzhums-com/69722
     - post/yzhums-com/70329
   guidelines: []
 learn_toc_path:
@@ -140,9 +140,9 @@ Start with debugging in VS Code for functional errors. Use the AL Profiler and t
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Help, I don’t get any AL warnings in the Output tab!](../../../../posts/nataliekarolak-com/3628.md) (community post): "AL warnings may appear missing from the Output tab in VS Code"
+- [Troubleshooting Series – Ep4 – Event Recorder](../../../../posts/waldo-be/318335.md) (community post): "Event Recorder captures events in order of execution with event type"
 - [Dynamics 365 Business Central: How to set a condition on a breakpoint in debugging (Conditional breakpoints)](../../../../posts/yzhums-com/64942.md) (community post): "Conditional breakpoints allow developers to pause code execution only when specified"
 - [Dynamics 365 Business Central Blog Series: Debugging in AL](../../../../posts/yzhums-com/68854.md) (community post): "Debugger enhancements include IntelliSense for variables, SQL lock visibility"
-- [Dynamics 365 Business Central: Quickly check the current filters used on the current page via Page Inspection](../../../../posts/yzhums-com/69722.md) (community post): "identify hidden filters and understand their sources via Page Inspection"
 - [Dynamics 365 Business Central: View the last known error](../../../../posts/yzhums-com/70329.md) (community post): "Access the last error via the Help & Support page from the question mark icon"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

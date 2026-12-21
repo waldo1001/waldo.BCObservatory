@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -62,6 +62,7 @@ links:
   changes:
     - change/bcapps/13326
     - change/bcquality/132
+    - change/bcquality/141
     - change/bcquality/158
     - change/bcquality/159
     - change/bcquality/202
@@ -124,6 +125,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#13326 [Fabric] Clean up test events, app naming, authentication and telemetry](../../../../../changes/bcapps/13326.md) (code change): "Five test-only IsHandled events in Fabric Platform Mgt are now internal"
 - [#132 Refine self-improvement review guidance](../../../../../changes/bcquality/132.md) (code change): "UI handler tests allowed to use semantic capture/reset/assert patterns"
+- [#141 knowledge(testing): license-entitlement failures on posted tables in a SaaS test run are environmental](../../../../../changes/bcquality/141.md) (code change): "license-entitlement failures on posted tables in a SaaS test run are environmental"
 - [#158 3 AL/BC patterns from CURABIS's internal automated-testing training material](../../../../../changes/bcquality/158.md) (code change): "Use TestPage field .Visible()/.Enabled() to verify UI rendering state"
 - [#159 3 AL/BC testing patterns from an external BC testing expert's blog (Luc van Vugt, fluxxus.nl)](../../../../../changes/bcquality/159.md) (code change): "Table Relation Test hook was checked against BCApps source"
 - [#202 Restore deterministic review fixture coverage](../../../../../changes/bcquality/202.md) (code change): "Registers 23 paired knowledge articles across data modeling, error handling, performance, security, style, testing, UI, upgrade and web services"

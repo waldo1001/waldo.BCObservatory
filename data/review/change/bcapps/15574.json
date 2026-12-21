@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15574",
+  "input_hash": "5ecd617bc7776678340fd87779db65678fa4c9d9854f2c8f26400dc69de0fe05",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-21T00:46:42.085Z",
+  "issues": [
+    "Summary says token access is restricted; the change actually makes D365 TEAM MEMBER read-only on the setup table and requires the service to be enabled for Test Connection.",
+    "Key points, kind and flags are supported."
+  ],
+  "applied": [
+    "summary rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.029454,
+    "changes_in_call": 6
+  }
+}

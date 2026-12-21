@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-21T00:47:53.246Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -205,7 +205,6 @@ links:
   videos:
     - video/1IIlArcHpOY
     - video/4HE3BBCcV84
-    - video/aNRzlbxVPWE
     - video/juUBVPfIp8A
     - video/jWqjDTbqjeE
     - video/MNwTt06ZxwY
@@ -222,6 +221,7 @@ links:
     - post/bertverbeek-nl/1237
     - post/bertverbeek-nl/1272
     - post/bertverbeek-nl/1290
+    - post/gerardorenteria-blog/1968
     - post/katson-com/5556
     - post/kauffmann-nl/8436
     - post/yzhums-com/70502
@@ -238,6 +238,7 @@ links:
     - change/bcapps/14623
     - change/bcapps/14651
     - change/bcapps/14695
+    - change/bcapps/14720
     - change/bcapps/14723
     - change/bcapps/14848
     - change/bcapps/15015
@@ -246,7 +247,6 @@ links:
     - change/bcapps/15145
     - change/bcapps/8967
     - change/bcapps/9359
-    - change/bcapps/9910
     - change/bcquality/137
     - change/bcquality/155
     - change/bcquality/182
@@ -262,8 +262,8 @@ children:
 coverage:
   learn: 23
   code: 0
-  video: 12
-  blog: 10
+  video: 11
+  blog: 11
   guideline: 0
 bc_forms: []
 member_hash: 2363f50364b2a6e5ec17552aa75d99987877fc7bce7ed791a7189963ccc729d0
@@ -333,6 +333,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14623 Allow agent eval suites to run on a selected model from UI](../../../changes/bcapps/14623.md) (code change): "Agent eval suites now support selecting a model from the UI"
 - [#14651 Polish Business Skill Card guidance and activation visibility](../../../changes/bcapps/14651.md) (code change): "Copilot and agents use name and description to find matching skills"
 - [#14695 Support Markdown files in Business Skills import](../../../changes/bcapps/14695.md) (code change): "Support Markdown files in Business Skills import with YAML frontmatter parsing"
+- [#14720 [MCP][Agent] Show agent descriptions in configuration and selection](../../../changes/bcapps/14720.md) (code change): "Agent descriptions are now displayed in read-only columns on MCP"
 - [#14723 Deliverable 660001: [AI Monetization 2.0][Sales Order Agent] Check the AI quota with Daybreak too, and update custom billing views](../../../changes/bcapps/14723.md) (code change): "Sales Order Agent now checks AI quota using Daybreak"
 - [#14848 Payables Agent V2: make Item References read-only for the agent](../../../changes/bcapps/14848.md) (code change): "Agent evaluation tests showed 42 of 42 task stalls eliminated"
 - [#15015 [Expense Agent] Card line lost-receipt declaration and receipt requirement check API](../../../changes/bcapps/15015.md) (code change): "New APIs and capabilities added to the Expense Agent"
@@ -341,7 +342,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15145 PA V2 fixes to some failure modes](../../../changes/bcapps/15145.md) (code change): "Payables Agent V2 fixes agent confusion about external document numbers"
 - [#8967 Ability to archive agents](../../../changes/bcapps/8967.md) (code change): "Agents can now be archived by admins from the Agent List"
 - [#9359 Sales Order Agent: ignore attachments larger than 25 MB during email retrieval](../../../changes/bcapps/9359.md) (code change): "Sales Order Agent now ignores email attachments larger than 25 MB"
-- [#9910 [SOA] Move attachment processing to direct model reading](../../../changes/bcapps/9910.md) (code change): "Sales Order Agent now processes PDF and image attachments directly with GPT-4"
 - [#137 Add community guidance and review support for Business Central agents](../../../changes/bcquality/137.md) (code change): "Business Central agent developers gain 20 community-authored guidance rules covering agent registration"
 - [#155 Add read-only AL development plan guidance](../../../changes/bcquality/155.md) (code change): "BCQuality introduces a provisional read-only contract for enriching AL development plans"
 - [#182 Add machine-readable review orchestration contract](../../../changes/bcquality/182.md) (code change): "BCQuality now generates a deterministic, machine-readable skill index from review frontmatter"
@@ -353,13 +353,13 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Agents in Business Central – part 2 – the prompt](../../../posts/bertverbeek-nl/1237.md) (community post): "Building effective agents in Business Central requires well-structured prompts"
 - [Agents in Business Central – part 5 – Creating agent from code](../../../posts/bertverbeek-nl/1272.md) (community post): "create, configure, and register agents programmatically in Business Central using AL"
 - [Agents in Business Central – part 6 – The conclusion](../../../posts/bertverbeek-nl/1290.md) (community post): "compares agents built directly in Business Central with those created in Copilot Studio"
+- [Visual Studio Code – versions](../../../posts/gerardorenteria-blog/1968.md) (community post): "agents; copilot; ai; chat; editor"
 - [Copilots & Agents for BC #3: The Agenda Won’t Build Itself](../../../posts/katson-com/5556.md) (community post): "build four copilots in Business Central using the AI Development Toolkit"
 - [Designing Agents for Business Central](../../../posts/kauffmann-nl/8436.md) (community post): "Production agents require manual conversion to AL code by exporting the agent XML"
 - [Business Central 2025 wave 2 (BC27.4): Envision and design AI agents in Business Central (Custom Agent)](../../../posts/yzhums-com/70502.md) (community post): "build custom AI agents that turn natural language goals into actions"
 - [Business Central 2026 release wave 1 (BC28.2): Change AI models for agents in the UI](../../../posts/yzhums-com/74431.md) (community post): "agents use different AI models directly in the UI"
 - [What's New: Working with Instructions for Agents in Business Central](../../../videos/1IIlArcHpOY.md) (video): "Agent Instructions Framework; task execution; task chaining in agent workflows"
 - [MCP Server and API Queries (2026 release wave 1)](../../../videos/4HE3BBCcV84.md) (video): "external agents; analytics apis; agent development; MCP server"
-- [Getting Started With Agent Testing: How to Write Agent Evals in AL (Part 2)](../../../videos/aNRzlbxVPWE.md) (video): "Getting Started With Agent Testing: How to Write Agent Evals in AL"
 - [What's New: AI Development Toolkit (2026 release wave 1)](../../../videos/juUBVPfIp8A.md) (video): "Agent development and design; BC AI Resources authentication simplified"
 - [Introducing: Envision, Design and Code Business Central Agents](../../../videos/jWqjDTbqjeE.md) (video): "agents; agentic ai; agent framework; permissions; profiles; instructions; agent design"
 - [Microsoft presents: Building and shipping agents in Business Central](../../../videos/MNwTt06ZxwY.md) (video): "Building and shipping agents in Business Central"
