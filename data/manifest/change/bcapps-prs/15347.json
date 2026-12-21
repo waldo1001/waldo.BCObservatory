@@ -6,7 +6,7 @@
   "title": "Fix Root Folder lookup by loading external storage contents when the picker opens",
   "url": "https://github.com/microsoft/BCApps/pull/15347",
   "published_at": "2026-12-15T13:17:44Z",
-  "state": "extracted",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -25,6 +25,16 @@
       "kind": "fix",
       "behavior": true,
       "cost_usd": 0.003836
+    },
+    "linked": {
+      "at": "2026-12-21T00:13:28.696Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-21T00:13:28.727Z",
+      "path": "content/changes/bcapps/15347.md"
     }
   },
   "input_hash": "1fbe75515ad41303abb97f0e96c5987016770232:c1",
@@ -48,5 +58,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "cf6ca39e94c290ff481e52acb2d84f2f920fba85005c9b977c7254f7fab14934"
+  "output_hash": "9913f751a9132545b4c6756efb41784a261e4d8f26fd0b5755d055bc87bc11e1"
 }

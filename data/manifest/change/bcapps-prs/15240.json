@@ -6,7 +6,7 @@
   "title": "[Shopify] Preserve credit for returns before payment capture",
   "url": "https://github.com/microsoft/BCApps/pull/15240",
   "published_at": "2026-12-15T13:45:08Z",
-  "state": "extracted",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -25,6 +25,16 @@
       "kind": "fix",
       "behavior": true,
       "cost_usd": 0.003836
+    },
+    "linked": {
+      "at": "2026-12-21T00:13:28.694Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-21T00:13:28.725Z",
+      "path": "content/changes/bcapps/15240.md"
     }
   },
   "input_hash": "6d51189d0753ec66eeb4e77004b5cf62d01c387b:c1",
@@ -47,5 +57,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "8894e1c84d2d444ff217c251de5cde3c5428704b173003f4d912938d5ce5fda3"
+  "output_hash": "fa75c9539da8796f1fb1623ca6eb2d5124e2821220520df81588aaee4026096c"
 }

@@ -6,7 +6,7 @@
   "title": "[Backport 29.x] [Extensibility Request] [SCM] 2026-12-01",
   "url": "https://github.com/microsoft/BCApps/pull/14787",
   "published_at": "2026-12-15T12:58:19Z",
-  "state": "extracted",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -25,6 +25,16 @@
       "kind": "feature",
       "behavior": false,
       "cost_usd": 0.003836
+    },
+    "linked": {
+      "at": "2026-12-21T00:13:28.697Z",
+      "objects": 35,
+      "unjoined": 4,
+      "commit": "7acb6523dc32028dcbb011b60c86c9e2626221b4"
+    },
+    "published": {
+      "at": "2026-12-21T00:13:28.728Z",
+      "path": "content/changes/bcapps/14787.md"
     }
   },
   "input_hash": "cb06468ccf9f91f8b6df070736a7d2a2f4792f2c:c1",
@@ -51,5 +61,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "72012efc6074df009ba86da6e07533bebd72f51ac2bd9c5f16624da85451d072"
+  "output_hash": "817185654ec37d678c9c367f8d95feec966680479bfa77c7acdc91e4f2476312"
 }
