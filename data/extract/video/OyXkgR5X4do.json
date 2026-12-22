@@ -1,0 +1,585 @@
+{
+  "video_id": "OyXkgR5X4do",
+  "item_id": "video/yt-hougaard/OyXkgR5X4do",
+  "title": "Can you code AL with Mistral 5 Nano - Local AL AI Part 2 for Business Central",
+  "duration_s": 2060,
+  "systems": [
+    "development",
+    "copilot",
+    "sales"
+  ],
+  "topics": [
+    "mistral 5 nano",
+    "local ai models",
+    "al coding",
+    "mcp servers",
+    "code generation",
+    "rental app example",
+    "table design",
+    "al extension",
+    "flow fields",
+    "application area",
+    "number series",
+    "sales invoicing"
+  ],
+  "chapters": [
+    {
+      "title": "Introduction to Mistral 5 Nano and AI landscape",
+      "t_start": 0,
+      "t_end": 108.5
+    },
+    {
+      "title": "Understanding model parameters and hardware setup",
+      "t_start": 108.5,
+      "t_end": 192.1
+    },
+    {
+      "title": "MCP configuration and local setup",
+      "t_start": 192.1,
+      "t_end": 287.6
+    },
+    {
+      "title": "Creating a rental contract table with Mistral",
+      "t_start": 287.6,
+      "t_end": 410.7
+    },
+    {
+      "title": "Building rental line table and field validation",
+      "t_start": 410.7,
+      "t_end": 546.9
+    },
+    {
+      "title": "Refining table design with item unit of measure",
+      "t_start": 546.9,
+      "t_end": 698.5
+    },
+    {
+      "title": "Creating UI and testing the rental app",
+      "t_start": 698.5,
+      "t_end": 909.7
+    },
+    {
+      "title": "Mistral Nano limitations and Flash version comparison",
+      "t_start": 909.7,
+      "t_end": 1047.7
+    },
+    {
+      "title": "Fixing application area and testing pages",
+      "t_start": 1047.7,
+      "t_end": 1197.3
+    },
+    {
+      "title": "Requesting invoicing function and rental cost implementation",
+      "t_start": 1197.3,
+      "t_end": 1352.6
+    },
+    {
+      "title": "Number series challenges and model capability assessment",
+      "t_start": 1352.6,
+      "t_end": 1546.9
+    },
+    {
+      "title": "Testing invoice creation with rental chairs example",
+      "t_start": 1546.9,
+      "t_end": 1826.3
+    },
+    {
+      "title": "Debugging validation issues and final analysis",
+      "t_start": 1826.3,
+      "t_end": 2060
+    }
+  ],
+  "features": [
+    {
+      "name": "Mistral 5 Nano for AL code generation",
+      "description": "Using Mistral 5 Nano, a 95 billion parameter model with 7 billion active parameters, to generate AL code for Business Central extensions. The model runs locally with 128 gigabytes of RAM and achieves approximately 60-73 tokens per second throughput.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 46.7,
+      "t_end": 2046.9,
+      "is_demoed": true,
+      "caveats": [
+        "Does not support image analysis",
+        "Requires significant hardware configuration",
+        "Number series handling is problematic with smaller models",
+        "May require additional instructions to guide generation",
+        "Smaller models lack training on best practices ingested by larger models"
+      ],
+      "tags": [
+        "mistral",
+        "local ai",
+        "al generation",
+        "open model",
+        "ai limitations"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "MCP configuration for AL development",
+      "description": "Setup of multiple MCPs including BC Code Atlas MCP, BC Observatory from Waldo, Microsoft Learn, and a local AL launch MCP server to provide context and tools for AL code generation.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 214.6,
+      "t_end": 287.6,
+      "is_demoed": true,
+      "caveats": [
+        "Multiple MCPs still require configuration optimization"
+      ],
+      "tags": [
+        "mcp",
+        "configuration",
+        "tools",
+        "context"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Rental app example with table generation",
+      "description": "Demonstration of Mistral generating a complete rental management extension including rental contract table with fields for contract number, customer number, dates, status, location and description.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 308.4,
+      "t_end": 441.6,
+      "is_demoed": true,
+      "caveats": [
+        "Initial output basic without detailed specification"
+      ],
+      "tags": [
+        "table design",
+        "rental app",
+        "code generation",
+        "demo"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Rental line table with item tracking",
+      "description": "AI-generated rental line table with primary key on contract number and line number, item number field with table relation, description flow field, quantity, and unit of measure fields.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 441.6,
+      "t_end": 638.1,
+      "is_demoed": true,
+      "caveats": [
+        "Item unit of measure logic required refinement"
+      ],
+      "tags": [
+        "rental line",
+        "table relations",
+        "flow fields",
+        "item tracking"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "1 million token context window",
+      "description": "The Mistral 5 Nano setup uses a 1 million token context window, enabling longer coding sessions without losing context.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 654.4,
+      "t_end": 667.2,
+      "is_demoed": true,
+      "caveats": [
+        "Requires sufficient RAM to maintain large context"
+      ],
+      "tags": [
+        "context window",
+        "memory",
+        "token management"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Rental app UI generation",
+      "description": "AI generated rental contract list page and card page UI with proper navigation and startup object configuration.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 698.5,
+      "t_end": 836.9,
+      "is_demoed": true,
+      "caveats": [
+        "UI list-card connection required manual verification",
+        "Model does not support image inspection"
+      ],
+      "tags": [
+        "page generation",
+        "ui design",
+        "list page",
+        "card page"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Application area property requirement",
+      "description": "All pages in this rental project require the application area property set to all. This is a critical requirement identified during debugging when pages were not rendering properly.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 909.7,
+      "t_end": 1197.3,
+      "is_demoed": true,
+      "caveats": [
+        "Specific to this project structure"
+      ],
+      "tags": [
+        "page design",
+        "application area",
+        "debugging"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Mistral 5 Nano vs Flash models",
+      "description": "Mistral 5 exists in two versions: Nano and Flash. Nano is being tested and shows usable results for AL code generation. Flash version not tested due to hardware constraints but expected to perform better.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1014.1,
+      "t_end": 1047.7,
+      "is_demoed": true,
+      "caveats": [
+        "Flash version untested in this session",
+        "Hardware limitation prevents Flash testing"
+      ],
+      "tags": [
+        "mistral model",
+        "local ai",
+        "hardware"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Number series handling in smaller models",
+      "description": "Smaller models like Mistral Nano have been trained on legacy number series codeunit approaches and get sidetracked when encountering number series in requirements. This is identified as the Achilles heel of these models.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1341.9,
+      "t_end": 1389.6,
+      "is_demoed": true,
+      "caveats": [
+        "Known limitation of smaller language models",
+        "May require explicit instruction overrides"
+      ],
+      "tags": [
+        "ai limitation",
+        "number series",
+        "small models"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Rental setup table generation",
+      "description": "AI-generated rental setup table with primary key, GL account field, and direct posting flag. Includes guard rails and automatic setup page creation with proper initialization.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1546.9,
+      "t_end": 1620.6,
+      "is_demoed": true,
+      "caveats": [
+        "Generated code still needs refinement",
+        "Setup table missing usage category",
+        "Primary key uses integer instead of blank key typical for setup tables"
+      ],
+      "tags": [
+        "rental setup",
+        "gl account",
+        "table generation",
+        "configuration"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Create sales invoice function for rental contracts",
+      "description": "AI-generated function that creates sales invoices from rental contracts, using GL accounts with quantities and unit prices.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1326.5,
+      "t_end": 1700.8,
+      "is_demoed": true,
+      "caveats": [
+        "Unit cost not yet added to rental contract lines",
+        "No navigation implementation yet",
+        "Function structure still being refined",
+        "Initial implementation had validation issues with customer posting groups",
+        "Code style differs from typical AL best practices"
+      ],
+      "tags": [
+        "invoicing",
+        "sales order",
+        "rental",
+        "ai-generated",
+        "sales invoicing"
+      ],
+      "system": "sales"
+    },
+    {
+      "name": "Mistral 5 Nano for local AL code generation feasibility",
+      "description": "Demonstration of using Mistral 5 Nano, a smaller language model, to generate AL code as an alternative to larger cloud-based models. Useful for organizations restricted to local or European models.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1934,
+      "t_end": 2046.9,
+      "is_demoed": true,
+      "caveats": [
+        "Requires more explicit instructions and guard rails than larger models",
+        "Code generated may not follow optimal AL coding patterns"
+      ],
+      "tags": [
+        "local models",
+        "ai coding",
+        "smaller models",
+        "european models",
+        "feasibility"
+      ],
+      "system": "development"
+    }
+  ],
+  "objects": [
+    {
+      "type": "table",
+      "name": "Rental Contract",
+      "t": 328.3
+    },
+    {
+      "type": "table",
+      "name": "Rental Line",
+      "t": 441.6
+    },
+    {
+      "type": "page",
+      "name": "Rental Contract List",
+      "t": 724.9
+    },
+    {
+      "type": "page",
+      "name": "Rental Contract Card",
+      "t": 724.9
+    },
+    {
+      "type": "table",
+      "name": "rental setup",
+      "t": 1580.6
+    },
+    {
+      "type": "page",
+      "name": "setup page",
+      "t": 1609.4
+    },
+    {
+      "type": "codeunit",
+      "name": "get object source",
+      "t": 1452.4
+    },
+    {
+      "type": "table",
+      "name": "contract table",
+      "t": 1631.9
+    },
+    {
+      "type": "codeunit",
+      "name": "create sales invoice",
+      "t": 1631.9
+    },
+    {
+      "type": "table",
+      "name": "sales header",
+      "t": 1846.4
+    }
+  ],
+  "presenters": [
+    {
+      "name": "Eric",
+      "confidence": "high"
+    }
+  ],
+  "quotes": [
+    {
+      "t": 46.7,
+      "text": "they just recently, I think this week, uh as of recording the video, uh introduced the new Mistral 5 Nano, which is quite interesting.",
+      "why_it_matters": "Establishes the recent release and key technical specification of the model being tested for AL development.",
+      "check": "exact"
+    },
+    {
+      "t": 90.9,
+      "text": "the second one in this case because there's an A meaning active saying that at any given time there's only a minor part of",
+      "why_it_matters": "Explains the distinction between total and active parameters, crucial for understanding model performance on local hardware.",
+      "check": "exact"
+    },
+    {
+      "t": 142.7,
+      "text": "if your memory uh bandwidth is closer to the 300 gigabytes a second, which a lot of uh the unified memory stuff are, then",
+      "why_it_matters": "Provides specific performance expectations based on memory bandwidth, relevant for local deployment scenarios.",
+      "check": "exact"
+    },
+    {
+      "t": 226.4,
+      "text": "So, I've added in my .mcp.json file um that defines the uh the BC Code Atlas uh MCP, the BC Observatory",
+      "why_it_matters": "Shows the MCP configuration used to give the local model AL context.",
+      "check": "exact"
+    },
+    {
+      "t": 398.1,
+      "text": "Complete 19 steps in 36 seconds. That's pretty good. So, let's uh It compiles.",
+      "why_it_matters": "Demonstrates that the AI-generated code compiles successfully, validating the model's capability for valid AL syntax.",
+      "check": "exact"
+    },
+    {
+      "t": 654.4,
+      "text": "you see the 1 M here. So we're actually running against with a with a 1 million token context on this one.",
+      "why_it_matters": "Reveals the large context window supporting extended coding sessions, a significant capability for complex app development.",
+      "check": "exact"
+    },
+    {
+      "t": 884.1,
+      "text": "This model does not support image. That's fair enough. Uh that that that's my fault uh for not actually checking",
+      "why_it_matters": "Documents that Mistral 5 Nano lacks image input.",
+      "check": "exact"
+    },
+    {
+      "t": 1014.1,
+      "text": "Mistral 5 exist in two version, Nano and Flash. I don't have the hardware to run the Flash one",
+      "why_it_matters": "Explains the scope of testing and indicates Flash version exists as alternative with higher performance potential.",
+      "check": "exact"
+    },
+    {
+      "t": 1352.6,
+      "text": "number series seems to be the Achilles heel of um of these uh smaller models",
+      "why_it_matters": "Identifies a critical weakness in smaller language models regarding legacy AL patterns.",
+      "check": "exact"
+    },
+    {
+      "t": 1498.7,
+      "text": "this is a model that is a tenth of the size of that",
+      "why_it_matters": "Provides scale comparison showing Mistral Nano is significantly smaller than Claude Opus 4.1 yet achieving similar AL code generation results.",
+      "check": "exact"
+    },
+    {
+      "t": 1555.1,
+      "text": "I think you can now. I I if I had this at that point and that remember that was that was like two months",
+      "why_it_matters": "Marks a shift in assessment from previous conclusion that local AI cannot code AL to current belief that it now can.",
+      "check": "exact"
+    },
+    {
+      "t": 1580.6,
+      "text": "We have a rental setup. There's a primary key, there's a and GL account direct posting is true.",
+      "why_it_matters": "Shows what the AI generated for the rental setup table structure including key fields needed for the feature.",
+      "check": "exact"
+    },
+    {
+      "t": 1594.3,
+      "text": "That's a nice little uh accounts I'm posting and direct posting that's nice table relation, right?",
+      "why_it_matters": "Shows satisfaction with AI-generated table structure including proper field design and relations.",
+      "check": "exact"
+    },
+    {
+      "t": 1631.9,
+      "text": "A create sales invoice on action. Uh so there's a added a to the contract table they added a create sales invoice function.",
+      "why_it_matters": "Shows the model generating the invoicing function and action.",
+      "check": "exact"
+    },
+    {
+      "t": 1700.8,
+      "text": "The action creates a sales invoice with GL accounts using quantities and unit unit price. Error compilation diagnostics and add packaging pass with no",
+      "why_it_matters": "Confirms the generated code compiles without errors and correctly implements the invoice creation logic.",
+      "check": "exact"
+    },
+    {
+      "t": 1776.3,
+      "text": "Typically not what we do because then we get the the the the the the trick with these like all the other setup tables",
+      "why_it_matters": "Points out a deviation from AL best practices in how the AI generated the setup table primary key.",
+      "check": "exact"
+    },
+    {
+      "t": 1922.6,
+      "text": "Not how I would write that code, but but hey, maybe I'm just old fashioned. I know I am.",
+      "why_it_matters": "Acknowledges the generated code works but doesn't follow expert coding style conventions.",
+      "check": "exact"
+    },
+    {
+      "t": 1955.8,
+      "text": "Tell remember to add a application area or uh better, you know, insert the record then modify then change fields and then do a",
+      "why_it_matters": "Identifies specific AL coding best practices that larger models learn but smaller models need explicit guidance on.",
+      "check": "exact"
+    },
+    {
+      "t": 2020.9,
+      "text": "This is completely workable. Uh so so if you're in a situation where either you have to uh to run a local model um",
+      "why_it_matters": "Concludes that Mistral 5 Nano is a viable option for AL code generation in regulated or restricted environments.",
+      "check": "exact"
+    }
+  ],
+  "disclaimers": [
+    {
+      "t": 714.6,
+      "kind": "preview",
+      "text": "before I started recording this video, the only thing I did was, hey, it seems to be able to do ..."
+    },
+    {
+      "t": 884.1,
+      "kind": "other",
+      "text": "This model does not support image input"
+    },
+    {
+      "t": 1024.9,
+      "kind": "other",
+      "text": "I don't have the hardware to run the Flash one"
+    },
+    {
+      "t": 1922.6,
+      "kind": "other",
+      "text": "Not how I would write that code - code style differs from expert practices"
+    }
+  ],
+  "checks": {
+    "quotes_kept": 21,
+    "quotes_dropped": 0,
+    "evidence_verified": 0,
+    "evidence_unverified": 12
+  },
+  "windows": 3,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.024446999999999997
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.023298
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.019386
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.0383994
+    }
+  ]
+}

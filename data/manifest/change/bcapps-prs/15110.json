@@ -6,10 +6,35 @@
   "title": "[main] bug 663305 - Fix validation blocking Original Document VAT Date changes when VAT Date Usage is disabled",
   "url": "https://github.com/microsoft/BCApps/pull/15110",
   "published_at": "2026-12-21T11:19:40Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-22T00:12:29.038Z"
+    },
+    "fetched": {
+      "at": "2026-12-22T00:14:11.202Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 3,
+      "objects": 3,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-22T00:14:24.630Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003842
+    },
+    "linked": {
+      "at": "2026-12-22T00:14:24.876Z",
+      "objects": 3,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-22T00:14:24.883Z",
+      "path": "content/changes/bcapps/15110.md"
     }
   },
   "input_hash": "5f8dab3331f6abd58a88c240fce39301d75d59de:c1",
@@ -28,5 +53,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug 663305 fix validation blocking original document vat date changes when vat date usage is disabled"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e5efa9aea9a12b8a96637a5f874aa5501837f7898d282d907a58650723bd9adb"
 }

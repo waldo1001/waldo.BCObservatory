@@ -6,10 +6,35 @@
   "title": "[main] bug 665400 - Update VAT Control Report for legislative changes and improve related functionalities",
   "url": "https://github.com/microsoft/BCApps/pull/15430",
   "published_at": "2026-12-21T11:29:51Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-22T00:12:29.038Z"
+    },
+    "fetched": {
+      "at": "2026-12-22T00:14:06.410Z",
+      "change_class": "code",
+      "files": 15,
+      "al": 15,
+      "objects": 15,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-22T00:14:12.366Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.005253
+    },
+    "linked": {
+      "at": "2026-12-22T00:14:12.501Z",
+      "objects": 15,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-22T00:14:12.507Z",
+      "path": "content/changes/bcapps/15430.md"
     }
   },
   "input_hash": "c647889d0b701249491ccc2a38263b1e99a2cb71:c1",
@@ -28,5 +53,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug 665400 update vat control report for legislative changes and improve related functionalities"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "6aa829cbf22b2267d77c7689b4281370ee8f8cb2185ad4efe67d948bf7ce02e5"
 }

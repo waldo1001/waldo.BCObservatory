@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/13055",
+  "number": 13055,
+  "title": " Pause the Sales Order Agent automatically in unattended companies",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The Sales Order Agent automatically pauses when a company goes unattended for 14 days or when Email Monitoring is on but the agent hasn't been used, stopping unnecessary mailbox polling and Copilot credit consumption.",
+  "key_points": [
+    "The dispatcher checks daily if the agent should deactivate based on user login history and recent agent activity",
+    "Deactivation removes scheduled tasks and stores the auto-deactivation time in a new field",
+    "SOA Setup page shows a notification explaining the deactivation until a user reactivates the agent",
+    "The check only runs once per 24 hours and uses a new field to track the last unattended check",
+    "Item-availability use is detected via agent timeline steps to determine if the agent should stay active"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "sales"
+  ],
+  "quote": "The Sales Order Agent keeps polling its mailbox and consuming Copilot credits even when nobody uses the company any more.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004561,
+    "changes_in_call": 1
+  }
+}

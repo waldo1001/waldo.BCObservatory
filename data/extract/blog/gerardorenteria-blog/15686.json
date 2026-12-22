@@ -1,0 +1,104 @@
+{
+  "item_id": "blog/gerardorenteria-blog/15686",
+  "url": "https://gerardorenteria.blog/2026/12/01/new-application-ideas-of-dynamics-365-business-central-2026-nov/",
+  "title": "New Application Ideas of Dynamics 365 Business Central (2026 NOV)",
+  "source": "gerardorenteria-blog",
+  "published_at": "2026-12-01T08:44:01.000Z",
+  "words": 933,
+  "summary": "A comprehensive list of feature improvement ideas for Dynamics 365 Business Central covering agents, copilot, data migrations, development, financial management, inventory, manufacturing, purchasing, sales, service, and administration. This post helps developers and product teams understand what enhancements users across different modules are requesting for version 2026 November.",
+  "key_points": [
+    "Agent and Copilot enhancements requested for payables processing, sales orders, and purchasing email management",
+    "Financial management improvements needed for payment reconciliation, VAT handling, prepayment invoicing, and report customization",
+    "Inventory and warehouse optimization requests including performance improvements and ABC analysis extensions",
+    "Development and API improvements for secure credential storage and side-effect-free operations",
+    "Platform features requested including email attachment layouts, date picker localization, and maintenance scheduling control"
+  ],
+  "systems": [
+    "finance",
+    "sales",
+    "purchasing"
+  ],
+  "topics": [
+    "feature requests",
+    "agents",
+    "copilot",
+    "financial management",
+    "inventory optimization",
+    "warehouse management",
+    "purchasing",
+    "sales",
+    "api improvements",
+    "localization"
+  ],
+  "objects": [
+    {
+      "type": "table",
+      "name": "VAT Entries"
+    },
+    {
+      "type": "table",
+      "name": "G/L Entries"
+    },
+    {
+      "type": "table",
+      "name": "Item Ledger Entries"
+    },
+    {
+      "type": "table",
+      "name": "Check Ledger Entries"
+    },
+    {
+      "type": "page",
+      "name": "Report Selection"
+    },
+    {
+      "type": "page",
+      "name": "Posting Setup"
+    },
+    {
+      "type": "page",
+      "name": "Customer Card"
+    },
+    {
+      "type": "api",
+      "name": "salesOrders"
+    }
+  ],
+  "features": [
+    "Payables Agent",
+    "Sales Order Task Agent",
+    "Purchasing Agent Email Inboxes",
+    "Payment Reconciliation",
+    "E-Documents",
+    "Warehouse Physical Inventory",
+    "ABC Analysis",
+    "Subscription Billing"
+  ],
+  "versions": [
+    "BC 29.0",
+    "2026 November"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Let Payables Agent reuse an invoice processing instruction",
+      "why_it_matters": "Shows need for agent workflow efficiency and reusable configurations in financial processes"
+    },
+    {
+      "text": "API v2.0 salesOrders: make GET side-effect free (no invoice discount redistribution on read)",
+      "why_it_matters": "Highlights developer concerns about API design and unintended data modifications during queries"
+    },
+    {
+      "text": "Performance Optimization for Warehouse Physical Inventory, Warehouse Adjustment, and Item Journal Posting in Business Central",
+      "why_it_matters": "Indicates warehouse operations need significant performance improvements for high-volume environments"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.007352,
+    "posts_in_call": 1
+  }
+}

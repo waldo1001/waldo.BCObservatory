@@ -1,0 +1,110 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15472,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15472",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-21T13:51:52Z",
+  "merge_commit_sha": "818a3f439b369e78e15aa2d7fc38bc52d1e14c2e",
+  "author": "nikolakukrika",
+  "author_type": "User",
+  "labels": [
+    "AL: System Application",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Add AI consumption overview page for all tenant AI consumption",
+  "body_hash": "1b991f04fb347770253e68356b7f775fbb865eb9da3cfe40f2f93e781d2cda1e",
+  "fixes_issues": [],
+  "work_items": [
+    649856
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/BaseApp/Permissions/AIConsumptionView.PermissionSet.al",
+      "status": "added",
+      "additions": 19,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Permissions/AgentDiagnostics.PermissionSet.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/AI/src/Copilot/Consumption and Billing/AIConsumption.Page.al",
+      "status": "added",
+      "additions": 396,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/Test/AI/app.json",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 1,
+      "class": "other"
+    },
+    {
+      "path": "src/System Application/Test/AI/src/AIConsumptionPageTest.Codeunit.al",
+      "status": "added",
+      "additions": 81,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/System Application/Test/AI/src/AIConsumptionTest.PermissionSet.al",
+      "status": "added",
+      "additions": 19,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "additions": 524,
+    "deletions": 2,
+    "al": 3
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Permissions/AgentDiagnostics.PermissionSet.al",
+        "status": "modified",
+        "key": "permissionset/4306",
+        "type": "permissionset",
+        "id": 4306,
+        "name": "Agent - Diagnostics",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "permissionset/4306"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Layers/W1/BaseApp/Permissions/AIConsumptionView.PermissionSet.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/System Application/App/AI/src/Copilot/Consumption and Billing/AIConsumption.Page.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "administration"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

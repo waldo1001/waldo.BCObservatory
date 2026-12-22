@@ -1,0 +1,32 @@
+{
+  "video_id": "OyXkgR5X4do",
+  "item_id": "video/yt-hougaard/OyXkgR5X4do",
+  "flags": [],
+  "verdict": "fix",
+  "issues": [
+    "Quote at t=226.4 ends in an ellipsis, so it is not verbatim. Replaced it with a verbatim span from the same segment.",
+    "Two quotes share t=884.1 and two share t=1631.9; in each pair one quote repeats the other. Both pairs are dropped by t and each is replaced with a single verbatim quote.",
+    "The key point on number series said the model 'may need explicit instruction overrides'. The transcript only mentions writing more instructions in general, not for number series. Reworded.",
+    "Feature name 'Rental line table with item tracking' is loose: in Business Central, item tracking means lot and serial numbers, but the video only adds an item number field. Kept it because the description is accurate.",
+    "The last feature largely repeats the first Mistral 5 Nano feature. Kept it because it adds the policy and European-model use case.",
+    "Every feature is marked unclear. That is right because this is a community test of a model, not a Business Central feature release.",
+    "Summary, chapters and the other quotes are supported by the transcript."
+  ],
+  "input_hash": "2ad9facc4fabccc0fdd0030d721b9205522af7712d2635c8561f66c35f0c848d",
+  "by": "opus",
+  "at": "2026-12-22T00:15:59.956Z",
+  "applied": [
+    "dropped 5 quote(s)",
+    "quote at 226s",
+    "quote at 884s",
+    "quote at 1632s",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.171372
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14156,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14156",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-21T11:51:02Z",
+  "merge_commit_sha": "7ab2bc15a006b255a9c0207cbd312face7f2df7d",
+  "author": "t-prda",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[Main] Expense Agent: fix paging of expense activity log API",
+  "body_hash": "6ac190912cb27fdf847da6eabd9622f1b74e5119f5f8c0ffe1ea053710adfcd3",
+  "fixes_issues": [],
+  "work_items": [
+    659560
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/ActivityLog/ExpenseActivityLogAPI.Page.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 8,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/API/ExpenseActivityLogAPITest.Codeunit.al",
+      "status": "modified",
+      "additions": 105,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 110,
+    "deletions": 8,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/ActivityLog/ExpenseActivityLogAPI.Page.al",
+        "status": "modified",
+        "key": "page/7122",
+        "type": "page",
+        "id": 7122,
+        "name": "Expense Activity Log API",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/7122"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "ExpenseAgent"
+  ]
+}

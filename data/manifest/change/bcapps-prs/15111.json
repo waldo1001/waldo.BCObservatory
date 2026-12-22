@@ -6,10 +6,35 @@
   "title": "[main] bug 663307 - Fix \"Post Payment VAT and Send\" action of Sales Advance Letter",
   "url": "https://github.com/microsoft/BCApps/pull/15111",
   "published_at": "2026-12-21T11:19:40Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-22T00:12:29.038Z"
+    },
+    "fetched": {
+      "at": "2026-12-22T00:14:13.155Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-22T00:14:24.886Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003787
+    },
+    "linked": {
+      "at": "2026-12-22T00:14:25.119Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-22T00:14:25.123Z",
+      "path": "content/changes/bcapps/15111.md"
     }
   },
   "input_hash": "cfaf45924c48e51e651275b9a1c02c060eee0940:c1",
@@ -28,5 +53,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug 663307 fix post payment vat and send action of sales advance letter"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "abdfd5c3b805dc36b838c0e97e8b0fc72dbbe6e1a23e55cf613f53f3131d3b89"
 }

@@ -13,7 +13,7 @@
     }
   },
   "input_hash": "2013d4427ec95b04f245da7937b250ad96353682:c1",
-  "attempts": 0,
+  "attempts": 1,
   "flags": [],
   "meta": {
     "number": 15633,
@@ -29,5 +29,7 @@
     ],
     "community_contribution": false,
     "title_key": "slice 638116 expense agent vendor adding interim approver to the workflow january 27"
-  }
+  },
+  "last_error": "The operation was aborted due to timeout",
+  "retry_after": "2026-12-22T02:14:45.058Z"
 }

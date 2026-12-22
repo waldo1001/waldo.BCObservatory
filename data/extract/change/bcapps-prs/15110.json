@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15110",
+  "number": 15110,
+  "title": "[main] bug 663305 - Fix validation blocking Original Document VAT Date changes when VAT Date Usage is disabled",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Fixed validation that incorrectly blocked editing the Original Document VAT Date on VAT entries when VAT Date Usage was disabled in the Czech localization.",
+  "key_points": [
+    "Removed dependency on VAT date usage setting when modifying Original Document VAT Date",
+    "Original Document VAT Date now visible on confirmation page regardless of VAT date usage status",
+    "Validation for closed VAT entries retained with clarified error message",
+    "Change limited to Czech localization with no impact on VAT Reporting Date behavior"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003842,
+    "changes_in_call": 1
+  }
+}

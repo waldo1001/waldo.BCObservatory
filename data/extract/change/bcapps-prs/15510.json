@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15510",
+  "number": 15510,
+  "title": "Bug 659213: [Subcontracting] Transfer order to subcontractor doesn't apply the SKU Flushing Method on Prod. Order Components",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "Subcontracting transfer orders now correctly apply the destination SKU's flushing method to production order components, preserving the original method when the transfer is cancelled and no consumption exists.",
+  "key_points": [
+    "Transfer orders now apply destination SKU flushing method defaults when creating or validating lines",
+    "Original and applied flushing method values are recorded on transfer lines for cancellation recovery",
+    "Cancellation of unshipped lines restores the original flushing method if no consumption entries exist",
+    "Manual subscriber prevents SKU defaulting for components with consumption history or existing overrides",
+    "Comprehensive test coverage added with 18 regression tests covering variant fallback, tracking, and consumption scenarios"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing"
+  ],
+  "quote": "Creating an outbound subcontracting transfer used to undo the destination SKU's flushing method after validating the new location.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004834,
+    "changes_in_call": 1
+  }
+}

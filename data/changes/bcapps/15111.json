@@ -1,0 +1,63 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15111,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15111",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-21T11:19:40Z",
+  "merge_commit_sha": "cfaf45924c48e51e651275b9a1c02c060eee0940",
+  "author": "DavidHolusa",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[main] bug 663307 - Fix \"Post Payment VAT and Send\" action of Sales Advance Letter",
+  "body_hash": "dfc3131767f7766bde1c466bad17fcb93d547767d8a8346f22f67ed261051b40",
+  "fixes_issues": [],
+  "work_items": [
+    663307
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/CZ/AdvancePaymentsLocalization/app/Src/Codeunits/SalesAdvLetterManagementCZZ.Codeunit.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 24,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 1,
+    "deletions": 24,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/CZ/AdvancePaymentsLocalization/app/Src/Codeunits/SalesAdvLetterManagementCZZ.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/31002",
+        "type": "codeunit",
+        "id": 31002,
+        "name": "SalesAdvLetterManagement CZZ",
+        "app": "AdvancePaymentsLocalization",
+        "cc": "cz",
+        "page": "codeunit/31002-cz"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "AdvancePaymentsLocalization"
+  ]
+}

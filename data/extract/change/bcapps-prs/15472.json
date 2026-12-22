@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15472",
+  "number": 15472,
+  "title": "Add AI consumption overview page for all tenant AI consumption",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "administration"
+  ],
+  "summary": "A new AI consumption overview page shows all tenant AI usage including MCP requests and agent consumption in one place, with tenant-wide scope and filtering by company, month, and resource type.",
+  "key_points": [
+    "New page 7776 displays all AI consumption across the tenant from platform AI Consumption Summary table",
+    "New permission set 4307 controls access to tenant-wide AI consumption data",
+    "Page includes columns for resource type, consumption dates, credit source, and filtering by company and month",
+    "Page displays empty notification when new consumption model is inactive",
+    "Accessible only through page search in Administration, with links to follow in later PR"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "administration"
+  ],
+  "quote": "Admins can now see all AI consumption for the tenant in one place: MCP requests, every agent, and any other AI consumer.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004431,
+    "changes_in_call": 1
+  }
+}

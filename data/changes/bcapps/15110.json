@@ -1,0 +1,99 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15110,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15110",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-21T11:19:40Z",
+  "merge_commit_sha": "5f8dab3331f6abd58a88c240fce39301d75d59de",
+  "author": "DavidHolusa",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[main] bug 663305 - Fix validation blocking Original Document VAT Date changes when VAT Date Usage is disabled",
+  "body_hash": "45eaa31aece4c7cbaa5d31e82640cd545aaecdfbc60dc233481e8efff2471692",
+  "fixes_issues": [],
+  "work_items": [
+    663305
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/PageExtensions/VATEntriesCZL.PageExt.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 5,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Pages/ConfirmVATEntriesUpdateCZL.Page.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/TableExtensions/VATEntryCZL.TableExt.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 9,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 2,
+    "deletions": 15,
+    "al": 3
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/PageExtensions/VATEntriesCZL.PageExt.al",
+        "status": "modified",
+        "key": "pageextension/11755",
+        "type": "pageextension",
+        "id": 11755,
+        "name": "VAT Entries CZL",
+        "app": "CoreLocalizationPack",
+        "cc": "cz",
+        "page": "pageextension/11755-cz"
+      },
+      {
+        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Pages/ConfirmVATEntriesUpdateCZL.Page.al",
+        "status": "modified",
+        "key": "page/31214",
+        "type": "page",
+        "id": 31214,
+        "name": "Confirm VAT Entries Update CZL",
+        "app": "CoreLocalizationPack",
+        "cc": "cz",
+        "page": "page/31214-cz"
+      },
+      {
+        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/TableExtensions/VATEntryCZL.TableExt.al",
+        "status": "modified",
+        "key": "tableextension/11737",
+        "type": "tableextension",
+        "id": 11737,
+        "name": "VAT Entry CZL",
+        "app": "CoreLocalizationPack",
+        "cc": "cz",
+        "page": "tableextension/11737-cz"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "CoreLocalizationPack"
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15510,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15510",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-21T22:29:12Z",
+  "merge_commit_sha": "a08642aa29b8327eb474dc6b231d269024b9ff9c",
+  "author": "ChethanT",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Bug 659213: [Subcontracting] Transfer order to subcontractor doesn't apply the SKU Flushing Method on Prod. Order Components",
+  "body_hash": "0f54f69e0b065feed4d96d0d8eba78db2903d88aaf93d997be00ee34d2437098",
+  "fixes_issues": [],
+  "work_items": [
+    659213
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/General/SubcontractingManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 71,
+      "deletions": 11,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcCompFlushPreservation.Codeunit.al",
+      "status": "added",
+      "additions": 33,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Permissions/SubcontractObjs.PermissionSet.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Transfer/SubcCreateTransfOrder.Report.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 8,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Transfer/SubcTransferLine.TableExt.al",
+      "status": "modified",
+      "additions": 15,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Transfer/SubcTransferLineExt.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Transfer/SubcTransferManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 28,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcPurchSubcontTest.Codeunit.al",
+      "status": "modified",
+      "additions": 797,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 8,
+    "additions": 959,
+    "deletions": 19,
+    "al": 7
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/General/SubcontractingManagement.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20505",
+        "type": "codeunit",
+        "id": 20505,
+        "name": "Subcontracting Management",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20505"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Permissions/SubcontractObjs.PermissionSet.al",
+        "status": "modified",
+        "key": "permissionset/20501",
+        "type": "permissionset",
+        "id": 20501,
+        "name": "Subcontract. - Objs",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "permissionset/20501"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Transfer/SubcCreateTransfOrder.Report.al",
+        "status": "modified",
+        "key": "report/20501",
+        "type": "report",
+        "id": 20501,
+        "name": "Subc. Create Transf. Order",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "report/20501"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Transfer/SubcTransferLine.TableExt.al",
+        "status": "modified",
+        "key": "tableextension/20517",
+        "type": "tableextension",
+        "id": 20517,
+        "name": "Subc. Transfer Line",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "tableextension/20517"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Transfer/SubcTransferLineExt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20544",
+        "type": "codeunit",
+        "id": 20544,
+        "name": "Subc. Transfer Line Ext.",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20544"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Transfer/SubcTransferManagement.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20504",
+        "type": "codeunit",
+        "id": 20504,
+        "name": "Subc. Transfer Management",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20504"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcCompFlushPreservation.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "manufacturing"
+  ],
+  "apps": [
+    "Subcontracting"
+  ]
+}

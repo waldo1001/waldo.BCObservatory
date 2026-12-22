@@ -7,7 +7,7 @@
   "url": "https://gerardorenteria.blog/2026/12/01/new-application-ideas-of-dynamics-365-business-central-2026-nov/",
   "published_at": "2026-12-01T08:44:01.000Z",
   "language": "es",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-22T00:12:29.038Z"
@@ -16,6 +16,24 @@
       "at": "2026-12-22T00:13:24.028Z",
       "path": "vault:posts/gerardorenteria-blog/15686.md",
       "words": 933
+    },
+    "extracted": {
+      "at": "2026-12-22T00:13:34.802Z",
+      "prompt": "extract-post@1",
+      "quotes": 3,
+      "trimmed": 0,
+      "cost_usd": 0.007352
+    },
+    "summarized": {
+      "at": "2026-12-22T00:13:34.803Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-22T00:13:34.803Z"
+    },
+    "published": {
+      "at": "2026-12-22T00:13:34.809Z",
+      "path": "content/posts/gerardorenteria-blog/15686.md"
     }
   },
   "input_hash": "2026-12-21T08:50:36.000Z",
@@ -23,5 +41,5 @@
   "flags": [],
   "last_error": null,
   "retry_after": null,
-  "output_hash": "58ce611bbf2d9058f080e022e37bf67192993f7a4e2b21218f26455b47d7dd56"
+  "output_hash": "5bfc81ce2c553af0d5c743bf9da8b3879e46f2b90e536f62f977aab772970bad"
 }

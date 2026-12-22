@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15111",
+  "number": 15111,
+  "title": "[main] bug 663307 - Fix \"Post Payment VAT and Send\" action of Sales Advance Letter",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "The Post Payment VAT and Send action on sales advance letters in the Czech localization now correctly retrieves the latest VAT Payment entry before sending it by email, ensuring the email workflow has access to the required document and customer details.",
+  "key_points": [
+    "Added FindLast() call to retrieve the latest matching, non-cancelled VAT Payment entry after posting",
+    "Fixes email workflow that previously lacked document and customer details for the email dialog",
+    "Posting logic and record filters remain unchanged",
+    "Limited scope affects only the Czech advance payments localization",
+    "No schema, API, or permission changes"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003787,
+    "changes_in_call": 1
+  }
+}

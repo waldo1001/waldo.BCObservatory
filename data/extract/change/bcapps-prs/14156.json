@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14156",
+  "number": 14156,
+  "title": "[Main] Expense Agent: fix paging of expense activity log API",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The Expense Activity Log API page now uses ascending entry number order instead of descending to fix pagination that was returning only the first page when clients resumed from a skiptoken.",
+  "key_points": [
+    "Fixed paging issue where resumed reads from @odata.nextLink returned empty pages",
+    "Changed OnFindRecord sort from descending to default ascending primary-key order",
+    "Added regression test to verify paged reads return same entries as unpaged reads",
+    "Scope validation, error messages, and history-role filter remain unchanged",
+    "API endpoint default order changes from newest-first to ascending entry number"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004513,
+    "changes_in_call": 1
+  }
+}

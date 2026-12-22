@@ -1,0 +1,35 @@
+{
+  "item_id": "change/bcapps-prs/15430",
+  "number": 15430,
+  "title": "[main] bug 665400 - Update VAT Control Report for legislative changes and improve related functionalities",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance",
+    "platform",
+    "development"
+  ],
+  "summary": "The Czech VAT Control Report is updated to support legislative changes effective January 1, 2027, adding four new correction types with their XML mappings and updating field captions and validation logic.",
+  "key_points": [
+    "Adds KH 03.01.17 XML format and sets it as default for new statutory reporting setups",
+    "Introduces four new correction types with XML mappings for bad receivables and VAT registration changes",
+    "Updates captions and tooltips for existing corrections field",
+    "Prevents exporting new correction types with older XML formats",
+    "Runs one-time per-company upgrade to migrate existing standard formats to KH 03.01.17"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005253,
+    "changes_in_call": 1
+  }
+}

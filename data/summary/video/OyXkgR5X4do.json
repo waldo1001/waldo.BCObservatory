@@ -1,0 +1,27 @@
+{
+  "video_id": "OyXkgR5X4do",
+  "item_id": "video/yt-hougaard/OyXkgR5X4do",
+  "summary": "Erik Hougaard tests Mistral 5 Nano, run locally, as an AL code generator for Business Central. He builds a rental app with tables, pages and a create sales invoice function, and reports the model is workable but needs explicit instructions. Number series handling is its weak spot.",
+  "overview": "Erik Hougaard continues his local AL AI series with Mistral 5 Nano, a 95 billion parameter model with 7 billion active parameters. He runs it locally on 128 GB of RAM with a 1 million token context at roughly 60-73 tokens per second. He configures several MCPs (BC Code Atlas, BC Observatory from Waldo, Microsoft Learn and a local AL launch MCP server) to give it context and tools.\n\nHe then has the model build a rental extension: a rental contract table, a rental line table with item and unit of measure fields, list and card pages, a rental setup table and a create sales invoice function. Along the way he fixes the application area property, points out code style and setup table issues, and notes that number series sidetracks smaller models. He concludes the result is workable for people who must use a local model. The Flash version was not tested because he lacks the hardware.",
+  "key_points": [
+    "Mistral 5 Nano is a 95B parameter model with 7B active parameters, run locally with 128 GB RAM at about 60-73 tokens per second.",
+    "The setup uses a 1 million token context window and several MCPs: BC Code Atlas, BC Observatory, Microsoft Learn and a local AL launch MCP server.",
+    "The model generated rental contract and rental line tables, list and card pages, and a rental setup table. One run completed 19 steps in 36 seconds and compiled.",
+    "All pages in the rental project needed the application area property set to All before they rendered properly.",
+    "Number series is called the Achilles heel of smaller models, which were trained on the old number series codeunit approach and tend to get sidetracked by it.",
+    "The generated setup table used an integer primary key instead of the usual blank key and lacked a usage category. The invoice code needed fixes, and its style differs from what the author would write.",
+    "The model does not support image input. The Flash version was not tested because of hardware limits."
+  ],
+  "audience": [
+    "developer",
+    "administrator",
+    "decision maker"
+  ],
+  "extraction_hash": "986cbe5a0707489fdc0b1936200c202e65b88c9d0d2277b80b275a1e35b92d8c",
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.026408
+  }
+}
