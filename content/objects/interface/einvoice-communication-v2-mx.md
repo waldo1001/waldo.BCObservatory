@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:56:19.186Z"
+  at: "2026-12-22T00:45:36.607Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 85278ea72a2686116ee92423ccb73e8de26800ade14dc0b6778a909ba2d6f2e8
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Layers/NA/BaseApp/Local/eServices/EDocument/EInvoiceCommunicationV2.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Layers/NA/BaseApp/Local/eServices/EDocument/EInvoiceCommunicationV2.Interface.al
     title: src/Layers/NA/BaseApp/Local/eServices/EDocument/EInvoiceCommunicationV2.Interface.al (releases/29.x)
     date: null
-    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
+    commit: 4b5f348fc7f7c656984e244ab3c225709bad3de0
     t: null
     quote: null
 links:
@@ -74,7 +74,7 @@ relations:
 
 > Interface "EInvoice Communication V2" (MX) in the MX country layer (Microsoft.eServices.EDocument). 3 public procedures. Introduced in BC29, still in BC30.
 
-MX country layer · Microsoft.eServices.EDocument · BC29-30 · [source at 7acb6523](https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Layers/NA/BaseApp/Local/eServices/EDocument/EInvoiceCommunicationV2.Interface.al) · facts from BC29
+MX country layer · Microsoft.eServices.EDocument · BC29-30 · [source at 4b5f348f](https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Layers/NA/BaseApp/Local/eServices/EDocument/EInvoiceCommunicationV2.Interface.al) · facts from BC29
 
 An object of the [MX localization](../../localizations/mx.md), not part of W1.
 

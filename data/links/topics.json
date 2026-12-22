@@ -612,6 +612,20 @@
         }
       ]
     },
+    "change/al-go/2502": {
+      "kind": "change",
+      "key": "change/al-go/2502",
+      "hash": "989e006fcc77fc4f6bd6cb43d25b4ec4a9475bbfff9bdf2e874e0f4e6d70aec3",
+      "title": "#2502 Normalize warning paths using per-build repository roots",
+      "source": "al-go-prs",
+      "at": "2026-12-22T00:49:22.494Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
+          "quote": "AL1025 warnings from appearing new when paths differ between hosted and self-hosted"
+        }
+      ]
+    },
     "change/al-go/2503": {
       "kind": "change",
       "key": "change/al-go/2503",
@@ -9199,6 +9213,20 @@
         }
       ]
     },
+    "change/bcapps/12296": {
+      "kind": "change",
+      "key": "change/bcapps/12296",
+      "hash": "de7383a28c59d0c707ed4b3b2dc21eb336aa1ed8f66ea2d2d1cd9946313d0258",
+      "title": "#12296 Add Missing Blocked Check for the Bill-to Customer in Job and Job Task",
+      "source": "bcapps-prs",
+      "at": "2026-12-22T00:49:16.185Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/project-management",
+          "quote": "Bill-to customer blocked validation is now checked when validating the customer on jobs"
+        }
+      ]
+    },
     "change/bcapps/12304": {
       "kind": "change",
       "key": "change/bcapps/12304",
@@ -11685,18 +11713,14 @@
     "change/bcapps/13211": {
       "kind": "change",
       "key": "change/bcapps/13211",
-      "hash": "a7c593be0145cc2f1c17847cf45007e6fb6e66d55d287daaf9ed27cc71a25991",
+      "hash": "f7e139c9324c98cb161abfb3e42dfd38fafbd31bfc0af7bd3ec0626fa9c6e373",
       "title": "#13211 Copy time sheet skips deleted work types and absence reasons",
       "source": "bcapps-prs",
-      "at": "2026-10-30T01:07:48.612Z",
+      "at": "2026-12-22T00:49:16.185Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/project-management",
           "quote": "Copy time sheet skips deleted work types and absence reasons"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/warehouse-management/internal-warehouse-processes/production-assembly-and-job-activities",
-          "quote": "Time sheet copying now handles deleted work types and absence reasons gracefully"
         }
       ]
     },
@@ -17575,6 +17599,20 @@
       "at": "2026-12-19T01:02:02.818Z",
       "matches": []
     },
+    "change/bcapps/15416": {
+      "kind": "change",
+      "key": "change/bcapps/15416",
+      "hash": "d8e752182aa6c14761f4bd80c6baa51443e59b5442f371c5d22547867b88f9e3",
+      "title": "#15416 Bug 646955: Prevent project planning line number overflow during journal posting",
+      "source": "bcapps-prs",
+      "at": "2026-12-22T00:49:16.185Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/project-management",
+          "quote": "Project planning line numbering now detects overflow conditions"
+        }
+      ]
+    },
     "change/bcapps/15418": {
       "kind": "change",
       "key": "change/bcapps/15418",
@@ -19657,14 +19695,14 @@
     "change/bcapps/9315": {
       "kind": "change",
       "key": "change/bcapps/9315",
-      "hash": "beea4fee9d9b83af153599ec61f1dc06233a85a45d4d86b1175f40f45d528b3f",
+      "hash": "6fadfcbdf5bfd06ea6b3395641d6275a4244dabdd044eed275952eea49502d2d",
       "title": "#9315 [Projects] Add Assigned Resources to projects and project tasks",
       "source": "bcapps-prs",
-      "at": "2026-10-07T13:35:48.375Z",
+      "at": "2026-12-22T00:49:16.185Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/project-management",
-          "quote": "Projects now support assigning resources at the project level or to specific posting-type tasks"
+          "quote": "Projects now support assigning resources at the project level"
         }
       ]
     },
@@ -23850,14 +23888,14 @@
     "change/bcquality/155": {
       "kind": "change",
       "key": "change/bcquality/155",
-      "hash": "03072383ce158a5a105b359bc87e1408e9c2e833a15859b842fc7155904f6b1c",
+      "hash": "cfa52eecd78cec040839c8de8e202f51a573c1c59a760aa5d33d47ecd7c68dc6",
       "title": "#155 Add read-only AL development plan guidance",
       "source": "bcquality-prs",
-      "at": "2026-11-11T00:54:53.296Z",
+      "at": "2026-12-22T00:49:22.494Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "BCQuality introduces a provisional read-only contract for enriching AL development plans"
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "al-development-plan skill requiring a development plan with optional repository context"
         }
       ]
     },
@@ -23996,14 +24034,14 @@
     "change/bcquality/174": {
       "kind": "change",
       "key": "change/bcquality/174",
-      "hash": "1751df4c45428ae823cc9346571f0ff0f1ff46e383e621cff5d8fa792d44a5ed",
+      "hash": "38bd828f57044cc6e7a5686594945bb37d3d17c1acb1b527ab1f2a0def1cb9e5",
       "title": "#174 Make BCQuality documentation easier for partners to get started",
       "source": "bcquality-prs",
-      "at": "2026-10-07T13:33:47.126Z",
+      "at": "2026-12-22T00:49:22.494Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
-          "quote": "Community Agents review extended with folder-path support"
+          "topic": "topic/dev-itpro/development/get-started",
+          "quote": "guide partners through practical first-use paths, leading with CLI prerequisites and plugin installation"
         }
       ]
     },
@@ -24052,10 +24090,10 @@
     "change/bcquality/178": {
       "kind": "change",
       "key": "change/bcquality/178",
-      "hash": "951f64e14e4854ac2d14b150d832132ce8da84c1c2b0b064c4864a386fa1c302",
+      "hash": "e43668b6fa0f996ac8b7253aefdfa81f1d89ee82df405045f731cea8a1223937",
       "title": "#178 Separate deterministic analyzer rules from BCQuality",
       "source": "bcquality-prs",
-      "at": "2026-10-08T06:24:01.710Z",
+      "at": "2026-12-22T00:49:22.494Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
@@ -24080,28 +24118,28 @@
     "change/bcquality/180": {
       "kind": "change",
       "key": "change/bcquality/180",
-      "hash": "5054fce5c40e119bedc0fdbcd146300aa9e575109e96df148748fce809faf9c8",
+      "hash": "10267f82e27fe4939a0214d21b7d30b35a3b53b56478c8defa8df7337c80a852",
       "title": "#180 Normalize recoverable leaf finding ranges",
       "source": "bcquality-prs",
-      "at": "2026-10-08T06:24:07.202Z",
+      "at": "2026-12-22T00:49:22.494Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
-          "quote": "Normalize recoverable leaf finding ranges. Review findings whose primary line"
+          "quote": "Review findings whose primary line lies inside location.range"
         }
       ]
     },
     "change/bcquality/182": {
       "kind": "change",
       "key": "change/bcquality/182",
-      "hash": "a86fc91f6f185ce011970d450c904218054c2fb922cb0c8bd23de8db6d62ec6d",
+      "hash": "09a6808cb670114236566424501f585e3118cc52191dde1126300b2652e57835",
       "title": "#182 Add machine-readable review orchestration contract",
       "source": "bcquality-prs",
-      "at": "2026-11-11T00:54:53.296Z",
+      "at": "2026-12-22T00:49:20.767Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "BCQuality now generates a deterministic, machine-readable skill index from review frontmatter"
+          "quote": "Enables BC-ALAgents to consume a stable, mechanically-owned orchestration contract"
         }
       ]
     },
@@ -24153,10 +24191,10 @@
     "change/bcquality/187": {
       "kind": "change",
       "key": "change/bcquality/187",
-      "hash": "7ae92379781cbc2b5835ad0a0bb6b8ae261d232a6678eb9df6eb3c0d18593c35",
+      "hash": "e55f001a59e9d11b0bb1b8a9d8a8bfdf6796a495ce8f1660d24062ffc018697a",
       "title": "#187 Code reviewer skill for recognizing and validating unauthenticated responses",
       "source": "bcquality-prs",
-      "at": "2026-10-07T13:33:43.100Z",
+      "at": "2026-12-22T00:49:20.767Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/security",
@@ -24209,14 +24247,14 @@
     "change/bcquality/196": {
       "kind": "change",
       "key": "change/bcquality/196",
-      "hash": "f2a531692531f62151aabaea1ef63f67c9a6bb26866e8e2628242ec77fce8619",
+      "hash": "6ab8f81fe355c2e3af446ba93fecb470f5d8d9253acf7f6b39d3c302a1a62ada",
       "title": "#196 Strengthen review contracts and add AL reliability guidance",
       "source": "bcquality-prs",
-      "at": "2026-10-08T06:24:07.202Z",
+      "at": "2026-12-22T00:49:20.767Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices",
-          "quote": "Strengthen review contracts and add AL reliability guidance. Adds seven AL reliability rules"
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
+          "quote": "Two HttpClient rules: separate transport failure from HTTP responses"
         }
       ]
     },
@@ -24296,14 +24334,14 @@
     "change/bcquality/205": {
       "kind": "change",
       "key": "change/bcquality/205",
-      "hash": "1cabd71f7a0ed54fa606264debb695a73ded86219a40abbe40880ccc189249a0",
+      "hash": "6833829f28f28835533d4ae96c5edc485e931162f4ddca031cd7e9e9cc2ec40b",
       "title": "#205 Preserve business filters when recommending Record.Get",
       "source": "bcquality-prs",
-      "at": "2026-10-08T06:24:07.202Z",
+      "at": "2026-12-22T00:49:20.767Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "Preserve business filters when recommending Record.Get. The performance guidance for replacing"
+          "quote": "The performance guidance for replacing FindFirst with Record.Get"
         }
       ]
     },
@@ -24328,14 +24366,14 @@
     "change/bcquality/208": {
       "kind": "change",
       "key": "change/bcquality/208",
-      "hash": "2d0281db06dce68fe462f1200fbd2a9d5666a87bf2b004605be3c755ba21a0b8",
+      "hash": "2ceb158c30bc162ceca48644c385666058f38a2edc51a69f817ee47d522b2f72",
       "title": "#208 2 AL/BC patterns: TableRelation field length and RecordRef.Open Temp parameter",
       "source": "bcquality-prs",
-      "at": "2026-10-07T13:33:49.239Z",
+      "at": "2026-12-22T00:49:20.767Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/defining-table-structures",
-          "quote": "Table relation fields shorter than their target compile cleanly but fail at runtime"
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/restrictions",
+          "quote": "Table relation fields shorter than their target compile cleanly but fail"
         }
       ]
     },
@@ -24398,28 +24436,28 @@
     "change/bcquality/214": {
       "kind": "change",
       "key": "change/bcquality/214",
-      "hash": "ed06305c7fb101d7ba0e70c092dccb389781969cbcdbad29212530346d767664",
+      "hash": "45d2d0194e8b2ac7b6e2dbae73f117858e3b3bff27c75b1cc39e2c4b94cb6450",
       "title": "#214 UI knowledge: notification recall needs a known Id; open mixed-type documents through Page Management",
       "source": "bcquality-prs",
-      "at": "2026-10-07T13:33:46.985Z",
+      "at": "2026-12-22T00:49:20.767Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface",
-          "quote": "handle multi-document routing through Page Management instead of hard-coded mappings"
+          "quote": "UI design guidance articles added to help developers properly manage notifications"
         }
       ]
     },
     "change/bcquality/215": {
       "kind": "change",
       "key": "change/bcquality/215",
-      "hash": "feab15e4056d80cadb5da3caeb7cf3db8401fd12882b1f235d8ab4129d4f1680",
+      "hash": "d341bc2d14cd86ffd794da97eb41ebe78aaa95f07529d85246982c2f7e52f01b",
       "title": "#215 knowledge(performance): grouped query (Count + ColumnFilter = HAVING) for distinct values and duplicates",
       "source": "bcquality-prs",
-      "at": "2026-10-07T13:33:46.985Z",
+      "at": "2026-12-22T00:49:19.985Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "use query objects with grouped methods and column filters to detect duplicate values"
+          "quote": "Query objects with aggregate methods and HAVING filters replace loop-based duplicate detection"
         }
       ]
     },
@@ -24440,11 +24478,16 @@
     "change/bcquality/218": {
       "kind": "change",
       "key": "change/bcquality/218",
-      "hash": "606293205f9ff6dc6e4d7c6bc307d043d6320d475baf825358e38383d2b2f00a",
+      "hash": "89b8e5d185bb6e0023e38c5ae8c7fa744ed534646063d577818f385c38546c19",
       "title": "#218 Harden findings-report producer constraints",
       "source": "bcquality-prs",
-      "at": "2026-10-07T13:33:46.985Z",
-      "matches": []
+      "at": "2026-12-22T00:49:19.985Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
+          "quote": "Finding IDs must match a pattern rejecting citation paths with hash fragments"
+        }
+      ]
     },
     "change/bcquality/221": {
       "kind": "change",
@@ -24458,14 +24501,14 @@
     "change/bcquality/222": {
       "kind": "change",
       "key": "change/bcquality/222",
-      "hash": "a0748a7876912847cdde4f675091c260397d8026762ee10350a1a91c75c8baeb",
+      "hash": "6f3f594baf1010e17c73432b72a3231dbbf0af8b4d005fd84a63cca74bdb4efd",
       "title": "#222 Add cited knowledge consultation skill for Business Central",
       "source": "bcquality-prs",
-      "at": "2026-11-11T00:54:53.296Z",
+      "at": "2026-12-22T00:49:19.985Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "A new knowledge consultation skill allows AL development agents to request guidance"
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "A new knowledge consultation skill allows AL development agents to request guidance on Business Central solutions"
         }
       ]
     },
@@ -24490,32 +24533,28 @@
     "change/bcquality/225": {
       "kind": "change",
       "key": "change/bcquality/225",
-      "hash": "2e205fea7110247dfceef3c654629f8cb5261446f8eb3b0bc528e25dfb1eb5f5",
+      "hash": "7a060bb6f20d30d7b6d524cb5412a807b532880bc77ff326d522a8640d5e6a6a",
       "title": "#225 Performance and style knowledge: compute Role Center headlines in the background; build client links with GetUrl",
       "source": "bcquality-prs",
-      "at": "2026-10-21T09:15:41.828Z",
+      "at": "2026-12-22T00:49:19.985Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "compute Role Center headlines in the background"
-        },
-        {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/al-code",
-          "quote": "links into the running environment's client should come from GetUrl"
+          "quote": "computing Role Center headlines in background tasks via the RC Headlines Executor"
         }
       ]
     },
     "change/bcquality/226": {
       "kind": "change",
       "key": "change/bcquality/226",
-      "hash": "2010c5e8a30a48df3fba4d7bd076a8d7c834940e81d1defb402629b209ac335e",
+      "hash": "e6731f6047e0e0d5d7f1b65f2275a09afc9f29e307539ed49101d9e43f197e05",
       "title": "#226 Performance knowledge: justify low-selectivity fields in key columns",
       "source": "bcquality-prs",
-      "at": "2026-10-21T00:47:40.360Z",
+      "at": "2026-12-22T00:49:19.985Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/indexing-data-for-performance",
-          "quote": "low-selectivity fields in table keys requiring evidence such as filtered reads"
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
+          "quote": "New performance guidance for justifying low-selectivity fields in table keys"
         }
       ]
     },
@@ -24536,22 +24575,14 @@
     "change/bcquality/228": {
       "kind": "change",
       "key": "change/bcquality/228",
-      "hash": "45fb73c6abd66455da1f2d0b728100106b01acab07f3cb00d451b715e7775898",
+      "hash": "4aed31f0d8769bd7e13cf65c105385cde65b9de6f08431137464f70b7baf7a3d",
       "title": "#228 Knowledge: isolated events, FilterGroup scope, BLOB CalcFields and stream text encoding",
       "source": "bcquality-prs",
-      "at": "2026-10-23T01:10:34.683Z",
+      "at": "2026-12-22T00:49:19.985Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/events",
-          "quote": "Isolated events are only isolated outside a write transaction"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data",
-          "quote": "Call CalcFields on a BLOB before reading its stream"
-        },
-        {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/al-code",
-          "quote": "paired good and bad code examples"
+          "quote": "Six knowledge articles added to guide developers on isolated events, FilterGroup scope, BLOB CalcFields"
         }
       ]
     },
@@ -24663,14 +24694,14 @@
     "change/bcquality/246": {
       "kind": "change",
       "key": "change/bcquality/246",
-      "hash": "2e9a33e7193690c5a93fb789888bcf4e4825ede363aa92db9c38309c5a9ab89b",
+      "hash": "92ce9978f891b5264a81d1c038a017f7006f0823e0104c786ecb9192e764d168",
       "title": "#246 Expose plan guidance as a preview plugin skill",
       "source": "bcquality-prs",
-      "at": "2026-11-11T00:54:55.379Z",
+      "at": "2026-12-22T00:49:18.167Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "BCQuality now exposes plan guidance as a preview plugin skill"
+          "quote": "Expose plan guidance as a preview plugin skill"
         }
       ]
     },
@@ -24824,10 +24855,10 @@
     "change/bcquality/275": {
       "kind": "change",
       "key": "change/bcquality/275",
-      "hash": "586e5cbdd8266e444c7d080993fcfbefc4205ad536e5c6569719d9e2a0135d1e",
+      "hash": "dc5862fec001716bf7e3a0af89f0a2399df6f9a6aea53eda617dc148e9641d1b",
       "title": "#275 knowledge(performance): Get behind a key-is-set check in and-condition wastes a DB call",
       "source": "bcquality-prs",
-      "at": "2026-11-24T01:01:47.075Z",
+      "at": "2026-12-22T00:49:18.167Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
@@ -24973,6 +25004,15 @@
         }
       ]
     },
+    "change/bcquality/293": {
+      "kind": "change",
+      "key": "change/bcquality/293",
+      "hash": "0bd7cc74dd15042ff633e2401cffe9cd1582074227a0edb8594da8d960cd443a",
+      "title": "#293 Add an experimental AL feature design skill",
+      "source": "bcquality-prs",
+      "at": "2026-12-22T00:49:18.167Z",
+      "matches": []
+    },
     "change/bcquality/294": {
       "kind": "change",
       "key": "change/bcquality/294",
@@ -24984,6 +25024,34 @@
         {
           "topic": "topic/business-central/business-functionality/service-management",
           "quote": "Adds AL development guidance for Service, Subscription Billing, and Shopify"
+        }
+      ]
+    },
+    "change/bcquality/295": {
+      "kind": "change",
+      "key": "change/bcquality/295",
+      "hash": "6943ff25e54d53eef8b2639a53b24bf63bb94a7e9f497e6d1fec0f4da1c4acd4",
+      "title": "#295 Add AL review guidance for inventory and warehouse flows",
+      "source": "bcquality-prs",
+      "at": "2026-12-22T00:49:18.167Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "Add AL review guidance for inventory and warehouse flows"
+        }
+      ]
+    },
+    "change/bcquality/296": {
+      "kind": "change",
+      "key": "change/bcquality/296",
+      "hash": "45928a86e872998db991fa7a3634fcf39286ebb96132e135054c6578af6fb3f1",
+      "title": "#296 Add AL review guidance for sales, purchasing, and pricing",
+      "source": "bcquality-prs",
+      "at": "2026-12-22T00:49:18.167Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "Add AL review guidance for sales, purchasing, and pricing"
         }
       ]
     },
@@ -25029,6 +25097,164 @@
         }
       ]
     },
+    "change/bcquality/300": {
+      "kind": "change",
+      "key": "change/bcquality/300",
+      "hash": "a9a07e86a01f322f148043b01d70b45e559edec8d62853df9861c5ad5ba3d7d3",
+      "title": "#300 Complete the AL feature design maps and cross-domain links",
+      "source": "bcquality-prs",
+      "at": "2026-12-22T00:49:18.167Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "Complete the AL feature design maps and cross-domain links"
+        }
+      ]
+    },
+    "change/bcquality/310": {
+      "kind": "change",
+      "key": "change/bcquality/310",
+      "hash": "1e1bf7a0736f4cca32ddbf6af60fb8c513924c47523a15ee55bcfa65176e9d0f",
+      "title": "#310 Correct inherent permissions least-privilege guidance",
+      "source": "bcquality-prs",
+      "at": "2026-12-22T00:49:21.218Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "inherent permissions least-privilege by using extension-owned setup tables"
+        }
+      ]
+    },
+    "change/bcquality/311": {
+      "kind": "change",
+      "key": "change/bcquality/311",
+      "hash": "831b79fd713a872aa09b0cb30fa6f2518d23e0065d8b78fb3106ffd8314d4d88",
+      "title": "#311 Restore filename labels for inherent-permissions samples",
+      "source": "bcquality-prs",
+      "at": "2026-12-22T00:49:21.218Z",
+      "matches": []
+    },
+    "change/bcquality/312": {
+      "kind": "change",
+      "key": "change/bcquality/312",
+      "hash": "8749015b1404d417e502decb0715226e24239d2ba0f99091f29f4cecc74d82bd",
+      "title": "#312 knowledge(sales-purchase): posting checks must accept credit documents the system creates",
+      "source": "bcquality-prs",
+      "at": "2026-12-22T00:49:21.218Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/modifying-data",
+          "quote": "posting checks that must accept credit memos created by Correct Posted"
+        }
+      ]
+    },
+    "change/bcquality/314": {
+      "kind": "change",
+      "key": "change/bcquality/314",
+      "hash": "8b416f889fe137b00934180697b6acd84de57f57683a695dcf5a12e70d1256fc",
+      "title": "#314 Measure and improve how agents discover knowledge (ADO 663696)",
+      "source": "bcquality-prs",
+      "at": "2026-12-22T00:49:21.218Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "Measure and improve how agents discover knowledge articles"
+        }
+      ]
+    },
+    "change/bcquality/316": {
+      "kind": "change",
+      "key": "change/bcquality/316",
+      "hash": "0dc8bbf173140139fe629e23ff10da499ff1029f5b81b5fdd9501eba3ab5dd60",
+      "title": "#316 Clarify leaf report shape in DO and domain/snapshot discovery in READ (lands #315)",
+      "source": "bcquality-prs",
+      "at": "2026-12-22T00:49:21.218Z",
+      "matches": []
+    },
+    "change/bcquality/321": {
+      "kind": "change",
+      "key": "change/bcquality/321",
+      "hash": "2f93c4963c9723b0e01ae8f7ea3f5f237958293f4156552cabf5ad19c34afd63",
+      "title": "#321 Clarify DataClassification inheritance and AS0016 in privacy reviews",
+      "source": "bcquality-prs",
+      "at": "2026-12-22T00:49:21.218Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "DataClassification inheritance and AS0016 in privacy reviews"
+        }
+      ]
+    },
+    "change/bcquality/322": {
+      "kind": "change",
+      "key": "change/bcquality/322",
+      "hash": "ab41278cc737b625969823e8b3bf874e6ab9cc0eb282de8ad30f8b95b9a5cf7b",
+      "title": "#322 Clarify transaction boundaries and retry safety for upgrade tags",
+      "source": "bcquality-prs",
+      "at": "2026-12-22T00:49:22.506Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/migration",
+          "quote": "keep a migration's writes and its upgrade tag in one transaction"
+        }
+      ]
+    },
+    "change/bcquality/323": {
+      "kind": "change",
+      "key": "change/bcquality/323",
+      "hash": "623d1292bb1494f62ac1a4f062db345fd4ce61e29ddcac45f1bbb47265c66287",
+      "title": "#323 Remove the local Label example from mechanical suggested-code fixes",
+      "source": "bcquality-prs",
+      "at": "2026-12-22T00:49:22.506Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/al-code",
+          "quote": "Remove the local Label example from mechanical suggested-code fixes"
+        }
+      ]
+    },
+    "change/bcquality/324": {
+      "kind": "change",
+      "key": "change/bcquality/324",
+      "hash": "274accbaade50781056845c300b510ec9f1c79c511e33dab15ca59035a915d0e",
+      "title": "#324 Check the original row version when saving a detached AL edit",
+      "source": "bcquality-prs",
+      "at": "2026-12-22T00:49:22.506Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data",
+          "quote": "Check the original row version when saving a detached AL edit"
+        }
+      ]
+    },
+    "change/bcquality/325": {
+      "kind": "change",
+      "key": "change/bcquality/325",
+      "hash": "22074f28b740d7c244879b8248e203238c0bf8e64ee2db472239023e39d70d2d",
+      "title": "#325 Clarify company selection after Reset and test intentional remote reads",
+      "source": "bcquality-prs",
+      "at": "2026-12-22T00:49:22.506Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "clarify how to distinguish legitimate cross-company lookups from unauthorized data exposure"
+        }
+      ]
+    },
+    "change/bcquality/326": {
+      "kind": "change",
+      "key": "change/bcquality/326",
+      "hash": "c764b34e61ef863d5f43c42ffb7749dd2e12af072610a19b2e1c8617b7b68553",
+      "title": "#326 Isolate the version-check defect in the upgrade example",
+      "source": "bcquality-prs",
+      "at": "2026-12-22T00:49:22.506Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/migration",
+          "quote": "version-check defect in the upgrade example dispatching from OnUpgradePerCompany"
+        }
+      ]
+    },
     "change/bcquality/49": {
       "kind": "change",
       "key": "change/bcquality/49",
@@ -25046,14 +25272,14 @@
     "change/bcquality/54": {
       "kind": "change",
       "key": "change/bcquality/54",
-      "hash": "89317dc76c3fd89900629aac3969e419444ba54d319552be8c6d6be86c3fc449",
+      "hash": "69f5a00e412b8cb971399eb166541d88bc3303e857f0655c569e4badc69ade7e",
       "title": "#54 Emit human-readable domain label on review findings",
       "source": "bcquality-prs",
-      "at": "2026-11-11T00:54:55.379Z",
+      "at": "2026-12-22T00:49:22.506Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
-          "quote": "BCQuality review leaves now set an optional human-readable domain label"
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "Emit human-readable domain label on review findings"
         }
       ]
     },
@@ -25097,14 +25323,14 @@
     "change/bcquality/84": {
       "kind": "change",
       "key": "change/bcquality/84",
-      "hash": "adf1445b1453eadcaaa7dc2a1b233babf3d9ad5936e5c5b3405b461b95dac5ed",
+      "hash": "f02cf8635c3d6e42f0ae948f903bb4274c6d88e6f7809518f48a86d81562b414",
       "title": "#84 Package BCQuality as an installable plugin (experiment)",
       "source": "bcquality-prs",
-      "at": "2026-11-11T00:54:55.379Z",
+      "at": "2026-12-22T00:49:23.801Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "packages BCQuality as an installable plugin for Copilot CLI"
+          "quote": "Experimentally packages BCQuality as an installable plugin for Copilot CLI and Claude Code hosts"
         }
       ]
     },
@@ -25125,14 +25351,18 @@
     "change/bcquality/92": {
       "kind": "change",
       "key": "change/bcquality/92",
-      "hash": "64573dad5af458a4a1406ed99e3c884fc21223073571226a80c6822c96adf342",
+      "hash": "348e286fcb7073a9beac90e861a08850e8d16024efe3bcd31399320df92d0541",
       "title": "#92 Correct security and privacy knowledge guidance",
       "source": "bcquality-prs",
-      "at": "2026-10-08T06:24:06.134Z",
+      "at": "2026-12-22T00:49:23.801Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security",
           "quote": "Security and privacy knowledge articles were corrected to align with current Business Central APIs"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/using-azure-key-vault-for-app-secrets",
+          "quote": "SecretText HTTP guidance now uses HttpRequestMessage.SetSecretRequestUri with HttpClient.Send"
         }
       ]
     },
@@ -25153,14 +25383,14 @@
     "change/bcquality/94": {
       "kind": "change",
       "key": "change/bcquality/94",
-      "hash": "eb8c4bdf72b2c3408d05898ed6a5278b17d06b64033b3051f66acc3a6000aa48",
+      "hash": "f21837ef3b3818b4e86541d2996a8a387494a504fb46c967994453c1cd8259c5",
       "title": "#94 Correct performance knowledge guidance",
       "source": "bcquality-prs",
-      "at": "2026-10-08T06:24:06.134Z",
+      "at": "2026-12-22T00:49:23.801Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "Several performance knowledge articles and their samples were corrected for partial records, transactions"
+          "quote": "Several performance knowledge articles and their samples were corrected for partial records, transactions, N+1 lookups"
         }
       ]
     },
@@ -25195,10 +25425,10 @@
     "change/bcquality/97": {
       "kind": "change",
       "key": "change/bcquality/97",
-      "hash": "6cbc3e0e182a0c8b33a5350b3acd49f780ee0a3840aa2584386eb799580115d0",
+      "hash": "2a17d23b1c4f1546b91c1a55385a3904bc5aa2e474643fc19283258fdfeda99a",
       "title": "#97 Add per-row AL performance guidance",
       "source": "bcquality-prs",
-      "at": "2026-10-08T06:24:06.134Z",
+      "at": "2026-12-22T00:49:23.801Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
@@ -25231,36 +25461,32 @@
     "change/bcquality/99": {
       "kind": "change",
       "key": "change/bcquality/99",
-      "hash": "2bac9eb3bbe749311bccb87c1bdc2c0eedf06243894a29cce39f562d0d854f74",
+      "hash": "34e19e155ef8ca5a8e49f8d72fc27b6dba94a4e2a5396c520a8a7d83627e1b76",
       "title": "#99 Add lifecycle error and privacy knowledge",
       "source": "bcquality-prs",
-      "at": "2026-10-07T13:33:53.628Z",
+      "at": "2026-12-22T00:49:23.801Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/error-handling",
-          "quote": "covering try-function semantics, upgrade phase data writes, install-versus-upgrade dispatch logic, ErrorInfo privacy"
-        },
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/migration",
-          "quote": "upgrade phase data writes, install-versus-upgrade dispatch logic, install code dispatch"
-        },
-        {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/security",
-          "quote": "ErrorInfo privacy exposure, and FeatureTelemetry logging, plus related review skills"
+          "quote": "Five new knowledge articles with code samples were added covering try-function semantics, upgrade phase data writes"
         }
       ]
     },
     "post/aardvarklabs-blog/1609": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/1609",
-      "hash": "3fcb11f9f743c240563f6fa36a6cedf030ffb763d558b4b4ea1cabf772c78e37",
+      "hash": "b4585a6b729f502487af1faa89987e5fbc1515e75a5ada25fc0955551a8df778",
       "title": "Integrating AI in Business Central: A Step-by-Step Guide",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-26T01:01:47.319Z",
+      "at": "2026-12-22T00:49:38.459Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
           "quote": "building a custom AI-powered Copilot agent in Business Central that automates customer address extraction"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "AL code development including isolated storage for secrets prompt engineering with system and user prompts"
         }
       ]
     },
@@ -25340,13 +25566,13 @@
     "post/aardvarklabs-blog/1816": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/1816",
-      "hash": "51e1277de707eaaf70332d533f4a2045daca749021afaef330fb6fba07dce084",
+      "hash": "2950bf61bf4cfaa2a925617690002ba50766e5a4e9f10cbed9c937d992b01121",
       "title": "Creating Data Driven Text with AI in Business Central",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-26T01:01:47.319Z",
+      "at": "2026-12-22T00:49:38.459Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central",
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
           "quote": "build a Copilot in Business Central that generates personalized reminder text for overdue customer balances"
         }
       ]
@@ -25590,14 +25816,18 @@
     "post/aardvarklabs-blog/2467": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/2467",
-      "hash": "3ca0dd88204c02f432739506d6f1d3323f38488751c07007097693a1a02b83d1",
+      "hash": "848efaa7afe2cec55c375db6acb306fa09ca1c3faf964c2dbb437ddf452ed271",
       "title": "Enhancing Business Central with Address Validation AI",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-26T01:01:47.319Z",
+      "at": "2026-12-22T00:49:38.459Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
           "quote": "Address validation using Azure OpenAI compares user-entered addresses against existing Business Central address records"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-receivables",
+          "quote": "Free-text ship-to addresses lose extra data tied to stored Business Central addresses such as salesperson"
         }
       ]
     },
@@ -25736,14 +25966,18 @@
     "post/aardvarklabs-blog/2724": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/2724",
-      "hash": "6f31f2aba49d5296931efff94db4f45717935c8c8779e23d5297b85790a13b40",
+      "hash": "1b8c74c1530398af1d3a5da02d60d08d95911abd2f9ae25d4fbe6cd219750ab0",
       "title": "Exploring Model Context Protocol (MCP) for Business Automation in Business Central",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-26T01:01:47.319Z",
+      "at": "2026-12-22T00:49:38.459Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "Model Context Protocol (MCP) servers enable AI agents to interact with Business Central data"
+          "quote": "Model Context Protocol MCP servers enable AI agents to interact with Business Central data"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "configuring it in Copilot Studio and highlights security considerations for AI agents"
         }
       ]
     },
@@ -25773,18 +26007,18 @@
     "post/aardvarklabs-blog/2759": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/2759",
-      "hash": "9372b0a4a18dc2325d96061cc7ce11fea74580155c8421befe0719eb1402d205",
+      "hash": "5080d2061f00297c4533088b1bcd9de37268e1de27005673399507cac37a2406",
       "title": "Using CoPilot to Upgrade Service Notes for Invoices in Business Central AL",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-26T01:01:48.231Z",
+      "at": "2026-12-22T00:49:38.459Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "use Copilot to automatically upgrade raw service technician notes into professional"
+          "quote": "automatically upgrade raw service technician notes into professional customer-facing text for invoices"
         },
         {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central",
-          "quote": "implementing a Copilot prompt dialog that generates formatted HTML summaries"
+          "topic": "topic/business-central/business-functionality/sales",
+          "quote": "AI to act as a service manager and produce professional resolution text stored in Sales Header"
         }
       ]
     },
@@ -26094,14 +26328,14 @@
     "post/aardvarklabs-blog/3097": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/3097",
-      "hash": "3427df6d2cab4147bd5a15167d780403855339f00b9349a0623abde6bc4f3f0a",
+      "hash": "f4c2efa43013374b665139a68e0d4a694ba5d6bfa335a1f8dda8dfb7770a9f4a",
       "title": "Step-by-Step Guide: Create Agents in AL Code",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-09T00:41:42.615Z",
+      "at": "2026-12-22T00:49:31.005Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "Building agents in Business Central AL involves creating setup tables"
+          "quote": "Building agents in Business Central AL involves creating setup tables, pages, codeunits, and enums"
         }
       ]
     },
@@ -26260,14 +26494,18 @@
     "post/aardvarklabs-blog/3348": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/3348",
-      "hash": "93518233eee6d850a61863361994cf03826639a51f9b4dff0e7ef2679f088c9e",
+      "hash": "39cd2d4d9b47b1714a788a8dd91c1a35f05031f7a2ad47f4f42fd5f3d25778d2",
       "title": "Step-by-Step Guide to Secure Business Central Agent Implementations in AL",
       "source": "aardvarklabs-blog",
-      "at": "2026-12-12T01:04:16.670Z",
+      "at": "2026-12-22T00:49:31.005Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "secure AI agents in Business Central by implementing restrictive profiles"
+          "quote": "demonstrates how to secure AI agents in Business Central by implementing restrictive profiles"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "implementing restrictive profiles, page customizations, and permission sets"
         }
       ]
     },
@@ -26493,14 +26731,14 @@
     "post/aardvarklabs-blog/3775": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/3775",
-      "hash": "c390ca64ad8940539dcc1f7e736ccad59bd233ee0651827ea0bc80b223229866",
+      "hash": "66a0a29e207aad616336b8f92b3cefa450afc615c6f7fb5d68c76c7f6f616ed6",
       "title": "Connect Claude to Business Central MCP: A Step-by-Step Guide",
       "source": "aardvarklabs-blog",
-      "at": "2026-12-12T01:04:16.670Z",
+      "at": "2026-12-22T00:49:31.005Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "Connect Claude to Business Central MCP server through proxy"
+          "quote": "step-by-step guide to connecting Claude Desktop to a Business Central MCP server"
         }
       ]
     },
@@ -27060,28 +27298,28 @@
     "post/bertverbeek-nl/1219": {
       "kind": "post",
       "key": "post/bertverbeek-nl/1219",
-      "hash": "9a6a47bd468ac69d9f532d92d4ac107804d333afd5c13b44a0046ba8fc33ac05",
+      "hash": "e58438490a76216fde01659ee74028b396b117a23c8ffbd742cd12bf974666f5",
       "title": "Agents in Business Central – part 1 – the architecture",
       "source": "bertverbeek-nl",
-      "at": "2026-11-26T01:01:48.231Z",
+      "at": "2026-12-22T00:49:31.005Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "create custom agents that process tasks asynchronously using an orchestrator architecture"
+          "quote": "Agents in Business Central 27.4 allow you to create custom agents that process tasks asynchronously"
         }
       ]
     },
     "post/bertverbeek-nl/1237": {
       "kind": "post",
       "key": "post/bertverbeek-nl/1237",
-      "hash": "d5c6960170d66c403741477f1ecc1db72a6fc5661c0cc5d37e11b3a4c6e26a77",
+      "hash": "3a92fd33df8184d464cccc203bddc6a8b9ab108dc867e8061b5c578107e12da3",
       "title": "Agents in Business Central – part 2 – the prompt",
       "source": "bertverbeek-nl",
-      "at": "2026-11-09T00:41:42.615Z",
+      "at": "2026-12-22T00:49:31.005Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "Building effective agents in Business Central requires well-structured prompts"
+          "quote": "Building effective agents in Business Central requires well-structured prompts with clear responsibilities"
         }
       ]
     },
@@ -27138,32 +27376,36 @@
     "post/bertverbeek-nl/1272": {
       "kind": "post",
       "key": "post/bertverbeek-nl/1272",
-      "hash": "5592e82161ab5c60d77912eaf53f025ccbf5fab0a41c3410c810040fd6aaabe1",
+      "hash": "0013151218a93d5416fc77240063aa4c0478510da2ba12f8f96434846bebccef",
       "title": "Agents in Business Central – part 5 – Creating agent from code",
       "source": "bertverbeek-nl",
-      "at": "2026-11-09T00:41:45.411Z",
+      "at": "2026-12-22T00:49:31.005Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "create, configure, and register agents programmatically in Business Central using AL"
-        },
-        {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
-          "quote": "Implement IAgentFactory to control agent creation, setup experience, and access"
+          "quote": "explains how to create, configure, and register agents programmatically in Business Central using AL code"
         }
       ]
     },
     "post/bertverbeek-nl/1290": {
       "kind": "post",
       "key": "post/bertverbeek-nl/1290",
-      "hash": "867814ab677e6775efce11838d433441eca610d3d9d3aa4938446af987048c78",
+      "hash": "85bd3afda92b77b6db0ba205c5d57344d89959725a6cdbf7b41a58b395a4bf96",
       "title": "Agents in Business Central – part 6 – The conclusion",
       "source": "bertverbeek-nl",
-      "at": "2026-11-26T01:01:48.231Z",
+      "at": "2026-12-22T00:49:35.814Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "compares agents built directly in Business Central with those created in Copilot Studio"
+          "quote": "Agents built directly in Business Central with those created in Copilot Studio"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "BC agents offer familiar ALM, easy multi-customer deployment via AppSource"
+        },
+        {
+          "topic": "topic/business-central/responsible-ai",
+          "quote": "Future agent-to-agent protocol support could combine BC robustness with better chat interfaces"
         }
       ]
     },
@@ -27252,10 +27494,10 @@
     "post/demiliani-com/11739": {
       "kind": "post",
       "key": "post/demiliani-com/11739",
-      "hash": "d2a01470befed8d3fcdf276bb49e0d1f4827aa8d9675832d768e88cabbe0749e",
+      "hash": "6162caadb3482dafd4b48aefad7f4961ae4626ca886583fdceda4dae74976082",
       "title": "Dynamics 365 Business Central agent capabilities: how much does they cost me?",
       "source": "demiliani-com",
-      "at": "2026-11-26T01:01:48.231Z",
+      "at": "2026-12-22T00:49:35.814Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/sales-order-agent",
@@ -27627,18 +27869,18 @@
     "post/demiliani-com/12439": {
       "kind": "post",
       "key": "post/demiliani-com/12439",
-      "hash": "cbcbc2474effa44ae690acfe3b02f14ec51b6a9eaaa47abad8b1ed3a4d74c296",
+      "hash": "756d82c2d042aba6a94cac5752232d89c7aab132c424ac7c568b10b7348e9e2b",
       "title": "Dynamics 365 Business Central: controlling the Summary system part.",
       "source": "demiliani-com",
-      "at": "2026-12-12T01:04:18.152Z",
+      "at": "2026-12-22T00:49:35.814Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr",
-          "quote": "developers can control the Summary part using the DefaultSummaryPart identifier"
+          "quote": "Summary FactBox uses AI to generate role-tailored record summaries and identify urgent information"
         },
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
-          "quote": "configure on card and document pages. The Summary FactBox uses AI"
+          "quote": "Developers can control the Summary part using the DefaultSummaryPart identifier on Card, Document, and ListPlus pages"
         }
       ]
     },
@@ -27746,14 +27988,18 @@
     "post/demiliani-com/12644": {
       "kind": "post",
       "key": "post/demiliani-com/12644",
-      "hash": "6b928145814d24eb1acecf8aa8ada1bab011826f3e61ad38f4fa5830d44583ce",
+      "hash": "1c48f6adad0858c99a45fb5a71478e400c030b0ddfaf000b374eaa13e0c8b487",
       "title": "Dynamics 365 Business Central: debugging agent sessions.",
       "source": "demiliani-com",
-      "at": "2026-12-12T01:04:18.152Z",
+      "at": "2026-12-22T00:49:35.814Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
-          "quote": "ability to debug agent sessions directly from Visual Studio Code"
+          "quote": "AL Language extension runtime 17.0 introduces debugging support for agent sessions in Business Central"
+        },
+        {
+          "topic": "topic/dev-itpro/development/troubleshooting/troubleshooting-in-al",
+          "quote": "Developers can attach to agent sessions running on cloud sandboxes or on-premise servers"
         }
       ]
     },
@@ -28226,18 +28472,18 @@
     "post/demiliani-com/13611": {
       "kind": "post",
       "key": "post/demiliani-com/13611",
-      "hash": "e3c49892fed21054e97cb5f200becff29169532ac6718af44040c90a349a5f0a",
+      "hash": "686b4f57a9dc5057a66d4698c220dc9ea4bfbd16df4806e5b9a123616ce9b591",
       "title": "From Chat Completions to Responses API: why Azure OpenAI’s new paradigm changes everything.",
       "source": "demiliani-com",
-      "at": "2026-11-26T01:01:48.993Z",
+      "at": "2026-12-22T00:49:35.814Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "Business Central's System.AI namespace currently wraps Chat Completions and provides guardrails"
+          "quote": "Azure OpenAI's Responses API replaces Chat Completions as the recommended approach for new AI projects"
         },
         {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "agentic by default, enabling models to call multiple tools and external services within a single request"
+          "topic": "topic/dev-itpro/integration-with-ai",
+          "quote": "Business Central's System.AI namespace currently wraps Chat Completions and provides guardrails, telemetry, and managed resources"
         }
       ]
     },
@@ -29030,14 +29276,14 @@
     "post/demiliani-com/17710": {
       "kind": "post",
       "key": "post/demiliani-com/17710",
-      "hash": "d6d5021ffa3703fcc47f9c7de224161a9ec4e28f9b2c4a1d92085c1f71fa0142",
+      "hash": "cbf7bf26781e3a4722de11c3fc605d778de30920e3d1c21c3324e9e7a45bef44",
       "title": "Copilot Quota and AI consumption in Business Central.",
       "source": "demiliani-com",
-      "at": "2026-12-12T01:04:18.152Z",
+      "at": "2026-12-22T00:49:35.814Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "developers can use it as a pre-flight check before calling AI models"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
+          "quote": "Copilot and AI features in Business Central now consume Copilot Credits with limits"
         },
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/instrumenting-with-telemetry",
@@ -29048,11 +29294,24 @@
     "post/demiliani-com/17741": {
       "kind": "post",
       "key": "post/demiliani-com/17741",
-      "hash": "05e1ab7c5f5351da9b87299bc08e3ced7e3662300e9537211a538eba6d2c71cf",
+      "hash": "422c7e84ad54745156200fed381f2ca40ed36948f30bc6201ea4c6d74e93c629",
       "title": "Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.",
       "source": "demiliani-com",
-      "at": "2026-12-12T01:04:18.152Z",
-      "matches": []
+      "at": "2026-12-22T00:49:34.452Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "AI agents in BC should solve specific bottlenecks with clear business outcomes"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "custom agents with AL code and AI Development Toolkit are needed for complex workflows"
+        },
+        {
+          "topic": "topic/business-central/responsible-ai",
+          "quote": "Set data permissions and action boundaries before adding autonomy; decide what an agent can read"
+        }
+      ]
     },
     "post/demiliani-com/17748": {
       "kind": "post",
@@ -32127,6 +32386,29 @@
         ]
       }
     },
+    "post/jeremyvyska-com/https://jeremyvyska.com/2025/07/25/creating-and-maintaining-a-shared-knowledge-source/": {
+      "kind": "post",
+      "key": "post/jeremyvyska-com/https://jeremyvyska.com/2025/07/25/creating-and-maintaining-a-shared-knowledge-source/",
+      "hash": "c429976081fd385bd14a79b15d32dfb9ef1f4aaee20f21a0cf6c3243e7f0b545",
+      "title": "Creating and Maintaining a Shared Knowledge Source",
+      "source": "jeremyvyska-com",
+      "at": "2026-12-22T00:49:34.452Z",
+      "matches": []
+    },
+    "post/jeremyvyska-com/https://jeremyvyska.com/2025/08/18/from-ai-skeptic-to-believer-in-5-days/": {
+      "kind": "post",
+      "key": "post/jeremyvyska-com/https://jeremyvyska.com/2025/08/18/from-ai-skeptic-to-believer-in-5-days/",
+      "hash": "9e1f129f821136ec0d1ecc7d34383d67e069a14d222f7cadd3bbb07a10789872",
+      "title": "From AI Skeptic to Believer in 90 Days",
+      "source": "jeremyvyska-com",
+      "at": "2026-12-22T00:49:34.452Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development",
+          "quote": "building a full BC TechDays demo on Job Queue Parallelization in 5 days using only prompts"
+        }
+      ]
+    },
     "post/jeremyvyska-com/https://jeremyvyska.com/2025/08/20/building-ai-infrastructure-that-actually-works/": {
       "kind": "post",
       "key": "post/jeremyvyska-com/https://jeremyvyska.com/2025/08/20/building-ai-infrastructure-that-actually-works/",
@@ -32268,6 +32550,20 @@
         {
           "topic": "topic/dev-itpro/development",
           "quote": "building first automated Business Central development workflows"
+        }
+      ]
+    },
+    "post/jeremyvyska-com/https://jeremyvyska.com/2026/04/20/you-are-the-art-using-agents-to-be-a-better-speaker/": {
+      "kind": "post",
+      "key": "post/jeremyvyska-com/https://jeremyvyska.com/2026/04/20/you-are-the-art-using-agents-to-be-a-better-speaker/",
+      "hash": "d2cdd247ca78e09e3efe0ca28e7dead00dc78fab560b9b0aa0d5f9006d704041",
+      "title": "You Are the Art – Using Agents to Be a Better Speaker",
+      "source": "jeremyvyska-com",
+      "at": "2026-12-22T00:49:34.452Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "Using Agents to Be a Better Speaker"
         }
       ]
     },
@@ -32434,14 +32730,14 @@
     "post/katson-com/4678": {
       "kind": "post",
       "key": "post/katson-com/4678",
-      "hash": "a3f83ee5aa9a245faa9c1a2788d42dab002ecb66ea537d9b23151ab3a43f442f",
+      "hash": "bebdd5c2d7b827e94d2f1f365f584f1aa367cfabebf90c6792ec92d70cc5cf17",
       "title": "Connect Any Agent to Business Central",
       "source": "katson-com",
-      "at": "2026-11-26T01:01:48.993Z",
+      "at": "2026-12-22T00:49:34.452Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "Connect Any Agent to Business Central using the Model Context Protocol"
+          "quote": "Connect external AI agents to Business Central using the Model Context Protocol"
         }
       ]
     },
@@ -32531,6 +32827,42 @@
         }
       ]
     },
+    "post/katson-com/5562": {
+      "kind": "post",
+      "key": "post/katson-com/5562",
+      "hash": "0b574be9b3369111d99fc128fc418ce8ce5b692dcb0e661d829d9d313b981548",
+      "title": "Copilots & Agents for BC #4: Trust, but Test",
+      "source": "katson-com",
+      "at": "2026-12-22T00:49:34.452Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
+          "quote": "Testing copilots in Business Central requires a different approach than traditional AL code testing"
+        }
+      ]
+    },
+    "post/katson-com/5614": {
+      "kind": "post",
+      "key": "post/katson-com/5614",
+      "hash": "b46a2d2a732c732821e620d4f3f9f3a162e30e07ca25399263582e285fb6308a",
+      "title": "Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It",
+      "source": "katson-com",
+      "at": "2026-12-22T00:49:35.104Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "Custom agents in Business Central execute complex, reasoning-intensive tasks autonomously"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "Production agents require AL implementation for versioning and upgrades"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
+          "quote": "Agents must explain every action in the Agent Task Log"
+        }
+      ]
+    },
     "post/kauffmann-nl/8332": {
       "kind": "post",
       "key": "post/kauffmann-nl/8332",
@@ -32548,22 +32880,18 @@
     "post/kauffmann-nl/8436": {
       "kind": "post",
       "key": "post/kauffmann-nl/8436",
-      "hash": "dcacce7d8104b983f43e26c4350c7f0db7e1817388059f7f0b2a8e644d027914",
+      "hash": "79a4c3ee7a1ea311534f8b31aad83ba7a662ee87165d41fb0f084c9c3f8caa06",
       "title": "Designing Agents for Business Central",
       "source": "kauffmann-nl",
-      "at": "2026-12-12T01:04:23.031Z",
+      "at": "2026-12-22T00:49:35.104Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "Production agents require manual conversion to AL code by exporting the agent XML"
+          "quote": "The Agent Design Experience in Business Central v27.4 is a sandbox tool"
         },
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
-          "quote": "creating an AL project with the Agent template, and either following the README instructions"
-        },
-        {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "using a coding agent to accelerate the customization process"
+          "quote": "Production agents require manual conversion to AL code"
         }
       ]
     },
@@ -32975,14 +33303,18 @@
     "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4301562050938159536": {
       "kind": "post",
       "key": "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4301562050938159536",
-      "hash": "ba40fd0928d4beaf69e153845684000c5b020849a936ae9fbef439b4f8b4184e",
+      "hash": "fcbff6d1b0b8aed9c746ef2b3513c3da18a3dea04a0d326e87ac342f13189ef9",
       "title": "Expense Agent just got half as expensive, and you can now try it for free",
       "source": "mohana-blog",
-      "at": "2026-11-13T00:57:19.192Z",
+      "at": "2026-12-22T00:49:35.104Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Expense Agent pricing is cut in half to 25 Copilot Credits"
+          "quote": "Expense Agent pricing is cut in half to 25 Copilot Credits per receipt"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
+          "quote": "Free trial of 50 expenses allows full workflow evaluation"
         }
       ]
     },
@@ -33972,14 +34304,14 @@
     "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-1848764778201254677": {
       "kind": "post",
       "key": "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-1848764778201254677",
-      "hash": "b50dc0a1d78761fa10106badd8f5d56c0b0d41a02bf7c7e5c9cc252e9e52d101",
+      "hash": "a956f3636975d680fc7d14225cf63d2b0cb60aba79854057ed70d37c6accaf24",
       "title": "Microsoft Copilot in Business Central: What the New Unified Chat Experience Means",
       "source": "sauravdhyani-com",
-      "at": "2026-12-12T01:04:23.031Z",
+      "at": "2026-12-22T00:49:35.104Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr",
-          "quote": "unified Copilot-style chat that reasons over Business Central data together with web search"
+          "quote": "Business Central 2026 release wave 2 public preview brings a unified Copilot-style chat"
         },
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
@@ -35722,10 +36054,10 @@
     "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-45-hide-agents-icon/": {
       "kind": "post",
       "key": "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-45-hide-agents-icon/",
-      "hash": "e98345bf3aaf68165b42547781e9857f5838a6a10f544cc9676d58c0fda2f6e8",
+      "hash": "23609884cd5912fc294978c78afd9511968fb2798f6c4c0f830849d997ed7936",
       "title": "BC Friday Tips #45 Hide Agents Icon",
       "source": "thatnavguy-com",
-      "at": "2026-12-12T01:04:23.031Z",
+      "at": "2026-12-22T00:49:35.104Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
@@ -37544,14 +37876,18 @@
     "post/thinkaboutit-be/7496": {
       "kind": "post",
       "key": "post/thinkaboutit-be/7496",
-      "hash": "3f7e5cd09e4014c6182714aad11f900821d146f0e3cef07f5e302a72108ec3aa",
+      "hash": "b01bea9a75428f28c3dd969b96d9e6bf5093750cc7443574b46e7f79587f40d7",
       "title": "Quick Tip: Business Central Update 27.3 – What’s New",
       "source": "thinkaboutit-be",
-      "at": "2026-11-09T00:41:43.926Z",
+      "at": "2026-12-22T00:49:35.104Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/payables-agent",
           "quote": "Payables Agent now matches purchase invoices to orders intelligently"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-payables",
+          "quote": "Payables Agent now matches purchase invoices to orders intelligently and shows confidence scores"
         }
       ]
     },
@@ -47025,18 +47361,18 @@
     "video/_JkZCp64jNw": {
       "kind": "video",
       "key": "video/_JkZCp64jNw",
-      "hash": "35ccd72dde971d1e5864d79d902cd4fe0b4974577c43d6de978dd2f1c63283e9",
+      "hash": "b71178f907b1f6687dd8b868fa476794c21eec4542dbc72aaa2382404d297bf7",
       "title": "Business Central Launch Event 2025 Release Wave 1 - Recording of Live Opening",
       "source": "yt-microsoft",
-      "at": "2026-12-12T01:04:14.865Z",
+      "at": "2026-12-22T00:49:27.638Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/sales-order-agent",
-          "quote": "Sales Order Agent; Sales Order Agent Item Availability Feature"
+          "quote": "Sales Order Agent; Sales Order Agent Item Availability"
         },
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/payables-agent",
-          "quote": "Payables Agent; E-Document Connector; Payables Agent Public Preview"
+          "quote": "Payables Agent; E-Document Connector; Purchase Document Draft"
         },
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/autofill-preview",
@@ -49462,11 +49798,20 @@
     "video/bCIcq1zESKk": {
       "kind": "video",
       "key": "video/bCIcq1zESKk",
-      "hash": "3516e149bd3e95eb5a89f7049e86024bb05dd1cb90ba7da26ab9a4b26b2d952e",
+      "hash": "1d4ac779476303ecb0830d78e11fdcc14964c1ccc08ef90f6c7ed6922edab48c",
       "title": "What's New: Item Substitution with Copilot (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-12-12T01:04:14.865Z",
-      "matches": []
+      "at": "2026-12-22T00:49:27.638Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/autofill-preview",
+          "quote": "Data search enhancement; Create product information capability"
+        },
+        {
+          "topic": "topic/business-central/responsible-ai",
+          "quote": "responsible ai; llm; embedding; product information"
+        }
+      ]
     },
     "video/bHXEbtsx0JY": {
       "kind": "video",
@@ -49992,14 +50337,18 @@
     "video/cVfZoDwKYpI": {
       "kind": "video",
       "key": "video/cVfZoDwKYpI",
-      "hash": "3b61b0f1ad699b8e55ad6256c2d37889aad0687bb7c99cf11333beda1be66f10",
+      "hash": "3b017ef6fc08ed6c3e0a6ba64597ea018d702131a838cc20f3a4a98340c197cf",
       "title": "Microsoft presents: Behind the scenes of how we build the new Expense Agent",
       "source": "yt-mibuso",
-      "at": "2026-12-12T01:04:14.865Z",
+      "at": "2026-12-22T00:49:27.638Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
-          "quote": "Expense Agent; Receipt Extraction via AI; Mileage Expense Calculation"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Expense Agent; Receipt Extraction via AI; Mobile Expense Submission"
+        },
+        {
+          "topic": "topic/business-central/responsible-ai",
+          "quote": "agentic engineering; evaluation; llm testing; Offline Evaluation Methodology"
         }
       ]
     },
@@ -50029,32 +50378,32 @@
     "video/cWVhWBMbXb4": {
       "kind": "video",
       "key": "video/cWVhWBMbXb4",
-      "hash": "af70657ee81d869b1944491a608b92da2bc1053a577fc8d28672b99ba4a96725",
+      "hash": "78e38718a06d450c3075b2b739d222e18ad56e3d5dcbae5ddce6c71801f07acf",
       "title": "What's new in Expense Agent: Improved Mileage Handling (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-09T00:41:37.818Z",
+      "at": "2026-12-22T00:49:27.638Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Improved Mileage Handling; date-range mileage allowances"
-        },
-        {
-          "topic": "topic/business-central/responsible-ai",
-          "quote": "expense agent; setup configuration. Shows: Date-range mileage allowances"
+          "quote": "Date-range mileage allowances; Vehicle-type-specific mileage rates"
         }
       ]
     },
     "video/cZCSi6khZFo": {
       "kind": "video",
       "key": "video/cZCSi6khZFo",
-      "hash": "310c4a050af22c2869d8b8353e2b87c32f183b6455c0b3a0a529310230b24cf0",
+      "hash": "7fa388458a48a29e2e448d0e2593376d8b01e77de8d4cc22164b8b3889e7e194",
       "title": "Introducing: Sales Lines Suggestions with Copilot ( 2024 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-26T01:01:47.506Z",
+      "at": "2026-12-22T00:49:27.638Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/sales-line-suggestion-preview",
           "quote": "Sales Line Suggestion with Copilot; Item Search via Attributes and Catalog"
+        },
+        {
+          "topic": "topic/business-central/responsible-ai",
+          "quote": "ai-powered search; confidence scoring; item matching"
         }
       ]
     },
@@ -50409,14 +50758,14 @@
     "video/e_x5QF0vXgs": {
       "kind": "video",
       "key": "video/e_x5QF0vXgs",
-      "hash": "14240eb451d3c53c79e13dfcf8a4e3174693ac70525ca371c60401da28f4c603",
+      "hash": "81e9a49a33f01697bd00817c43ce57db0d055aeb0baf50d946adaa53a8d3c91a",
       "title": "Expense Agent: Mobile Experience (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-09T00:41:37.818Z",
+      "at": "2026-12-22T00:49:25.679Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Expense Agent: Mobile Experience; AI extraction of expense details"
+          "quote": "Expense Agent mobile app; Receipt capture with native OS detection"
         }
       ]
     },
@@ -50460,18 +50809,18 @@
     "video/eA7CENx7se0": {
       "kind": "video",
       "key": "video/eA7CENx7se0",
-      "hash": "8e6f234036c87407b498f680cf8583d3ff5d7b822bb114f7b8d2480c8ff5d099",
+      "hash": "59a752fd1bf966ebdd0642ea06bc78a08f6e0be19536acd9d9e65f037185ce75",
       "title": "What's New: Testing Copilot in Business Central (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-09T00:41:37.818Z",
+      "at": "2026-12-22T00:49:27.638Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central/test-copilot-capability-in-al",
-          "quote": "Testing Copilot in Business Central; Copilot Test Toolkit"
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "Copilot Test Toolkit; Data-Driven Testing for Copilot"
         },
         {
           "topic": "topic/business-central/responsible-ai",
-          "quote": "responsible ai; test automation; external evaluation with Azure AI Studio"
+          "quote": "prompt engineering; responsible ai; test automation"
         }
       ]
     },
@@ -50825,10 +51174,10 @@
     "video/fgWFOMPJd6U": {
       "kind": "video",
       "key": "video/fgWFOMPJd6U",
-      "hash": "7fa2673b6ad472f20522dd10e07067b608c01e382f57ad9962b2e15774c6bbf3",
+      "hash": "e062236ffa4907d59cf88647e2c60dc99290ec198df7c50d3559db1f6c322ffc",
       "title": "Business Central Under the Hood 11: New Data-Driven Copilot Experiences – Summarize with Copilot",
       "source": "yt-microsoft",
-      "at": "2026-12-12T01:04:14.865Z",
+      "at": "2026-12-22T00:49:25.679Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/summarize-preview",
@@ -51027,18 +51376,18 @@
     "video/Fz8NLByllRc": {
       "kind": "video",
       "key": "video/Fz8NLByllRc",
-      "hash": "b2aede21b05eeb795860307a38f59b774e999b5296cb9e1ee90639e7e540364a",
+      "hash": "bb502643269d87fd527c0ba964efda55bb1d84e94da5f9fef108be878a481bbf",
       "title": "Expense Agent: Mileage Allowances (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-11T00:54:41.496Z",
+      "at": "2026-12-22T00:49:17.615Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Mileage allowances; expense agent; route selection; distance calculation"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
+          "quote": "Mileage expense creation; Multi-route selection; Automatic mileage rate calculation"
         },
         {
-          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
-          "quote": "Automatic mileage rate calculation; Round trip toggle; Mileage rate configuration"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Expense agent; mileage allowances; automatic expense report matching"
         }
       ]
     },
@@ -52136,14 +52485,14 @@
     "video/j6gadQyB4gM": {
       "kind": "video",
       "key": "video/j6gadQyB4gM",
-      "hash": "8fb817ca9982b064d15ad2aafb3ff9ebb032aac44019246416fa91e7598eea2a",
+      "hash": "07152bf3db8267fdaa2e25a588eba2920f7e75cc98ee702076818ab3699a27f7",
       "title": "What's Cooking in Business Central: Custom Email Signatures in the Sales Order Agent",
       "source": "yt-microsoft",
-      "at": "2026-11-09T00:41:38.334Z",
+      "at": "2026-12-22T00:49:25.679Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/sales-order-agent",
-          "quote": "Custom Email Signatures in Sales Order Agent"
+          "quote": "Custom Email Signatures in Sales Order Agent; Signature Content Validation"
         }
       ]
     },
@@ -52429,10 +52778,10 @@
     "video/juUBVPfIp8A": {
       "kind": "video",
       "key": "video/juUBVPfIp8A",
-      "hash": "ed926b5b90885a6de9368d68fae7afe9157709863ce0a965d2eabf42aeb86007",
+      "hash": "e93662c32611b2bfbee93af75ffec263ca5f4b211904f4dc547505ffdeee3ee7",
       "title": "What's New: AI Development Toolkit (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-12-12T01:04:14.865Z",
+      "at": "2026-12-22T00:49:25.679Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
@@ -52738,18 +53087,14 @@
     "video/kDixaZFPYE8": {
       "kind": "video",
       "key": "video/kDixaZFPYE8",
-      "hash": "070570a075401a4626c3c11d865bea5a19319c97e15aa31830683ee2e6e64e5f",
+      "hash": "fa1e3d393bb4ddf4023a0355e0258f13bcdb68c30bd8e7d6fc1d49b8ae8d8322",
       "title": "Expense Agent: Countries and Languages (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-09T00:41:38.334Z",
+      "at": "2026-12-22T00:49:25.679Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
           "quote": "Expense Agent multilingual support; Expense Agent geographic expansion"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/finance",
-          "quote": "Multilingual receipt processing; Automatic receipt categorization in local languages"
         }
       ]
     },
@@ -52935,10 +53280,10 @@
     "video/kwGEoxN46hk": {
       "kind": "video",
       "key": "video/kwGEoxN46hk",
-      "hash": "675e51dcbcbf050bb0871b2ce87ef530b10641fe8d36f56c9065835fd9ad37dd",
+      "hash": "f59076d9b74534f42bc1c1f3e2511da171c1d17684bd884976e64ca29d9857d7",
       "title": "Getting Started With Agents: Run Multiple Sales Order Agents in Parallel (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-09T00:41:38.334Z",
+      "at": "2026-12-22T00:49:25.679Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/sales-order-agent",
@@ -53168,22 +53513,14 @@
     "video/lNASlydCidI": {
       "kind": "video",
       "key": "video/lNASlydCidI",
-      "hash": "df470e65a311951c6f794029a26e8e41479feff51e50210f09bb76a697a51673",
+      "hash": "2788aa3736ab7ba6b1bde7daca9da1688b1248a98e41961f868ec5523cdd63ad",
       "title": "What's New: Designing and Developing Generative AI Experiences for Your Apps (2023 Release Wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-12-12T01:04:18.879Z",
+      "at": "2026-12-22T00:49:27.973Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "Generative AI Developer Toolkit; Prompt Dialogue Page Type; Sparkle Image Property"
-        },
-        {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central",
-          "quote": "Azure OpenAI Text Completion; Azure OpenAI Chat Completions; Embeddings with Azure OpenAI"
-        },
-        {
-          "topic": "topic/business-central/responsible-ai",
-          "quote": "Responsible AI Principles and Guidelines; AI-generated Content Disclaimer on Output Screens"
+          "quote": "Generative AI Developer Toolkit; Prompt Dialogue Page Type; System Actions for Generate"
         }
       ]
     },
@@ -53418,36 +53755,28 @@
     "video/mhfjycxWTyY": {
       "kind": "video",
       "key": "video/mhfjycxWTyY",
-      "hash": "1585c20a536672110ec0ac40cc61741f7ff4837335c7344c1c1d0faa118f4c0a",
+      "hash": "850b71cbc40795ae32163358ab699bee09b6feac26b25f408e0507cbbcf97092",
       "title": "Business Central Gets a New Microsoft Copilot Chat Experience",
       "source": "yt-saurav",
-      "at": "2026-12-12T01:04:18.879Z",
+      "at": "2026-12-22T00:49:27.973Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr",
-          "quote": "Unified Copilot Chat Experience; Business Central Data Integration in Chat; Web Search Integration"
-        },
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
-          "quote": "Copilot and Agent Capabilities Settings Page; Conversational Interaction Model; Agent Store Integration"
+          "quote": "Microsoft Copilot Chat Experience; Business Central Data Integration in Chat; Conversational Interaction"
         }
       ]
     },
     "video/mHrY_OI0qNo": {
       "kind": "video",
       "key": "video/mHrY_OI0qNo",
-      "hash": "a3130ef3ad0c9d0df799d6236a8caab4f6f2842aae07a7ca099848f8bea695d9",
+      "hash": "eec6c2e78cd530edc6c4a871b4c405573fe30f5930dd57ab952dd2dff714330e",
       "title": "Introducing: AI-Powered Analysis with Copilot (2024 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-12-12T01:04:18.879Z",
+      "at": "2026-12-22T00:49:27.973Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/analysis-assist",
-          "quote": "Analysis Assist; Analyze List Action; Semantic Understanding for Filters"
-        },
-        {
-          "topic": "topic/business-central/responsible-ai",
-          "quote": "Data Privacy in Analysis Assist; Responsible AI and data safety"
+          "quote": "AI-Powered Analysis with Copilot; Analysis Assist; Analyze List Action; Semantic Understanding"
         }
       ]
     },
@@ -53513,14 +53842,14 @@
     "video/moPzf04Mwlc": {
       "kind": "video",
       "key": "video/moPzf04Mwlc",
-      "hash": "4c8411058bdb3ae6b1fe4f2ad6dba5a4984486c81cbc07d39b9d4568907814ea",
+      "hash": "4e94fb1e7e7e5af12eb52eea280cea5c47b6916680826c6075331478f64b62a6",
       "title": "What's New: How To Create Agents in Business Central",
       "source": "yt-microsoft",
-      "at": "2026-11-09T00:41:38.283Z",
+      "at": "2026-12-22T00:49:27.973Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "How To Create Agents in Business Central; agent creation; no-code configuration"
+          "quote": "Agent Creation Wizard; Agent Task Execution; Agent Permission Inheritance from User"
         }
       ]
     },
@@ -53819,18 +54148,14 @@
     "video/nbGw2g3KMXI": {
       "kind": "video",
       "key": "video/nbGw2g3KMXI",
-      "hash": "1f8248e7d1171cca1fe8bb15bf8882260c498a7ca506ae23164edddfa9fa3da6",
+      "hash": "162751aeaa5bcaa6798b8585716b5ed2caef3ad21a1c7cf1020d655e5bad7fd5",
       "title": "20260713 - From Zero to Agent Building agents in Business Central",
       "source": "yt-areopa",
-      "at": "2026-12-12T01:04:18.879Z",
+      "at": "2026-12-22T00:49:27.973Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "From Zero to Agent Building agents in Business Central; Sales order agent; Payables agent; Expense agent; Custom agent creation"
-        },
-        {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
-          "quote": "Agent task builder codeunit; Agent task message builder codeunit; AL Agent Development"
+          "quote": "Building agents in Business Central; Custom agent creation; Agent instructions and prompting; AL Agent Development"
         }
       ]
     },
@@ -53855,14 +54180,18 @@
     "video/NI6WYze-JSU": {
       "kind": "video",
       "key": "video/NI6WYze-JSU",
-      "hash": "59b7f9252bb66ec199cb44744fea8c931b4cb3a57b21d43fb069b82f0f2d1e7b",
+      "hash": "517ce18e1763878396485c31b1674a0caa5319341a1f8b2ec9e315952ec1c5d2",
       "title": "Expense Agent: Project Expenses (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-11T00:54:58.968Z",
+      "at": "2026-12-22T00:49:16.185Z",
       "matches": [
         {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Expense Agent: Project Expenses (2026 release wave 1). Topics: expense agent"
+        },
+        {
           "topic": "topic/business-central/business-functionality/project-management",
-          "quote": "Project and task visibility in Expense Agent; project assignment capability"
+          "quote": "project tracking; project assignment; project tracking configuration"
         }
       ]
     },
@@ -54122,14 +54451,14 @@
     "video/o94V_lF8oNM": {
       "kind": "video",
       "key": "video/o94V_lF8oNM",
-      "hash": "2f5f258c0a2f57c2ad63b4d6e1991252af31a75e790f886cf012b0ea7a3470b7",
+      "hash": "8517466b54df4dbf8609407c7de50533a9548731ab295efe6371275aa259671c",
       "title": "What's new in Expense Agent: Travel and Expense Policy Automation (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-09T00:41:38.283Z",
+      "at": "2026-12-22T00:49:27.973Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "What's new in Expense Agent: Travel and Expense Policy Automation"
+          "quote": "Expense Agent; Travel and Expense Policy Automation; Evaluate compliance with AI; Policy compliance flagging"
         }
       ]
     },
@@ -54191,14 +54520,14 @@
     "video/ofq4OBTuPvE": {
       "kind": "video",
       "key": "video/ofq4OBTuPvE",
-      "hash": "7c3dcf015979e7e90c4a277fc155509d4a1a2969f2b9103fa94d8cde1b102470",
+      "hash": "a1d9de83af74c83df1de1ea7eee47e5e09db86d9faa94b202d00fcceac234b9f",
       "title": "AI-Powered Analysis with Copilot in Dynamics 365 Business Central (2024)",
       "source": "yt-microsoft",
-      "at": "2026-11-09T00:41:38.283Z",
+      "at": "2026-12-22T00:49:28.154Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/analysis-assist",
-          "quote": "AI-Powered Analysis with Copilot; data exploration; insights; trends and outliers"
+          "quote": "AI-Powered Analysis with Copilot in Dynamics 365 Business Central"
         }
       ]
     },
@@ -54323,6 +54652,24 @@
         {
           "topic": "topic/business-central/business-functionality/finance/financial-analytics/financial-reporting",
           "quote": "What's New: Financial Reporting (for Administrators)"
+        }
+      ]
+    },
+    "video/OyXkgR5X4do": {
+      "kind": "video",
+      "key": "video/OyXkgR5X4do",
+      "hash": "c0b8e7c9af27d4004a737fd7a244616cfb74dc2ae0fdf9024e5fce0b24ba9b93",
+      "title": "Can you code AL with Mistral 5 Nano - Local AL AI Part 2 for Business Central",
+      "source": "yt-hougaard",
+      "at": "2026-12-22T00:49:22.494Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
+          "quote": "mistral 5 nano; local ai models; al coding; mcp servers; code generation"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "Mistral 5 Nano for AL code generation; MCP configuration for AL development"
         }
       ]
     },
@@ -54652,36 +54999,32 @@
     "video/q-udoJPGUKE": {
       "kind": "video",
       "key": "video/q-udoJPGUKE",
-      "hash": "16263ae56cf01a23b6efdb47d672f9dacc4ee02a88b67df2453db3dc5e7b4fee",
+      "hash": "773c617f815af06772afa6f022c306c9421cbd13b402ffee6989f402ee2b4959",
       "title": "Introducing: Web App for Expense Agent (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-09T00:41:43.069Z",
+      "at": "2026-12-22T00:49:28.154Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
-          "quote": "Web App for Expense Agent; AI Receipt Extraction; Automatic Expense Report Creation"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "AI extraction; receipt processing; expense approval"
         },
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Introducing: Web App for Expense Agent expense agent; web app; ai extraction"
+          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
+          "quote": "Web App for Expense Agent; AI Receipt Extraction"
         }
       ]
     },
     "video/q0TxpWfm9rc": {
       "kind": "video",
       "key": "video/q0TxpWfm9rc",
-      "hash": "05e46dc086a9b3383ba93b885ff27de745ab488b2bb68d03f927717f4d4d2f61",
+      "hash": "dc1d65defb70ea44166e4ec7c30d54320020cc8c9986e2c56568f5c72583236a",
       "title": "What's New: Enhancements to Copilot Summaries (2025 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-09T00:41:43.069Z",
+      "at": "2026-12-22T00:49:28.154Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/summarize-preview",
-          "quote": "Enhancements to Copilot Summaries copilot summaries; ai insights; multi-language support"
-        },
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities",
-          "quote": "Developer Configuration for Summarization; Enhanced Fields for Richer Insights"
+          "quote": "Enhancements to Copilot Summaries; interactive summaries"
         }
       ]
     },
@@ -54702,14 +55045,14 @@
     "video/q3xnjJD32kk": {
       "kind": "video",
       "key": "video/q3xnjJD32kk",
-      "hash": "d6afbea65827935182e0cb875015572a5aa10b5aab51b6089878a38766be5998",
+      "hash": "2b71446f3432092a987c3cee576f3dc1ec087a627cbba4de64cc4839c96f08e1",
       "title": "What's new: MCP Server (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-12-12T01:04:18.879Z",
+      "at": "2026-12-22T00:49:28.154Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "MCP Server; query tools; data analysis; MCP query data access without APIs"
+          "quote": "MCP Server; query tools; data analysis; agent capabilities"
         }
       ]
     },
@@ -55075,14 +55418,18 @@
     "video/qP0id91bIlA": {
       "kind": "video",
       "key": "video/qP0id91bIlA",
-      "hash": "2e4736a8109ab888e3748d73ed0f1261f3b3da11fc85d4b028def2a81feac321",
+      "hash": "9b79bc86078d98f15a1a6e5b27f883d087cc2deba3d84b59e8a9f2d8cc6a2863",
       "title": "What's New: Designing Generative AI Experiences (2024 Release Wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-12-12T01:04:18.879Z",
+      "at": "2026-12-22T00:49:28.154Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central/build-copilot-user-experience",
-          "quote": "Prompt dialogue interface; Output mode regeneration and iteration; AI human-in-the-loop interaction"
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central",
+          "quote": "Designing Generative AI Experiences; prompt dialogue"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/sales-line-suggestion-preview",
+          "quote": "Suggest sales lines with Copilot; Output mode regeneration"
         }
       ]
     },
@@ -55129,10 +55476,10 @@
     "video/qs1cg-GoDeQ": {
       "kind": "video",
       "key": "video/qs1cg-GoDeQ",
-      "hash": "2c99113c6f4f213d717377fd21ae187475a72b4f6e1dc5251c1d88322d7f3eda",
+      "hash": "dbf48e1b2f414146db324e3104d6d57897ee0149360bd92a5b3040ae6fea0859",
       "title": "What's new: MCP Server (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-12-12T01:04:16.670Z",
+      "at": "2026-12-22T00:49:28.194Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
@@ -55247,18 +55594,18 @@
     "video/qZALauRY_So": {
       "kind": "video",
       "key": "video/qZALauRY_So",
-      "hash": "c2bda2e23ba6e57d1630509ce0eeae3b33ebd3a6989c7f83f465bb07ae197de5",
+      "hash": "055751412c87cfe46a36ba8b59c7b3ed94f271644a8542d782ac5835326f70a8",
       "title": "Introducing: Approvals for the Expense Agent (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-09T00:41:43.069Z",
+      "at": "2026-12-22T00:49:28.154Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
-          "quote": "Approvals for the Expense Agent expense agent; workflow; notification; policy compliance"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Approvals for the Expense Agent; AI-first workflow"
         },
         {
           "topic": "topic/business-central/business-functionality/general-business-functionality/workflows/use-approval-workflows",
-          "quote": "Team-based Approval Setup; Approval Notifications via Email"
+          "quote": "Team-based Approval Setup; Approval Notifications"
         }
       ]
     },
@@ -55467,14 +55814,14 @@
     "video/rm-FstU_I80": {
       "kind": "video",
       "key": "video/rm-FstU_I80",
-      "hash": "c4c82c464717997af01e956e5d0de86f929378c16aba25ca1f4336ae84be2bab",
+      "hash": "f658b51a78ebf0523aec0dddc5df0af32fc440560d0d8a2e2cdc52b7c9ba776d",
       "title": "20260831 - Business Central MCP Server, standard and custom",
       "source": "yt-areopa",
-      "at": "2026-12-12T01:04:16.670Z",
+      "at": "2026-12-22T00:49:28.194Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "model context protocol; mcp server; copilot studio; business central integration"
+          "quote": "model context protocol; mcp server; copilot studio"
         }
       ]
     },
@@ -56087,14 +56434,14 @@
     "video/tj1vvsmAMVs": {
       "kind": "video",
       "key": "video/tj1vvsmAMVs",
-      "hash": "71e136b968a7550d52fe765fc4854c055d313b581041cc538788f74ab0e8a108",
+      "hash": "7af415e06386ad5f128dd0931fc4749a982f5828e86a157f009a941bfcbbd5bd",
       "title": "What's new in Expense Agent: Overview (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-09T00:41:39.102Z",
+      "at": "2026-12-22T00:49:28.194Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "What's new in Expense Agent: Overview (2026 release wave 2)"
+          "quote": "expense agent; mileage allowance; credit card feeds"
         }
       ]
     },
@@ -56520,14 +56867,14 @@
     "video/uh5S1i7uDlo": {
       "kind": "video",
       "key": "video/uh5S1i7uDlo",
-      "hash": "2f0351db3089fe374f362068159f8a5ed46384df2dfe717355c12a24ae68befa",
+      "hash": "1d51525ccd59a5b64d4a9a2b9e0b925ef69cefd8c4abe6f9a94aae2e1d2e72d4",
       "title": "Transform Vendor Invoice Processing With the Payables Agent in Dynamics 365 Business Central (2025)",
       "source": "yt-microsoft",
-      "at": "2026-11-09T00:41:39.102Z",
+      "at": "2026-12-22T00:49:28.194Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/payables-agent",
-          "quote": "Transform Vendor Invoice Processing With the Payables Agent"
+          "quote": "payables agent; vendor invoice processing; ai automation"
         }
       ]
     },
@@ -56594,14 +56941,14 @@
     "video/UQmuMPRlHek": {
       "kind": "video",
       "key": "video/UQmuMPRlHek",
-      "hash": "103f0b8ecd7d69cfc86af46a12da849069a092c2894e4c61663a377cec0a6a18",
+      "hash": "46208c068e8cdd3aa6493f8aca3e575bf0ae0ee1cd328f14a12b8c3517d5f6f7",
       "title": "What's New: Setting Up Copilot in Business Central - Tips for Admins (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-12-12T01:04:16.403Z",
+      "at": "2026-12-22T00:49:26.027Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/responsible-ai",
-          "quote": "data privacy; Data privacy - no AI model training"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
+          "quote": "copilot setup; ai capabilities; data governance; azure openai"
         }
       ]
     },
@@ -56756,14 +57103,14 @@
     "video/V7NgFOIcGgM": {
       "kind": "video",
       "key": "video/V7NgFOIcGgM",
-      "hash": "63b75175f25c6b1236007469fa995db3ebb0b14fb09e797a9bd77eed048b1a7a",
+      "hash": "5408f236dcdbc20da4aaa96dadd4a0b99072f30b70739ab8cd6584de729f1a51",
       "title": "What's new: Demystifying the New Microsoft Copilot Chat in Business Central (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-12-12T01:04:16.403Z",
+      "at": "2026-12-22T00:49:26.027Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr",
-          "quote": "Microsoft Copilot Chat in Business Central; copilot chat; agentic loop; MCP Server"
+          "quote": "Microsoft Copilot Chat in Business Central; Agentic Loop; Intent Detection"
         },
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
@@ -57016,14 +57363,18 @@
     "video/Vq9Nk6_uxmQ": {
       "kind": "video",
       "key": "video/Vq9Nk6_uxmQ",
-      "hash": "97460974cdffe8704f549017df3a156c6c1ffc6d23a7cc39709b90f4a3d711fa",
+      "hash": "3bdbfa26918f7925b0211fb6303baa177ba9ee0f058d0fcd657235a59c9c409f",
       "title": "Business Central Under the Hood episode 14: Building Agents in Business Central",
       "source": "yt-microsoft",
-      "at": "2026-12-12T01:04:16.403Z",
+      "at": "2026-12-22T00:49:26.027Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "Building Agents in Business Central; custom agents; agent instructions; agent profiles"
+          "quote": "Building Agents in Business Central. Topics: custom agents; agent instructions"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/sales-order-agent",
+          "quote": "Sales Order Agent; Payables Agent; Agent Instructions; Agent Profiles"
         }
       ]
     },
@@ -57108,18 +57459,18 @@
     "video/vyQnSxRGJDA": {
       "kind": "video",
       "key": "video/vyQnSxRGJDA",
-      "hash": "66c0443f41b672735107217e408d3d3a7098de9e3f397b73694458dbfbb26610",
+      "hash": "078a6444396e96d121a2c23662b4b16fad1b91f0f29730e89ad0d9276a462999",
       "title": "Expense Agent: Per Diem Allowances (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-27T01:01:37.455Z",
+      "at": "2026-12-22T00:49:17.615Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
-          "quote": "Per Diem Allowance Calculation; Expense Agent Wizard Configuration"
+          "quote": "Per Diem Allowance Calculation; Itinerary Detection and Classification; Per Diem Trip Period Detection"
         },
         {
-          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
-          "quote": "wizard configuration; location detection; travel policy setup"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "per diem allowances; expense agent; itinerary detection; meal reductions"
         }
       ]
     },
@@ -57271,14 +57622,14 @@
     "video/wBx8TkIHJ04": {
       "kind": "video",
       "key": "video/wBx8TkIHJ04",
-      "hash": "dc3d2b8dd84c6624383445fb1e7e12728b0db31566d0d53821606ac1bf0fcdc9",
+      "hash": "e7d139a38521d2805ca0d6b8b5897ba6afd706527b53ed5e253452d83c6c54c3",
       "title": "Introducing: Copilot Chat in Business Central (2026)",
       "source": "yt-microsoft",
-      "at": "2026-11-09T00:41:39.102Z",
+      "at": "2026-12-22T00:49:28.194Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr",
-          "quote": "Introducing: Copilot Chat in Business Central (2026)"
+          "quote": "copilot chat; business data queries; multi-turn conversation"
         }
       ]
     },
@@ -57456,36 +57807,32 @@
     "video/WL3m2dffwU8": {
       "kind": "video",
       "key": "video/WL3m2dffwU8",
-      "hash": "875181de76274573721609b458774ae97aa123b049abd24692430b5b40d437e5",
+      "hash": "12590f159ea273edae8bea4fc7f968a6e1223a9435a52c8d09c428543788be00",
       "title": "Introducing: New Microsoft Copilot Chat in Business Central (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-09T00:41:35.844Z",
+      "at": "2026-12-22T00:49:26.027Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr",
-          "quote": "Unified Microsoft Copilot Chat; Copilot with Work IQ integration"
+          "quote": "Microsoft Copilot Chat in Business Central; Copilot question answering on Business Central data"
         }
       ]
     },
     "video/wlVewBgq9-Q": {
       "kind": "video",
       "key": "video/wlVewBgq9-Q",
-      "hash": "9114636ea12e24ecfe4e3e663e5d1abd30bf5a8adfff92fb3ad94e75e554b48f",
+      "hash": "14fe3725b9a1f9b034fa54c57b51941c2d1b71326be069402698dd45b4e80e64",
       "title": "How to Create Projects in Business Central (2025)",
       "source": "yt-microsoft",
-      "at": "2026-10-07T00:21:29.123Z",
+      "at": "2026-12-22T00:49:16.185Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-project-management",
-          "quote": "project creation; project tasks; project planning lines; budget tracking; project posting groups"
-        },
-        {
           "topic": "topic/business-central/business-functionality/project-management",
-          "quote": "How to Create Projects in Business Central (2025). Topics: project creation; project tasks; project planning lines"
+          "quote": "How to Create Projects in Business Central (2025). Topics: project creation"
         },
         {
-          "topic": "topic/business-central/business-functionality/project-management/project-management-analytics/built-in-project-reports",
-          "quote": "budget tracking; project posting groups; task templates; project manager role center"
+          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-project-management",
+          "quote": "project posting groups; project manager role center"
         }
       ]
     },
@@ -58241,14 +58588,14 @@
     "video/YsmwHqxL1Zc": {
       "kind": "video",
       "key": "video/YsmwHqxL1Zc",
-      "hash": "18176f8f99f6621da19ea4b08278f8e6dd02f98ca5d5aeb595cf554e8db31fbf",
+      "hash": "c1cf6e9a5cd456955c3f86a72ee8a97eac0fb9cb5a33c5f95e0bd4018278536b",
       "title": "Introducing: Payables Agent (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-26T01:01:47.506Z",
+      "at": "2026-12-22T00:49:26.027Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/payables-agent",
-          "quote": "Payables Agent; E-document connector for Microsoft 365; Invoice approval workflow"
+          "quote": "Payables Agent; E-document connector for Microsoft 365; Intelligent accounting"
         }
       ]
     },
@@ -58277,14 +58624,14 @@
     "video/ytYKvn2MiGs": {
       "kind": "video",
       "key": "video/ytYKvn2MiGs",
-      "hash": "c8f3e3b1c5e235baa48017a7e5a2a844a1865bb7a5ff477cee3fe0159ec44bf3",
+      "hash": "8d19f5b048dab7c9fad34e69bbc4bf7c9e4a0b4c5201db468b9bb5ad3c45476b",
       "title": "What's New: Extending Copilot Using AL Code (2024 Release Wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-12-12T01:04:16.670Z",
+      "at": "2026-12-22T00:49:28.194Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central",
-          "quote": "Extending Copilot Using AL Code; function calling; copilot actions"
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "extending copilot using al code; function calling"
         }
       ]
     },
@@ -58332,14 +58679,18 @@
     "video/YX9UfUF0EsA": {
       "kind": "video",
       "key": "video/YX9UfUF0EsA",
-      "hash": "ef862883f4584cd8a383628a09bb54c014530b8d2a577fba638d42ca8f7d4b82",
+      "hash": "369b421d2dad47fb205e1b111d5ca61dc88e048badfdef4e51a6bfbb47c639f3",
       "title": "Microsoft presents: Introducing M365 Copilot Chat in Business Central",
       "source": "yt-mibuso",
-      "at": "2026-12-12T01:04:14.865Z",
+      "at": "2026-12-22T00:49:26.027Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr",
-          "quote": "M365 Copilot replaces Copilot chat in BC"
+          "quote": "M365 Copilot chat in Business Central; Business Central data access from chat"
+        },
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-fabric/integrating-with-microsoft-copilot-studi",
+          "quote": "Copilot Studio agents integration; Partner extension guidance for Copilot"
         }
       ]
     },
@@ -58396,14 +58747,18 @@
     "video/z1H6nQCEIeY": {
       "kind": "video",
       "key": "video/z1H6nQCEIeY",
-      "hash": "c51970d12bf852da591207f027b9828dde7fa46df07357ed611f6bd7275bedbf",
+      "hash": "7c0df2b4abd387e69811e51e12b5763c5f4267a35b39fd81861266fee1894bda",
       "title": "Introducing: E-Invoice Matching with Copilot (2024 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-12-12T01:04:16.670Z",
+      "at": "2026-12-22T00:49:38.459Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/map-e-documents-preview",
-          "quote": "E-Invoice Matching with Copilot; electronic documents; semantic matching"
+          "quote": "E-Invoice Matching with Copilot automatic 80% text similarity matching price validation control"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/set-up-and-use-e-documents",
+          "quote": "electronic documents document mapping automatic purchase invoice creation from e-documents"
         }
       ]
     },

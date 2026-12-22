@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -83,10 +83,12 @@ links:
     - change/bcquality/135
     - change/bcquality/148
     - change/bcquality/161
+    - change/bcquality/196
     - change/bcquality/198
     - change/bcquality/205
     - change/bcquality/215
     - change/bcquality/225
+    - change/bcquality/226
     - change/bcquality/275
     - change/bcquality/94
     - change/bcquality/97
@@ -153,12 +155,14 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#135 Correct severe misconception about SetCurrentKey in the knowledge base](../../../../../changes/bcquality/135.md) (code change): "SetCurrentKey generates ORDER BY clauses, not SQL index hints"
 - [#148 Add Job Queue reliability and scheduling guidance](../../../../../changes/bcquality/148.md) (code change): "idempotency requirements, UI independence, failure propagation, category-based serialization"
 - [#161 AL methods limited during write transactions (RunModal, Codeunit.Run)](../../../../../changes/bcquality/161.md) (code change): "platform restrictions on calling RunModal and Codeunit.Run methods during write transactions"
+- [#196 Strengthen review contracts and add AL reliability guidance](../../../../../changes/bcquality/196.md) (code change): "Two HttpClient rules: separate transport failure from HTTP responses"
 - [#198 Add BC performance knowledge from OptimAL learnings](../../../../../changes/bcquality/198.md) (code change): "Six new articles on workload-based keys, overlapping indexes, buffered inserts"
-- [#205 Preserve business filters when recommending Record.Get](../../../../../changes/bcquality/205.md) (code change): "Preserve business filters when recommending Record.Get. The performance guidance for replacing"
-- [#215 knowledge(performance): grouped query (Count + ColumnFilter = HAVING) for distinct values and duplicates](../../../../../changes/bcquality/215.md) (code change): "use query objects with grouped methods and column filters to detect duplicate values"
-- [#225 Performance and style knowledge: compute Role Center headlines in the background; build client links with GetUrl](../../../../../changes/bcquality/225.md) (code change): "compute Role Center headlines in the background"
+- [#205 Preserve business filters when recommending Record.Get](../../../../../changes/bcquality/205.md) (code change): "The performance guidance for replacing FindFirst with Record.Get"
+- [#215 knowledge(performance): grouped query (Count + ColumnFilter = HAVING) for distinct values and duplicates](../../../../../changes/bcquality/215.md) (code change): "Query objects with aggregate methods and HAVING filters replace loop-based duplicate detection"
+- [#225 Performance and style knowledge: compute Role Center headlines in the background; build client links with GetUrl](../../../../../changes/bcquality/225.md) (code change): "computing Role Center headlines in background tasks via the RC Headlines Executor"
+- [#226 Performance knowledge: justify low-selectivity fields in key columns](../../../../../changes/bcquality/226.md) (code change): "New performance guidance for justifying low-selectivity fields in table keys"
 - [#275 knowledge(performance): Get behind a key-is-set check in and-condition wastes a DB call](../../../../../changes/bcquality/275.md) (code change): "Get behind a key-is-set check in and-condition wastes a DB call"
-- [#94 Correct performance knowledge guidance](../../../../../changes/bcquality/94.md) (code change): "Several performance knowledge articles and their samples were corrected for partial records, transactions"
+- [#94 Correct performance knowledge guidance](../../../../../changes/bcquality/94.md) (code change): "Several performance knowledge articles and their samples were corrected for partial records, transactions, N+1 lookups"
 - [#97 Add per-row AL performance guidance](../../../../../changes/bcquality/97.md) (code change): "New performance guidance documents how to use SetAutoCalcFields for per-row FlowFields"
 - [Optimizing Business Central Indexes for Performance with Copilot](../../../../../posts/aardvarklabs-blog/3761.md) (community post): "Balance query performance gains against write performance costs"
 - [Business Central v29: SQL Table Extensions Redesign Explained](../../../../../posts/aardvarklabs-blog/3983.md) (community post): "storing all custom fields directly in the primary SQL table instead of creating separate extension tables"

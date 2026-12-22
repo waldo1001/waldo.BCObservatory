@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.147Z"
   flags: []
 generated:
-  at: "2026-12-10T01:08:29.588Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -73,6 +73,7 @@ links:
     - change/bcapps/12557
     - change/bcapps/13326
     - change/bcapps/8999
+    - change/bcquality/92
 learn_toc_path:
   - Development
   - Programming in the AL language
@@ -157,6 +158,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12557 Implement first-party app authentication for Microsoft Fabric Export](../../../../../changes/bcapps/12557.md) (code change): "Implement first-party app authentication for Microsoft Fabric Export"
 - [#13326 [Fabric] Clean up test events, app naming, authentication and telemetry](../../../../../changes/bcapps/13326.md) (code change): "removed the unused Key Vault first-party client-ID lookup"
 - [#8999 Migrate Recommended Apps & Connectivity Apps to Official Marketplace Catalog API](../../../../../changes/bcapps/8999.md) (code change): "Integrated Azure Key Vault for secure API key management"
+- [#92 Correct security and privacy knowledge guidance](../../../../../changes/bcquality/92.md) (code change): "SecretText HTTP guidance now uses HttpRequestMessage.SetSecretRequestUri with HttpClient.Send"
 - [Native SFTP Support in Business Central 28](../../../../../posts/aardvarklabs-blog/3460.md) (community post): "Sensitive FTP credentials should be stored using Isolated Storage"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

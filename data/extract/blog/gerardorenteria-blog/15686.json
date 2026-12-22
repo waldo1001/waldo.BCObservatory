@@ -5,7 +5,7 @@
   "source": "gerardorenteria-blog",
   "published_at": "2026-12-01T08:44:01.000Z",
   "words": 933,
-  "summary": "A comprehensive list of feature improvement ideas for Dynamics 365 Business Central covering agents, copilot, data migrations, development, financial management, inventory, manufacturing, purchasing, sales, service, and administration. This post helps developers and product teams understand what enhancements users across different modules are requesting for version 2026 November.",
+  "summary": "This is a monthly roundup of community improvement ideas for Business Central, submitted in November 2026 and grouped by area. The areas include agents and Copilot, development and APIs, financial management, inventory, purchasing, sales, subscription billing and tenant administration. Agents can use it to see which enhancements users are asking for.",
   "key_points": [
     "Agent and Copilot enhancements requested for payables processing, sales orders, and purchasing email management",
     "Financial management improvements needed for payment reconciliation, VAT handling, prepayment invoicing, and report customization",
@@ -50,10 +50,6 @@
     {
       "type": "page",
       "name": "Report Selection"
-    },
-    {
-      "type": "page",
-      "name": "Posting Setup"
     },
     {
       "type": "page",

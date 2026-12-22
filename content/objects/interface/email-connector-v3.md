@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:56:19.186Z"
+  at: "2026-12-22T00:45:36.607Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: ba2140e1445479b3ca9e8e7a7dd80e90edd18aa8d5173d52c4eae9f63fcc6f9f
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/System%20Application/App/Email/src/Connector/EmailConnectorv3.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/System%20Application/App/Email/src/Connector/EmailConnectorv3.Interface.al
     title: src/System Application/App/Email/src/Connector/EmailConnectorv3.Interface.al (releases/29.x)
     date: null
-    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
+    commit: 4b5f348fc7f7c656984e244ab3c225709bad3de0
     t: null
     quote: null
 links:
@@ -84,7 +84,7 @@ relations:
 
 > Interface "Email Connector v3" in System Application (System.Email). 3 public procedures. Introduced in BC25, still in BC30, changed in BC27. Obsolete (Pending since 28.0).
 
-System Application · System.Email · BC25-30 · [source at 7acb6523](https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/System%20Application/App/Email/src/Connector/EmailConnectorv3.Interface.al) · facts from BC29
+System Application · System.Email · BC25-30 · [source at 4b5f348f](https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/System%20Application/App/Email/src/Connector/EmailConnectorv3.Interface.al) · facts from BC29
 
 ## Properties
 

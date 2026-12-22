@@ -34328,10 +34328,10 @@
     "video/9zQZHfXK-PQ": {
       "kind": "video",
       "key": "video/9zQZHfXK-PQ",
-      "hash": "80da544d5d219011d8816a465e85cc6bf76c7512199e284d29dbef89a4a34544",
+      "hash": "d6fb6124b71b9c80a245f25dc90d2da3c47678911bbc7458193d08b300ca982a",
       "video_id": "9zQZHfXK-PQ",
       "title": "From Code to Docs: Using GitHub Copilot to Automate Business Central Documentation",
-      "at": "2026-12-14T00:39:48.136Z",
+      "at": "2026-12-22T00:48:03.993Z",
       "matches": []
     },
     "video/a1LQ3-SCtPE": {
@@ -34467,41 +34467,26 @@
     "video/ADXkUFI_VWI": {
       "kind": "video",
       "key": "video/ADXkUFI_VWI",
-      "hash": "125c2a0f4f0808d64d80516d6f9c7962e0a8e18bf190892017a17341904d40ec",
+      "hash": "865ee66e978b51cca0624784878785c8370b343b0ebc13ffdc3f9dfa4598a0a3",
       "video_id": "ADXkUFI_VWI",
       "title": "Business Central Under the Hood episode 2: The Inner Workings of The AL Compiler",
-      "at": "2026-12-14T00:39:47.975Z",
-      "matches": [
-        {
-          "feature": 2,
-          "name": "Language Service Protocol support",
-          "t": 731,
-          "roadmap_id": "573338",
-          "quote": "Implementation of LSP for communication between the AL language server and editors"
-        }
-      ]
+      "at": "2026-12-22T00:48:03.353Z",
+      "matches": []
     },
     "video/Afv-r-eDt90": {
       "kind": "video",
       "key": "video/Afv-r-eDt90",
-      "hash": "1219e81cb5b6d402f93dab30eec92fcc6def98ee025506ac53c9954cc364427e",
+      "hash": "42578de0a997dc7c653e26f9f08141655f7e0959071be18f75fb8f286dc717d7",
       "video_id": "Afv-r-eDt90",
       "title": "What's New: Enhanced Analysis Mode (2026 release wave 1)",
-      "at": "2026-11-18T00:53:08.002Z",
+      "at": "2026-12-22T00:48:03.311Z",
       "matches": [
         {
           "feature": 3,
           "name": "Analysis views in page customizations and profiles",
           "t": 278,
           "roadmap_id": "573322",
-          "quote": "Analysis views can be added to page customizations and assigned to specific profiles"
-        },
-        {
-          "feature": 5,
-          "name": "Analysis view personalization",
-          "t": 400,
-          "roadmap_id": "573322",
-          "quote": "Users can hide analysis views they do not find useful through personalization mode"
+          "quote": "Analysis views in page customizations and profiles. Analysis views can be added to page customizations and assigned to specific profiles"
         }
       ]
     },
@@ -34612,10 +34597,10 @@
     "video/Aqi8Uq2bQyI": {
       "kind": "video",
       "key": "video/Aqi8Uq2bQyI",
-      "hash": "95f6aab5214f15480c891034f094c87c2f9be960125e6fef9e59ad0255388eb2",
+      "hash": "c5ac4b02be2285c6474f249cad720405d228bbc6eb9f50d42f984e86316322e4",
       "video_id": "Aqi8Uq2bQyI",
       "title": "What's new in Page Scripting  (2026 release wave 2)",
-      "at": "2026-12-14T00:39:50.599Z",
+      "at": "2026-12-22T00:48:01.250Z",
       "matches": [
         {
           "feature": 0,
@@ -34681,10 +34666,10 @@
     "video/Ax8yXCf7BY4": {
       "kind": "video",
       "key": "video/Ax8yXCf7BY4",
-      "hash": "18158f82843a7f9265bab774becd9a9658f30accd193816bdc4d62a31283a6ff",
+      "hash": "32896cbc40ca2d431c3f87494f073949383c931480700b91a66d523cdc258e92",
       "video_id": "Ax8yXCf7BY4",
       "title": "What's New: Legislation and Localization (2023 release wave 2)",
-      "at": "2026-12-14T00:39:52.512Z",
+      "at": "2026-12-22T00:48:04.769Z",
       "matches": []
     },
     "video/aXM5Kuo3DHM": {
@@ -34781,10 +34766,10 @@
     "video/B8cWQGwajwQ": {
       "kind": "video",
       "key": "video/B8cWQGwajwQ",
-      "hash": "d73251c21fefdb74e27af539814a2941ce2eaa5600686cf149852208b3f78aa1",
+      "hash": "8a84b854da180d36822e7b2394159f0c29693375711143e8eff2fe403c6d7213",
       "video_id": "B8cWQGwajwQ",
       "title": "In Preview: User Acceptance Testing with the Page Scripting Tool (2024 release wave 1)",
-      "at": "2026-12-14T00:39:57.674Z",
+      "at": "2026-12-22T00:48:09.952Z",
       "matches": [
         {
           "feature": 0,
@@ -34854,7 +34839,7 @@
           "name": "Optional Pages",
           "t": 1191,
           "roadmap_id": "573384",
-          "quote": "Optional Pages. Ability to mark pages as optional in test scripts so that steps recorded"
+          "quote": "Optional Pages. Ability to mark pages as optional in test scripts so that steps recorded on those pages only execute"
         },
         {
           "feature": 10,
@@ -34875,7 +34860,7 @@
           "name": "Wait Steps",
           "t": 1382,
           "roadmap_id": "573384",
-          "quote": "Wait Steps. Ability to insert wait steps with configurable delay duration to accommodate scenarios"
+          "quote": "Wait Steps. Ability to insert wait steps with configurable delay duration"
         },
         {
           "feature": 13,
@@ -34924,10 +34909,10 @@
     "video/B8PLDeZ73Y4": {
       "kind": "video",
       "key": "video/B8PLDeZ73Y4",
-      "hash": "e2e476e137ba25f4a8cf354e5e623693f2daad226dac1f59e14633617dcb3f99",
+      "hash": "44506618167b4d0362eaee7ac66b4bf6ad200c8f69046dc779c0bb111fdf67b6",
       "video_id": "B8PLDeZ73Y4",
       "title": "Snapshot Debugging vs AL Profiler in Business Central — When to Use Each",
-      "at": "2026-12-14T00:39:54.201Z",
+      "at": "2026-12-22T00:48:02.407Z",
       "matches": []
     },
     "video/B9VbZzC2p7E": {
@@ -34984,17 +34969,17 @@
     "video/BlkW7VC52c0": {
       "kind": "video",
       "key": "video/BlkW7VC52c0",
-      "hash": "667e8262677848f383005a0a0e1b86b58c45bb35c7ca330221d7e18519822f57",
+      "hash": "d1b8d3d4062792c6cf2622f5f9d4c8be93995ad06c95491adfa97c5bc288eca8",
       "video_id": "BlkW7VC52c0",
       "title": "Copy Data Between Companies in Business Central (2 Built-In Methods You're Probably Missing)",
-      "at": "2026-12-14T00:39:52.330Z",
+      "at": "2026-12-22T00:48:08.329Z",
       "matches": [
         {
           "feature": 0,
           "name": "Master Data Management Setup",
           "t": 46,
           "roadmap_id": "573613",
-          "quote": "Master Data Management Setup. A feature that allows pulling data from a source company to a target company"
+          "quote": "configure which tables and specific fields to synchronize"
         }
       ]
     },
@@ -35025,19 +35010,19 @@
     "video/BofJJPqgrTI": {
       "kind": "video",
       "key": "video/BofJJPqgrTI",
-      "hash": "5ae73fcd97f83a4267d507c82a81c66c5c213b6dbffd425a3cc522c72c0047ca",
+      "hash": "146b8817cfb24c01359b3f2e3e3eb689b1cdc1593ed735237619ff33a88978ea",
       "video_id": "BofJJPqgrTI",
       "title": "What's New: Excel Layouts For Developers (2024 release wave 1)",
-      "at": "2026-11-19T00:53:03.386Z",
+      "at": "2026-12-22T00:48:10.608Z",
       "matches": []
     },
     "video/BOY2442wHSc": {
       "kind": "video",
       "key": "video/BOY2442wHSc",
-      "hash": "32518e39f0d7d147c7ba872f9f20f30afa717ba0d96e4f5d1896e5f993080f37",
+      "hash": "97c42a5cb4024a0113c24face28299707750099bdcd73d6b7b3bbfa46f6630e8",
       "video_id": "BOY2442wHSc",
       "title": "Connect Power BI Telemetry Apps to Read your Business Central Telemetry Data (2023)",
-      "at": "2026-12-14T00:39:55.738Z",
+      "at": "2026-12-22T00:48:09.792Z",
       "matches": []
     },
     "video/BrMKx3wqYac": {
@@ -35227,10 +35212,10 @@
     "video/C5cmG3sNjUg": {
       "kind": "video",
       "key": "video/C5cmG3sNjUg",
-      "hash": "a099f952caced8815bc3c01a5dd5a7838d7affec2b019260f59848278765d82b",
+      "hash": "2241fd3f2d8975ddb5d7842074bad8246925bd1cc3cbf99c7eab671744719b5f",
       "video_id": "C5cmG3sNjUg",
       "title": "MCP Server for Business Central - Advanced Topics (Part 3)",
-      "at": "2026-11-19T00:53:06.780Z",
+      "at": "2026-12-22T00:48:09.716Z",
       "matches": [
         {
           "feature": 0,
@@ -35244,40 +35229,25 @@
           "name": "MCP Server for Business Central",
           "t": 75,
           "roadmap_id": "576789",
-          "quote": "MCP server that exposes all built-in APIs for data and allows custom APIs"
+          "quote": "MCP server that exposes all built-in APIs for data and allows custom APIs to be added"
         },
         {
           "feature": 3,
           "name": "Dynamic Tools System with Semantic Search",
           "t": 221,
           "roadmap_id": "573312",
-          "quote": "MCP client passes keywords to BC actions search tool, performs semantic search"
+          "quote": "MCP client passes keywords to BC actions search tool, performs semantic search to find top relevant tools"
         }
       ]
     },
     "video/C5OdiYfxozc": {
       "kind": "video",
       "key": "video/C5OdiYfxozc",
-      "hash": "9c805c7414770aa41c1494016ac79ef9110638518b74829e999e417d686d6539",
+      "hash": "b4daffb3c415ebc250d08f6e8aae969c768395bcb7e7ebe415a0ac1772721d44",
       "video_id": "C5OdiYfxozc",
       "title": "Going Stargazing with the Business Central Observatory",
-      "at": "2026-11-19T00:53:06.068Z",
-      "matches": [
-        {
-          "feature": 2,
-          "name": "MCP server for BC Observatory",
-          "t": 136,
-          "roadmap_id": "573312",
-          "quote": "A Model Context Protocol server that provides programmatic access to the BC Observatory data"
-        },
-        {
-          "feature": 5,
-          "name": "Field schema queries via MCP",
-          "t": 242,
-          "roadmap_id": "573312",
-          "quote": "Ability to query AL table field definitions through MCP, returning field number, name, field class"
-        }
-      ]
+      "at": "2026-12-22T00:48:07.907Z",
+      "matches": []
     },
     "video/c91E6IykUnk": {
       "kind": "video",
@@ -35291,10 +35261,10 @@
     "video/CBRjbRd7uLM": {
       "kind": "video",
       "key": "video/CBRjbRd7uLM",
-      "hash": "72929bf8370c400fcedd04d54ae5c33533165312d93c12deeb5005d21fcf2951",
+      "hash": "081b8752f0442870740faa7ec37c33c839a8a939ff6824daa9ba7c1716107fdb",
       "video_id": "CBRjbRd7uLM",
       "title": "Building the World's Best ControlAddIn for AL code in Business Central",
-      "at": "2026-12-14T00:39:56.598Z",
+      "at": "2026-12-22T00:48:13.758Z",
       "matches": []
     },
     "video/cc6rEVDhlzs": {
@@ -35309,28 +35279,28 @@
     "video/CCIGX86ljYQ": {
       "kind": "video",
       "key": "video/CCIGX86ljYQ",
-      "hash": "89fe66b2ff28b1a5795e00d059088b797e57f5e88d125df68d9e077219cabfb4",
+      "hash": "3ed830e9f335ef5f5eeb4212ffe230b465186ccf9c801cc4942d153aa58d075d",
       "video_id": "CCIGX86ljYQ",
       "title": "What's New: Document Preview in E-Documents (2025 release wave 1)",
-      "at": "2026-11-19T00:53:06.890Z",
+      "at": "2026-12-22T00:48:12.320Z",
       "matches": []
     },
     "video/Ccmzcoqzox0": {
       "kind": "video",
       "key": "video/Ccmzcoqzox0",
-      "hash": "d65c8a55871331a776854f116641107d0debedc173961eb068fdced20acd3bc0",
+      "hash": "bf7b79a27edcb09d9884aa225fd4d6e157c36f7f13a715889d0e6ca3a5b32fbb",
       "video_id": "Ccmzcoqzox0",
       "title": "Mavericks of Business Central: Different career paths & opportunities",
-      "at": "2026-12-14T00:39:57.806Z",
+      "at": "2026-12-22T00:48:14.950Z",
       "matches": []
     },
     "video/Cj_n5x3gN_Y": {
       "kind": "video",
       "key": "video/Cj_n5x3gN_Y",
-      "hash": "d6622cfdee3b73af914a1dd3e2ee8d0754ada743a276441a8b9921bee72106c9",
+      "hash": "06c606d201816d1737967e2b18e1327ad5ffb716341b29d1a16e83ac7fde6ec8",
       "video_id": "Cj_n5x3gN_Y",
       "title": "What's New: Excise Taxes (2026 release wave 1)",
-      "at": "2026-11-19T00:53:10.365Z",
+      "at": "2026-12-22T00:48:17.480Z",
       "matches": [
         {
           "feature": 0,
@@ -35344,14 +35314,7 @@
           "name": "Excise taxes framework",
           "t": 6,
           "roadmap_id": "573614",
-          "quote": "configurable framework for calculating and managing excise taxes and duties"
-        },
-        {
-          "feature": 1,
-          "name": "Excise journal with multiple calculation models",
-          "t": 88,
-          "roadmap_id": "573306",
-          "quote": "excise journal that supports multiple calculation models"
+          "quote": "configurable framework for calculating and managing excise taxes and duties across multiple excise types"
         },
         {
           "feature": 1,
@@ -35372,42 +35335,35 @@
           "name": "Tax bases configuration",
           "t": 186,
           "roadmap_id": "576844",
-          "quote": "Six different tax base models for calculating excise taxes"
-        },
-        {
-          "feature": 3,
-          "name": "Entry permissions and source types",
-          "t": 256,
-          "roadmap_id": "573306",
-          "quote": "Configurable entry permissions to specify which transaction types contribute to excise tax calculation"
+          "quote": "Six different tax base models for calculating excise taxes: weight, volume, quantity, sugar content, pure alcohol content"
         },
         {
           "feature": 4,
           "name": "Excise duty rates on items and fixed assets",
           "t": 317,
           "roadmap_id": "573306",
+          "quote": "Configuration of fixed excise duty rates that can be applied to items"
+        },
+        {
+          "feature": 4,
+          "name": "Excise duty rates on items and fixed assets",
+          "t": 317,
+          "roadmap_id": "573614",
           "quote": "Configuration of fixed excise duty rates that can be applied to items or fixed assets"
         },
         {
           "feature": 5,
           "name": "Excise quantity configuration on items",
           "t": 469,
-          "roadmap_id": "576844",
+          "roadmap_id": "573306",
           "quote": "Ability to specify excise quantity on item master data"
         },
         {
           "feature": 6,
           "name": "Excise journal calculation workflow",
           "t": 369,
-          "roadmap_id": "573306",
-          "quote": "Automated workflow that identifies excise types, searches for relevant entries"
-        },
-        {
-          "feature": 6,
-          "name": "Excise journal calculation workflow",
-          "t": 369,
           "roadmap_id": "573614",
-          "quote": "Automated workflow that identifies excise types, searches for relevant entries"
+          "quote": "Automated workflow that identifies excise types, searches for relevant entries, applies configured tax bases and rates"
         }
       ]
     },
@@ -35432,10 +35388,10 @@
     "video/CoQH7Z-leVE": {
       "kind": "video",
       "key": "video/CoQH7Z-leVE",
-      "hash": "3b62f068385523dcdecdc1fec2c4acc648a6dfd76bd1978ca121c5a45fff02d4",
+      "hash": "fd9e47f0a69761b1e48d36f8275261fad37c7999ef0d119a8924f90d65e7e24a",
       "video_id": "CoQH7Z-leVE",
       "title": "E-invoice Matching with Copilot in Dynamics 365 Business Central (2024)",
-      "at": "2026-11-19T00:53:09.125Z",
+      "at": "2026-12-22T00:48:16.233Z",
       "matches": [
         {
           "feature": 0,
@@ -35654,17 +35610,17 @@
     "video/D_Lur52IrIg": {
       "kind": "video",
       "key": "video/D_Lur52IrIg",
-      "hash": "53a30169fbe30361892df138c011296d1588aca281d8509c185a130fb47ce530",
+      "hash": "fafcb9ea6b66ebff84ef4562c7cd34393ad80ea25a6c8e0cbce4de3fc7a7bd0b",
       "video_id": "D_Lur52IrIg",
       "title": "What's new in AL and Tools (2026 release wave 2)",
-      "at": "2026-12-15T00:55:03.157Z",
+      "at": "2026-12-22T00:48:21.283Z",
       "matches": [
         {
           "feature": 0,
           "name": "AL MCP (AL Management Control Platform)",
           "t": 43,
           "roadmap_id": "573339",
-          "quote": "search the connected environment to discover which app owns each object"
+          "quote": "AI agents can now search the connected environment to discover which app owns each object"
         },
         {
           "feature": 0,
@@ -35678,7 +35634,7 @@
           "name": "AL language server with project awareness",
           "t": 74,
           "roadmap_id": "573338",
-          "quote": "language intelligence delivered over Language Server Protocol (LSP), no longer tied to Visual Studio Code"
+          "quote": "New project-aware language intelligence delivered over Language Server Protocol (LSP), no longer tied to Visual Studio Code"
         },
         {
           "feature": 2,
@@ -35713,7 +35669,7 @@
           "name": "Mixed extension and base field SQL indexes",
           "t": 939,
           "roadmap_id": "573315",
-          "quote": "create SQL indexes that combine base table fields with extension fields"
+          "quote": "Ability to create SQL indexes that combine base table fields with extension fields"
         },
         {
           "feature": 9,
@@ -35734,7 +35690,7 @@
           "name": "Data-driven testing framework",
           "t": 1232,
           "roadmap_id": "573333",
-          "quote": "single test method to iterate over reusable data rows covering multiple scenarios without code duplication"
+          "quote": "New test source pattern allowing a single test method to iterate over reusable data rows"
         },
         {
           "feature": 13,
@@ -35769,7 +35725,7 @@
           "name": "Launch snapshot MCP proxy",
           "t": 1964,
           "roadmap_id": "573335",
-          "quote": "MCP proxy tool that enables agents to capture snapshot recordings on a specific environment and tenant"
+          "quote": "MCP proxy tool that enables agents to capture snapshot recordings on a specific environment"
         }
       ]
     },
@@ -35917,10 +35873,10 @@
     "video/D7GxnNiGQ14": {
       "kind": "video",
       "key": "video/D7GxnNiGQ14",
-      "hash": "25309256ea7560ada18fbc895bd58a9dcfc875ef70b41f91537778d0fd0a5852",
+      "hash": "f36d52d919f009ff2a878e835ac5ee949413f71c65a942151e09c798a11e551a",
       "video_id": "D7GxnNiGQ14",
       "title": "20260223 - If You Can’t Make It Fast, Make It Feel Fast",
-      "at": "2026-12-15T00:54:59.188Z",
+      "at": "2026-12-22T00:48:13.175Z",
       "matches": []
     },
     "video/d8SZ81uxj_k": {
@@ -35989,19 +35945,11 @@
     "video/DRUr4byy8xQ": {
       "kind": "video",
       "key": "video/DRUr4byy8xQ",
-      "hash": "6e08031687934a64813deca72f69da1c2e20e3ba708b9be0cd93b98f84b3c603",
+      "hash": "0d993b4e701bb0cbc4ca5f8c2e36a6c6bea9f5fe5459d1940a7ba013ef48a742",
       "video_id": "DRUr4byy8xQ",
       "title": "Getting Started With Agents: Agent Access Control - Permissions and Profiles (2025)",
-      "at": "2026-12-15T00:54:57.685Z",
-      "matches": [
-        {
-          "feature": 4,
-          "name": "Agent User Management",
-          "t": 157,
-          "roadmap_id": "573370",
-          "quote": "Administrators can grant or revoke the ability to manage agent configuration"
-        }
-      ]
+      "at": "2026-12-22T00:48:15.754Z",
+      "matches": []
     },
     "video/dSPRY1_f1S0": {
       "kind": "video",

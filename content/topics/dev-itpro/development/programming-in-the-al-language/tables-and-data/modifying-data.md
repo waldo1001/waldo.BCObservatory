@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -124,6 +124,7 @@ links:
     - change/bcquality/209
     - change/bcquality/264
     - change/bcquality/290
+    - change/bcquality/312
 learn_toc_path:
   - Development
   - Programming in the AL language
@@ -199,6 +200,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#209 3 AL/BC patterns: Insert/Delete trigger defaults on master data and declined Confirm in OnValidate](../../../../../changes/bcquality/209.md) (code change): "Record.Insert() and Delete() skip OnInsert and OnDelete by default"
 - [#264 knowledge(upgrade): clarify DataTransfer defaults and bypass safety](../../../../../changes/bcquality/264.md) (code change): "DataTransfer is preferred for equivalent field initialization and copies at any record count"
 - [#290 Attachment cleanup by document type](../../../../../changes/bcquality/290.md) (code change): "filtering by only table ID and number can inadvertently delete"
+- [#312 knowledge(sales-purchase): posting checks must accept credit documents the system creates](../../../../../changes/bcquality/312.md) (code change): "posting checks that must accept credit memos created by Correct Posted"
 - [Business Central 29: The New IsDirty() Flag — Finally a Smarter Way to Detect Record Changes](../../../../../posts/aardvarklabs-blog/4100.md) (community post): "IsDirty() returns true if a record has changed since being loaded"
 - [Dynamics 365 Business Central: finally we’ll have TRUNCATE table in SaaS.](../../../../../posts/demiliani-com/12267.md) (community post): "Rec.Truncate AL method to enable efficient bulk deletion of table rows"
 - [Dynamics 365 Business Central: AL transaction isolation levels and cache usage.](../../../../../posts/demiliani-com/14031.md) (community post): "Record.ReadIsolation sets the isolation level for reads on a specific record instance"

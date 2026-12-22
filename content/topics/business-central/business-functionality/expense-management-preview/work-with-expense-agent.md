@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -82,10 +82,10 @@ links:
     - topic/business-central/business-functionality/expense-management-preview
   localizations: []
   videos:
-    - video/Fz8NLByllRc
+    - video/q-udoJPGUKE
     - video/s3d9vW6tuT8
-    - video/vyQnSxRGJDA
-  posts: []
+  posts:
+    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241
   guidelines: []
   changes:
     - change/bcapps/12544
@@ -107,8 +107,8 @@ children: []
 coverage:
   learn: 7
   code: 0
-  video: 3
-  blog: 0
+  video: 2
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: 78c387cd1c243c7a1fdefff10ea067fe5ac3d94881acba96f697b16bf266904e
@@ -164,8 +164,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14817 [Expense Agent] Provider-specific corporate card identification, numbering, and samples](../../../../changes/bcapps/14817.md) (code change): "enhanced setup flows, sample scenarios, and navigation between providers"
 - [#14882 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../../changes/bcapps/14882.md) (code change): "Affects the Expense Agent setup"
 - [#14946 [Expense Agent] Show actionable errors when ERP registration fails](../../../../changes/bcapps/14946.md) (code change): "environment registration fails, helping admins diagnose permission"
-- [Expense Agent: Mileage Allowances (2026 release wave 1)](../../../../videos/Fz8NLByllRc.md) (video): "Automatic mileage rate calculation; Round trip toggle; Mileage rate configuration"
+- [Expense Agent just got half as expensive, and you can now try it for free](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241.md) (community post): "Free trial of 50 expenses allows full workflow evaluation"
+- [Introducing: Web App for Expense Agent (2026 release wave 1)](../../../../videos/q-udoJPGUKE.md) (video): "Web App for Expense Agent; AI Receipt Extraction"
 - [What's new in Expense Agent: Use Travel Request (2026 release wave 2)](../../../../videos/s3d9vW6tuT8.md) (video): "Travel Request; Travel Request Line Items; Expense Ledger Entries"
-- [Expense Agent: Per Diem Allowances (2026 release wave 1)](../../../../videos/vyQnSxRGJDA.md) (video): "wizard configuration; location detection; travel policy setup"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

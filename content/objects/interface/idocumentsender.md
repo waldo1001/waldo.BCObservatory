@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:56:19.186Z"
+  at: "2026-12-22T00:45:36.607Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 0d8ce7ac9b639f862269a74e45388657430529fab86b449c4f145b476bd34b4c
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Apps/W1/EDocument/app/src/Integration/Interfaces/IDocumentSender.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Apps/W1/EDocument/app/src/Integration/Interfaces/IDocumentSender.Interface.al
     title: src/Apps/W1/EDocument/app/src/Integration/Interfaces/IDocumentSender.Interface.al (releases/29.x)
     date: null
-    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
+    commit: 4b5f348fc7f7c656984e244ab3c225709bad3de0
     t: null
     quote: null
 links:
@@ -77,7 +77,7 @@ relations:
 
 > Interface "IDocumentSender" in EDocument (Microsoft.eServices.EDocument.Integration.Interfaces). 1 public procedures. Introduced in BC29, still in BC30.
 
-EDocument · Microsoft.eServices.EDocument.Integration.Interfaces · BC29-30 · [source at 7acb6523](https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Apps/W1/EDocument/app/src/Integration/Interfaces/IDocumentSender.Interface.al) · facts from BC29
+EDocument · Microsoft.eServices.EDocument.Integration.Interfaces · BC29-30 · [source at 4b5f348f](https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Apps/W1/EDocument/app/src/Integration/Interfaces/IDocumentSender.Interface.al) · facts from BC29
 
 ## Procedures
 

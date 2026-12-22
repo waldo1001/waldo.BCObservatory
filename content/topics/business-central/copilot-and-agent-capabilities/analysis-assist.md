@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:09.958Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -152,8 +152,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Microsoft Copilot in Business Central](../../../videos/58yOwN3GY2Q.md) (video): "Copilot; ai assistant; analysis views for data-driven decisions"
 - [What's New: Excel Layouts For Developers (2024 release wave 1)](../../../videos/BofJJPqgrTI.md) (video): "Excel Copilot for Data Analysis; Open in Excel from List Pages"
 - [Everything Coming to Business Central 2025 Wave 2 (You Need to Know This)](../../../videos/H5EuObmeF4o.md) (video): "analysis assist with Copilot; Enhanced analysis assist with Copilot"
-- [Introducing: AI-Powered Analysis with Copilot (2024 release wave 1)](../../../videos/mHrY_OI0qNo.md) (video): "Analysis Assist; Analyze List Action; Semantic Understanding for Filters"
-- [AI-Powered Analysis with Copilot in Dynamics 365 Business Central (2024)](../../../videos/ofq4OBTuPvE.md) (video): "AI-Powered Analysis with Copilot; data exploration; insights; trends and outliers"
+- [Introducing: AI-Powered Analysis with Copilot (2024 release wave 1)](../../../videos/mHrY_OI0qNo.md) (video): "AI-Powered Analysis with Copilot; Analysis Assist; Analyze List Action; Semantic Understanding"
+- [AI-Powered Analysis with Copilot in Dynamics 365 Business Central (2024)](../../../videos/ofq4OBTuPvE.md) (video): "AI-Powered Analysis with Copilot in Dynamics 365 Business Central"
 
 ## Business Central pages and reports
 

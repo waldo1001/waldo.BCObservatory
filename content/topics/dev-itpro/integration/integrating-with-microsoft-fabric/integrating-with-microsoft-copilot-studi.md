@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:09:07.163Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -47,6 +47,7 @@ links:
   videos:
     - video/S5Xw-b8YF-c
     - video/uMKLsKfKPc0
+    - video/YX9UfUF0EsA
   posts:
     - post/aardvarklabs-blog/1818
   guidelines: []
@@ -60,7 +61,7 @@ children: []
 coverage:
   learn: 2
   code: 3
-  video: 2
+  video: 3
   blog: 1
   guideline: 0
 bc_forms:
@@ -107,6 +108,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Creating Low-Code AI Agents with Copilot Studio and Business Central](../../../../posts/aardvarklabs-blog/1818.md) (community post): "creating AI agents that connect to Business Central through Copilot Studio"
 - [What's New: APIs in E-Documents (2025 release wave 2)](../../../../videos/S5Xw-b8YF-c.md) (video): "Custom Agents with Copilot Studio Integration"
 - [Microsoft presents: Build Agents with Microsoft Copilot Studio and surface them in M365 Copilot Chat](../../../../videos/uMKLsKfKPc0.md) (video): "Build Agents with Microsoft Copilot Studio and surface them in M365 Copilot"
+- [Microsoft presents: Introducing M365 Copilot Chat in Business Central](../../../../videos/YX9UfUF0EsA.md) (video): "Copilot Studio agents integration; Partner extension guidance for Copilot"
 
 ## Business Central pages and reports
 

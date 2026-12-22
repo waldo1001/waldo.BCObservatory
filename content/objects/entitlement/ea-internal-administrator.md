@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:56:19.186Z"
+  at: "2026-12-22T00:45:36.607Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: e244d4bd57d6bb1ef5ade101efafa426161b5224ff66f0334dcda1622473d4b7
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EAInternalAdministrator.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EAInternalAdministrator.Entitlement.al
     title: src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EAInternalAdministrator.Entitlement.al (releases/29.x)
     date: null
-    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
+    commit: 4b5f348fc7f7c656984e244ab3c225709bad3de0
     t: null
     quote: null
 links:
@@ -88,7 +88,7 @@ relations:
 
 > Entitlement "EA - Internal Administrator" in ExpenseAgent (Microsoft.ExpenseAgent). Introduced in BC29, still in BC30.
 
-ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 7acb6523](https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EAInternalAdministrator.Entitlement.al) · facts from BC29
+ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 4b5f348f](https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Apps/W1/ExpenseAgent/app/src/Entitlements/Roles/EAInternalAdministrator.Entitlement.al) · facts from BC29
 
 ## Recent changes
 

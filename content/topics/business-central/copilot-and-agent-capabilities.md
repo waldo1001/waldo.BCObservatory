@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -356,7 +356,6 @@ links:
     - topic/business-central/copilot-and-agent-capabilities/summarize-preview
   localizations: []
   videos:
-    - video/q0TxpWfm9rc
     - video/WFAZLsUTk20
     - video/xJ8gYzvWnTI
   posts:
@@ -392,7 +391,7 @@ children:
 coverage:
   learn: 53
   code: 33
-  video: 3
+  video: 2
   blog: 3
   guideline: 0
 bc_forms:
@@ -494,7 +493,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Quick Tip: Business Central Launch Event 2025 Wave 2: 47 Must-Watch Videos](../../posts/thinkaboutit-be/7169.md) (community post): "Major focus on Copilot and AI integration for automation and decision-making"
 - [Quick Tip: Business Central Launch Edition 2026 Wave 1: 37 Sessions](../../posts/thinkaboutit-be/7797.md) (community post): "New Payables Agent and Business Central integration with Microsoft Copilot Studio"
 - [Dynamics 365 Business Central: All Copilot and agent capabilities](../../posts/yzhums-com/69476.md) (community post): "Business Central offers multiple AI-powered Copilot features for productivity"
-- [What's New: Enhancements to Copilot Summaries (2025 release wave 2)](../../videos/q0TxpWfm9rc.md) (video): "Developer Configuration for Summarization; Enhanced Fields for Richer Insights"
 - [What's New: Business Central Agent Instruction History](../../videos/WFAZLsUTk20.md) (video): "Business Central Agent Instruction History"
 - [What's New: Business Central User Experience and Productivity (2026 release wave 1)](../../videos/xJ8gYzvWnTI.md) (video): "agent task pane; sales order agent; payables agent; review bar"
 

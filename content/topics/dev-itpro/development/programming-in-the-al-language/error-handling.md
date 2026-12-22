@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.879Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -231,7 +231,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#12117 [Job Queue] Clearer message and attempt number for runs interrupted by the platform](../../../../changes/bcapps/12117.md) (code change): "confusing 'job has stopped' error message with 'run was interrupted' message"
 - [#211 knowledge(error-handling): a bare [TryFunction] call propagates its error](../../../../changes/bcquality/211.md) (code change): "bare calls to TryFunction procedures propagate errors rather than suppressing them"
-- [#99 Add lifecycle error and privacy knowledge](../../../../changes/bcquality/99.md) (code change): "covering try-function semantics, upgrade phase data writes, install-versus-upgrade dispatch logic, ErrorInfo privacy"
+- [#99 Add lifecycle error and privacy knowledge](../../../../changes/bcquality/99.md) (code change): "Five new knowledge articles with code samples were added covering try-function semantics, upgrade phase data writes"
 - [Why your Business Central job queue needs idempotent external effects when integrating external systems.](../../../../posts/demiliani-com/14203.md) (community post): "AL transaction rollback does not undo external API calls"
 - [📖 Improving the error experience in BC with contextual links 📢](../../../../posts/gerardorenteria-blog/12030.md) (community post): "Forward Links feature provides contextual help URLs for common errors"
 - [🔧 Transforming BC Error Handling with Smart Recommendations 📝](../../../../posts/gerardorenteria-blog/12238.md) (community post): "Event Subscribers intercept Business Central errors, validate tag matches, and invoke the ErrorMessageFix interface"

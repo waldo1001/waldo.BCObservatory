@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/9603",
+  "input_hash": "e6a19acec4be4390f65a8db53d9b13b41df8192e4c981cc870242d92c77f3131",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-22T00:51:22.819Z",
+  "issues": [
+    "The summary and key points match the description: telemetry event 0000EW6, the no-changes assumption, delegated read permissions and the security filter change in IsNullUpdate."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020487,
+    "changes_in_call": 6
+  }
+}

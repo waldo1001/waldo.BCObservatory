@@ -2,7 +2,7 @@
 id: source/gerardorenteria-blog
 type: source
 title: Gerardo Renteria
-summary: "Gerardo Renteria: 81 posts in the knowledge base, 2025-04-11 to 2026-11-15, mostly about development, administration, finance."
+summary: "Gerardo Renteria: 82 posts in the knowledge base, 2025-04-11 to 2026-12-01, mostly about development, finance, administration."
 tier: community
 language: es
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-20T00:11:39.830Z"
+  at: "2026-12-22T00:12:29.038Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: c3d40527d8bfe21cdb561e4004f691da9c98299dd05c51735d04b6c54defae17
+  input_hash: 1bf5a8466d37b9db14137fdf15ea6bbef8f1184ac0bba09e5929e6ccabfa08f4
 evidence:
   - kind: blog
     url: https://gerardorenteria.blog
@@ -114,6 +114,7 @@ links:
     - post/gerardorenteria-blog/15508
     - post/gerardorenteria-blog/1968
     - post/gerardorenteria-blog/15515
+    - post/gerardorenteria-blog/15686
   guidelines: []
 source_id: gerardorenteria-blog
 kind: blog
@@ -121,41 +122,41 @@ url: https://gerardorenteria.blog
 author: Gerardo Renteria
 mvp: false
 full_text: false
-item_count: 81
+item_count: 82
 footprint:
   systems:
     - id: development
       weight: 89
+    - id: finance
+      weight: 32
     - id: administration
       weight: 31
-    - id: finance
-      weight: 30
     - id: copilot
       weight: 27
     - id: platform
       weight: 25
     - id: sales
-      weight: 23
+      weight: 24
   topics:
     - id: feature requests
-      weight: 15
+      weight: 16
     - id: al development
       weight: 13
     - id: localization
-      weight: 12
+      weight: 13
+    - id: copilot
+      weight: 10
     - id: user experience
       weight: 10
-    - id: copilot
-      weight: 9
     - id: cumulative updates
       weight: 9
     - id: hotfixes
       weight: 9
+    - id: financial management
+      weight: 8
     - id: on-premises
       weight: 8
     - id: community ideas
-      weight: 7
-    - id: financial management
       weight: 7
   objects:
     - id: codeunit MyCodeunit
@@ -166,8 +167,12 @@ footprint:
       weight: 2
     - id: other Value Entry
       weight: 2
+    - id: page Customer Card
+      weight: 2
     - id: table Vendor Ledger Entries
       weight: 2
+    - id: api salesOrders
+      weight: 1
     - id: codeunit 1255
       weight: 1
     - id: codeunit 415
@@ -178,18 +183,14 @@ footprint:
       weight: 1
     - id: codeunit DimensionManagement
       weight: 1
-    - id: codeunit Error Message Handler
-      weight: 1
-    - id: codeunit Error Message Management
-      weight: 1
   features: []
 first_item: "2025-04-11"
-last_item: "2026-11-15"
+last_item: "2026-12-01"
 ---
 
 # Gerardo Renteria
 
-> Gerardo Renteria: 81 posts in the knowledge base, 2025-04-11 to 2026-11-15, mostly about development, administration, finance.
+> Gerardo Renteria: 82 posts in the knowledge base, 2025-04-11 to 2026-12-01, mostly about development, finance, administration.
 
 [https://gerardorenteria.blog](https://gerardorenteria.blog) · blog · tier community
 
@@ -197,18 +198,18 @@ last_item: "2026-11-15"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (89) | feature requests (15) | codeunit MyCodeunit (2) |
-| administration (31) | al development (13) | codeunit MyCodeunitTests (2) |
-| finance (30) | localization (12) | other Item Ledger Entry (2) |
-| copilot (27) | user experience (10) | other Value Entry (2) |
-| platform (25) | copilot (9) | table Vendor Ledger Entries (2) |
-| sales (23) | cumulative updates (9) | codeunit 1255 (1) |
-|  | hotfixes (9) | codeunit 415 (1) |
-|  | on-premises (8) | codeunit 90 (1) |
-|  | community ideas (7) | codeunit CLBlameMgmt (1) |
-|  | financial management (7) | codeunit DimensionManagement (1) |
-|  |  | codeunit Error Message Handler (1) |
-|  |  | codeunit Error Message Management (1) |
+| development (89) | feature requests (16) | codeunit MyCodeunit (2) |
+| finance (32) | al development (13) | codeunit MyCodeunitTests (2) |
+| administration (31) | localization (13) | other Item Ledger Entry (2) |
+| copilot (27) | copilot (10) | other Value Entry (2) |
+| platform (25) | user experience (10) | page Customer Card (2) |
+| sales (24) | cumulative updates (9) | table Vendor Ledger Entries (2) |
+|  | hotfixes (9) | api salesOrders (1) |
+|  | financial management (8) | codeunit 1255 (1) |
+|  | on-premises (8) | codeunit 415 (1) |
+|  | community ideas (7) | codeunit 90 (1) |
+|  |  | codeunit CLBlameMgmt (1) |
+|  |  | codeunit DimensionManagement (1) |
 
 ## Flight path
 
@@ -220,10 +221,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ************* 13
 - 2026-Q2: *********** 11
 - 2026-Q3: ********** 10
-- 2026-Q4: ****** 6
+- 2026-Q4: ******* 7
 
 ## Most recent
 
+- [New Application Ideas of Dynamics 365 Business Central (2026 NOV)](../posts/gerardorenteria-blog/15686.md) (2026-12-01)
 - [🌍 Amount Conversion to Favorite Currencies in Business Central](../posts/gerardorenteria-blog/15515.md) (2026-11-15)
 - [Visual Studio Code – versions](../posts/gerardorenteria-blog/1968.md) (2026-11-11)
 - [New Application Ideas of Dynamics 365 Business Central (2026 OCT)](../posts/gerardorenteria-blog/15508.md) (2026-11-01)
@@ -243,6 +245,5 @@ Items per quarter, oldest first:
 - [💸The answer is the expensive part: controlling output tokens](../posts/gerardorenteria-blog/14894.md) (2026-06-21)
 - [World Cup in Business Central: predictions and results ⚽🥅](../posts/gerardorenteria-blog/14816.md) (2026-06-11)
 - [🪶 How to slim down the prompt and spend fewer credits in Github Copilot](../posts/gerardorenteria-blog/14730.md) (2026-06-04)
-- [New Application Ideas of Dynamics 365 Business Central (2026 MAY)](../posts/gerardorenteria-blog/14717.md) (2026-06-01)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

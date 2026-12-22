@@ -10764,426 +10764,486 @@
       }
     },
     "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview": {
-      "post/aardvarklabs-blog/3097@3427df6d2cab4147": {
-        "verdict": "keep",
-        "reason": "Walks through building a custom agent in AL using IAgentFactory, IAgentMetadata and AgentTaskBuilder.",
-        "at": "2026-12-13T01:06:49.550Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/3348@93518233eee6d850": {
-        "verdict": "keep",
-        "reason": "Shows in AL code how to limit what an agent can see and do with profiles and permission sets, which is part of designing agents.",
-        "at": "2026-12-13T01:06:49.550Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/3388@e3f629c1c1435ebe": {
-        "verdict": "drop",
-        "reason": "A tradeshow schedule with no material on designing or coding agents.",
-        "at": "2026-12-13T01:06:49.550Z",
-        "v": 2
-      },
-      "post/bertverbeek-nl/1219@9a6a47bd468ac69d": {
-        "verdict": "keep",
-        "reason": "Explains how custom agents work, including starting tasks with Agent Task Builder and handling agent messages in code.",
-        "at": "2026-12-13T01:06:49.550Z",
-        "v": 2
-      },
-      "post/bertverbeek-nl/1237@d5c6960170d66c40": {
-        "verdict": "keep",
-        "reason": "Covers writing agent instructions, which is a core part of designing agents.",
-        "at": "2026-12-13T01:06:49.550Z",
-        "v": 2
-      },
-      "post/bertverbeek-nl/1272@5592e82161ab5c60": {
-        "verdict": "keep",
-        "reason": "Covers creating and registering agents from AL code with the agent interfaces, setup pages and KPI pages.",
-        "at": "2026-12-13T01:06:49.550Z",
-        "v": 2
-      },
-      "post/bertverbeek-nl/1290@867814ab677e6775": {
-        "verdict": "keep",
-        "reason": "Discusses what agents built in Business Central with AL can and can't do, and compares them with Copilot Studio agents.",
-        "at": "2026-12-13T01:06:49.550Z",
-        "v": 2
-      },
-      "post/demiliani-com/13470@a1d813e0c76fec27": {
-        "verdict": "drop",
-        "reason": "About MCP servers built with Azure Logic Apps; the sibling MCP section covers this better.",
-        "at": "2026-12-13T01:06:49.550Z",
-        "v": 2
-      },
-      "post/demiliani-com/13611@e3c49892fed21054": {
-        "verdict": "drop",
-        "reason": "About Azure OpenAI APIs and the System.AI wrapper, which fits the sibling Copilot developer tools section rather than coding agents.",
-        "at": "2026-12-13T01:06:49.550Z",
-        "v": 2
-      },
-      "post/demiliani-com/15935@735dd0b78a9535c1": {
-        "verdict": "drop",
-        "reason": "About Copilot data residency and the data movement setting, not designing or coding agents.",
-        "at": "2026-12-13T01:06:49.550Z",
-        "v": 2
-      },
-      "post/demiliani-com/17748@08f0fa61e9ccc6f0": {
-        "verdict": "drop",
-        "reason": "Describes agents running on Azure services outside Business Central, not agents coded in AL.",
-        "at": "2026-12-13T01:06:49.550Z",
-        "v": 2
-      },
-      "post/freddysblog/https://freddysblog.com/2026/11/24/can-an-ai-model-be-brainwashed@2bac2ed8b7066060": {
-        "verdict": "drop",
-        "reason": "About AI model tampering and fraud controls in general, not about designing or coding agents.",
-        "at": "2026-12-13T01:06:49.550Z",
-        "v": 2
-      },
-      "post/freddysblog/https://freddysblog.com/2026/12/09/the-future-of-the-web-client@a23f79b751cafaf3": {
-        "verdict": "drop",
-        "reason": "An opinion piece predicting the Web Client's future that mentions agents only in passing, not how to design or code them.",
-        "at": "2026-12-13T01:06:49.868Z",
-        "v": 2
-      },
-      "post/kauffmann-nl/8436@dcacce7d8104b983": {
-        "verdict": "keep",
-        "reason": "Explains the Agent Design Experience and how to turn a designed agent into AL code using the Agent template.",
-        "at": "2026-12-13T01:06:49.868Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8170@9bc92d049fc1a4e7": {
-        "verdict": "drop",
-        "reason": "About custom agents for VS Code Copilot Chat, a coding assistant, not Business Central agents built in AL.",
-        "at": "2026-12-13T01:06:49.868Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8359@9f29599dde1118ff": {
-        "verdict": "drop",
-        "reason": "A conference recap about AI-assisted AL coding, Cowork and Fabric, not about designing or coding Business Central agents.",
-        "at": "2026-12-13T01:06:49.868Z",
-        "v": 2
-      },
-      "post/wingate365-com/https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html@415bb1a56e982734": {
-        "verdict": "drop",
-        "reason": "A community statistics roundup that only counts agent posts.",
-        "at": "2026-12-13T01:06:49.868Z",
-        "v": 2
-      },
-      "post/yzhums-com/70502@b1933ebc38f1f0fb": {
-        "verdict": "keep",
-        "reason": "Walks through the BC27.4 agent designer for building custom agents, including profiles, permissions and instructions.",
-        "at": "2026-12-13T01:06:49.868Z",
-        "v": 2
-      },
-      "post/yzhums-com/74431@5bbbce420cd34472": {
-        "verdict": "keep",
-        "reason": "Covers choosing the AI model for custom agents, a configuration step for the agents this section documents.",
-        "at": "2026-12-13T01:06:49.868Z",
-        "v": 2
-      },
-      "video/1IIlArcHpOY@44a0785f08cf471c": {
-        "verdict": "keep",
-        "reason": "Covers writing agent instructions, a core part of designing agents.",
-        "at": "2026-12-13T01:06:49.868Z",
-        "v": 2
-      },
       "video/9zQZHfXK-PQ@b7f21fd4306dffe6": {
         "verdict": "drop",
-        "reason": "About using GitHub Copilot agents to automate documentation, not about building Business Central agents.",
-        "at": "2026-12-13T01:06:49.868Z",
+        "reason": "Its agents are GitHub Copilot agents that write documentation, not Business Central agents designed or coded in AL.",
+        "at": "2026-12-22T00:50:36.287Z",
         "v": 2
       },
-      "video/aNRzlbxVPWE@0ab49bedecf20d11": {
+      "video/juUBVPfIp8A@e93662c32611b2bf": {
         "verdict": "keep",
-        "reason": "Shows how to write evals in AL to test coded agents.",
-        "at": "2026-12-13T01:06:49.868Z",
-        "v": 2
-      },
-      "video/juUBVPfIp8A@ed926b5b90885a6d": {
-        "verdict": "keep",
-        "reason": "The AI Development Toolkit video covers agent development and design and the agent library.",
-        "at": "2026-12-13T01:06:49.868Z",
+        "reason": "Covers the AI Development Toolkit's agent development, design and evaluation features.",
+        "at": "2026-12-22T00:50:36.287Z",
         "v": 2
       },
       "video/jWqjDTbqjeE@dfa05d51d925a8ea": {
         "verdict": "keep",
-        "reason": "Introduces envisioning, designing and coding Business Central agents with the designer and the toolkit.",
-        "at": "2026-12-13T01:06:49.868Z",
-        "v": 2
-      },
-      "video/MNwTt06ZxwY@84b9b76fb70d705a": {
-        "verdict": "keep",
-        "reason": "Covers building agents in AL: the AL project template, factory and metadata interfaces, and agent testing.",
-        "at": "2026-12-13T01:06:52.498Z",
-        "v": 2
-      },
-      "video/moPzf04Mwlc@4c8411058bdb3ae6": {
-        "verdict": "keep",
-        "reason": "Shows how to design an agent with the creation wizard, including instructions and permissions, which is part of designing agents.",
-        "at": "2026-12-13T01:06:52.498Z",
-        "v": 2
-      },
-      "video/nbGw2g3KMXI@1f8248e7d1171cca": {
-        "verdict": "keep",
-        "reason": "Walks through building custom agents, including the AL factory codeunit, task builder and project template.",
-        "at": "2026-12-13T01:06:52.498Z",
-        "v": 2
-      },
-      "video/nMiLzdfidos@8494b174a0fd749e": {
-        "verdict": "drop",
-        "reason": "About AL language updates and Copilot/MCP developer tools, which the sibling sections cover, not designing agents.",
-        "at": "2026-12-13T01:06:52.498Z",
-        "v": 2
-      },
-      "video/nPF84Ufkn4k@dee0569db1149362": {
-        "verdict": "keep",
-        "reason": "Explains how the agent runtime works (instructions, memory, testing), which is useful background for anyone designing agents.",
-        "at": "2026-12-13T01:06:52.498Z",
-        "v": 2
-      },
-      "video/V4zCPAsYi_Y@49f1df97bbf72b54": {
-        "verdict": "keep",
-        "reason": "Shows how to set up tests for agents built in AL, using the AI test toolkit and YAML data.",
-        "at": "2026-12-13T01:06:52.498Z",
-        "v": 2
-      },
-      "video/Vq9Nk6_uxmQ@97460974cdffe870": {
-        "verdict": "keep",
-        "reason": "About building custom agents: instructions, profiles, permissions and the Agent SDK.",
-        "at": "2026-12-13T01:06:52.498Z",
-        "v": 2
-      },
-      "video/WFAZLsUTk20@b5038b1844a7c226": {
-        "verdict": "keep",
-        "reason": "Covers the instruction history feature used while writing and refining agent instructions.",
-        "at": "2026-12-13T01:06:52.498Z",
-        "v": 2
-      },
-      "video/WjF_sESaIPo@1172f3f72a2ca043": {
-        "verdict": "drop",
-        "reason": "A customer story about using a manifest agent; it doesn't cover how agents are designed or coded.",
-        "at": "2026-12-13T01:06:52.498Z",
-        "v": 2
-      },
-      "video/XhO4oFmoh1M@4efa73cab4ca9081": {
-        "verdict": "drop",
-        "reason": "About using and configuring the ready-made Sales Order Agent, not building agents.",
-        "at": "2026-12-13T01:06:52.498Z",
-        "v": 2
-      }
-    },
-    "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al": {
-      "post/vondervoort-be/37@8af374c63aa631cd": {
-        "verdict": "drop",
-        "reason": "Conference recap focused on AI-assisted development workflows; it only mentions agents in passing and doesn't cover coding agents in AL.",
-        "at": "2026-12-19T01:03:31.776Z",
-        "v": 2
-      },
-      "post/waldo-be/318755@67865059eef8f565": {
-        "verdict": "drop",
-        "reason": "About AI coding agents debugging a test runner, not about building Business Central agents in AL.",
-        "at": "2026-12-19T01:03:31.776Z",
-        "v": 2
-      },
-      "post/wingate365-com/https://blog.wingate365.com/2026/10/directions-emea-2026-paris-the-consultant-zone-and-two-panels.html@b05d0c2fabe45625": {
-        "verdict": "drop",
-        "reason": "Conference panel announcement about AI prompts and consultant roles, not about coding agents in AL.",
-        "at": "2026-12-19T01:03:31.776Z",
-        "v": 2
-      },
-      "post/yzhums-com/71363@49fdd2195a46cc2d": {
-        "verdict": "keep",
-        "reason": "Covers the AL Agent project template for starting Business Central agent development.",
-        "at": "2026-12-19T01:03:31.776Z",
-        "v": 2
-      },
-      "video/Aqi8Uq2bQyI@b5974153f305ed28": {
-        "verdict": "drop",
-        "reason": "About Page Scripting features; agent-generated scripts are a Page Scripting capability, not agent coding in AL.",
-        "at": "2026-12-19T01:03:31.776Z",
-        "v": 2
-      },
-      "video/C5cmG3sNjUg@9142ad7cc89d8af1": {
-        "verdict": "drop",
-        "reason": "About MCP Server configuration, a capability this section doesn't document.",
-        "at": "2026-12-19T01:03:31.776Z",
-        "v": 2
-      },
-      "video/EwN3xb2q7vE@6bafb8aa93b3ab68": {
-        "verdict": "keep",
-        "reason": "Directly covers coding Business Central agents with the AI Development Toolkit's AL interfaces and APIs.",
-        "at": "2026-12-19T01:03:31.776Z",
+        "reason": "Directly covers envisioning, designing in the web client and coding Business Central agents with the AI Development Toolkit.",
+        "at": "2026-12-22T00:50:36.287Z",
         "v": 2
       },
       "video/MNwTt06ZxwY@8d5b4fe17cc2c9e9": {
         "verdict": "keep",
-        "reason": "Covers shipping agents via AL extensions, including the agent template, factory and metadata interfaces.",
-        "at": "2026-12-19T01:03:31.776Z",
+        "reason": "Shows building agents with AL interfaces and the agent template, then exporting and shipping them as extensions.",
+        "at": "2026-12-22T00:50:36.287Z",
         "v": 2
       },
-      "video/nbGw2g3KMXI@1f8248e7d1171cca": {
+      "video/moPzf04Mwlc@4e94fb1e7e7e5af1": {
         "verdict": "keep",
-        "reason": "Covers AL agent development: the factory codeunit, task builder codeunits and the AL agent project template.",
-        "at": "2026-12-19T01:03:31.776Z",
+        "reason": "Demonstrates creating and configuring agents (wizard, instructions, permissions), which is the agent design this section documents.",
+        "at": "2026-12-22T00:50:36.287Z",
         "v": 2
       },
-      "video/WjFx9yYf1js@7a24bb789c86b0e4": {
-        "verdict": "drop",
-        "reason": "About the risks of AI-assisted vibe coding, not about building agents in AL.",
-        "at": "2026-12-19T01:03:31.776Z",
+      "video/nPF84Ufkn4k@dee0569db1149362": {
+        "verdict": "keep",
+        "reason": "Explains the agent runtime and SDK that agents designed and coded in Business Central run on.",
+        "at": "2026-12-22T00:50:36.287Z",
         "v": 2
       },
-      "video/xqwJTCPD9tA@30b12bb0b359b50c": {
-        "verdict": "drop",
-        "reason": "About integration design patterns, with AI coding agents used as tools; it isn't about coding Business Central agents.",
-        "at": "2026-12-19T01:03:31.776Z",
+      "video/V4zCPAsYi_Y@49f1df97bbf72b54": {
+        "verdict": "keep",
+        "reason": "Covers setting up tests for coded agents with the AI Development Toolkit Evaluation app, part of the agent development workflow.",
+        "at": "2026-12-22T00:50:36.287Z",
         "v": 2
       },
-      "video/zei-IszvYNU@59b00e0818711fc0": {
+      "video/Vq9Nk6_uxmQ@3bdbfa26918f7925": {
+        "verdict": "keep",
+        "reason": "Covers building custom agents: instructions, profiles, permissions and the creation wizard.",
+        "at": "2026-12-22T00:50:36.287Z",
+        "v": 2
+      },
+      "video/WFAZLsUTk20@b5038b1844a7c226": {
+        "verdict": "keep",
+        "reason": "Covers instruction history and download in the agent design experience.",
+        "at": "2026-12-22T00:50:36.287Z",
+        "v": 2
+      },
+      "video/WjF_sESaIPo@1172f3f72a2ca043": {
         "verdict": "drop",
-        "reason": "About APIs available in the MCP Server, a capability this section doesn't document.",
-        "at": "2026-12-19T01:03:31.776Z",
+        "reason": "A customer story about a manifest automation run by the job queue, with no use of agent design or AL agent coding.",
+        "at": "2026-12-22T00:50:36.287Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/2724@1b8c74c1530398af": {
+        "verdict": "drop",
+        "reason": "About MCP servers and Copilot Studio, which the sibling MCP section documents more exactly.",
+        "at": "2026-12-22T00:50:37.943Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/3097@f4c2efa43013374b": {
+        "verdict": "keep",
+        "reason": "Step-by-step guide to coding an agent in AL with IAgentFactory, IAgentMetadata and AgentTaskBuilder.",
+        "at": "2026-12-22T00:50:37.943Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/3348@39cd2d4d9b47b171": {
+        "verdict": "keep",
+        "reason": "Shows AL code to secure custom agents with profiles and permission sets assigned in the agent setup.",
+        "at": "2026-12-22T00:50:37.943Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/3388@e3f629c1c1435ebe": {
+        "verdict": "drop",
+        "reason": "Conference schedule post about Azure AI extensions and telemetry, not about coding agents in AL.",
+        "at": "2026-12-22T00:50:37.943Z",
+        "v": 2
+      },
+      "post/bertverbeek-nl/1219@e58438490a76216f": {
+        "verdict": "keep",
+        "reason": "Explains custom agent architecture, task creation with Agent Task Builder and message handling in AL.",
+        "at": "2026-12-22T00:50:37.943Z",
+        "v": 2
+      },
+      "post/bertverbeek-nl/1237@3a92fd33df8184d4": {
+        "verdict": "keep",
+        "reason": "Covers writing instructions for custom Business Central agents, which is part of designing them.",
+        "at": "2026-12-22T00:50:37.943Z",
+        "v": 2
+      },
+      "post/bertverbeek-nl/1272@0013151218a93d54": {
+        "verdict": "keep",
+        "reason": "Covers creating and registering agents in AL code with the agent interfaces, setup pages and KPIs.",
+        "at": "2026-12-22T00:50:37.943Z",
+        "v": 2
+      },
+      "post/bertverbeek-nl/1290@85bd3afda92b77b6": {
+        "verdict": "keep",
+        "reason": "Compares agents built in Business Central with Copilot Studio agents, which helps readers choose how to design agents.",
+        "at": "2026-12-22T00:50:37.943Z",
+        "v": 2
+      },
+      "post/demiliani-com/15935@735dd0b78a9535c1": {
+        "verdict": "drop",
+        "reason": "About Copilot data residency and data movement settings, not about designing or coding agents.",
+        "at": "2026-12-22T00:50:37.943Z",
+        "v": 2
+      },
+      "post/demiliani-com/17741@422c7e84ad547451": {
+        "verdict": "keep",
+        "reason": "Discusses when to build custom agents with AL, how to set limits on them and how to test them.",
+        "at": "2026-12-22T00:50:37.943Z",
+        "v": 2
+      },
+      "post/demiliani-com/17748@08f0fa61e9ccc6f0": {
+        "verdict": "drop",
+        "reason": "Builds an external agent on Azure services, not an agent coded in AL inside Business Central.",
+        "at": "2026-12-22T00:50:37.943Z",
+        "v": 2
+      },
+      "post/freddysblog/https://freddysblog.com/2026/12/09/the-future-of-the-web-client@a23f79b751cafaf3": {
+        "verdict": "drop",
+        "reason": "Opinion piece about the future of the Web Client that only mentions agents in general.",
+        "at": "2026-12-22T00:50:37.943Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/1968@d91b73bd6c9f52ac": {
+        "verdict": "drop",
+        "reason": "Its subject is VS Code version history and Copilot Chat in the editor, not designing or coding agents in Business Central.",
+        "at": "2026-12-22T00:50:39.453Z",
+        "v": 2
+      },
+      "post/jeremyvyska-com/https://jeremyvyska.com/2026/04/20/you-are-the-art-using-agents-to-be-a-better-speaker/@d2cdd247ca78e09e": {
+        "verdict": "drop",
+        "reason": "It is about using AI agents to improve public speaking, which this section does not document.",
+        "at": "2026-12-22T00:50:39.453Z",
+        "v": 2
+      },
+      "post/katson-com/5556@529e50336d29a05b": {
+        "verdict": "drop",
+        "reason": "It builds copilots with PromptDialog, System.AI and tool calling, which the sibling section on developer tools for Copilot documents.",
+        "at": "2026-12-22T00:50:39.453Z",
+        "v": 2
+      },
+      "post/katson-com/5614@b46a2d2a732c7328": {
+        "verdict": "keep",
+        "reason": "It covers building custom agents in the Agent Design Experience, evaluating them in the task log and converting them to AL.",
+        "at": "2026-12-22T00:50:39.453Z",
+        "v": 2
+      },
+      "post/kauffmann-nl/8436@79a4c3ee7a1ea311": {
+        "verdict": "keep",
+        "reason": "It explains the Agent Design Experience and how to convert a designed agent into an AL agent project from the template.",
+        "at": "2026-12-22T00:50:39.453Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8170@9bc92d049fc1a4e7": {
+        "verdict": "drop",
+        "reason": "Its custom agents are VS Code Copilot Chat .agent.md roles for AI-assisted coding, not Business Central agents.",
+        "at": "2026-12-22T00:50:39.453Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8359@9f29599dde1118ff": {
+        "verdict": "drop",
+        "reason": "It is a conference recap of AI-assisted AL development, Cowork and Fabric, not about designing or coding Business Central agents.",
+        "at": "2026-12-22T00:50:39.453Z",
+        "v": 2
+      },
+      "post/wingate365-com/https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html@415bb1a56e982734": {
+        "verdict": "drop",
+        "reason": "It is a yearly count of community content that only mentions agents as a topic.",
+        "at": "2026-12-22T00:50:39.453Z",
+        "v": 2
+      },
+      "post/yzhums-com/70502@b1933ebc38f1f0fb": {
+        "verdict": "keep",
+        "reason": "It walks through the agent designer preview: creating custom agents, setting profiles and permissions, and writing instructions.",
+        "at": "2026-12-22T00:50:39.453Z",
+        "v": 2
+      },
+      "post/yzhums-com/74431@5bbbce420cd34472": {
+        "verdict": "keep",
+        "reason": "It covers choosing the AI model for each custom agent, one setting of the agents this section documents.",
+        "at": "2026-12-22T00:50:39.453Z",
+        "v": 2
+      },
+      "video/1IIlArcHpOY@44a0785f08cf471c": {
+        "verdict": "keep",
+        "reason": "It covers writing agent instructions, including page-specific syntax, memory and versioning, which is central to designing agents.",
+        "at": "2026-12-22T00:50:39.453Z",
+        "v": 2
+      },
+      "video/4HE3BBCcV84@944fb5679e7d1142": {
+        "verdict": "drop",
+        "reason": "It is about the MCP server and API queries, which the sibling section on Model Context Protocol documents.",
+        "at": "2026-12-22T00:50:39.453Z",
+        "v": 2
+      }
+    },
+    "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al": {
+      "post/aardvarklabs-blog/1609@b4585a6b729f5024": {
+        "verdict": "drop",
+        "reason": "Builds a Copilot capability with Azure OpenAI, not an agent coded with the AL agent framework.",
+        "at": "2026-12-22T00:50:37.656Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3060@495bc3969b0bf6e5": {
         "verdict": "drop",
-        "reason": "About using Copilot Chat to write requirements and design documents, not about building Business Central agents in AL.",
-        "at": "2026-12-19T01:03:31.880Z",
+        "reason": "About AI-assisted requirements gathering with Copilot Chat, not coding Business Central agents in AL.",
+        "at": "2026-12-22T00:50:37.656Z",
         "v": 2
       },
-      "post/bertverbeek-nl/1272@5592e82161ab5c60": {
+      "post/bertverbeek-nl/1290@85bd3afda92b77b6": {
         "verdict": "keep",
-        "reason": "Covers creating and registering agents in AL code through IAgentFactory, IAgentMetadata and setup pages, which is the core of this section.",
-        "at": "2026-12-19T01:03:31.880Z",
+        "reason": "Discusses agents built in Business Central with AL, including their capabilities, deployment and limitations.",
+        "at": "2026-12-22T00:50:37.656Z",
         "v": 2
       },
-      "post/demiliani-com/12644@6b928145814d24eb": {
+      "post/demiliani-com/12644@1c48f6adad0858c9": {
         "verdict": "keep",
-        "reason": "Covers debugging agent sessions from VS Code, which supports developing agents in AL.",
-        "at": "2026-12-19T01:03:31.880Z",
+        "reason": "Covers debugging agent sessions from VS Code, which applies directly to developing agents in AL.",
+        "at": "2026-12-22T00:50:37.656Z",
         "v": 2
       },
       "post/demiliani-com/13512@d4de53ff1d4f62bf": {
         "verdict": "drop",
-        "reason": "About an MCP server that lets AI coding assistants build AL projects, not about coding Business Central agents.",
-        "at": "2026-12-19T01:03:31.880Z",
+        "reason": "About an MCP server for AI coding assistants, not about coding Business Central agents.",
+        "at": "2026-12-22T00:50:37.656Z",
         "v": 2
       },
       "post/demiliani-com/13814@b321b022dd9d092d": {
         "verdict": "keep",
-        "reason": "Covers new Agent codeunit methods in AL for choosing an agent's AI model.",
-        "at": "2026-12-19T01:03:31.880Z",
+        "reason": "Covers new Agent codeunit AL methods for choosing the model used in agent definitions.",
+        "at": "2026-12-22T00:50:37.656Z",
         "v": 2
       },
       "post/demiliani-com/13982@a0a946e5701b63bc": {
         "verdict": "drop",
-        "reason": "General discussion of the costs of AI-assisted coding, not about building agents.",
-        "at": "2026-12-19T01:03:31.880Z",
+        "reason": "A general essay on AI-assisted coding costs, unrelated to building agents in AL.",
+        "at": "2026-12-22T00:50:37.656Z",
         "v": 2
       },
       "post/demiliani-com/17529@02197b3ab0ee6596": {
         "verdict": "keep",
-        "reason": "The book includes chapters on designing and building custom agents with AL.",
-        "at": "2026-12-19T01:03:31.880Z",
+        "reason": "Book chapters cover custom agent design in AL for Business Central.",
+        "at": "2026-12-22T00:50:37.656Z",
+        "v": 2
+      },
+      "post/demiliani-com/17741@422c7e84ad547451": {
+        "verdict": "keep",
+        "reason": "Discusses building custom agents with AL code and the AI Development Toolkit.",
+        "at": "2026-12-22T00:50:37.656Z",
         "v": 2
       },
       "post/dvlprlife-com/https://www.dvlprlife.com/2026/08/enhance-your-al-development-with-the-al-mcp-server/@9a731a62b40514dc": {
         "verdict": "drop",
-        "reason": "About the AL MCP server for AI coding assistants, not about Business Central agents written in AL.",
-        "at": "2026-12-19T01:03:31.880Z",
+        "reason": "About the AL MCP server for GitHub Copilot coding help, not building Business Central agents.",
+        "at": "2026-12-22T00:50:37.656Z",
         "v": 2
       },
       "post/freddysblog/https://freddysblog.com/2026/08/15/the-engineering-stairway-to-heaven@b352ad4f17b984cc": {
         "verdict": "drop",
-        "reason": "General essay on AI engineering practice, unrelated to coding agents in AL.",
-        "at": "2026-12-19T01:03:31.880Z",
+        "reason": "A general essay on engineering practice with AI agents, not about agents coded in AL.",
+        "at": "2026-12-22T00:50:37.656Z",
         "v": 2
       },
-      "post/katson-com/4756@fe746a1e7d77237d": {
+      "post/jeremyvyska-com/https://jeremyvyska.com/2026/02/10/building-at-scale-long-running-ai-agents-for-real-development/@af149846ae496a11": {
         "verdict": "drop",
-        "reason": "A method for working with AI coding assistants, not about building Business Central agents.",
-        "at": "2026-12-19T01:03:31.880Z",
-        "v": 2
-      },
-      "post/katson-com/5556@11460e7b730c7b8f": {
-        "verdict": "drop",
-        "reason": "About building copilots with the AI Development Toolkit, which this agent section doesn't document.",
-        "at": "2026-12-19T01:03:31.880Z",
-        "v": 2
-      },
-      "post/kauffmann-nl/8436@dcacce7d8104b983": {
-        "verdict": "keep",
-        "reason": "Explains turning a designed agent into an AL project from the Agent template, which this section documents.",
-        "at": "2026-12-19T01:03:31.880Z",
-        "v": 2
-      },
-      "post/kine-cz/https://blog.kine.cz/posts/bcdevelopmentserie-02/@6693f9aeca20750b": {
-        "verdict": "drop",
-        "reason": "Covers using AI tools to help write BC code, not building agents in AL as the section documents.",
-        "at": "2026-12-19T01:03:33.599Z",
-        "v": 2
-      },
-      "post/kine-cz/https://blog.kine.cz/posts/bcdevelopmentserie-02b/@a9590d7030e3dc3d": {
-        "verdict": "drop",
-        "reason": "Covers quality risks in AI-generated AL code, not building agents in AL.",
-        "at": "2026-12-19T01:03:33.599Z",
-        "v": 2
-      },
-      "post/nataliekarolak-com/3995@86d3d7fd9a3178df": {
-        "verdict": "drop",
-        "reason": "A broad BC 28 what's-new post whose agent mention is BC-Bench for AI coding tools, not building agents in AL.",
-        "at": "2026-12-19T01:03:33.599Z",
-        "v": 2
-      },
-      "post/olofsimren-com/3653@e7fefac5ccde599a": {
-        "verdict": "drop",
-        "reason": "Vibe coding a configuration audit extension is AI-assisted development, not building agents in AL.",
-        "at": "2026-12-19T01:03:33.599Z",
-        "v": 2
-      },
-      "post/sshadows-dk/https://sshadows.dk/blog/al-lsp-for-agents/@a85ba20998c1c74a": {
-        "verdict": "drop",
-        "reason": "A language server tool for AI coding assistants, not the agent-building capability this section documents.",
-        "at": "2026-12-19T01:03:33.599Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/al-development-claude-code-multi-agent-workflow/@b67dc43eb2f9705d": {
-        "verdict": "drop",
-        "reason": "A Claude Code multi-agent workflow for writing AL, not building BC agents in AL.",
-        "at": "2026-12-19T01:03:33.599Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/bc-code-atlas-grounded-search-for-agents/@2a63431a53ddd0cd": {
-        "verdict": "drop",
-        "reason": "An MCP server that gives AI coding assistants Base App source, unrelated to building agents in AL.",
-        "at": "2026-12-19T01:03:33.599Z",
+        "reason": "About using Claude Code to generate AL apps, not about coding Business Central agents.",
+        "at": "2026-12-22T00:50:37.656Z",
         "v": 2
       },
       "post/stefanmaron-com/https://stefanmaron.com/posts/claude-code-dev-container-al/@9d6f8403875c1881": {
         "verdict": "drop",
-        "reason": "A dev container setup for Claude Code, unrelated to building agents in AL.",
-        "at": "2026-12-19T01:03:33.599Z",
+        "reason": "About sandboxing Claude Code for AL development, not about building Business Central agents in AL.",
+        "at": "2026-12-22T00:50:39.082Z",
         "v": 2
       },
       "post/stefanmaron-com/https://stefanmaron.com/posts/claude-code-standalone-docker-sandbox/@d26fec2dbf7f1670": {
         "verdict": "drop",
-        "reason": "A Docker sandbox for Claude Code, unrelated to building agents in AL.",
-        "at": "2026-12-19T01:03:33.599Z",
+        "reason": "Docker sandboxing of an AI coding assistant; the section documents creating BC agents in AL.",
+        "at": "2026-12-22T00:50:39.082Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8132@fc59f64f866479be": {
+        "verdict": "drop",
+        "reason": "Code-quality knowledge base for AI assistants reviewing AL code, not agent development in AL.",
+        "at": "2026-12-22T00:50:39.082Z",
         "v": 2
       },
       "post/vjeko-com/https://vjeko.com/2026/06/07/from-beep-to-empty-seat-the-six-levels-of-self-driving-code/@6ae9e0614597ffbc": {
         "verdict": "drop",
-        "reason": "A general essay on autonomy levels in agentic coding, not about building agents in AL.",
-        "at": "2026-12-19T01:03:33.599Z",
+        "reason": "General essay on agentic coding autonomy levels, not about coding BC agents in AL.",
+        "at": "2026-12-22T00:50:39.082Z",
         "v": 2
       },
       "post/vjeko-com/https://vjeko.com/2026/07/22/what-youre-actually-saying-when-you-say-ai-doesnt-work/@17cb200d6d4e65cf": {
         "verdict": "drop",
-        "reason": "A general essay on AI-assisted engineering disciplines, not about building agents in AL.",
-        "at": "2026-12-19T01:03:33.599Z",
+        "reason": "Opinion piece on AI-assisted engineering practices; no part covers building BC agents.",
+        "at": "2026-12-22T00:50:39.082Z",
         "v": 2
       },
       "post/vondervoort-be/147@de942227a212ff93": {
         "verdict": "drop",
-        "reason": "Covers the ALCops code analyzers and their MCP integration, not building agents in AL.",
-        "at": "2026-12-19T01:03:33.599Z",
+        "reason": "AL code analyzers with an MCP server for coding assistants; not about the agent SDK in AL.",
+        "at": "2026-12-22T00:50:39.082Z",
+        "v": 2
+      },
+      "post/vondervoort-be/37@8af374c63aa631cd": {
+        "verdict": "drop",
+        "reason": "Conference recap focused on AI development workflows; the agent-implementation mention has no substance.",
+        "at": "2026-12-22T00:50:39.082Z",
+        "v": 2
+      },
+      "post/waldo-be/318755@67865059eef8f565": {
+        "verdict": "drop",
+        "reason": "AL test runner debugged by AI coding agents; not about building BC agents in AL.",
+        "at": "2026-12-22T00:50:39.082Z",
+        "v": 2
+      },
+      "post/wingate365-com/https://blog.wingate365.com/2026/10/directions-emea-2026-paris-the-consultant-zone-and-two-panels.html@b05d0c2fabe45625": {
+        "verdict": "drop",
+        "reason": "Conference announcement about AI prompts and consultant roles, not agent development in AL.",
+        "at": "2026-12-22T00:50:39.082Z",
+        "v": 2
+      },
+      "post/yzhums-com/71363@49fdd2195a46cc2d": {
+        "verdict": "keep",
+        "reason": "Covers the new Agent project template for starting BC agent development in AL.",
+        "at": "2026-12-22T00:50:39.082Z",
+        "v": 2
+      },
+      "video/aNRzlbxVPWE@18738b3f297fab0c": {
+        "verdict": "keep",
+        "reason": "Shows how to write evals for agents in AL using the agent test library, part of coding agents in AL.",
+        "at": "2026-12-22T00:50:39.082Z",
+        "v": 2
+      },
+      "video/Aqi8Uq2bQyI@b5974153f305ed28": {
+        "verdict": "drop",
+        "reason": "Page Scripting feature update; agent-generated scripts is not coding agents in AL.",
+        "at": "2026-12-22T00:50:39.082Z",
+        "v": 2
+      },
+      "post/jeremyvyska-com/https://jeremyvyska.com/2026/10/25/fall-2026-agentic-development-classes/@5a0825abaf4e4198": {
+        "verdict": "drop",
+        "reason": "Course announcement about AI coding assistants for AL development, not about implementing Business Central agents in AL.",
+        "at": "2026-12-22T00:50:41.834Z",
+        "v": 2
+      },
+      "post/katson-com/4756@fe746a1e7d77237d": {
+        "verdict": "drop",
+        "reason": "Methodology for building extensions with AI coding assistants, not about coding Business Central agents in AL.",
+        "at": "2026-12-22T00:50:41.834Z",
+        "v": 2
+      },
+      "post/katson-com/5614@b46a2d2a732c7328": {
+        "verdict": "keep",
+        "reason": "Covers custom Business Central agents and moving designer agents to an AL implementation for production.",
+        "at": "2026-12-22T00:50:41.834Z",
+        "v": 2
+      },
+      "post/kauffmann-nl/8436@79a4c3ee7a1ea311": {
+        "verdict": "keep",
+        "reason": "Explains exporting agent XML and building the production agent in AL from the Agent template.",
+        "at": "2026-12-22T00:50:41.834Z",
+        "v": 2
+      },
+      "post/kine-cz/https://blog.kine.cz/posts/bcdevelopmentserie-02/@6693f9aeca20750b": {
+        "verdict": "drop",
+        "reason": "General guidance on using AI tools for BC development, not about building agents in AL.",
+        "at": "2026-12-22T00:50:41.834Z",
+        "v": 2
+      },
+      "post/kine-cz/https://blog.kine.cz/posts/bcdevelopmentserie-02b/@a9590d7030e3dc3d": {
+        "verdict": "drop",
+        "reason": "About quality risks of AI-generated AL code, not about coding Business Central agents.",
+        "at": "2026-12-22T00:50:41.834Z",
+        "v": 2
+      },
+      "post/nataliekarolak-com/3653@6e3ba5ab399921b4": {
+        "verdict": "drop",
+        "reason": "BC 27 developer release summary with nothing about implementing agents in AL.",
+        "at": "2026-12-22T00:50:41.834Z",
+        "v": 2
+      },
+      "post/nataliekarolak-com/3995@86d3d7fd9a3178df": {
+        "verdict": "drop",
+        "reason": "Broad BC 28 release summary; its mention of coding agents with BC-Bench appears to be about AI coding assistants, not authoring agents in AL.",
+        "at": "2026-12-22T00:50:41.834Z",
+        "v": 2
+      },
+      "post/olofsimren-com/3653@e7fefac5ccde599a": {
+        "verdict": "drop",
+        "reason": "Vibe-coding a configuration audit extension is about AI-assisted coding, not Business Central agents in AL.",
+        "at": "2026-12-22T00:50:41.834Z",
+        "v": 2
+      },
+      "post/sshadows-dk/https://sshadows.dk/blog/al-lsp-for-agents/@a85ba20998c1c74a": {
+        "verdict": "drop",
+        "reason": "Language-server tooling for AI coding assistants, not about implementing Business Central agents.",
+        "at": "2026-12-22T00:50:41.834Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/al-development-claude-code-multi-agent-workflow/@b67dc43eb2f9705d": {
+        "verdict": "drop",
+        "reason": "Multi-agent Claude Code workflow for writing AL, not about building Business Central agents in AL.",
+        "at": "2026-12-22T00:50:41.834Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/bc-code-atlas-grounded-search-for-agents/@2a63431a53ddd0cd": {
+        "verdict": "drop",
+        "reason": "MCP server for coding assistants to search base app source, not about coding Business Central agents.",
+        "at": "2026-12-22T00:50:41.834Z",
+        "v": 2
+      },
+      "video/C5cmG3sNjUg@9142ad7cc89d8af1": {
+        "verdict": "drop",
+        "reason": "Covers MCP server configuration and API tools, not building agents in AL.",
+        "at": "2026-12-22T00:50:46.027Z",
+        "v": 2
+      },
+      "video/eA7CENx7se0@59a752fd1bf966eb": {
+        "verdict": "drop",
+        "reason": "Covers the Copilot Test Toolkit for Copilot features, not coding agents in AL.",
+        "at": "2026-12-22T00:50:46.027Z",
+        "v": 2
+      },
+      "video/EwN3xb2q7vE@6bafb8aa93b3ab68": {
+        "verdict": "keep",
+        "reason": "Directly covers coding agents in AL: agent factory, metadata and task interfaces, setup codeunit and tasks API.",
+        "at": "2026-12-22T00:50:46.027Z",
+        "v": 2
+      },
+      "video/LuAHCXiwYn4@9b82df1936e2c49c": {
+        "verdict": "drop",
+        "reason": "Covers setting up Claude AI coding assistants for AL developers, not Business Central agents built in AL.",
+        "at": "2026-12-22T00:50:46.027Z",
+        "v": 2
+      },
+      "video/MNwTt06ZxwY@8d5b4fe17cc2c9e9": {
+        "verdict": "keep",
+        "reason": "Covers shipping agents through extensions: the AL agent template, factory and metadata interfaces, and agent test libraries.",
+        "at": "2026-12-22T00:50:46.027Z",
+        "v": 2
+      },
+      "video/nbGw2g3KMXI@162751aeaa5bcaa6": {
+        "verdict": "keep",
+        "reason": "Covers AL agent development, including the agent factory and task builder codeunits and the AL agent project template.",
+        "at": "2026-12-22T00:50:46.027Z",
+        "v": 2
+      },
+      "video/WjFx9yYf1js@7a24bb789c86b0e4": {
+        "verdict": "drop",
+        "reason": "A podcast about the risks of vibe coding, not coding agents in AL.",
+        "at": "2026-12-22T00:50:46.027Z",
+        "v": 2
+      },
+      "video/xqwJTCPD9tA@30b12bb0b359b50c": {
+        "verdict": "drop",
+        "reason": "About integration design patterns, using AI coding agents only as a development aid.",
+        "at": "2026-12-22T00:50:46.027Z",
+        "v": 2
+      },
+      "video/Z0K38pXvjWk@ae4aedfa47a1a5d6": {
+        "verdict": "drop",
+        "reason": "About the page ToolTip property; agent support is only a side mention, not coding agents in AL.",
+        "at": "2026-12-22T00:50:46.027Z",
+        "v": 2
+      },
+      "video/zei-IszvYNU@59b00e0818711fc0": {
+        "verdict": "drop",
+        "reason": "About which Microsoft APIs the MCP server makes available, not coding agents in AL.",
+        "at": "2026-12-22T00:50:46.027Z",
         "v": 2
       }
     },

@@ -6,13 +6,13 @@
   "systems_joined": [
     "manufacturing"
   ],
-  "summary": "Subcontracting transfer orders now correctly apply the destination SKU's flushing method to production order components, preserving the original method when the transfer is cancelled and no consumption exists.",
+  "summary": "Outbound subcontracting transfers now let location validation apply the destination SKU's flushing method to production order components. The transfer line records the original and applied methods, and cancelling the last unshipped line restores the original if the component is unchanged and has no consumption.",
   "key_points": [
-    "Transfer orders now apply destination SKU flushing method defaults when creating or validating lines",
-    "Original and applied flushing method values are recorded on transfer lines for cancellation recovery",
-    "Cancellation of unshipped lines restores the original flushing method if no consumption entries exist",
-    "Manual subscriber prevents SKU defaulting for components with consumption history or existing overrides",
-    "Comprehensive test coverage added with 18 regression tests covering variant fallback, tracking, and consumption scenarios"
+    "Destination SKU flushing defaults now apply when the component still matches its source default and has no consumption history",
+    "A manually bound subscriber skips SKU defaulting for overrides, returns and other moves that must keep their flushing method",
+    "Transfer lines record the original and applied flushing methods, kept when lines are rebuilt or split",
+    "Cancelling the last unshipped line restores the original method only if the component is still at the destination with the applied method and no consumption",
+    "18 regression tests added in codeunit 139991"
   ],
   "change_kind": "fix",
   "behavior_change": true,

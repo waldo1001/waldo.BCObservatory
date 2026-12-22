@@ -1,0 +1,24 @@
+{
+  "item_id": "blog/gerardorenteria-blog/15686",
+  "input_hash": "6aa0e091d354f0438430b3a7e5943e33cad728d61addedf0a45755c33694b0b3",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-22T00:51:06.407Z",
+  "issues": [
+    "The summary treats 2026 November as a product version. It is actually the month of the ideas roundup. The only version the post mentions is BC 29.0, inside one idea title.",
+    "The post does not name a Posting Setup page. It only mentions posting setup and posting groups in general terms.",
+    "The key points and quotes are supported."
+  ],
+  "applied": [
+    "summary rewritten",
+    "dropped 1 object(s)"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.051972,
+    "posts_in_call": 3
+  }
+}

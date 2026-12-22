@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.018Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -112,6 +112,7 @@ links:
     - video/h6a8BVzvuZ4
     - video/hba7KVWrIwY
     - video/hL4PUhjyhNY
+    - video/z1H6nQCEIeY
   posts:
     - post/gerardorenteria-blog/14585
     - post/thinkaboutit-be/8393
@@ -137,7 +138,7 @@ children: []
 coverage:
   learn: 8
   code: 16
-  video: 6
+  video: 7
   blog: 2
   guideline: 0
 bc_forms:
@@ -224,6 +225,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: E-Documents and Clearance Model (2025 release wave 2)](../../../../videos/h6a8BVzvuZ4.md) (video): "Clearance model for e-documents; E-document workflow orchestration; Clearance service"
 - [What's New: E-Documents (2024 release wave 2)](../../../../videos/hba7KVWrIwY.md) (video): "New E-Document Connectors; Attachments as Encoded Objects in XML; Improved Search"
 - [What's New: E-Documents Localizations (2025 release wave 1)](../../../../videos/hL4PUhjyhNY.md) (video): "E-Documents Core App; Peppol B3 Format (Global); Germany E-Documents Localization"
+- [Introducing: E-Invoice Matching with Copilot (2024 release wave 1)](../../../../videos/z1H6nQCEIeY.md) (video): "electronic documents document mapping automatic purchase invoice creation from e-documents"
 
 ## Business Central pages and reports
 

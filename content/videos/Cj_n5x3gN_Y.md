@@ -23,7 +23,7 @@ review:
   at: "2026-10-07T22:50:39.630Z"
   flags: []
 generated:
-  at: "2026-11-24T01:01:15.134Z"
+  at: "2026-12-22T00:48:52.591Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -171,12 +171,10 @@ features:
     verified: false
     status_source: video
   - name: Excise quantity configuration on items
-    status: ga
+    status: unclear
     t: 469
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "576844"
+    status_source: video
   - name: Excise journal calculation workflow
     status: unclear
     t: 369
@@ -271,7 +269,7 @@ Demos show item configuration with excise quantity, tax type and entry permissio
 | Tax bases configuration | generally available (roadmap [Calculate taxes for plastic and sugar](../features/576844.md)), demoed | [3:06](https://www.youtube.com/watch?v=Cj_n5x3gN_Y&t=186s) |
 | Entry permissions and source types | status not stated, demoed | [4:16](https://www.youtube.com/watch?v=Cj_n5x3gN_Y&t=256s) |
 | Excise duty rates on items and fixed assets | status not stated, demoed | [5:17](https://www.youtube.com/watch?v=Cj_n5x3gN_Y&t=317s) |
-| Excise quantity configuration on items | generally available (roadmap [Calculate taxes for plastic and sugar](../features/576844.md)), demoed | [7:49](https://www.youtube.com/watch?v=Cj_n5x3gN_Y&t=469s) |
+| Excise quantity configuration on items | status not stated, demoed | [7:49](https://www.youtube.com/watch?v=Cj_n5x3gN_Y&t=469s) |
 | Excise journal calculation workflow | status not stated, demoed | [6:09](https://www.youtube.com/watch?v=Cj_n5x3gN_Y&t=369s) |
 | Excise transaction logs | status not stated, demoed | [2:50](https://www.youtube.com/watch?v=Cj_n5x3gN_Y&t=170s) |
 | Parallel CBAM and EPR with excise taxes | status not stated, demoed | [8:51](https://www.youtube.com/watch?v=Cj_n5x3gN_Y&t=531s) |

@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14505",
+  "input_hash": "db4d6c0dda2695e1dfd036858332cf0f1e2a38ce306f859ff92611ec16f0b1f1",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-22T00:51:22.819Z",
+  "issues": [
+    "The summary and key points match the described validation changes. Rejecting more configurations changes behavior but does not stop extensions from compiling."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020487,
+    "changes_in_call": 6
+  }
+}

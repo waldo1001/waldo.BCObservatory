@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:21:14.707Z"
   flags: []
 generated:
-  at: "2026-10-24T00:57:10.969Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -52,6 +52,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcquality/208
 learn_toc_path:
   - Development
   - Rules, guidelines, and best practices
@@ -102,5 +104,11 @@ Start with the page that matches your problem: web service UI errors, sign-in fa
   - In the observatory: [Codeunit 150 "System Initialization"](../../../../../objects/codeunit/150.md)
 - [Replacing OnBeforeCompanyOpen and OnAfterCompanyOpen](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/compliance/apptest-onbeforecompanyopen): Describes how to replace OnBeforeCompanyOpen and OnAfterCompanyOpen events.
   - In the observatory: [Codeunit 455 "Job Queue User Handler"](../../../../../objects/codeunit/455.md)
+
+## Videos, posts and code changes
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [#208 2 AL/BC patterns: TableRelation field length and RecordRef.Open Temp parameter](../../../../../changes/bcquality/208.md) (code change): "Table relation fields shorter than their target compile cleanly but fail"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

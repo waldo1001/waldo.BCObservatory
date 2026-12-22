@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T21:13:11.962Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -109,7 +109,6 @@ links:
     - change/bcapps/9725
     - change/bcquality/125
     - change/bcquality/158
-    - change/bcquality/208
     - change/bcquality/237
     - change/bcquality/256
 learn_toc_path:
@@ -178,7 +177,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9725 [Master] - Slice 626127: [Excise Tax][VENDOR] Multiple Excise Taxes per Item](../../../../../changes/bcapps/9725.md) (code change): "New Item Excise Tax table (7415) stores multiple tax types per item"
 - [#125 knowledge(data-modeling): TableRelation delete/rename asymmetry and the xRec before-image contract](../../../../../changes/bcquality/125.md) (code change): "Owning tables must delete dependent records manually since AL lacks cascading delete"
 - [#158 3 AL/BC patterns from CURABIS's internal automated-testing training material](../../../../../changes/bcquality/158.md) (code change): "Item Ledger Entry carries the shipment's document number, not the invoice number"
-- [#208 2 AL/BC patterns: TableRelation field length and RecordRef.Open Temp parameter](../../../../../changes/bcquality/208.md) (code change): "Table relation fields shorter than their target compile cleanly but fail at runtime"
 - [#237 knowledge(data-modeling): keep business state independent of Job Queue lifetime](../../../../../changes/bcquality/237.md) (code change): "storing it on business-owned records rather than relying on Job Queue Entry existence"
 - [#256 Fixtures: make two samples comply with the sibling articles they trip](../../../../../changes/bcquality/256.md) (code change): "upgrade tag in the InitValue good sample is now registered"
 - [Debunking Myths related to Table Structure in Dynamics 365 Business Central 2026 Wave 2](../../../../../posts/duiliotacconi-com/2201.md) (community post): "field count limits (1018 fields), SQL Server 8KB record size constraints"

@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15320",
+  "input_hash": "546175bf887a5694a681d4ea18ce111299316948dd0cb9d7a73c686e3f42b9da",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-22T00:51:22.819Z",
+  "issues": [
+    "The page matches the description: the posting date cutoff in CalcRemainingCost now covers transfer entries, and a regression test was added."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020487,
+    "changes_in_call": 6
+  }
+}

@@ -6,12 +6,12 @@ summary: "Deployment of Business Central on-premises: planning, component topolo
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-22T00:52:52.275Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -349,7 +349,7 @@ narrative: generated
 
 > Deployment of Business Central on-premises: planning, component topology, installation with Setup, service account and certificate configuration, multitenant databases, and lifecycle policy. It answers questions on how to plan, install and secure an on-premises environment, with subtopics for topologies, web server, database, mobile app and updates.
 
-Path: [Business Central on-premises](../business-central-on-premises.md) > Deployment · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../business-central-on-premises.md) > Deployment · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.783Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -312,6 +312,7 @@ links:
     - video/Xc3ISQ7NAaQ
   posts:
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2182793503205531345--62a5e86030
+    - post/thinkaboutit-be/7496
     - post/yzhums-com/68956
     - post/yzhums-com/71463
     - post/yzhums-com/76268
@@ -352,7 +353,7 @@ coverage:
   learn: 25
   code: 94
   video: 2
-  blog: 4
+  blog: 5
   guideline: 0
 bc_forms:
   - 6
@@ -551,6 +552,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9133 [Master]-Project consumption: partial invoicing of non-inventory items posts negative adjustment value entry to wrong Item Ledger Entry](../../../../changes/bcapps/9133.md) (code change): "Partial invoicing of non-inventory items consumed on a project"
 - [#9182 Align Pay-to Name 2 editability with the other pay-to address fields on purchase documents](../../../../changes/bcapps/9182.md) (code change): "Pay-to Name 2 editability aligned with other pay-to address fields"
 - [Untangling Your Books: Understanding Application of Entries in Business Central](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2182793503205531345--62a5e86030.md) (community post): "customer and vendor entries typically require manual or configured auto-apply rules"
+- [Quick Tip: Business Central Update 27.3 – What’s New](../../../../posts/thinkaboutit-be/7496.md) (community post): "Payables Agent now matches purchase invoices to orders intelligently and shows confidence scores"
 - [Business Central 2025 wave 2 (BC27.1): Use the Account Payable Role Center](../../../../posts/yzhums-com/68956.md) (community post): "new Accounts Payable Administrator Role Center that consolidates purchase documents"
 - [Business Central 2026 release wave 1 (BC28): Calculate withholding taxes for vendors (Withholding Tax)](../../../../posts/yzhums-com/71463.md) (community post): "automatically calculates and withholds taxes from vendor payments"
 - [Business Central 2026 release wave 2 (BC29): Set up vendor-specific number series for self-billing invoices](../../../../posts/yzhums-com/76268.md) (community post): "Organizations can now define and assign dedicated numbering sequences per vendor"

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -210,15 +210,17 @@ links:
     - video/LDzOda1IOnE
     - video/lNASlydCidI
     - video/nMiLzdfidos
+    - video/OyXkgR5X4do
     - video/RfHVHa_Qiqk
+    - video/ytYKvn2MiGs
   posts:
     - post/aardvarklabs-blog/1609
+    - post/aardvarklabs-blog/1816
     - post/aardvarklabs-blog/1891
     - post/aardvarklabs-blog/2467
     - post/aardvarklabs-blog/2663
     - post/aardvarklabs-blog/2759
     - post/demiliani-com/13611
-    - post/demiliani-com/17710
     - post/katson-com/5556
     - post/olofsimren-com/3585
     - post/olofsimren-com/3630
@@ -229,6 +231,7 @@ links:
     - change/bcapps/11073
     - change/bcapps/12428
     - change/bcapps/15161
+    - change/bcquality/155
     - change/bcquality/246
     - change/bcquality/84
 learn_toc_path:
@@ -241,7 +244,7 @@ children:
 coverage:
   learn: 24
   code: 0
-  video: 7
+  video: 9
   blog: 10
   guideline: 0
 bc_forms: []
@@ -300,15 +303,16 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11073 Validate image content before sending to Computer Vision](../../../changes/bcapps/11073.md) (code change): "Image Analysis Management now validates image content before sending to Computer Vision"
 - [#12428 Add Copilot feature trial interface](../../../changes/bcapps/12428.md) (code change): "Added a public Copilot feature trial interface to System Application"
 - [#15161 Add GPT-6 chat deployment getters to System Application](../../../changes/bcapps/15161.md) (code change): "System Application AI SDK now exposes getter methods for GPT-6 chat deployments"
-- [#246 Expose plan guidance as a preview plugin skill](../../../changes/bcquality/246.md) (code change): "BCQuality now exposes plan guidance as a preview plugin skill"
-- [#84 Package BCQuality as an installable plugin (experiment)](../../../changes/bcquality/84.md) (code change): "packages BCQuality as an installable plugin for Copilot CLI"
+- [#155 Add read-only AL development plan guidance](../../../changes/bcquality/155.md) (code change): "al-development-plan skill requiring a development plan with optional repository context"
+- [#246 Expose plan guidance as a preview plugin skill](../../../changes/bcquality/246.md) (code change): "Expose plan guidance as a preview plugin skill"
+- [#84 Package BCQuality as an installable plugin (experiment)](../../../changes/bcquality/84.md) (code change): "Experimentally packages BCQuality as an installable plugin for Copilot CLI and Claude Code hosts"
 - [Integrating AI in Business Central: A Step-by-Step Guide](../../../posts/aardvarklabs-blog/1609.md) (community post): "building a custom AI-powered Copilot agent in Business Central that automates customer address extraction"
+- [Creating Data Driven Text with AI in Business Central](../../../posts/aardvarklabs-blog/1816.md) (community post): "build a Copilot in Business Central that generates personalized reminder text for overdue customer balances"
 - [Implementing a Multi-Step Process for AI Recommendations in Business Central](../../../posts/aardvarklabs-blog/1891.md) (community post): "build a multi-step AI-assisted process in Business Central that generates product recommendations"
 - [Enhancing Business Central with Address Validation AI](../../../posts/aardvarklabs-blog/2467.md) (community post): "Address validation using Azure OpenAI compares user-entered addresses against existing Business Central address records"
 - [Azure OpenAI in Business Central AL: Managed vs Unmanaged](../../../posts/aardvarklabs-blog/2663.md) (community post): "SetAuthorization uses your own Azure OpenAI deployment, which gives you control"
-- [Using CoPilot to Upgrade Service Notes for Invoices in Business Central AL](../../../posts/aardvarklabs-blog/2759.md) (community post): "use Copilot to automatically upgrade raw service technician notes into professional"
-- [From Chat Completions to Responses API: why Azure OpenAI’s new paradigm changes everything.](../../../posts/demiliani-com/13611.md) (community post): "Business Central's System.AI namespace currently wraps Chat Completions and provides guardrails"
-- [Copilot Quota and AI consumption in Business Central.](../../../posts/demiliani-com/17710.md) (community post): "developers can use it as a pre-flight check before calling AI models"
+- [Using CoPilot to Upgrade Service Notes for Invoices in Business Central AL](../../../posts/aardvarklabs-blog/2759.md) (community post): "automatically upgrade raw service technician notes into professional customer-facing text for invoices"
+- [From Chat Completions to Responses API: why Azure OpenAI’s new paradigm changes everything.](../../../posts/demiliani-com/13611.md) (community post): "Azure OpenAI's Responses API replaces Chat Completions as the recommended approach for new AI projects"
 - [Copilots & Agents for BC #3: The Agenda Won’t Build Itself](../../../posts/katson-com/5556.md) (community post): "AI Development Toolkit provides direct access to tables and code"
 - [Copilot Inventory Queries](../../../posts/olofsimren-com/3585.md) (community post): "Built with the Copilot capability tools Microsoft provides for AL"
 - [Copilot in Planning Parameter Worksheet](../../../posts/olofsimren-com/3630.md) (community post): "uses Copilot powered by Azure OpenAI to suggest inventory planning parameters"
@@ -316,8 +320,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Business Central AI Resources (2025 release wave 1)](../../../videos/7SSNcUMFtCw.md) (video): "ai resources; copilot; azure openai; content safety; developer tools"
 - [Business Central Under the Hood episode 1: Developing AI in Business Central](../../../videos/jdevJbGgB-k.md) (video): "Marketing text generation; Chat Copilot for Business Central; AI developer toolkit"
 - [What's New: Opening Visual Studio Code from the Web Client (2025 release wave 1)](../../../videos/LDzOda1IOnE.md) (video): "Copilot integration with symbol search"
-- [What's New: Designing and Developing Generative AI Experiences for Your Apps (2023 Release Wave 2)](../../../videos/lNASlydCidI.md) (video): "Generative AI Developer Toolkit; Prompt Dialogue Page Type; Sparkle Image Property"
+- [What's New: Designing and Developing Generative AI Experiences for Your Apps (2023 Release Wave 2)](../../../videos/lNASlydCidI.md) (video): "Generative AI Developer Toolkit; Prompt Dialogue Page Type; System Actions for Generate"
 - [What's New: AL Language (2026 release wave 1)](../../../videos/nMiLzdfidos.md) (video): "AL tools for GitHub Copilot in VS Code; Automatic diagnostic fixing with Copilot"
+- [Can you code AL with Mistral 5 Nano - Local AL AI Part 2 for Business Central](../../../videos/OyXkgR5X4do.md) (video): "Mistral 5 Nano for AL code generation; MCP configuration for AL development"
 - [Business Central Under the Hood episode 8: AI Small Language Models and Fine-tuning](../../../videos/RfHVHa_Qiqk.md) (video): "small language models; fine-tuning; model distillation; phi models"
+- [What's New: Extending Copilot Using AL Code (2024 Release Wave 1)](../../../videos/ytYKvn2MiGs.md) (video): "extending copilot using al code; function calling"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

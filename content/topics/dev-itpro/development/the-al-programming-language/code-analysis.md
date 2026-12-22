@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3ee08ce36ed002f91ed98ef858f5a1924674bfb16cf4f0159250341b35e40911
@@ -93,6 +93,7 @@ links:
     - change/al-go/2330
     - change/al-go/2331
     - change/al-go/2402
+    - change/al-go/2502
     - change/bcapps/10086
     - change/bcapps/10251
     - change/bcapps/11036
@@ -111,9 +112,9 @@ links:
     - change/bcquality/179
     - change/bcquality/180
     - change/bcquality/204
+    - change/bcquality/218
     - change/bcquality/234
     - change/bcquality/273
-    - change/bcquality/54
 learn_toc_path:
   - Development
   - The AL programming language
@@ -156,6 +157,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#2330 Emit valid SARIF URIs for AL code analysis paths containing spaces](../../../../changes/al-go/2330.md) (code change): "ProcessALCodeAnalysisLogs now properly URI-encodes file paths with spaces in SARIF output"
 - [#2331 Support trackALAlertsInGitHub for workspace compilation build path](../../../../changes/al-go/2331.md) (code change): "AL-Go now produces error log files during workspace compilation when GitHub code scanning alerts"
 - [#2402 Move Copilot review engine into AL-Go](../../../../changes/al-go/2402.md) (code change): "New SetupBCQuality action installs and filters the BCQuality plugin"
+- [#2502 Normalize warning paths using per-build repository roots](../../../../changes/al-go/2502.md) (code change): "AL1025 warnings from appearing new when paths differ between hosted and self-hosted"
 - [#10086 Make AA0194 an error in the base ruleset](../../../../changes/bcapps/10086.md) (code change): "Make AA0194 an error in the base ruleset"
 - [#10251 Ruleset hardening: promote 5 rules from Warning to Error](../../../../changes/bcapps/10251.md) (code change): "Five analyzer rules were promoted back to Error by removing their overrides"
 - [#11036 Ruleset hardening: promote four compatibility rules to Error](../../../../changes/bcapps/11036.md) (code change): "Four AL compatibility rules are promoted from warnings to errors in the ruleset"
@@ -172,11 +174,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#173 Frame app review as one standalone plugin example](../../../../changes/bcquality/173.md) (code change): "BCQuality documentation now presents the project as a general skill plugin model"
 - [#178 Separate deterministic analyzer rules from BCQuality](../../../../changes/bcquality/178.md) (code change): "Deterministic analyzer rules and their documentation are removed from BCQuality"
 - [#179 Add bounded knowledge retrieval](../../../../changes/bcquality/179.md) (code change): "Adds bounded, lossless knowledge retrieval for BCQuality review skills"
-- [#180 Normalize recoverable leaf finding ranges](../../../../changes/bcquality/180.md) (code change): "Normalize recoverable leaf finding ranges. Review findings whose primary line"
+- [#180 Normalize recoverable leaf finding ranges](../../../../changes/bcquality/180.md) (code change): "Review findings whose primary line lies inside location.range"
 - [#204 Validate composed reviews against the expected leaf worklist](../../../../changes/bcquality/204.md) (code change): "Validate composed reviews against the expected leaf worklist. The findings-report validator"
+- [#218 Harden findings-report producer constraints](../../../../changes/bcquality/218.md) (code change): "Finding IDs must match a pattern rejecting citation paths with hash fragments"
 - [#234 knowledge(ui): define per-record page outputs on every control-flow path](../../../../changes/bcquality/234.md) (code change): "page outputs assigned conditionally in OnAfterGetRecord might retain values from previous records"
 - [#273 knowledge(style): SetFilter date operands as replacement values; product name via ProductName](../../../../changes/bcquality/273.md) (code change): "Two new code style rules guide developers to use replacement values"
-- [#54 Emit human-readable domain label on review findings](../../../../changes/bcquality/54.md) (code change): "BCQuality review leaves now set an optional human-readable domain label"
 - [AL Language extension for Microsoft Dynamics 365 Business Central version 16.2.1869542 (New version)](../../../../posts/gerardorenteria-blog/11565.md) (community post): "Analyzer rule additions validate field classifications (AS0138, AS0139, PTE0026)"
 - [BC Code Intelligence: Your New VS Code AI Development Partner](../../../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122.md) (community post): "code quality; performance optimization; security; testing; alguidelines"
 - [Introducing ALCops — LinterCop's Next Chapter](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-introducing-alcops--dd54d0b34f.md) (community post): "splits code analysis into six domain-specific analyzers"

@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/13055",
+  "input_hash": "a061f9a5504a39f7e98157805f1f693457a60c15e2bb4a2f496881fe2c1da7e3",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-22T00:51:30.498Z",
+  "issues": [
+    "Summary oversimplified the second condition: it applies only when users still sign in, Email Monitoring is on, and for 14 days the setup was not saved and no item-availability checks were made."
+  ],
+  "applied": [
+    "summary rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025795,
+    "changes_in_call": 6
+  }
+}

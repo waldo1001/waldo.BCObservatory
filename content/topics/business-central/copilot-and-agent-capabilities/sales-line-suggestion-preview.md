@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.255Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -45,6 +45,7 @@ links:
     - video/_1LhwG2ZgFw
     - video/cZCSi6khZFo
     - video/qmGxeq5FJis
+    - video/qP0id91bIlA
   posts:
     - post/yzhums-com/68672
   guidelines: []
@@ -63,7 +64,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 3
+  video: 4
   blog: 1
   guideline: 0
 bc_forms: []
@@ -115,5 +116,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Sales Lines Suggestions with Copilot (2024 release wave 1)](../../../videos/_1LhwG2ZgFw.md) (video): "Sales line suggestions; copilot; keyword extraction; context understanding"
 - [Introducing: Sales Lines Suggestions with Copilot ( 2024 release wave 1)](../../../videos/cZCSi6khZFo.md) (video): "Sales Line Suggestion with Copilot; Item Search via Attributes and Catalog"
 - [Create Sales Lines with Copilot in Dynamics 365 Business Central (2024)](../../../videos/qmGxeq5FJis.md) (video): "Create Sales Lines with Copilot in Dynamics 365 Business Central"
+- [What's New: Designing Generative AI Experiences (2024 Release Wave 1)](../../../videos/qP0id91bIlA.md) (video): "Suggest sales lines with Copilot; Output mode regeneration"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

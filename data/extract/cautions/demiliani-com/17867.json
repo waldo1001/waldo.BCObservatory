@@ -1,0 +1,35 @@
+{
+  "item_id": "blog/demiliani-com/17867",
+  "page_id": "post/demiliani-com/17867",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "warning",
+      "quote": "Skill content is untrusted input. Connecting a server doesn't make its skills authoritative.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "warning",
+      "quote": "Digests are not trust. They are unsigned and come from the same server as the content.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "warning",
+      "quote": "A skill guides the agent but it does not enforce anything.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.007572,
+    "posts_in_call": 2
+  }
+}

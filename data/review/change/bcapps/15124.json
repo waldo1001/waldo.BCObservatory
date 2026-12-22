@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15124",
+  "input_hash": "51619a05b4a8d0ceca24d135298beb7c0e02bcb764898ae3fa0112fd1ec82832",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-22T00:51:22.819Z",
+  "issues": [
+    "The page matches the description: the Reserve field is now validated, and the special-order exception is limited to the linked Sales Line."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.020487,
+    "changes_in_call": 6
+  }
+}

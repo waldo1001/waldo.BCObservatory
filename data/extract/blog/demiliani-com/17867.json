@@ -5,7 +5,7 @@
   "source": "demiliani-com",
   "published_at": "2026-12-21T13:43:34.000Z",
   "words": 2083,
-  "summary": "Skills over MCP is a protocol extension that bundles instructions and know-how with MCP tools, allowing agents to understand not just what tools exist but how to use them correctly within a company's specific business rules. The post explains the SEP-2640 specification, its three core methods (skills/list, skills/get, resources/directory/read), security considerations, and shows a .NET implementation example for Dynamics 365 Business Central.",
+  "summary": "SEP-2640, the Skills Extension over MCP, lets an MCP server publish Agent Skills as resources under the skill:// scheme. It adds three methods (skills/list, skills/get and resources/directory/read) and sets security rules, such as SHA-256 checks and content-bound user approval. The post suggests how a Business Central MCP server could ship company posting rules as skills, and shows a .NET server and client built with the experimental skills package in SDK 2.4.0.",
   "key_points": [
     "Skills are YAML-frontmattered markdown files paired with references and assets that capture company-specific know-how for using generic tools",
     "The extension rides on MCP Resources using the skill:// scheme and adds three methods for discovery, direct lookup, and reading",

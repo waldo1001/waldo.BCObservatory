@@ -14,7 +14,7 @@
     "Token Generation tracking enables retry on 401 when another company replaced the token",
     "Upgrade copies most recent token and marks companies to retain access"
   ],
-  "change_kind": "feature",
+  "change_kind": "fix",
   "behavior_change": true,
   "breaking": false,
   "obsoletions": [],

@@ -12,7 +12,7 @@ review:
   at: "2026-12-19T01:06:32.003Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -403,6 +403,7 @@ links:
     - post/gerardorenteria-blog/13675
     - post/gerardorenteria-blog/14469
     - post/gerardorenteria-blog/1968
+    - post/jeremyvyska-com/https-jeremyvyska-com-2025-08-18-from-ai-skeptic-to-believer-in-5-days--f2ff9c874f
     - post/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122
     - post/jeremyvyska-com/https-jeremyvyska-com-2025-10-22-introducing-nubimancy-where-fantasy-storytelling-meets-real-busines--aa3832556d
     - post/jeremyvyska-com/https-jeremyvyska-com-2026-03-01-agentic-development-training-spring-summer-2026--c7a78a86a6
@@ -447,7 +448,7 @@ coverage:
   learn: 524
   code: 78
   video: 1
-  blog: 11
+  blog: 12
   guideline: 0
 bc_forms:
   - 16
@@ -613,6 +614,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [📝 Adding Notes to Financial Report Lines 📊](../../posts/gerardorenteria-blog/13675.md) (community post): "AL extension adds line-level notes to financial reports; new fields added"
 - [GIT](../../posts/gerardorenteria-blog/14469.md) (community post): "git; version control; git releases; development tools"
 - [Visual Studio Code – versions](../../posts/gerardorenteria-blog/1968.md) (community post): "vs code; agents; copilot; ai; chat; editor; version history; development tools"
+- [From AI Skeptic to Believer in 90 Days](../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-08-18-from-ai-skeptic-to-believer-in-5-days--f2ff9c874f.md) (community post): "building a full BC TechDays demo on Job Queue Parallelization in 5 days using only prompts"
 - [BC Code Intelligence: Your New VS Code AI Development Partner](../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122.md) (community post): "AI-assisted development through 14 specialized domain experts, structured methodologies"
 - [Introducing Nubimancy: Where Fantasy Storytelling Meets Real Business Central Development](../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-10-22-introducing-nubimancy-where-fantasy-storytelling-meets-real-busines--aa3832556d.md) (community post): "real Business Central development, creating a fully functional BC partner ecosystem"
 - [Agentic Development Training Spring/Summer 2026](../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-03-01-agentic-development-training-spring-summer-2026--c7a78a86a6.md) (community post): "developers need workflows built for BC agentic development workflows rather than generic"

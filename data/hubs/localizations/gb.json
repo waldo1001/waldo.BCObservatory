@@ -1,72 +1,72 @@
 {
   "country": "GB",
   "version": "29",
-  "input_hash": "961a2fa6f0a3d3969319a483f7e51df43f07081f81d17eed9556151073513e1e",
-  "summary": "United Kingdom (GB) localization for Business Central 29. It covers Making Tax Digital VAT return submission to HMRC with fraud prevention headers, GovTalk and EC Sales List reporting, reverse charge VAT, UK postcode lookup, VAT audit and GB document reports, APACS checks, Intrastat and statutory company information.",
-  "overview": "The UK layer adds a large set of own objects. The Making Tax Digital (MTD) objects (codeunits 10530 to 10541, MTD liability, payment and return details tables and pages, a fraud prevention control add-in) let users retrieve VAT obligations, submit VAT returns to HMRC, and view payments and liabilities. Learn documents this in \"Making Tax Digital - Submitting VAT Returns\" and \"Send Fraud Prevention Data in the UK\". GovTalk codeunits and the EC Sales List XML submission sit beside it and extend W1 objects such as table 747 \"VAT Report Archive\", report 130 \"EC Sales List\" and table 362 \"ECSL VAT Report Line\".\n\nOther local features are reverse charge VAT (fields on items, sales and purchase lines, setup tables, and Sales-Post), a posting date check, VAT audit export, and GB layouts of sales, purchase, reminder and fixed asset reports. Company Information gains statutory fields (registered name, address, branch number, supplementary VAT registration number). The Intrastat journal batch gains Arrivals Reported and Dispatches Reported fields, and a Learn page describes Brexit-related setup such as EORI numbers, the supplementary VAT registration number and Intrastat reporting.\n\nAddress entry is supported by postcode lookup. A GetAddress.io service and an Ideal Postcodes (IPC) provider are wired into many card pages through added procedures such as ShowPostcodeLookup and CopyAutocompleteFields. Learn pages cover the Ideal Postcodes extension and its setup, checks for APACS, remittance advice, VAT reports, depreciation with accounting periods, and the posting date warning.",
+  "input_hash": "64f5d9dacd7eda781ae071e7b06352e5db442e9b05e4f1ff35b33fd899801bc3",
+  "summary": "United Kingdom (GB) localization covering Making Tax Digital VAT returns to HMRC with fraud prevention headers, GovTalk and EC Sales List submission, reverse charge VAT, UK postcode lookup, VAT audit reports, APACS checks, BACS tables, UK-format sales and purchase documents, and Intrastat and fixed asset depreciation changes.",
+  "overview": "The UK layer is centred on VAT compliance. Making Tax Digital is built from \\\"MTD\\\" codeunits (10530 to 10541) for returns, periods, OAuth 2.0 and fraud prevention headers, with tables for liabilities, payments and return details, and a control add-in that collects web client headers. GovTalk codeunits handle HMRC message submission and EC Sales List XML, supported by changes to table 747 \\\"VAT Report Archive\\\", report 130 \\\"EC Sales List\\\" and table 362 \\\"ECSL VAT Report Line\\\". Learn documents MTD, fraud prevention data, VAT audit and VAT reports.\\n\\nReverse charge VAT adds fields on items, setup tables, document lines and posted lines, plus checks in Sales-Post and warnings on sales and purchase lines. Company Information gains statutory and registered-address fields, and Learn covers the Brexit-related EORI and supplementary VAT number setup. Postcode lookup is delivered through GetAddress.io and Ideal Postcodes (IPC) providers, with page extensions on address cards such as customer, vendor, contact, employee and location.\\n\\nOther local items include GB sales, purchase, reminder and finance charge report layouts, BACS tables, a Check Preview GB page for APACS checks, a Posting Date Check for the posting date warning, Intrastat GB export codeunits, and FA projected value reports using accounting periods.",
   "key_points": [
-    "Making Tax Digital: retrieve VAT obligations, submit VAT returns to HMRC, view payments and liabilities, with an OAuth 2.0 connection and fraud prevention headers.",
-    "GovTalk and EC Sales List XML submission, with new fields and events on VAT Report Archive, EC Sales List and ECSL VAT Report Line.",
-    "Reverse charge VAT: Reverse Charge Applies on items and item templates, Reverse Charge Item on sales and purchase lines, Reverse Charge on sales lines and posted sales and purchase lines, threshold fields on General Ledger Setup, and setup fields for the posting group, domestic customers and vendors, and invoice wording.",
-    "Postcode lookup through GetAddress.io and Ideal Postcodes on customer, vendor, contact, employee, bank, location and resource pages.",
-    "Statutory information on Company Information: registered name and address, branch number, contact name and supplementary VAT registration number.",
-    "GB report layouts for sales, purchase, reminder and fixed asset documents, plus VAT audit CSV exports and APACS check preview.",
-    "Posting date check on sales and purchase posting, and Intrastat GB export extension with Arrivals and Dispatches Reported flags.",
-    "BACS ledger entry and register tables, and UK depreciation using accounting periods."
+    "Making Tax Digital: retrieve VAT obligations, submit returns, view payments and liabilities, OAuth 2.0 connection to HMRC",
+    "Fraud prevention headers for MTD requests, via a web client headers control add-in and header tables",
+    "GovTalk and EC Sales List XML submission, with extra fields and events on VAT Report Archive and ECSL lines",
+    "Reverse charge VAT: Reverse Charge Applies on items, threshold and domestic customer/vendor setup, line-level checks",
+    "Statutory fields on Company Information (registered name, address, supplementary VAT number, branch number)",
+    "UK postcode address lookup via GetAddress.io and Ideal Postcodes, hooked into most address cards",
+    "VAT audit CSV exports, day book VAT reports, APACS check printing, remittance advice",
+    "Posting Date Check warning and straight-line depreciation by accounting period"
   ],
   "areas": [
     {
       "area": "Finance",
-      "what": "Holds the GovTalk and HMRC submission codeunits, EC Sales List XML creation and submission, VAT audit and reverse charge VAT logic, and GB report helpers. W1 objects get events and procedures: table 747 \"VAT Report Archive\" (archive and download of messages), report 130 \"EC Sales List\" (XML creation), table 362 \"ECSL VAT Report Line\" and codeunit 140 \"EC Sales List Suggest Lines\".",
-      "why": "Learn describes VAT audit and VAT report printing for UK compliance and the reverse charge setup.",
+      "what": "Adds the GovTalk submission stack, EC Sales List XML creation and submission, VAT audit export, and reverse charge VAT logic. W1 VAT report archive, ECSL line, EC Sales List report and VAT report request page get new fields, events and procedures.",
+      "why": "Learn describes VAT audit reports exporting customers, vendors and VAT entries as CSV, and reverse charge VAT to prevent Missing Trader fraud.",
       "objects": [
-        "codeunit/10544",
-        "codeunit/10549",
-        "codeunit/10525",
-        "codeunit/10519",
         "table/747",
         "report/130",
         "table/362",
-        "codeunit/10520"
+        "codeunit/10544",
+        "codeunit/10549",
+        "codeunit/10519",
+        "codeunit/10525",
+        "report/742"
       ]
     },
     {
       "area": "Foundation",
-      "what": "Adds postcode lookup with GetAddress.io and Ideal Postcodes providers, configuration and search pages, and page extensions on address cards. Table 79 \"Company Information\" gets statutory fields such as registered name and address, branch number and supplementary VAT registration number.",
-      "why": "Learn documents the Ideal Postcodes extension and its setup, and the Statutory FastTab for UK legal requirements.",
+      "what": "Adds UK postcode lookup with GetAddress.io and IPC providers, configuration and search pages, and page extensions on address cards. Company Information gets statutory, registered-address and supplementary VAT fields.",
+      "why": "Learn explains the Ideal Postcodes extension and the Statutory FastTab required for UK legal information.",
       "objects": [
         "table/79",
         "page/1",
-        "codeunit/9099",
-        "codeunit/9400",
-        "page/9400",
-        "page/10500",
         "codeunit/9092",
-        "page/9142"
+        "codeunit/9400",
+        "codeunit/10500",
+        "page/10500",
+        "page/9400",
+        "pageextension/9403"
       ]
     },
     {
       "area": "(no namespace)",
-      "what": "Contains the Making Tax Digital feature: submit, validate and receive codeunits, OAuth 2.0 management, liability, payment and return details tables and pages, fraud prevention header tables and a web client control add-in, and permission sets.",
-      "why": "Learn explains electronic VAT return submission to HMRC and the fraud prevention data sent with it.",
+      "what": "Contains the Making Tax Digital implementation: submission, validation, period retrieval, OAuth 2.0, fraud prevention headers, plus tables and pages for liabilities, payments and return details.",
+      "why": "Learn documents MTD VAT return submission to HMRC and the fraud prevention headers sent with API requests.",
       "objects": [
         "codeunit/10530",
         "codeunit/10532",
         "codeunit/10531",
         "codeunit/10538",
         "codeunit/10541",
-        "controladdin/mtd web client fp headers",
         "table/10530",
-        "page/10532"
+        "table/10531",
+        "controladdin/mtd web client fp headers"
       ]
     },
     {
       "area": "Sales",
-      "what": "Adds reverse charge fields to sales lines and posted lines, setup fields on Sales & Receivables Setup, and a reverse charge check in Sales-Post. Adds GB layouts for quote, order confirmation, invoice, credit memo and blanket order, and a finance charge interest rate table.",
-      "why": null,
+      "what": "Adds reverse charge fields to sales setup and to sales, invoice and credit memo lines, with a check in Sales-Post. Provides GB-format quote, order, invoice, credit memo and blanket order reports, and reminder and finance charge extensions.",
+      "why": "Learn describes reverse charge VAT setup with Domestic Customers and Invoice Wording.",
       "objects": [
-        "table/37",
         "table/311",
+        "table/37",
         "codeunit/80",
         "table/113",
         "table/115",
@@ -77,28 +77,28 @@
     },
     {
       "area": "Purchases",
-      "what": "Adds reverse charge and domestic vendor settings, an Invoice Receipt Date on purchase headers and vendor ledger entries, an Exclude from Pmt. Pract. Rep. flag on vendors, and GB purchase document reports.",
+      "what": "Adds reverse charge and domestic vendor fields, Invoice Receipt Date, and an Exclude from Pmt. Pract. Rep. flag on vendors. Provides GB purchase order, invoice, credit memo and blanket order reports.",
       "why": null,
       "objects": [
-        "table/39",
         "table/312",
-        "table/38",
-        "table/25",
+        "table/39",
         "table/23",
+        "table/25",
+        "table/38",
         "table/288",
-        "report/10577",
-        "report/10576"
+        "report/10576",
+        "report/10577"
       ]
     },
     {
       "area": "Inventory",
-      "what": "Adds a Reverse Charge Applies flag to items and templates, Shipment Method Code on item entries, Freight/Insurance on item charges, and Intrastat GB management and export extension codeunits with reported flags on the journal batch.",
-      "why": "Learn covers Intrastat reporting and the Brexit changes.",
+      "what": "Adds Intrastat GB management and export codeunits, Reverse Charge Applies on items and templates, and Shipment Method Code on item entries. Intrastat batches get reported flags.",
+      "why": "Learn on Brexit impact covers Intrastat reporting and Northern Ireland trade setup.",
       "objects": [
-        "table/27",
-        "table/1382",
         "codeunit/10501",
         "codeunit/10502",
+        "table/27",
+        "table/1382",
         "table/262",
         "table/32",
         "table/5800",
@@ -107,22 +107,21 @@
     },
     {
       "area": "Bank",
-      "what": "Adds BACS ledger entry and register tables, a Check Preview GB page, an employee balancing helper on the Check report, and a Reconciled field on bank reconciliation lines.",
-      "why": "Learn describes printing APACS checks from payment journals.",
+      "what": "Adds BACS ledger entry and register tables, a Check Preview GB page and changes to the Check report for APACS check printing. Bank reconciliation lines get a Reconciled field.",
+      "why": "Learn describes printing checks to the APACS specification from payment journals.",
       "objects": [
         "table/10550",
         "table/10551",
         "page/10510",
         "report/1401",
         "table/274",
-        "page/370",
-        "reportextension/10582"
+        "page/370"
       ]
     },
     {
       "area": "FixedAssets",
-      "what": "Changes depreciation calculation and the FA depreciation book, and extends the projected value report to use accounting periods.",
-      "why": "Learn describes straight-line depreciation over up to 13 accounting periods.",
+      "what": "Changes depreciation calculation and FA depreciation book to support straight-line depreciation by accounting period, with a projected value report extension.",
+      "why": "Learn explains defining up to 13 accounting periods for UK straight-line depreciation.",
       "objects": [
         "codeunit/5616",
         "table/5612",
@@ -131,17 +130,17 @@
     },
     {
       "area": "SalesPurch",
-      "what": "Adds the Posting Date Check codeunit and extends the sales and purchase setup tables for the posting date warning.",
-      "why": "Learn describes a confirmation when the posting date differs from the work date.",
+      "what": "Adds the Posting Date Check codeunit and setup extensions on sales and purchase setup for the posting date warning.",
+      "why": "Learn describes the Posting Date Check on Posting toggle that warns when the posting date differs from the work date.",
       "objects": [
         "codeunit/10504",
-        "tableextension/10510",
-        "tableextension/10511"
+        "tableextension/10511",
+        "tableextension/10510"
       ]
     },
     {
       "area": "CashFlow",
-      "what": "Adds a report extension and changes to the Cash Flow Dimensions - Detail report.",
+      "what": "Report extension and change to the Cash Flow Dimensions - Detail report for the UK layout.",
       "why": null,
       "objects": [
         "report/852",
@@ -150,7 +149,7 @@
     },
     {
       "area": "CRM",
-      "what": "Contact and alternative address cards get postcode lookup procedures.",
+      "what": "Contact and alternate address cards get postcode lookup procedures.",
       "why": null,
       "objects": [
         "page/5050",
@@ -159,8 +158,8 @@
     },
     {
       "area": "FixedAsset",
-      "what": "Adds UK FA - Projected Value reports, including a GB layout.",
-      "why": "Learn covers depreciation with accounting periods using the FA - Projected Value report.",
+      "what": "Adds the FA - Projected Value report and a GB variant.",
+      "why": "Learn covers the FA - Projected Value report for UK depreciation by accounting period.",
       "objects": [
         "report/10560",
         "report/10605"
@@ -168,7 +167,7 @@
     },
     {
       "area": "Projects",
-      "what": "The resource card gets postcode lookup, and job ledger entries get a Shipment Method Code field.",
+      "what": "Resource Card gets postcode lookup and Job Ledger Entry gets Shipment Method Code.",
       "why": null,
       "objects": [
         "page/76",
@@ -177,7 +176,7 @@
     },
     {
       "area": "Security",
-      "what": "Changes the LOCAL and LOCAL READ permission sets to cover the UK objects.",
+      "what": "Changes the LOCAL and LOCAL READ permission sets for UK objects.",
       "why": null,
       "objects": [
         "permissionset/1001",
@@ -186,7 +185,7 @@
     },
     {
       "area": "ExpenseAgent",
-      "what": "Adds an expense event subscriber for the UK.",
+      "what": "Adds a GB expense event subscriber.",
       "why": null,
       "objects": [
         "codeunit/6921"
@@ -194,7 +193,7 @@
     },
     {
       "area": "HumanResources",
-      "what": "The employee card gets postcode lookup procedures.",
+      "what": "Employee Card gets postcode lookup procedures.",
       "why": null,
       "objects": [
         "page/5200"
@@ -202,7 +201,7 @@
     },
     {
       "area": "RoleCenters",
-      "what": "Adds a procedure to the role center selector to set up the role center overview after login.",
+      "what": "Role center selector gets a procedure to set up the role center overview after login.",
       "why": null,
       "objects": [
         "codeunit/1485"
@@ -210,7 +209,7 @@
     },
     {
       "area": "Utilities",
-      "what": "Adds the Local Application Management codeunit.",
+      "what": "Adds Local Application Management codeunit.",
       "why": null,
       "objects": [
         "codeunit/10529"
@@ -218,8 +217,8 @@
     },
     {
       "area": "VATReporting",
-      "what": "Extends the VAT Statement page for UK VAT reporting.",
-      "why": "Learn covers UK VAT reports and VAT return submission.",
+      "what": "Page extension on the VAT Statement page.",
+      "why": null,
       "objects": [
         "pageextension/10548"
       ]
@@ -227,27 +226,26 @@
   ],
   "learn_pages_used": 15,
   "prompt_version": 2,
-  "at": "2026-11-30T11:04:17.272Z",
+  "at": "2026-12-22T00:43:40.622Z",
   "llm": {
     "model": "claude-sonnet-5-5",
-    "cached": true,
-    "cost_usd": null
+    "cached": false,
+    "cost_usd": 0.13495600000000002
   },
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-11-30T11:04:18.435Z",
+    "at": "2026-12-22T00:44:18.506Z",
     "verdict": "fix",
     "issues": [
-      "Overview calls the GovTalk codeunits 'older'; the input gives no basis for that, so the word was removed.",
-      "Overview says 'Brexit-related setup are also adjusted'; the code shows no Brexit-specific setup changes. Brexit is only covered by a Learn page (EORI, supplementary VAT registration number, Intrastat). The sentence was rewritten to say that.",
-      "Key point 3 says sales and purchase lines both get 'Reverse Charge' fields. Purchase Line (table 39) only adds 'Reverse Charge Item'. 'Reverse Charge' is on Sales Line and the posted sales and purchase invoice and credit memo lines. The threshold fields sit on General Ledger Setup."
+      "Overview calls the GovTalk codeunits 'Older'. The input does not support this: none of the objects are marked obsolete (objects_obsoleted is 0). The word was removed.",
+      "Minor: key point 3 says VAT Report Archive and ECSL lines both get 'extra fields and events'. Only table 747 gets events; table 362 gets fields only. Acceptable as written.",
+      "Minor: the Learn topic on Copy VAT Setup to Jnl. Lines is not mentioned. This is not required."
     ],
-    "input_hash": "961a2fa6f0a3d3969319a483f7e51df43f07081f81d17eed9556151073513e1e",
-    "cost_usd": null,
+    "input_hash": "64f5d9dacd7eda781ae071e7b06352e5db442e9b05e4f1ff35b33fd899801bc3",
+    "cost_usd": 0.2333308,
     "applied": [
-      "overview",
-      "key_points"
+      "overview"
     ],
     "rejected_edits": []
   }

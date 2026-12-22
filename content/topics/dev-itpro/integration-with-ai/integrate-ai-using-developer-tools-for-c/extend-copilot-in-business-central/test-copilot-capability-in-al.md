@@ -12,7 +12,7 @@ review:
   at: "2026-10-06T15:20:37.921Z"
   flags: []
 generated:
-  at: "2026-11-16T01:00:02.006Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -73,8 +73,7 @@ links:
   topics:
     - topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central
   localizations: []
-  videos:
-    - video/eA7CENx7se0
+  videos: []
   posts: []
   guidelines: []
   changes:
@@ -90,7 +89,7 @@ children: []
 coverage:
   learn: 6
   code: 0
-  video: 1
+  video: 0
   blog: 0
   guideline: 0
 bc_forms: []
@@ -138,6 +137,5 @@ Start with the overview, then read Evaluation and Datasets for the framework and
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#13172 Export structured AI eval run data](../../../../../changes/bcapps/13172.md) (code change): "Export structured AI eval run data. AI Eval run data can now be exported"
-- [What's New: Testing Copilot in Business Central (2024 release wave 2)](../../../../../videos/eA7CENx7se0.md) (video): "Testing Copilot in Business Central; Copilot Test Toolkit"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -2,7 +2,7 @@
 id: localization/cz
 type: localization
 title: Czech (CZ)
-summary: Czech (CZ) localization of Business Central 29. It covers VAT date and VAT statements, corrections posting, cash desk, banking documents (payment orders, bank statements), advance payments, compensation, fixed assets tax depreciation, Intrastat, unreliable payer checks and Czech output documents. Use it for questions on what the Czech layer adds to W1.
+summary: Czech (CZ) localization of Business Central 29. It covers VAT date and statements, corrections posting, cash desk, banking documents, advance payments, Czech fixed asset depreciation, Intrastat, unreliable payer and ARES lookup, compensation, and statutory reports. It answers how Czech legal requirements map to objects.
 tier: official
 language: en
 tags:
@@ -11,20 +11,20 @@ tags:
 review:
   state: reviewed
   by: opus
-  at: "2026-11-25T00:55:37.790Z"
+  at: "2026-12-22T00:43:59.341Z"
   flags: []
 generated:
-  at: "2026-12-19T00:56:19.186Z"
+  at: "2026-12-22T00:45:36.607Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: a9e0b5565a2b5bf3b9d06319f9bea98bc576a18c82fbcfe8b8808e716ad644e1
+  input_hash: fcd3e78711b7fbe11108292b60a5cc572fac0c71e6477af8fa52c8d55a577ef6
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-cz
     date: null
-    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
+    commit: 4b5f348fc7f7c656984e244ab3c225709bad3de0
     t: null
     quote: null
 links:
@@ -48,7 +48,7 @@ links:
 country: CZ
 version: "29"
 w1_version: "29"
-added_objects: 1782
+added_objects: 1783
 replaced_objects: 8
 removed_objects: 0
 added_fields: 6
@@ -58,36 +58,36 @@ learn_folder: LocalFunctionality/Czech
 
 # Czech (CZ)
 
-> Czech (CZ) localization of Business Central 29. It covers VAT date and VAT statements, corrections posting, cash desk, banking documents (payment orders, bank statements), advance payments, compensation, fixed assets tax depreciation, Intrastat, unreliable payer checks and Czech output documents. Use it for questions on what the Czech layer adds to W1.
+> Czech (CZ) localization of Business Central 29. It covers VAT date and statements, corrections posting, cash desk, banking documents, advance payments, Czech fixed asset depreciation, Intrastat, unreliable payer and ARES lookup, compensation, and statutory reports. It answers how Czech legal requirements map to objects.
 
 BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/czech-republic.md) · narrative reviewed (checked by Opus)
 
 ## Overview
 
-The Czech layer is large: 1790 objects, nearly all new. Only a few W1 tables and one codeunit are changed or replaced. It is split into extension-style packs, marked by suffix. CZL is the Core pack, CZA the Advanced pack, CZZ Advance Payments, CZP Cash Desk, CZB Banking Documents, CZF Fixed Assets and CZC Compensation. Many codeunits are named "Handler", which suggests the packs attach to W1 behavior through event subscribers. Table and page extensions add Czech fields. The code summary lists only 6 added fields on W1 tables (for example on "VAT Posting Setup", "Payment Buffer" and "Bank Statement Matching Buffer"). It lists no new events or procedures.
+The Czech layer is delivered as several extensions, recognizable by object suffixes: CZL (Core pack), CZA (Advanced pack), CZZ (Advance Payments), CZP (Cash Desk), CZB (Banking Documents), CZC (Compensation), CZF (Fixed assets) and CZ (Intrastat). Almost all of it is new objects: about 1,780 own objects, with few changes to W1 objects. It consists mainly of table and page extensions, event-handler codeunits ("... Handler CZL"), new reports and permission sets for each pack. Only 6 fields are added to W1 tables (for example on VAT Posting Setup, Payment Buffer and Bank Statement Matching Buffer), and no events or procedures are added.
 
-The Core pack covers the VAT date and VAT periods, VAT statements and their XML export, the VAT control report, reverse charge, unreliable payer checks, ARES registration lookup, statutory company information, corrections posting (red storno), VAT exchange rate, sales credit memo types and many Czech output document reports. The Advanced pack adds general ledger entries application, automatic creation and update of dimensions, posting groups in transfer orders, extra fields on item ledger entries and value entries, and general product posting groups taken from stockkeeping units. Separate packs cover cash desk, banking documents, advance letters, compensation and Czech fixed assets, each with its own permission sets.
+Functionally, the Core pack covers VAT date and VAT periods, VAT statements and export, VAT control report, reverse charge, unreliable payer checks, VAT currency factor, corrections posting (red storno), statutory company information, user setup extensions and Czech output document layouts. The Advanced pack adds inventory features such as posting groups in transfer orders and Gen. Prod. Posting Group from SKU. The other packs add Czech cash desk, bank payment orders and statements, sales and purchase advance letters, offsetting of receivables and payables, and tax depreciation of fixed assets.
 
-Learn documents these features on pages such as the Core Localization Base Pack, Cash Desk, Banking Documents, Advance Payments and the Czech local functionality series (VAT statement, Intrastat, Fixed assets, Inventory, Unreliable payer). The same series covers VIES and Statutory Statements.
+Learn documents these under "Czech local functionality" pages and under the extension pages (Core Localization Base Pack, Cash Desk, Banking Documents, Advance Payments, Compensation).
 
 ## Key points
 
-- VAT date, VAT periods and the VAT statement (including XML export and supplementary statement) with Czech statutory reporting setup, plus separate VIES reporting.
-- Corrections posting (red storno) with Check Posting Debit/Credit setup and a Correction field in journals.
-- Cash Desk pack: cash documents for receipts and withdrawals, cash desk cases, reconciliation, approval, release and posting.
-- Banking Documents pack: payment orders and bank statements with import, export, SEPA export and matching.
-- Advance Payments pack: sales and purchase advance letters, VAT documents, foreign currency advances and control reports.
-- Fixed assets: tax depreciation groups, depreciation holidays, two-step acquisition, extended posting groups, classification codes, location and responsible history.
-- Unreliable payer checks on purchase documents, ARES registration lookup, and reverse charge with limit monitoring.
-- Inventory: Intrastat for CZ, inventory movement templates, posting groups in transfer orders, inventory operations documents and Czech output reports.
+- VAT date, VAT periods and VAT statements: dedicated VAT date handling, statement calculation and XML export (DPHDP3), supplementary VAT statement, VIES and VAT control report.
+- Corrections posting (red storno) and sales credit memo types (corrective tax document, internal correction, insolvency) for Czech accounting and VAT rules.
+- Cash Desk (CZP): cash documents for receipts and withdrawals, cash desk cases, release, posting, printing, approvals and reconciliation.
+- Banking Documents (CZB): payment orders and bank statements with import and export, SEPA export and matching of payments.
+- Advance Payments (CZZ): sales and purchase advance letters, VAT documents, closing letters and foreign currency revaluation.
+- Fixed assets (CZF): tax depreciation groups, depreciation holidays, two-step acquisition, classification codes and location/responsible history.
+- Unreliable payer service, ARES registration lookup, and CNB exchange rate download.
+- Inventory: Intrastat enhancements, inventory movement templates, posting groups in transfer orders, inventory operations documents; Compensation (CZC) offsets receivables and payables.
 
-Narrative written by Sonnet from the code diff and 60 Learn page summaries. In numbers: Czech (CZ) localization of Business Central in BC29: 1782 objects of its own, 8 W1 objects changed (6 fields and 0 events added). From the code; country apps outside the Base Application are not included yet.
+Narrative written by Sonnet from the code diff and 60 Learn page summaries. In numbers: Czech (CZ) localization of Business Central in BC29: 1783 objects of its own, 8 W1 objects changed (6 fields and 0 events added). From the code; country apps outside the Base Application are not included yet.
 
 ## By area
 
 | Area | W1 objects changed | Own objects | Fields added |
 |---|---|---|---|
-| [Finance](#finance) | 2 | 775 | 2 |
+| [Finance](#finance) | 2 | 776 | 2 |
 | [Inventory](#inventory) | 1 | 314 | 0 |
 | [Bank](#bank) | 2 | 130 | 3 |
 | [(no namespace)](#no-namespace) | 0 | 124 | 0 |
@@ -104,7 +104,7 @@ Narrative written by Sonnet from the code diff and 60 Learn page summaries. In n
 | [CRM](#crm) | 0 | 5 | 0 |
 | [Environment](#environment) | 0 | 5 | 0 |
 | [HumanResources](#humanresources) | 0 | 5 | 0 |
-| [Upgrade](#upgrade) | 1 | 4 | 0 |
+| Upgrade | 1 | 4 | 0 |
 | [Manufacturing](#manufacturing) | 0 | 4 | 0 |
 | Microsoft | 0 | 3 | 0 |
 | [Automation](#automation) | 0 | 2 | 0 |
@@ -115,189 +115,179 @@ Narrative written by Sonnet from the code diff and 60 Learn page summaries. In n
 
 ### Finance
 
-The largest area (777 objects). It holds the VAT date and VAT statement logic, VAT LCY correction, corrections posting, CNB exchange rate import, registration number management and the whole Cash Desk (CZP) pack. It also holds the Advance Payments (CZZ) handlers. W1 "Detailed CV Ledg. Entry Buffer" gets a non-deductible VAT field.
+The largest area. It holds VAT date and VAT statement calculation and export, replace VAT period, corrections posting, VAT LCY correction, alternative customer VAT registration, cash desk (CZP) documents and posting, CNB exchange rates, statutory reporting and registration number lookup. Mostly new tables, pages, reports and handler codeunits, plus one field on the Detailed CV Ledg. Entry Buffer.
 
-Why: Learn explains the VAT date, VAT statement, corrections posting and cash desk requirements for Czech legislation.
+Why: Czech VAT law requires a tax date separate from posting date, VAT statements and a supplementary statement, and accounting law requires corrections posting and cash desk handling.
 
-Objects: [codeunit/11723 "VAT Statement Calculation CZL"](../objects/codeunit/11723-cz.md) (own), [codeunit/11742 "VAT Date Handler CZL"](../objects/codeunit/11742-cz.md) (own), [codeunit/11796 "Corrections Posting Mgt. CZL"](../objects/codeunit/11796-cz.md) (own), [codeunit/11720 "Replace VAT Period Mgt. CZL"](../objects/codeunit/11720-cz.md) (own), [codeunit/11724 "Cash Desk Management CZP"](../objects/codeunit/11724-cz.md) (own), [codeunit/11729 "Cash Document-Post CZP"](../objects/codeunit/11729-cz.md) (own), [codeunit/11731 "Alt. Cust. VAT Reg. Orch. CZZ"](../objects/codeunit/11731-cz.md) (own), [table/383 "Detailed CV Ledg. Entry Buffer"](../objects/table/383.md).
+Objects: [codeunit/11723 "VAT Statement Calculation CZL"](../objects/codeunit/11723-cz.md) (own), [codeunit/11742 "VAT Date Handler CZL"](../objects/codeunit/11742-cz.md) (own), [codeunit/11720 "Replace VAT Period Mgt. CZL"](../objects/codeunit/11720-cz.md) (own), [codeunit/11796 "Corrections Posting Mgt. CZL"](../objects/codeunit/11796-cz.md) (own), [codeunit/11724 "Cash Desk Management CZP"](../objects/codeunit/11724-cz.md) (own), [codeunit/11729 "Cash Document-Post CZP"](../objects/codeunit/11729-cz.md) (own), [codeunit/11769 "VAT LCY Correction Mgt. CZL"](../objects/codeunit/11769-cz.md) (own), [codeunit/11762 "CNB Curr. Exch. Rate Mgt. CZL"](../objects/codeunit/11762-cz.md) (own).
 
-[All 777 objects of Finance in the diff](?ns=Finance#country-diff)
+[All 778 objects of Finance in the diff](?ns=Finance#country-diff)
 
 ### Inventory
 
-Handlers for items, transfer orders, item journals and physical inventory, plus the Czech Intrastat management and inventory document print codeunits. It also covers origin interfaces. Intrastat Jnl. Line is changed.
+Adds Intrastat journal changes and CZ Intrastat management, inventory movement templates, transfer order posting groups, physical inventory handling, inventory documents and origin interfaces. Mostly event handlers on item journal, transfer and inventory posting.
 
-Why: Learn describes Intrastat engine setup, inventory movement templates, transfer order posting groups and time-sequence checks for inventory.
+Why: Learn describes Czech Intrastat engine setup, supplementary units, deficit and surplus accounting and time sequence checks for outbound movements.
 
-Objects: [table/263 "Intrastat Jnl. Line"](../objects/table/263.md), [codeunit/31302 "IntrastatReportManagementCZ"](../objects/codeunit/31302-cz.md) (own), [codeunit/31303 "Intrastat Transformation CZ"](../objects/codeunit/31303-cz.md) (own), [codeunit/11777 "Item Handler CZL"](../objects/codeunit/11777-cz.md) (own), [codeunit/31047 "Item Jnl-Post Line Handler CZL"](../objects/codeunit/31047-cz.md) (own), [codeunit/31369 "Invt. Document Handler CZL"](../objects/codeunit/31369-cz.md) (own), [codeunit/31229 "TransferOrder-Post Handler CZA"](../objects/codeunit/31229-cz.md) (own), [codeunit/31446 "Calculate Invent. Handler CZA"](../objects/codeunit/31446-cz.md) (own).
+Objects: [table/263 "Intrastat Jnl. Line"](../objects/table/263.md), [codeunit/31302 "IntrastatReportManagementCZ"](../objects/codeunit/31302-cz.md) (own), [codeunit/31303 "Intrastat Transformation CZ"](../objects/codeunit/31303-cz.md) (own), [codeunit/11777 "Item Handler CZL"](../objects/codeunit/11777-cz.md) (own), [codeunit/31047 "Item Jnl-Post Line Handler CZL"](../objects/codeunit/31047-cz.md) (own), [codeunit/31073 "Inventory Posting Handler CZL"](../objects/codeunit/31073-cz.md) (own), [codeunit/31369 "Invt. Document Handler CZL"](../objects/codeunit/31369-cz.md) (own), [codeunit/31229 "TransferOrder-Post Handler CZA"](../objects/codeunit/31229-cz.md) (own).
 
 [All 315 objects of Inventory in the diff](?ns=Inventory#country-diff)
 
 ### Bank
 
-The Banking Documents (CZB) pack: payment orders, bank statements, issuing, SEPA export, import launchers, payment matching, approvals and unreliable payer bank checks. The W1 bank matching buffer gets advance letter fields.
+Banking Documents (CZB) add payment orders and bank statements with issue, posting, import, SEPA export and payment matching. Core handlers add Czech bank account details and symbols, and unreliable payer checks of bank accounts.
 
-Why: Learn says the pack follows Czech banking practice with payment orders and bank statements across multiple accounts and currencies.
+Why: Learn explains Czech banking practice for payment orders and statements and the payment identification symbols.
 
-Objects: [codeunit/31353 "Issue Payment Order CZB"](../objects/codeunit/31353-cz.md) (own), [codeunit/31357 "Issue Bank Statement CZB"](../objects/codeunit/31357-cz.md) (own), [codeunit/31232 "SEPA CT-Export File CZB"](../objects/codeunit/31232-cz.md) (own), [codeunit/31362 "Match Bank Payment CZB"](../objects/codeunit/31362-cz.md) (own), [codeunit/31399 "Import Bank Statement CZB"](../objects/codeunit/31399-cz.md) (own), [codeunit/31356 "Payment Order Management CZB"](../objects/codeunit/31356-cz.md) (own), [codeunit/31347 "Unreliable Payer Mgt. CZB"](../objects/codeunit/31347-cz.md) (own), [codeunit/11776 "Bank Account Handler CZL"](../objects/codeunit/11776-cz.md) (own).
+Objects: [codeunit/31353 "Issue Payment Order CZB"](../objects/codeunit/31353-cz.md) (own), [codeunit/31357 "Issue Bank Statement CZB"](../objects/codeunit/31357-cz.md) (own), [codeunit/31232 "SEPA CT-Export File CZB"](../objects/codeunit/31232-cz.md) (own), [codeunit/31362 "Match Bank Payment CZB"](../objects/codeunit/31362-cz.md) (own), [codeunit/31399 "Import Bank Statement CZB"](../objects/codeunit/31399-cz.md) (own), [codeunit/31347 "Unreliable Payer Mgt. CZB"](../objects/codeunit/31347-cz.md) (own), [codeunit/31349 "Banking Approvals Mgt. CZB"](../objects/codeunit/31349-cz.md) (own), [codeunit/11776 "Bank Account Handler CZL"](../objects/codeunit/11776-cz.md) (own).
 
 [All 132 objects of Bank in the diff](?ns=Bank#country-diff)
 
 ### (no namespace)
 
-Permission sets for each Czech pack (core, advance, advance payments, fixed asset, compensation, cash desk, bank documents, Intrastat). It also holds extensions of the standard D365 permission sets, a few page extensions and upgrade codeunits.
+Holds permission sets and permission set extensions for each Czech pack, upgrade codeunits and several page extensions. This is mainly security packaging.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [permissionset/11730 "CZ Core Pack - Read CZL"](../objects/permissionset/11730-cz.md) (own), [permissionset/11731 "CZ Core Pack - Edit CZL"](../objects/permissionset/11731-cz.md) (own), [permissionset/11780 "CZ Cash Desk - Read CZP"](../objects/permissionset/11780-cz.md) (own), [permissionset/11790 "CZ Bank Documents - Read CZB"](../objects/permissionset/11790-cz.md) (own), [permissionset/31300 "Intrastat CZ - Read"](../objects/permissionset/31300-cz.md) (own), [permissionsetextension/11730 "D365 BASIC CZL"](../objects/permissionsetextension/11730-cz.md) (own), [pageextension/31235 "VAT Setup CZZ"](../objects/pageextension/31235-cz.md) (own), [codeunit/104150 "Upgrade - Local App"](../objects/codeunit/104150-cz.md) (own).
+Objects: [permissionset/11730 "CZ Core Pack - Read CZL"](../objects/permissionset/11730-cz.md) (own), [permissionset/11731 "CZ Core Pack - Edit CZL"](../objects/permissionset/11731-cz.md) (own), [permissionset/11780 "CZ Cash Desk - Read CZP"](../objects/permissionset/11780-cz.md) (own), [permissionset/11790 "CZ Bank Documents - Read CZB"](../objects/permissionset/11790-cz.md) (own), [permissionset/11750 "CZ Advance Payments - Read CZZ"](../objects/permissionset/11750-cz.md) (own), [permissionset/31300 "Intrastat CZ - Read"](../objects/permissionset/31300-cz.md) (own), [codeunit/104150 "Upgrade - Local App"](../objects/codeunit/104150-cz.md) (own), [codeunit/11790 "Local Upgrade Tag Definitions"](../objects/codeunit/11790-cz.md) (own).
 
 [All 124 objects of (no namespace) in the diff](?ns=(no%20namespace)#country-diff)
 
 ### Sales
 
-Czech handlers and page extensions on customers, sales documents, reminders, finance charge memos and customer ledger entries. They add Czech document fields, including the credit memo type enum.
+Customer, sales document, reminder and finance charge extensions: Czech fields on sales headers and lines, credit memo type, customer ledger entry edits and customer bank account handling.
 
-Why: Learn explains that Czech VAT law requires distinguishing types of sales credit memos, such as corrective tax documents, internal corrections and insolvency tax documents.
+Why: Czech VAT law requires differentiating credit memo types such as corrective tax document, internal correction and insolvency tax document.
 
-Objects: [enum/11786 "Credit Memo Type CZL"](../objects/enum/11786-cz.md) (own), [codeunit/11743 "Sales Header Handler CZL"](../objects/codeunit/11743-cz.md) (own), [codeunit/11735 "Corr. Post. S.Inv. Handler CZL"](../objects/codeunit/11735-cz.md) (own), [codeunit/11752 "Customer Handler CZL"](../objects/codeunit/11752-cz.md) (own), [codeunit/31038 "Sales Posting Handler CZL"](../objects/codeunit/31038-cz.md) (own), [codeunit/11749 "Reminder Handler CZL"](../objects/codeunit/11749-cz.md) (own), [pageextension/11727 "Sales Order CZL"](../objects/pageextension/11727-cz.md) (own), [pageextension/11704 "Customer Card CZL"](../objects/pageextension/11704-cz.md) (own).
+Objects: [codeunit/11743 "Sales Header Handler CZL"](../objects/codeunit/11743-cz.md) (own), [codeunit/11783 "Sales Line Handler CZL"](../objects/codeunit/11783-cz.md) (own), [codeunit/11752 "Customer Handler CZL"](../objects/codeunit/11752-cz.md) (own), [codeunit/31038 "Sales Posting Handler CZL"](../objects/codeunit/31038-cz.md) (own), [enum/11786 "Credit Memo Type CZL"](../objects/enum/11786-cz.md) (own), [codeunit/11735 "Corr. Post. S.Inv. Handler CZL"](../objects/codeunit/11735-cz.md) (own), [codeunit/11749 "Reminder Handler CZL"](../objects/codeunit/11749-cz.md) (own), [pageextension/11727 "Sales Order CZL"](../objects/pageextension/11727-cz.md) (own).
 
 [All 104 objects of Sales in the diff](?ns=Sales#country-diff)
 
 ### Purchases
 
-Unreliable payer service and management, purchase VAT delay posting, purchase document and vendor handlers, and extensions for vendor bank accounts and purchase documents.
+Vendor and purchase document extensions, unreliable payer service and checks, VAT delay posting, purchase invoice header editing and item charge assignment.
 
-Why: Learn says the unreliable payer feature gets vendor reliability status from the tax authority and checks purchase documents before release.
+Why: Unreliable payer rules require validating vendors and purchase documents against tax authority status before release.
 
-Objects: [codeunit/11757 "Unreliable Payer WS CZL"](../objects/codeunit/11757-cz.md) (own), [codeunit/11758 "Unreliable Payer Mgt. CZL"](../objects/codeunit/11758-cz.md) (own), [codeunit/11760 "Purchase VAT Delay Posting CZL"](../objects/codeunit/11760-cz.md) (own), [codeunit/11744 "Purchase Header Handler CZL"](../objects/codeunit/11744-cz.md) (own), [codeunit/11753 "Vendor Handler CZL"](../objects/codeunit/11753-cz.md) (own), [page/11753 "Unreliable Payer Entries CZL"](../objects/page/11753-cz.md) (own), [page/11754 "Unrel. Payer Service Setup CZL"](../objects/page/11754-cz.md) (own), [codeunit/31039 "Purchase Posting Handler CZL"](../objects/codeunit/31039-cz.md) (own).
+Objects: [codeunit/11758 "Unreliable Payer Mgt. CZL"](../objects/codeunit/11758-cz.md) (own), [codeunit/11757 "Unreliable Payer WS CZL"](../objects/codeunit/11757-cz.md) (own), [page/11753 "Unreliable Payer Entries CZL"](../objects/page/11753-cz.md) (own), [page/11754 "Unrel. Payer Service Setup CZL"](../objects/page/11754-cz.md) (own), [codeunit/11744 "Purchase Header Handler CZL"](../objects/codeunit/11744-cz.md) (own), [codeunit/11760 "Purchase VAT Delay Posting CZL"](../objects/codeunit/11760-cz.md) (own), [codeunit/11753 "Vendor Handler CZL"](../objects/codeunit/11753-cz.md) (own), [codeunit/31039 "Purchase Posting Handler CZL"](../objects/codeunit/31039-cz.md) (own).
 
 [All 101 objects of Purchases in the diff](?ns=Purchases#country-diff)
 
 ### FixedAssets
 
-Czech fixed assets (CZF): tax depreciation groups and methods, FA history of location and responsible employee, extended posting groups, classification codes, disposal and acquisition handlers.
+Czech fixed assets (CZF): tax depreciation groups, classification codes, extended posting groups, FA history entries and depreciation book extensions, plus handlers for acquisition, disposal and depreciation.
 
-Why: Learn ties this to Czech Income Tax Act rules for tax depreciation, depreciation holidays and the two-step acquisition.
+Why: Learn ties these to the Income Tax Act: tax depreciation methods, depreciation holidays, two-step acquisition and disposal posting rules.
 
-Objects: [codeunit/31247 "Calc. Normal Depr. Handler CZF"](../objects/codeunit/31247-cz.md) (own), [codeunit/31237 "FA History Management CZF"](../objects/codeunit/31237-cz.md) (own), [codeunit/31236 "FA Acquisition Handler CZF"](../objects/codeunit/31236-cz.md) (own), [codeunit/31235 "FA Disposal Handler CZF"](../objects/codeunit/31235-cz.md) (own), [enum/31240 "Tax Depreciation Type CZF"](../objects/enum/31240-cz.md) (own), [page/31249 "Tax Depreciation Groups CZF"](../objects/page/31249-cz.md) (own), [page/31247 "Classification Codes CZF"](../objects/page/31247-cz.md) (own), [page/31245 "FA Extended Posting Groups CZF"](../objects/page/31245-cz.md) (own).
+Objects: [codeunit/31247 "Calc. Normal Depr. Handler CZF"](../objects/codeunit/31247-cz.md) (own), [codeunit/31237 "FA History Management CZF"](../objects/codeunit/31237-cz.md) (own), [codeunit/31235 "FA Disposal Handler CZF"](../objects/codeunit/31235-cz.md) (own), [codeunit/31236 "FA Acquisition Handler CZF"](../objects/codeunit/31236-cz.md) (own), [page/31249 "Tax Depreciation Groups CZF"](../objects/page/31249-cz.md) (own), [page/31247 "Classification Codes CZF"](../objects/page/31247-cz.md) (own), [page/31245 "FA Extended Posting Groups CZF"](../objects/page/31245-cz.md) (own), [enum/31240 "Tax Depreciation Type CZF"](../objects/enum/31240-cz.md) (own).
 
 [All 81 objects of FixedAssets in the diff](?ns=FixedAssets#country-diff)
 
 ### Service
 
-Czech fields, handlers and page extensions on service documents and posting, plus Czech service reports (quote, order, contract, invoice, credit memo, shipment).
+Extends service documents, posted documents and service setup with Czech fields, handlers for posting and Czech-layout service reports.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/31040 "Service Posting Handler CZL"](../objects/codeunit/31040-cz.md) (own), [codeunit/11745 "Service Header Handler CZL"](../objects/codeunit/11745-cz.md) (own), [codeunit/11785 "Service Line Handler CZL"](../objects/codeunit/11785-cz.md) (own), [report/31197 "Service Invoice CZL"](../objects/report/31197-cz.md) (own), [report/31198 "Service Credit Memo CZL"](../objects/report/31198-cz.md) (own), [report/31194 "Service Order CZL"](../objects/report/31194-cz.md) (own), [tableextension/11734 "Service Header CZL"](../objects/tableextension/11734-cz.md) (own), [pageextension/11748 "Service Order CZL"](../objects/pageextension/11748-cz.md) (own).
+Objects: [codeunit/11745 "Service Header Handler CZL"](../objects/codeunit/11745-cz.md) (own), [codeunit/11785 "Service Line Handler CZL"](../objects/codeunit/11785-cz.md) (own), [codeunit/31040 "Service Posting Handler CZL"](../objects/codeunit/31040-cz.md) (own), [report/31197 "Service Invoice CZL"](../objects/report/31197-cz.md) (own), [report/31198 "Service Credit Memo CZL"](../objects/report/31198-cz.md) (own), [report/31194 "Service Order CZL"](../objects/report/31194-cz.md) (own), [tableextension/11734 "Service Header CZL"](../objects/tableextension/11734-cz.md) (own), [tableextension/11763 "Service Line CZL"](../objects/tableextension/11763-cz.md) (own).
 
 [All 43 objects of Service in the diff](?ns=Service#country-diff)
 
 ### Foundation
 
-Statutory company information: company officials, statutory reporting setup, extended company information, report selection, substitute reports and address formatting.
+Statutory company information: company officials, statutory reporting setup, extensions on Company Information, shipment method and unit of measure, and handlers for report selection and address formatting.
 
-Why: Learn says Czech law requires company officials and multilingual document footers on documents.
+Why: Learn states that company officials and document footers are needed on internal and external documents.
 
-Objects: [table/11793 "Company Official CZL"](../objects/table/11793-cz.md) (own), [page/11766 "Company Official Card CZL"](../objects/page/11766-cz.md) (own), [table/31105 "Statutory Reporting Setup CZL"](../objects/table/31105-cz.md) (own), [page/31108 "Statutory Reporting Setup CZL"](../objects/page/31108-cz.md) (own), [codeunit/31411 "Report Selection Handler CZL"](../objects/codeunit/31411-cz.md) (own), [codeunit/31097 "Substitute Report Handler CZL"](../objects/codeunit/31097-cz.md) (own), [tableextension/11747 "Company Information CZL"](../objects/tableextension/11747-cz.md) (own), [codeunit/31041 "Company Info Handler CZL"](../objects/codeunit/31041-cz.md) (own).
+Objects: [table/11793 "Company Official CZL"](../objects/table/11793-cz.md) (own), [page/11765 "Company Official List CZL"](../objects/page/11765-cz.md) (own), [page/11766 "Company Official Card CZL"](../objects/page/11766-cz.md) (own), [page/31108 "Statutory Reporting Setup CZL"](../objects/page/31108-cz.md) (own), [table/31105 "Statutory Reporting Setup CZL"](../objects/table/31105-cz.md) (own), [codeunit/31411 "Report Selection Handler CZL"](../objects/codeunit/31411-cz.md) (own), [codeunit/31144 "Format Address Handler CZL"](../objects/codeunit/31144-cz.md) (own), [tableextension/11747 "Company Information CZL"](../objects/tableextension/11747-cz.md) (own).
 
 [All 23 objects of Foundation in the diff](?ns=Foundation#country-diff)
 
 ### Security
 
-Extended user setup with user setup lines and a copy and list report, plus certificate codes. This controls access to cash desks, bank accounts, journals and posting periods.
+Extended user setup: user setup lines, certificate codes and user-to-employee assignment, with a copy report and list report.
 
-Why: Learn describes extended user control that assigns employees to users and manages permissions for these areas.
+Why: Learn describes extended user control over cash desks, bank accounts, journals, dimensions, locations and posting periods.
 
-Objects: [table/11797 "User Setup Line CZL"](../objects/table/11797-cz.md) (own), [page/31198 "User Setup Card CZL"](../objects/page/31198-cz.md) (own), [codeunit/31072 "User Setup Adv. Management CZL"](../objects/codeunit/31072-cz.md) (own), [report/31200 "Copy User Setup CZL"](../objects/report/31200-cz.md) (own), [table/31132 "Certificate Code CZL"](../objects/table/31132-cz.md) (own), [tableextension/11717 "User Setup CZL"](../objects/tableextension/11717-cz.md) (own), [pageextension/11721 "User Setup CZL"](../objects/pageextension/11721-cz.md) (own).
+Objects: [table/11797 "User Setup Line CZL"](../objects/table/11797-cz.md) (own), [page/31198 "User Setup Card CZL"](../objects/page/31198-cz.md) (own), [page/31199 "User Setup Lines CZL"](../objects/page/31199-cz.md) (own), [codeunit/31072 "User Setup Adv. Management CZL"](../objects/codeunit/31072-cz.md) (own), [codeunit/31325 "User Setup Handler CZL"](../objects/codeunit/31325-cz.md) (own), [report/31200 "Copy User Setup CZL"](../objects/report/31200-cz.md) (own), [table/31132 "Certificate Code CZL"](../objects/table/31132-cz.md) (own), [tableextension/11717 "User Setup CZL"](../objects/tableextension/11717-cz.md) (own).
 
 [All 16 objects of Security in the diff](?ns=Security#country-diff)
 
 ### Projects
 
-Handlers and extensions on job journals, job ledger entries and resources for Czech fields and checks.
+Czech fields and handlers on job journal lines, job ledger entries and resources, with checks on job and resource journal lines.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/31077 "Job Journal Line Handler CZL"](../objects/codeunit/31077-cz.md) (own), [codeunit/31324 "Job Handler CZL"](../objects/codeunit/31324-cz.md) (own), [codeunit/31312 "Job Jnl.Check Line Handler CZL"](../objects/codeunit/31312-cz.md) (own), [tableextension/11710 "Job Journal Line CZL"](../objects/tableextension/11710-cz.md) (own), [tableextension/11795 "Job Ledger Entry CZL"](../objects/tableextension/11795-cz.md) (own), [tableextension/11762 "Resource CZL"](../objects/tableextension/11762-cz.md) (own).
+Objects: [codeunit/31077 "Job Journal Line Handler CZL"](../objects/codeunit/31077-cz.md) (own), [codeunit/31312 "Job Jnl.Check Line Handler CZL"](../objects/codeunit/31312-cz.md) (own), [codeunit/31324 "Job Handler CZL"](../objects/codeunit/31324-cz.md) (own), [tableextension/11710 "Job Journal Line CZL"](../objects/tableextension/11710-cz.md) (own), [tableextension/11795 "Job Ledger Entry CZL"](../objects/tableextension/11795-cz.md) (own), [tableextension/11762 "Resource CZL"](../objects/tableextension/11762-cz.md) (own), [codeunit/31254 "Job Journal Line Handler CZA"](../objects/codeunit/31254-cz.md) (own), [tableextension/31252 "Job Journal Line CZA"](../objects/tableextension/31252-cz.md) (own).
 
 [All 13 objects of Projects in the diff](?ns=Projects#country-diff)
 
 ### Assembly
 
-Czech Advanced pack extensions on assembly setup, assembly orders and posted assembly orders.
+Czech advanced pack fields on assembly setup, orders and posted assembly documents with matching page extensions.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [tableextension/31257 "Assembly Setup CZA"](../objects/tableextension/31257-cz.md) (own), [tableextension/31258 "Assembly Header CZA"](../objects/tableextension/31258-cz.md) (own), [tableextension/31259 "Assembly Line CZA"](../objects/tableextension/31259-cz.md) (own), [pageextension/31253 "Assembly Order CZA"](../objects/pageextension/31253-cz.md) (own), [pageextension/31252 "Assembly Setup CZA"](../objects/pageextension/31252-cz.md) (own).
+Objects: [tableextension/31257 "Assembly Setup CZA"](../objects/tableextension/31257-cz.md) (own), [tableextension/31258 "Assembly Header CZA"](../objects/tableextension/31258-cz.md) (own), [tableextension/31259 "Assembly Line CZA"](../objects/tableextension/31259-cz.md) (own), [pageextension/31253 "Assembly Order CZA"](../objects/pageextension/31253-cz.md) (own), [pageextension/31254 "Assembly Order Subform CZA"](../objects/pageextension/31254-cz.md) (own), [tableextension/31260 "Posted Assembly Header CZA"](../objects/tableextension/31260-cz.md) (own), [pageextension/31255 "Posted Assembly Order CZA"](../objects/pageextension/31255-cz.md) (own), [pageextension/31252 "Assembly Setup CZA"](../objects/pageextension/31252-cz.md) (own).
 
 [All 10 objects of Assembly in the diff](?ns=Assembly#country-diff)
 
 ### Utilities
 
-Support objects: document footers, Excel-style format helpers, copy document handler, instruction management and data sync from old fields.
+Document footers, Excel-style formatting and document formatting helpers, data classification handlers and field synchronization for obsolete fields.
 
-Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
+Why: Statutory company information needs multilingual document footers.
 
-Objects: [table/31119 "Document Footer CZL"](../objects/table/31119-cz.md) (own), [page/31119 "Document Footers CZL"](../objects/page/31119-cz.md) (own), [codeunit/11701 "Format Document Mgt. CZL"](../objects/codeunit/11701-cz.md) (own), [codeunit/11740 "Copy Document Mgt. Handler CZL"](../objects/codeunit/11740-cz.md) (own), [codeunit/11719 "Sync.Dep.Fld-VATPeriod CZL"](../objects/codeunit/11719-cz.md) (own), [codeunit/31028 "Instruction Mgt. CZL"](../objects/codeunit/31028-cz.md) (own).
+Objects: [table/31119 "Document Footer CZL"](../objects/table/31119-cz.md) (own), [page/31119 "Document Footers CZL"](../objects/page/31119-cz.md) (own), [codeunit/11701 "Format Document Mgt. CZL"](../objects/codeunit/11701-cz.md) (own), [codeunit/11740 "Copy Document Mgt. Handler CZL"](../objects/codeunit/11740-cz.md) (own), [codeunit/31028 "Instruction Mgt. CZL"](../objects/codeunit/31028-cz.md) (own), [codeunit/11719 "Sync.Dep.Fld-VATPeriod CZL"](../objects/codeunit/11719-cz.md) (own), [codeunit/31150 "Sync.Dep.Fld-SalesHeader CZL"](../objects/codeunit/31150-cz.md) (own), [codeunit/31452 "Persist. Confirm Response CZL"](../objects/codeunit/31452-cz.md) (own).
 
 [All 10 objects of Utilities in the diff](?ns=Utilities#country-diff)
 
 ### IO
 
-Excel templates and data exchange extensions, plus transformation rule management.
+Excel template table and page, transformation rule management and data exchange field mapping extensions.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [table/11750 "Excel Template CZL"](../objects/table/11750-cz.md) (own), [page/11729 "Excel Templates CZL"](../objects/page/11729-cz.md) (own), [codeunit/11778 "Transformation Rule Mgt. CZL"](../objects/codeunit/11778-cz.md) (own), [codeunit/31403 "Process Data Exch. Handler CZA"](../objects/codeunit/31403-cz.md) (own), [tableextension/31267 "Data Exch. Field Mapping CZA"](../objects/tableextension/31267-cz.md) (own).
+Objects: [table/11750 "Excel Template CZL"](../objects/table/11750-cz.md) (own), [page/11729 "Excel Templates CZL"](../objects/page/11729-cz.md) (own), [codeunit/11778 "Transformation Rule Mgt. CZL"](../objects/codeunit/11778-cz.md) (own), [codeunit/31403 "Process Data Exch. Handler CZA"](../objects/codeunit/31403-cz.md) (own), [tableextension/31267 "Data Exch. Field Mapping CZA"](../objects/tableextension/31267-cz.md) (own), [pageextension/31243 "Data Exch Field Mapp. Part CZA"](../objects/pageextension/31243-cz.md) (own).
 
 [All 6 objects of IO in the diff](?ns=IO#country-diff)
 
 ### CRM
 
-Contact handling and Czech fields on contacts, such as registration data.
+Contact extensions with Czech fields and a contact handler, used with registration number lookup.
 
-Why: Learn describes ARES lookup that updates contacts, vendors and customers.
+Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/11751 "Contact Handler CZL"](../objects/codeunit/11751-cz.md) (own), [tableextension/11700 "Contact CZL"](../objects/tableextension/11700-cz.md) (own), [pageextension/11703 "Contact Card CZL"](../objects/pageextension/11703-cz.md) (own), [pageextension/31223 "Contact List CZL"](../objects/pageextension/31223-cz.md) (own).
+Objects: [codeunit/11751 "Contact Handler CZL"](../objects/codeunit/11751-cz.md) (own), [tableextension/11700 "Contact CZL"](../objects/tableextension/11700-cz.md) (own), [pageextension/11703 "Contact Card CZL"](../objects/pageextension/11703-cz.md) (own), [pageextension/31223 "Contact List CZL"](../objects/pageextension/31223-cz.md) (own), [pageextension/11795 "Sales & Marketing Mngr. RC CZL"](../objects/pageextension/11795-cz.md) (own).
 
 [All 5 objects of CRM in the diff](?ns=CRM#country-diff)
 
 ### Environment
 
-Guided experience entries, application area handling, and the feature to replace the VAT period.
+Guided experience entries, application area handler, manual setup category and a feature entry for replacing VAT period.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [codeunit/11722 "Feature Replace VAT Period CZL"](../objects/codeunit/11722-cz.md) (own), [codeunit/11747 "Guided Experience Handler CZL"](../objects/codeunit/11747-cz.md) (own), [codeunit/31441 "Application Area Handler CZL"](../objects/codeunit/31441-cz.md) (own), [enumextension/11707 "Feature To Update - CZL"](../objects/enumextension/11707-cz.md) (own), [enumextension/11704 "Manual Setup Category CZL"](../objects/enumextension/11704-cz.md) (own).
+Objects: [codeunit/11747 "Guided Experience Handler CZL"](../objects/codeunit/11747-cz.md) (own), [codeunit/11722 "Feature Replace VAT Period CZL"](../objects/codeunit/11722-cz.md) (own), [codeunit/31441 "Application Area Handler CZL"](../objects/codeunit/31441-cz.md) (own), [enumextension/11704 "Manual Setup Category CZL"](../objects/enumextension/11704-cz.md) (own), [enumextension/11707 "Feature To Update - CZL"](../objects/enumextension/11707-cz.md) (own).
 
 [All 5 objects of Environment in the diff](?ns=Environment#country-diff)
 
 ### HumanResources
 
-Employee handler, employee ledger entry fields and HR setup extensions, used by alternative employee posting groups.
+Employee and employee ledger entry extensions and handlers, supporting alternative posting groups for employees.
 
-Why: Learn describes alternative posting groups for employees.
+Why: Learn describes alternative employee posting groups for posting to different G/L accounts.
 
-Objects: [codeunit/11750 "Employee Handler CZL"](../objects/codeunit/11750-cz.md) (own), [codeunit/31136 "Emp. Ledger Entry Handler CZL"](../objects/codeunit/31136-cz.md) (own), [tableextension/11790 "Employee Ledger Entry CZL"](../objects/tableextension/11790-cz.md) (own), [tableextension/31075 "Human Resources Setup CZL"](../objects/tableextension/31075-cz.md) (own), [pageextension/31100 "Employee Ledger Entries CZL"](../objects/pageextension/31100-cz.md) (own).
+Objects: [codeunit/11750 "Employee Handler CZL"](../objects/codeunit/11750-cz.md) (own), [codeunit/31136 "Emp. Ledger Entry Handler CZL"](../objects/codeunit/31136-cz.md) (own), [tableextension/11790 "Employee Ledger Entry CZL"](../objects/tableextension/11790-cz.md) (own), [pageextension/31100 "Employee Ledger Entries CZL"](../objects/pageextension/31100-cz.md) (own), [tableextension/31075 "Human Resources Setup CZL"](../objects/tableextension/31075-cz.md) (own).
 
 [All 5 objects of HumanResources in the diff](?ns=HumanResources#country-diff)
 
-### Upgrade
-
-Upgrade codeunits and upgrade tags for the Core and Advanced packs, and a change to the W1 VAT date update codeunit.
-
-Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
-
-Objects: [codeunit/104051 "Update VAT Date Field"](../objects/codeunit/104051.md), [codeunit/31017 "Upgrade Application CZL"](../objects/codeunit/31017-cz.md) (own), [codeunit/31251 "Upgrade Application CZA"](../objects/codeunit/31251-cz.md) (own).
-
-[All 5 objects of Upgrade in the diff](?ns=Upgrade#country-diff)
-
 ### Manufacturing
 
-Advanced pack fields on manufacturing setup and capacity ledger entries, plus a user handler.
+Czech advanced pack fields on manufacturing setup and capacity ledger entries, plus a user handler.
 
-Why: Learn mentions manufacturing cost controls in the Advanced pack.
+Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
 Objects: [tableextension/31256 "Manufacturing Setup CZA"](../objects/tableextension/31256-cz.md) (own), [pageextension/31251 "Manufacturing Setup CZA"](../objects/pageextension/31251-cz.md) (own), [tableextension/31264 "Capacity Ledger Entry CZA"](../objects/tableextension/31264-cz.md) (own), [codeunit/11702 "User Handler CZA"](../objects/codeunit/11702-cz.md) (own).
 
@@ -315,7 +305,7 @@ Objects: [codeunit/31396 "Workflow Response Handling CZL"](../objects/codeunit/3
 
 ### CashFlow
 
-A cash flow handler and a cash flow date list report.
+A cash flow handler and a Cash Flow Date List report.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -325,7 +315,7 @@ Objects: [codeunit/31045 "Cash Flow Handler CZL"](../objects/codeunit/31045-cz.m
 
 ### Warehouse
 
-Handlers for warehouse journal lines and worksheet lines.
+Event handlers for warehouse journal lines and worksheet lines.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -335,7 +325,7 @@ Objects: [codeunit/31319 "Whse. Journal Line Handler CZL"](../objects/codeunit/3
 
 ### Integration
 
-A SOAP web service request helper, used for external lookups such as unreliable payer.
+A SOAP web service request codeunit, used for calling external registers.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -345,7 +335,7 @@ Objects: [codeunit/31031 "SOAP WS Request Management CZL"](../objects/codeunit/3
 
 ### RoleCenters
 
-Czech actions added to the Administrator role center.
+A page extension for the Administrator role center.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -368,7 +358,7 @@ Objects: [pageextension/31161 "Administrator Main RC CZL"](../objects/pageextens
 
 ## Objects of its own
 
-1782 objects only this country has.
+1783 objects only this country has.
 
 - [codeunit/11700 "Acc. Schedule Management CZL"](../objects/codeunit/11700-cz.md)
 - [codeunit/11701 "Format Document Mgt. CZL"](../objects/codeunit/11701-cz.md)
@@ -810,6 +800,7 @@ Objects: [pageextension/31161 "Administrator Main RC CZL"](../objects/pageextens
 - [enum/11746 "Reg. Log Detailed Field Status CZL"](../objects/enum/11746-cz.md)
 - [enum/11747 "Reg. Log Detail Status CZL"](../objects/enum/11747-cz.md)
 - [enum/11748 "EET Message Log Level CZL"](../objects/enum/11748-cz.md)
+- [enum/11749 "EET Service Error CZL"](../objects/enum/11749-cz.md)
 - [enum/11770 "VAT Statement XML Format CZL"](../objects/enum/11770-cz.md)
 - [enum/11771 "VAT Stmt. Declaration Type CZL"](../objects/enum/11771-cz.md)
 - [enum/11780 "Default VAT Date CZL"](../objects/enum/11780-cz.md)

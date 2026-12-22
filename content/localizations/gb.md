@@ -2,7 +2,7 @@
 id: localization/gb
 type: localization
 title: UnitedKingdom (GB)
-summary: United Kingdom (GB) localization for Business Central 29. It covers Making Tax Digital VAT return submission to HMRC with fraud prevention headers, GovTalk and EC Sales List reporting, reverse charge VAT, UK postcode lookup, VAT audit and GB document reports, APACS checks, Intrastat and statutory company information.
+summary: United Kingdom (GB) localization covering Making Tax Digital VAT returns to HMRC with fraud prevention headers, GovTalk and EC Sales List submission, reverse charge VAT, UK postcode lookup, VAT audit reports, APACS checks, BACS tables, UK-format sales and purchase documents, and Intrastat and fixed asset depreciation changes.
 tier: official
 language: en
 tags:
@@ -11,20 +11,20 @@ tags:
 review:
   state: reviewed
   by: opus
-  at: "2026-11-30T11:04:18.435Z"
+  at: "2026-12-22T00:44:18.506Z"
   flags: []
 generated:
-  at: "2026-12-19T00:56:19.186Z"
+  at: "2026-12-22T00:45:36.607Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
-  input_hash: 22447bcdff540e6fb089f71d32cd42c5e37186cf6461f0c7b41c4cb4c4a39afb
+  input_hash: fad4e83e7293041095a1e507a14d3618777865848bd493d4c8f85415f4cc9f46
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps
     title: country diff 29-gb
     date: null
-    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
+    commit: 4b5f348fc7f7c656984e244ab3c225709bad3de0
     t: null
     quote: null
 links:
@@ -97,7 +97,7 @@ links:
 country: GB
 version: "29"
 w1_version: "29"
-added_objects: 264
+added_objects: 265
 replaced_objects: 57
 removed_objects: 0
 added_fields: 49
@@ -107,36 +107,32 @@ learn_folder: LocalFunctionality/UnitedKingdom
 
 # UnitedKingdom (GB)
 
-> United Kingdom (GB) localization for Business Central 29. It covers Making Tax Digital VAT return submission to HMRC with fraud prevention headers, GovTalk and EC Sales List reporting, reverse charge VAT, UK postcode lookup, VAT audit and GB document reports, APACS checks, Intrastat and statutory company information.
+> United Kingdom (GB) localization covering Making Tax Digital VAT returns to HMRC with fraud prevention headers, GovTalk and EC Sales List submission, reverse charge VAT, UK postcode lookup, VAT audit reports, APACS checks, BACS tables, UK-format sales and purchase documents, and Intrastat and fixed asset depreciation changes.
 
 BC29 · country layer against W1 · Learn: [local functionality](../topics/business-central/business-functionality/local-functionality/united-kingdom.md) · narrative reviewed (checked by Opus)
 
 ## Overview
 
-The UK layer adds a large set of own objects. The Making Tax Digital (MTD) objects (codeunits 10530 to 10541, MTD liability, payment and return details tables and pages, a fraud prevention control add-in) let users retrieve VAT obligations, submit VAT returns to HMRC, and view payments and liabilities. Learn documents this in "Making Tax Digital - Submitting VAT Returns" and "Send Fraud Prevention Data in the UK". GovTalk codeunits and the EC Sales List XML submission sit beside it and extend W1 objects such as table 747 "VAT Report Archive", report 130 "EC Sales List" and table 362 "ECSL VAT Report Line".
-
-Other local features are reverse charge VAT (fields on items, sales and purchase lines, setup tables, and Sales-Post), a posting date check, VAT audit export, and GB layouts of sales, purchase, reminder and fixed asset reports. Company Information gains statutory fields (registered name, address, branch number, supplementary VAT registration number). The Intrastat journal batch gains Arrivals Reported and Dispatches Reported fields, and a Learn page describes Brexit-related setup such as EORI numbers, the supplementary VAT registration number and Intrastat reporting.
-
-Address entry is supported by postcode lookup. A GetAddress.io service and an Ideal Postcodes (IPC) provider are wired into many card pages through added procedures such as ShowPostcodeLookup and CopyAutocompleteFields. Learn pages cover the Ideal Postcodes extension and its setup, checks for APACS, remittance advice, VAT reports, depreciation with accounting periods, and the posting date warning.
+The UK layer is centred on VAT compliance. Making Tax Digital is built from \"MTD\" codeunits (10530 to 10541) for returns, periods, OAuth 2.0 and fraud prevention headers, with tables for liabilities, payments and return details, and a control add-in that collects web client headers. GovTalk codeunits handle HMRC message submission and EC Sales List XML, supported by changes to table 747 \"VAT Report Archive\", report 130 \"EC Sales List\" and table 362 \"ECSL VAT Report Line\". Learn documents MTD, fraud prevention data, VAT audit and VAT reports.\n\nReverse charge VAT adds fields on items, setup tables, document lines and posted lines, plus checks in Sales-Post and warnings on sales and purchase lines. Company Information gains statutory and registered-address fields, and Learn covers the Brexit-related EORI and supplementary VAT number setup. Postcode lookup is delivered through GetAddress.io and Ideal Postcodes (IPC) providers, with page extensions on address cards such as customer, vendor, contact, employee and location.\n\nOther local items include GB sales, purchase, reminder and finance charge report layouts, BACS tables, a Check Preview GB page for APACS checks, a Posting Date Check for the posting date warning, Intrastat GB export codeunits, and FA projected value reports using accounting periods.
 
 ## Key points
 
-- Making Tax Digital: retrieve VAT obligations, submit VAT returns to HMRC, view payments and liabilities, with an OAuth 2.0 connection and fraud prevention headers.
-- GovTalk and EC Sales List XML submission, with new fields and events on VAT Report Archive, EC Sales List and ECSL VAT Report Line.
-- Reverse charge VAT: Reverse Charge Applies on items and item templates, Reverse Charge Item on sales and purchase lines, Reverse Charge on sales lines and posted sales and purchase lines, threshold fields on General Ledger Setup, and setup fields for the posting group, domestic customers and vendors, and invoice wording.
-- Postcode lookup through GetAddress.io and Ideal Postcodes on customer, vendor, contact, employee, bank, location and resource pages.
-- Statutory information on Company Information: registered name and address, branch number, contact name and supplementary VAT registration number.
-- GB report layouts for sales, purchase, reminder and fixed asset documents, plus VAT audit CSV exports and APACS check preview.
-- Posting date check on sales and purchase posting, and Intrastat GB export extension with Arrivals and Dispatches Reported flags.
-- BACS ledger entry and register tables, and UK depreciation using accounting periods.
+- Making Tax Digital: retrieve VAT obligations, submit returns, view payments and liabilities, OAuth 2.0 connection to HMRC
+- Fraud prevention headers for MTD requests, via a web client headers control add-in and header tables
+- GovTalk and EC Sales List XML submission, with extra fields and events on VAT Report Archive and ECSL lines
+- Reverse charge VAT: Reverse Charge Applies on items, threshold and domestic customer/vendor setup, line-level checks
+- Statutory fields on Company Information (registered name, address, supplementary VAT number, branch number)
+- UK postcode address lookup via GetAddress.io and Ideal Postcodes, hooked into most address cards
+- VAT audit CSV exports, day book VAT reports, APACS check printing, remittance advice
+- Posting Date Check warning and straight-line depreciation by accounting period
 
-Narrative written by Sonnet from the code diff and 15 Learn page summaries. In numbers: UnitedKingdom (GB) localization of Business Central in BC29: 264 objects of its own, 57 W1 objects changed (49 fields and 12 events added). From the code; country apps outside the Base Application are not included yet.
+Narrative written by Sonnet from the code diff and 15 Learn page summaries. In numbers: UnitedKingdom (GB) localization of Business Central in BC29: 265 objects of its own, 57 W1 objects changed (49 fields and 12 events added). From the code; country apps outside the Base Application are not included yet.
 
 ## By area
 
 | Area | W1 objects changed | Own objects | Fields added |
 |---|---|---|---|
-| [Finance](#finance) | 12 | 126 | 9 |
+| [Finance](#finance) | 12 | 127 | 9 |
 | [Foundation](#foundation) | 2 | 56 | 10 |
 | [(no namespace)](#no-namespace) | 0 | 40 | 0 |
 | [Sales](#sales) | 11 | 15 | 9 |
@@ -158,79 +154,79 @@ Narrative written by Sonnet from the code diff and 15 Learn page summaries. In n
 
 ### Finance
 
-Holds the GovTalk and HMRC submission codeunits, EC Sales List XML creation and submission, VAT audit and reverse charge VAT logic, and GB report helpers. W1 objects get events and procedures: table 747 "VAT Report Archive" (archive and download of messages), report 130 "EC Sales List" (XML creation), table 362 "ECSL VAT Report Line" and codeunit 140 "EC Sales List Suggest Lines".
+Adds the GovTalk submission stack, EC Sales List XML creation and submission, VAT audit export, and reverse charge VAT logic. W1 VAT report archive, ECSL line, EC Sales List report and VAT report request page get new fields, events and procedures.
 
-Why: Learn describes VAT audit and VAT report printing for UK compliance and the reverse charge setup.
+Why: Learn describes VAT audit reports exporting customers, vendors and VAT entries as CSV, and reverse charge VAT to prevent Missing Trader fraud.
 
-Objects: [codeunit/10544 "VAT Audit GB"](../objects/codeunit/10544-gb.md) (own), [codeunit/10549 "Reverse Charge VAT GB"](../objects/codeunit/10549-gb.md) (own), [codeunit/10525 "EC Sales List XML"](../objects/codeunit/10525-gb.md) (own), [codeunit/10519 "EC Sales List Submit GB"](../objects/codeunit/10519-gb.md) (own), [table/747 "VAT Report Archive"](../objects/table/747.md), [report/130 "EC Sales List"](../objects/report/130.md), [table/362 "ECSL VAT Report Line"](../objects/table/362.md), [codeunit/10520 "GovTalkMessageManagement"](../objects/codeunit/10520-gb.md) (own).
+Objects: [table/747 "VAT Report Archive"](../objects/table/747.md), [report/130 "EC Sales List"](../objects/report/130.md), [table/362 "ECSL VAT Report Line"](../objects/table/362.md), [codeunit/10544 "VAT Audit GB"](../objects/codeunit/10544-gb.md) (own), [codeunit/10549 "Reverse Charge VAT GB"](../objects/codeunit/10549-gb.md) (own), [codeunit/10519 "EC Sales List Submit GB"](../objects/codeunit/10519-gb.md) (own), [codeunit/10525 "EC Sales List XML"](../objects/codeunit/10525-gb.md) (own), [report/742 "VAT Report Request Page"](../objects/report/742.md).
 
-[All 138 objects of Finance in the diff](?ns=Finance#country-diff)
+[All 139 objects of Finance in the diff](?ns=Finance#country-diff)
 
 ### Foundation
 
-Adds postcode lookup with GetAddress.io and Ideal Postcodes providers, configuration and search pages, and page extensions on address cards. Table 79 "Company Information" gets statutory fields such as registered name and address, branch number and supplementary VAT registration number.
+Adds UK postcode lookup with GetAddress.io and IPC providers, configuration and search pages, and page extensions on address cards. Company Information gets statutory, registered-address and supplementary VAT fields.
 
-Why: Learn documents the Ideal Postcodes extension and its setup, and the Statutory FastTab for UK legal requirements.
+Why: Learn explains the Ideal Postcodes extension and the Statutory FastTab required for UK legal information.
 
-Objects: [table/79 "Company Information"](../objects/table/79.md), [page/1 "Company Information"](../objects/page/1.md), [codeunit/9099 "Postcode Business Logic GB"](../objects/codeunit/9099-gb.md) (own), [codeunit/9400 "IPC Management"](../objects/codeunit/9400-gb.md) (own), [page/9400 "IPC Config"](../objects/page/9400-gb.md) (own), [page/10500 "Postcode Search"](../objects/page/10500-gb.md) (own), [codeunit/9092 "Postcode Service GetAddress.io"](../objects/codeunit/9092-gb.md) (own), [page/9142 "GetAddress.io Config"](../objects/page/9142-gb.md) (own).
+Objects: [table/79 "Company Information"](../objects/table/79.md), [page/1 "Company Information"](../objects/page/1.md), [codeunit/9092 "Postcode Service GetAddress.io"](../objects/codeunit/9092-gb.md) (own), [codeunit/9400 "IPC Management"](../objects/codeunit/9400-gb.md) (own), [codeunit/10500 "Postcode Business Logic"](../objects/codeunit/10500-gb.md) (own), [page/10500 "Postcode Search"](../objects/page/10500-gb.md) (own), [page/9400 "IPC Config"](../objects/page/9400-gb.md) (own), [pageextension/9403 "IPC Company Information"](../objects/pageextension/9403-gb.md) (own).
 
 [All 58 objects of Foundation in the diff](?ns=Foundation#country-diff)
 
 ### (no namespace)
 
-Contains the Making Tax Digital feature: submit, validate and receive codeunits, OAuth 2.0 management, liability, payment and return details tables and pages, fraud prevention header tables and a web client control add-in, and permission sets.
+Contains the Making Tax Digital implementation: submission, validation, period retrieval, OAuth 2.0, fraud prevention headers, plus tables and pages for liabilities, payments and return details.
 
-Why: Learn explains electronic VAT return submission to HMRC and the fraud prevention data sent with it.
+Why: Learn documents MTD VAT return submission to HMRC and the fraud prevention headers sent with API requests.
 
-Objects: [codeunit/10530 "MTD Mgt."](../objects/codeunit/10530-gb.md) (own), [codeunit/10532 "MTD Submit Return"](../objects/codeunit/10532-gb.md) (own), [codeunit/10531 "MTD Create Return Content"](../objects/codeunit/10531-gb.md) (own), [codeunit/10538 "MTD OAuth 2.0 Mgt"](../objects/codeunit/10538-gb.md) (own), [codeunit/10541 "MTD Fraud Prevention Mgt."](../objects/codeunit/10541-gb.md) (own), [controladdin/mtd web client fp headers "MTD Web Client FP Headers"](../objects/controladdin/mtd-web-client-fp-headers-gb.md) (own), [table/10530 "MTD Liability"](../objects/table/10530-gb.md) (own), [page/10532 "MTD Return Details"](../objects/page/10532-gb.md) (own).
+Objects: [codeunit/10530 "MTD Mgt."](../objects/codeunit/10530-gb.md) (own), [codeunit/10532 "MTD Submit Return"](../objects/codeunit/10532-gb.md) (own), [codeunit/10531 "MTD Create Return Content"](../objects/codeunit/10531-gb.md) (own), [codeunit/10538 "MTD OAuth 2.0 Mgt"](../objects/codeunit/10538-gb.md) (own), [codeunit/10541 "MTD Fraud Prevention Mgt."](../objects/codeunit/10541-gb.md) (own), [table/10530 "MTD Liability"](../objects/table/10530-gb.md) (own), [table/10531 "MTD Payment"](../objects/table/10531-gb.md) (own), [controladdin/mtd web client fp headers "MTD Web Client FP Headers"](../objects/controladdin/mtd-web-client-fp-headers-gb.md) (own).
 
 [All 40 objects of (no namespace) in the diff](?ns=(no%20namespace)#country-diff)
 
 ### Sales
 
-Adds reverse charge fields to sales lines and posted lines, setup fields on Sales & Receivables Setup, and a reverse charge check in Sales-Post. Adds GB layouts for quote, order confirmation, invoice, credit memo and blanket order, and a finance charge interest rate table.
+Adds reverse charge fields to sales setup and to sales, invoice and credit memo lines, with a check in Sales-Post. Provides GB-format quote, order, invoice, credit memo and blanket order reports, and reminder and finance charge extensions.
 
-Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
+Why: Learn describes reverse charge VAT setup with Domestic Customers and Invoice Wording.
 
-Objects: [table/37 "Sales Line"](../objects/table/37.md), [table/311 "Sales & Receivables Setup"](../objects/table/311.md), [codeunit/80 "Sales-Post"](../objects/codeunit/80.md), [table/113 "Sales Invoice Line"](../objects/table/113.md), [table/115 "Sales Cr.Memo Line"](../objects/table/115.md), [report/10572 "Sales - Invoice GB"](../objects/report/10572-gb.md) (own), [report/10571 "Order Confirmation GB"](../objects/report/10571-gb.md) (own), [table/10555 "Fin. Charge Interest Rate"](../objects/table/10555-gb.md) (own).
+Objects: [table/311 "Sales & Receivables Setup"](../objects/table/311.md), [table/37 "Sales Line"](../objects/table/37.md), [codeunit/80 "Sales-Post"](../objects/codeunit/80.md), [table/113 "Sales Invoice Line"](../objects/table/113.md), [table/115 "Sales Cr.Memo Line"](../objects/table/115.md), [report/10572 "Sales - Invoice GB"](../objects/report/10572-gb.md) (own), [report/10571 "Order Confirmation GB"](../objects/report/10571-gb.md) (own), [table/10555 "Fin. Charge Interest Rate"](../objects/table/10555-gb.md) (own).
 
 [All 26 objects of Sales in the diff](?ns=Sales#country-diff)
 
 ### Purchases
 
-Adds reverse charge and domestic vendor settings, an Invoice Receipt Date on purchase headers and vendor ledger entries, an Exclude from Pmt. Pract. Rep. flag on vendors, and GB purchase document reports.
+Adds reverse charge and domestic vendor fields, Invoice Receipt Date, and an Exclude from Pmt. Pract. Rep. flag on vendors. Provides GB purchase order, invoice, credit memo and blanket order reports.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
-Objects: [table/39 "Purchase Line"](../objects/table/39.md), [table/312 "Purchases & Payables Setup"](../objects/table/312.md), [table/38 "Purchase Header"](../objects/table/38.md), [table/25 "Vendor Ledger Entry"](../objects/table/25.md), [table/23 "Vendor"](../objects/table/23.md), [table/288 "Vendor Bank Account"](../objects/table/288.md), [report/10577 "Purchase - Invoice GB"](../objects/report/10577-gb.md) (own), [report/10576 "Order GB"](../objects/report/10576-gb.md) (own).
+Objects: [table/312 "Purchases & Payables Setup"](../objects/table/312.md), [table/39 "Purchase Line"](../objects/table/39.md), [table/23 "Vendor"](../objects/table/23.md), [table/25 "Vendor Ledger Entry"](../objects/table/25.md), [table/38 "Purchase Header"](../objects/table/38.md), [table/288 "Vendor Bank Account"](../objects/table/288.md), [report/10576 "Order GB"](../objects/report/10576-gb.md) (own), [report/10577 "Purchase - Invoice GB"](../objects/report/10577-gb.md) (own).
 
 [All 20 objects of Purchases in the diff](?ns=Purchases#country-diff)
 
 ### Inventory
 
-Adds a Reverse Charge Applies flag to items and templates, Shipment Method Code on item entries, Freight/Insurance on item charges, and Intrastat GB management and export extension codeunits with reported flags on the journal batch.
+Adds Intrastat GB management and export codeunits, Reverse Charge Applies on items and templates, and Shipment Method Code on item entries. Intrastat batches get reported flags.
 
-Why: Learn covers Intrastat reporting and the Brexit changes.
+Why: Learn on Brexit impact covers Intrastat reporting and Northern Ireland trade setup.
 
-Objects: [table/27 "Item"](../objects/table/27.md), [table/1382 "Item Templ."](../objects/table/1382.md), [codeunit/10501 "Intrastat Report Management GB"](../objects/codeunit/10501-gb.md) (own), [codeunit/10502 "Intrastat Report Exp. Ext. GB"](../objects/codeunit/10502-gb.md) (own), [table/262 "Intrastat Jnl. Batch"](../objects/table/262.md), [table/32 "Item Ledger Entry"](../objects/table/32.md), [table/5800 "Item Charge"](../objects/table/5800.md), [table/83 "Item Journal Line"](../objects/table/83.md).
+Objects: [codeunit/10501 "Intrastat Report Management GB"](../objects/codeunit/10501-gb.md) (own), [codeunit/10502 "Intrastat Report Exp. Ext. GB"](../objects/codeunit/10502-gb.md) (own), [table/27 "Item"](../objects/table/27.md), [table/1382 "Item Templ."](../objects/table/1382.md), [table/262 "Intrastat Jnl. Batch"](../objects/table/262.md), [table/32 "Item Ledger Entry"](../objects/table/32.md), [table/5800 "Item Charge"](../objects/table/5800.md), [table/83 "Item Journal Line"](../objects/table/83.md).
 
 [All 11 objects of Inventory in the diff](?ns=Inventory#country-diff)
 
 ### Bank
 
-Adds BACS ledger entry and register tables, a Check Preview GB page, an employee balancing helper on the Check report, and a Reconciled field on bank reconciliation lines.
+Adds BACS ledger entry and register tables, a Check Preview GB page and changes to the Check report for APACS check printing. Bank reconciliation lines get a Reconciled field.
 
-Why: Learn describes printing APACS checks from payment journals.
+Why: Learn describes printing checks to the APACS specification from payment journals.
 
-Objects: [table/10550 "BACS Ledger Entry"](../objects/table/10550-gb.md) (own), [table/10551 "BACS Register"](../objects/table/10551-gb.md) (own), [page/10510 "Check Preview GB"](../objects/page/10510-gb.md) (own), [report/1401 "Check"](../objects/report/1401.md), [table/274 "Bank Acc. Reconciliation Line"](../objects/table/274.md), [page/370 "Bank Account Card"](../objects/page/370.md), [reportextension/10582 "Bank Account - List"](../objects/reportextension/10582-gb.md) (own).
+Objects: [table/10550 "BACS Ledger Entry"](../objects/table/10550-gb.md) (own), [table/10551 "BACS Register"](../objects/table/10551-gb.md) (own), [page/10510 "Check Preview GB"](../objects/page/10510-gb.md) (own), [report/1401 "Check"](../objects/report/1401.md), [table/274 "Bank Acc. Reconciliation Line"](../objects/table/274.md), [page/370 "Bank Account Card"](../objects/page/370.md).
 
 [All 7 objects of Bank in the diff](?ns=Bank#country-diff)
 
 ### FixedAssets
 
-Changes depreciation calculation and the FA depreciation book, and extends the projected value report to use accounting periods.
+Changes depreciation calculation and FA depreciation book to support straight-line depreciation by accounting period, with a projected value report extension.
 
-Why: Learn describes straight-line depreciation over up to 13 accounting periods.
+Why: Learn explains defining up to 13 accounting periods for UK straight-line depreciation.
 
 Objects: [codeunit/5616 "Depreciation Calculation"](../objects/codeunit/5616.md), [table/5612 "FA Depreciation Book"](../objects/table/5612.md), [reportextension/10583 "Fixed Asset - Projected Value"](../objects/reportextension/10583-gb.md) (own).
 
@@ -238,17 +234,17 @@ Objects: [codeunit/5616 "Depreciation Calculation"](../objects/codeunit/5616.md)
 
 ### SalesPurch
 
-Adds the Posting Date Check codeunit and extends the sales and purchase setup tables for the posting date warning.
+Adds the Posting Date Check codeunit and setup extensions on sales and purchase setup for the posting date warning.
 
-Why: Learn describes a confirmation when the posting date differs from the work date.
+Why: Learn describes the Posting Date Check on Posting toggle that warns when the posting date differs from the work date.
 
-Objects: [codeunit/10504 "Posting Date Check"](../objects/codeunit/10504-gb.md) (own), [tableextension/10510 "Purchases & Payables Setup"](../objects/tableextension/10510-gb.md) (own), [tableextension/10511 "Sales & Receivables Setup"](../objects/tableextension/10511-gb.md) (own).
+Objects: [codeunit/10504 "Posting Date Check"](../objects/codeunit/10504-gb.md) (own), [tableextension/10511 "Sales & Receivables Setup"](../objects/tableextension/10511-gb.md) (own), [tableextension/10510 "Purchases & Payables Setup"](../objects/tableextension/10510-gb.md) (own).
 
 [All 3 objects of SalesPurch in the diff](?ns=SalesPurch#country-diff)
 
 ### CashFlow
 
-Adds a report extension and changes to the Cash Flow Dimensions - Detail report.
+Report extension and change to the Cash Flow Dimensions - Detail report for the UK layout.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -258,7 +254,7 @@ Objects: [report/852 "Cash Flow Dimensions - Detail"](../objects/report/852.md),
 
 ### CRM
 
-Contact and alternative address cards get postcode lookup procedures.
+Contact and alternate address cards get postcode lookup procedures.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -268,9 +264,9 @@ Objects: [page/5050 "Contact Card"](../objects/page/5050.md), [page/5056 "Contac
 
 ### FixedAsset
 
-Adds UK FA - Projected Value reports, including a GB layout.
+Adds the FA - Projected Value report and a GB variant.
 
-Why: Learn covers depreciation with accounting periods using the FA - Projected Value report.
+Why: Learn covers the FA - Projected Value report for UK depreciation by accounting period.
 
 Objects: [report/10560 "FA - Projected Value"](../objects/report/10560-gb.md) (own), [report/10605 "FA - Projected Value GB"](../objects/report/10605-gb.md) (own).
 
@@ -278,7 +274,7 @@ Objects: [report/10560 "FA - Projected Value"](../objects/report/10560-gb.md) (o
 
 ### Projects
 
-The resource card gets postcode lookup, and job ledger entries get a Shipment Method Code field.
+Resource Card gets postcode lookup and Job Ledger Entry gets Shipment Method Code.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -288,7 +284,7 @@ Objects: [page/76 "Resource Card"](../objects/page/76.md), [table/169 "Job Ledge
 
 ### Security
 
-Changes the LOCAL and LOCAL READ permission sets to cover the UK objects.
+Changes the LOCAL and LOCAL READ permission sets for UK objects.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -298,7 +294,7 @@ Objects: [permissionset/1001 "LOCAL"](../objects/permissionset/1001.md), [permis
 
 ### ExpenseAgent
 
-Adds an expense event subscriber for the UK.
+Adds a GB expense event subscriber.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -308,7 +304,7 @@ Objects: [codeunit/6921 "Expense Event Subscriber GB"](../objects/codeunit/6921-
 
 ### HumanResources
 
-The employee card gets postcode lookup procedures.
+Employee Card gets postcode lookup procedures.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -318,7 +314,7 @@ Objects: [page/5200 "Employee Card"](../objects/page/5200.md).
 
 ### RoleCenters
 
-Adds a procedure to the role center selector to set up the role center overview after login.
+Role center selector gets a procedure to set up the role center overview after login.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -328,7 +324,7 @@ Objects: [codeunit/1485 "Rolecenter Selector Mgt."](../objects/codeunit/1485.md)
 
 ### Utilities
 
-Adds the Local Application Management codeunit.
+Adds Local Application Management codeunit.
 
 Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
@@ -338,9 +334,9 @@ Objects: [codeunit/10529 "Local Application Management"](../objects/codeunit/105
 
 ### VATReporting
 
-Extends the VAT Statement page for UK VAT reporting.
+Page extension on the VAT Statement page.
 
-Why: Learn covers UK VAT reports and VAT return submission.
+Why: not explained by a Learn page in the input; the code shows the change, not the requirement.
 
 Objects: [pageextension/10548 "VAT Statement"](../objects/pageextension/10548-gb.md) (own).
 
@@ -410,7 +406,7 @@ Objects: [pageextension/10548 "VAT Statement"](../objects/pageextension/10548-gb
 
 ## Objects of its own
 
-264 objects only this country has.
+265 objects only this country has.
 
 - [codeunit/141 "EC Sales List Populate XML"](../objects/codeunit/141-gb.md)
 - [codeunit/142 "EC Sales List Submit"](../objects/codeunit/142-gb.md)
@@ -464,6 +460,7 @@ Objects: [pageextension/10548 "VAT Statement"](../objects/pageextension/10548-gb
 - [codeunit/10556 "Upg. Tag Reverse Charge VAT"](../objects/codeunit/10556-gb.md)
 - [codeunit/10557 "Reverse Charge VAT Procedures"](../objects/codeunit/10557-gb.md)
 - [codeunit/10561 "GovTalk Helper Procedures"](../objects/codeunit/10561-gb.md)
+- [codeunit/10562 "Upgrade GovTalk Endpoint"](../objects/codeunit/10562-gb.md)
 - [codeunit/10568 "GovTalk"](../objects/codeunit/10568-gb.md)
 - [codeunit/10569 "GovTalk Message Management"](../objects/codeunit/10569-gb.md)
 - [codeunit/10575 "Gov Talk Setup"](../objects/codeunit/10575-gb.md)

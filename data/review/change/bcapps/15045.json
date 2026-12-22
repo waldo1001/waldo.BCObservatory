@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/15045",
+  "input_hash": "89b9c9c0e82bb6c7e6fdee92a87aab91463bb974140a5ea246bf11dfa32375d7",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-22T00:51:25.108Z",
+  "issues": [
+    "The PR fixes a linked bug where connecting a second company revoked the other company's tokens, so fix fits better than feature."
+  ],
+  "applied": [
+    "kind fix"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.023015,
+    "changes_in_call": 6
+  }
+}

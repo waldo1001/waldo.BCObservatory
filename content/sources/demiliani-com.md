@@ -2,7 +2,7 @@
 id: source/demiliani-com
 type: source
 title: Stefano Demiliani
-summary: "Stefano Demiliani (MVP): 105 posts in the knowledge base, 2025-04-07 to 2026-12-18, mostly about development, platform, integration."
+summary: "Stefano Demiliani (MVP): 106 posts in the knowledge base, 2025-04-07 to 2026-12-21, mostly about development, platform, integration."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:11:37.593Z"
+  at: "2026-12-22T00:12:29.038Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 2ccc5b869b288434628ee338d1a69f7cd3581f0f0695018b7a3cfbe33a06cc34
+  input_hash: 1a1759a3ed0bda430db61ad4d96cec9f715886bb73e6fdc3e38de0c9e426140c
 evidence:
   - kind: blog
     url: https://demiliani.com
@@ -138,6 +138,7 @@ links:
     - post/demiliani-com/17821
     - post/demiliani-com/17795
     - post/demiliani-com/17843
+    - post/demiliani-com/17867
   guidelines: []
 source_id: demiliani-com
 kind: blog
@@ -145,19 +146,19 @@ url: https://demiliani.com
 author: Stefano Demiliani
 mvp: true
 full_text: false
-item_count: 105
+item_count: 106
 footprint:
   systems:
     - id: development
-      weight: 83
+      weight: 85
     - id: platform
       weight: 81
     - id: integration
-      weight: 74
+      weight: 75
     - id: administration
       weight: 53
     - id: copilot
-      weight: 50
+      weight: 51
     - id: purchasing
       weight: 3
   topics:
@@ -182,6 +183,8 @@ footprint:
     - id: infrastructure
       weight: 6
   objects:
+    - id: other Payables Agent
+      weight: 2
     - id: api API v2.0
       weight: 1
     - id: api Dynamics 365 Business Central connector
@@ -204,16 +207,14 @@ footprint:
       weight: 1
     - id: codeunit Copilot Quota Impl.
       weight: 1
-    - id: codeunit File Management
-      weight: 1
   features: []
 first_item: "2025-04-07"
-last_item: "2026-12-18"
+last_item: "2026-12-21"
 ---
 
 # Stefano Demiliani
 
-> Stefano Demiliani (MVP): 105 posts in the knowledge base, 2025-04-07 to 2026-12-18, mostly about development, platform, integration.
+> Stefano Demiliani (MVP): 106 posts in the knowledge base, 2025-04-07 to 2026-12-21, mostly about development, platform, integration.
 
 [https://demiliani.com](https://demiliani.com) · blog · tier community
 
@@ -221,18 +222,18 @@ last_item: "2026-12-18"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (83) | security (15) | api API v2.0 (1) |
-| platform (81) | performance (13) | api Dynamics 365 Business Central connector (1) |
-| integration (74) | al development (12) | codeunit Agent (1) |
-| administration (53) | ai agents (8) | codeunit AOAI Chat Completion Params (1) |
-| copilot (50) | agents (7) | codeunit AOAI Chat Messages (1) |
-| purchasing (3) | on-premises (7) | codeunit AOAI Operation Response (1) |
-|  | automation (6) | codeunit AOAI Token (1) |
-|  | azure logic apps (6) | codeunit AzureOpenAI (1) |
-|  | governance (6) | codeunit Copilot Notifications (1) |
-|  | infrastructure (6) | codeunit Copilot Quota (1) |
+| development (85) | security (15) | other Payables Agent (2) |
+| platform (81) | performance (13) | api API v2.0 (1) |
+| integration (75) | al development (12) | api Dynamics 365 Business Central connector (1) |
+| administration (53) | ai agents (8) | codeunit Agent (1) |
+| copilot (51) | agents (7) | codeunit AOAI Chat Completion Params (1) |
+| purchasing (3) | on-premises (7) | codeunit AOAI Chat Messages (1) |
+|  | automation (6) | codeunit AOAI Operation Response (1) |
+|  | azure logic apps (6) | codeunit AOAI Token (1) |
+|  | governance (6) | codeunit AzureOpenAI (1) |
+|  | infrastructure (6) | codeunit Copilot Notifications (1) |
+|  |  | codeunit Copilot Quota (1) |
 |  |  | codeunit Copilot Quota Impl. (1) |
-|  |  | codeunit File Management (1) |
 
 ## Flight path
 
@@ -244,10 +245,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ************* 13
 - 2026-Q2: ************* 13
 - 2026-Q3: ***************** 17
-- 2026-Q4: ****************** 18
+- 2026-Q4: ******************* 19
 
 ## Most recent
 
+- [Skills over MCP: shipping agent know-how with your tools.](../posts/demiliani-com/17867.md) (2026-12-21)
 - [Dynamics 365 Business Central: sharing packaged resources between apps in AL.](../posts/demiliani-com/17843.md) (2026-12-18)
 - [MCP Events and the Business Central MCP server.](../posts/demiliani-com/17795.md) (2026-12-15)
 - [CVE-2026-142748: critical ASP.NET flaw and what it means for Dynamics NAV and Dynamics 365 Business Central on-premises.](../posts/demiliani-com/17821.md) (2026-12-10)
@@ -267,6 +269,5 @@ Items per quarter, oldest first:
 - [End of .NET 8 support and what it means for Dynamics 365 Business Central on-prem.](../posts/demiliani-com/17480.md) (2026-10-12)
 - [Dynamics 365 Business Central license keys: what changes from version 28.](../posts/demiliani-com/17470.md) (2026-10-05)
 - [Dynamics 365 Business Central: data mirroring to Microsoft Fabric announced.](../posts/demiliani-com/15981.md) (2026-09-30)
-- [Dynamics 365 Business Central: AL Query objects and the new ReadState property.](../posts/demiliani-com/15968.md) (2026-09-24)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

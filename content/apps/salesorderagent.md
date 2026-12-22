@@ -2,7 +2,7 @@
 id: app/salesorderagent
 type: app
 title: SalesOrderAgent
-summary: "SalesOrderAgent (Microsoft.Agent): 106 objects in BC29-30 (48 codeunits, 15 page customizations, 14 pages, 11 tables, 5 page extensions, ...); documented by 4 Learn hubs."
+summary: "SalesOrderAgent (Microsoft.Agent): 107 objects in BC29-30 (49 codeunits, 15 page customizations, 14 pages, 11 tables, 5 page extensions, ...); documented by 4 Learn hubs."
 tier: official
 language: en
 tags:
@@ -15,10 +15,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-16T00:59:35.135Z"
+  at: "2026-12-22T00:47:09.817Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 377bb71b8df3af0fc7ecb5b41320282c0ce049994ac5b96a24d33129bb1d6e30
+  input_hash: b734c55fded10d7f700fa9960ddd9e79dd64cd17916bc3004687812a3f3cf53f
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/SalesOrderAgent/app
@@ -90,6 +90,7 @@ links:
     - object/codeunit/4419
     - object/codeunit/4420
     - object/codeunit/4421
+    - object/codeunit/4422
     - object/codeunit/4581
     - object/codeunit/4582
     - object/codeunit/4583
@@ -152,9 +153,9 @@ present_in:
   - "29"
   - "30"
 counts:
-  objects: 106
+  objects: 107
   by_type:
-    codeunit: 48
+    codeunit: 49
     pagecustomization: 15
     page: 14
     table: 11
@@ -173,7 +174,7 @@ counts:
 
 # SalesOrderAgent
 
-> SalesOrderAgent (Microsoft.Agent): 106 objects in BC29-30 (48 codeunits, 15 page customizations, 14 pages, 11 tables, 5 page extensions, ...); documented by 4 Learn hubs.
+> SalesOrderAgent (Microsoft.Agent): 107 objects in BC29-30 (49 codeunits, 15 page customizations, 14 pages, 11 tables, 5 page extensions, ...); documented by 4 Learn hubs.
 
 First-party app · folder `src/Apps/W1/SalesOrderAgent/app` · namespace `Microsoft.Agent` · BC29-30 · system copilot · facts from the code pillar and the joins, nothing machine-written
 
@@ -188,7 +189,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 
 ## Objects
 
-106 objects, by type.
+107 objects, by type.
 
 ### Tables (11)
 
@@ -247,7 +248,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 |---|---|---|
 | 4414 | [SOA Sample Order](../objects/report/4414.md) | Sample Order |
 
-### Codeunits (48)
+### Codeunits (49)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -279,6 +280,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 4419 | [SOA Send Reply](../objects/codeunit/4419.md) |  |
 | 4420 | [SOA Task Message Reader](../objects/codeunit/4420.md) |  |
 | 4421 | [SOA Attachment MLLM](../objects/codeunit/4421.md) |  |
+| 4422 | [SOA Unattended Check](../objects/codeunit/4422.md) |  |
 | 4581 | [SOA Send Replies](../objects/codeunit/4581.md) |  |
 | 4582 | [SOA Retrieve Emails](../objects/codeunit/4582.md) |  |
 | 4583 | [SO Agent](../objects/codeunit/4583.md) |  |

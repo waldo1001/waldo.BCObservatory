@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:56:19.186Z"
+  at: "2026-12-22T00:45:36.607Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3b04ebf632f9efa8aeb81d73af0cc008d142f67b3777d989eceee8d73d891e23
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Apps/W1/EmailLogging/app/src/entitlements/D365BusinessCentralInfrastructureEmailLogging.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Apps/W1/EmailLogging/app/src/entitlements/D365BusinessCentralInfrastructureEmailLogging.Entitlement.al
     title: src/Apps/W1/EmailLogging/app/src/entitlements/D365BusinessCentralInfrastructureEmailLogging.Entitlement.al (releases/29.x)
     date: null
-    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
+    commit: 4b5f348fc7f7c656984e244ab3c225709bad3de0
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Entitlement "D365 Business Central Infrastructure Email Logging" in EmailLogging (Microsoft.CRM.EmailLoggin). Introduced in BC29, still in BC30.
 
-EmailLogging · Microsoft.CRM.EmailLoggin · BC29-30 · [source at 7acb6523](https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Apps/W1/EmailLogging/app/src/entitlements/D365BusinessCentralInfrastructureEmailLogging.Entitlement.al) · facts from BC29
+EmailLogging · Microsoft.CRM.EmailLoggin · BC29-30 · [source at 4b5f348f](https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Apps/W1/EmailLogging/app/src/entitlements/D365BusinessCentralInfrastructureEmailLogging.Entitlement.al) · facts from BC29
 
 ## Across versions
 

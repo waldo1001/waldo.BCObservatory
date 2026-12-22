@@ -7,11 +7,11 @@
   "words": 1080,
   "summary": "This series hub introduces eight AI agents built around a fictional conference management scenario in Business Central, explaining when to use copilots versus custom agents, how to set boundaries, and why testing business outcomes matters more than fluent AI responses. It's the starting point for learning how to architect AI solutions in BC across real workflows.",
   "key_points": [
-    "AI agents in BC should solve specific bottlenecks with clear business outcomes, not try to handle everything in one large agent",
-    "Set data permissions and action boundaries before adding autonomy; decide what an agent can read, do, and what requires human approval",
-    "Copilot Studio can answer questions from documents and BC data, but custom agents with AL code and AI Development Toolkit are needed for complex workflows like session scheduling",
-    "Use built-in agents like Payables Agent and Sales Agent when available rather than building from scratch; test whether actual BC records were created correctly, not just whether the reply sounds good",
-    "The series covers eight agents handling conference registration, agenda building, room assignment, invoice processing, attendee scheduling, and post-event follow-up across four blogs"
+    "The book and blog series follow Cronus Events, a fictional conference organizer, through its CronusConf event on Business Central. This post is the hub for nine posts across four blogs.",
+    "Prefer focused agents that each target a measurable bottleneck over one large agent that does everything.",
+    "Decide what data an agent can read, what it can do and what needs human approval before giving it autonomy.",
+    "Copilot Studio and the standard BC MCP server cover attendee questions. AL copilots built with the AI Development Toolkit turn the brief and proposals into BC data. The built-in Payables and Sales Agents handle finance, and a custom agent handles room assignment.",
+    "Test the actual BC outcome and keep track of cost and traceability, rather than judging the agent by how fluent its replies are."
   ],
   "systems": [
     "copilot",

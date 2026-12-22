@@ -2,7 +2,7 @@
 id: source/yt-hougaard
 type: source
 title: Erik Hougaard
-summary: "Erik Hougaard (MVP): 29 videos in the knowledge base, 2026-09-21 to 2026-12-18, mostly about development, reporting, sales."
+summary: "Erik Hougaard (MVP): 30 videos in the knowledge base, 2026-09-21 to 2026-12-21, mostly about development, reporting, sales."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:12:34.708Z"
+  at: "2026-12-22T00:12:29.038Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 541f23374303f81be9c162cbca15554eeaed846cd0086f1d75266364e4a34d57
+  input_hash: 7a31baedab0d9e1712c9c25368c3bfa25be90be0be91d3832fe24403d3ac47d6
 evidence:
   - kind: video
     url: https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw
@@ -65,6 +65,7 @@ links:
     - video/eM4RyUT6DjE
     - video/4dCUyKyoWn8
     - video/iAr5S8Qcfqg
+    - video/OyXkgR5X4do
   posts: []
   guidelines: []
 source_id: yt-hougaard
@@ -73,11 +74,11 @@ url: https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw
 author: Erik Hougaard
 mvp: true
 full_text: false
-item_count: 29
+item_count: 30
 footprint:
   systems:
     - id: development
-      weight: 10
+      weight: 11
     - id: reporting
       weight: 10
     - id: sales
@@ -118,6 +119,8 @@ footprint:
       weight: 2
     - id: table customer ledger entries
       weight: 2
+    - id: table sales header
+      weight: 2
     - id: codeunit A_FirePistol
       weight: 1
     - id: codeunit Azure blob storage code units
@@ -128,11 +131,9 @@ footprint:
       weight: 1
     - id: codeunit controller in
       weight: 1
-    - id: codeunit Mermaid diagram codeunits
+    - id: codeunit create sales invoice
       weight: 1
-    - id: codeunit P underscore damage M object
-      weight: 1
-    - id: codeunit Quake engine
+    - id: codeunit get object source
       weight: 1
   features:
     - id: feature/573315
@@ -144,12 +145,12 @@ footprint:
     - id: feature/576815
       weight: 1
 first_item: "2026-09-21"
-last_item: "2026-12-18"
+last_item: "2026-12-21"
 ---
 
 # Erik Hougaard
 
-> Erik Hougaard (MVP): 29 videos in the knowledge base, 2026-09-21 to 2026-12-18, mostly about development, reporting, sales.
+> Erik Hougaard (MVP): 30 videos in the knowledge base, 2026-09-21 to 2026-12-21, mostly about development, reporting, sales.
 
 [https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw](https://www.youtube.com/channel/UCcJCTa4PvbOQj50y_HJSxXw) · channel · tier community
 
@@ -157,25 +158,25 @@ last_item: "2026-12-18"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (10) | advanced spreadsheets (6) | table customer table (3) |
+| development (11) | advanced spreadsheets (6) | table customer table (3) |
 | reporting (10) | al development (4) | page Customer (2) |
 | sales (3) | data visualization (4) | table Customer (2) |
 | administration (2) | live data (4) | table customer ledger entries (2) |
-| crm (1) | ai agent (3) | codeunit A_FirePistol (1) |
-| finance (1) | excel integration (3) | codeunit Azure blob storage code units (1) |
-|  | slicers (3) | codeunit caption code unit (1) |
-|  | spreadsheets (3) | codeunit codeunits (1) |
-|  | advanced spreadsheets and reporting (2) | codeunit controller in (1) |
-|  | app conflicts (2) | codeunit Mermaid diagram codeunits (1) |
-|  |  | codeunit P underscore damage M object (1) |
-|  |  | codeunit Quake engine (1) |
+| crm (1) | ai agent (3) | table sales header (2) |
+| finance (1) | excel integration (3) | codeunit A_FirePistol (1) |
+|  | slicers (3) | codeunit Azure blob storage code units (1) |
+|  | spreadsheets (3) | codeunit caption code unit (1) |
+|  | advanced spreadsheets and reporting (2) | codeunit codeunits (1) |
+|  | app conflicts (2) | codeunit controller in (1) |
+|  |  | codeunit create sales invoice (1) |
+|  |  | codeunit get object source (1) |
 
 ## Flight path
 
 Items per quarter, oldest first:
 
 - 2026-Q3: ************** 14
-- 2026-Q4: *************** 15
+- 2026-Q4: **************** 16
 
 ## Roadmap features it demonstrates
 
@@ -186,6 +187,7 @@ Items per quarter, oldest first:
 
 ## Most recent
 
+- [Can you code AL with Mistral 5 Nano - Local AL AI Part 2 for Business Central](../videos/OyXkgR5X4do.md) (2026-12-21)
 - [Introduction and walkthrough of Better CRM for Business Central](../videos/iAr5S8Qcfqg.md) (2026-12-18)
 - [Running Business Central with 400+ Apps Installed!](../videos/4dCUyKyoWn8.md) (2026-12-14)
 - [Introducing Magic Notes for Business Central](../videos/eM4RyUT6DjE.md) (2026-12-13)
@@ -205,6 +207,5 @@ Items per quarter, oldest first:
 - [Add a Pivot Table with Live Data in your Spreadsheet inside Business Central (Advanced Spreadsheets)](../videos/yE6lNV3ALb4.md) (2026-09-21)
 - [Work with your Financial Reports in a Spreadsheet inside Business Central (Advanced Spreadsheets)](../videos/v4LXW8BO4GQ.md) (2026-09-21)
 - [Use Page Regions to Present your Reports and Data in Business Central (Advanced Spreadsheets)](../videos/5qWLFUqFsi0.md) (2026-09-21)
-- [Add a live Chart of your Spreadsheet inside Business Central (Advanced Spreadsheets and Reporting)](../videos/iqyfWujhfnE.md) (2026-09-21)
 
 Source: videos of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

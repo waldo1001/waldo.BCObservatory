@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -75,6 +75,7 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/demiliani-com/12644
     - post/nataliekarolak-com/3628
     - post/waldo-be/318335
     - post/yzhums-com/64942
@@ -92,7 +93,7 @@ coverage:
   learn: 6
   code: 0
   video: 0
-  blog: 5
+  blog: 6
   guideline: 0
 bc_forms: []
 member_hash: 9da1fe15b2f204fe13ee3995e8174dab30aa920160aa61853ce3b3395b01e924
@@ -139,6 +140,7 @@ Start with debugging in VS Code for functional errors. Use the AL Profiler and t
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [Dynamics 365 Business Central: debugging agent sessions.](../../../../posts/demiliani-com/12644.md) (community post): "Developers can attach to agent sessions running on cloud sandboxes or on-premise servers"
 - [Help, I don’t get any AL warnings in the Output tab!](../../../../posts/nataliekarolak-com/3628.md) (community post): "AL warnings may appear missing from the Output tab in VS Code"
 - [Troubleshooting Series – Ep4 – Event Recorder](../../../../posts/waldo-be/318335.md) (community post): "Event Recorder captures events in order of execution with event type"
 - [Dynamics 365 Business Central: How to set a condition on a breakpoint in debugging (Conditional breakpoints)](../../../../posts/yzhums-com/64942.md) (community post): "Conditional breakpoints allow developers to pause code execution only when specified"

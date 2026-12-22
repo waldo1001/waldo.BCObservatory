@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -114,7 +114,6 @@ links:
     - change/bcapps/14818
     - change/bcapps/15109
     - change/bcquality/198
-    - change/bcquality/226
 learn_toc_path:
   - Development
   - Programming in the AL language
@@ -180,7 +179,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14818 [InterCompany] Disable feature-specific indexes for tenants who don't use it](../../../../../changes/bcapps/14818.md) (code change): "IC Partner Code indexes when the IC Partner table is empty"
 - [#15109 [Performance] Disable Sales Tax and Project related indexes in companies that don't use them](../../../../../changes/bcapps/15109.md) (code change): "Database indexes for sales tax and project features are disabled in companies that do not use them"
 - [#198 Add BC performance knowledge from OptimAL learnings](../../../../../changes/bcquality/198.md) (code change): "workload-based and overlapping indexes, buffered inserts, aggregate-before-write"
-- [#226 Performance knowledge: justify low-selectivity fields in key columns](../../../../../changes/bcquality/226.md) (code change): "low-selectivity fields in table keys requiring evidence such as filtered reads"
 - [Smarter Keys, Better Performance: Exploring Business Central v29 Index Updates](../../../../../posts/aardvarklabs-blog/4056.md) (community post): "administrators to manage indexes and SIFT keys directly through the Index Management page"
 - [Dynamics 365 Business Central: use sequential GUIDs when possible.](../../../../../posts/demiliani-com/12836.md) (community post): "Sequential GUIDs provide significant performance advantages over random GUIDs"
 - [BC 29 lets a single index span base table and table extension fields](../../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-483274250682537951--01a78739b7.md) (community post): "table extension keys to span both base table and extension fields in a single index"

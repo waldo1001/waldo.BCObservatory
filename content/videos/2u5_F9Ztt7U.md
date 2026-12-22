@@ -23,7 +23,7 @@ review:
   at: "2026-10-07T22:48:32.947Z"
   flags: []
 generated:
-  at: "2026-12-21T00:43:58.002Z"
+  at: "2026-12-22T00:48:52.591Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -84,7 +84,6 @@ links:
   objects: []
   features:
     - feature/573320
-    - feature/576789
     - feature/576841
   topics: []
   localizations: []
@@ -135,12 +134,10 @@ features:
     verified: false
     status_source: video
   - name: File Support Using MCP Resources
-    status: ga
+    status: unclear
     t: 88
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "576789"
+    status_source: video
   - name: Reduced Memory Footprint Per Tenant
     status: unclear
     t: 112
@@ -271,7 +268,7 @@ It describes memory work (a new platform codeunit for base64 conversion with str
 | Feature | Status | At |
 |---|---|---|
 | MCP Protocol Compliance | status not stated | [1:00](https://www.youtube.com/watch?v=2u5_F9Ztt7U&t=60s) |
-| File Support Using MCP Resources | generally available (roadmap [Unlock more Business Central data with MCP server enhancements](../features/576789.md)) | [1:28](https://www.youtube.com/watch?v=2u5_F9Ztt7U&t=88s) |
+| File Support Using MCP Resources | status not stated | [1:28](https://www.youtube.com/watch?v=2u5_F9Ztt7U&t=88s) |
 | Reduced Memory Footprint Per Tenant | status not stated | [1:52](https://www.youtube.com/watch?v=2u5_F9Ztt7U&t=112s) |
 | Platform Codeunit for Base64 Conversion | status not stated | [2:24](https://www.youtube.com/watch?v=2u5_F9Ztt7U&t=144s) |
 | Index Usage Insights and Management | status not stated | [4:41](https://www.youtube.com/watch?v=2u5_F9Ztt7U&t=281s) |

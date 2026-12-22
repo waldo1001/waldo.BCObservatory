@@ -2,7 +2,7 @@
 id: source/al-go-prs
 type: source
 title: microsoft/AL-Go pull requests
-summary: "microsoft/AL-Go pull requests: 54 code changes in the knowledge base, 2026-07-10 to 2026-12-14, mostly about platform, development, copilot."
+summary: "microsoft/AL-Go pull requests: 55 code changes in the knowledge base, 2026-07-10 to 2026-12-14, mostly about platform, development, copilot."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T00:16:07.874Z"
+  at: "2026-12-22T00:12:29.038Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: b0390ed56522f099dee4e02db6fe3edc8616dd14e6ba248f44879e2edbe03269
+  input_hash: ffeccb778810e8e2954b4b0aa32c679afbd2bbf1032dc056d36a22c1c66cffbf
 evidence:
   - kind: code
     url: https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged
@@ -88,6 +88,7 @@ links:
     - change/al-go/2273
     - change/al-go/2451
     - change/al-go/2503
+    - change/al-go/2502
     - change/al-go/2501
 source_id: al-go-prs
 kind: github-pr
@@ -95,22 +96,22 @@ url: https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 54
+item_count: 55
 footprint:
   systems:
     - id: platform
-      weight: 77
+      weight: 78
     - id: development
-      weight: 55
+      weight: 57
     - id: copilot
       weight: 4
     - id: integration
       weight: 2
   topics:
     - id: main
-      weight: 54
+      weight: 55
     - id: fix
-      weight: 35
+      weight: 36
     - id: feature
       weight: 15
     - id: other
@@ -125,7 +126,7 @@ last_item: "2026-12-14"
 
 # microsoft/AL-Go pull requests
 
-> microsoft/AL-Go pull requests: 54 code changes in the knowledge base, 2026-07-10 to 2026-12-14, mostly about platform, development, copilot.
+> microsoft/AL-Go pull requests: 55 code changes in the knowledge base, 2026-07-10 to 2026-12-14, mostly about platform, development, copilot.
 
 [https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/AL-Go/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -133,8 +134,8 @@ last_item: "2026-12-14"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| platform (77) | main (54) |  |
-| development (55) | fix (35) |  |
+| platform (78) | main (55) |  |
+| development (57) | fix (36) |  |
 | copilot (4) | feature (15) |  |
 | integration (2) | other (3) |  |
 |  | refactor (1) |  |
@@ -144,11 +145,12 @@ last_item: "2026-12-14"
 Items per quarter, oldest first:
 
 - 2026-Q3: ************************** 26
-- 2026-Q4: **************************** 28
+- 2026-Q4: ***************************** 29
 
 ## Most recent
 
 - [#2501 Fix incremental builds not reusing baseline artifacts for root project (.)](../changes/al-go/2501.md) (2026-12-14)
+- [#2502 Normalize warning paths using per-build repository roots](../changes/al-go/2502.md) (2026-12-14)
 - [#2503 Skip PR warning comparison when no baseline build exists](../changes/al-go/2503.md) (2026-12-11)
 - [#2451 Add missing settings to JSON schema](../changes/al-go/2451.md) (2026-12-09)
 - [#2273 Improve file handling in Update AL-Go System Files](../changes/al-go/2273.md) (2026-12-09)
@@ -167,6 +169,5 @@ Items per quarter, oldest first:
 - [#2434 Retry artifact and CI/CD lookup requests](../changes/al-go/2434.md) (2026-11-06)
 - [#2441 Skip test projects when determining release artifacts](../changes/al-go/2441.md) (2026-11-06)
 - [#2427 Add opt-in setting to skip draft PR builds](../changes/al-go/2427.md) (2026-11-06)
-- [#2343 RunTests action](../changes/al-go/2343.md) (2026-10-27)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:25:52.101Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -157,7 +157,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10211 [master] Projects WIP related field tooltips missing broken grammar outdated terminology](../../../../changes/bcapps/10211.md) (code change): "Tooltips for WIP-related fields in the Job table were fixed"
 - [What's new in Expense Agent: Project Handling (2026 release wave 2)](../../../../videos/GwrMf1umTFg.md) (video): "Project tracking in Expense Agent web app; Project resource assignment on project card"
-- [How to Create Projects in Business Central (2025)](../../../../videos/wlVewBgq9-Q.md) (video): "project creation; project tasks; project planning lines; budget tracking; project posting groups"
+- [How to Create Projects in Business Central (2025)](../../../../videos/wlVewBgq9-Q.md) (video): "project posting groups; project manager role center"
 
 ## Business Central pages and reports
 

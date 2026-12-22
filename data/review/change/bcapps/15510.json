@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/15510",
+  "input_hash": "e71227f8b98af75bfd87681382338c9687e19d16587a78284d1521d7f0e10257",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-22T00:51:30.498Z",
+  "issues": [
+    "Summary says the original method is preserved on cancellation; the description says it is restored, and only when the last unshipped line is cancelled and the component is unchanged with no consumption.",
+    "Key point on the manual subscriber merged override handling with the consumption-history rule."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025795,
+    "changes_in_call": 6
+  }
+}

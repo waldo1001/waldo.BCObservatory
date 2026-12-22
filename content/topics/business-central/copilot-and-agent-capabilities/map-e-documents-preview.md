@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:20.721Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -98,6 +98,6 @@ Start with the how-to page to understand the workflow, then read the FAQ for the
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#12575 [Backport 29.x] E-Documents supported type direction configuration](../../../changes/bcapps/12575.md) (code change): "E-Documents app backport adds direction configuration for service-supported document types"
-- [Introducing: E-Invoice Matching with Copilot (2024 release wave 1)](../../../videos/z1H6nQCEIeY.md) (video): "E-Invoice Matching with Copilot; electronic documents; semantic matching"
+- [Introducing: E-Invoice Matching with Copilot (2024 release wave 1)](../../../videos/z1H6nQCEIeY.md) (video): "E-Invoice Matching with Copilot automatic 80% text similarity matching price validation control"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

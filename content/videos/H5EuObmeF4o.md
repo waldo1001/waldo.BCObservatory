@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:22:41.011Z"
   flags: []
 generated:
-  at: "2026-12-21T00:43:58.002Z"
+  at: "2026-12-22T00:48:52.591Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -80,7 +80,6 @@ links:
   features:
     - feature/573366
     - feature/573374
-    - feature/573380
     - feature/573624
     - feature/577820
     - feature/579980
@@ -177,12 +176,10 @@ features:
     verified: false
     status_source: video
   - name: Match purchase invoices to orders with payables agent
-    status: ga
+    status: unclear
     t: 575
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573380"
+    status_source: video
   - name: Payables agent confidence level prioritization
     status: unclear
     t: 610
@@ -428,7 +425,7 @@ The rest covers 20-language chat support, localization items, AL and page script
 | Autofill with Copilot field suggestions | preview (roadmap [Fill forms faster with Autofill - Auto paste](../features/579980.md)), demoed | [8:18](https://www.youtube.com/watch?v=H5EuObmeF4o&t=498s) |  |
 | Payables agent contextual invoice drafts | status not stated | [9:02](https://www.youtube.com/watch?v=H5EuObmeF4o&t=542s) |  |
 | Agent task instructions enhancement | status not stated | [9:13](https://www.youtube.com/watch?v=H5EuObmeF4o&t=553s) |  |
-| Match purchase invoices to orders with payables agent | generally available (roadmap [Improve purchase order matching in Payables Agent](../features/573380.md)) | [9:35](https://www.youtube.com/watch?v=H5EuObmeF4o&t=575s) |  |
+| Match purchase invoices to orders with payables agent | status not stated | [9:35](https://www.youtube.com/watch?v=H5EuObmeF4o&t=575s) |  |
 | Payables agent confidence level prioritization | status not stated | [10:10](https://www.youtube.com/watch?v=H5EuObmeF4o&t=610s) |  |
 | Copilot emissions suggestions in sustainability | generally available (roadmap [Use formulas to calculate emissions in purchase documents](../features/573374.md)) | [10:27](https://www.youtube.com/watch?v=H5EuObmeF4o&t=627s) |  |
 | Summarize with Copilot enhancements | status not stated | [11:00](https://www.youtube.com/watch?v=H5EuObmeF4o&t=660s) |  |

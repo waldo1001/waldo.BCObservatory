@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -43,6 +43,7 @@ links:
   localizations: []
   videos:
     - video/_JkZCp64jNw
+    - video/bCIcq1zESKk
     - video/PB2ZG8fM3EE
   posts:
     - post/yzhums-com/68043
@@ -57,7 +58,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 2
+  video: 3
   blog: 2
   guideline: 0
 bc_forms: []
@@ -102,6 +103,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2025 wave 2 (BC27): Autofill contact details with Copilot](../../../posts/yzhums-com/68043.md) (community post): "Copilot autofill now searches the web via Bing to suggest customer or vendor contact details"
 - [Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)](../../../posts/yzhums-com/77758.md) (community post): "Auto paste, an enhancement to the Autofill Fields with Copilot feature"
 - [Business Central Launch Event 2025 Release Wave 1 - Recording of Live Opening](../../../videos/_JkZCp64jNw.md) (video): "Copilot Autofill; Copilot Summarize"
+- [What's New: Item Substitution with Copilot (2024 release wave 2)](../../../videos/bCIcq1zESKk.md) (video): "Data search enhancement; Create product information capability"
 - [What's New: Autofill Fields with Copilot (2025 release wave 1)](../../../videos/PB2ZG8fM3EE.md) (video): "Copilot autofill for card and document pages; Intelligent lookup selection from predefined choices"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

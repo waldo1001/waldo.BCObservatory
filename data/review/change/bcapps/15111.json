@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15111",
+  "input_hash": "294175f29da3470c0cb9e3ea60ae7823cc9bae57ef94e2fcc01e49a6567d6240",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-22T00:51:25.108Z",
+  "issues": [
+    "Accurately describes the FindLast retrieval before EmailRecords; scope and no-API-change claims are supported."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.023015,
+    "changes_in_call": 6
+  }
+}

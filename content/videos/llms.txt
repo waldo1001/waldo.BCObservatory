@@ -3,8 +3,9 @@
 > Business Central videos as structured evidence: summary, chapters, features with verified status quotes, AL objects as heard,
 > timestamped links. Each page is markdown with strict frontmatter (schemas/frontmatter.video.json). Tier official = Microsoft.
 
-638 videos, newest first.
+639 videos, newest first.
 
+- [Can you code AL with Mistral 5 Nano - Local AL AI Part 2 for Business Central](OyXkgR5X4do.md): Erik Hougaard tests Mistral 5 Nano, run locally, as an AL code generator for Business Central. He builds a rental app with tables, pages and a create sales invoice function, and reports the model is workable but needs explicit instructions. Number series handling is its weak spot. (Erik Hougaard, 2026-12-21)
 - [Introduction and walkthrough of Better CRM for Business Central](iAr5S8Qcfqg.md): Better CRM for Business Central is an app walkthrough covering its sales workspaces (Today, Pipeline, Account, Manager) and three ways to get data in: email integration, Teams meeting transcripts, and Magic Notes. It also covers the Locator, which suggests updates for user approval. Feature status is not stated. (Erik Hougaard, 2026-12-18)
 - [Running Business Central with 400+ Apps Installed!](4dCUyKyoWn8.md): Erik Hougaard installs 440+ random AppSource apps in a Business Central sandbox to see what happens. He covers multitenant object sharing and slow app installs, role center pollution, performance with 80+ extensions on customers, extension field limits, 1509 on-after-login event subscriptions, setup errors that block documents, and posting that ends up disabled. He calls it a deliberately unrealistic worst case. (Erik Hougaard, 2026-12-14)
 - [Introducing Magic Notes for Business Central](eM4RyUT6DjE.md): Magic Notes is an AppSource app that adds formatted notes across Business Central. Notes follow documents from quote to order to posted invoice and support @ mentions, # references, / commands, = calculations on record fields, checklists, templates, optional AI tagging and global search. Erik demos it in a sandbox. (Erik Hougaard, 2026-12-13)

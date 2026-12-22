@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -74,7 +74,8 @@ links:
     - change/bcapps/9220
     - change/bcapps/9363
     - change/bcapps/9438
-    - change/bcquality/99
+    - change/bcquality/322
+    - change/bcquality/326
 learn_toc_path:
   - Development
   - Extension lifecycle
@@ -137,7 +138,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9220 Backport SL Migration - Snapshot Project Transactions](../../../../changes/bcapps/9220.md) (code change): "Support for snapshotting and migrating historical Dynamics SL project transactions"
 - [#9363 GP - Updates 202607](../../../../changes/bcapps/9363.md) (code change): "The GP migration now spreads item transactions across multiple batches"
 - [#9438 SL - Add support for migrating historical project transactions](../../../../changes/bcapps/9438.md) (code change): "A new migration setting enables historical project transactions to be migrated alongside other historical data"
-- [#99 Add lifecycle error and privacy knowledge](../../../../changes/bcquality/99.md) (code change): "upgrade phase data writes, install-versus-upgrade dispatch logic, install code dispatch"
+- [#322 Clarify transaction boundaries and retry safety for upgrade tags](../../../../changes/bcquality/322.md) (code change): "keep a migration's writes and its upgrade tag in one transaction"
+- [#326 Isolate the version-check defect in the upgrade example](../../../../changes/bcquality/326.md) (code change): "version-check defect in the upgrade example dispatching from OnUpgradePerCompany"
 - [NAV to Business Central: What Actually Moves, and What Needs to Change?](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7706250162700204847--ff7a1d395b.md) (community post): "customizations must be converted to AL extensions installed on both on-premises"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

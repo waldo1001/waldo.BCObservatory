@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15649",
+  "input_hash": "c4af9755f3dc7180cd07dd1d5cc05bcd1fa25b16efceb985918015e2bfbcd0dc",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-22T00:51:30.498Z",
+  "issues": [
+    "Summary and key points match the description: scoped inherent permissions on LogInEnd for table 51, entitlement checks preserved, role unchanged."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025795,
+    "changes_in_call": 6
+  }
+}

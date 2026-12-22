@@ -8,13 +8,13 @@
     "inventory",
     "platform"
   ],
-  "summary": "Manufacturing Setup now includes a default location code that automatically applies when creating new production orders, with a user warning during batch refresh if no location is configured.",
+  "summary": "Manufacturing Setup gets a Default Location Code that fills in once on new Simulated, Planned, Firm Planned and Released production orders. Refresh Production Order now warns when the orders being refreshed have a blank location.",
   "key_points": [
-    "Default Location Code field added to Manufacturing Setup for Simulated, Planned, Firm Planned, and Released production orders",
-    "Defaults apply only to genuinely new orders; explicit locations and planning sources take precedence",
-    "Refresh Production Order report includes optional warning when orders lack locations and default is blank",
-    "Location deletion and In-Transit enablement require clearing matching manufacturing defaults first",
-    "Existing order locations survive status changes, copy, reopen, refresh, and manual clearing"
+    "Default Location Code field added to Manufacturing Setup next to Components at Location",
+    "The default applies only to new orders; explicit locations and source or planning locations take precedence",
+    "Refresh Production Order shows a blank-location warning that is on by default and can be turned off in My Notifications",
+    "The warning lets users continue, skip an order, or open Manufacturing Setup when no default is set",
+    "Deleting a location or enabling Use As In-Transit fails while it is the manufacturing default"
   ],
   "change_kind": "feature",
   "behavior_change": true,

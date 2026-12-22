@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.712Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -389,9 +389,11 @@ links:
   changes:
     - change/bcapps/10361
     - change/bcapps/10500
+    - change/bcapps/12296
     - change/bcapps/12770
     - change/bcapps/13211
     - change/bcapps/14105
+    - change/bcapps/15416
     - change/bcapps/9083
     - change/bcapps/9280
     - change/bcapps/9315
@@ -525,19 +527,21 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10361 [main] Line Discount Amount Rounding Discrepancy When Transferring Project Planning Lines to Sales Invoice](../../../changes/bcapps/10361.md) (code change): "Line Discount Amount is now correctly preserved when transferring project planning lines"
 - [#10500 [Bug Fix] #190: Additional-Currency Total Cost incorrect on Project Ledger Entries](../../../changes/bcapps/10500.md) (code change): "Project ledger entries now correctly record additional-currency total cost"
+- [#12296 Add Missing Blocked Check for the Bill-to Customer in Job and Job Task](../../../changes/bcapps/12296.md) (code change): "Bill-to customer blocked validation is now checked when validating the customer on jobs"
 - [#12770 [Main]-Project Ledger Entry does not get the modified amount from Purchase Order Statistics if the Purchase line is of type G/L Account in the Spanish version.](../../../changes/bcapps/12770.md) (code change): "Project ledger entries now use the invoiced discount when partial invoices are posted"
 - [#13211 Copy time sheet skips deleted work types and absence reasons](../../../changes/bcapps/13211.md) (code change): "Copy time sheet skips deleted work types and absence reasons"
 - [#14105 [29.x]-Project Ledger Entry does not get the modified amount from Purchase Order Statistics if the Purchase line is of type G/L Account in the Spanish version.](../../../changes/bcapps/14105.md) (code change): "project ledger entries not reflecting changed invoice discounts"
+- [#15416 Bug 646955: Prevent project planning line number overflow during journal posting](../../../changes/bcapps/15416.md) (code change): "Project planning line numbering now detects overflow conditions"
 - [#9083 Bug 639857: Project journal ignores task-level Bill-to Customer for pricing](../../../changes/bcapps/9083.md) (code change): "Project journal pricing now respects task-level bill-to customer settings"
 - [#9280 Project Task Billing Method reverts to original value in project card without validation or error](../../../changes/bcapps/9280.md) (code change): "Project Task Billing Method field now persists correctly when changed from One Customer to Multiple Customers"
-- [#9315 [Projects] Add Assigned Resources to projects and project tasks](../../../changes/bcapps/9315.md) (code change): "Projects now support assigning resources at the project level or to specific posting-type tasks"
+- [#9315 [Projects] Add Assigned Resources to projects and project tasks](../../../changes/bcapps/9315.md) (code change): "Projects now support assigning resources at the project level"
 - [#297 Add AL review guidance for manufacturing and projects](../../../changes/bcquality/297.md) (code change): "Covers routing field handling in subcontracting and planning refresh paths"
 - [What's New: Project Management (2024 release wave 1)](../../../videos/dD_2NEs3A40.md) (video): "Jobs renamed to Projects; Project details box visible by default"
 - [What's New: Entering and Approving Time Sheets (2024 release wave 1)](../../../videos/MgWlmZAlqGI.md) (video): "time sheet entry; time sheet approval; context-aware actions"
-- [Expense Agent: Project Expenses (2026 release wave 1)](../../../videos/NI6WYze-JSU.md) (video): "Project and task visibility in Expense Agent; project assignment capability"
+- [Expense Agent: Project Expenses (2026 release wave 1)](../../../videos/NI6WYze-JSU.md) (video): "project tracking; project assignment; project tracking configuration"
 - [What's New: Project and Service Management (2024 release wave 1)](../../../videos/pEXl-POet_4.md) (video): "directed put-away; warehouse pick; project locations"
 - [What's New: Project Management Receive Project Items with Receipts or Put-Aways(2025 release wave 1)](../../../videos/sVlPlmok5U8.md) (video): "Project Management Receive Project Items with Receipts or Put-Aways"
-- [How to Create Projects in Business Central (2025)](../../../videos/wlVewBgq9-Q.md) (video): "How to Create Projects in Business Central (2025). Topics: project creation; project tasks; project planning lines"
+- [How to Create Projects in Business Central (2025)](../../../videos/wlVewBgq9-Q.md) (video): "How to Create Projects in Business Central (2025). Topics: project creation"
 
 ## Business Central pages and reports
 

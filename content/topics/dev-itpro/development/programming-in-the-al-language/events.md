@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -122,7 +122,6 @@ links:
     - change/bcapps/14738
     - change/bcquality/138
     - change/bcquality/152
-    - change/bcquality/228
     - change/bcquality/291
 learn_toc_path:
   - Development
@@ -194,7 +193,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14738 [Main][All-E] Vendor Bank Account Approval Workflow: Approve/Reject/Delegate events cannot be re-added after deletion](../../../../changes/bcapps/14738.md) (code change): "Approve, Reject, and Delegate events in Vendor Bank Account Approval Workflow"
 - [#138 knowledge(style): event subscribers bind by parameter name, so a shorter list is not a mismatch](../../../../changes/bcquality/138.md) (code change): "AL binds event subscribers to publishers by parameter name, not by position"
 - [#152 knowledge(events): ChangeCompany leaves triggers and trigger-event subscribers running in the calling company](../../../../changes/bcquality/152.md) (code change): "ChangeCompany does not move trigger execution context to the target company"
-- [#228 Knowledge: isolated events, FilterGroup scope, BLOB CalcFields and stream text encoding](../../../../changes/bcquality/228.md) (code change): "Isolated events are only isolated outside a write transaction"
 - [#291 Document external business event transaction behavior](../../../../changes/bcquality/291.md) (code change): "external business event notifications are sent only after commit and are lost on rollback"
 - [Dynamics 365 Business Central: How to display a custom Application Version (e.g., from W1 28.0 to YUN ZHU 28.0)](../../../../posts/yzhums-com/72288.md) (community post): "Subscribe to the GetApplicationVersion event in codeunit 2000000001 Version Triggers to customize"
 - [Business Central Under the Hood episode 6: We Have Too Many Events!](../../../../videos/P-7dYVfB73E.md) (video): "Integration Events; extensibility; interfaces"

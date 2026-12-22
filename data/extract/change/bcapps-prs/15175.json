@@ -8,7 +8,7 @@
   ],
   "summary": "Shopify refund processing now continues when encountering a missing shop, capturing the error and moving to the next refund instead of stopping the entire batch.",
   "key_points": [
-    "Moved shop lookup and Process Returns As read into document creator after existing shop validation",
+    "Process Returns As is now read inside the document creator, after its existing shop lookup and within the Codeunit.Run error boundary",
     "Invalid refunds record their error and call stack without blocking subsequent refunds",
     "Credit Memo and Return Order selection preserved for valid refunds",
     "No schema changes or data migration required"

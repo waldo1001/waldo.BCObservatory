@@ -8,11 +8,11 @@
   ],
   "summary": "XRechnung export now omits order references when source fields are empty, eliminating incorrect fallbacks to document numbers and pre-assigned numbers that don't represent actual orders.",
   "key_points": [
-    "Removes fallback values that filled with posted invoice/credit memo numbers",
-    "Uses NA for purchase order reference when only sales order reference exists",
-    "Omits entire OrderReference element when both references are empty",
-    "Maintains event subscription path for custom order reference population",
-    "Service documents get same behavior as sales documents"
+    "Removes fallbacks that used the posted document no. and the Pre-Assigned No. as order references",
+    "Purchase order reference comes from External Document No., with NA used when only a sales order reference exists",
+    "Sales order reference comes from Order No. or Return Order No. and is omitted when empty",
+    "OrderReference element is omitted when both references are empty, unless subscribers fill it through the existing events",
+    "Service invoices and credit memos follow the same behavior"
   ],
   "change_kind": "fix",
   "behavior_change": true,

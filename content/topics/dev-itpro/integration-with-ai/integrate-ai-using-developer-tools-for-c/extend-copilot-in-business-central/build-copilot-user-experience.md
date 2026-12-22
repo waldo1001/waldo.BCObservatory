@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:22:42.483Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -83,7 +83,6 @@ links:
   localizations: []
   videos:
     - video/EwN3xb2q7vE
-    - video/qP0id91bIlA
   posts: []
   guidelines: []
 learn_toc_path:
@@ -97,7 +96,7 @@ children: []
 coverage:
   learn: 7
   code: 0
-  video: 2
+  video: 1
   blog: 0
   guideline: 0
 bc_forms: []
@@ -144,6 +143,5 @@ Most pages are developer how-tos. Read them in order when building a new Copilot
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [What's New: Coding Business Central Agents with AI Development Toolkit](../../../../../videos/EwN3xb2q7vE.md) (video): "Agent Type Definition; Agent Factory Interface; Agent Metadata Interface"
-- [What's New: Designing Generative AI Experiences (2024 Release Wave 1)](../../../../../videos/qP0id91bIlA.md) (video): "Prompt dialogue interface; Output mode regeneration and iteration; AI human-in-the-loop interaction"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

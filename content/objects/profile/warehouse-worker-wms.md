@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:56:19.186Z"
+  at: "2026-12-22T00:45:36.607Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: f5f977cf6175d4f82ace28cd1cff84d036dac18f98bc01b490b2a6d24590d51d
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Layers/W1/BaseApp/Warehouse/RoleCenters/WarehouseWorkerWMS.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Layers/W1/BaseApp/Warehouse/RoleCenters/WarehouseWorkerWMS.Profile.al
     title: src/Layers/W1/BaseApp/Warehouse/RoleCenters/WarehouseWorkerWMS.Profile.al (releases/29.x)
     date: null
-    commit: 7acb6523dc32028dcbb011b60c86c9e2626221b4
+    commit: 4b5f348fc7f7c656984e244ab3c225709bad3de0
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Profile "WAREHOUSE WORKER - WMS" in Base Application (Microsoft.Warehouse.RoleCenters). Present since at least BC23, still in BC30.
 
-Base Application · Microsoft.Warehouse.RoleCenters · captioned "Warehouse Worker - Warehouse Management System" · BC23-30 · [source at 7acb6523](https://github.com/microsoft/BCApps/blob/7acb6523dc32028dcbb011b60c86c9e2626221b4/src/Layers/W1/BaseApp/Warehouse/RoleCenters/WarehouseWorkerWMS.Profile.al) · facts from BC29
+Base Application · Microsoft.Warehouse.RoleCenters · captioned "Warehouse Worker - Warehouse Management System" · BC23-30 · [source at 4b5f348f](https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Layers/W1/BaseApp/Warehouse/RoleCenters/WarehouseWorkerWMS.Profile.al) · facts from BC29
 
 ## Properties
 

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -92,20 +92,16 @@ links:
   videos:
     - video/aNRzlbxVPWE
     - video/EwN3xb2q7vE
-    - video/LuAHCXiwYn4
     - video/MNwTt06ZxwY
     - video/nbGw2g3KMXI
-    - video/Z0K38pXvjWk
   posts:
-    - post/bertverbeek-nl/1272
+    - post/bertverbeek-nl/1290
     - post/demiliani-com/12644
     - post/demiliani-com/13814
     - post/demiliani-com/17529
-    - post/jeremyvyska-com/https-jeremyvyska-com-2026-02-10-building-at-scale-long-running-ai-agents-for-real-development--5216a7f1e1
-    - post/jeremyvyska-com/https-jeremyvyska-com-2026-10-25-fall-2026-agentic-development-classes--bd5f244068
+    - post/demiliani-com/17741
+    - post/katson-com/5614
     - post/kauffmann-nl/8436
-    - post/nataliekarolak-com/3653
-    - post/thinkaboutit-be/8132
     - post/yzhums-com/71363
   guidelines: []
   changes:
@@ -189,8 +185,12 @@ links:
     - change/bcapps/9904
     - change/bcapps/9988
     - change/bcapps/9989
-    - change/bcquality/174
     - change/bcquality/176
+    - change/bcquality/222
+    - change/bcquality/295
+    - change/bcquality/296
+    - change/bcquality/300
+    - change/bcquality/54
 learn_toc_path:
   - Integration with AI
   - Designing and coding agents (preview)
@@ -201,8 +201,8 @@ children: []
 coverage:
   learn: 8
   code: 0
-  video: 6
-  blog: 10
+  video: 4
+  blog: 8
   guideline: 0
 bc_forms: []
 member_hash: 69eac98ac3509b30b15900079714f9d3546b4ea11aac6d5b7228ce8677ee298c
@@ -335,23 +335,23 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9904 Let the agent see and set vendor posting groups and CIF or NIF](../../../../changes/bcapps/9904.md) (code change): "The payables agent can now see and set vendor posting groups"
 - [#9988 [Expense Agent] Fix Employee subscriber permissions](../../../../changes/bcapps/9988.md) (code change): "Expense Agent Employee event subscribers so they can sync and delete"
 - [#9989 [SOA] Skip Item Selector for exact items without variants](../../../../changes/bcapps/9989.md) (code change): "The Sales Order Agent no longer calls the Item Selector"
-- [#174 Make BCQuality documentation easier for partners to get started](../../../../changes/bcquality/174.md) (code change): "Community Agents review extended with folder-path support"
 - [#176 Complete partner contribution and knowledge consumption guides](../../../../changes/bcquality/176.md) (code change): "consuming skills in custom agents, with clarifications on metadata, integration"
-- [Agents in Business Central – part 5 – Creating agent from code](../../../../posts/bertverbeek-nl/1272.md) (community post): "Implement IAgentFactory to control agent creation, setup experience, and access"
-- [Dynamics 365 Business Central: debugging agent sessions.](../../../../posts/demiliani-com/12644.md) (community post): "ability to debug agent sessions directly from Visual Studio Code"
+- [#222 Add cited knowledge consultation skill for Business Central](../../../../changes/bcquality/222.md) (code change): "A new knowledge consultation skill allows AL development agents to request guidance on Business Central solutions"
+- [#295 Add AL review guidance for inventory and warehouse flows](../../../../changes/bcquality/295.md) (code change): "Add AL review guidance for inventory and warehouse flows"
+- [#296 Add AL review guidance for sales, purchasing, and pricing](../../../../changes/bcquality/296.md) (code change): "Add AL review guidance for sales, purchasing, and pricing"
+- [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md) (code change): "Complete the AL feature design maps and cross-domain links"
+- [#54 Emit human-readable domain label on review findings](../../../../changes/bcquality/54.md) (code change): "Emit human-readable domain label on review findings"
+- [Agents in Business Central – part 6 – The conclusion](../../../../posts/bertverbeek-nl/1290.md) (community post): "BC agents offer familiar ALM, easy multi-customer deployment via AppSource"
+- [Dynamics 365 Business Central: debugging agent sessions.](../../../../posts/demiliani-com/12644.md) (community post): "AL Language extension runtime 17.0 introduces debugging support for agent sessions in Business Central"
 - [Dynamics 365 Business Central: new model choice in Agent definition.](../../../../posts/demiliani-com/13814.md) (community post): "new Agent codeunit methods: SetModelId, SetModelIdToAuto, GetModelId"
 - [Copilots and agents for Dynamics 365 Business Central: our new book is out!](../../../../posts/demiliani-com/17529.md) (community post): "covering copilots, agents, and various implementation approaches using AL"
-- [Building at Scale: Long-Running AI Agents for Real Development](../../../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-02-10-building-at-scale-long-running-ai-agents-for-real-development--5216a7f1e1.md) (community post): "Building, Reviewing, Improving workflow. It covers choosing models by task type"
-- [Fall 2026 Agentic Development Classes: Copilot Refresh, Claude Code, and BCQuality](../../../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-10-25-fall-2026-agentic-development-classes--bd5f244068.md) (community post): "Claude Code setup and plan-build-verify loop, and BCQuality structured layers"
-- [Designing Agents for Business Central](../../../../posts/kauffmann-nl/8436.md) (community post): "creating an AL project with the Agent template, and either following the README instructions"
-- [Docs: What’s new in BC 27 for developers](../../../../posts/nataliekarolak-com/3653.md) (community post): "automation APIs for feature management, enhanced text/record operations"
-- [BCQuality: A Shared Quality Bar for AL Code, Built for Agents](../../../../posts/thinkaboutit-be/8132.md) (community post): "BCQuality is Microsoft's open repository of quality knowledge for AL code"
+- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../../../posts/demiliani-com/17741.md) (community post): "custom agents with AL code and AI Development Toolkit are needed for complex workflows"
+- [Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It](../../../../posts/katson-com/5614.md) (community post): "Production agents require AL implementation for versioning and upgrades"
+- [Designing Agents for Business Central](../../../../posts/kauffmann-nl/8436.md) (community post): "Production agents require manual conversion to AL code"
 - [Business Central 2026 release wave 1 (BC28): New template for getting started with creating agents](../../../../posts/yzhums-com/71363.md) (community post): "the AL Language extension adds an Agent template to the AL: New Project command"
 - [Getting Started With Agent Testing: How to Write Agent Evals in AL (Part 2)](../../../../videos/aNRzlbxVPWE.md) (video): "Agent evaluation; logging and validation"
 - [What's New: Coding Business Central Agents with AI Development Toolkit](../../../../videos/EwN3xb2q7vE.md) (video): "agent development; al coding; agent interfaces; task management"
-- [Swappable Claude Profiles: Per-Project Configs via Container Mounting (Part 3)](../../../../videos/LuAHCXiwYn4.md) (video): "AL repository summarizer agent"
 - [Microsoft presents: Building and shipping agents in Business Central](../../../../videos/MNwTt06ZxwY.md) (video): "Agent creation and configuration; Manage user access for agents; Profiles and permissions configuration"
-- [20260713 - From Zero to Agent Building agents in Business Central](../../../../videos/nbGw2g3KMXI.md) (video): "Agent task builder codeunit; Agent task message builder codeunit; AL Agent Development"
-- [Business Central: ToolTip Property Now Available on Pages](../../../../videos/Z0K38pXvjWk.md) (video): "AI agent tooltip support"
+- [20260713 - From Zero to Agent Building agents in Business Central](../../../../videos/nbGw2g3KMXI.md) (video): "Building agents in Business Central; Custom agent creation; Agent instructions and prompting; AL Agent Development"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -365,7 +365,7 @@ links:
     - change/bcapps/13999
     - change/bcapps/7938
     - change/bcquality/203
-    - change/bcquality/228
+    - change/bcquality/324
 learn_toc_path:
   - Development
   - Programming in the AL language
@@ -467,7 +467,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13999 Intrastat export XML performance improvement](../../../../changes/bcapps/13999.md) (code change): "buffers Data Exch. Field rows in memory and reads from the temporary table instead of querying the database"
 - [#7938 Bugs/632378 make quality inspection gen rule warning actionable](../../../../changes/bcapps/7938.md) (code change): "making the Quality Management inspection generation rule warning actionable"
 - [#203 knowledge(data-modeling): Prices Including VAT decides the basis of sales/purchase/service line amounts](../../../../changes/bcquality/203.md) (code change): "Prices Including VAT header flag affects the basis of line amount fields in sales, purchase, and service documents"
-- [#228 Knowledge: isolated events, FilterGroup scope, BLOB CalcFields and stream text encoding](../../../../changes/bcquality/228.md) (code change): "Call CalcFields on a BLOB before reading its stream"
+- [#324 Check the original row version when saving a detached AL edit](../../../../changes/bcquality/324.md) (code change): "Check the original row version when saving a detached AL edit"
 - [How to Work with JSON in Business Central’s AL Code](../../../../posts/aardvarklabs-blog/1826.md) (community post): "working with JSON in Business Central AL involves understanding JSON structures; parse incoming JSON data"
 - [Understanding AL Development: Environmental Information Code Unit](../../../../posts/aardvarklabs-blog/2816.md) (community post): "IsProduction, IsSandbox, IsSaaS, IsOnPrem, and IsFinancials to check environment"
 - [Importing Multi-Tab Excel Files into Business Central](../../../../posts/aardvarklabs-blog/2838.md) (community post): "Read each sheet independently using TempExcelBuffer OpenBookStream with the sheet name parameter"

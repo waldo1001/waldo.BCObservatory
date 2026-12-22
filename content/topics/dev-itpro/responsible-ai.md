@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.203Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -58,7 +58,6 @@ links:
   localizations: []
   videos:
     - video/7SSNcUMFtCw
-    - video/UQmuMPRlHek
   posts: []
   guidelines: []
 learn_toc_path:
@@ -69,7 +68,7 @@ children: []
 coverage:
   learn: 4
   code: 0
-  video: 2
+  video: 1
   blog: 0
   guideline: 0
 bc_forms: []
@@ -113,6 +112,5 @@ Start with the note that matches the feature you build or use.
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [What's New: Business Central AI Resources (2025 release wave 1)](../../videos/7SSNcUMFtCw.md) (video): "data privacy; billing; responsible ai; data residency control"
-- [What's New: Setting Up Copilot in Business Central - Tips for Admins (2024 release wave 2)](../../videos/UQmuMPRlHek.md) (video): "data privacy; Data privacy - no AI model training"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

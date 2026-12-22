@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-22T00:52:55.120Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -204,12 +204,10 @@ links:
   localizations: []
   videos:
     - video/1IIlArcHpOY
-    - video/4HE3BBCcV84
     - video/juUBVPfIp8A
     - video/jWqjDTbqjeE
     - video/MNwTt06ZxwY
     - video/moPzf04Mwlc
-    - video/nbGw2g3KMXI
     - video/nPF84Ufkn4k
     - video/V4zCPAsYi_Y
     - video/Vq9Nk6_uxmQ
@@ -221,8 +219,8 @@ links:
     - post/bertverbeek-nl/1237
     - post/bertverbeek-nl/1272
     - post/bertverbeek-nl/1290
-    - post/gerardorenteria-blog/1968
-    - post/katson-com/5556
+    - post/demiliani-com/17741
+    - post/katson-com/5614
     - post/kauffmann-nl/8436
     - post/yzhums-com/70502
     - post/yzhums-com/74431
@@ -248,10 +246,9 @@ links:
     - change/bcapps/8967
     - change/bcapps/9359
     - change/bcquality/137
-    - change/bcquality/155
     - change/bcquality/182
-    - change/bcquality/222
     - change/bcquality/231
+    - change/bcquality/314
 learn_toc_path:
   - Integration with AI
   - Designing and coding agents (preview)
@@ -262,7 +259,7 @@ children:
 coverage:
   learn: 23
   code: 0
-  video: 11
+  video: 9
   blog: 11
   guideline: 0
 bc_forms: []
@@ -343,31 +340,28 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#8967 Ability to archive agents](../../../changes/bcapps/8967.md) (code change): "Agents can now be archived by admins from the Agent List"
 - [#9359 Sales Order Agent: ignore attachments larger than 25 MB during email retrieval](../../../changes/bcapps/9359.md) (code change): "Sales Order Agent now ignores email attachments larger than 25 MB"
 - [#137 Add community guidance and review support for Business Central agents](../../../changes/bcquality/137.md) (code change): "Business Central agent developers gain 20 community-authored guidance rules covering agent registration"
-- [#155 Add read-only AL development plan guidance](../../../changes/bcquality/155.md) (code change): "BCQuality introduces a provisional read-only contract for enriching AL development plans"
-- [#182 Add machine-readable review orchestration contract](../../../changes/bcquality/182.md) (code change): "BCQuality now generates a deterministic, machine-readable skill index from review frontmatter"
-- [#222 Add cited knowledge consultation skill for Business Central](../../../changes/bcquality/222.md) (code change): "A new knowledge consultation skill allows AL development agents to request guidance"
+- [#182 Add machine-readable review orchestration contract](../../../changes/bcquality/182.md) (code change): "Enables BC-ALAgents to consume a stable, mechanically-owned orchestration contract"
 - [#231 al-agents-review: derive the target BC version from app.json](../../../changes/bcquality/231.md) (code change): "al-agents-review skill now derives the target Business Central version from app.json"
-- [Step-by-Step Guide: Create Agents in AL Code](../../../posts/aardvarklabs-blog/3097.md) (community post): "Building agents in Business Central AL involves creating setup tables"
-- [Step-by-Step Guide to Secure Business Central Agent Implementations in AL](../../../posts/aardvarklabs-blog/3348.md) (community post): "secure AI agents in Business Central by implementing restrictive profiles"
-- [Agents in Business Central – part 1 – the architecture](../../../posts/bertverbeek-nl/1219.md) (community post): "create custom agents that process tasks asynchronously using an orchestrator architecture"
-- [Agents in Business Central – part 2 – the prompt](../../../posts/bertverbeek-nl/1237.md) (community post): "Building effective agents in Business Central requires well-structured prompts"
-- [Agents in Business Central – part 5 – Creating agent from code](../../../posts/bertverbeek-nl/1272.md) (community post): "create, configure, and register agents programmatically in Business Central using AL"
-- [Agents in Business Central – part 6 – The conclusion](../../../posts/bertverbeek-nl/1290.md) (community post): "compares agents built directly in Business Central with those created in Copilot Studio"
-- [Visual Studio Code – versions](../../../posts/gerardorenteria-blog/1968.md) (community post): "agents; copilot; ai; chat; editor"
-- [Copilots & Agents for BC #3: The Agenda Won’t Build Itself](../../../posts/katson-com/5556.md) (community post): "build four copilots in Business Central using the AI Development Toolkit"
-- [Designing Agents for Business Central](../../../posts/kauffmann-nl/8436.md) (community post): "Production agents require manual conversion to AL code by exporting the agent XML"
+- [#314 Measure and improve how agents discover knowledge (ADO 663696)](../../../changes/bcquality/314.md) (code change): "Measure and improve how agents discover knowledge articles"
+- [Step-by-Step Guide: Create Agents in AL Code](../../../posts/aardvarklabs-blog/3097.md) (community post): "Building agents in Business Central AL involves creating setup tables, pages, codeunits, and enums"
+- [Step-by-Step Guide to Secure Business Central Agent Implementations in AL](../../../posts/aardvarklabs-blog/3348.md) (community post): "demonstrates how to secure AI agents in Business Central by implementing restrictive profiles"
+- [Agents in Business Central – part 1 – the architecture](../../../posts/bertverbeek-nl/1219.md) (community post): "Agents in Business Central 27.4 allow you to create custom agents that process tasks asynchronously"
+- [Agents in Business Central – part 2 – the prompt](../../../posts/bertverbeek-nl/1237.md) (community post): "Building effective agents in Business Central requires well-structured prompts with clear responsibilities"
+- [Agents in Business Central – part 5 – Creating agent from code](../../../posts/bertverbeek-nl/1272.md) (community post): "explains how to create, configure, and register agents programmatically in Business Central using AL code"
+- [Agents in Business Central – part 6 – The conclusion](../../../posts/bertverbeek-nl/1290.md) (community post): "Agents built directly in Business Central with those created in Copilot Studio"
+- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../../posts/demiliani-com/17741.md) (community post): "AI agents in BC should solve specific bottlenecks with clear business outcomes"
+- [Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It](../../../posts/katson-com/5614.md) (community post): "Custom agents in Business Central execute complex, reasoning-intensive tasks autonomously"
+- [Designing Agents for Business Central](../../../posts/kauffmann-nl/8436.md) (community post): "The Agent Design Experience in Business Central v27.4 is a sandbox tool"
 - [Business Central 2025 wave 2 (BC27.4): Envision and design AI agents in Business Central (Custom Agent)](../../../posts/yzhums-com/70502.md) (community post): "build custom AI agents that turn natural language goals into actions"
 - [Business Central 2026 release wave 1 (BC28.2): Change AI models for agents in the UI](../../../posts/yzhums-com/74431.md) (community post): "agents use different AI models directly in the UI"
 - [What's New: Working with Instructions for Agents in Business Central](../../../videos/1IIlArcHpOY.md) (video): "Agent Instructions Framework; task execution; task chaining in agent workflows"
-- [MCP Server and API Queries (2026 release wave 1)](../../../videos/4HE3BBCcV84.md) (video): "external agents; analytics apis; agent development; MCP server"
 - [What's New: AI Development Toolkit (2026 release wave 1)](../../../videos/juUBVPfIp8A.md) (video): "Agent development and design; BC AI Resources authentication simplified"
 - [Introducing: Envision, Design and Code Business Central Agents](../../../videos/jWqjDTbqjeE.md) (video): "agents; agentic ai; agent framework; permissions; profiles; instructions; agent design"
 - [Microsoft presents: Building and shipping agents in Business Central](../../../videos/MNwTt06ZxwY.md) (video): "Building and shipping agents in Business Central"
-- [What's New: How To Create Agents in Business Central](../../../videos/moPzf04Mwlc.md) (video): "How To Create Agents in Business Central; agent creation; no-code configuration"
-- [20260713 - From Zero to Agent Building agents in Business Central](../../../videos/nbGw2g3KMXI.md) (video): "From Zero to Agent Building agents in Business Central; Sales order agent; Payables agent; Expense agent; Custom agent creation"
+- [What's New: How To Create Agents in Business Central](../../../videos/moPzf04Mwlc.md) (video): "Agent Creation Wizard; Agent Task Execution; Agent Permission Inheritance from User"
 - [Business Central Under the Hood episode 13: Inside the Agent Runtime](../../../videos/nPF84Ufkn4k.md) (video): "agent runtime; task execution engine; agent memory; grounding; hallucination prevention"
 - [Getting Started With Agent Testing: Test Setup and Structuring (part 3)](../../../videos/V4zCPAsYi_Y.md) (video): "agent testing; test setup; data-driven tests; yaml configuration"
-- [Business Central Under the Hood episode 14: Building Agents in Business Central](../../../videos/Vq9Nk6_uxmQ.md) (video): "Building Agents in Business Central; custom agents; agent instructions; agent profiles"
+- [Business Central Under the Hood episode 14: Building Agents in Business Central](../../../videos/Vq9Nk6_uxmQ.md) (video): "Building Agents in Business Central. Topics: custom agents; agent instructions"
 - [What's New: Business Central Agent Instruction History](../../../videos/WFAZLsUTk20.md) (video): "agent instruction history; autosave; version control; instruction playground; download instructions"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

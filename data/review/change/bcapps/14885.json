@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/14885",
+  "input_hash": "ba7f5ea232917e61be628cb65069f5c5effbf3c2a078de157a43a943a4f214ed",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-22T00:51:25.108Z",
+  "issues": [
+    "First key point was garbled and left out the Pre-Assigned No. fallback for the sales order reference."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.023015,
+    "changes_in_call": 6
+  }
+}

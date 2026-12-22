@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14156",
+  "input_hash": "e529900e4873bad546ec001161e64a1c472826cb71fee1b290a642ea3cd840c7",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-22T00:51:30.498Z",
+  "issues": [
+    "Page matches the description: sort override removed, paging fixed, regression test added, default order of the beta endpoint changes."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025795,
+    "changes_in_call": 6
+  }
+}
