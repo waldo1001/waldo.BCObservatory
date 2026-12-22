@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14505",
+  "number": 14505,
+  "title": "[main] Bug 649010: Transfer Route bypasses Direct Transfer validation and creates orders that fail during posting",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Transfer routes now validate direct-transfer configuration when saving routes, applying route defaults, and releasing orders to prevent invalid postings with unsupported warehouse requirements.",
+  "key_points": [
+    "Validates complete effective direct-transfer configuration before allowing route assignment",
+    "Rejects unsupported destination warehouse requirements like Require Receive for direct modes",
+    "Clears obsolete in-transit codes for Direct Transfer posting",
+    "Defaults blank direct route posting mode to Shipment and Receipt",
+    "Preserves supported inventory put-away and non-direct transfer flows"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory",
+    "warehouse"
+  ],
+  "quote": "Validate the effective direct-transfer configuration when saving a transfer route, applying route defaults to an order, and releasing an order.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00366,
+    "changes_in_call": 5
+  }
+}

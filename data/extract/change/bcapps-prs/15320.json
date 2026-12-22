@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15320",
+  "number": 15320,
+  "title": "[29.x]- Unexpected behavior when backdating standard cost revaluation after production and transfers",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Calculate Inventory Value report now uses consistent posting date filtering for transfer entries when revaluing standard costs, preventing incorrect inventory value calculations after backdated production and transfer operations.",
+  "key_points": [
+    "Extended posting date cutoff condition to include transfer entries in CalcRemainingCost",
+    "Aligns report filtering with revaluation posting routine behavior",
+    "Fixes issue where transferred quantity cost was excluded from calculations",
+    "Prevents incorrect revaluation amounts split across multiple receipts",
+    "Added regression test for transfer-output revaluation scenario"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003599,
+    "changes_in_call": 6
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/9603",
+  "number": 9603,
+  "title": "fix: avoid webhook workflow to crash when processing user does not have required read permission on notifiable table",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Webhook notification processing now gracefully handles cases where the processing user lacks read permission on notifiable tables, logging a warning event instead of crashing.",
+  "key_points": [
+    "Emits telemetry event 0000EW6 when user lacks read access to notifiable table",
+    "Assumes no changes to send when read permission is denied",
+    "Adds delegated read access on financial entry tables",
+    "Security Filter ignored in IsNullUpdate existence check",
+    "Prevents webhook workflow crashes during permission verification"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration",
+    "administration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003599,
+    "changes_in_call": 6
+  }
+}

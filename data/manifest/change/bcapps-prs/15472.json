@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15472",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Add AI consumption overview page for all tenant AI consumption",
+  "url": "https://github.com/microsoft/BCApps/pull/15472",
+  "published_at": "2026-12-21T13:51:52Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-22T00:12:29.038Z"
+    }
+  },
+  "input_hash": "818a3f439b369e78e15aa2d7fc38bc52d1e14c2e:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15472,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "818a3f439b369e78e15aa2d7fc38bc52d1e14c2e",
+    "author": "nikolakukrika",
+    "author_type": "User",
+    "labels": [
+      "AL: System Application",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "add ai consumption overview page for all tenant ai consumption"
+  }
+}

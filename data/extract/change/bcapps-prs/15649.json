@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15649",
+  "number": 15649,
+  "title": "Bug 662999: [SOA] Allow session-close time registration through inherent permissions",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "administration"
+  ],
+  "summary": "LogInManagement now has inherent permissions to create and modify User Time Register entries when sessions close, allowing the Sales Order Agent to register time without permission errors.",
+  "key_points": [
+    "Added inherent permissions scoped to LogInEnd procedure",
+    "Grants indirect insert and modify on User Time Register table",
+    "Preserves entitlement checks with InherentPermissionsScope::Permissions",
+    "Affects all sessions reaching LogInEnd including non-agent users",
+    "Sales Order Agent role itself remains unchanged"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003599,
+    "changes_in_call": 6
+  }
+}

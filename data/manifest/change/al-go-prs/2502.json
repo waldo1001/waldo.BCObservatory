@@ -6,7 +6,7 @@
   "title": "Normalize warning paths using per-build repository roots",
   "url": "https://github.com/microsoft/AL-Go/pull/2502",
   "published_at": "2026-12-14T12:05:45Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-15T00:16:07.874Z"
@@ -18,6 +18,23 @@
       "al": 2,
       "objects": 0,
       "unjoined": 2
+    },
+    "extracted": {
+      "at": "2026-12-22T00:13:13.011Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": false,
+      "cost_usd": 0.00366
+    },
+    "linked": {
+      "at": "2026-12-22T00:13:13.820Z",
+      "objects": 0,
+      "unjoined": 2,
+      "commit": null
+    },
+    "published": {
+      "at": "2026-12-22T00:13:13.826Z",
+      "path": "content/changes/al-go/2502.md"
     }
   },
   "input_hash": "c82a86024ccc1d02b3b847b2a54530d32d14ea33:c1",
@@ -37,5 +54,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "3edc03acc230e6cfddf614cf3fce377daf7339180a28a744498cd10e8abbaf28"
+  "output_hash": "044882c887f27ce37108606b7c936fe43ee334eb70e818946929c27ffb05aff4"
 }

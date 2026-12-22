@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15649",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 662999: [SOA] Allow session-close time registration through inherent permissions",
+  "url": "https://github.com/microsoft/BCApps/pull/15649",
+  "published_at": "2026-12-21T23:08:07Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-22T00:12:29.038Z"
+    },
+    "fetched": {
+      "at": "2026-12-22T00:12:53.488Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-22T00:13:11.282Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003599
+    },
+    "linked": {
+      "at": "2026-12-22T00:13:11.500Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-22T00:13:11.557Z",
+      "path": "content/changes/bcapps/15649.md"
+    }
+  },
+  "input_hash": "dea591d064987b0db6a020ae9c8029672ac007fa:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15649,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "dea591d064987b0db6a020ae9c8029672ac007fa",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 662999 soa allow session close time registration through inherent permissions"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "b457e150161d4305a70c6f2c604e619f33b3823101dc80a4ad53d4b10a2e36e5"
+}

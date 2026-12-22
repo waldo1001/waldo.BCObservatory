@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15124",
+  "number": 15124,
+  "title": "[master]Prevent Non-Inventory Purchase Lines from Reserving against Unrelated Production Components",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "purchasing"
+  ],
+  "summary": "Purchase line reservation now validates the item's Reserve setting and restricts special-order exceptions to prevent non-inventory lines from reserving against unrelated production components.",
+  "key_points": [
+    "Validates item Reserve field in shared reservation setup path",
+    "Prevents items with Reserve = Never from reserving against production components",
+    "Restricts special-order purchase line reservations to exactly matching Sales Line targets",
+    "Rejects reservations against unrelated demand including production orders",
+    "Prevents invalid reservation entries that block purchase order posting"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing",
+    "manufacturing"
+  ],
+  "quote": "Purchase lines can reserve items with Reserve = Never against production order components, creating invalid reservation entries that can block purchase order posting.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00366,
+    "changes_in_call": 5
+  }
+}

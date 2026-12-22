@@ -6,7 +6,7 @@
   "title": "fix: avoid webhook workflow to crash when processing user does not have required read permission on notifiable table",
   "url": "https://github.com/microsoft/BCApps/pull/9603",
   "published_at": "2026-12-15T11:02:59Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-16T00:14:19.473Z"
@@ -18,6 +18,23 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-22T00:13:11.286Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003599
+    },
+    "linked": {
+      "at": "2026-12-22T00:13:12.664Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-22T00:13:12.673Z",
+      "path": "content/changes/bcapps/9603.md"
     }
   },
   "input_hash": "be5239fa51d5ec36374e17b47881b7e7e4724cc4:c1",
@@ -41,5 +58,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "fd066908cc8091d4365baad0961eaa24649932d39f5929ab5d0c12b16ae24fda"
+  "output_hash": "071b27ec74075537ca41b8c067ed2faee0ff2a09a2e3c0c6cd9d77141ac062fd"
 }

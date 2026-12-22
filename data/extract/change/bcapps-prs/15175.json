@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15175",
+  "number": 15175,
+  "title": "[Shopify] Keep refund processing running when a shop is missing",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Shopify refund processing now continues when encountering a missing shop, capturing the error and moving to the next refund instead of stopping the entire batch.",
+  "key_points": [
+    "Moved shop lookup and Process Returns As read into document creator after existing shop validation",
+    "Invalid refunds record their error and call stack without blocking subsequent refunds",
+    "Credit Memo and Return Order selection preserved for valid refunds",
+    "No schema changes or data migration required"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003599,
+    "changes_in_call": 6
+  }
+}

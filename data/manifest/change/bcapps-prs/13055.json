@@ -1,0 +1,44 @@
+{
+  "id": "change/bcapps-prs/13055",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": " Pause the Sales Order Agent automatically in unattended companies",
+  "url": "https://github.com/microsoft/BCApps/pull/13055",
+  "published_at": "2026-12-21T21:44:11Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-22T00:12:29.038Z"
+    },
+    "fetched": {
+      "at": "2026-12-22T00:13:28.145Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 5,
+      "objects": 4,
+      "unjoined": 1
+    }
+  },
+  "input_hash": "fca5c1ae98ccab0bba3daa0cafead34a0dd9b7b0:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 13055,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "fca5c1ae98ccab0bba3daa0cafead34a0dd9b7b0",
+    "author": "VolodySyn",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "pause the sales order agent automatically in unattended companies"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "a9d26acb1eaf5f2886ad918344e240e851c379b7fb5fe5a1ee3bd11c85a7be24"
+}

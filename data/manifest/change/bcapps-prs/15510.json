@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/15510",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 659213: [Subcontracting] Transfer order to subcontractor doesn't apply the SKU Flushing Method on Prod. Order Components",
+  "url": "https://github.com/microsoft/BCApps/pull/15510",
+  "published_at": "2026-12-21T22:29:12Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-22T00:12:29.038Z"
+    }
+  },
+  "input_hash": "a08642aa29b8327eb474dc6b231d269024b9ff9c:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15510,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "a08642aa29b8327eb474dc6b231d269024b9ff9c",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 659213 subcontracting transfer order to subcontractor doesn t apply the sku flushing method on prod order components"
+  }
+}

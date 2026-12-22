@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/14112",
+  "number": 14112,
+  "title": "Slice 638981: Add default production order location to Manufacturing Setup",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing",
+    "inventory",
+    "platform"
+  ],
+  "summary": "Manufacturing Setup now includes a default location code that automatically applies when creating new production orders, with a user warning during batch refresh if no location is configured.",
+  "key_points": [
+    "Default Location Code field added to Manufacturing Setup for Simulated, Planned, Firm Planned, and Released production orders",
+    "Defaults apply only to genuinely new orders; explicit locations and planning sources take precedence",
+    "Refresh Production Order report includes optional warning when orders lack locations and default is blank",
+    "Location deletion and In-Transit enablement require clearing matching manufacturing defaults first",
+    "Existing order locations survive status changes, copy, reopen, refresh, and manual clearing"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing"
+  ],
+  "quote": "Add Default Location Code to Manufacturing Setup beside Components at Location, avoiding repeated manual location entry when creating production orders.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00366,
+    "changes_in_call": 5
+  }
+}

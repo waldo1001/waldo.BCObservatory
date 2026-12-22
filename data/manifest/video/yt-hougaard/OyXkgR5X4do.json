@@ -1,0 +1,44 @@
+{
+  "id": "video/yt-hougaard/OyXkgR5X4do",
+  "pillar": "video",
+  "source": "yt-hougaard",
+  "tier": "community",
+  "title": "Can you code AL with Mistral 5 Nano - Local AL AI Part 2 for Business Central",
+  "url": "https://www.youtube.com/watch?v=OyXkgR5X4do",
+  "published_at": "2026-12-21T11:00:31.000Z",
+  "language": "en",
+  "state": "captioned",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-22T00:12:29.038Z"
+    },
+    "fetched": {
+      "at": "2026-12-22T00:13:02.256Z",
+      "captions": "auto:en-orig",
+      "duration_s": 2060
+    },
+    "captioned": {
+      "at": "2026-12-22T00:13:12.971Z",
+      "path": "vault:captions/community/yt-hougaard/OyXkgR5X4do.vtt",
+      "vtt_sha256": "8a7902d90c5eadd1eaa2b335992728da4a34ca5c16d9fc2f540d820c7adb1a7f",
+      "segments": 179,
+      "words": 3308,
+      "lang": "en-orig",
+      "kind": "auto"
+    }
+  },
+  "input_hash": null,
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "channel_id": "UCcJCTa4PvbOQj50y_HJSxXw",
+    "duration_s": 2060,
+    "captions_track": {
+      "kind": "auto",
+      "lang": "en-orig"
+    }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "8a7902d90c5eadd1eaa2b335992728da4a34ca5c16d9fc2f540d820c7adb1a7f"
+}

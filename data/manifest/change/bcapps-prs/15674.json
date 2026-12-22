@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15674",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 659977: [SOA] Enable item search before setup writes",
+  "url": "https://github.com/microsoft/BCApps/pull/15674",
+  "published_at": "2026-12-21T23:08:07Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-22T00:12:29.038Z"
+    },
+    "fetched": {
+      "at": "2026-12-22T00:12:53.920Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-22T00:13:13.007Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.00366
+    },
+    "linked": {
+      "at": "2026-12-22T00:13:13.258Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-22T00:13:13.266Z",
+      "path": "content/changes/bcapps/15674.md"
+    }
+  },
+  "input_hash": "1016c82e1a569da0c649ada36d8897dcc1ec4f53:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15674,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "1016c82e1a569da0c649ada36d8897dcc1ec4f53",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 659977 soa enable item search before setup writes"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "1037435f40f56c62620661a8fdde3ccc380403339efe445b2261764793ea2d71"
+}

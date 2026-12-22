@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/14885",
+  "number": 14885,
+  "title": "[E-Documents] XRechnung: Do not use the document no. and Pre-Assigned No. as order references",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "XRechnung export now omits order references when source fields are empty, eliminating incorrect fallbacks to document numbers and pre-assigned numbers that don't represent actual orders.",
+  "key_points": [
+    "Removes fallback values that filled with posted invoice/credit memo numbers",
+    "Uses NA for purchase order reference when only sales order reference exists",
+    "Omits entire OrderReference element when both references are empty",
+    "Maintains event subscription path for custom order reference population",
+    "Service documents get same behavior as sales documents"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "localization"
+  ],
+  "quote": "Neither value is an order reference: a buyer matching incoming invoices against purchase orders got a reference that matches no order.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003599,
+    "changes_in_call": 6
+  }
+}

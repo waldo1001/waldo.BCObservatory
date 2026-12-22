@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15045",
+  "number": 15045,
+  "title": "[Shopify] Share the offline access token across companies connected to the same store",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Shopify connector now stores offline access tokens in a shared per-store table accessible across companies, preventing token revocation when multiple companies connect to the same store.",
+  "key_points": [
+    "New Shpfy Store Authentication table stores tokens per store across all companies",
+    "Per-company markers in IsolatedStorage ensure access only after local request",
+    "Request Access, Refresh, and Migration operations lock shared row for serialization",
+    "Token Generation tracking enables retry on 401 when another company replaced the token",
+    "Upgrade copies most recent token and marks companies to retain access"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003599,
+    "changes_in_call": 6
+  }
+}

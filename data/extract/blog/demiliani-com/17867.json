@@ -1,0 +1,57 @@
+{
+  "item_id": "blog/demiliani-com/17867",
+  "url": "https://demiliani.com/2026/12/21/skills-over-mcp-shipping-agent-know-how-with-your-tools/",
+  "title": "Skills over MCP: shipping agent know-how with your tools.",
+  "source": "demiliani-com",
+  "published_at": "2026-12-21T13:43:34.000Z",
+  "words": 2083,
+  "summary": "Skills over MCP is a protocol extension that bundles instructions and know-how with MCP tools, allowing agents to understand not just what tools exist but how to use them correctly within a company's specific business rules. The post explains the SEP-2640 specification, its three core methods (skills/list, skills/get, resources/directory/read), security considerations, and shows a .NET implementation example for Dynamics 365 Business Central.",
+  "key_points": [
+    "Skills are YAML-frontmattered markdown files paired with references and assets that capture company-specific know-how for using generic tools",
+    "The extension rides on MCP Resources using the skill:// scheme and adds three methods for discovery, direct lookup, and reading",
+    "Security requires treating skill content as untrusted input with per-skill user approval, file integrity verification via SHA-256 checksums, and content-bound approval that revokes on file changes",
+    "A BC MCP server could publish skills for sales order posting pre-checks that encode house rules like credit limits and posting dates without enforcing them through the skill itself"
+  ],
+  "systems": [
+    "integration",
+    "development",
+    "copilot"
+  ],
+  "topics": [
+    "agent skills",
+    "mcp protocol",
+    "sep-2640",
+    "dynamics 365 business central",
+    "sales order processing",
+    "prompt security",
+    "net sdk"
+  ],
+  "objects": [],
+  "features": [
+    "Skills Extension over MCP",
+    "skills/list method",
+    "skills/get method",
+    "resources/directory/read method",
+    "skill:// URI scheme",
+    "progressive disclosure",
+    "dynamic skills"
+  ],
+  "versions": [
+    "SDK 2.4.0"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Skill content is untrusted input. Connecting a server doesn't make its skills authoritative, and the host must tag loaded content with the originating server.",
+      "why_it_matters": "Establishes the security principle that skills must be treated as a prompt-injection surface requiring explicit user approval and origin tracking."
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.013564,
+    "posts_in_call": 1
+  }
+}

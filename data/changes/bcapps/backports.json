@@ -1025,6 +1025,15 @@
       "title_key": "fr delocalize delayed vat and sepa payment slip integration"
     }
   ],
+  "13055": [
+    {
+      "number": 15565,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-21T20:28:37Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15565",
+      "title_key": "soa cogs pause the sales order agent automatically in unattended companies"
+    }
+  ],
   "13140": [
     {
       "number": 13204,
@@ -1455,6 +1464,15 @@
       "merged_at": "2026-11-24T11:43:53Z",
       "url": "https://github.com/microsoft/BCApps/pull/14415",
       "title_key": "only skip draft preparation for the payables agent s own e documents with agent driven line matching"
+    }
+  ],
+  "14156": [
+    {
+      "number": 14185,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-21T09:36:49Z",
+      "url": "https://github.com/microsoft/BCApps/pull/14185",
+      "title_key": "expense agent fix paging of expense activity log api"
     }
   ],
   "14186": [
@@ -1916,6 +1934,15 @@
       "title_key": "yodlee harden session setup"
     }
   ],
+  "15521": [
+    {
+      "number": 15522,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-21T10:08:19Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15522",
+      "title_key": "gb govtalk archive submissions without sender details and validate the endpoint"
+    }
+  ],
   "15531": [
     {
       "number": 15532,
@@ -1923,6 +1950,15 @@
       "merged_at": "2026-12-18T01:57:24Z",
       "url": "https://github.com/microsoft/BCApps/pull/15532",
       "title_key": "subscription billing html encode the text in text viewer"
+    }
+  ],
+  "15574": [
+    {
+      "number": 15575,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-21T11:18:00Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15575",
+      "title_key": "bug 665978 document exchange service harden setup token handling"
     }
   ],
   "unmatched": [
@@ -3899,6 +3935,41 @@
       "merged_at": "2026-12-18T13:12:41Z",
       "url": "https://github.com/microsoft/BCApps/pull/15553",
       "title_key": "master data management improve certificate setup flow for cross environment synchronization"
+    },
+    {
+      "number": 15135,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-21T00:32:03Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15135",
+      "title_key": "bug 663643 fix validation blocking original document vat date changes when vat date usage is disabled"
+    },
+    {
+      "number": 15112,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-21T02:53:46Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15112",
+      "title_key": "bug 659120 fix post payment vat and send action of sales advance letter"
+    },
+    {
+      "number": 15453,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-21T10:05:23Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15453",
+      "title_key": "bug 661921 eet entry card page editability"
+    },
+    {
+      "number": 15463,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-21T10:07:45Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15463",
+      "title_key": "bug 661917 add acknowledgement code field to posted wdrl cash document report"
+    },
+    {
+      "number": 15099,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-21T10:52:32Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15099",
+      "title_key": "purchase line allows reservation of a non inventory item reserve never against a prod order component leaving an orphan reservation entry that blocks purchase order posting"
     }
   ]
 }

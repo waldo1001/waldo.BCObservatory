@@ -4,53 +4,74 @@
   "title": "Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.",
   "source": "demiliani-com",
   "published_at": "2026-12-07T08:27:07.000Z",
-  "words": 1081,
-  "summary": "This post introduces a nine-part series about building AI agents for Business Central through the fictional CronusConf conference project. It explains how large language models work with Business Central tools, emphasizes setting clear agent boundaries before adding autonomy, and advocates testing business outcomes rather than just measuring fluent responses.",
+  "words": 1080,
+  "summary": "This series hub introduces eight AI agents built around a fictional conference management scenario in Business Central, explaining when to use copilots versus custom agents, how to set boundaries, and why testing business outcomes matters more than fluent AI responses. It's the starting point for learning how to architect AI solutions in BC across real workflows.",
   "key_points": [
-    "Models only act on Business Central data through tools the application provides, with limits on what each tool may do and validation of the results",
-    "Single-purpose agents fit better than one large conference agent, because different jobs need different designs, from simple workflows with one AI step to agents that pick their next tool",
-    "Start with a measurable bottleneck and test one real workflow instead of giving a chatbot access to everything",
-    "Set the boundaries for data access, allowed actions and human approval before adding autonomy, then test the business outcome in BC and watch the cost",
-    "The series covers copilots and agents for event planning, finance, room assignment, attendee support and specialist handoffs"
+    "AI agents in BC should solve specific bottlenecks with clear business outcomes, not try to handle everything in one large agent",
+    "Set data permissions and action boundaries before adding autonomy; decide what an agent can read, do, and what requires human approval",
+    "Copilot Studio can answer questions from documents and BC data, but custom agents with AL code and AI Development Toolkit are needed for complex workflows like session scheduling",
+    "Use built-in agents like Payables Agent and Sales Agent when available rather than building from scratch; test whether actual BC records were created correctly, not just whether the reply sounds good",
+    "The series covers eight agents handling conference registration, agenda building, room assignment, invoice processing, attendee scheduling, and post-event follow-up across four blogs"
   ],
   "systems": [
     "copilot",
-    "integration",
-    "platform"
+    "platform",
+    "development"
   ],
   "topics": [
     "ai agents",
     "copilot studio",
+    "conference management",
     "workflow automation",
-    "language models",
-    "agent design",
-    "business central",
-    "al development"
+    "business outcomes",
+    "al development",
+    "testing"
   ],
-  "objects": [],
+  "objects": [
+    {
+      "type": "other",
+      "name": "AI Development Toolkit"
+    },
+    {
+      "type": "other",
+      "name": "Model Context Protocol (MCP) server"
+    },
+    {
+      "type": "other",
+      "name": "Azure Logic Apps Agent Loop"
+    },
+    {
+      "type": "other",
+      "name": "Microsoft Agent Framework"
+    },
+    {
+      "type": "other",
+      "name": "Payables Agent"
+    },
+    {
+      "type": "other",
+      "name": "Sales Agent"
+    }
+  ],
   "features": [
-    "AI agents with tool access",
-    "Business Central Model Context Protocol",
-    "AI Development Toolkit",
     "Copilot Studio",
-    "Azure Logic Apps Agent Loop",
-    "Microsoft Agent Framework",
-    "Built-in Payables and Sales Agents"
+    "AI agents in Business Central",
+    "Large language models",
+    "Custom agent development",
+    "Model Context Protocol integration",
+    "Agent testing and validation",
+    "Business rule enforcement",
+    "Agent autonomy and boundaries"
   ],
   "versions": [],
   "language": "en",
-  "quotes": [
-    {
-      "text": "Start with a bottleneck you can measure. Pick a process where you know what takes time and what a good result looks like.",
-      "why_it_matters": "Practical guidance for successful agent implementation; ensures agent projects deliver measurable value rather than technical demonstrations"
-    }
-  ],
+  "quotes": [],
   "trimmed_for_policy": 0,
   "prompt_version": 1,
   "llm": {
     "model": "claude-haiku-4-5-20251001",
     "cached": false,
-    "cost_usd": 0.006808,
+    "cost_usd": 0.007688,
     "posts_in_call": 1
   }
 }

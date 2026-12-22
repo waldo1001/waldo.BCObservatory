@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14156",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main] Expense Agent: fix paging of expense activity log API",
+  "url": "https://github.com/microsoft/BCApps/pull/14156",
+  "published_at": "2026-12-21T11:51:02Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-22T00:12:29.038Z"
+    }
+  },
+  "input_hash": "7ab2bc15a006b255a9c0207cbd312face7f2df7d:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14156,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "7ab2bc15a006b255a9c0207cbd312face7f2df7d",
+    "author": "t-prda",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "expense agent fix paging of expense activity log api"
+  }
+}

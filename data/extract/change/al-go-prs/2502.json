@@ -1,0 +1,31 @@
+{
+  "item_id": "change/al-go-prs/2502",
+  "number": 2502,
+  "title": "Normalize warning paths using per-build repository roots",
+  "repo": "microsoft/AL-Go",
+  "systems_joined": [],
+  "summary": "Warning path normalization now uses per-build repository roots to prevent AL1025 warnings from appearing new when paths differ between hosted and self-hosted checkouts.",
+  "key_points": [
+    "Records repository root in each workspace BuildOutput artifact",
+    "Normalizes quoted repository paths during warning comparison using each log's metadata",
+    "Preserves repository-relative paths, diagnostic codes, and original output",
+    "Prevents false positives from path differences across build environments",
+    "Does not normalize external paths or parent traversal sequences"
+  ],
+  "change_kind": "fix",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "platform"
+  ],
+  "quote": "Record the repository root in each workspace BuildOutput artifact and use each log's own metadata to normalize quoted repository paths during warning comparison.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00366,
+    "changes_in_call": 5
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "blog/demiliani-com/17867",
+  "pillar": "blog",
+  "source": "demiliani-com",
+  "tier": "community",
+  "title": "Skills over MCP: shipping agent know-how with your tools.",
+  "url": "https://demiliani.com/2026/12/21/skills-over-mcp-shipping-agent-know-how-with-your-tools/",
+  "published_at": "2026-12-21T13:43:34.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-22T00:12:29.038Z"
+    },
+    "fetched": {
+      "at": "2026-12-22T00:12:52.643Z",
+      "path": "vault:posts/demiliani-com/17867.md",
+      "words": 2083
+    },
+    "extracted": {
+      "at": "2026-12-22T00:13:07.225Z",
+      "prompt": "extract-post@1",
+      "quotes": 1,
+      "trimmed": 0,
+      "cost_usd": 0.013564
+    },
+    "summarized": {
+      "at": "2026-12-22T00:13:07.227Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-22T00:13:07.229Z"
+    },
+    "published": {
+      "at": "2026-12-22T00:13:07.243Z",
+      "path": "content/posts/demiliani-com/17867.md"
+    }
+  },
+  "input_hash": "2026-12-21T13:43:34.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d21f900f697f3356b485c37f9904308ad95407cc36bd25da86f086a474216b15"
+}

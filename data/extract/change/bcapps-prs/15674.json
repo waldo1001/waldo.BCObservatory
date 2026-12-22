@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15674",
+  "number": 15674,
+  "title": "Bug 659977: [SOA] Enable item search before setup writes",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Item search initialization for Sales Order Agent now occurs before setup writes to avoid SQL Server transaction conflicts when enabling database change tracking for the first time.",
+  "key_points": [
+    "Moved search initialization before Business Skills and agent setup writes",
+    "Prevents multi-statement transaction errors from SQL Server change tracking setup",
+    "OnPrem setup helper uses same creation path to avoid mid-setup commits",
+    "Avoids database-level operation failures during initial agent setup",
+    "Existing readiness check remains for retry scenarios"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00366,
+    "changes_in_call": 5
+  }
+}
