@@ -2,7 +2,7 @@
 id: app/expenseagent
 type: app
 title: ExpenseAgent
-summary: "ExpenseAgent (Microsoft.ExpenseAgent): 510 objects in BC29-30 (187 pages, 104 codeunits, 75 tables, 48 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos."
+summary: "ExpenseAgent (Microsoft.ExpenseAgent): 511 objects in BC29-30 (187 pages, 105 codeunits, 75 tables, 48 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos."
 tier: official
 language: en
 tags:
@@ -15,10 +15,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T00:59:27.849Z"
+  at: "2026-12-23T00:56:53.648Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 47d84a8cb6b6aea6c9971653022b4753540af42b8b2a504a6fce3bb4b3ad5f5b
+  input_hash: 3f22dc6149f63d3f150d3743ed19d81ba0b6bdf36e7cce9fdefd5f8108299481
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ExpenseAgent/app
@@ -254,10 +254,10 @@ present_in:
   - "29"
   - "30"
 counts:
-  objects: 510
+  objects: 511
   by_type:
     page: 187
-    codeunit: 104
+    codeunit: 105
     table: 75
     enum: 48
     entitlement: 25
@@ -277,7 +277,7 @@ counts:
 
 # ExpenseAgent
 
-> ExpenseAgent (Microsoft.ExpenseAgent): 510 objects in BC29-30 (187 pages, 104 codeunits, 75 tables, 48 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos.
+> ExpenseAgent (Microsoft.ExpenseAgent): 511 objects in BC29-30 (187 pages, 105 codeunits, 75 tables, 48 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos.
 
 First-party app · folder `src/Apps/W1/ExpenseAgent/app` · namespace `Microsoft.ExpenseAgent` · BC29-30 · system copilot · facts from the code pillar and the joins, nothing machine-written
 
@@ -294,7 +294,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 
 ## Objects
 
-510 objects, by type.
+511 objects, by type.
 
 ### Tables (75)
 
@@ -619,7 +619,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 6952 | [Expense Report Summary Page](../objects/report/6952.md) |  |
 | 6953 | [No Receipt Declaration](../objects/report/6953.md) |  |
 
-### Codeunits (104)
+### Codeunits (105)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -727,6 +727,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 7449 | [EA Corp Card Liability Mgt](../objects/codeunit/7449.md) |  |
 | 7450 | [EA Card Receipt Data Apply](../objects/codeunit/7450.md) |  |
 | 7451 | [EA Receipt Requirement](../objects/codeunit/7451.md) |  |
+| 7452 | [Expense Trip Time Zone](../objects/codeunit/7452.md) |  |
 
 ### Queries (10)
 

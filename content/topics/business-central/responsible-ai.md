@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -158,7 +158,6 @@ links:
     - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
   guidelines: []
   changes:
-    - change/bcapps/14389
     - change/bcapps/14540
     - change/bcapps/14784
     - change/bcapps/14848
@@ -225,12 +224,11 @@ Start with the overview page "Responsible AI FAQs for Dynamics 365 Business Cent
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#14389 [Main] - Slice 641538: [Expense Agent][VENDOR] Travel Request Approvals](../../changes/bcapps/14389.md) (code change): "Implements the approval workflow for travel requests"
 - [#14540 Add read-only troubleshooting session pages](../../changes/bcapps/14540.md) (code change): "saved AI troubleshooting sessions filtered by status, with the ability to show all sessions"
 - [#14784 [Payables Agent] Enable V2 preview for shared production tenant](../../changes/bcapps/14784.md) (code change): "No automatic V2 activation, schema changes, or permission modifications"
 - [#14848 Payables Agent V2: make Item References read-only for the agent](../../changes/bcapps/14848.md) (code change): "Task pass rate improved from 14% to 53% in full eval run"
 - [Agents in Business Central – part 6 – The conclusion](../../posts/bertverbeek-nl/1290.md) (community post): "Future agent-to-agent protocol support could combine BC robustness with better chat interfaces"
-- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../posts/demiliani-com/17741.md) (community post): "Set data permissions and action boundaries before adding autonomy; decide what an agent can read"
+- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../posts/demiliani-com/17741.md) (community post): "AI agents in BC must combine language understanding with business rules"
 - [Can an AI model be brainwashed?](../../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (community post): "AI models can be manipulated through training data or fine-tuning to exhibit hidden behaviors or biased outputs"
 - [Business Central Under the Hood episode 4: How we built Copilot Chat in Business Central](../../videos/06vgkq2EXmA.md) (video): "jailbreak prevention; harmful input detection; llm evaluation"
 - [What's New: Item Substitution with Copilot (2024 release wave 2)](../../videos/bCIcq1zESKk.md) (video): "responsible ai; llm; embedding; product information"

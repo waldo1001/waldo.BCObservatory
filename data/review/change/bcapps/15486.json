@@ -1,0 +1,20 @@
+{
+  "item_id": "change/bcapps-prs/15486",
+  "input_hash": "523aa6890c92422ac9953eb4849e5337803b007d947a9541b4d54c2e0318e981",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-23T01:02:22.448Z",
+  "issues": [
+    "Summary and key points match the description.",
+    "Setup Storage no longer copies BLOB fields, but this is a test library change and the PR argues equivalence, so behavior_change false is acceptable."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025681,
+    "changes_in_call": 6
+  }
+}

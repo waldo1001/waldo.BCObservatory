@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:45:36.607Z"
+  at: "2026-12-23T00:54:12.810Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 189c1936bb92b56d93d5226ae6090fc6e9ffb0aa95f70ef7cd5e9bfe3dae92a9
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Apps/W1/SalesLinesSuggestions/app/Attachment/FileHandlers/FileHandler.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Apps/W1/SalesLinesSuggestions/app/Attachment/FileHandlers/FileHandler.Interface.al
     title: src/Apps/W1/SalesLinesSuggestions/app/Attachment/FileHandlers/FileHandler.Interface.al (releases/29.x)
     date: null
-    commit: 4b5f348fc7f7c656984e244ab3c225709bad3de0
+    commit: 51c441815489a421b9faeddf5a5dfbcfb01a5000
     t: null
     quote: null
 links:
@@ -76,7 +76,7 @@ relations:
 
 > Interface "File Handler" in SalesLinesSuggestions (Microsoft.Sales.Document.Attachment). 3 public procedures. Introduced in BC29, still in BC30.
 
-SalesLinesSuggestions · Microsoft.Sales.Document.Attachment · BC29-30 · [source at 4b5f348f](https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Apps/W1/SalesLinesSuggestions/app/Attachment/FileHandlers/FileHandler.Interface.al) · facts from BC29
+SalesLinesSuggestions · Microsoft.Sales.Document.Attachment · BC29-30 · [source at 51c44181](https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Apps/W1/SalesLinesSuggestions/app/Attachment/FileHandlers/FileHandler.Interface.al) · facts from BC29
 
 ## Properties
 

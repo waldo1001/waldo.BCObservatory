@@ -8,10 +8,10 @@
   ],
   "summary": "Item Application Entry records now reload from the database before updating the Cost Application flag, preventing unrelated pending field changes from being accidentally saved.",
   "key_points": [
-    "Cost Application flag updates now use the current stored database value instead of potentially stale buffer data",
-    "Unrelated pending field changes in the caller's buffer are no longer inadvertently written to the database",
-    "New regression tests verify preservation of unrelated fields, handling of stale buffers, and unchanged-value requests",
-    "Prevents unintended database writes when only comparing costs without actual changes"
+    "Item Application Entry is reloaded from the database before its Cost Application flag is compared and updated",
+    "The comparison uses the current stored value rather than a possibly stale caller buffer",
+    "Unrelated pending field changes in the caller's record are no longer saved",
+    "Regression tests cover unrelated-field preservation, stale buffers, and unchanged-value requests that make no database write"
   ],
   "change_kind": "fix",
   "behavior_change": true,

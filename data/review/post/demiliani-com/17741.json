@@ -1,22 +1,22 @@
 {
   "item_id": "blog/demiliani-com/17741",
-  "input_hash": "9b7622bacfcc826dc971aa89f0a1a6ec6419f2839e5df9be1433e7e39536e2f4",
+  "input_hash": "854b02a05a4b08a82cf7256fa8a2892e867b3818f044a33fe13a184f90613fb4",
   "verdict": "fix",
   "by": "opus",
-  "at": "2026-12-22T00:51:06.407Z",
+  "at": "2026-12-23T01:01:50.176Z",
   "issues": [
-    "Key point 3 gets the setup wrong. In the post, the AI Development Toolkit is used by AL copilots to turn the event brief and session proposals into BC data. Room assignment is the job of a custom agent. The post does not say custom agents are needed for session scheduling.",
-    "Key point 5 does not mention that the series has nine chapters and posts. Otherwise the summary and objects are supported."
+    "The listed object, the MCP server, is a standard Business Central service and not an AL object the post names, so it is dropped.",
+    "Summary, key points, systems and features match the series hub post."
   ],
   "applied": [
-    "key points rewritten"
+    "dropped 1 object(s)"
   ],
   "rejected_edits": [],
   "prompt_version": 1,
   "llm": {
     "model": "claude-opus-5-5",
     "cached": false,
-    "cost_usd": 0.051972,
+    "cost_usd": 0.042145,
     "posts_in_call": 3
   }
 }

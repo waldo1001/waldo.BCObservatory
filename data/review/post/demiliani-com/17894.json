@@ -1,0 +1,23 @@
+{
+  "item_id": "blog/demiliani-com/17894",
+  "input_hash": "16f4cd0cac628de1aafda08452713fce7cbb739c7f995d516434de9cb678c908",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-23T01:01:50.176Z",
+  "issues": [
+    "Summary says Business Central routes the conversations, but in the post the Agent Loop in a Logic Apps Standard conversational workflow makes those decisions, with Business Central behind it.",
+    "Summary leaves out that the example uses simulated tools, and that in a live setup the Business Central connector would back them, with validation and approvals added.",
+    "Key points, quotes, systems and features are supported. MCP appears in the recap of part 7 and as a separate integration example."
+  ],
+  "applied": [
+    "summary rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.042145,
+    "posts_in_call": 3
+  }
+}

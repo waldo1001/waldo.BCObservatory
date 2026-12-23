@@ -13995,12 +13995,42 @@
     },
     "change/bcapps/14984": {
       "kind": "change",
-      "hash": "14219fcf6be4b5880d39a9278a050520379802c88630755711ffe70a4eb7a09b",
-      "at": "2026-12-13T01:06:34.272Z",
+      "hash": "0c5954b9e7f56275fe90b3f8ece3dcb08f65194a07a2d08360696072dfc9a85c",
+      "at": "2026-12-23T01:01:01.896Z",
       "picks": [
         {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-obsolete-objects",
+          "reason": "Documents how to mark objects and fields as obsolete in AL using ObsoleteState and ObsoleteReason properties."
+        },
+        {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page",
-          "reason": "Documents Expense Agent setup configuration and fields that this change obsoletes."
+          "reason": "Documents Expense Agent Setup configuration, which is what the obsoleted fields were part of."
+        }
+      ]
+    },
+    "change/bcapps/14988": {
+      "kind": "change",
+      "hash": "50af9865dcb79388808d40e2e08367f1dc7d5d3110ec0ec9ef8b974c1a184191",
+      "at": "2026-12-23T01:01:01.896Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Germany/germany-einvoicing",
+          "reason": "Documents XRechnung and ZUGFeRD electronic invoicing formats that the code changes handle."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/inventory-how-setup-units-of-measure",
+          "reason": "Documents units of measure setup for items, relevant to the G/L and Fixed Asset lines without unit codes."
+        }
+      ]
+    },
+    "change/bcapps/14989": {
+      "kind": "change",
+      "hash": "97ba1582b335cac7135d344a47e599d6f0f5df6c81e52baa21f0fb77f2b13400",
+      "at": "2026-12-23T01:01:01.896Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Norway/norwegian-vat-reporting",
+          "reason": "Documents Norwegian electronic VAT return submission, which uses the Altinn 3 authorization scopes being updated."
         }
       ]
     },
@@ -14037,11 +14067,42 @@
         }
       ]
     },
+    "change/bcapps/15002": {
+      "kind": "change",
+      "hash": "0759594ca577f0773602d72ea7916c0157e933625050a741a9c0e97048b6f64b",
+      "at": "2026-12-23T01:01:01.896Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Germany/germany-einvoicing",
+          "reason": "Documents XRechnung and ZUGFeRD formats where shipment dates in e-document log files are being fixed."
+        }
+      ]
+    },
+    "change/bcapps/15013": {
+      "kind": "change",
+      "hash": "3668c57a46b1560a1c1f7040e339bb8a86d947958a63d54d7eb3d9a1e9a005b4",
+      "at": "2026-12-23T01:01:01.896Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-categories-rules",
+          "reason": "Documents expense rules and policies including receipt validation and no-receipt declaration handling."
+        }
+      ]
+    },
     "change/bcapps/15015": {
       "kind": "change",
-      "hash": "631fa050394c48a265d167514cc0e9674dd9338c2e72729eab31228a05d78384",
-      "at": "2026-12-13T01:06:34.065Z",
-      "picks": []
+      "hash": "2022262511c0aee26f95f9459283c924ae463aa3539cd66729e4aba9a95a964e",
+      "at": "2026-12-23T01:01:01.896Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-upload-receipts",
+          "reason": "Documents uploading receipts and lost-receipt declarations in Expense Agent functionality."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-approve-reports",
+          "reason": "Documents approval workflow for expense reports including handling lost-receipt declarations."
+        }
+      ]
     },
     "change/bcapps/15016": {
       "kind": "change",
@@ -14056,12 +14117,16 @@
     },
     "change/bcapps/15021": {
       "kind": "change",
-      "hash": "fcafd620ffa707f385c494e8817af9f89490e109677e4b2fc28a1d1a6eb6b0fa",
-      "at": "2026-12-13T01:06:34.065Z",
+      "hash": "cf39bc9ebde5119b007eb80fb82325d55b89f8336f9725964439708ae1a79995",
+      "at": "2026-12-23T01:01:01.896Z",
       "picks": [
         {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-sdk-define-register",
+          "reason": "Documents defining and registering custom AI agents programmatically, relevant to Expense Agent metadata provider."
+        },
+        {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-configuration-page",
-          "reason": "Setup Expense Agent documenting the configuration wizard and agent setup these objects implement."
+          "reason": "Documents Expense Agent Setup wizard and configuration before activation."
         }
       ]
     },
@@ -14082,6 +14147,34 @@
       "at": "2026-12-13T01:06:34.065Z",
       "picks": []
     },
+    "change/bcapps/15045": {
+      "kind": "change",
+      "hash": "3c0c704b79a94d0967e47f83982fef024ea37d7a4e995691541b24dd66ecbbf9",
+      "at": "2026-12-23T01:01:01.896Z",
+      "picks": []
+    },
+    "change/bcapps/15050": {
+      "kind": "change",
+      "hash": "ffa3f5967feaa75db454f923ad946ca5d2a15a69e9a37902ee4225af0913d333",
+      "at": "2026-12-23T01:01:00.727Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-how-use-non-deductible-vat",
+          "reason": "Documents VAT amount adjustment on purchase documents, relevant to the fix for VAT-related unit cost recalculation."
+        }
+      ]
+    },
+    "change/bcapps/15078": {
+      "kind": "change",
+      "hash": "8dd7e1049ae32b117c4b993e1218c21b2cd65ccf0e6720878bac01cee55999fc",
+      "at": "2026-12-23T01:01:00.727Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Norway/ui-extensions-setup-and-generate-saf-t-files-no",
+          "reason": "Documents Norwegian SAF-T file export setup and processing, directly related to the SAF-T feedback merge for Norway."
+        }
+      ]
+    },
     "change/bcapps/15082": {
       "kind": "change",
       "hash": "9fe927b9fe32dbf2e67b95a39e332c5c1675984611fb24bbf72ce1ad2042a8d3",
@@ -14094,6 +14187,17 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/finance-set-up-invoice-rounding",
           "reason": "Invoice rounding setup documenting rounding account functionality this fix addresses in Czech reminders."
+        }
+      ]
+    },
+    "change/bcapps/15092": {
+      "kind": "change",
+      "hash": "94d6677d37e6f87872222215f80f8f9d57382d0a7d41a723226ab4f0f5f899d0",
+      "at": "2026-12-23T01:01:00.727Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/walkthrough-receiving-and-putting-away-in-basic-warehousing",
+          "reason": "Documents warehouse receiving and transfer processes where quantity precision on transfer lines matters."
         }
       ]
     },
@@ -14110,12 +14214,12 @@
     },
     "change/bcapps/15100": {
       "kind": "change",
-      "hash": "a4dc9a9c5f32989fd905487cf4225caddfcf1445652863bf31c485403ef8a824",
-      "at": "2026-12-13T01:06:34.065Z",
+      "hash": "551514823deb5f6932f9342ad6806089a2c6823404fa9f3e13f98cdb0f30522c",
+      "at": "2026-12-23T01:01:00.727Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-chat-with-copilot",
-          "reason": "Chat with Copilot FAQ documenting the legacy Chat capability renamed to Microsoft Copilot in these objects."
+          "reason": "Documents Chat with Copilot capability, relevant to renaming Chat capability to Microsoft Copilot."
         }
       ]
     },
@@ -14132,12 +14236,16 @@
     },
     "change/bcapps/15105": {
       "kind": "change",
-      "hash": "242f5f7eb646b51d4ee30889b263db5e888bc5d344c0742c62f6003e02796f08",
-      "at": "2026-12-14T00:42:06.591Z",
+      "hash": "b42f4ab77e97980fc1c3a517dc341672a5a6520a54c35086e6e5edbae32fc42c",
+      "at": "2026-12-23T01:01:00.727Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-upload-receipts",
-          "reason": "Documents Expense Agent functionality including receipt handling and expense report processing"
+          "reason": "Documents Expense Agent with lost receipt handling, directly related to the 'Lost Receipt' terminology change."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-create-expenses",
+          "reason": "Documents expense creation and management including receipt tracking and attachments related to the change."
         }
       ]
     },
@@ -14149,6 +14257,34 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/UnitedStates/how-to-1099-report",
           "reason": "Documents IRS 1099 forms reporting, submission, and vendor overview for US businesses"
+        }
+      ]
+    },
+    "change/bcapps/15109": {
+      "kind": "change",
+      "hash": "93d7c9495bd4c21e63159912941d1879160e41e545a5ece0ca1667552c540cbe",
+      "at": "2026-12-23T01:01:00.727Z",
+      "picks": []
+    },
+    "change/bcapps/15110": {
+      "kind": "change",
+      "hash": "53743a17f193b186dfcbf34f96ae53c6170fed5b771952b5385bd6b5fc1957a5",
+      "at": "2026-12-23T01:01:00.727Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/how-to-setup-vat-date",
+          "reason": "Documents Czech VAT date setup and validation, relevant to fixing VAT date validation blocking issues."
+        }
+      ]
+    },
+    "change/bcapps/15111": {
+      "kind": "change",
+      "hash": "e53e94bdeafbcb5498ec98621f1c938c28a6d5da6530b46bb7ed0bd2bf390975",
+      "at": "2026-12-23T01:01:00.727Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/adv-payments-how-to-create-tax-document",
+          "reason": "Documents VAT posting for advance letters in Czech localization, relevant to the advance letter VAT posting action fix."
         }
       ]
     },
@@ -14174,14 +14310,47 @@
         }
       ]
     },
-    "change/bcapps/15137": {
+    "change/bcapps/15117": {
       "kind": "change",
-      "hash": "383d4c4cc5d0d5722be85a3f65db042c42692031d79d30f74767ef3f61a8bd54",
-      "at": "2026-12-14T00:42:06.591Z",
+      "hash": "e4b693912397b350c57864a58121c0f1390b77554a2624968d109fefdb7f5d81",
+      "at": "2026-12-23T01:01:00.465Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/deleted-objects-25w1",
-          "reason": "Documents performance improvements through object optimizations, including table changes in base app"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-20",
+          "reason": "Calculates and posts VAT settlements, including analysis view updates on posting."
+        }
+      ]
+    },
+    "change/bcapps/15124": {
+      "kind": "change",
+      "hash": "7c8e086683625a1f9daaa626bff365675c925321e92b0a4ad74bd7efa9dac4b5",
+      "at": "2026-12-23T01:01:00.465Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/inventory-how-to-reserve-items",
+          "reason": "Controls inventory reservation to prevent non-inventory purchase lines from reserving components."
+        }
+      ]
+    },
+    "change/bcapps/15127": {
+      "kind": "change",
+      "hash": "fb09ceb24c1dad7bb5201ec0e3a410a6c1a0a9b205ee276d924d13815c48b420",
+      "at": "2026-12-23T01:01:00.465Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/purchasing-how-correct-cancel-unpaid-purchase-invoices",
+          "reason": "Corrects and cancels posted purchase invoices by updating purchase order lines from cancelled invoices."
+        }
+      ]
+    },
+    "change/bcapps/15137": {
+      "kind": "change",
+      "hash": "5757c408348e9393725d8b4d7a1956d934edbb6c69e4067920055676fbeae0a8",
+      "at": "2026-12-23T01:01:00.465Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/deployment/microsoft-responsibilities",
+          "reason": "Infrastructure change for intercompany partner setup on SaaS; aligns with platform management responsibility."
         }
       ]
     },
@@ -14207,29 +14376,91 @@
         }
       ]
     },
+    "change/bcapps/15158": {
+      "kind": "change",
+      "hash": "d23ffd22974b0f1b15788fb5205ac0897b701338f29da95d8e5e6276f9fa087b",
+      "at": "2026-12-23T01:01:00.465Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-wip-transfers",
+          "reason": "Manages WIP transfers between subcontractors and unposted receipt invoice deletion constraints."
+        }
+      ]
+    },
     "change/bcapps/15161": {
       "kind": "change",
-      "hash": "d73e492e0bcd9c47819e146250220433248e3657e340763c7b56b5f88290f944",
-      "at": "2026-12-14T00:42:07.565Z",
+      "hash": "0380297ef97295dc6e23bd9be3e14f11848f707c906f7a30e8d668a6b26c5fb3",
+      "at": "2026-12-23T01:01:00.465Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/ai-dev-tools-resources",
-          "reason": "Documents Business Central AI resources and supported LLMs including GPT-6 chat deployments"
+          "reason": "Adds GPT-6 chat deployment support to AI resources for Copilot development."
+        }
+      ]
+    },
+    "change/bcapps/15175": {
+      "kind": "change",
+      "hash": "9c94420cbf84bf14b8f761ccba3cdcf16f48364798099eb88fd7f512f4a445b5",
+      "at": "2026-12-23T01:01:00.465Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-orders",
+          "reason": "Processes Shopify refunds and credit memos during sales order synchronization."
         }
       ]
     },
     "change/bcapps/15176": {
       "kind": "change",
-      "hash": "81ef16aafdf25b4fbd88f282ab98c8bcb5d7b2af5cb1f955711d53ca0438f383",
-      "at": "2026-12-14T00:42:07.565Z",
+      "hash": "9d9235380fbe0780bab31dc598c73a10d662646d1f25f718d1e4a7290f5fbf57",
+      "at": "2026-12-23T01:01:00.465Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Norway/ui-extensions-setup-and-generate-saf-t-files-no",
-          "reason": "Documents SAF-T file export setup and mapping including chart of accounts and VAT setup"
-        },
-        {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/how-to-use-saft-audit-files-export",
-          "reason": "Documents SAF-T audit file export format compliance for Danish localization"
+          "reason": "Generates SAF-T audit files with validation of tax codes, VAT totals, and account data."
+        }
+      ]
+    },
+    "change/bcapps/15177": {
+      "kind": "change",
+      "hash": "c29b94d59f9ed4b202c2499a6bbce41233169fac2249842bd06f6f2f85777760",
+      "at": "2026-12-23T01:01:01.194Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Finland/vat-vies-declaration-in-finland",
+          "reason": "Delocalizing G/L Register into FI Core relates to VAT-VIES declaration functionality in Finnish version."
+        }
+      ]
+    },
+    "change/bcapps/15197": {
+      "kind": "change",
+      "hash": "1d0e3b85518cd6635635ddd294da1a831461ccd15a4a27a9ad7dc9a3fd88061d",
+      "at": "2026-12-23T01:01:01.194Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/contoso-coffee/manufacturing/subcontracting-component-supply-methods",
+          "reason": "Exposing subcontractor lookup event enables extensions to work with different component supply methods in subcontracting."
+        }
+      ]
+    },
+    "change/bcapps/15204": {
+      "kind": "change",
+      "hash": "0aa401d0ff199c83d33650f3666d2e9bd08b1701a1cc2310901ff71827fde2e8",
+      "at": "2026-12-23T01:01:01.194Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-about-finished-production-order-costs",
+          "reason": "Raising routing cost events in production order cost calculations relates to finished production order costs and cost adjustments."
+        }
+      ]
+    },
+    "change/bcapps/15206": {
+      "kind": "change",
+      "hash": "d16aff1b9c6a855b06c3c00d996f0f119525c1b253271ef8513eefe56e77ef53",
+      "at": "2026-12-23T01:01:01.194Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-manage-consumption-billing",
+          "reason": "Platform consumption summaries and quota APIs directly support consumption-based billing for Copilot Credits and agent capabilities."
         }
       ]
     },
@@ -14250,12 +14481,12 @@
     },
     "change/bcapps/15226": {
       "kind": "change",
-      "hash": "ea6d7c487cebe42cd78aed760fbdf457d0a7885f8e282eeec197582e69dc4225",
-      "at": "2026-12-14T00:42:07.565Z",
+      "hash": "92cc58ac18e787883d4532e183d43430744bed179fb553cb1441e30ffccaa578",
+      "at": "2026-12-23T01:01:01.194Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-upload-receipts",
-          "reason": "Documents Expense Agent functionality for receipt processing and expense report handling"
+          "reason": "Lost receipt limits and expense report line changes directly relate to Expense Agent receipt upload and expense creation workflow."
         }
       ]
     },
@@ -14271,6 +14502,135 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/inventory-how-setup-general",
           "reason": "Documents inventory setup including concurrent posting features for inventory transactions"
+        }
+      ]
+    },
+    "change/bcapps/15235": {
+      "kind": "change",
+      "hash": "db1b33ab9110c449b3672aa480558735f7c704e82a0231c05cbf3cd8e79a873f",
+      "at": "2026-12-23T01:01:01.194Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/developer-tools-for-copilot-overview",
+          "reason": "Developer tools for PA provide developer productivity tools for building AI capabilities in Business Central extensions."
+        }
+      ]
+    },
+    "change/bcapps/15240": {
+      "kind": "change",
+      "hash": "413cb8fc1c7ace978ef510e5eda98f8b7d4966847efa731b50ff0c5acb8632f1",
+      "at": "2026-12-23T01:01:01.194Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-orders",
+          "reason": "Preserving credit for Shopify returns before payment capture relates to synchronizing and fulfilling Shopify sales orders with refund…"
+        }
+      ]
+    },
+    "change/bcapps/15258": {
+      "kind": "change",
+      "hash": "8b339c573e83f4a33cdb89f9cd7ff937c2e57e2311137ce737c6416b581ce211",
+      "at": "2026-12-23T01:01:01.194Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/oioubl-electronic-invoicing-overview",
+          "reason": "Field not copied to Finance Charge Memo in Finnish localization affects electronic document generation in OIOUBL format for Finnish…"
+        }
+      ]
+    },
+    "change/bcapps/15275": {
+      "kind": "change",
+      "hash": "a3937b47812bc9a7244450c85f33524607dbb7b3dbfd7b1cc4174fe2c3efb26d",
+      "at": "2026-12-23T01:01:01.207Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/ui-how-use-allocation-keys-general-journals",
+          "reason": "Allocation keys in general journals split entries across accounts, directly relevant to allocation account functionality"
+        }
+      ]
+    },
+    "change/bcapps/15300": {
+      "kind": "change",
+      "hash": "8f306b03c744b30390af6c82894fd75c121805bb0ffea3fa9a57f7e3f4c3169a",
+      "at": "2026-12-23T01:01:01.207Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/SRB/working-with-contracts/vendor-contracts",
+          "reason": "Vendor subscription contracts document creation and processing for vendor billing, matches contract invoice creation"
+        }
+      ]
+    },
+    "change/bcapps/15320": {
+      "kind": "change",
+      "hash": "5ee2313d80190f69843c2918362e8a05abac8f5ab9937601e8cb6d6b1dad3bb0",
+      "at": "2026-12-23T01:01:01.207Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-revaluation",
+          "reason": "Design details on revaluation handling of cost adjustments, affects backdating revaluation after production"
+        }
+      ]
+    },
+    "change/bcapps/15321": {
+      "kind": "change",
+      "hash": "947c5d1cf37ae900f41fb313171209d4a04a40f189bd79c487725696aeaf9c6e",
+      "at": "2026-12-23T01:01:01.207Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
+          "reason": "Payables Agent processes vendor invoices with supervisor review, directly documents the agent functionality"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
+          "reason": "Setup and configuration of Payables Agent workflow and user access permissions for review functionality"
+        }
+      ]
+    },
+    "change/bcapps/15324": {
+      "kind": "change",
+      "hash": "c09dce7425001548ec58ac7af060924ea19a6170f2b057d42a8c34f93d4089ab",
+      "at": "2026-12-23T01:01:01.207Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/inventory-how-setup-general",
+          "reason": "Inventory Setup configures concurrent posting features that affect concurrent inventory transaction posting"
+        }
+      ]
+    },
+    "change/bcapps/15331": {
+      "kind": "change",
+      "hash": "6dbade6b7f94e5c1e66d7832cee4749d5087d3e31cf7f4ebdd88a5c5d6e93588",
+      "at": "2026-12-23T01:01:01.207Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-99000762",
+          "reason": "Production order processing and status checks relate to production order warning logic"
+        }
+      ]
+    },
+    "change/bcapps/15334": {
+      "kind": "change",
+      "hash": "799fc31be7d146909173393e2cc868d3a946495660ebdff41e6b04a1dfd138ff",
+      "at": "2026-12-23T01:01:01.207Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/bi-analyze-data-dimension-perspective",
+          "reason": "Dimension perspectives enable analyzing financial data, directly addresses the feature malfunction with statistical accounts"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/bi-use-statistical-accounts",
+          "reason": "Statistical accounts track non-transactional metrics in financial reporting, relevant to dimension perspective issue"
+        }
+      ]
+    },
+    "change/bcapps/15347": {
+      "kind": "change",
+      "hash": "30b91869f84ad1ce298db6c2019f9bfcc5c342aa3befb8b91bcd9dd003613757",
+      "at": "2026-12-23T01:01:01.207Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/across-store-document-attachments-externally",
+          "reason": "External file storage configuration for document attachments, matches storage browser and picker functionality"
         }
       ]
     },

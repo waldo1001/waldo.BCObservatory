@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:18:27.474Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -141,6 +141,7 @@ links:
     - video/UgagVZVKCso
   posts:
     - post/thinkaboutit-be/8204
+    - post/thinkaboutit-be/8348
   guidelines: []
   changes:
     - change/bcquality/229
@@ -157,7 +158,7 @@ coverage:
   learn: 15
   code: 0
   video: 4
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: 2ff560236f34656dcd4015f51cfddab4d5ae4484d1dfe47d2ddcd8d76f8788c0
@@ -203,7 +204,8 @@ Start with the introduction, then build the capability, then design the dialog, 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#229 Knowledge: Community Copilot domain (System.AI features) and review skill](../../../../changes/bcquality/229.md) (code change): "Community Copilot articles with good and bad samples: capability registration on install"
-- [Quick Tip: What’s in Business Central Update 28.5?](../../../../posts/thinkaboutit-be/8204.md) (community post): "Developers can now build Copilot extensions using Microsoft-managed Azure OpenAI resources"
+- [Quick Tip: What’s in Business Central Update 28.5?](../../../../posts/thinkaboutit-be/8204.md) (community post): "Microsoft-managed Azure OpenAI resources for Copilot extensions"
+- [Directions EMEA 2026, Day 1: Copilot Moves from Answers to Actions](../../../../posts/thinkaboutit-be/8348.md) (community post): "Edit with Copilot, which lets users create, update and delete Business Central records"
 - [Business Central Under the Hood episode 1: Developing AI in Business Central](../../../../videos/jdevJbGgB-k.md) (video): "Few-shot learning prompting technique; Chain of Thought prompting; Function calling"
 - [What's New: Prepare Your Copilot Extension - Practical Considerations (2025 release wave 1)](../../../../videos/NE7NIjpkX3c.md) (video): "Copilot Extension Cloud Deployment; Prompt Engineering Guidelines; Model Version Variations"
 - [What's New: Designing Generative AI Experiences (2024 Release Wave 1)](../../../../videos/qP0id91bIlA.md) (video): "Designing Generative AI Experiences; prompt dialogue"

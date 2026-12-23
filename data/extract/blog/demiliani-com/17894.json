@@ -5,7 +5,7 @@
   "source": "demiliani-com",
   "published_at": "2026-12-22T07:42:17.000Z",
   "words": 808,
-  "summary": "Handing off customer requests between AI agents using Azure Logic Apps Agent Loop enables Business Central to route conversations to specialist agents based on context. When a customer asks multiple questions requiring different expertise (like sales inquiries and billing requests), the system maintains conversation history and transfers ownership to the appropriate specialist instead of forcing customers to restart.",
+  "summary": "Part 8 of the CronusConf series shows a Cronus Customer Service Agent built with Azure Logic Apps Agent Loop. It hands a chat to a Sales Specialist or Billing Specialist agent, and the context carries over so the customer does not repeat details. The tools are simulated stand-ins. A live setup would use the Business Central connector, with validation and approvals around write actions. The post's advice: split agents by business responsibility, test changes of topic, and read the run history.",
   "key_points": [
     "Azure Logic Apps Agent Loop manages handoffs between multiple specialized agents rather than giving one agent all tools",
     "Each specialist agent has its own instructions, tools, and permissions scoped to its business responsibility",

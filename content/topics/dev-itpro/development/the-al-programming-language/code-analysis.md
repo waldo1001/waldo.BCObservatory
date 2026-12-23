@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3ee08ce36ed002f91ed98ef858f5a1924674bfb16cf4f0159250341b35e40911
@@ -92,7 +92,6 @@ links:
     - change/al-go/2323
     - change/al-go/2330
     - change/al-go/2331
-    - change/al-go/2402
     - change/al-go/2502
     - change/bcapps/10086
     - change/bcapps/10251
@@ -156,7 +155,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#2323 Fix enableCodeAnalyzersOnTestApps not disabling customCodeCops in workspace compilation](../../../../changes/al-go/2323.md) (code change): "Workspace compilation now correctly disables custom code analyzers when enableCodeAnalyzersOnTestApps is false"
 - [#2330 Emit valid SARIF URIs for AL code analysis paths containing spaces](../../../../changes/al-go/2330.md) (code change): "ProcessALCodeAnalysisLogs now properly URI-encodes file paths with spaces in SARIF output"
 - [#2331 Support trackALAlertsInGitHub for workspace compilation build path](../../../../changes/al-go/2331.md) (code change): "AL-Go now produces error log files during workspace compilation when GitHub code scanning alerts"
-- [#2402 Move Copilot review engine into AL-Go](../../../../changes/al-go/2402.md) (code change): "New SetupBCQuality action installs and filters the BCQuality plugin"
 - [#2502 Normalize warning paths using per-build repository roots](../../../../changes/al-go/2502.md) (code change): "AL1025 warnings from appearing new when paths differ between hosted and self-hosted"
 - [#10086 Make AA0194 an error in the base ruleset](../../../../changes/bcapps/10086.md) (code change): "Make AA0194 an error in the base ruleset"
 - [#10251 Ruleset hardening: promote 5 rules from Warning to Error](../../../../changes/bcapps/10251.md) (code change): "Five analyzer rules were promoted back to Error by removing their overrides"

@@ -8,10 +8,10 @@
   ],
   "summary": "The Calculate and Post VAT Settlement report now updates analysis views when analysis view update on posting is enabled, matching expected behavior when VAT settlement is posted.",
   "key_points": [
-    "Fixed VAT settlement posting to reliably update analysis view entries",
-    "Added regression tests for Australia, Belgium, and Spain verifying analysis view updates occur during posting",
-    "Manual analysis views and calculation-only runs remain unaffected by the change",
-    "Localized versions of the report updated consistently across regions"
+    "Calc. and Post VAT Settlement now refreshes analysis views set to Update on Posting when the settlement is posted",
+    "Report changed in the AU, BE, ES, IT, NO and W1 layers",
+    "Regression tests added in the W1, AU, BE and ES layers",
+    "Manual analysis views and calculation-only runs stay unchanged"
   ],
   "change_kind": "fix",
   "behavior_change": true,

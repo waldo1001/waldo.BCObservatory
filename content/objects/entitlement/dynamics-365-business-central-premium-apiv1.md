@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:45:36.607Z"
+  at: "2026-12-23T00:54:12.810Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 27a3407f0ea31d44f8828e077f66c989fce301f5ee03bc78f05b61d6c63bdd0e
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Apps/W1/APIV1/app/src/Entitlements/Dynamics365BusinessCentralPremiumAPIV1.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Apps/W1/APIV1/app/src/Entitlements/Dynamics365BusinessCentralPremiumAPIV1.Entitlement.al
     title: src/Apps/W1/APIV1/app/src/Entitlements/Dynamics365BusinessCentralPremiumAPIV1.Entitlement.al (releases/29.x)
     date: null
-    commit: 4b5f348fc7f7c656984e244ab3c225709bad3de0
+    commit: 51c441815489a421b9faeddf5a5dfbcfb01a5000
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Entitlement "Dynamics 365 Business Central Premium APIV1" in APIV1 (Microsoft.API.V1). Introduced in BC29, still in BC30.
 
-APIV1 · Microsoft.API.V1 · BC29-30 · [source at 4b5f348f](https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Apps/W1/APIV1/app/src/Entitlements/Dynamics365BusinessCentralPremiumAPIV1.Entitlement.al) · facts from BC29
+APIV1 · Microsoft.API.V1 · BC29-30 · [source at 51c44181](https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Apps/W1/APIV1/app/src/Entitlements/Dynamics365BusinessCentralPremiumAPIV1.Entitlement.al) · facts from BC29
 
 ## Across versions
 

@@ -6,15 +6,14 @@
   "systems_joined": [
     "development"
   ],
-  "summary": "MCP Agent Tools now respect the availability settings configured at the server level, ensuring tools are only accessible when enabled in the server configuration.",
+  "summary": "MCP server configuration pages (MCP Config List and MCP Server Feature List) now take into account whether the Agent Tools feature is available, through a change in the MCP Agent Tools Feature codeunit. The MCP test library and tests were updated.",
   "key_points": [
-    "Agent Tools availability is now checked against server-level configurations",
-    "MCP Agent Tools Feature codeunit enhanced to validate tool availability",
-    "Configuration pages updated to reflect server feature constraints",
-    "Test coverage expanded to validate tool availability logic",
-    "Fixes issue #15495 related to Agent Tools availability enforcement"
+    "MCP Agent Tools Feature codeunit extended for the availability check",
+    "MCP Config List and MCP Server Feature List pages respect Agent Tools availability",
+    "MCP test library and config tests updated",
+    "Fixes issue #15495"
   ],
-  "change_kind": "feature",
+  "change_kind": "fix",
   "behavior_change": true,
   "breaking": false,
   "obsoletions": [],

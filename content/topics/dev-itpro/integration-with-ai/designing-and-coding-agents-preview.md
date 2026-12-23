@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -220,17 +220,18 @@ links:
     - post/bertverbeek-nl/1272
     - post/bertverbeek-nl/1290
     - post/demiliani-com/17741
+    - post/demiliani-com/17894
     - post/katson-com/5614
     - post/kauffmann-nl/8436
+    - post/thinkaboutit-be/8359
+    - post/tine-staric-net/https-tine-staric-net-blog-2026-copilot-to-claude-code--b9d049c181
     - post/yzhums-com/70502
     - post/yzhums-com/74431
   guidelines: []
   changes:
-    - change/bcapps/10431
-    - change/bcapps/13761
+    - change/bcapps/11040
     - change/bcapps/13811
     - change/bcapps/13831
-    - change/bcapps/14346
     - change/bcapps/14498
     - change/bcapps/14598
     - change/bcapps/14623
@@ -260,7 +261,7 @@ coverage:
   learn: 23
   code: 0
   video: 9
-  blog: 11
+  blog: 14
   guideline: 0
 bc_forms: []
 member_hash: 2363f50364b2a6e5ec17552aa75d99987877fc7bce7ed791a7189963ccc729d0
@@ -320,11 +321,9 @@ When the prototype is ready, the "Integrate with the Tasks AL API" page and the 
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#10431 [Agent Archiving] Fix broken reference links to archived agents and their tasks](../../../changes/bcapps/10431.md) (code change): "Links to an archived agent now open the Agent Card"
-- [#13761 SOA search selection adjustments](../../../changes/bcapps/13761.md) (code change): "Sales Order Agent's broader item search was adjusted"
+- [#11040 [Agent Archiving] Payables and Expense agent implementation for IAgentArchiving](../../../changes/bcapps/11040.md) (code change): "Payables and Expense agents now implement the IAgentArchiving interface"
 - [#13811 Enable custom agent task creation from the timeline](../../../changes/bcapps/13811.md) (code change): "Custom agents now support creating tasks directly from the timeline"
-- [#13831 [Agent Design Experience] Use native Markdown for custom-agent instructions](../../../changes/bcapps/13831.md) (code change): "Custom agent instructions now use the native Markdown field instead of a WebPageViewer"
-- [#14346 [Main] Expense Management: add partner extension events and make Create Expense Report public](../../../changes/bcapps/14346.md) (code change): "Expense management adds integration events for partners to customize expense report"
+- [#13831 [Agent Design Experience] Use native Markdown for custom-agent instructions](../../../changes/bcapps/13831.md) (code change): "Custom agent instructions now use the native Markdown field"
 - [#14498 Return the saved description for accessible Agent Builder agents](../../../changes/bcapps/14498.md) (code change): "Agent Builder agents returns the saved description for accessible agents"
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../changes/bcapps/14598.md) (code change): "new APIs.. The Card Expense Matches API finds a card expense"
 - [#14623 Allow agent eval suites to run on a selected model from UI](../../../changes/bcapps/14623.md) (code change): "Agent eval suites now support selecting a model from the UI"
@@ -349,9 +348,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Agents in Business Central – part 2 – the prompt](../../../posts/bertverbeek-nl/1237.md) (community post): "Building effective agents in Business Central requires well-structured prompts with clear responsibilities"
 - [Agents in Business Central – part 5 – Creating agent from code](../../../posts/bertverbeek-nl/1272.md) (community post): "explains how to create, configure, and register agents programmatically in Business Central using AL code"
 - [Agents in Business Central – part 6 – The conclusion](../../../posts/bertverbeek-nl/1290.md) (community post): "Agents built directly in Business Central with those created in Copilot Studio"
-- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../../posts/demiliani-com/17741.md) (community post): "AI agents in BC should solve specific bottlenecks with clear business outcomes"
+- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../../posts/demiliani-com/17741.md) (community post): "building AI agents for Business Central using a conference management scenario"
+- [Copilots & Agents for BC #8: who’s in charge here?](../../../posts/demiliani-com/17894.md) (community post): "Handing off customer requests between AI agents using Azure Logic Apps"
 - [Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It](../../../posts/katson-com/5614.md) (community post): "Custom agents in Business Central execute complex, reasoning-intensive tasks autonomously"
 - [Designing Agents for Business Central](../../../posts/kauffmann-nl/8436.md) (community post): "The Agent Design Experience in Business Central v27.4 is a sandbox tool"
+- [Directions EMEA 2026, Day 2: Cowork, Agentic Development and Fabric](../../../posts/thinkaboutit-be/8359.md) (community post): "agentic AL development with BCQuality for Business Central-specific knowledge"
+- [Copilot is agent-first, Claude Code is skill-first](../../../posts/tine-staric-net/https-tine-staric-net-blog-2026-copilot-to-claude-code--b9d049c181.md) (community post): "agent architecture; skill vs subagent; platform migration; claude code; copilot"
 - [Business Central 2025 wave 2 (BC27.4): Envision and design AI agents in Business Central (Custom Agent)](../../../posts/yzhums-com/70502.md) (community post): "build custom AI agents that turn natural language goals into actions"
 - [Business Central 2026 release wave 1 (BC28.2): Change AI models for agents in the UI](../../../posts/yzhums-com/74431.md) (community post): "agents use different AI models directly in the UI"
 - [What's New: Working with Instructions for Agents in Business Central](../../../videos/1IIlArcHpOY.md) (video): "Agent Instructions Framework; task execution; task chaining in agent workflows"

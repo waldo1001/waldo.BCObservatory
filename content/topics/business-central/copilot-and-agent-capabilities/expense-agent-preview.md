@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -139,28 +139,27 @@ links:
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241
     - post/thinkaboutit-be/8062
-    - post/thinkaboutit-be/8348
     - post/thinkaboutit-be/8393
     - post/thinkaboutit-be/8456
+    - post/thinkaboutit-be/8472
   guidelines: []
   changes:
+    - change/bcapps/10032
+    - change/bcapps/10386
+    - change/bcapps/10431
     - change/bcapps/10631
-    - change/bcapps/11040
-    - change/bcapps/11375
+    - change/bcapps/10670
     - change/bcapps/11740
     - change/bcapps/11909
     - change/bcapps/11955
+    - change/bcapps/11997
     - change/bcapps/12147
     - change/bcapps/12472
-    - change/bcapps/12514
     - change/bcapps/12539
-    - change/bcapps/12599
-    - change/bcapps/12763
-    - change/bcapps/12810
-    - change/bcapps/12821
     - change/bcapps/12882
     - change/bcapps/12910
     - change/bcapps/12985
+    - change/bcapps/13055
     - change/bcapps/13058
     - change/bcapps/13182
     - change/bcapps/13184
@@ -169,18 +168,31 @@ links:
     - change/bcapps/13499
     - change/bcapps/13504
     - change/bcapps/13569
-    - change/bcapps/13599
+    - change/bcapps/13587
+    - change/bcapps/13671
     - change/bcapps/13672
+    - change/bcapps/13673
+    - change/bcapps/13674
     - change/bcapps/13690
     - change/bcapps/13721
     - change/bcapps/13730
     - change/bcapps/13760
     - change/bcapps/13792
+    - change/bcapps/13910
+    - change/bcapps/13920
+    - change/bcapps/13925
+    - change/bcapps/13927
+    - change/bcapps/13978
     - change/bcapps/13992
+    - change/bcapps/14103
+    - change/bcapps/14136
+    - change/bcapps/14156
     - change/bcapps/14224
-    - change/bcapps/14314
+    - change/bcapps/14241
+    - change/bcapps/14344
     - change/bcapps/14389
     - change/bcapps/14405
+    - change/bcapps/14409
     - change/bcapps/14527
     - change/bcapps/14528
     - change/bcapps/14598
@@ -259,43 +271,55 @@ Start with the overview and the setup page if you are configuring the agent. End
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#10032 Fix Agent List and Agent Task List filter and refresh issues (AB#646062)](../../../changes/bcapps/10032.md) (code change): "Fixed filter visibility and refresh issues on Agent List and Agent Task List pages"
+- [#10386 [Agent Archiving] Prevent archived custom agents from being modified](../../../changes/bcapps/10386.md) (code change): "Archived custom agents can now be viewed for auditing but are protected from modification"
+- [#10431 [Agent Archiving] Fix broken reference links to archived agents and their tasks](../../../changes/bcapps/10431.md) (code change): "Reference links to archived agents and their tasks now open the Agent Card"
 - [#10631 Integration/main to releases 29.x 31a860b5](../../../changes/bcapps/10631.md) (code change): "Expense Agent gains policy evaluation tables, pages, enums and APIs"
-- [#11040 [Agent Archiving] Payables and Expense agent implementation for IAgentArchiving](../../../changes/bcapps/11040.md) (code change): "Payables and Expense agents now implement the IAgentArchiving interface"
-- [#11375 Obsolete GPT-5.5 chat and add GPT-5.6 Ceres deployments](../../../changes/bcapps/11375.md) (code change): "Sales Order Agent attachment extraction and item search now use them"
+- [#10670 Add Agent Task Log JSON export](../../../changes/bcapps/10670.md) (code change): "Agent Task Log now supports JSON export of selected rows with detailed context"
 - [#11740 Bug 636971: [Expense Agent] EA Scheduler Task table grows unbounded with no cleanup or UI visibility](../../../changes/bcapps/11740.md) (code change): "The Expense Agent now calls an existing cleanup function"
 - [#11909 Block guest users from managing Expense Agent](../../../changes/bcapps/11909.md) (code change): "Guest users and external administrators can no longer enable or disable Expense Agent"
-- [#11955 Slice 626975: [Expense Agent] Alternate approvers - Delegated/Substitutes (November '26)](../../../changes/bcapps/11955.md) (code change): "Expense Agent adds alternate approvers for expense approvals"
-- [#12147 Bugs/add corp card basics](../../../changes/bcapps/12147.md) (code change): "Corporate card functionality is added to the Expense Agent"
-- [#12472 Expense Agent Default VAT Setup fails in localized companies](../../../changes/bcapps/12472.md) (code change): "Expense Agent Default VAT Setup is corrected to work properly"
-- [#12514 Revert Expense API test re-enablement and consolidated fixes](../../../changes/bcapps/12514.md) (code change): "Fully reverts the earlier commit from #12325 that re-enabled Expense API tests"
+- [#11955 Slice 626975: [Expense Agent] Alternate approvers - Delegated/Substitutes (November '26)](../../../changes/bcapps/11955.md) (code change): "Expense Agent adds alternate approvers delegates and substitutes for expense approvals"
+- [#11997 Clarify Expense Agent Entra app permission checks](../../../changes/bcapps/11997.md) (code change): "Permission checks for the Expense Agent Entra app have been reordered"
+- [#12147 Bugs/add corp card basics](../../../changes/bcapps/12147.md) (code change): "Corporate card functionality is added to the Expense Agent enabling import matching and settlement"
+- [#12472 Expense Agent Default VAT Setup fails in localized companies](../../../changes/bcapps/12472.md) (code change): "Expense Agent Default VAT Setup is corrected to work properly in localized companies"
 - [#12539 Add Expense Agent consumption V2 and trial support](../../../changes/bcapps/12539.md) (code change): "Expense Agent adds a V2 consumption API and a 50-expense feature trial"
-- [#12599 [Master] - Slice 629913: [Expense Agent][VENDOR] Enforced background itemization required for approvals](../../../changes/bcapps/12599.md) (code change): "Policy-enforced itemization is required when an enabled policy with text applies"
-- [#12763 [Master] - Bug 654021: [Expense Agent] [Professional] Online: Creating Production - Setup Data Only Company with Delegated Admin access: "'IndirectInsert' permission on TableData 6913 'Expense Pmt Method" - 2610091420000495](../../../changes/bcapps/12763.md) (code change): "Expense Agent delegated admin partner entitlements are updated to grant"
-- [#12810 ExpenseAgent-CAUS-default-VAT-setup-fails](../../../changes/bcapps/12810.md) (code change): "Fixes the Expense Agent default VAT setup failing"
-- [#12821 [SOA] Copy manual task attachments to sales quotes](../../../changes/bcapps/12821.md) (code change): "Sales Order Agent now copies manual task attachments to sales quotes"
 - [#12882 [Master] - Bug 651169: [Expense Agent] Exchange rate date limitation](../../../changes/bcapps/12882.md) (code change): "Expense Agent now correctly handles exchange rate dates for transactions"
 - [#12910 [Master] - Bug 652243: [Expense Agent] Validate approval user email](../../../changes/bcapps/12910.md) (code change): "Expense Agent now validates the approval user email on the Expense User table"
 - [#12985 [Master] - Bug 654115: [Expense Agent] Cannot submit report with a non-refundable Employee Paid line: 'nothing to refund' blocks release, report stuck in draft](../../../changes/bcapps/12985.md) (code change): "expense reports with non-refundable employee paid lines couldn't be submitted"
+- [#13055 Pause the Sales Order Agent automatically in unattended companies](../../../changes/bcapps/13055.md) (code change): "Pause the Sales Order Agent automatically in unattended companies"
 - [#13058 Bug 656064: Expense Agent: Itemization table holds unrounded values, leading to rounding errors. Also missing currency code.](../../../changes/bcapps/13058.md) (code change): "Expense Agent: Itemization table holds unrounded values, leading to rounding errors"
-- [#13182 [Master] - Bug 656364: [Expense Agent] Add a View rules link below Enforce management rules](../../../changes/bcapps/13182.md) (code change): "A View rules link was added below the Enforce management rules setting"
-- [#13184 [29.x] - Bug 656485: [Expense Agent] Add a View rules link below Enforce management rules.](../../../changes/bcapps/13184.md) (code change): "A View rules link was added below the Enforce management rules setting"
-- [#13185 [Master] - Bug 656372: [Expense Agent] Fix itemization rounding and missing currency code.](../../../changes/bcapps/13185.md) (code change): "Fixes rounding of Expense Agent itemization amounts and a missing currency code"
+- [#13182 [Master] - Bug 656364: [Expense Agent] Add a View rules link below Enforce management rules](../../../changes/bcapps/13182.md) (code change): "Add a View rules link below Enforce management rules"
+- [#13184 [29.x] - Bug 656485: [Expense Agent] Add a View rules link below Enforce management rules.](../../../changes/bcapps/13184.md) (code change): "Add a View rules link below Enforce management rules"
+- [#13185 [Master] - Bug 656372: [Expense Agent] Fix itemization rounding and missing currency code.](../../../changes/bcapps/13185.md) (code change): "Fix itemization rounding and missing currency code"
 - [#13460 [Master] Fix Expense Agent account filters with special characters](../../../changes/bcapps/13460.md) (code change): "Expense Agent now properly handles G/L account lookups when account names"
 - [#13499 [Expense Agent] Defer per-diem policy invalidation until the parent line is saved](../../../changes/bcapps/13499.md) (code change): "Per-diem policy invalidation on expense report lines is deferred"
-- [#13504 Exposing-VAT-settings-on-category-card](../../../changes/bcapps/13504.md) (code change): "VAT settings are now exposed on the Expense Category Card page"
+- [#13504 Exposing-VAT-settings-on-category-card](../../../changes/bcapps/13504.md) (code change): "VAT settings are now exposed on the Expense Category Card"
 - [#13569 Update expense policy defaults, caption, and search terms](../../../changes/bcapps/13569.md) (code change): "new Expense Agent setups enable policy evaluation by default"
-- [#13599 [SOA] Setup can be saved while the agent remains inactive without warning](../../../changes/bcapps/13599.md) (code change): "Sales Order Agent setup page now shows a confirmation when saving an inactive agent"
+- [#13587 Update Corp Card manual selection](../../../changes/bcapps/13587.md) (code change): "Updates corporate card manual selection in the Expense Agent app"
+- [#13671 Expense Agent: configure posting groups per subcategory](../../../changes/bcapps/13671.md) (code change): "Expense subcategories can now override posting groups from their parent category"
 - [#13672 Expense Agent: expose VAT setup in configuration wizard](../../../changes/bcapps/13672.md) (code change): "Expense Agent Setup Wizard now exposes VAT configuration controls"
+- [#13673 Expose active expense approver and expense app navigation](../../../changes/bcapps/13673.md) (code change): "Expense Reports API now exposes activeApproverExpenseUserNo"
+- [#13674 Add expense interim approval controls, approval outcomes, and approver lookup](../../../changes/bcapps/13674.md) (code change): "Expense Agent now supports interim approval controls with explicit approval outcomes"
 - [#13690 [Main] - Bug 657870: [ExpenseAgent] Allow assigning interim approvers via API before expense reports are pending approval](../../../changes/bcapps/13690.md) (code change): "Interim approvers can now be assigned via API before an expense report is submitted"
-- [#13721 [Expense Agent] Create per diem line when approving travel requests with Per Diem Included](../../../changes/bcapps/13721.md) (code change): "Approving a Per Diem Included travel request adds a per diem line to each traveler's newly created expense report"
-- [#13730 [Expense Agent] Initialize missing vendor numbering after upgrade](../../../changes/bcapps/13730.md) (code change): "Initialize missing vendor number series for the Expense Agent"
-- [#13760 [Expense Agent] Allow receipt submission with unresolved VAT setup](../../../changes/bcapps/13760.md) (code change): "Expense Agent receipts can now be submitted and added to expense reports even when VAT accounting mappings are incomplete"
-- [#13792 [main] Add Is Feature Trial to legacy Expense Agent Consumption](../../../changes/bcapps/13792.md) (code change): "legacy Expense Agent Consumption table to restore schema parity"
+- [#13721 [Expense Agent] Create per diem line when approving travel requests with Per Diem Included](../../../changes/bcapps/13721.md) (code change): "When approving travel requests with Per Diem Included, the system now automatically creates"
+- [#13730 [Expense Agent] Initialize missing vendor numbering after upgrade](../../../changes/bcapps/13730.md) (code change): "A per-company upgrade initializes missing vendor number series for the Expense Agent"
+- [#13760 [Expense Agent] Allow receipt submission with unresolved VAT setup](../../../changes/bcapps/13760.md) (code change): "Expense Agent receipts can now be submitted and added to expense reports"
+- [#13792 [main] Add Is Feature Trial to legacy Expense Agent Consumption](../../../changes/bcapps/13792.md) (code change): "Added the missing Is Feature Trial Boolean field to the legacy Expense Agent Consumption"
+- [#13910 [Main] - Bug 657627: [Expense Agent] Expense User Card rejects manual approval setup with duplicate error](../../../changes/bcapps/13910.md) (code change): "Expense User Card now reuses an existing unassigned approval setup"
+- [#13920 [Main] - Bug 656559: Mileage: starting/ending point addresses over 50 characters fail to save on report lines (BC Text[50] limit not enforced)](../../../changes/bcapps/13920.md) (code change): "mileage starting and ending point addresses longer than 50 characters"
+- [#13925 [29x]-Bug 658773: Mileage: starting/ending point addresses over 50 characters fail to save on report lines (BC Text[50] limit not enforced)](../../../changes/bcapps/13925.md) (code change): "mileage starting and ending point addresses longer than 50 characters"
+- [#13927 [29.x]-Bug 658800: [Expense Agent] Expense User Card rejects manual approval setup with duplicate error](../../../changes/bcapps/13927.md) (code change): "Expense Agent where manually adding an approval setup"
+- [#13978 [Main] - Bug 658633: [Expense Agent] Limited self-approval cannot be combined with escalation to an unlimited approver](../../../changes/bcapps/13978.md) (code change): "approval handling in Expense Agent to allow limited self-approval"
 - [#13992 [29.x]-Bug 658942: [Expense Agent] Limited self-approval cannot be combined with escalation to an unlimited approver](../../../changes/bcapps/13992.md) (code change): "Limited self-approval now works correctly with escalation to unlimited approvers"
-- [#14224 Fix duplicate expense vendor numbers during receipt submission](../../../changes/bcapps/14224.md) (code change): "Expense vendor number assignment now skips occupied numbers"
-- [#14314 Update expense category and subcategory descriptions](../../../changes/bcapps/14314.md) (code change): "Expense category and subcategory descriptions are clarified"
+- [#14103 [Main] - Bug 656401: [Expense Agent] Canceling a posted expense report does not add an activity-history event](../../../changes/bcapps/14103.md) (code change): "Cancelling a posted expense report now adds a Canceled entry to its activity history"
+- [#14136 [Main] - Bug 659462: [Expense Agent] Add configurable rounding precision for partial-day per diem](../../../changes/bcapps/14136.md) (code change): "The Expense Agent now supports configurable rounding precision for partial-day per diem calculations"
+- [#14156 [Main] Expense Agent: fix paging of expense activity log API](../../../changes/bcapps/14156.md) (code change): "Expense Agent: fix paging of expense activity log API"
+- [#14224 Fix duplicate expense vendor numbers during receipt submission](../../../changes/bcapps/14224.md) (code change): "Fix duplicate expense vendor numbers during receipt submission"
+- [#14241 [Expense Agent] Fix corporate card data integrity](../../../changes/bcapps/14241.md) (code change): "Fix corporate card data integrity. Five corporate card"
+- [#14344 [SOA] Keep setup buffer current after instruction sync (AB#660003)](../../../changes/bcapps/14344.md) (code change): "SOA Setup timestamp helper now saves through the caller's buffer"
 - [#14389 [Main] - Slice 641538: [Expense Agent][VENDOR] Travel Request Approvals](../../../changes/bcapps/14389.md) (code change): "Expense Agent gains a travel request approval workflow"
-- [#14405 [Expense Agent] Renumber codeunits that collide with deprecated country apps](../../../changes/bcapps/14405.md) (code change): "Three Expense Agent codeunits are renumbered from 6913-6915 to 6923-6925"
+- [#14405 [Expense Agent] Renumber codeunits that collide with deprecated country apps](../../../changes/bcapps/14405.md) (code change): "Three Expense Agent codeunits are renumbered to avoid collisions"
+- [#14409 [Main] - Slice 638116: [Expense Agent][VENDOR] Adding interim approver to the workflow (January '27)](../../../changes/bcapps/14409.md) (code change): "Expense Agent workflow now supports configurable interim approvers"
 - [#14527 Don't reuse a Payables Agent user that has no permissions in the company](../../../changes/bcapps/14527.md) (code change): "Don't reuse a Payables Agent user that has no permissions"
 - [#14528 Deliverable 660629: [29.x] BCApps part of No Receipt expenses](../../../changes/bcapps/14528.md) (code change): "Expense Agent now allows users to submit expenses with missing original receipts"
 - [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../changes/bcapps/14598.md) (code change): "Corporate card transactions can now be added to expense reports"
@@ -309,9 +333,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15105 Bug 662975: [Expense Agent Bugbash] Use 'Lost Receipt' instead of 'No Receipt'](../../../changes/bcapps/15105.md) (code change): "Terminology in the Expense Agent has been updated to use 'Lost Receipt'"
 - [Expense Agent just got half as expensive, and you can now try it for free](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241.md) (community post): "Expense Agent pricing is cut in half to 25 Copilot Credits per receipt"
 - [Quick Tip: What’s in Business Central Update 28.4](../../../posts/thinkaboutit-be/8062.md) (community post): "Payables Agent known senders to skip redundant email classification"
-- [Directions EMEA 2026, Day 1: Copilot Moves from Answers to Actions](../../../posts/thinkaboutit-be/8348.md) (community post): "It also covers Business Skills, the Expense Agent and what AI interaction means"
 - [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?](../../../posts/thinkaboutit-be/8393.md) (community post): "Expense Agent for trip-based reports with interim approver support"
 - [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.2?](../../../posts/thinkaboutit-be/8456.md) (community post): "Expense Agent capabilities are now generally available: AI-driven approvals, automatic expense reports"
+- [Quick Tip: The Business Central Expense Agent is now generally available!](../../../posts/thinkaboutit-be/8472.md) (community post): "general availability of the Expense Agent for Business Central, now with travel request management"
 - [What's new in Expense Agent: Mobile App ( Preview) (2026 release wave 2)](../../../videos/4TE8uwIi91k.md) (video): "What's new in Expense Agent: Mobile App ( Preview)"
 - [Expense Agent: Finance Controlling (2026 release wave 1)](../../../videos/54uIhzZq3Os.md) (video): "Expense Agent: Finance Controlling (2026 release wave 1)"
 - [Expense Agent: Feedback (2026 release wave 1)](../../../videos/6rm45dSB6xg.md) (video): "Expense Agent: Feedback; agent; user experience; contextual feedback"

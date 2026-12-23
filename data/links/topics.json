@@ -362,18 +362,14 @@
     "change/al-go/2402": {
       "kind": "change",
       "key": "change/al-go/2402",
-      "hash": "2498ec1d686de26274b145e6e500485775a94836a9a8877d943c4fd168314a85",
+      "hash": "49405763911bb27d823d710638e0818e39758bd4e6fa2d6696d265c7866ab88e",
       "title": "#2402 Move Copilot review engine into AL-Go",
       "source": "al-go-prs",
-      "at": "2026-12-12T01:04:21.618Z",
+      "at": "2026-12-23T00:59:38.883Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/get-started",
-          "quote": "Move Copilot review engine into AL-Go"
-        },
-        {
-          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
-          "quote": "New SetupBCQuality action installs and filters the BCQuality plugin"
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "Move Copilot review engine into AL-Go. AL-Go gains a built-in Copilot pull request review"
         }
       ]
     },
@@ -403,10 +399,10 @@
     "change/al-go/2413": {
       "kind": "change",
       "key": "change/al-go/2413",
-      "hash": "7683e347ed2cc1aee5ffd4b36b98e768c9692ea9c8e6c945f63a6d82616d86b2",
+      "hash": "2bdae9b76e3d7df367d35f0d27726450b94f5729989fc7524e809ccd674ecc76",
       "title": "#2413 Only enable automatic Copilot review triggers when opted in",
       "source": "al-go-prs",
-      "at": "2026-11-13T00:57:19.570Z",
+      "at": "2026-12-23T00:59:38.883Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
@@ -836,14 +832,14 @@
     "change/bcapps/10032": {
       "kind": "change",
       "key": "change/bcapps/10032",
-      "hash": "3c66b64bd7afbc48e05bdaeceba47f1c04ad6738ab0fc8d110e30ea3acae78be",
+      "hash": "0b47e4d04d492e3dbdf5e1bcd4509caa872f3710c86b0b57babfb3df1168d14e",
       "title": "#10032 Fix Agent List and Agent Task List filter and refresh issues (AB#646062)",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:19.546Z",
+      "at": "2026-12-23T00:59:43.873Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
-          "quote": "Fixed filter visibility and refresh issues on Agent List and Agent Task List"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Fixed filter visibility and refresh issues on Agent List and Agent Task List pages"
         }
       ]
     },
@@ -1816,14 +1812,14 @@
     "change/bcapps/10205": {
       "kind": "change",
       "key": "change/bcapps/10205",
-      "hash": "67fa63503f375d02829a81050265af97f6d5f47b69485763b33225681314ed27",
+      "hash": "7f39a03236b21c8edd03b6043aa03f0c465e274a0da852355aea48f6bcf48bf1",
       "title": "#10205 Deprecate Text Completion API in AI SDK (work item 621038)",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:19.546Z",
+      "at": "2026-12-23T00:59:43.873Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "Text Completion API in the Azure OpenAI AI module is marked obsolete"
+          "topic": "topic/dev-itpro/integration-with-ai",
+          "quote": "The Text Completion API in the Azure OpenAI AI module is marked obsolete"
         }
       ]
     },
@@ -2847,13 +2843,13 @@
     "change/bcapps/10386": {
       "kind": "change",
       "key": "change/bcapps/10386",
-      "hash": "8965650ec464156b830c90217b3f9c599e1a7d19401c5ed7069fb804b4f62249",
+      "hash": "2d616c62813c01919cfe5451a6ab98be6c1c746c5ff0cb2c52334c4f2b41af39",
       "title": "#10386 [Agent Archiving] Prevent archived custom agents from being modified",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:19.546Z",
+      "at": "2026-12-23T00:59:43.873Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
           "quote": "Archived custom agents can now be viewed for auditing but are protected from modification"
         }
       ]
@@ -2911,10 +2907,10 @@
     "change/bcapps/10409": {
       "kind": "change",
       "key": "change/bcapps/10409",
-      "hash": "1c0a88bfe3ad5091fbf9c73d76eff91f60831fb49019b8c05a666841157d9b2a",
+      "hash": "d047ed59cf7ba5825d8961425fedb4bde4a4fb5e776d15c098e326a523ef0b2e",
       "title": "#10409 Shopify Copilot Tax Matching Agent: human-in-the-loop review + tests (stack 3/3)",
       "source": "bcapps-prs",
-      "at": "2026-11-26T01:01:53.020Z",
+      "at": "2026-12-23T00:59:43.873Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/shopify-tax-matching-preview",
@@ -3059,14 +3055,14 @@
     "change/bcapps/10431": {
       "kind": "change",
       "key": "change/bcapps/10431",
-      "hash": "75a2c62264ee39f2d1fdc739c3ea25702fed81a75f5e2bba9db5ca5bf8de20e6",
+      "hash": "306ed60475280abe1771f2c29ced403bfb13b923a2241e0a8add349d7cfff6a7",
       "title": "#10431 [Agent Archiving] Fix broken reference links to archived agents and their tasks",
       "source": "bcapps-prs",
-      "at": "2026-11-26T01:01:53.020Z",
+      "at": "2026-12-23T00:59:43.873Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "Links to an archived agent now open the Agent Card"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Reference links to archived agents and their tasks now open the Agent Card"
         }
       ]
     },
@@ -4122,13 +4118,13 @@
     "change/bcapps/10670": {
       "kind": "change",
       "key": "change/bcapps/10670",
-      "hash": "71064473afebe7103cc29d3791914c1e0609e72dc5058b4c5784c09dabcddaab",
+      "hash": "87f5a661d7cba047a855780ff9bef5a027b1f8809620ba2423a3313797e1b78c",
       "title": "#10670 Add Agent Task Log JSON export",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:19.546Z",
+      "at": "2026-12-23T00:59:43.873Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
           "quote": "Agent Task Log now supports JSON export of selected rows with detailed context"
         }
       ]
@@ -5241,13 +5237,13 @@
     "change/bcapps/11040": {
       "kind": "change",
       "key": "change/bcapps/11040",
-      "hash": "4da925a30369695d0af41c3cfabb69bfb9ea7b5d86963ace38fccf1560159d12",
+      "hash": "3262896f39281d2262de26aa939e2e4dc1bcffdd7557b9b5b3ea57fba9f66435",
       "title": "#11040 [Agent Archiving] Payables and Expense agent implementation for IAgentArchiving",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:20.819Z",
+      "at": "2026-12-23T00:59:43.713Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
           "quote": "Payables and Expense agents now implement the IAgentArchiving interface"
         }
       ]
@@ -5329,14 +5325,14 @@
     "change/bcapps/11073": {
       "kind": "change",
       "key": "change/bcapps/11073",
-      "hash": "985038a16dc040b631d92c39524409498b93771ce39dfeaaa6f120ec2a3cee04",
+      "hash": "3501f7fd14341e2696af24778ea58e384a16bb073628291867898a0a73917bd2",
       "title": "#11073 Validate image content before sending to Computer Vision",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:20.819Z",
+      "at": "2026-12-23T00:59:43.713Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "Image Analysis Management now validates image content before sending to Computer Vision"
+          "quote": "Image Analysis Management now validates image content before sending to Computer Vision endpoints"
         }
       ]
     },
@@ -5779,10 +5775,10 @@
     "change/bcapps/11204": {
       "kind": "change",
       "key": "change/bcapps/11204",
-      "hash": "86e5077006db5ca4832418e304236704f98b440ff7a1cdb471c3779c8644f31e",
+      "hash": "4d214b69b4858e0ab6eaf750cbbd223da45fa5bf3c0646b6836e5695f59a5ecf",
       "title": "#11204 Chat v2 privacy notice behavior changed to not auto agree for Eval companies",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:20.819Z",
+      "at": "2026-12-23T00:59:43.713Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr",
@@ -6353,13 +6349,13 @@
     "change/bcapps/11375": {
       "kind": "change",
       "key": "change/bcapps/11375",
-      "hash": "0b34dd036f2f5ddf9b3c6fa3aef8497af66f045d80c404e08d92171e82a927d8",
+      "hash": "40c7558b280e875f09c46aed2ccdf1efaab9fb8793fb1bf4b242584b557b1641",
       "title": "#11375 Obsolete GPT-5.5 chat and add GPT-5.6 Ceres deployments",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:20.819Z",
+      "at": "2026-12-23T00:59:43.713Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
           "quote": "Sales Order Agent attachment extraction and item search now use them"
         }
       ]
@@ -7487,10 +7483,10 @@
     "change/bcapps/11740": {
       "kind": "change",
       "key": "change/bcapps/11740",
-      "hash": "5f3f1ab697658d95337a91639f86a9890a20a7970e3d5d72dedf424d4d8819b1",
+      "hash": "d3a204b18c1c1f300a97c63b7d81477361b92f95c80c70af8dae90cba26afa41",
       "title": "#11740 Bug 636971: [Expense Agent] EA Scheduler Task table grows unbounded with no cleanup or UI visibility",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:20.819Z",
+      "at": "2026-12-23T00:59:43.713Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
@@ -7936,10 +7932,10 @@
     "change/bcapps/11909": {
       "kind": "change",
       "key": "change/bcapps/11909",
-      "hash": "2782cf899776bde745efe48e94c789a0ac94838e2c9752d5bc33497c54dc39b2",
+      "hash": "ad36144a3d4da3e4a80de51b65b1de0312649e4916795399f968908488b1f007",
       "title": "#11909 Block guest users from managing Expense Agent",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:20.819Z",
+      "at": "2026-12-23T00:59:43.713Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
@@ -8043,14 +8039,14 @@
     "change/bcapps/11955": {
       "kind": "change",
       "key": "change/bcapps/11955",
-      "hash": "7ea8d4fec871ff4e21e56c6ec87e8e3eb736bfbcb776f70556585c6fd17f6fa4",
+      "hash": "871df67d093c9b70dcfe388079dee0075056a0ebfa2b7453134716adc21dee5f",
       "title": "#11955 Slice 626975: [Expense Agent] Alternate approvers - Delegated/Substitutes (November '26)",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:24.247Z",
+      "at": "2026-12-23T00:59:44.872Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Expense Agent adds alternate approvers for expense approvals"
+          "quote": "Expense Agent adds alternate approvers delegates and substitutes for expense approvals"
         }
       ]
     },
@@ -8205,14 +8201,14 @@
     "change/bcapps/11997": {
       "kind": "change",
       "key": "change/bcapps/11997",
-      "hash": "c65b13a783a577328bfe9aa7551f636b6cdafce0d40ec7b606de508a7dec8aa6",
+      "hash": "e69becda368c66d5d97f9596343519520b9d1772d9a37e19ac46777ff00ae91e",
       "title": "#11997 Clarify Expense Agent Entra app permission checks",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:24.247Z",
+      "at": "2026-12-23T00:59:44.872Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
-          "quote": "Permission checks for the Expense Agent Entra app"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Permission checks for the Expense Agent Entra app have been reordered"
         }
       ]
     },
@@ -8740,14 +8736,14 @@
     "change/bcapps/12147": {
       "kind": "change",
       "key": "change/bcapps/12147",
-      "hash": "cb4e1d3e603952e0e1ff47b4b29d74c5a3aab6a341a70848ca8461b87616fb05",
+      "hash": "6b2b5c54eca108d88478d97aa6c66fd621bfecebfe07e5bc4f7525f0492259e7",
       "title": "#12147 Bugs/add corp card basics",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:24.247Z",
+      "at": "2026-12-23T00:59:44.872Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Corporate card functionality is added to the Expense Agent"
+          "quote": "Corporate card functionality is added to the Expense Agent enabling import matching and settlement"
         }
       ]
     },
@@ -9469,14 +9465,14 @@
     "change/bcapps/12428": {
       "kind": "change",
       "key": "change/bcapps/12428",
-      "hash": "0e150d0db25b7fb2ac308b6e85de72b2b0154388a9f0e14c34352d4e063364ec",
+      "hash": "f4613ed32d2738edcceddc1f121a7f1a69c60fafa3f2a55be6e782f9857b2ad8",
       "title": "#12428 Add Copilot feature trial interface",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:24.247Z",
+      "at": "2026-12-23T00:59:44.872Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "Added a public Copilot feature trial interface to System Application"
+          "quote": "Added a public Copilot feature trial interface to System Application enabling applications to initiate trials"
         }
       ]
     },
@@ -9664,14 +9660,14 @@
     "change/bcapps/12472": {
       "kind": "change",
       "key": "change/bcapps/12472",
-      "hash": "563383b14c0f2f377ce7e54b0c4265fecddc68a761f3848e69cccdc21d3fd7e0",
+      "hash": "87a6c7f11af54b6504c02fea69ccb84fe4ff1b791a939d3809c48cbe8bbce8b4",
       "title": "#12472 Expense Agent Default VAT Setup fails in localized companies",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:24.247Z",
+      "at": "2026-12-23T00:59:44.872Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Expense Agent Default VAT Setup is corrected to work properly"
+          "quote": "Expense Agent Default VAT Setup is corrected to work properly in localized companies"
         }
       ]
     },
@@ -9720,16 +9716,11 @@
     "change/bcapps/12514": {
       "kind": "change",
       "key": "change/bcapps/12514",
-      "hash": "bdfb0460dcda9a4c6b894171f38ffedb1ce3ec3cfa6b6f5f4d928eab455ab62f",
+      "hash": "7e7dcca9bd834d38132f806a5390da82c31882dbff9675ea814590e7b1fae661",
       "title": "#12514 Revert Expense API test re-enablement and consolidated fixes",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:24.247Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Fully reverts the earlier commit from #12325 that re-enabled Expense API tests"
-        }
-      ]
+      "at": "2026-12-23T00:59:44.872Z",
+      "matches": []
     },
     "change/bcapps/12516": {
       "kind": "change",
@@ -9831,18 +9822,14 @@
     "change/bcapps/12539": {
       "kind": "change",
       "key": "change/bcapps/12539",
-      "hash": "77fd3ed88437931eeff4717233c8c957e4e6e951acbff5ad77c0a70f9204b286",
+      "hash": "8cd52f2f0542085a367372e97f3db9505da98cbeb045e86a7f05133943ba6923",
       "title": "#12539 Add Expense Agent consumption V2 and trial support",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:28.064Z",
+      "at": "2026-12-23T00:59:47.059Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
           "quote": "Expense Agent adds a V2 consumption API and a 50-expense feature trial"
-        },
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
-          "quote": "Trial status shown in billing overview and remaining free expenses"
         }
       ]
     },
@@ -9894,22 +9881,14 @@
     "change/bcapps/12544": {
       "kind": "change",
       "key": "change/bcapps/12544",
-      "hash": "010583b24dce019a1b22586da9bdbfe4d8b5d2c6bcea465cd5a307de58cf6860",
+      "hash": "91be1a0a4a418392aa0fc4130ae63406d1ceaf8e797f29af9e36fbfa2b350079",
       "title": "#12544 Slice 626931: [Expense Agent] Lost receipt workflow and document creation (November '26)",
       "source": "bcapps-prs",
-      "at": "2026-11-23T00:54:55.380Z",
+      "at": "2026-12-23T00:59:47.059Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
-          "quote": "The Expense Agent now allows users to submit expenses without a receipt"
-        },
-        {
           "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
-          "quote": "selecting a 'No Receipt' option, which generates a standardized document"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/expense-management-preview/understand-expense-agent",
-          "quote": "Expense Agent now allows users to submit expenses without a receipt by selecting"
+          "quote": "The Expense Agent now allows users to submit expenses without a receipt"
         }
       ]
     },
@@ -10085,18 +10064,14 @@
     "change/bcapps/12599": {
       "kind": "change",
       "key": "change/bcapps/12599",
-      "hash": "679235502b42db21a25a95f6943547dd15488f3623f8b8224db779d6bfe809a8",
+      "hash": "62b6ee00bdbbbe7415f21ea0d8c9a76f78dd98bf5a165318d4432500b7b52304",
       "title": "#12599 [Master] - Slice 629913: [Expense Agent][VENDOR] Enforced background itemization required for approvals",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:28.064Z",
+      "at": "2026-12-23T00:59:47.059Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/expense-management-preview/understand-expense-agent",
-          "quote": "Expense Agent now requires itemization when an enabled Expense Policy"
-        },
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Policy-enforced itemization is required when an enabled policy with text applies"
+          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
+          "quote": "Expense Agent now requires itemization when an enabled Expense Policy applies"
         }
       ]
     },
@@ -10289,13 +10264,13 @@
     "change/bcapps/12670": {
       "kind": "change",
       "key": "change/bcapps/12670",
-      "hash": "976f3f39d922e8fdf63288d0fb6ec2246b388e5b8d134aabe76e39e546370885",
+      "hash": "68d757e2e7247c3d6c8b44fd41c978b28b435e325c5d3d6835e664999e36dae4",
       "title": "#12670 [Master] - Slice 580818: [Expense Management][VENDOR] Role Centers updates 💸",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:28.064Z",
+      "at": "2026-12-23T00:59:47.059Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/expense-management-preview/understand-expense-agent",
+          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
           "quote": "Expense Management role centers now display activity cues showing expense report statuses"
         }
       ]
@@ -10553,18 +10528,14 @@
     "change/bcapps/12763": {
       "kind": "change",
       "key": "change/bcapps/12763",
-      "hash": "0f332c426aef6e64567c49b1af3aaf6628f4a07103b8f24e39e81f283efb3ca3",
+      "hash": "545d16b3a4a7901d4b44d1a77752dd1d2c99138e1b5317c5cc28d2b2465ed48b",
       "title": "#12763 [Master] - Bug 654021: [Expense Agent] [Professional] Online: Creating Production - Setup Data Only Company with Delegated Admin access: \"'IndirectInsert' permission on TableData 6913 'Expense Pmt Method\" - 2610091420000495",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:28.064Z",
+      "at": "2026-12-23T00:59:47.059Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Expense Agent delegated admin partner entitlements are updated to grant"
-        },
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
-          "quote": "Permission level changed from 'Expense Mgmt. Read' to 'Expense Mgmt. Admin'"
+          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
+          "quote": "Expense Agent delegated admin partner entitlements are updated to grant Expense Management Admin"
         }
       ]
     },
@@ -10686,18 +10657,14 @@
     "change/bcapps/12810": {
       "kind": "change",
       "key": "change/bcapps/12810",
-      "hash": "087fb137f255a76e5d570ffa95571ac74835acf83b634afa6db3bfa246d55d2a",
+      "hash": "4457b8aa2a69a20f0ade1630470bd50a16de10ce240a7bd06215be4e01af30f8",
       "title": "#12810 ExpenseAgent-CAUS-default-VAT-setup-fails",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:28.064Z",
+      "at": "2026-12-23T00:59:47.059Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
           "quote": "Fixes the Expense Agent default VAT setup failing"
-        },
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
-          "quote": "Changes the Create Expense VAT Rates codeunit and the Expense Agent Setup table"
         }
       ]
     },
@@ -10732,22 +10699,27 @@
     "change/bcapps/12817": {
       "kind": "change",
       "key": "change/bcapps/12817",
-      "hash": "7945ca87ccc8a07c9ebf666d8103113a65081eecb5c0b93bf9a06a3e380db97e",
+      "hash": "f265561a0d7cb396ec829bb353498f941b6508289eb1a048623aba6eb4c2c11e",
       "title": "#12817 [SOA] Use company display name in default email signature",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:28.064Z",
-      "matches": []
+      "at": "2026-12-23T00:59:46.278Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
+          "quote": "Sales Order Agent now uses company display name instead of internal company identifier"
+        }
+      ]
     },
     "change/bcapps/12821": {
       "kind": "change",
       "key": "change/bcapps/12821",
-      "hash": "202d5a6c8a11e87ea05a3be8d2cc300540db6c60ce8563dbe51d049c250e0991",
+      "hash": "d469265924d59bcfe2f6bbf724a2625be66dde73307382dffa2a82cc241aa448",
       "title": "#12821 [SOA] Copy manual task attachments to sales quotes",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:26.716Z",
+      "at": "2026-12-23T00:59:46.278Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
           "quote": "Sales Order Agent now copies manual task attachments to sales quotes"
         }
       ]
@@ -10855,10 +10827,10 @@
     "change/bcapps/12882": {
       "kind": "change",
       "key": "change/bcapps/12882",
-      "hash": "f835c39fbb0823faa878f48d1e064b09bee8d88fff926c64fb5601a2a5a32321",
+      "hash": "018c50447458f954d7d1aedd5a930f5db189de01315bd1d998824c8a72e26585",
       "title": "#12882 [Master] - Bug 651169: [Expense Agent] Exchange rate date limitation",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:26.716Z",
+      "at": "2026-12-23T00:59:46.278Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
@@ -10869,14 +10841,14 @@
     "change/bcapps/12894": {
       "kind": "change",
       "key": "change/bcapps/12894",
-      "hash": "59acd5e5b3fdbac9841a506bb08068c06825681e28740b204ca2ef0f2f7fe8b7",
+      "hash": "5e0b3603c47f453de28fe5a3502d97afdb13a5839279b2691f502915f3def2cb",
       "title": "#12894 [PayablesAgent] Add support for credit memos, recognised from the PDF and applied to the original invoice",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:26.716Z",
+      "at": "2026-12-23T00:59:46.278Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities",
-          "quote": "The Payables Agent now recognizes vendor credit notes in PDFs"
+          "quote": "Payables Agent now recognizes vendor credit notes in PDFs"
         }
       ]
     },
@@ -10897,10 +10869,10 @@
     "change/bcapps/12910": {
       "kind": "change",
       "key": "change/bcapps/12910",
-      "hash": "8b4c66602490ed1f4133098ba94051baceb4b7d238b176e610a7f3cdad3437fd",
+      "hash": "1b42e4490a7fbfbb371bcaeb82dae6412396775a72a1a7da498cc19840106766",
       "title": "#12910 [Master] - Bug 652243: [Expense Agent] Validate approval user email",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:26.716Z",
+      "at": "2026-12-23T00:59:46.278Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
@@ -11073,10 +11045,10 @@
     "change/bcapps/12985": {
       "kind": "change",
       "key": "change/bcapps/12985",
-      "hash": "2748fa5c9a052a5704f3552a022682a4e9b2b56e84cc89b36254265fee073071",
+      "hash": "84d4507d7a7c23b73f3c5107785de6c1d2cd3c8230fc1dc4893e71be18fa13eb",
       "title": "#12985 [Master] - Bug 654115: [Expense Agent] Cannot submit report with a non-refundable Employee Paid line: 'nothing to refund' blocks release, report stuck in draft",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:26.716Z",
+      "at": "2026-12-23T00:59:46.278Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
@@ -11195,6 +11167,20 @@
       "at": "2026-12-20T00:37:57.617Z",
       "matches": []
     },
+    "change/bcapps/13055": {
+      "kind": "change",
+      "key": "change/bcapps/13055",
+      "hash": "cc2dd556c38bf2ab81ee2c9fe96e40a42fe8137be81b832fe7bc6459055980ed",
+      "title": "#13055  Pause the Sales Order Agent automatically in unattended companies",
+      "source": "bcapps-prs",
+      "at": "2026-12-23T00:59:45.232Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Pause the Sales Order Agent automatically in unattended companies"
+        }
+      ]
+    },
     "change/bcapps/13056": {
       "kind": "change",
       "key": "change/bcapps/13056",
@@ -11216,10 +11202,10 @@
     "change/bcapps/13058": {
       "kind": "change",
       "key": "change/bcapps/13058",
-      "hash": "a3d3635757f4ac5af8f1c0c4419c6523ed9c1f8e4d1ea43054fa2c1378ee6719",
+      "hash": "f82a8afad5ce9984d91b4706969520381f1d5c60d6f55cd068fca8ee3de90588",
       "title": "#13058 Bug 656064: Expense Agent: Itemization table holds unrounded values, leading to rounding errors. Also missing currency code.",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:26.716Z",
+      "at": "2026-12-23T00:59:45.232Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
@@ -11521,10 +11507,10 @@
     "change/bcapps/13172": {
       "kind": "change",
       "key": "change/bcapps/13172",
-      "hash": "3f8871940a1cfee8594d7cb8daceb65eb5751ba17ce36b59a66755c9de401440",
+      "hash": "92373c1af7738750aa570e669e012a66da55d9f6a637f81f34efa1c0d6097419",
       "title": "#13172 Export structured AI eval run data",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:25.602Z",
+      "at": "2026-12-23T00:59:45.232Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central/test-copilot-capability-in-al",
@@ -11549,14 +11535,14 @@
     "change/bcapps/13182": {
       "kind": "change",
       "key": "change/bcapps/13182",
-      "hash": "ed8b950d06966f0f4d0bb801a04625fb255056966f7ea8a0ffc4886b7d2c9e39",
+      "hash": "b099325a1e7411d7ded54cf214156568282d0900b699d9eb835a0e09182f45ba",
       "title": "#13182 [Master] - Bug 656364: [Expense Agent] Add a View rules link below Enforce management rules",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:25.602Z",
+      "at": "2026-12-23T00:59:45.232Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "A View rules link was added below the Enforce management rules setting"
+          "quote": "Add a View rules link below Enforce management rules"
         }
       ]
     },
@@ -11585,28 +11571,28 @@
     "change/bcapps/13184": {
       "kind": "change",
       "key": "change/bcapps/13184",
-      "hash": "f7e0bdb658250b5001523c06a8d6df82208ca373a90de93f4ffcb5d4022ec07c",
+      "hash": "77e5a2f108df31718cff18be76aa28faa500c4a90b0abe604f5e2a85392fdcdb",
       "title": "#13184  [29.x] - Bug 656485: [Expense Agent] Add a View rules link below Enforce management rules.",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:25.602Z",
+      "at": "2026-12-23T00:59:45.232Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "A View rules link was added below the Enforce management rules setting"
+          "quote": "Add a View rules link below Enforce management rules"
         }
       ]
     },
     "change/bcapps/13185": {
       "kind": "change",
       "key": "change/bcapps/13185",
-      "hash": "d32d92624e1f0a23d6b663b9ecbbe089b20d4b3b833f5b2dd5b44a72c0f4e7aa",
+      "hash": "7805a74c26b3ed5d81fe4a52920c2e3b8c83701e37bd5561bca9e8b6d9fc8db9",
       "title": "#13185 [Master] - Bug 656372: [Expense Agent] Fix itemization rounding and missing currency code.",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:25.602Z",
+      "at": "2026-12-23T00:59:45.232Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Fixes rounding of Expense Agent itemization amounts and a missing currency code"
+          "quote": "Fix itemization rounding and missing currency code"
         }
       ]
     },
@@ -11911,16 +11897,11 @@
     "change/bcapps/13259": {
       "kind": "change",
       "key": "change/bcapps/13259",
-      "hash": "8347ae1a21e249105f583a51bb69e3c017e4442cc1118e27e354706f621ce8cf",
+      "hash": "23a948967bfcae8f780af882b46aab67d8a86b26cb01a381e476062a3c2a7187",
       "title": "#13259 Protect from runtime error if Item Availability looses date filter",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:25.602Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities",
-          "quote": "The Sales Order Agent's multi-item availability page now guards against runtime errors"
-        }
-      ]
+      "at": "2026-12-23T00:59:51.604Z",
+      "matches": []
     },
     "change/bcapps/13261": {
       "kind": "change",
@@ -12059,16 +12040,11 @@
     "change/bcapps/13307": {
       "kind": "change",
       "key": "change/bcapps/13307",
-      "hash": "e0edab0da07f5376d832bbc9e7965c20bfdc0b5ba88b519f80dab947934f6e7a",
+      "hash": "b53485ac30695e36ba242f1e9c5fd45976a3d3db1b46e80e34ca8cf7904f2bda",
       "title": "#13307 [SOA] Clear stale pricing notifications on item availability refresh",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:25.602Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities",
-          "quote": "Sales Order Agent now clears stale pricing-error notifications when refreshing"
-        }
-      ]
+      "at": "2026-12-23T00:59:51.604Z",
+      "matches": []
     },
     "change/bcapps/13310": {
       "kind": "change",
@@ -12289,14 +12265,14 @@
     "change/bcapps/13361": {
       "kind": "change",
       "key": "change/bcapps/13361",
-      "hash": "7abff409998e876725873048ab50aa6d234df99a8569809dbd624cce2080cd49",
+      "hash": "93bdb45527abbcd49804a5bc95d95e35eb210bdd9cc978af675a8506d3279b05",
       "title": "#13361 Foundation for Payables Agent V2.0",
       "source": "bcapps-prs",
-      "at": "2026-11-16T00:55:34.926Z",
+      "at": "2026-12-23T00:59:51.604Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/payables-agent",
-          "quote": "Payables Agent v2.0, a rewrite in which the agent works directly on purchase invoices"
+          "quote": "Lays the foundation for Payables Agent v2.0, a rewrite in which the agent"
         }
       ]
     },
@@ -12571,10 +12547,10 @@
     "change/bcapps/13460": {
       "kind": "change",
       "key": "change/bcapps/13460",
-      "hash": "e23cda1b45291ea6b84ca0dde98488bc1ff28a91540f7d5c2c14654b87a9bfa2",
+      "hash": "f0d69f5f199c4011177e3d9b1eff26a93da5c6d8594bf32ff86670d217084a36",
       "title": "#13460 [Master] Fix Expense Agent account filters with special characters",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:25.744Z",
+      "at": "2026-12-23T00:59:51.604Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
@@ -12617,16 +12593,11 @@
     "change/bcapps/13469": {
       "kind": "change",
       "key": "change/bcapps/13469",
-      "hash": "b44c9b79799531b4ffbac70d98eafc912abb0989cc7d11543e21cfc0aec607c3",
+      "hash": "b693ddc5e3a50ee79e581d5e006b481e09aafbb3f20e32f298b7027a6cbacd0e",
       "title": "#13469 [SOA] Do not show duplicate-contact notification on outgoing email",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:25.744Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities",
-          "quote": "Sales Order Agent no longer displays the duplicate-contact notification"
-        }
-      ]
+      "at": "2026-12-23T00:59:51.604Z",
+      "matches": []
     },
     "change/bcapps/13472": {
       "kind": "change",
@@ -12742,24 +12713,19 @@
     "change/bcapps/13495": {
       "kind": "change",
       "key": "change/bcapps/13495",
-      "hash": "7c605a9ee8218cc2c3c0e1d013752f87bdffff883b404c24328c1c5d9f99d9df",
+      "hash": "a50e862ae5a047ca66c2bbad0f2c042c5ea3faadfdfa934c2ed8e36aa7147c79",
       "title": "#13495 Migrate SOA auxiliary calls to GPT-5.6 and refine date-filter handling",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:25.744Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities",
-          "quote": "Sales Order Agent now uses GPT-5.6 Ceres instead of GPT-4.1"
-        }
-      ]
+      "at": "2026-12-23T00:59:51.604Z",
+      "matches": []
     },
     "change/bcapps/13499": {
       "kind": "change",
       "key": "change/bcapps/13499",
-      "hash": "8e32bb16087921902f499181152ca2c411847ece8fcbc00dfecd1d8d4e02e453",
+      "hash": "7559549750b960ac4051a0b6adb645cb9675b58a4ae679af9d180597d5b7b1e8",
       "title": "#13499 [Expense Agent] Defer per-diem policy invalidation until the parent line is saved",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:25.744Z",
+      "at": "2026-12-23T00:59:49.319Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
@@ -12784,14 +12750,14 @@
     "change/bcapps/13504": {
       "kind": "change",
       "key": "change/bcapps/13504",
-      "hash": "f1a74b5a7190d3732e26187faf9f102e69d1455a97fdb41895cb94a94606804f",
+      "hash": "04fe2fbcf63c57a5a0e0747e5e7ef7f8159335a1e97b07ff00b59734f29bb285",
       "title": "#13504 Exposing-VAT-settings-on-category-card",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:25.744Z",
+      "at": "2026-12-23T00:59:49.319Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "VAT settings are now exposed on the Expense Category Card page"
+          "quote": "VAT settings are now exposed on the Expense Category Card"
         }
       ]
     },
@@ -12954,10 +12920,10 @@
     "change/bcapps/13569": {
       "kind": "change",
       "key": "change/bcapps/13569",
-      "hash": "d3d8a5879f0690b0b748fb5b2ef38483e4d49bb98afe9cbe16ca93305ab8d99e",
+      "hash": "0855fbba6fd85f319483c6bd9ebece846e888a3b87b8c3e1f942a33506a10b4a",
       "title": "#13569 Update expense policy defaults, caption, and search terms",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:25.744Z",
+      "at": "2026-12-23T00:59:49.319Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
@@ -13010,14 +12976,18 @@
     "change/bcapps/13587": {
       "kind": "change",
       "key": "change/bcapps/13587",
-      "hash": "37894755f7e28a703d0069aa9ee51e3e2c0b9c1085c87985c142835d95888788",
+      "hash": "75861cf7580fedff893413df581e1a3d733cce60e975347baaeb89c3827cae87",
       "title": "#13587 Update Corp Card manual selection",
       "source": "bcapps-prs",
-      "at": "2026-11-19T00:54:43.994Z",
+      "at": "2026-12-23T00:59:49.319Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
           "quote": "Updates corporate card manual selection in the Expense Agent app"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/work-with-the-chart-of-accounts-and-gene",
+          "quote": "New queries for report and posted report card displays"
         }
       ]
     },
@@ -13038,14 +13008,14 @@
     "change/bcapps/13599": {
       "kind": "change",
       "key": "change/bcapps/13599",
-      "hash": "9863022852a73a8d7323faac4d0605dd087086429308dcedbd44f1abd09534d6",
+      "hash": "db9f6ca53a1c8417730b223bfc8c0ffa4b14534c254373a8b0f9b9e45c280e77",
       "title": "#13599 [SOA] Setup can be saved while the agent remains inactive without warning",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:29.193Z",
+      "at": "2026-12-23T00:59:49.319Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Sales Order Agent setup page now shows a confirmation when saving an inactive agent"
+          "topic": "topic/business-central/copilot-and-agent-capabilities",
+          "quote": "Sales Order Agent setup page now shows a confirmation when saving"
         }
       ]
     },
@@ -13265,13 +13235,13 @@
     "change/bcapps/13671": {
       "kind": "change",
       "key": "change/bcapps/13671",
-      "hash": "fad3af2b30df0aff37a026aafc232ea40a713d404e07b3b772311c39d08c4bc0",
+      "hash": "6e38c3b9f2111750ce97a0132abebde40458ac61d9cd0f6aa656f9015ea6aefb",
       "title": "#13671 Expense Agent: configure posting groups per subcategory",
       "source": "bcapps-prs",
-      "at": "2026-11-30T00:44:22.174Z",
+      "at": "2026-12-23T00:59:49.319Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
           "quote": "Expense subcategories can now override posting groups from their parent category"
         }
       ]
@@ -13279,10 +13249,10 @@
     "change/bcapps/13672": {
       "kind": "change",
       "key": "change/bcapps/13672",
-      "hash": "afd488722c4fab7e1c71bbdb6def7ed55851e873fb86b8429b9bd48414622a32",
+      "hash": "c64eda77289a03a787ed4e5df43d5cd421ce0bfdb02bec1b4d5a9aff03bfbf05",
       "title": "#13672 Expense Agent: expose VAT setup in configuration wizard",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:29.193Z",
+      "at": "2026-12-23T00:59:51.684Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
@@ -13293,27 +13263,27 @@
     "change/bcapps/13673": {
       "kind": "change",
       "key": "change/bcapps/13673",
-      "hash": "2c25c6eaa7d5b2b6770cb3cfedb0da8dfe0bbe164ef0d00019c51de9b4c1da76",
+      "hash": "957c526b04f681157c64f4c7fa897ee8b295cffab840f8558b6c3f2b26a1b5e2",
       "title": "#13673 Expose active expense approver and expense app navigation",
       "source": "bcapps-prs",
-      "at": "2026-11-26T01:01:53.020Z",
+      "at": "2026-12-23T00:59:51.684Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
-          "quote": "The Expense Reports API now exposes activeApproverExpenseUserNo"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Expense Reports API now exposes activeApproverExpenseUserNo"
         }
       ]
     },
     "change/bcapps/13674": {
       "kind": "change",
       "key": "change/bcapps/13674",
-      "hash": "c55dc77c0f2009e54aa7d7f07ecc9b2575fa216f1ec239b59ecbd0649f817041",
+      "hash": "1864de6cd56a9a85c6329e0f1610a4e3e1c39e415291beb4b157953214876d16",
       "title": "#13674 Add expense interim approval controls, approval outcomes, and approver lookup",
       "source": "bcapps-prs",
-      "at": "2026-11-30T00:44:22.174Z",
+      "at": "2026-12-23T00:59:51.684Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
           "quote": "Expense Agent now supports interim approval controls with explicit approval outcomes"
         }
       ]
@@ -13380,10 +13350,10 @@
     "change/bcapps/13690": {
       "kind": "change",
       "key": "change/bcapps/13690",
-      "hash": "0046797bf052c25302b53101a7706a0e41f0582e9f3478fed18d8e3bf7682568",
+      "hash": "71def7043f4d33f9f7ae0519e50b03828aab16a4ce037ee2ba96da7a29428cc3",
       "title": "#13690 [Main] - Bug 657870: [ExpenseAgent] Allow assigning interim approvers via API before expense reports are pending approval",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:29.193Z",
+      "at": "2026-12-23T00:59:51.684Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
@@ -13468,14 +13438,14 @@
     "change/bcapps/13721": {
       "kind": "change",
       "key": "change/bcapps/13721",
-      "hash": "2c875c95a5629b21e08c869846e03c557a2109b3357f1f36ea0192f2b0446d6b",
+      "hash": "9f89dc3eff7bdd38dda7b3fe176c32a27ba0a02151617d627013b55c76ade9d1",
       "title": "#13721 [Expense Agent] Create per diem line when approving travel requests with Per Diem Included",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:29.193Z",
+      "at": "2026-12-23T00:59:51.684Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Approving a Per Diem Included travel request adds a per diem line to each traveler's newly created expense report"
+          "quote": "When approving travel requests with Per Diem Included, the system now automatically creates"
         }
       ]
     },
@@ -13518,14 +13488,14 @@
     "change/bcapps/13730": {
       "kind": "change",
       "key": "change/bcapps/13730",
-      "hash": "7c76340661859daa23713fb7921c1727eb3ab383eaad0d733f543b968cb00f3a",
+      "hash": "243c368ccd0491e2dae98b70cce0002b0a91e2fb270e879056ef1e01b6ff3a04",
       "title": "#13730 [Expense Agent] Initialize missing vendor numbering after upgrade",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:29.193Z",
+      "at": "2026-12-23T00:59:51.684Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Initialize missing vendor number series for the Expense Agent"
+          "quote": "A per-company upgrade initializes missing vendor number series for the Expense Agent"
         }
       ]
     },
@@ -13601,27 +13571,31 @@
     "change/bcapps/13760": {
       "kind": "change",
       "key": "change/bcapps/13760",
-      "hash": "ed5ab6368a37339f18c6c86b1ddb4a9c6e7168157e2ce1c16ca98c3e49fd267d",
+      "hash": "f78dec3da5b819c74e37eea6bf8c09ba6f80eaa356fe837fbe2b9cc05bae71f5",
       "title": "#13760 [Expense Agent] Allow receipt submission with unresolved VAT setup",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:29.193Z",
+      "at": "2026-12-23T00:59:54.204Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Expense Agent receipts can now be submitted and added to expense reports even when VAT accounting mappings are incomplete"
+          "quote": "Expense Agent receipts can now be submitted and added to expense reports"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
+          "quote": "VAT posting group and posting setup checks move from receipt submission to posting"
         }
       ]
     },
     "change/bcapps/13761": {
       "kind": "change",
       "key": "change/bcapps/13761",
-      "hash": "9e0e1b115bc2ec187101388c842a305150b8354e2eb41ef383dc6dc441a52fb8",
+      "hash": "3133fc3df9de75a9deded447d2c2ebedaff6a0c059c1203dbead7d18417be7c3",
       "title": "#13761 SOA search selection adjustments",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:29.277Z",
+      "at": "2026-12-23T00:59:54.204Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "topic": "topic/business-central/copilot-and-agent-capabilities",
           "quote": "Sales Order Agent's broader item search was adjusted"
         }
       ]
@@ -13693,14 +13667,14 @@
     "change/bcapps/13792": {
       "kind": "change",
       "key": "change/bcapps/13792",
-      "hash": "8780a8b9f1a23451bef4893a1e03bdab2e2ec6b7e07ffa2d1dda74b3a8fc545e",
+      "hash": "36c0f86cbaa664e1c2dce1e4aa98758773398d40c79a2536907532f2803839db",
       "title": "#13792 [main] Add Is Feature Trial to legacy Expense Agent Consumption",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:29.277Z",
+      "at": "2026-12-23T00:59:54.204Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "legacy Expense Agent Consumption table to restore schema parity"
+          "quote": "Added the missing Is Feature Trial Boolean field to the legacy Expense Agent Consumption"
         }
       ]
     },
@@ -13767,10 +13741,10 @@
     "change/bcapps/13811": {
       "kind": "change",
       "key": "change/bcapps/13811",
-      "hash": "52050e39ffbe75bab400d40e8defee9d0af4e5dfa31f32f12c98fb9a4c458cfb",
+      "hash": "e6d3212b7dcf4d225c2569541fa99cbf3fb7586d087d588e9b4cde9167f9e664",
       "title": "#13811 Enable custom agent task creation from the timeline",
       "source": "bcapps-prs",
-      "at": "2026-11-30T00:44:22.174Z",
+      "at": "2026-12-23T00:59:54.204Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
@@ -13827,14 +13801,14 @@
     "change/bcapps/13831": {
       "kind": "change",
       "key": "change/bcapps/13831",
-      "hash": "a860f6ee6b2aa397baece78ae1215ed2cdd2c87f7a4b786dbe08fba8e3be033d",
+      "hash": "7783fc032fbb95f4a42c018f174a1e233b80eb0714d7dfaf427f513e20e5a446",
       "title": "#13831 [Agent Design Experience] Use native Markdown for custom-agent instructions",
       "source": "bcapps-prs",
-      "at": "2026-11-30T00:44:22.174Z",
+      "at": "2026-12-23T00:59:54.204Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "Custom agent instructions now use the native Markdown field instead of a WebPageViewer"
+          "quote": "Custom agent instructions now use the native Markdown field"
         }
       ]
     },
@@ -14022,14 +13996,14 @@
     "change/bcapps/13910": {
       "kind": "change",
       "key": "change/bcapps/13910",
-      "hash": "c54e9148f331367318d0ba38e15052bef97d77bcbab67ef8ead49ff0082be74f",
+      "hash": "df21a9c227e34dde2e92eadde4d4a8f20dc07591475aead80fbd0567e805e476",
       "title": "#13910 [Main] - Bug 657627: [Expense Agent] Expense User Card rejects manual approval setup with duplicate error",
       "source": "bcapps-prs",
-      "at": "2026-11-26T01:01:53.020Z",
+      "at": "2026-12-23T00:59:54.204Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/expense-management-preview/understand-expense-agent",
-          "quote": "The Expense User Card now reuses an existing unassigned approval setup"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Expense User Card now reuses an existing unassigned approval setup"
         }
       ]
     },
@@ -14050,28 +14024,28 @@
     "change/bcapps/13920": {
       "kind": "change",
       "key": "change/bcapps/13920",
-      "hash": "39b0a04be448386396619a800f87146ba92e5a4e5d0661d51f6a68bf92dd6bf2",
+      "hash": "ee942eda17da9d16bffe53fe52a583b72db0fea905dbf88516f711a5ed61f302",
       "title": "#13920 [Main] - Bug 656559: Mileage: starting/ending point addresses over 50 characters fail to save on report lines (BC Text[50] limit not enforced)",
       "source": "bcapps-prs",
-      "at": "2026-11-20T00:54:24.788Z",
+      "at": "2026-12-23T00:59:52.855Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
-          "quote": "Fixes mileage starting and ending point addresses longer than 50 characters"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "mileage starting and ending point addresses longer than 50 characters"
         }
       ]
     },
     "change/bcapps/13925": {
       "kind": "change",
       "key": "change/bcapps/13925",
-      "hash": "11b99827123844a3232d5f8b417ace56af2b45fcc5f293b52f570acc6480b4ed",
+      "hash": "141d92d0d6291f7d755e3b2b24a60ab13b191c7f86073e6171e9929e36e881cf",
       "title": "#13925 [29x]-Bug 658773: Mileage: starting/ending point addresses over 50 characters fail to save on report lines (BC Text[50] limit not enforced)",
       "source": "bcapps-prs",
-      "at": "2026-11-22T00:55:06.063Z",
+      "at": "2026-12-23T00:59:52.855Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
-          "quote": "Fixes mileage starting and ending point addresses longer than 50 characters"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "mileage starting and ending point addresses longer than 50 characters"
         }
       ]
     },
@@ -14092,14 +14066,14 @@
     "change/bcapps/13927": {
       "kind": "change",
       "key": "change/bcapps/13927",
-      "hash": "ab38f3407015c56979d2c71221e7d372d055df3fc14288e9dedffee0752e843e",
+      "hash": "6670bba188cfab5be04a4df7b2c391a495cb854e67c374c5ef88ede14c9efb19",
       "title": "#13927  [29.x]-Bug 658800: [Expense Agent] Expense User Card rejects manual approval setup with duplicate error",
       "source": "bcapps-prs",
-      "at": "2026-11-26T01:01:54.798Z",
+      "at": "2026-12-23T00:59:52.855Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
-          "quote": "Expense Agent where manually adding an approval setup from the Expense User Card failed"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Expense Agent where manually adding an approval setup"
         }
       ]
     },
@@ -14185,14 +14159,14 @@
     "change/bcapps/13978": {
       "kind": "change",
       "key": "change/bcapps/13978",
-      "hash": "ce7a1e908ff61dc0fdaf4cca1e2a1ae397b7ce5637c576df8b3d0175a1c34ad3",
+      "hash": "a28a26d929d04fcd1441528d7afa555ab3d0bdd9d9af9e4d726f43429eed5c9f",
       "title": "#13978 [Main] - Bug 658633: [Expense Agent] Limited self-approval cannot be combined with escalation to an unlimited approver",
       "source": "bcapps-prs",
-      "at": "2026-11-19T00:54:43.994Z",
+      "at": "2026-12-23T00:59:52.855Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
-          "quote": "Fixed approval handling in Expense Agent to allow limited self-approval"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "approval handling in Expense Agent to allow limited self-approval"
         }
       ]
     },
@@ -14227,10 +14201,10 @@
     "change/bcapps/13992": {
       "kind": "change",
       "key": "change/bcapps/13992",
-      "hash": "ec4ba05df63da15b6820523b3ea40158ea6cbb3c908e73d87c8eaa7803c3f049",
+      "hash": "0981517b9e966aa28799d1a9467429940715bd49f789d3be165fa2276d616618",
       "title": "#13992 [29.x]-Bug 658942: [Expense Agent] Limited self-approval cannot be combined with escalation to an unlimited approver",
       "source": "bcapps-prs",
-      "at": "2026-11-21T00:53:38.869Z",
+      "at": "2026-12-23T00:59:52.855Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
@@ -14388,14 +14362,14 @@
     "change/bcapps/14022": {
       "kind": "change",
       "key": "change/bcapps/14022",
-      "hash": "b5c3ca48b8322c115ed2a8d543d377125f47daadc1cc213a2e4d022fa1e7772f",
+      "hash": "b41f68046c3b07fc6dd40771db0bb766102121dcc240c11d1d7998de19e2cda5",
       "title": "#14022 [Expense Agent] Travel request fixes: deletion after cancel, linked reports, approver audit user, closure history",
       "source": "bcapps-prs",
-      "at": "2026-11-20T00:54:24.788Z",
+      "at": "2026-12-23T00:59:52.855Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
-          "quote": "Travel requests can now be deleted after linked posted reports are canceled"
+          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
+          "quote": "Travel requests can now be deleted after linked posted reports"
         }
       ]
     },
@@ -14499,30 +14473,20 @@
     "change/bcapps/14081": {
       "kind": "change",
       "key": "change/bcapps/14081",
-      "hash": "21d05e8978c18201504ea921aebcca2d833b40546e9ea15e95806e3b285a2a6f",
+      "hash": "caf9749d0d873040cfa1479c13ece8ede9ba8dd95a91d2f871e18603d868635d",
       "title": "#14081 [Main] - Bug 656406: [Expense Agent] Setup wizard access text should mention the mobile app (Android/iOS) alongside Web",
       "source": "bcapps-prs",
-      "at": "2026-11-18T00:54:27.938Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
-          "quote": "Expense Agent setup wizard updates UI text to clarify that the submission channels option"
-        }
-      ]
+      "at": "2026-12-23T00:59:52.479Z",
+      "matches": []
     },
     "change/bcapps/14082": {
       "kind": "change",
       "key": "change/bcapps/14082",
-      "hash": "74496c0b4a5411755857d1af87ea5a50796fe14930059e4bdfd2192c342b1ad2",
+      "hash": "12c7aee2650c6db1befbdde76f29a37565ab9d713d460e44ffff88ac9fbe7e0b",
       "title": "#14082 [29.x]-Bug 656406: [Expense Agent] Setup wizard access text should mention the mobile app (Android/iOS) alongside Web",
       "source": "bcapps-prs",
-      "at": "2026-11-20T00:54:24.788Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
-          "quote": "Expense Agent setup wizard text is updated to clarify that users can submit expenses"
-        }
-      ]
+      "at": "2026-12-23T00:59:52.479Z",
+      "matches": []
     },
     "change/bcapps/14096": {
       "kind": "change",
@@ -14535,6 +14499,20 @@
         {
           "topic": "topic/business-central/business-functionality/finance/manage-payables/make-payments",
           "quote": "Create Payment no longer fails with an ambiguous 'Importe pendiente' caption error"
+        }
+      ]
+    },
+    "change/bcapps/14103": {
+      "kind": "change",
+      "key": "change/bcapps/14103",
+      "hash": "b47550cfa3a83bcda9aa5cc15e92543a757dbf45af20fa47ed7e7f22ace0cc0c",
+      "title": "#14103 [Main] - Bug 656401: [Expense Agent] Canceling a posted expense report does not add an activity-history event",
+      "source": "bcapps-prs",
+      "at": "2026-12-23T00:59:52.479Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Cancelling a posted expense report now adds a Canceled entry to its activity history"
         }
       ]
     },
@@ -14639,6 +14617,15 @@
         }
       ]
     },
+    "change/bcapps/14128": {
+      "kind": "change",
+      "key": "change/bcapps/14128",
+      "hash": "c429923d95746ff7feb8272a932ebce787fa26de395305e182179e4296cd0c05",
+      "title": "#14128 [Main] - Bug 640772: Expense Agent: If the accountant wants to change some simple things like dimensions or accounts to post to, the entire approval flow has to be redone",
+      "source": "bcapps-prs",
+      "at": "2026-12-23T00:59:52.479Z",
+      "matches": []
+    },
     "change/bcapps/14133": {
       "kind": "change",
       "key": "change/bcapps/14133",
@@ -14688,14 +14675,14 @@
     "change/bcapps/14136": {
       "kind": "change",
       "key": "change/bcapps/14136",
-      "hash": "5472ff19af7588e151b4933c643253b1056659da835c68b9807fa2d938098b3c",
+      "hash": "018381601bf82e1d24766cd966c264792cce8dfe881ddefb9043749cadaba9be",
       "title": "#14136 [Main] - Bug 659462: [Expense Agent]  Add configurable rounding precision for partial-day per diem",
       "source": "bcapps-prs",
-      "at": "2026-11-26T01:01:54.798Z",
+      "at": "2026-12-23T00:59:52.479Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
-          "quote": "Expense Agent now supports configurable rounding precision for partial-day per diem calculations"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "The Expense Agent now supports configurable rounding precision for partial-day per diem calculations"
         }
       ]
     },
@@ -14789,11 +14776,30 @@
     "change/bcapps/14154": {
       "kind": "change",
       "key": "change/bcapps/14154",
-      "hash": "423e01fefa2ebf4040377d9ecd03cfdd20230942d50d3a3a49f6cf1757d203fd",
+      "hash": "b15410133f4e739e91c1965420a85cd16c71936df71a5695c028f38eb7f5b8b5",
       "title": "#14154 [SOA] Keep email attachments next to the current message",
       "source": "bcapps-prs",
-      "at": "2026-11-20T00:54:24.788Z",
-      "matches": []
+      "at": "2026-12-23T00:59:52.479Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities",
+          "quote": "The Attachments part on the SOA Email Message page moved directly below the Message"
+        }
+      ]
+    },
+    "change/bcapps/14156": {
+      "kind": "change",
+      "key": "change/bcapps/14156",
+      "hash": "9027429f62f0e42a531965511222345593fd60a2cbc606af13cc7f95e522155b",
+      "title": "#14156 [Main] Expense Agent: fix paging of expense activity log API",
+      "source": "bcapps-prs",
+      "at": "2026-12-23T00:59:53.800Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Expense Agent: fix paging of expense activity log API"
+        }
+      ]
     },
     "change/bcapps/14184": {
       "kind": "change",
@@ -14909,14 +14915,14 @@
     "change/bcapps/14218": {
       "kind": "change",
       "key": "change/bcapps/14218",
-      "hash": "1ece3e3484620da76b60debd0747d0c2bd618c51c0ec5bb78d8c8dc3042dfd72",
+      "hash": "53d48be56cc8e1e4a96ccba339603e6c66e986002e25f3f16422441d7dfadcf6",
       "title": "#14218 Show notification only to super users in env. where copilot substitution suggestion was used",
       "source": "bcapps-prs",
-      "at": "2026-11-19T00:54:43.994Z",
+      "at": "2026-12-23T00:59:53.800Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
-          "quote": "notification about retired Copilot item substitution suggestions now appears only"
+          "quote": "notification about retired Copilot item substitution suggestions"
         }
       ]
     },
@@ -14937,14 +14943,14 @@
     "change/bcapps/14224": {
       "kind": "change",
       "key": "change/bcapps/14224",
-      "hash": "dd89d5902a610bfc74b36d939fa1aebc42cf7d5e215942635dfe55c584b4b7e8",
+      "hash": "967b3f1880145a2bce0cbce19ca37cd1a753600166de7401ec77cdc79fbb45ac",
       "title": "#14224 Fix duplicate expense vendor numbers during receipt submission",
       "source": "bcapps-prs",
-      "at": "2026-11-21T00:53:38.869Z",
+      "at": "2026-12-23T00:59:53.800Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Expense vendor number assignment now skips occupied numbers"
+          "quote": "Fix duplicate expense vendor numbers during receipt submission"
         }
       ]
     },
@@ -14997,14 +15003,14 @@
     "change/bcapps/14241": {
       "kind": "change",
       "key": "change/bcapps/14241",
-      "hash": "8e536aae835ca25dddf5bd39b9390e0f5dd39cf649d9c9106f713bed80c1892d",
+      "hash": "d2002a5cf8468deef49005a0dffc8ddd29b9330761ab0ceceff814a9e2c8942c",
       "title": "#14241 [Expense Agent] Fix corporate card data integrity",
       "source": "bcapps-prs",
-      "at": "2026-11-30T00:44:22.174Z",
+      "at": "2026-12-23T00:59:53.800Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
-          "quote": "Five corporate card data integrity issues are fixed: settlement membership serialization"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Fix corporate card data integrity. Five corporate card"
         }
       ]
     },
@@ -15107,14 +15113,14 @@
     "change/bcapps/14295": {
       "kind": "change",
       "key": "change/bcapps/14295",
-      "hash": "2b2fb7ddd0f2dd8703254d70f9fc2f39f8a76d2622f1e92ee56812af3c204dfc",
+      "hash": "1fcd2b11da59e00956789acca63de2bc879c581ec1c1d706ca093918430bff74",
       "title": "#14295 [Main] Expense Management: make core expense business objects public",
       "source": "bcapps-prs",
-      "at": "2026-11-22T00:55:06.063Z",
+      "at": "2026-12-23T00:59:53.800Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
-          "quote": "Expense Management core business objects are now publicly accessible for extensions"
+          "quote": "Expense Management core business objects are now publicly accessible"
         }
       ]
     },
@@ -15149,13 +15155,13 @@
     "change/bcapps/14314": {
       "kind": "change",
       "key": "change/bcapps/14314",
-      "hash": "72f3b423a075f555771e724ff0aa4ccf9e8d475b0e445e753dadaff80d856016",
+      "hash": "d8aacbe6f928957527835f5eaa6bd00a267d7d5272b0d734d545ec78759d93ec",
       "title": "#14314 Update expense category and subcategory descriptions",
       "source": "bcapps-prs",
-      "at": "2026-11-21T00:53:38.869Z",
+      "at": "2026-12-23T00:59:53.800Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
           "quote": "Expense category and subcategory descriptions are clarified"
         }
       ]
@@ -15213,41 +15219,41 @@
     "change/bcapps/14335": {
       "kind": "change",
       "key": "change/bcapps/14335",
-      "hash": "2d75a86b8ab196a4c169bb141d46267391c3a2203c389d0d805c95c4a88c2b1c",
+      "hash": "32de2f242d35947bd02b4fb2ec3195c1425c90bb5b858be5caa125a98a6b737c",
       "title": "#14335 [Main] Expense Management: make Expense Management Setup public; keep agent and corporate card surface internal",
       "source": "bcapps-prs",
-      "at": "2026-11-22T00:55:06.063Z",
+      "at": "2026-12-23T00:59:56.530Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
-          "quote": "Table 6930 Expense Agent Setup, which holds company-wide expense management settings, is now public"
+          "quote": "Expense Agent Setup table made public for expense management settings"
         }
       ]
     },
     "change/bcapps/14344": {
       "kind": "change",
       "key": "change/bcapps/14344",
-      "hash": "63d8a67a4a6df0ea8aba6ddc76bdaeb8676594a4e03917cfcb2ef52fea0e9b9d",
+      "hash": "e724f2600ae58516f1dfe4f44fdf7ce31ff85facdc2175bf8e89669e4ab8696a",
       "title": "#14344 [SOA] Keep setup buffer current after instruction sync (AB#660003)",
       "source": "bcapps-prs",
-      "at": "2026-11-22T00:55:06.063Z",
+      "at": "2026-12-23T00:59:56.530Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
-          "quote": "The SOA Setup timestamp helper now saves through the caller's buffer"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "SOA Setup timestamp helper now saves through the caller's buffer"
         }
       ]
     },
     "change/bcapps/14346": {
       "kind": "change",
       "key": "change/bcapps/14346",
-      "hash": "e84bf44e5318e6e4250bceafd33ca8f2e8c4199e16cc8d89fafa0bec2b14b4f0",
+      "hash": "f05ef64e02eeb3711e94b5f3b52331aefcecf422a3ab14994a5eb419f30f13b9",
       "title": "#14346 [Main] Expense Management: add partner extension events and make Create Expense Report public",
       "source": "bcapps-prs",
-      "at": "2026-11-26T01:01:54.798Z",
+      "at": "2026-12-23T00:59:56.530Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
           "quote": "Expense management adds integration events for partners to customize expense report"
         }
       ]
@@ -15320,18 +15326,14 @@
     "change/bcapps/14389": {
       "kind": "change",
       "key": "change/bcapps/14389",
-      "hash": "2496b01cacb3554376e81535dd514ca8d6cc9f4c90639e5b2ec65c81285fad01",
+      "hash": "80332a6415a2b109537ec9909320d374d70c8d00d9bff8be9301a51ea67a936b",
       "title": "#14389 [Main] - Slice 641538: [Expense Agent][VENDOR] Travel Request Approvals",
       "source": "bcapps-prs",
-      "at": "2026-12-08T01:02:07.576Z",
+      "at": "2026-12-23T00:59:56.530Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
           "quote": "Expense Agent gains a travel request approval workflow"
-        },
-        {
-          "topic": "topic/business-central/responsible-ai",
-          "quote": "Implements the approval workflow for travel requests"
         }
       ]
     },
@@ -15366,27 +15368,27 @@
     "change/bcapps/14405": {
       "kind": "change",
       "key": "change/bcapps/14405",
-      "hash": "70f3d0342cef7059953b007ab3f09252663c56b29c068a8c08a91b860d6a1d16",
+      "hash": "b7fdab94119679bb4b43ab28bf79125a1ebfe6abfd9deac65339352c69075533",
       "title": "#14405 [Expense Agent] Renumber codeunits that collide with deprecated country apps",
       "source": "bcapps-prs",
-      "at": "2026-11-24T01:01:47.283Z",
+      "at": "2026-12-23T00:59:56.530Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Three Expense Agent codeunits are renumbered from 6913-6915 to 6923-6925"
+          "quote": "Three Expense Agent codeunits are renumbered to avoid collisions"
         }
       ]
     },
     "change/bcapps/14409": {
       "kind": "change",
       "key": "change/bcapps/14409",
-      "hash": "ad44d0e6a7e8e9903ca9f7a0a60fb703baccdbb52a4e67ae5a7479736d75fc58",
+      "hash": "5f2d4fec114f70b6a80d65de3c2ba7c800213d1a0d610189b8b570f1e552952a",
       "title": "#14409 [Main] - Slice 638116: [Expense Agent][VENDOR] Adding interim approver to the workflow (January '27)",
       "source": "bcapps-prs",
-      "at": "2026-12-12T01:04:21.618Z",
+      "at": "2026-12-23T00:59:56.530Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
           "quote": "Expense Agent workflow now supports configurable interim approvers"
         }
       ]
@@ -29294,22 +29296,18 @@
     "post/demiliani-com/17741": {
       "kind": "post",
       "key": "post/demiliani-com/17741",
-      "hash": "422c7e84ad54745156200fed381f2ca40ed36948f30bc6201ea4c6d74e93c629",
+      "hash": "ef2d061a5df9a1885e7bf389f03bab95ab68183e2ec466da893386ab4a7063f5",
       "title": "Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.",
       "source": "demiliani-com",
-      "at": "2026-12-22T00:49:34.452Z",
+      "at": "2026-12-23T00:59:39.710Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "AI agents in BC should solve specific bottlenecks with clear business outcomes"
-        },
-        {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
-          "quote": "custom agents with AL code and AI Development Toolkit are needed for complex workflows"
+          "quote": "building AI agents for Business Central using a conference management scenario"
         },
         {
           "topic": "topic/business-central/responsible-ai",
-          "quote": "Set data permissions and action boundaries before adding autonomy; decide what an agent can read"
+          "quote": "AI agents in BC must combine language understanding with business rules"
         }
       ]
     },
@@ -29374,6 +29372,24 @@
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle",
           "quote": "apps can now share packaged resource files with other apps through publicResourceFolders"
+        }
+      ]
+    },
+    "post/demiliani-com/17894": {
+      "kind": "post",
+      "key": "post/demiliani-com/17894",
+      "hash": "a16b7ec5d57d1127e72c1de8bafeb2df102a3690ea41b460568bff7848d0f93f",
+      "title": "Copilots & Agents for BC #8: who’s in charge here?",
+      "source": "demiliani-com",
+      "at": "2026-12-23T00:59:39.710Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "Handing off customer requests between AI agents using Azure Logic Apps"
+        },
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-power-platfor/integrating-with-microsoft-power-automat",
+          "quote": "Azure Logic Apps Agent Loop manages handoffs between multiple specialized agents"
         }
       ]
     },
@@ -38561,13 +38577,17 @@
     "post/thinkaboutit-be/8204": {
       "kind": "post",
       "key": "post/thinkaboutit-be/8204",
-      "hash": "2471d3c14e2a90cf1a8e94a002eebb8d8a1d465485152ca4004e5b8c5be7afce",
+      "hash": "19894faa9535a103ae1d4482dc579628dab77ba26cbd6b99df3e912096af7882",
       "title": "Quick Tip: What’s in Business Central Update 28.5?",
       "source": "thinkaboutit-be",
-      "at": "2026-11-26T01:01:48.993Z",
+      "at": "2026-12-23T00:59:39.710Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central",
+          "quote": "Microsoft-managed Azure OpenAI resources for Copilot extensions"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
           "quote": "Developers can now build Copilot extensions using Microsoft-managed Azure OpenAI resources"
         }
       ]
@@ -38736,50 +38756,50 @@
     "post/thinkaboutit-be/8342": {
       "kind": "post",
       "key": "post/thinkaboutit-be/8342",
-      "hash": "3ff8d6091deec1f5713e039021d430b0aa4b0ba0ecb24dfcf56223990cdcd17a",
+      "hash": "db12efb86f1c31b6e33ec5304e655e0237558e3486772d56b751f872bbd3f8a7",
       "title": "Business Central 29: Exploring the New Microsoft Copilot Chat",
       "source": "thinkaboutit-be",
-      "at": "2026-11-26T01:01:48.993Z",
+      "at": "2026-12-23T00:59:39.710Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr",
-          "quote": "Business Central 29 introduces a new unified Microsoft Copilot Chat"
+          "quote": "new unified Microsoft Copilot Chat that combines Business Central data"
         },
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "Business Central MCP server enables Copilot to access standard data, extension data, and custom tables"
+          "quote": "Business Central MCP server enables Copilot to access standard data"
         }
       ]
     },
     "post/thinkaboutit-be/8348": {
       "kind": "post",
       "key": "post/thinkaboutit-be/8348",
-      "hash": "6c35f85cccb4784c04941f1ebf62a9a448b1f2ba458353489f3a728df6f0318c",
+      "hash": "e55ef31ed312504aba036ef70170b9f81d953320505d7cd278d634628400a9c4",
       "title": "Directions EMEA 2026, Day 1: Copilot Moves from Answers to Actions",
       "source": "thinkaboutit-be",
-      "at": "2026-11-09T00:41:48.728Z",
+      "at": "2026-12-23T00:59:39.710Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr",
-          "quote": "Edit with Copilot enables users to modify business data using natural language"
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central",
+          "quote": "Edit with Copilot, which lets users create, update and delete Business Central records"
         },
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "It also covers Business Skills, the Expense Agent and what AI interaction means"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
+          "quote": "Copilot can interact with custom AL extensions including pages, fields, and actions"
         }
       ]
     },
     "post/thinkaboutit-be/8359": {
       "kind": "post",
       "key": "post/thinkaboutit-be/8359",
-      "hash": "9f29599dde1118ffc2c373a5d188a6a3923a418e7cb0ed85f16f04801bccd5c0",
+      "hash": "918f3b5aafb67934584876ccce04e5678d9457f8170e0eafb4c8cea6a3fd1923",
       "title": "Directions EMEA 2026, Day 2: Cowork, Agentic Development and Fabric",
       "source": "thinkaboutit-be",
-      "at": "2026-12-12T01:04:23.031Z",
+      "at": "2026-12-23T00:59:39.561Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "agentic AL development is shifting from code generation to managing development workflows"
+          "quote": "agentic AL development with BCQuality for Business Central-specific knowledge"
         },
         {
           "topic": "topic/dev-itpro/integration/integrating-with-microsoft-fabric",
@@ -38787,7 +38807,7 @@
         },
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "AI-assisted AL development is shifting from code generation to managing development workflows"
+          "quote": "Cowork orchestrates business processes across Microsoft 365 and Business Central"
         }
       ]
     },
@@ -38843,14 +38863,18 @@
     "post/thinkaboutit-be/8400": {
       "kind": "post",
       "key": "post/thinkaboutit-be/8400",
-      "hash": "1ab9c41d9b5c1104221e8ddd0a41589945eabbee88c7ee500468e36be6141815",
+      "hash": "ec2036d06d09503a2b7bca923822db70f81a2a8d60680204a85c610f5ce068b4",
       "title": "Business Central 29: What’s New in the MCP Server?",
       "source": "thinkaboutit-be",
-      "at": "2026-11-26T01:01:52.875Z",
+      "at": "2026-12-23T00:59:39.561Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
           "quote": "new MCP server Data Query Tools that let AI agents dynamically construct and execute AL queries"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "AI agents dynamically construct and execute AL queries to analyze data across multiple tables"
         }
       ]
     },
@@ -38937,6 +38961,20 @@
         {
           "topic": "topic/business-central/business-functionality/finance/working-with-value-added-tax-vat",
           "quote": "VAT reporting and improved duplicate detection"
+        }
+      ]
+    },
+    "post/thinkaboutit-be/8472": {
+      "kind": "post",
+      "key": "post/thinkaboutit-be/8472",
+      "hash": "25dab382c58e78aefb3b5f7049457e2a8044c494885e8be4cde02638ef45d38c",
+      "title": "Quick Tip: The Business Central Expense Agent is now generally available!",
+      "source": "thinkaboutit-be",
+      "at": "2026-12-23T00:59:39.561Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "general availability of the Expense Agent for Business Central, now with travel request management"
         }
       ]
     },
@@ -39029,11 +39067,16 @@
     "post/tine-staric-net/https://tine.staric.net/blog/2026/copilot-to-claude-code/": {
       "kind": "post",
       "key": "post/tine-staric-net/https://tine.staric.net/blog/2026/copilot-to-claude-code/",
-      "hash": "79302e3d3f50433dfd2f91e7cf5a4d8a84abbf48daa16508bade74c85c4db53a",
+      "hash": "8f85a0fa2ea08d898da1af10ddea608c17f7bfbe101d434aecf06131ddb15670",
       "title": "Copilot is agent-first, Claude Code is skill-first",
       "source": "tine-staric-net",
-      "at": "2026-11-09T00:41:48.728Z",
-      "matches": []
+      "at": "2026-12-23T00:59:39.561Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "agent architecture; skill vs subagent; platform migration; claude code; copilot"
+        }
+      ]
     },
     "post/tine-staric-net/https://tine.staric.net/blog/2026/harness-telemetry/": {
       "kind": "post",
@@ -39725,14 +39768,14 @@
     "post/waldo-be/318371": {
       "kind": "post",
       "key": "post/waldo-be/318371",
-      "hash": "d9867fe74d0246db3765943e721fb7c0c78e68cc5835aec547482fab076eef2f",
+      "hash": "fa42298e4ed2637d6e123bbbe3b485b726287bca8fb745b1ed0d53b580a58afa",
       "title": "Analyzing BC Telemetry with AI with the “BC Telemetry Buddy”",
       "source": "waldo-be",
-      "at": "2026-12-12T01:04:23.031Z",
+      "at": "2026-12-23T00:59:39.561Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "Model Context Protocol tool that lets users query Business Central telemetry data"
+          "quote": "Model Context Protocol tool that lets users query Business Central telemetry data through natural conversation"
         },
         {
           "topic": "topic/dev-itpro/development/troubleshooting/troubleshooting-with-telemetry",
@@ -40105,18 +40148,14 @@
     "post/wingate365-com/https://blog.wingate365.com/2025/12/ask-ai-about-dynamics-licensing.html": {
       "kind": "post",
       "key": "post/wingate365-com/https://blog.wingate365.com/2025/12/ask-ai-about-dynamics-licensing.html",
-      "hash": "ccd469fb4452222b3a771cad187b42d4207c2a8db655716b6ffb072aaab234b5",
+      "hash": "8fa5985ad29ec7b1e8d0ebb99290daed0ae654cb3b65d3e5c8fcb08f898c9e77",
       "title": "Ask AI about Dynamics Licensing",
       "source": "wingate365-com",
-      "at": "2026-11-09T00:41:49.251Z",
+      "at": "2026-12-23T00:59:39.561Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/sales-order-agent",
-          "quote": "Sales Order Agent reads customer emails to capture orders"
-        },
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
-          "quote": "Copilot Credits, a consumption currency pooled per tenant"
+          "quote": "Sales Order Agent reads customer emails to capture orders, asks follow-up questions"
         }
       ]
     },
@@ -40150,14 +40189,14 @@
     "post/wingate365-com/https://blog.wingate365.com/2026/02/ai-context-is-king-bc-mcp-for-mcs.html": {
       "kind": "post",
       "key": "post/wingate365-com/https://blog.wingate365.com/2026/02/ai-context-is-king-bc-mcp-for-mcs.html",
-      "hash": "89136b019b4a0bb0790a98c752155d29ac279ed9995ed60947e2082338eb3b04",
+      "hash": "40f8b6adc22814a8887f2be116ef2f6e6dcd063fd7572b0fcaaccb6da32e3fd4",
       "title": "AI context is king - BC MCP for MCS Agents - London D365PPUG - Feb 2026",
       "source": "wingate365-com",
-      "at": "2026-11-26T01:01:52.875Z",
+      "at": "2026-12-23T00:59:38.562Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "Business Central now has a built-in MCP (Model Context Protocol) server"
+          "quote": "Business Central now has a built-in MCP server that lets AI tools"
         }
       ]
     },
@@ -40268,14 +40307,18 @@
     "post/wingate365-com/https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html": {
       "kind": "post",
       "key": "post/wingate365-com/https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html",
-      "hash": "ae122a52ae89f1594a92203350ee0ac8573598c30218e56699fa28ec19a156a0",
+      "hash": "0562afe1330041aafe66be362c5e33f120b8cb617ab7bbcee52fdf207819af67",
       "title": "M365 Cowork Plugins for Business Central and Everything Else",
       "source": "wingate365-com",
-      "at": "2026-11-30T00:44:22.174Z",
+      "at": "2026-12-23T00:59:38.562Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "build custom plugins using the BC MCP server and Azure Function wrappers"
+          "quote": "M365 Copilot Cowork plugins extend Business Central AI capabilities"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
+          "quote": "connectors (MCP servers with secure access) to query BC"
         }
       ]
     },
@@ -41676,14 +41719,14 @@
     "post/yzhums-com/65721": {
       "kind": "post",
       "key": "post/yzhums-com/65721",
-      "hash": "d05b7912b7d17eda6a4dc49ed6fd2e0ad696c11c155fbc74b04cf47b3cb7c40b",
+      "hash": "9d7e8ca623b467f9bdf1233b16a1c7a920903cc9df63908d2ff43054c0ec66b7",
       "title": "Business Central 2025 wave 1 (BC26.3): Automate payables processes with the Payables Agent",
       "source": "yzhums-com",
-      "at": "2026-11-26T01:01:52.875Z",
+      "at": "2026-12-23T00:59:38.562Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/payables-agent",
-          "quote": "The Payables Agent in Business Central 2025 wave 1 automates accounts payable work"
+          "quote": "The Payables Agent in Business Central 2025 wave 1 automates"
         }
       ]
     },
@@ -41722,18 +41765,14 @@
     "post/yzhums-com/65781": {
       "kind": "post",
       "key": "post/yzhums-com/65781",
-      "hash": "122a4adf915d7f1f73e58e8850e06d894286064e3805ded957023d22c7a7ac64",
+      "hash": "cd9929436dd4ed5e0c67a796296ae70c57a000a759f46293384cba2e7329224a",
       "title": "Business Central 2025 wave 1 (BC26.3): Chat with Copilot to learn how to use installed add-on apps",
       "source": "yzhums-com",
-      "at": "2026-12-12T01:04:23.031Z",
+      "at": "2026-12-23T00:59:38.562Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr",
           "quote": "Copilot chat to explain and guide users through installed add-on apps"
-        },
-        {
-          "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
-          "quote": "Copilot can now answer questions about ISV add-on apps installed in Business Central"
         }
       ]
     },
@@ -42206,14 +42245,14 @@
     "post/yzhums-com/67462": {
       "kind": "post",
       "key": "post/yzhums-com/67462",
-      "hash": "337b0a449417e100239716f90be230b16a6b29d07ffdee70f093d1c71a3463d5",
+      "hash": "73eed3fadd6153970951d88e5583d27a1c5880c07be44bb65069b1e565f9abce",
       "title": "Business Central 2025 wave 2 (BC27): Understand how each Copilot and agent capability is billed (Billing Type)",
       "source": "yzhums-com",
-      "at": "2026-12-12T01:04:20.424Z",
+      "at": "2026-12-23T00:59:38.562Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
-          "quote": "Developers must manually set the billing type when registering capabilities"
+          "quote": "Billing Type column on the Copilot and Agent Capabilities page"
         }
       ]
     },
@@ -42266,18 +42305,14 @@
     "post/yzhums-com/67542": {
       "kind": "post",
       "key": "post/yzhums-com/67542",
-      "hash": "63d1f73752e6bba571f7b1cadc6c8497da17fa49f6ac4f8c16462a6c39becc63",
+      "hash": "c9c1ae826662e95792340722259e82dce4e9dd10945a8890119dcc7f1db8e646",
       "title": "Business Central 2025 wave 2 (BC27): Use enhanced chat with Copilot (Supports 20 more languages)",
       "source": "yzhums-com",
-      "at": "2026-11-09T00:41:49.251Z",
+      "at": "2026-12-23T00:59:38.562Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr",
-          "quote": "Copilot chat supports 20 more languages, understands prompts"
-        },
-        {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/analysis-assist",
-          "quote": "Users can find and open records such as customers, vendors, sales orders"
+          "quote": "Business Central 2025 wave 2 (BC27) enhances Copilot chat with support"
         }
       ]
     },
@@ -42591,14 +42626,18 @@
     "post/yzhums-com/68043": {
       "kind": "post",
       "key": "post/yzhums-com/68043",
-      "hash": "cf3e349c422a427ee780a3d07b4b45a79a493c5a210b7a47471d9be8e6fb54d8",
+      "hash": "951272532ac22f9533573c3d108eb45c6ba68600f0178228079efb070b6e91f1",
       "title": "Business Central 2025 wave 2 (BC27): Autofill contact details with Copilot",
       "source": "yzhums-com",
-      "at": "2026-11-09T00:41:48.862Z",
+      "at": "2026-12-23T00:59:40.097Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/autofill-preview",
-          "quote": "Copilot autofill now searches the web via Bing to suggest customer or vendor contact details"
+          "quote": "Copilot-powered autofill for contact details such as address, phone, email, and website"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
+          "quote": "Administrators must enable Bing Search on the Copilot & agent capabilities page first"
         }
       ]
     },
@@ -42843,10 +42882,10 @@
     "post/yzhums-com/68482": {
       "kind": "post",
       "key": "post/yzhums-com/68482",
-      "hash": "75dc3fca129f91e9bbf8cb12ecafc7f4e46a5a863de15de211e4877094eb9dc5",
+      "hash": "89cf3841859502bfd02a935a658d6624b4c94775fb09ad3ed615545f492d6911",
       "title": "Dynamics 365 Business Central: How to hide the Sales Order Agent and Payables Agent icons in the upper right corner",
       "source": "yzhums-com",
-      "at": "2026-11-09T00:41:48.862Z",
+      "at": "2026-12-23T00:59:40.097Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/sales-order-agent",
@@ -42865,28 +42904,36 @@
     "post/yzhums-com/68484": {
       "kind": "post",
       "key": "post/yzhums-com/68484",
-      "hash": "ddc49eebdc467d5169cef4bd2fe8f9729d964597d081b97c97570d79ca74340f",
+      "hash": "fe9902ea6e8905f383398d1e0caf34bdcb0fa5c070330cdfe366a31dcf1a7602",
       "title": "Dynamics 365 Business Central: Regarding the cost of the Copilot/Agent features (Manage consumption-based billing for agent capabilities)",
       "source": "yzhums-com",
-      "at": "2026-11-09T00:41:48.862Z",
+      "at": "2026-12-23T00:59:40.097Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
-          "quote": "new agent capabilities like Sales Order Agent and Payables Agent use consumption-based billing"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/payables-agent",
+          "quote": "Payables Agent are billed by consumption in Copilot Credits"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/sales-order-agent",
+          "quote": "Sales Order Agent and Payables Agent use consumption-based billing measured in Copilot Credits"
         }
       ]
     },
     "post/yzhums-com/68492": {
       "kind": "post",
       "key": "post/yzhums-com/68492",
-      "hash": "65bd2cd32ccf2fb0b65aa9e797638b5e4f6d9432a2c4e4e417d254d1fad6c9d1",
+      "hash": "9c860d8844b41c9b985e91c4e31e3b63bfccaccc3970361d25d3ba5b3f2edce5",
       "title": "Business Central 2025 wave 2 (BC27): Use enhanced analysis assist with Copilot",
       "source": "yzhums-com",
-      "at": "2026-12-12T01:04:20.424Z",
+      "at": "2026-12-23T00:59:40.097Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/analysis-assist",
-          "quote": "New capabilities include system permissions control, the ability to include fields"
+          "quote": "Copilot analysis assist enables users to request data analysis views using natural language descriptions"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
+          "quote": "New system permission in the Copilot System Features permission set controls access to the analysis assist feature"
         }
       ]
     },
@@ -43100,14 +43147,18 @@
     "post/yzhums-com/68873": {
       "kind": "post",
       "key": "post/yzhums-com/68873",
-      "hash": "7f0c9e06a68d0709ce1154207d624aef08aa5dddba2e377b9a756760bcf58725",
+      "hash": "7416d1f03b10a7e16d2b5b406cb35c820f0151f604456a088d60593487d7c3ec",
       "title": "Business Central 2025 wave 2 (BC27.1): Connect AI agents to Business Central through MCP server (Dynamics 365 Business Central MCP)",
       "source": "yzhums-com",
-      "at": "2026-11-26T01:01:52.875Z",
+      "at": "2026-12-23T00:59:40.097Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
           "quote": "Connect AI agents to Business Central through MCP server"
+        },
+        {
+          "topic": "topic/dev-itpro/integration/web-services/apis",
+          "quote": "MCP is an open standard that lets AI agents discover and invoke Business Central operations"
         }
       ]
     },
@@ -43332,14 +43383,18 @@
     "post/yzhums-com/69256": {
       "kind": "post",
       "key": "post/yzhums-com/69256",
-      "hash": "4777dcfd0e38a86b7cce11b6023b8bdcc1e892c5229f716ebedf7f3360e6d770",
+      "hash": "6bcff7996c502cf27a3a416c5ac88964a04a605d99fd45c75534c2bc9b57c198",
       "title": "Dynamics 365 Business Central: Black Friday 1K AI Power-Up campaign (Free copilot credits)",
       "source": "yzhums-com",
-      "at": "2026-11-09T00:41:48.862Z",
+      "at": "2026-12-23T00:59:40.097Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
-          "quote": "Agent features consume credits: Sales Order Agent actions cost 5 credits"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/sales-order-agent",
+          "quote": "Sales Order Agent and Payables Agent consume credits per action"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/payables-agent",
+          "quote": "Payables Agent invoice processing costs 50 credits per invoice"
         }
       ]
     },
@@ -43928,10 +43983,10 @@
     "post/yzhums-com/70502": {
       "kind": "post",
       "key": "post/yzhums-com/70502",
-      "hash": "b1933ebc38f1f0fbcdb2012a9389b6a290957ea31edd1cd685d9ac2f54557d8a",
+      "hash": "5636d9454dc03d04cee742d450e0148eae708a8d75870d3a12b4813e895a586f",
       "title": "Business Central 2025 wave 2 (BC27.4): Envision and design AI agents in Business Central (Custom Agent)",
       "source": "yzhums-com",
-      "at": "2026-12-12T01:04:20.424Z",
+      "at": "2026-12-23T00:59:38.009Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
@@ -44355,14 +44410,14 @@
     "post/yzhums-com/71363": {
       "kind": "post",
       "key": "post/yzhums-com/71363",
-      "hash": "49fdd2195a46cc2d823a072c09d411143cf2532166c9fd8ce888869a99ec9720",
+      "hash": "2adeb8fe98e59cbf267f6033c4d6174d427057d7d43b529bf434efe15a7cf432",
       "title": "Business Central 2026 release wave 1 (BC28): New template for getting started with creating agents",
       "source": "yzhums-com",
-      "at": "2026-11-13T00:57:19.192Z",
+      "at": "2026-12-23T00:59:38.009Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
-          "quote": "the AL Language extension adds an Agent template to the AL: New Project command"
+          "quote": "Agent template to the AL: New Project command in VS Code"
         }
       ]
     },
@@ -44875,10 +44930,10 @@
     "post/yzhums-com/72069": {
       "kind": "post",
       "key": "post/yzhums-com/72069",
-      "hash": "2e9689d00c7ac76038db22a960dc4c1e562d9630ddb03ee5a0c7dfcacae00d74",
+      "hash": "6ea1905f65628f599a38a055bce626af8f385476592c0e47fd34715828b393a1",
       "title": "Dynamics 365 Business Central: How to add Marketing Text Factbox to Item List page",
       "source": "yzhums-com",
-      "at": "2026-11-13T00:57:19.192Z",
+      "at": "2026-12-23T00:59:38.009Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/marketing-text-suggestions",
@@ -44945,10 +45000,10 @@
     "post/yzhums-com/72431": {
       "kind": "post",
       "key": "post/yzhums-com/72431",
-      "hash": "d19197eb30054f24161647227bfdcb8abf937cdffbaae76477589a03350e7111",
+      "hash": "9d52a2634583ff2ff1a03c7bf3019e06b457c95868a686ff8544c79f3e8a21d3",
       "title": "Dynamics 365 Business Central: How to monitor User AI Consumption Data within BC  (Agent consumption overview)",
       "source": "yzhums-com",
-      "at": "2026-12-12T01:04:20.424Z",
+      "at": "2026-12-23T00:59:38.009Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
@@ -45675,10 +45730,10 @@
     "post/yzhums-com/74703": {
       "kind": "post",
       "key": "post/yzhums-com/74703",
-      "hash": "e605aa60f847478e02d4ace69f1b3b7c0f6374a5c5cceaa5d0780d03bd9da787",
+      "hash": "57f43b5fe9353e6023f51203cdbac0e61e30e50bfa72e4221737d4d1c55982c5",
       "title": "Business Central 2026 release wave 1 (BC28): Copilot and agent data movement across geographies",
       "source": "yzhums-com",
-      "at": "2026-12-12T01:04:20.424Z",
+      "at": "2026-12-23T00:59:38.009Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
@@ -46172,10 +46227,10 @@
     "post/yzhums-com/75811": {
       "kind": "post",
       "key": "post/yzhums-com/75811",
-      "hash": "ffb4672174d40231b715fb41c839318f4c29346e7dad278e0012fbfc6dc35fca",
+      "hash": "b8ad36e8124eed828cda1545c8f7e6d1e459bce1723358c20abf1e7bcc9a819b",
       "title": "Business Central 2026 release wave 2 (BC29): Enable unified Copilot chat experience consistent with Microsoft Copilot (New Chat with Copilot)",
       "source": "yzhums-com",
-      "at": "2026-11-26T01:01:52.875Z",
+      "at": "2026-12-23T00:59:38.009Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr",
@@ -46580,10 +46635,10 @@
     "post/yzhums-com/76396": {
       "kind": "post",
       "key": "post/yzhums-com/76396",
-      "hash": "278b9f8319299bc77561490c65a9a5d7d58698b3c94a618eb819a5f78cf26413",
+      "hash": "7b6eda9f123b7eb234bcafe98910b37026808196c5eed17783fa0fbeeedaeac6",
       "title": "Dynamics 365 Business Central: How to turn off feedback on AI-generated content",
       "source": "yzhums-com",
-      "at": "2026-12-12T01:04:20.424Z",
+      "at": "2026-12-23T00:59:38.883Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
@@ -46594,14 +46649,14 @@
     "post/yzhums-com/76419": {
       "kind": "post",
       "key": "post/yzhums-com/76419",
-      "hash": "32a9281915939cca621243bcd4a742142466583ee29b109fa16600f8425e92b4",
+      "hash": "3098ea51017691d026e1d327d416e51efbd9a3ebaea507af9f3834b1c8e335fb",
       "title": "Business Central 2026 release wave 2 (BC29): Run data queries with MCP Server (no APIs required)",
       "source": "yzhums-com",
-      "at": "2026-11-26T01:01:53.020Z",
+      "at": "2026-12-23T00:59:38.883Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "Data Query Tools is a new preview feature that adds system tools"
+          "quote": "Data Query Tools for the MCP Server, enabling AI agents to define, validate, and run custom data queries"
         }
       ]
     },
@@ -47036,10 +47091,10 @@
     "post/yzhums-com/77170": {
       "kind": "post",
       "key": "post/yzhums-com/77170",
-      "hash": "95af7ec1608b2f301038850995b0f3229eeb412e4bbf22e94d4e6a539412af31",
+      "hash": "3ce099281ec5489627f8952d0c0817af7b81967c7f12e62f9b05af4ba1582a93",
       "title": "Microsoft Announces New Business Central + Copilot Bundles Starting January 2027",
       "source": "yzhums-com",
-      "at": "2026-11-26T01:01:53.020Z",
+      "at": "2026-12-23T00:59:38.883Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr",
@@ -47209,14 +47264,14 @@
     "post/yzhums-com/77758": {
       "kind": "post",
       "key": "post/yzhums-com/77758",
-      "hash": "611ea1091d8754ea5238577eaddbdec100d918570389d263706b766ba84a6845",
+      "hash": "98bee0500d070024aae8d11fba679e3075dcd4439ae39e40ad18a83736edaa62",
       "title": "Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)",
       "source": "yzhums-com",
-      "at": "2026-12-12T01:04:21.618Z",
+      "at": "2026-12-23T00:59:38.883Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/autofill-preview",
-          "quote": "Auto paste, an enhancement to the Autofill Fields with Copilot feature"
+          "quote": "Auto paste is a new enhancement to the existing Autofill Fields with Copilot feature"
         }
       ]
     },
@@ -57389,6 +57444,20 @@
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle/moving-tables-and-fields-between-extensi",
           "quote": "Moving Tables and Fields Between AppSource Extensions; Move Down Scenario; Move Up Scenario"
+        }
+      ]
+    },
+    "video/VRX0iXmzm2M": {
+      "kind": "video",
+      "key": "video/VRX0iXmzm2M",
+      "hash": "7cb781ae225196006b63050b6cb873c3c1ed11a12f8c9a3ad3eaa148843bdd9c",
+      "title": "20261221 - Your Copilot Bill Is About to Explode Choose Wisely",
+      "source": "yt-areopa",
+      "at": "2026-12-23T00:59:39.710Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "agentic development; context windows; token caching; github copilot; claude"
         }
       ]
     },

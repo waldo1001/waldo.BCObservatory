@@ -22,7 +22,7 @@ review:
   at: "2026-10-07T22:49:16.532Z"
   flags: []
 generated:
-  at: "2026-12-22T00:48:52.591Z"
+  at: "2026-12-23T00:59:01.981Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -85,8 +85,7 @@ links:
     - object/page/595
     - object/page/38
     - object/page/48
-  features:
-    - feature/573322
+  features: []
   topics: []
   localizations: []
   videos: []
@@ -193,12 +192,10 @@ features:
     verified: false
     status_source: video
   - name: Analysis views in page customizations and profiles
-    status: ga
+    status: unclear
     t: 278
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573322"
+    status_source: video
   - name: Read-only shipped analysis views
     status: unclear
     t: 347
@@ -282,12 +279,10 @@ The demo then shows the result in a deployed environment. Shipped views appear r
 | Support for analysis views in AL | status not stated, demoed | [1:28](https://www.youtube.com/watch?v=Afv-r-eDt90&t=88s) |  |
 | Analysis view descriptions and tooltips | status not stated, demoed | [2:41](https://www.youtube.com/watch?v=Afv-r-eDt90&t=161s) |  |
 | Analysis views in page extensions | status not stated, demoed | [4:01](https://www.youtube.com/watch?v=Afv-r-eDt90&t=241s) |  |
-| Analysis views in page customizations and profiles | generally available (roadmap [Use system audit fields in analysis mode and in profiles](../features/573322.md)), demoed | [4:38](https://www.youtube.com/watch?v=Afv-r-eDt90&t=278s) |  |
+| Analysis views in page customizations and profiles | status not stated, demoed | [4:38](https://www.youtube.com/watch?v=Afv-r-eDt90&t=278s) |  |
 | Read-only shipped analysis views | status not stated, demoed | [5:47](https://www.youtube.com/watch?v=Afv-r-eDt90&t=347s) |  |
 | Analysis view personalization | status not stated, demoed | [6:40](https://www.youtube.com/watch?v=Afv-r-eDt90&t=400s) |  |
 | Built-in analysis views across Business Central application areas | announced | [7:35](https://www.youtube.com/watch?v=Afv-r-eDt90&t=455s) | "These are coming in 28.x. So, for sales we aim to have analysis views on sales orders" ([7:50](https://www.youtube.com/watch?v=Afv-r-eDt90&t=470s)) |
-
-A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

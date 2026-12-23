@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:45:36.607Z"
+  at: "2026-12-23T00:54:12.810Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 96fa70b02d33e3310ee023fadfdc6c2a5d8f7604aff76f9cb3ee7e7e82dbedbc
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/System%20Application/App/Entitlements/Dynamics365AccountantHub.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/System%20Application/App/Entitlements/Dynamics365AccountantHub.Entitlement.al
     title: src/System Application/App/Entitlements/Dynamics365AccountantHub.Entitlement.al (releases/29.x)
     date: null
-    commit: 4b5f348fc7f7c656984e244ab3c225709bad3de0
+    commit: 51c441815489a421b9faeddf5a5dfbcfb01a5000
     t: null
     quote: null
 links:
@@ -81,7 +81,7 @@ relations:
 
 > Entitlement "Dynamics 365 - Accountant Hub" in System Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
 
-System Application · System.Security.AccessControl · BC23-30 · [source at 4b5f348f](https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/System%20Application/App/Entitlements/Dynamics365AccountantHub.Entitlement.al) · facts from BC29
+System Application · System.Security.AccessControl · BC23-30 · [source at 51c44181](https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/System%20Application/App/Entitlements/Dynamics365AccountantHub.Entitlement.al) · facts from BC29
 
 ## Across versions
 

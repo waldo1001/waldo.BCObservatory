@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:45:36.607Z"
+  at: "2026-12-23T00:54:12.810Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: fd3d21bd149d0e4ea82ddcc35c69d2463d015dc54c909e9738c2318b32855cd8
+  input_hash: edbe00ec269e1c439e1eee33dc8d1d05576345539ba95d45ecf21ed2a39f8cd7
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralEssentialEmbeddedBaseApp.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralEssentialEmbeddedBaseApp.Entitlement.al
     title: src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralEssentialEmbeddedBaseApp.Entitlement.al (releases/29.x)
     date: null
-    commit: 4b5f348fc7f7c656984e244ab3c225709bad3de0
+    commit: 51c441815489a421b9faeddf5a5dfbcfb01a5000
     t: null
     quote: null
 links:
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15545
 object_type: entitlement
 object_id: null
 name: Dynamics 365 Business Central Essential - Embedded BaseApp
@@ -81,7 +83,11 @@ relations:
 
 > Entitlement "Dynamics 365 Business Central Essential - Embedded BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
 
-Base Application · System.Security.AccessControl · BC23-30 · [source at 4b5f348f](https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralEssentialEmbeddedBaseApp.Entitlement.al) · facts from BC29
+Base Application · System.Security.AccessControl · BC23-30 · [source at 51c44181](https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralEssentialEmbeddedBaseApp.Entitlement.al) · facts from BC29
+
+## Recent changes
+
+- 2026-12-22 [#15545 [Item Tracking] Audit tracking code changes on save with indirect insert permission](../../changes/bcapps/15545.md) (main, BC30, fix)
 
 ## Across versions
 

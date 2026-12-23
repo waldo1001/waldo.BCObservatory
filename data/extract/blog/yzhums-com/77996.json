@@ -7,11 +7,11 @@
   "words": 571,
   "summary": "A collection of practical articles demonstrating how to use JavaScript Control Add-ins to extend Business Central's user interface with custom functionality like calculators, signature pads, widgets, navigation menus, Kanban boards, and barcode scanning.",
   "key_points": [
-    "Control Add-ins enable developers to integrate custom user interfaces and JavaScript functionality into Business Central pages",
-    "Developers can combine AL, JavaScript, HTML, and CSS to create interactive experiences",
-    "Examples include calculators, signature pads, weather widgets, tree navigation menus, Kanban boards, and barcode scanners",
-    "Control Add-ins allow customization of sales order pages, role centers, and other Business Central elements",
-    "The series demonstrates how to build both simple and complex UI extensions"
+    "The post collects the author's earlier articles on extending the Business Central UI with JavaScript control add-ins",
+    "The add-ins combine AL with JavaScript, HTML and CSS to make pages more interactive",
+    "Main examples: a calculator and a signature pad on the sales order page, a mini widget on the Role Center, a tree navigation menu, and a drag-and-drop sales order Kanban board",
+    "Related examples: a Base64 image viewer and continuous barcode scanning started from AL",
+    "The author calls these sample implementations to adapt to business needs and plans to keep the list updated"
   ],
   "systems": [
     "development",

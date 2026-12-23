@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/15633",
+  "input_hash": "139b8a4e68bec5000e13ca241dd58abc8a5fa7d315eeef7cb6ebb0d04818e6ee",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-23T01:02:16.993Z",
+  "issues": [
+    "The description is only a work-item link. Every file has balanced +/- lines and the interim approval test file already existed, so the claims about new setup storage and a refactor are not supported.",
+    "The summary and key points were reworded to stay within the title and the changed files."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.026089,
+    "changes_in_call": 5
+  }
+}

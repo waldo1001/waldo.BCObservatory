@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.958Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -221,6 +221,7 @@ links:
     - change/bcapps/13330
     - change/bcapps/13342
     - change/bcapps/13488
+    - change/bcapps/13587
     - change/bcapps/14364
     - change/bcapps/14574
     - change/bcapps/14970
@@ -372,6 +373,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13330 Bug 656921: [master] Recurring Frequency missing from Edit in Excel](../../../../changes/bcapps/13330.md) (code change): "Recurring Frequency field is now editable in Edit in Excel for recurring general journals"
 - [#13342 [Main] Incorrect Buyer/Seller Registration No. Written to Detailed GST Ledger Entry When Posting Purchase Invoice Without Order Address](../../../../changes/bcapps/13342.md) (code change): "Detailed GST Ledger Entry When Posting Purchase Invoice"
 - [#13488 [29.X]-Applying entries across posting groups (Allow Multiple Posting Groups) posts the G/L entries that move the amount between receivables accounts with ACY = 0](../../../../changes/bcapps/13488.md) (code change): "G/L entries moving amounts between receivables accounts use correct ACY values"
+- [#13587 Update Corp Card manual selection](../../../../changes/bcapps/13587.md) (code change): "New queries for report and posted report card displays"
 - [#14364 [main] Align G/L Register Posting Date with released schema](../../../../changes/bcapps/14364.md) (code change): "The G/L Register table schema in W1 is updated to match"
 - [#14574 [Main]ERM Purchase Payables.UnreliazedGainLossEntrieAreClearWhenUsingMultiplePostingGroups fails (G/L account not balanced)- #13241](../../../../changes/bcapps/14574.md) (code change): "unbalanced G/L account when a payment used a different vendor posting group"
 - [#14970 Align NL G/L Account omit-description field ID with W1](../../../../changes/bcapps/14970.md) (code change): "The NL localization of table 15 'G/L Account' now uses field ID 70"

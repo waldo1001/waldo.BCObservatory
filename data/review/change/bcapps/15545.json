@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15545",
+  "input_hash": "511a9e5adee37b7a330877e43fef77b5fd769621b6813b9ba56b486a38560f6c",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-23T01:02:16.993Z",
+  "issues": [
+    "Key point 5 is wrong: entitlements gain the ITEM TRACKING CHANGE permission set, not a read permission, and the direct-to-indirect insert change (Ri instead of RI) applies to the Item Tracking Code Change Log audit table, not to Item.",
+    "Leaves out that a destination Item Tracking Code with expiration dates is now allowed."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.026089,
+    "changes_in_call": 5
+  }
+}

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -99,9 +99,9 @@ links:
     - post/demiliani-com/12644
     - post/demiliani-com/13814
     - post/demiliani-com/17529
-    - post/demiliani-com/17741
     - post/katson-com/5614
     - post/kauffmann-nl/8436
+    - post/thinkaboutit-be/8400
     - post/yzhums-com/71363
   guidelines: []
   changes:
@@ -151,6 +151,7 @@ links:
     - change/bcapps/11213
     - change/bcapps/11290
     - change/bcapps/11333
+    - change/bcapps/11375
     - change/bcapps/11381
     - change/bcapps/11383
     - change/bcapps/11420
@@ -301,6 +302,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11213 Fix sample invoice email when the agent setup is not saved yet](../../../../changes/bcapps/11213.md) (code change): "The payables agent demo guide now receives the setup configuration"
 - [#11290 [Bug 640454] Scope Expense Agent Entra permissions by company](../../../../changes/bcapps/11290.md) (code change): "Expense Agent now manages Microsoft Entra permissions scoped to individual companies"
 - [#11333 Align travel request APIs with employee travelers and expense report lifecycle](../../../../changes/bcapps/11333.md) (code change): "Expense Agent APIs now align travel request and expense report workflows"
+- [#11375 Obsolete GPT-5.5 chat and add GPT-5.6 Ceres deployments](../../../../changes/bcapps/11375.md) (code change): "Sales Order Agent attachment extraction and item search now use them"
 - [#11381 Slice 641293: [Expense Agent] Expense Locations and Per-diem rules in configuration - added check for existing country](../../../../changes/bcapps/11381.md) (code change): "Expense Agent setup now skips creating expense locations for country and currency codes that do not exist"
 - [#11383 [SOA] Fix "The Order Promising Setup does not exist." crash when setting quote quantity](../../../../changes/bcapps/11383.md) (code change): "The Sales Order Agent now handles missing Order Promising Setup gracefully"
 - [#11420 [Master] - [Expense Management] Hide Enable Agent on Expense Agent Setup Page](../../../../changes/bcapps/11420.md) (code change): "Hide Enable Agent on Expense Agent Setup Page"
@@ -345,10 +347,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: debugging agent sessions.](../../../../posts/demiliani-com/12644.md) (community post): "AL Language extension runtime 17.0 introduces debugging support for agent sessions in Business Central"
 - [Dynamics 365 Business Central: new model choice in Agent definition.](../../../../posts/demiliani-com/13814.md) (community post): "new Agent codeunit methods: SetModelId, SetModelIdToAuto, GetModelId"
 - [Copilots and agents for Dynamics 365 Business Central: our new book is out!](../../../../posts/demiliani-com/17529.md) (community post): "covering copilots, agents, and various implementation approaches using AL"
-- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../../../posts/demiliani-com/17741.md) (community post): "custom agents with AL code and AI Development Toolkit are needed for complex workflows"
 - [Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It](../../../../posts/katson-com/5614.md) (community post): "Production agents require AL implementation for versioning and upgrades"
 - [Designing Agents for Business Central](../../../../posts/kauffmann-nl/8436.md) (community post): "Production agents require manual conversion to AL code"
-- [Business Central 2026 release wave 1 (BC28): New template for getting started with creating agents](../../../../posts/yzhums-com/71363.md) (community post): "the AL Language extension adds an Agent template to the AL: New Project command"
+- [Business Central 29: What’s New in the MCP Server?](../../../../posts/thinkaboutit-be/8400.md) (community post): "AI agents dynamically construct and execute AL queries to analyze data across multiple tables"
+- [Business Central 2026 release wave 1 (BC28): New template for getting started with creating agents](../../../../posts/yzhums-com/71363.md) (community post): "Agent template to the AL: New Project command in VS Code"
 - [Getting Started With Agent Testing: How to Write Agent Evals in AL (Part 2)](../../../../videos/aNRzlbxVPWE.md) (video): "Agent evaluation; logging and validation"
 - [What's New: Coding Business Central Agents with AI Development Toolkit](../../../../videos/EwN3xb2q7vE.md) (video): "agent development; al coding; agent interfaces; task management"
 - [Microsoft presents: Building and shipping agents in Business Central](../../../../videos/MNwTt06ZxwY.md) (video): "Agent creation and configuration; Manage user access for agents; Profiles and permissions configuration"

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-23T01:03:44.594Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -420,7 +420,7 @@ narrative: generated
 
 > Tables and data in AL covers how to define tables, read and modify records, use queries, FlowFields, indexing (SIFT, NCCI), streaming, and XMLport or Excel import and export. It also covers number sequences and DataTransfer for bulk copying during upgrade and install. It answers how-to and syntax questions on working with data in AL.
 
-Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Tables and data · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [Programming in the AL language](../programming-in-the-al-language.md) > Tables and data · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -439,7 +439,7 @@ Start with Defining table structures if you are new to tables. Then go to Readin
 - FlowFields calculate values dynamically without storing them, using CalcFormula, and FlowFilters limit those calculations at runtime.
 - Indexing covers SIFT and NCCI: fast sums, FlowField optimization, SIFT maintenance costs, NCCI evaluation and tracing in SQL Server, and migrating from SIFT to NCCI.
 - NumberSequence uses SQL Server sequences with Insert, Delete, Next, Current and Exists methods. It supports gaps and avoids blocking, unlike number series.
-- DataTransfer offers CopyRows and CopyFields, with SetTables, AddFieldValue, AddConstantValue and AddJoin. It is for upgrade and install, and the summary names 2022 release wave 2.
+- DataTransfer offers CopyRows and CopyFields, with SetTables, AddFieldValue, AddConstantValue and AddJoin, for bulk copying during upgrade and install. Its page references 2022 release wave 2.
 
 ## Subtopics
 

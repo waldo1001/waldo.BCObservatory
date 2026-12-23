@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/15695",
+  "input_hash": "46680166b987bf3c4a7adb921ddaec7656b6cf82ac67a872315bc67e39069a63",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-23T01:02:16.993Z",
+  "issues": [
+    "This is a migration to a new platform callback that keeps existing settings and default behavior, so refactor fits better than feature."
+  ],
+  "applied": [
+    "kind refactor"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.026089,
+    "changes_in_call": 5
+  }
+}

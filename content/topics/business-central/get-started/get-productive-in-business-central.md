@@ -6,12 +6,12 @@ summary: "Everyday use of Business Central: basic settings, data entry, dates, s
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-23T01:03:36.276Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -435,7 +435,7 @@ narrative: generated
 
 > Everyday use of Business Central: basic settings, data entry, dates, search (Tell Me, Role Explorer, filters), notifications, attachments, company switching, performance tips, and Copilot preview. Subtopics cover Microsoft 365 apps, personalization, reports, document layouts, sharing and accessibility. It answers how-to questions for end users.
 
-Path: [Get started](../get-started.md) > Get productive in Business Central · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../get-started.md) > Get productive in Business Central · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

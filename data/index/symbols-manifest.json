@@ -1,9 +1,9 @@
 {
   "schema": "bcobs-symbols@1",
   "major": "29",
-  "commit": "4b5f348fc7f7c656984e244ab3c225709bad3de0",
-  "built_at": "2026-12-22T00:53:35.990Z",
-  "objects": 16586,
+  "commit": "51c441815489a421b9faeddf5a5dfbcfb01a5000",
+  "built_at": "2026-12-23T01:04:31.488Z",
+  "objects": 16587,
   "country_rows": {
     "fields": 5810,
     "events": 593,
@@ -12,28 +12,28 @@
   },
   "kinds": {
     "fields": {
-      "file": "symbols-fields-5c902ea29374.json",
-      "count": 62132,
-      "sha256": "5c902ea29374d372a4e51f1e35b146fd72941c3661c2353a4bfe0b3e9ef27097",
-      "bytes": 4487186
+      "file": "symbols-fields-d0496ae188a7.json",
+      "count": 62140,
+      "sha256": "d0496ae188a7cbeb9d8d71f4d0380bb2ce25e387f2bd693d8707cd6fc156a963",
+      "bytes": 4488710
     },
     "events": {
-      "file": "symbols-events-a7286df804da.json",
-      "count": 25905,
-      "sha256": "a7286df804dade44bf4633ced79d64ec7d8c376873a8ab3cb550435813080d6c",
-      "bytes": 2537164
+      "file": "symbols-events-3b85696aabb2.json",
+      "count": 25906,
+      "sha256": "3b85696aabb2a0c6e5a54acb3365cb45e17752c2002c210ac8b4daa8806f5a2d",
+      "bytes": 2537407
     },
     "procs": {
-      "file": "symbols-procs-f274bd0063d7.json",
-      "count": 41513,
-      "sha256": "f274bd0063d7b1b7bf89220cdcfb0e0800abe24a14f1716093a66b0ad3e40b66",
-      "bytes": 3293756
+      "file": "symbols-procs-204ce29eab7a.json",
+      "count": 41524,
+      "sha256": "204ce29eab7a2f511f4d4a8ad239f9fc6058ed43e65fd917bb51029839f82984",
+      "bytes": 3295517
     },
     "values": {
-      "file": "symbols-values-91f1163e41fa.json",
-      "count": 6439,
-      "sha256": "91f1163e41fa39c0e3df17af7ae96079ba9c82377d02b2fc3fec43f1d79161fa",
-      "bytes": 293047
+      "file": "symbols-values-004a6b395e7d.json",
+      "count": 6440,
+      "sha256": "004a6b395e7dd64918a8cfff7c882c07f7df029146f753a7f2e8ba0fa1e9c6dd",
+      "bytes": 293088
     }
   }
 }

@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/15705",
+  "input_hash": "a8f572ade366c3b952bc0dc156c1188b5965c7c2052bfde12d0055a8e080b22a",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-23T01:02:16.993Z",
+  "issues": [
+    "Key point 4 says the comparison is on costs. It is on the Cost Application flag, and the no-write case for unchanged values comes from the description of the tests."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.026089,
+    "changes_in_call": 5
+  }
+}

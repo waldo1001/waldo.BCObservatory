@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:45:36.607Z"
+  at: "2026-12-23T00:54:12.810Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 28ed3615132adb9fa8c6d898bcec384e0bc9d8d85b024e114cdeb4a394105921
+  input_hash: a6dc174dbb0a07ba6eb86be53d2a8273c990e6909ed97f1ed6c65d32a094ab8a
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralBasicFinancialsBaseApp.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralBasicFinancialsBaseApp.Entitlement.al
     title: src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralBasicFinancialsBaseApp.Entitlement.al (releases/29.x)
     date: null
-    commit: 4b5f348fc7f7c656984e244ab3c225709bad3de0
+    commit: 51c441815489a421b9faeddf5a5dfbcfb01a5000
     t: null
     quote: null
 links:
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15545
 object_type: entitlement
 object_id: null
 name: Dynamics 365 Business Central Basic Financials BaseApp
@@ -81,7 +83,11 @@ relations:
 
 > Entitlement "Dynamics 365 Business Central Basic Financials BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
 
-Base Application · System.Security.AccessControl · BC23-30 · [source at 4b5f348f](https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralBasicFinancialsBaseApp.Entitlement.al) · facts from BC29
+Base Application · System.Security.AccessControl · BC23-30 · [source at 51c44181](https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralBasicFinancialsBaseApp.Entitlement.al) · facts from BC29
+
+## Recent changes
+
+- 2026-12-22 [#15545 [Item Tracking] Audit tracking code changes on save with indirect insert permission](../../changes/bcapps/15545.md) (main, BC30, fix)
 
 ## Across versions
 

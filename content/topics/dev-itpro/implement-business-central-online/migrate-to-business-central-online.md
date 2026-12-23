@@ -6,12 +6,12 @@ summary: Migration of data from on-premises and other source systems to Business
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-23T01:03:45.973Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -365,7 +365,7 @@ narrative: generated
 
 > Migration of data from on-premises and other source systems to Business Central online. It covers the migration overview, source-specific paths (Business Central on-premises, NAV, GP, SL, QuickBooks), custom SQL migrations, FAQ and troubleshooting. It answers which path to choose and how to run and fix a cloud migration.
 
-Path: [Implement Business Central online](../implement-business-central-online.md) > Migrate to Business Central online · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Implement Business Central online](../implement-business-central-online.md) > Migrate to Business Central online · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -377,13 +377,13 @@ Start with the overview to pick a path, then open the subtopic for your source. 
 
 ## Key points
 
-- The overview covers migration from on-premises Business Central, Dynamics GP, SL, NAV and C5, and the options for each: cloud migration tool, configuration packages, templates, custom SQL migration.
+- The overview covers moving on-premises Business Central, Dynamics GP, SL, NAV and C5 workloads to Business Central online. It describes the cloud migration tool, configuration packages, templates, custom SQL migration and the Business Central 14 reimplementation route.
 - On-premises Business Central, GP and SL migrations follow the same stages: prepare, set up cloud migration, replicate data, upgrade data, complete.
-- NAV migration goes through BC14 and requires converting C/AL customizations to AL extensions.
+- NAV migration goes through BC14. The NAV subtopic covers route choice, data preparation and converting C/AL customizations to AL extensions.
 - QuickBooks Desktop and QuickBooks Online each have a data migration extension. A separate extension imports QuickBooks Payroll files.
-- Custom migration from any SQL source can use no-code table, replication and setup mappings, custom migration apps with provider and table mapping interfaces, or an extended BC14 reimplementation tool.
+- Custom migration from any SQL-based source can use no-code table, replication and setup mappings, custom migration apps with provider and table mapping interfaces, or an extended BC14 reimplementation tool.
 - The FAQ covers system requirements, data limits, SQL connection strings, the self-hosted integration runtime, Azure Data Factory, the intelligent cloud permission set and data compression.
-- Troubleshooting checks SQL Server compatibility level, change tracking, migration user permissions, integration runtime setup, company name validation and Tenant Media table monitoring (version 25.0 is mentioned).
+- Troubleshooting checks SQL Server compatibility level, change tracking, migration user permissions, integration runtime setup, company name validation and Tenant Media table monitoring.
 
 ## Subtopics
 

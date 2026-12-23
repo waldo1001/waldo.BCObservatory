@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.021017
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-23T01:03:40.847Z",
+    "verdict": "approve",
+    "issues": [
+      "The overview marks Expense Agent as preview but lists Analysis assist and Bank account reconciliation assist with no label, even though both are preview features according to their summaries. That could suggest they are generally available.",
+      "The Summarize section also contains an Expense Agent troubleshooting guide. The narrative doesn't mention it, so agents may not find it there."
+    ],
+    "input_hash": "9172f40a318a9ae96741279e07c2b6d9d4c321fcbd6d3cdc646120288afaac77",
+    "cost_usd": 0.061668
   }
 }

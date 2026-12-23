@@ -12,7 +12,7 @@ review:
   at: "2026-12-06T00:54:52.153Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -320,6 +320,8 @@ links:
     - post/jeremyvyska-com/https-jeremyvyska-com-2026-03-30-agentic-development-training-beginner-recording-now-available-plus--4942197c10
     - post/jeremyvyska-com/https-jeremyvyska-com-2026-10-25-fall-2026-agentic-development-classes--bd5f244068
   guidelines: []
+  changes:
+    - change/bcapps/10205
 learn_toc_path:
   - Integration with AI
 toc_file: dev-itpro/TOC.md
@@ -374,10 +376,11 @@ For connecting outside tools, the Model Context Protocol pages describe the Busi
 - [Integrate with Model Context Protocol](integration-with-ai/integrate-with-model-context-protocol.md) (6 pages)
 - [Designing and coding agents (preview)](integration-with-ai/designing-and-coding-agents-preview.md) (23 pages)
 
-## Videos and posts
+## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#10205 Deprecate Text Completion API in AI SDK (work item 621038)](../../changes/bcapps/10205.md) (code change): "The Text Completion API in the Azure OpenAI AI module is marked obsolete"
 - [From Chat Completions to Responses API: why Azure OpenAI’s new paradigm changes everything.](../../posts/demiliani-com/13611.md) (community post): "Business Central's System.AI namespace currently wraps Chat Completions and provides guardrails, telemetry, and managed resources"
 - [Building at Scale: Long-Running AI Agents for Real Development](../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-02-10-building-at-scale-long-running-ai-agents-for-real-development--5216a7f1e1.md) (community post): "long-running agentic mode to build a 38-app Business Central ecosystem"
 - [Agentic Development Training Spring/Summer 2026](../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-03-01-agentic-development-training-spring-summer-2026--c7a78a86a6.md) (community post): "agentic development training program in two phases: three online levels"

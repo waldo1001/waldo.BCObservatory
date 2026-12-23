@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15321",
+  "input_hash": "fc8c1d1ae337685ba5ff86a85c713ad4956c8e1abe39e09215851ea7ea4fa85f",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-23T01:02:22.448Z",
+  "issues": [
+    "Key point claiming no performance impact misstates the risk note: the PR adds one indexed existence check per record plus an E-Document fallback lookup, cached per record.",
+    "Missing that posted documents no longer count as agent documents and that the source PDF is attached to feedback."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025681,
+    "changes_in_call": 6
+  }
+}

@@ -9,11 +9,11 @@
   ],
   "summary": "Item tracking code changes are now audited at save time rather than during validation, preventing audit entries for unsaved changes and ensuring the audit insert operates within the item's save transaction with proper company isolation.",
   "key_points": [
-    "Moved audit insert from field validation to Item OnBeforeModifyEvent to log only changes that are actually saved",
-    "Audit path uses the item's company context throughout, preventing cross-company isolation issues",
-    "Validation and confirmation logic remain in place but no longer trigger audit entries prematurely",
-    "Logger now receives the full Item record instead of only the item number for better context",
-    "Added ITEM TRACKING CHANGE read permission to 15 W1 license entitlements and changed Item insert permission from direct to indirect"
+    "Audit insert moved from field validation to Item OnBeforeModifyEvent, so only saved changes are logged",
+    "Stored code is read instead of xRec; temporary items, unchanged codes and basic changes are skipped",
+    "Audit path uses the item's company throughout, and the logger now receives the Item record",
+    "A destination Item Tracking Code with expiration dates is now allowed",
+    "ITEM TRACKING CHANGE permission set added to 15 W1 entitlements; audit log insert is granted indirectly (Ri)"
   ],
   "change_kind": "fix",
   "behavior_change": true,

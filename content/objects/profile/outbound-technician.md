@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:45:36.607Z"
+  at: "2026-12-23T00:54:12.810Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: d37ede5afad78861a23f38138e699df57ffbf9b02250b49f00186f9cb128ac6d
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Layers/W1/BaseApp/Service/RoleCenters/OutboundTechnician.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Layers/W1/BaseApp/Service/RoleCenters/OutboundTechnician.Profile.al
     title: src/Layers/W1/BaseApp/Service/RoleCenters/OutboundTechnician.Profile.al (releases/29.x)
     date: null
-    commit: 4b5f348fc7f7c656984e244ab3c225709bad3de0
+    commit: 51c441815489a421b9faeddf5a5dfbcfb01a5000
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Profile "OUTBOUND TECHNICIAN" in Base Application (Microsoft.Service.RoleCenters). Present since at least BC23, still in BC30.
 
-Base Application · Microsoft.Service.RoleCenters · captioned "Outbound Technician - Customer Service" · BC23-30 · [source at 4b5f348f](https://github.com/microsoft/BCApps/blob/4b5f348fc7f7c656984e244ab3c225709bad3de0/src/Layers/W1/BaseApp/Service/RoleCenters/OutboundTechnician.Profile.al) · facts from BC29
+Base Application · Microsoft.Service.RoleCenters · captioned "Outbound Technician - Customer Service" · BC23-30 · [source at 51c44181](https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Layers/W1/BaseApp/Service/RoleCenters/OutboundTechnician.Profile.al) · facts from BC29
 
 ## Properties
 

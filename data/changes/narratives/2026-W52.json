@@ -1,23 +1,23 @@
 {
   "week": "2026-W52",
-  "input_hash": "536836031fd7e87b535fb2a64a7b9b7a5b142785b0d6fe8260ea145dc67b5407",
-  "text": "All nine pull requests landed in microsoft/BCApps on 21 December; each changes behaviour and none is marked as breaking. Three concern the Sales Order Agent. #13055 pauses the agent in unattended companies: a daily check deactivates it when no user signed in for 14 days, or when Email Monitoring is on and for 14 days neither the setup was saved nor item availability checked. Scheduled tasks are removed and SOA Setup shows a notification. #15674 starts item search initialization before setup writes, avoiding SQL Server transaction conflicts when change tracking is first enabled. #15649 gives LogInManagement inherent permissions to write User Time Register entries when sessions close. In subcontracting, #15510 makes outbound transfers apply the destination SKU's flushing method to production order components; cancelling the last unshipped line restores the original method if the component is unchanged and has no consumption. Three Czech localization changes follow. #15430 updates the VAT Control Report for rules effective 1 January 2027 and adds four correction types. #15111 fixes Post Payment VAT and Send on sales advance letters. #15110 removes a wrong block on editing Original Document VAT Date when VAT Date Usage is off. #14156 switches the Expense Activity Log API to ascending entry order so paging from a skiptoken works, and #15472 adds a tenant-wide AI consumption overview page.",
-  "changes": 9,
+  "input_hash": "5ccd562baf8f993f7b068a7149417ae0218ab877378b5f66315ef07a302eed9b",
+  "text": "Most of the week's 20 BCApps pull requests change behaviour, and none are marked breaking. Two fixes narrow what gets saved: #15705 reloads Item Application Entry before updating the Cost Application flag, and #15704 makes Update Currency Factor persist only the factor change. #15545 moves item tracking code auditing to save time. Agent work is the largest theme. #13055 uses a daily check to pause the Sales Order Agent automatically, for example when no user has signed in for 14 days. #15674 avoids a database transaction conflict during the agent's setup, and #15649 fixes a permission error when sessions close. #15321 adds feedback actions for Payables Agent documents. #15633 adds an interim approver to the Expense Agent workflow, and #14156 fixes paging in the Expense Activity Log API. #15498 makes MCP configuration pages respect Agent Tools availability, and #15472 adds a tenant-wide AI consumption overview. In finance, #15117 makes VAT settlement update analysis views, and #15582 adds GST e-invoicing for reverse-charge self-invoices. The Czech localization gets #15430 for the 2027 VAT Control Report changes, plus fixes #15111 and #15110. Manufacturing gets #15429, which adds Line No. to production order pages, and #15510, which applies SKU flushing methods on subcontracting transfers. Last, #15695 is a refactor of agent business skills enablement, and #15486 reduces repeated reads in No. Series and Cost Accounting.",
+  "changes": 20,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.018265999999999998,
-  "at": "2026-12-22T00:12:29.038Z",
+  "cost_usd": 0.028836,
+  "at": "2026-12-23T00:11:52.399Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-22T00:52:04.378Z",
+    "at": "2026-12-23T01:02:50.933Z",
     "verdict": "fix",
     "issues": [
-      "\"The Sales Order Agent got the most attention\" is not supported: the Sales Order Agent and the Czech localization each had three pull requests.",
-      "\"Two fixes support it\" says #15674 and #15649 support #13055, but the source doesn't say that. They are separate Sales Order Agent fixes.",
-      "The paragraph is about 239 words, over the 220-word limit."
+      "#15674 is described as fixing a setup permission error, but its summary says it moves item search setup ahead of setup writes to avoid database transaction conflicts. Only #15649 is about a permission error, at session close.",
+      "#13055: 'after 14 days of inactivity' is vague. The summary says a daily check pauses the agent when no user has signed in for 14 days, with a second rule when Email Monitoring is on.",
+      "Minor: the paragraph doesn't say what #15429 does (it adds Line No. to production order pages), and 'which covers subcontracting flushing methods' could be read as covering both manufacturing pull requests. It applies only to #15510."
     ],
-    "input_hash": "536836031fd7e87b535fb2a64a7b9b7a5b142785b0d6fe8260ea145dc67b5407",
-    "cost_usd": 0.10273199999999999,
+    "input_hash": "5ccd562baf8f993f7b068a7149417ae0218ab877378b5f66315ef07a302eed9b",
+    "cost_usd": 0.104404,
     "applied": [
       "text"
     ],

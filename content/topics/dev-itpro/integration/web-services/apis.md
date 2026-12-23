@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 2f1dbba42e33f5c41569e78796ed7b9cff4ba8e48d3dd174c52b959817d225fb
@@ -343,6 +343,7 @@ links:
     - post/thinkaboutit-be/7813
     - post/thinkaboutit-be/8272
     - post/yzhums-com/63801
+    - post/yzhums-com/68873
     - post/yzhums-com/70369
     - post/yzhums-com/74390
     - post/yzhums-com/77607
@@ -372,7 +373,7 @@ coverage:
   learn: 261
   code: 1
   video: 2
-  blog: 14
+  blog: 15
   guideline: 0
 bc_forms:
   - 812
@@ -467,6 +468,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Quick Tip: BC28: What Is New in Document Reporting](../../../../posts/thinkaboutit-be/7813.md) (community post): "36 new document APIs covering sales, purchasing, inventory, and assembly"
 - [Business Central 29: More Control Over Report Layouts and New Report Inbox APIs](../../../../posts/thinkaboutit-be/8272.md) (community post): "Report Inbox APIs enable Power Automate, Copilot Studio agents, and external applications"
 - [Dynamics 365 Business Central Blog Series: REST API web services (APIs)](../../../../posts/yzhums-com/63801.md) (community post): "OAuth 2.0 authentication is required for API access as Basic Auth was removed"
+- [Business Central 2025 wave 2 (BC27.1): Connect AI agents to Business Central through MCP server (Dynamics 365 Business Central MCP)](../../../../posts/yzhums-com/68873.md) (community post): "MCP is an open standard that lets AI agents discover and invoke Business Central operations"
 - [Dynamics 365 Business Central: Does the API support Multi-level Expand (Multi layers)](../../../../posts/yzhums-com/70369.md) (community post): "Business Central REST API supports multi-level expand nested data retrieval"
 - [Business Central 2026 release wave 1 (BC28.2): Use new APIs for analyzing approval workflows for auditors and IT staff](../../../../posts/yzhums-com/74390.md) (community post): "Seven new read-only APIs for analyzing approval workflows"
 - [Business Central 2026 release wave 2 (BC29): New API Overview page to view all available APIs (Discover APIs with the API Overview page)](../../../../posts/yzhums-com/77607.md) (community post): "new API Overview page that provides a standard way to explore all available APIs"

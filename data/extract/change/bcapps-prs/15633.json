@@ -6,13 +6,12 @@
   "systems_joined": [
     "copilot"
   ],
-  "summary": "The Expense Agent workflow now includes interim approvers to handle approval chains in the expense report process, with supporting updates to approval management, capabilities, and setup components.",
+  "summary": "Updates the Expense Agent interim approver work in the approval workflow, per the title. The edits touch approval management, the capabilities provider and enum, the Expense Report and setup pages, the setup table, and the related tests.",
   "key_points": [
-    "Added interim approver support to the Expense Report Approval workflow",
-    "Updated Expense Capabilities Provider to reflect new interim approver capability",
-    "Modified Expense Agent Setup configuration to store interim approver settings",
-    "Enhanced test coverage for interim approval scenarios",
-    "Refactored related enum, page, and table definitions"
+    "Title describes adding an interim approver to the Expense Agent workflow",
+    "Changes touch Expense Report Approval Mgmt and the Expense Capabilities Provider and Expense Capability enum",
+    "Expense Agent Setup table and page and the Expense Report page are adjusted",
+    "Capabilities API tests and interim approval tests are updated"
   ],
   "change_kind": "feature",
   "behavior_change": true,

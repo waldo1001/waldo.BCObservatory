@@ -8,11 +8,11 @@
   ],
   "summary": "Purchase Invoice and Purchase Credit Memo pages now display feedback actions for documents created by the Payables Agent, recognizing both V1 and V2 documents, with feedback visibility controlled by tenant settings and agent session state.",
   "key_points": [
-    "Feedback action added to Purchase Invoice and Purchase Credit Memo for agent-created documents only, never in agent sessions",
-    "Agent document recognition checks V2 work item outcome and V1 e-document link without adding new fields",
-    "Ready for review cue shown only for V1 documents; V2 review requests already counted under Need attention",
-    "V2 instructions now report all discrepancies in final review and check for duplicate vendor invoices once",
-    "No performance impact to hot pages beyond indexed existence checks with caching until record change"
+    "Provide feedback action added to Purchase Invoice and Purchase Credit Memo, shown only on agent-created documents, never in the agent session and only when tenant feedback is enabled",
+    "Agent documents are recognized by the V2 work item outcome, then the V1 e-document link, with no new Purchase Header fields; posted documents no longer count",
+    "Ready for review cue shown only for V1; V2 review requests count under Need attention",
+    "V2 instructions list all discrepancies in one final review and check once for duplicate vendor invoice or credit memo numbers",
+    "Hot pages pay one indexed existence check per record, plus an E-Document lookup on a miss, cached until the record changes"
   ],
   "change_kind": "feature",
   "behavior_change": true,

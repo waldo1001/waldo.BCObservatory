@@ -4,13 +4,13 @@
   "summary": "Migration of data from on-premises and other source systems to Business Central online. It covers the migration overview, source-specific paths (Business Central on-premises, NAV, GP, SL, QuickBooks), custom SQL migrations, FAQ and troubleshooting. It answers which path to choose and how to run and fix a cloud migration.",
   "overview": "This section explains how to move data from an existing system into Business Central online. The overview page lists the supported sources: on-premises Business Central, Dynamics GP, Dynamics SL, Dynamics NAV and Dynamics C5. It also describes the migration options: the cloud migration tool, configuration packages, templates, custom SQL migration and the Business Central 14 reimplementation route.\n \nEach source has its own subtopic. On-premises Business Central, GP and SL follow a similar sequence: plan and prepare, set up cloud migration, replicate data, upgrade data, and complete the migration. NAV goes through BC14 and includes converting C/AL customizations to AL extensions. QuickBooks uses data migration extensions for Desktop and Online, plus a payroll file import extension.\n \nStart with the overview to pick a path, then open the subtopic for your source. Use the custom SQL page if your source is not covered. Use the FAQ for requirements, limits and the integration runtime, and the troubleshooting page when a migration fails.",
   "key_points": [
-    "The overview covers migration from on-premises Business Central, Dynamics GP, SL, NAV and C5, and the options for each: cloud migration tool, configuration packages, templates, custom SQL migration.",
+    "The overview covers moving on-premises Business Central, Dynamics GP, SL, NAV and C5 workloads to Business Central online. It describes the cloud migration tool, configuration packages, templates, custom SQL migration and the Business Central 14 reimplementation route.",
     "On-premises Business Central, GP and SL migrations follow the same stages: prepare, set up cloud migration, replicate data, upgrade data, complete.",
-    "NAV migration goes through BC14 and requires converting C/AL customizations to AL extensions.",
+    "NAV migration goes through BC14. The NAV subtopic covers route choice, data preparation and converting C/AL customizations to AL extensions.",
     "QuickBooks Desktop and QuickBooks Online each have a data migration extension. A separate extension imports QuickBooks Payroll files.",
-    "Custom migration from any SQL source can use no-code table, replication and setup mappings, custom migration apps with provider and table mapping interfaces, or an extended BC14 reimplementation tool.",
+    "Custom migration from any SQL-based source can use no-code table, replication and setup mappings, custom migration apps with provider and table mapping interfaces, or an extended BC14 reimplementation tool.",
     "The FAQ covers system requirements, data limits, SQL connection strings, the self-hosted integration runtime, Azure Data Factory, the intelligent cloud permission set and data compression.",
-    "Troubleshooting checks SQL Server compatibility level, change tracking, migration user permissions, integration runtime setup, company name validation and Tenant Media table monitoring (version 25.0 is mentioned)."
+    "Troubleshooting checks SQL Server compatibility level, change tracking, migration user permissions, integration runtime setup, company name validation and Tenant Media table monitoring."
   ],
   "members_used": 4,
   "subtopics_used": 5,
@@ -20,5 +20,19 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.016483
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-23T01:03:45.973Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 1 says the overview gives migration options 'for each' source. The overview summary lists sources and options separately and does not tie options to sources.",
+      "Key point 3 says NAV migration 'requires' converting C/AL customizations to AL extensions. The NAV summary only says the subtopic covers that conversion, which applies only if you have customizations.",
+      "Key point 7 adds '(version 25.0 is mentioned)' with no context. The summaries don't say what 25.0 refers to, so it was removed.",
+      "Small thing: the overview's 'use the custom SQL page if your source is not covered' goes slightly beyond the summaries. That page is for SQL-based sources. Left as is."
+    ],
+    "input_hash": "8fd40403a0872a41e819d44dacf606112eee35b36ef76eae7921031594a08dde",
+    "cost_usd": 0.06651599999999999
   }
 }

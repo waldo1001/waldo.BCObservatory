@@ -11,7 +11,7 @@
     "FlowFields calculate values dynamically without storing them, using CalcFormula, and FlowFilters limit those calculations at runtime.",
     "Indexing covers SIFT and NCCI: fast sums, FlowField optimization, SIFT maintenance costs, NCCI evaluation and tracing in SQL Server, and migrating from SIFT to NCCI.",
     "NumberSequence uses SQL Server sequences with Insert, Delete, Next, Current and Exists methods. It supports gaps and avoids blocking, unlike number series.",
-    "DataTransfer offers CopyRows and CopyFields, with SetTables, AddFieldValue, AddConstantValue and AddJoin. It is for upgrade and install, and the summary names 2022 release wave 2."
+    "DataTransfer offers CopyRows and CopyFields, with SetTables, AddFieldValue, AddConstantValue and AddJoin, for bulk copying during upgrade and install. Its page references 2022 release wave 2."
   ],
   "members_used": 2,
   "subtopics_used": 7,
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.016707
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-23T01:03:44.594Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point on DataTransfer ends with 'the summary names 2022 release wave 2', which talks about the source summary instead of the subject. Reworded so it only says the page references 2022 release wave 2, with no claim about when it arrived or its status.",
+      "Streaming data has no subtopic summary, so the narrative can only name it. It currently does that and nothing more, which is correct.",
+      "'Unlike number series' for gaps and blocking is a small inference from the page's contrast with number series for performance in non-continuous numbering. Kept, since it is a reasonable reading."
+    ],
+    "input_hash": "fde047ca54675a4950d7d38cc65a1f98233ef6c05747a3f411e6f7895fddb172",
+    "cost_usd": 0.063608
   }
 }

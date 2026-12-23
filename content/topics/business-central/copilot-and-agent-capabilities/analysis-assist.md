@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:09.958Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -148,7 +148,7 @@ Start with the analyze data in lists page to understand what you can ask for, th
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Business Central 2025 wave 2 (BC27): Use enhanced analysis assist with Copilot](../../../posts/yzhums-com/68492.md) (community post): "New capabilities include system permissions control, the ability to include fields"
+- [Business Central 2025 wave 2 (BC27): Use enhanced analysis assist with Copilot](../../../posts/yzhums-com/68492.md) (community post): "Copilot analysis assist enables users to request data analysis views using natural language descriptions"
 - [Microsoft Copilot in Business Central](../../../videos/58yOwN3GY2Q.md) (video): "Copilot; ai assistant; analysis views for data-driven decisions"
 - [What's New: Excel Layouts For Developers (2024 release wave 1)](../../../videos/BofJJPqgrTI.md) (video): "Excel Copilot for Data Analysis; Open in Excel from List Pages"
 - [Everything Coming to Business Central 2025 Wave 2 (You Need to Know This)](../../../videos/H5EuObmeF4o.md) (video): "analysis assist with Copilot; Enhanced analysis assist with Copilot"

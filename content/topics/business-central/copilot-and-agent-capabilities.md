@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-23T01:03:40.847Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -365,10 +365,9 @@ links:
   guidelines: []
   changes:
     - change/bcapps/12894
-    - change/bcapps/13259
-    - change/bcapps/13307
-    - change/bcapps/13469
-    - change/bcapps/13495
+    - change/bcapps/13599
+    - change/bcapps/13761
+    - change/bcapps/14154
 learn_toc_path:
   - Copilot and agent capabilities
 toc_file: business-central/TOC.md
@@ -436,7 +435,7 @@ narrative: generated
 
 > Copilot and agent capabilities in Business Central: an AI overview, country/region and language availability, Copilot FAQ, Advanced Tell Me, and subtopics for each Copilot feature and agent. It answers what each feature does, how to use or set it up, how admins control it, and what its responsible AI limits are.
 
-Path: Copilot and agent capabilities · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: Copilot and agent capabilities · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -485,11 +484,10 @@ Start with Business Central AI for the big picture, check the availability page 
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#12894 [PayablesAgent] Add support for credit memos, recognised from the PDF and applied to the original invoice](../../changes/bcapps/12894.md) (code change): "The Payables Agent now recognizes vendor credit notes in PDFs"
-- [#13259 Protect from runtime error if Item Availability looses date filter](../../changes/bcapps/13259.md) (code change): "The Sales Order Agent's multi-item availability page now guards against runtime errors"
-- [#13307 [SOA] Clear stale pricing notifications on item availability refresh](../../changes/bcapps/13307.md) (code change): "Sales Order Agent now clears stale pricing-error notifications when refreshing"
-- [#13469 [SOA] Do not show duplicate-contact notification on outgoing email](../../changes/bcapps/13469.md) (code change): "Sales Order Agent no longer displays the duplicate-contact notification"
-- [#13495 Migrate SOA auxiliary calls to GPT-5.6 and refine date-filter handling](../../changes/bcapps/13495.md) (code change): "Sales Order Agent now uses GPT-5.6 Ceres instead of GPT-4.1"
+- [#12894 [PayablesAgent] Add support for credit memos, recognised from the PDF and applied to the original invoice](../../changes/bcapps/12894.md) (code change): "Payables Agent now recognizes vendor credit notes in PDFs"
+- [#13599 [SOA] Setup can be saved while the agent remains inactive without warning](../../changes/bcapps/13599.md) (code change): "Sales Order Agent setup page now shows a confirmation when saving"
+- [#13761 SOA search selection adjustments](../../changes/bcapps/13761.md) (code change): "Sales Order Agent's broader item search was adjusted"
+- [#14154 [SOA] Keep email attachments next to the current message](../../changes/bcapps/14154.md) (code change): "The Attachments part on the SOA Email Message page moved directly below the Message"
 - [Quick Tip: Business Central Launch Event 2025 Wave 2: 47 Must-Watch Videos](../../posts/thinkaboutit-be/7169.md) (community post): "Major focus on Copilot and AI integration for automation and decision-making"
 - [Quick Tip: Business Central Launch Edition 2026 Wave 1: 37 Sessions](../../posts/thinkaboutit-be/7797.md) (community post): "New Payables Agent and Business Central integration with Microsoft Copilot Studio"
 - [Dynamics 365 Business Central: All Copilot and agent capabilities](../../posts/yzhums-com/69476.md) (community post): "Business Central offers multiple AI-powered Copilot features for productivity"

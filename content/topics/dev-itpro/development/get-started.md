@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -257,7 +257,6 @@ links:
     - post/yzhums-com/70782
   guidelines: []
   changes:
-    - change/al-go/2402
     - change/bcquality/174
 learn_toc_path:
   - Development
@@ -335,7 +334,6 @@ Three subtopics extend this: ALTool for compiling, packaging, and testing in CI/
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#2402 Move Copilot review engine into AL-Go](../../../changes/al-go/2402.md) (code change): "Move Copilot review engine into AL-Go"
 - [#174 Make BCQuality documentation easier for partners to get started](../../../changes/bcquality/174.md) (code change): "guide partners through practical first-use paths, leading with CLI prerequisites and plugin installation"
 - [“Hacking” Google Antigravity to develop AL extensions for Dynamics 365 Business Central.](../../../posts/demiliani-com/12874.md) (community post): "Google Antigravity is an agentic development platform that can be configured to develop AL extensions"
 - [AI-Part2: Setup-Vscode-al-copilot-business-central](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4656464818096012006--003bfcdd4e.md) (community post): "Setting up Visual Studio Code, the AL Language extension, and GitHub Copilot"

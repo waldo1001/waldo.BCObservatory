@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -206,12 +206,25 @@ links:
   videos:
     - video/06vgkq2EXmA
     - video/7SSNcUMFtCw
+    - video/9zQZHfXK-PQ
+    - video/c91E6IykUnk
+    - video/D56EVy3JgHA
+    - video/e4S2LXKAARs
+    - video/FUtePZVZLKs
+    - video/gd2TycVywv4
     - video/jdevJbGgB-k
+    - video/jfvUkNa4gyg
+    - video/jWJc_D67Vfw
     - video/LDzOda1IOnE
     - video/lNASlydCidI
     - video/nMiLzdfidos
     - video/OyXkgR5X4do
+    - video/Q-oazDEucLE
+    - video/qFGTq40UinE
     - video/RfHVHa_Qiqk
+    - video/sycmF3cJa_s
+    - video/VRX0iXmzm2M
+    - video/YL50nOTAPIY
     - video/ytYKvn2MiGs
   posts:
     - post/aardvarklabs-blog/1609
@@ -224,10 +237,15 @@ links:
     - post/katson-com/5556
     - post/olofsimren-com/3585
     - post/olofsimren-com/3630
+    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-7674654517960739875--1e3bc4a2a9
+    - post/thinkaboutit-be/7299
+    - post/thinkaboutit-be/7352
+    - post/thinkaboutit-be/8331
+    - post/vondervoort-be/84
   guidelines: []
   changes:
+    - change/al-go/2402
     - change/al-go/2413
-    - change/bcapps/10205
     - change/bcapps/11073
     - change/bcapps/12428
     - change/bcapps/15161
@@ -244,8 +262,8 @@ children:
 coverage:
   learn: 24
   code: 0
-  video: 9
-  blog: 10
+  video: 22
+  blog: 15
   guideline: 0
 bc_forms: []
 member_hash: aeabb0e354c64dab6f26c0a75a3b42f75aacb52e074d17031f180db246dc234e
@@ -298,10 +316,10 @@ Two further pages cover work that needs no direct extensibility: influencing Cop
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#2402 Move Copilot review engine into AL-Go](../../../changes/al-go/2402.md) (code change): "Move Copilot review engine into AL-Go. AL-Go gains a built-in Copilot pull request review"
 - [#2413 Only enable automatic Copilot review triggers when opted in](../../../changes/al-go/2413.md) (code change): "Automatic Copilot review workflow triggers now activate only when explicitly opted in"
-- [#10205 Deprecate Text Completion API in AI SDK (work item 621038)](../../../changes/bcapps/10205.md) (code change): "Text Completion API in the Azure OpenAI AI module is marked obsolete"
-- [#11073 Validate image content before sending to Computer Vision](../../../changes/bcapps/11073.md) (code change): "Image Analysis Management now validates image content before sending to Computer Vision"
-- [#12428 Add Copilot feature trial interface](../../../changes/bcapps/12428.md) (code change): "Added a public Copilot feature trial interface to System Application"
+- [#11073 Validate image content before sending to Computer Vision](../../../changes/bcapps/11073.md) (code change): "Image Analysis Management now validates image content before sending to Computer Vision endpoints"
+- [#12428 Add Copilot feature trial interface](../../../changes/bcapps/12428.md) (code change): "Added a public Copilot feature trial interface to System Application enabling applications to initiate trials"
 - [#15161 Add GPT-6 chat deployment getters to System Application](../../../changes/bcapps/15161.md) (code change): "System Application AI SDK now exposes getter methods for GPT-6 chat deployments"
 - [#155 Add read-only AL development plan guidance](../../../changes/bcquality/155.md) (code change): "al-development-plan skill requiring a development plan with optional repository context"
 - [#246 Expose plan guidance as a preview plugin skill](../../../changes/bcquality/246.md) (code change): "Expose plan guidance as a preview plugin skill"
@@ -316,14 +334,32 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Copilots & Agents for BC #3: The Agenda Won’t Build Itself](../../../posts/katson-com/5556.md) (community post): "AI Development Toolkit provides direct access to tables and code"
 - [Copilot Inventory Queries](../../../posts/olofsimren-com/3585.md) (community post): "Built with the Copilot capability tools Microsoft provides for AL"
 - [Copilot in Planning Parameter Worksheet](../../../posts/olofsimren-com/3630.md) (community post): "uses Copilot powered by Azure OpenAI to suggest inventory planning parameters"
+- [🚀 Exploring Vibe Coding with GitHub Copilot for Business Central.](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-7674654517960739875--1e3bc4a2a9.md) (community post): "GitHub Copilot to co-create AL solutions for Business Central"
+- [Introduction to GitHub Copilot in VSCode for AL Development](../../../posts/thinkaboutit-be/7299.md) (community post): "GitHub Copilot in VSCode offers multiple AI-powered modes for AL developers with code generation"
+- [Copilot Agent in AL: Using It Well Without Losing Control](../../../posts/thinkaboutit-be/7352.md) (community post): "Copilot Agent works at a task level across multiple AL objects and files"
+- [Business Central 29: What’s New in BC-Bench?](../../../posts/thinkaboutit-be/8331.md) (community post): "AI MCP (Model Context Protocol) improves bug-fixing performance by nearly 10% when integrated with AI agents"
+- [Dutch Dynamics Community Event 10 February 2026](../../../posts/vondervoort-be/84.md) (community post): "AI pair programming in AL development. Effective prompts and instruction files"
 - [Business Central Under the Hood episode 4: How we built Copilot Chat in Business Central](../../../videos/06vgkq2EXmA.md) (video): "prompt engineering; ai architecture; intent detection; data grounding"
 - [What's New: Business Central AI Resources (2025 release wave 1)](../../../videos/7SSNcUMFtCw.md) (video): "ai resources; copilot; azure openai; content safety; developer tools"
+- [From Code to Docs: Using GitHub Copilot to Automate Business Central Documentation](../../../videos/9zQZHfXK-PQ.md) (video): "Using GitHub Copilot to Automate Business Central Documentation"
+- [Episode 519: The Last Frontier: Can AI Finally Conquer BC Report Layouts?](../../../videos/c91E6IykUnk.md) (video): "GitHub Copilot for AL development; Multi-agent workflow for development"
+- [What's New: Enhanced Purchase Order Matching with Copilot (2025 release wave 1)](../../../videos/D56EVy3JgHA.md) (video): "purchase order matching; copilot; automatic matching; LLM"
+- [20251208 - You don't have to make Test Plans anymore...](../../../videos/e4S2LXKAARs.md) (video): "AI-assisted test plan generation; MCP integration for test planning in Visual Studio Code"
+- [AI consuming AI output. #businesscentral #bc #msdyn365bc](../../../videos/FUtePZVZLKs.md) (video): "AI consuming AI output; documentation generation; extension development"
+- [20260326 - From AI Novice to Agentic Thinking For the CAL Brained](../../../videos/gd2TycVywv4.md) (video): "AI-assisted development with GitHub Copilot; Agentic development mindset shift"
 - [Business Central Under the Hood episode 1: Developing AI in Business Central](../../../videos/jdevJbGgB-k.md) (video): "Marketing text generation; Chat Copilot for Business Central; AI developer toolkit"
+- [AL Development using Claude Code - The Business Central Coding Stream](../../../videos/jfvUkNa4gyg.md) (video): "Agent-based development workflow; Agent-Driven Development Orchestration"
+- [20260518 - Learning AI the Way I Learned NAV](../../../videos/jWJc_D67Vfw.md) (video): "AI as development partner; Deep learning methodology for complex systems"
 - [What's New: Opening Visual Studio Code from the Web Client (2025 release wave 1)](../../../videos/LDzOda1IOnE.md) (video): "Copilot integration with symbol search"
 - [What's New: Designing and Developing Generative AI Experiences for Your Apps (2023 Release Wave 2)](../../../videos/lNASlydCidI.md) (video): "Generative AI Developer Toolkit; Prompt Dialogue Page Type; System Actions for Generate"
 - [What's New: AL Language (2026 release wave 1)](../../../videos/nMiLzdfidos.md) (video): "AL tools for GitHub Copilot in VS Code; Automatic diagnostic fixing with Copilot"
 - [Can you code AL with Mistral 5 Nano - Local AL AI Part 2 for Business Central](../../../videos/OyXkgR5X4do.md) (video): "Mistral 5 Nano for AL code generation; MCP configuration for AL development"
+- [20260601 - From No Tests to Safe Refactors Debug Logging + AI Agents for Legacy AL](../../../videos/Q-oazDEucLE.md) (video): "AI agents for legacy AL refactoring; Test-driven development with AI"
+- [GitHub Copilot Can Generate Your Entire App Blueprint (Most Developers Miss This)](../../../videos/qFGTq40UinE.md) (video): "GitHub Copilot inline suggestions; Copilot-generated AL object creation; App blueprint generation"
 - [Business Central Under the Hood episode 8: AI Small Language Models and Fine-tuning](../../../videos/RfHVHa_Qiqk.md) (video): "small language models; fine-tuning; model distillation; phi models"
+- [Copilot Assisted Scheduling by PrintVis](../../../videos/sycmF3cJa_s.md) (video): "Copilot Assisted Scheduling; Optimization Options; Schedule Loading"
+- [20261221 - Your Copilot Bill Is About to Explode Choose Wisely](../../../videos/VRX0iXmzm2M.md) (video): "agentic development; context windows; token caching; github copilot; claude"
+- [Introducing: Copilot for Finance: Why Is This a Game Changer (2024 release wave 2)](../../../videos/YL50nOTAPIY.md) (video): "extensibility; roadmap. Shows: Copilot for Finance Extensibility"
 - [What's New: Extending Copilot Using AL Code (2024 Release Wave 1)](../../../videos/ytYKvn2MiGs.md) (video): "extending copilot using al code; function calling"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

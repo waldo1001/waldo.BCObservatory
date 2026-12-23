@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-23T01:03:45.974Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -89,11 +89,15 @@ links:
   guidelines: []
   changes:
     - change/bcapps/12544
-    - change/bcapps/13673
-    - change/bcapps/13925
+    - change/bcapps/12599
+    - change/bcapps/12670
+    - change/bcapps/12763
+    - change/bcapps/12810
+    - change/bcapps/14022
     - change/bcapps/14295
+    - change/bcapps/14314
     - change/bcapps/14335
-    - change/bcapps/14344
+    - change/bcapps/14346
     - change/bcapps/14817
     - change/bcapps/14882
     - change/bcapps/14946
@@ -155,12 +159,16 @@ Travel requests are used to get a trip approved before expenses are incurred. On
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#12544 Slice 626931: [Expense Agent] Lost receipt workflow and document creation (November '26)](../../../../changes/bcapps/12544.md) (code change): "selecting a 'No Receipt' option, which generates a standardized document"
-- [#13673 Expose active expense approver and expense app navigation](../../../../changes/bcapps/13673.md) (code change): "The Expense Reports API now exposes activeApproverExpenseUserNo"
-- [#13925 [29x]-Bug 658773: Mileage: starting/ending point addresses over 50 characters fail to save on report lines (BC Text[50] limit not enforced)](../../../../changes/bcapps/13925.md) (code change): "Fixes mileage starting and ending point addresses longer than 50 characters"
-- [#14295 [Main] Expense Management: make core expense business objects public](../../../../changes/bcapps/14295.md) (code change): "Expense Management core business objects are now publicly accessible for extensions"
-- [#14335 [Main] Expense Management: make Expense Management Setup public; keep agent and corporate card surface internal](../../../../changes/bcapps/14335.md) (code change): "Table 6930 Expense Agent Setup, which holds company-wide expense management settings, is now public"
-- [#14344 [SOA] Keep setup buffer current after instruction sync (AB#660003)](../../../../changes/bcapps/14344.md) (code change): "The SOA Setup timestamp helper now saves through the caller's buffer"
+- [#12544 Slice 626931: [Expense Agent] Lost receipt workflow and document creation (November '26)](../../../../changes/bcapps/12544.md) (code change): "The Expense Agent now allows users to submit expenses without a receipt"
+- [#12599 [Master] - Slice 629913: [Expense Agent][VENDOR] Enforced background itemization required for approvals](../../../../changes/bcapps/12599.md) (code change): "Expense Agent now requires itemization when an enabled Expense Policy applies"
+- [#12670 [Master] - Slice 580818: [Expense Management][VENDOR] Role Centers updates 💸](../../../../changes/bcapps/12670.md) (code change): "Expense Management role centers now display activity cues showing expense report statuses"
+- [#12763 [Master] - Bug 654021: [Expense Agent] [Professional] Online: Creating Production - Setup Data Only Company with Delegated Admin access: "'IndirectInsert' permission on TableData 6913 'Expense Pmt Method" - 2610091420000495](../../../../changes/bcapps/12763.md) (code change): "Expense Agent delegated admin partner entitlements are updated to grant Expense Management Admin"
+- [#12810 ExpenseAgent-CAUS-default-VAT-setup-fails](../../../../changes/bcapps/12810.md) (code change): "Fixes the Expense Agent default VAT setup failing"
+- [#14022 [Expense Agent] Travel request fixes: deletion after cancel, linked reports, approver audit user, closure history](../../../../changes/bcapps/14022.md) (code change): "Travel requests can now be deleted after linked posted reports"
+- [#14295 [Main] Expense Management: make core expense business objects public](../../../../changes/bcapps/14295.md) (code change): "Expense Management core business objects are now publicly accessible"
+- [#14314 Update expense category and subcategory descriptions](../../../../changes/bcapps/14314.md) (code change): "Expense category and subcategory descriptions are clarified"
+- [#14335 [Main] Expense Management: make Expense Management Setup public; keep agent and corporate card surface internal](../../../../changes/bcapps/14335.md) (code change): "Expense Agent Setup table made public for expense management settings"
+- [#14346 [Main] Expense Management: add partner extension events and make Create Expense Report public](../../../../changes/bcapps/14346.md) (code change): "Expense management adds integration events for partners to customize expense report"
 - [#14817 [Expense Agent] Provider-specific corporate card identification, numbering, and samples](../../../../changes/bcapps/14817.md) (code change): "enhanced setup flows, sample scenarios, and navigation between providers"
 - [#14882 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../../changes/bcapps/14882.md) (code change): "Affects the Expense Agent setup"
 - [#14946 [Expense Agent] Show actionable errors when ERP registration fails](../../../../changes/bcapps/14946.md) (code change): "environment registration fails, helping admins diagnose permission"

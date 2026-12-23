@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15704",
+  "input_hash": "129d62333568615fd50258a2ad7344fe5be05058d28574e531c9ba740f1382ac",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-23T01:02:16.993Z",
+  "issues": [
+    "All points are supported by the description. Minor nuance: the methods keep the incoming factor, reload the header, reapply the factor, then save."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.026089,
+    "changes_in_call": 5
+  }
+}

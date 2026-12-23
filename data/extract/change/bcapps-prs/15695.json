@@ -14,7 +14,7 @@
     "Updates Custom Agent test coverage to invoke callback through registered task-execution interface",
     "Requires platform callback from already-merged platform PR"
   ],
-  "change_kind": "feature",
+  "change_kind": "refactor",
   "behavior_change": false,
   "breaking": false,
   "obsoletions": [],
