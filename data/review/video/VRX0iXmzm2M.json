@@ -1,0 +1,29 @@
+{
+  "video_id": "VRX0iXmzm2M",
+  "item_id": "video/yt-areopa/VRX0iXmzm2M",
+  "flags": [],
+  "verdict": "fix",
+  "issues": [
+    "Quote at t=2765 ends with an added ellipsis and is not verbatim; dropped and replaced by the 2788.6 cost comparison quote.",
+    "Quote at t=2527.8 is a short fragment that repeats the cost-per-task point already covered by the 1579.8 quote; dropped.",
+    "Feature 'Cost per task metric' says the cost is divided by successfully completed tasks. The transcript says the bill is divided by the number of questions attempted (t=1363.7).",
+    "Feature 'NSDAV model selection mapping' says a zero score means a small model. The transcript says a zero score means no model is needed, just code (t=2316.6); low scores mean a small model with low effort.",
+    "Feature 'Agentic development cost amplification' says 'exponential' cost increases. The speaker only describes reprocessing the whole context at each decision point.",
+    "Copilot Fusion: the presenter says she is unsure how it works internally, so the description should be read as her tentative understanding.",
+    "Summary, key points and the other quotes are supported by the transcript. All feature statuses correctly stay unclear because the talk does not state preview or GA for anything."
+  ],
+  "input_hash": "290b6c6a06ab92ee79cf00aa848cbaa16ad89bfd90f8c721f9f593b3dde4e643",
+  "by": "opus",
+  "at": "2026-12-23T00:18:58.416Z",
+  "applied": [
+    "dropped 2 quote(s)",
+    "quote at 2789s"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.248872
+  }
+}

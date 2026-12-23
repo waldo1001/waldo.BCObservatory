@@ -6,10 +6,35 @@
   "title": "[main] Adopt Business Skills enablement callback for agents",
   "url": "https://github.com/microsoft/BCApps/pull/15695",
   "published_at": "2026-12-22T09:48:24Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-23T00:11:52.399Z"
+    },
+    "fetched": {
+      "at": "2026-12-23T00:13:50.184Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 5,
+      "objects": 5,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-23T00:13:55.728Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.004171
+    },
+    "linked": {
+      "at": "2026-12-23T00:13:55.971Z",
+      "objects": 5,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-23T00:13:55.983Z",
+      "path": "content/changes/bcapps/15695.md"
     }
   },
   "input_hash": "6f3afa01035f1ff133bed4283e14f9ff8443843b:c1",
@@ -30,5 +55,8 @@
     ],
     "community_contribution": false,
     "title_key": "adopt business skills enablement callback for agents"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "5cb6d1b409be2999157008530550e62e02069129e34a49dfed6a5c9a7b3f850b"
 }

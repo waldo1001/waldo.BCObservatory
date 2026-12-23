@@ -1,0 +1,891 @@
+{
+  "video_id": "VRX0iXmzm2M",
+  "item_id": "video/yt-areopa/VRX0iXmzm2M",
+  "title": "20261221 - Your Copilot Bill Is About to Explode Choose Wisely",
+  "duration_s": 3155,
+  "systems": [
+    "copilot",
+    "development",
+    "platform"
+  ],
+  "topics": [
+    "copilot billing",
+    "token costs",
+    "model selection",
+    "agentic development",
+    "context windows",
+    "token caching",
+    "github copilot",
+    "claude",
+    "subscription vs per-token",
+    "prompt optimization",
+    "model availability",
+    "ai pricing"
+  ],
+  "chapters": [
+    {
+      "title": "Webinar introduction and housekeeping",
+      "t_start": 0,
+      "t_end": 183.5
+    },
+    {
+      "title": "Session overview - Copilot billing crisis context",
+      "t_start": 183.5,
+      "t_end": 236.7
+    },
+    {
+      "title": "The core problem - model proliferation and token explosion",
+      "t_start": 236.7,
+      "t_end": 344.2
+    },
+    {
+      "title": "Cost acceleration and subscription vs per-token billing",
+      "t_start": 344.2,
+      "t_end": 549.2
+    },
+    {
+      "title": "Presenter background and session structure",
+      "t_start": 549.2,
+      "t_end": 657
+    },
+    {
+      "title": "Demo - hidden costs in prompts and agentic development",
+      "t_start": 657,
+      "t_end": 783.1
+    },
+    {
+      "title": "Token processing and caching in agentic workflows",
+      "t_start": 783.1,
+      "t_end": 1001.5
+    },
+    {
+      "title": "Ways to bust cache and increase costs",
+      "t_start": 1001.5,
+      "t_end": 1070.6
+    },
+    {
+      "title": "Model pricing structures and tier categorization",
+      "t_start": 1070.6,
+      "t_end": 1397.5
+    },
+    {
+      "title": "Cost per task as the key metric and framework",
+      "t_start": 1397.5,
+      "t_end": 1591.7
+    },
+    {
+      "title": "Token probability and capability versus effort dimensions",
+      "t_start": 1591.7,
+      "t_end": 1831.4
+    },
+    {
+      "title": "Thinking tokens and model effort level trade-offs",
+      "t_start": 1831.4,
+      "t_end": 2016.3
+    },
+    {
+      "title": "NSDAV framework - structured decision model for AI task selection",
+      "t_start": 2016.3,
+      "t_end": 2407.7
+    },
+    {
+      "title": "Repeatability principle and open weights discussion",
+      "t_start": 2407.7,
+      "t_end": 2574.2
+    },
+    {
+      "title": "Data privacy and local versus cloud hosting trade-offs",
+      "t_start": 2574.2,
+      "t_end": 2884.4
+    },
+    {
+      "title": "Session summary, Q&A on Copilot Fusion and caching",
+      "t_start": 2884.4,
+      "t_end": 3057
+    },
+    {
+      "title": "Closing remarks and contact information",
+      "t_start": 3057,
+      "t_end": 3155
+    }
+  ],
+  "features": [
+    {
+      "name": "Copilot token-based billing",
+      "description": "GitHub Copilot switched from subscription to token-usage billing in June, causing significant bill increases. Tokens are charged not just for visible prompts but for all system prompts, tool definitions, MCP configurations, instructions, context, and conversation history.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 205.7,
+      "t_end": 420.4,
+      "is_demoed": true,
+      "caveats": [
+        "Monthly token pools are consumed increasingly faster",
+        "Affects organizations at scale more severely"
+      ],
+      "tags": [
+        "billing",
+        "github copilot",
+        "token usage",
+        "cost management"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "Model explosion and 18-day release cycle",
+      "description": "New AI models from OpenAI and Anthropic are released approximately every 18 days as of 2026, up from every 73 days in 2023. This rapid proliferation makes it difficult to choose optimal models for specific tasks.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 266.8,
+      "t_end": 307.3,
+      "is_demoed": false,
+      "caveats": [
+        "Model selection becomes overwhelming",
+        "Organizations typically stick with one model for all tasks despite cost implications"
+      ],
+      "tags": [
+        "model availability",
+        "ai pricing",
+        "model selection"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Agentic development cost amplification",
+      "description": "When AI models operate agenticly, they must reprocess the entire context window for each decision point, causing exponential cost increases. Every model decision triggers reprocessing of all prior tokens.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 819.6,
+      "t_end": 860.6,
+      "is_demoed": true,
+      "caveats": [
+        "Long conversations become expensive due to repeated context reprocessing",
+        "Token caching provides 90-95% cost reduction for repeated sequences"
+      ],
+      "tags": [
+        "agentic workflows",
+        "token efficiency",
+        "context windows"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "Token caching for cost optimization",
+      "description": "Cost optimization mechanism where tokens already processed by a model cost 90 to 95% less when reprocessed. Enabled by default on every provider, with one hour default window for Claude users. Cache is busted when switching models, agents, modes, or MCP servers.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 872.5,
+      "t_end": 913.2,
+      "is_demoed": false,
+      "caveats": [
+        "One hour default window for Claude users",
+        "Cache is busted when switching models, agents, modes, or MCP servers",
+        "Cache is busted after one hour of inactivity",
+        "Breaking cache can be worse than upgrading to larger model"
+      ],
+      "tags": [
+        "token caching",
+        "cost optimization",
+        "efficiency",
+        "cache management"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Claude subscription alternative",
+      "description": "Claude offers subscription pricing at 20 to 100 per month instead of per-token billing, providing better value for smaller organizations. However, above 150 seats, customers are forced into enterprise per-token billing.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 461.2,
+      "t_end": 533,
+      "is_demoed": false,
+      "caveats": [
+        "Subscription model only available below 150 seats",
+        "Above 150 seats reverts to expensive per-token enterprise billing",
+        "Only viable for small to medium organizations"
+      ],
+      "tags": [
+        "claude",
+        "subscription pricing",
+        "alternative billing"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "Cost per task metric",
+      "description": "Model evaluation metric that divides total cost by number of successfully completed tasks, providing a better measure of model efficiency than cost per million output tokens. The only accurate way to measure actual model costs.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1363.7,
+      "t_end": 1440,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "metrics",
+        "model-comparison",
+        "cost-analysis",
+        "task-based pricing"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "AL-specific benchmarking",
+      "description": "Specialized benchmark at ai.shadows.dk created by Torben for evaluating models on AL programming challenges, calculating both model performance and cost per AL task.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1477.2,
+      "t_end": 1530.3,
+      "is_demoed": false,
+      "caveats": [
+        "Website mentioned is ai.shadows.dk"
+      ],
+      "tags": [
+        "al-development",
+        "benchmarking",
+        "code-generation"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Model tier categorization",
+      "description": "Classification system organizing models into three buckets based on Artificial Analysis Intelligence Index scores: small models below 40, mid-level models 40-60, and top-level models 60 and higher.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1217.3,
+      "t_end": 1312.9,
+      "is_demoed": false,
+      "caveats": [
+        "Not a strict classification",
+        "Based on Artificial Analysis Intelligence Index benchmark"
+      ],
+      "tags": [
+        "model-selection",
+        "categorization",
+        "benchmarking"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Token probability visualizer",
+      "description": "Demo application showing how language models predict next tokens probabilistically rather than understanding content semantically.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1605,
+      "t_end": 1676,
+      "is_demoed": true,
+      "caveats": [
+        "All models work the same way at core - next token prediction",
+        "Understanding is simulated through probability calculation"
+      ],
+      "tags": [
+        "model mechanics",
+        "tokens",
+        "demo"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "Model capability dimension",
+      "description": "Capability lever determines how much knowledge the model has about the world and Business Central, reflected in model size like Sonnet versus Opus.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1699.2,
+      "t_end": 1735.5,
+      "is_demoed": false,
+      "caveats": [
+        "Larger models are more expensive",
+        "Capability alone does not solve all tasks efficiently"
+      ],
+      "tags": [
+        "model sizing",
+        "capability",
+        "knowledge"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "Model thinking and effort control",
+      "description": "Effort lever controls how long models think before answering by generating thinking tokens. Longer thinking can improve results but increases costs and may cause overthinking.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1723.3,
+      "t_end": 1831.4,
+      "is_demoed": true,
+      "caveats": [
+        "Thinking tokens are charged at output rate - highest cost",
+        "Too much thinking can degrade response quality",
+        "Models can overthink and reach wrong conclusions"
+      ],
+      "tags": [
+        "effort",
+        "thinking tokens",
+        "cost",
+        "extended thinking"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "Thinking token billing",
+      "description": "Thinking tokens are built as output and charged at the most expensive rate, not at cached input rate or regular input rate. Users do not see thinking tokens in output.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1839.5,
+      "t_end": 1892.9,
+      "is_demoed": false,
+      "caveats": [
+        "Users do not see thinking tokens in output",
+        "Thinking cost can dominate total task cost"
+      ],
+      "tags": [
+        "thinking tokens",
+        "pricing",
+        "cost structure"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "Model effort levels and pricing trade-offs",
+      "description": "Each model family has effort levels that trade cost versus capability. Extra high effort Haiku can achieve similar capability to medium Sonnet or low Opus at fraction of the cost.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1951.4,
+      "t_end": 2001.1,
+      "is_demoed": false,
+      "caveats": [
+        "More thinking is not always better for every task",
+        "Some combinations are more cost-effective than others",
+        "Must consider total task cost not just model cost"
+      ],
+      "tags": [
+        "effort levels",
+        "haiku",
+        "sonnet",
+        "opus",
+        "pricing"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "NSDAV framework",
+      "description": "Framework for structured decision-making on model selection based on five dimensions: steps, scope, dependency, ambiguity, and verification. Helps determine whether to use small, balanced, or strong models. Used to decide do I need a big model and should this model think a lot or do I need a small model.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2016.3,
+      "t_end": 2194.9,
+      "is_demoed": true,
+      "caveats": [
+        "Requires scoring task across five dimensions",
+        "Ambiguity and verification are most critical factors"
+      ],
+      "tags": [
+        "nsdav",
+        "model selection",
+        "framework",
+        "structured decision"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "NSDAV steps dimension",
+      "description": "Scores how many sequential steps the AI model must take to reach solution, from zero for simple tasks like translation to two for complex multi-document analysis.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2081.5,
+      "t_end": 2111.4,
+      "is_demoed": false,
+      "caveats": [
+        "Volume of work does not equal complexity of steps"
+      ],
+      "tags": [
+        "nsdav",
+        "steps",
+        "task complexity"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "NSDAV scope dimension",
+      "description": "Scores how many documents or reference materials the model must consult - low score for few documents, high score for many coding guidelines or policy documents.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2111.4,
+      "t_end": 2129.1,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "nsdav",
+        "scope",
+        "documentation"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "NSDAV dependency dimension",
+      "description": "Scores how connected multiple task steps are - whether one step blocks others or if steps can be performed in parallel.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2129.1,
+      "t_end": 2152.1,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "nsdav",
+        "dependency",
+        "parallelization"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "NSDAV ambiguity dimension",
+      "description": "Scores clarity of path to solution. Coding gets low ambiguity score with clear specification. Specification formulation and solution design get high ambiguity scores.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2152.1,
+      "t_end": 2179.4,
+      "is_demoed": false,
+      "caveats": [
+        "High ambiguity justifies stronger models",
+        "Low ambiguity allows use of weaker models"
+      ],
+      "tags": [
+        "nsdav",
+        "ambiguity",
+        "clarity"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "NSDAV verification dimension",
+      "description": "Scores ability to prove AI output is correct. Coding gets low verification score due to testability; judgment-call verification requires stronger models like Opus.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2194.9,
+      "t_end": 2217.9,
+      "is_demoed": false,
+      "caveats": [
+        "Judgment-call verification requires premium models",
+        "Lack of verification method justifies stronger models"
+      ],
+      "tags": [
+        "nsdav",
+        "verification",
+        "testing"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "Volume versus difficulty principle",
+      "description": "High volume of work does not equal high task difficulty. Many simple tasks can use small models called repeatedly.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2239.1,
+      "t_end": 2260.9,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "volume",
+        "task complexity",
+        "scaling"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "NSDAV model selection mapping",
+      "description": "Zero score or low NSDAV tasks use small models; score 4-6 uses balanced models; score 8 and above uses strong models. Coding with clear spec scores medium due to low ambiguity and verification.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2330.5,
+      "t_end": 2384,
+      "is_demoed": true,
+      "caveats": [],
+      "tags": [
+        "nsdav",
+        "model selection",
+        "scoring"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "Repeatability principle for model investment",
+      "description": "Only invest effort in model selection and optimization for repeatable work. Non-repeatable chat work can use a fixed model setup. If you have repeatable work, this is when it makes sense to scale down to a smaller model.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2407.7,
+      "t_end": 2496.6,
+      "is_demoed": false,
+      "caveats": [
+        "Applies to recurring tasks like coding but not one-off chat sessions"
+      ],
+      "tags": [
+        "repeatability",
+        "model selection",
+        "optimization"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "Copilot Fusion",
+      "description": "Model routing system that breaks down tasks and selects different models based on current request needs. For example, using Opus for complex work but switching to Haiku for simpler subtasks like retrieving Wikipedia information.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2966.6,
+      "t_end": 3045.6,
+      "is_demoed": false,
+      "caveats": [
+        "Speaker indicates limited understanding of internal mechanics",
+        "Cost reductions observed but not fully explained"
+      ],
+      "tags": [
+        "model routing",
+        "task decomposition",
+        "cost reduction"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "Open weight models",
+      "description": "Open-source LLM alternatives like Qwen and Kimi that can be hosted on own infrastructure or provisioned through cloud providers. Discussion of trade-offs between local hosting and API provisioning.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2552.6,
+      "t_end": 2861.5,
+      "is_demoed": true,
+      "caveats": [
+        "Qwen 4 has lower capability score 25 compared to Opus 59",
+        "Kimi K 3.1 too large for typical local hosting",
+        "Cost of hardware not justified vs API calls"
+      ],
+      "tags": [
+        "open source models",
+        "alternative llms",
+        "local hosting",
+        "cost comparison"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Data privacy and model training",
+      "description": "Clarification that models themselves do not retain prompt data, but providers may train on data sent to them depending on terms of service. Data control depends on provider selection and opt-out choices.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2574.2,
+      "t_end": 2704.1,
+      "is_demoed": false,
+      "caveats": [
+        "GitHub Copilot training behavior depends on account type and opt-out status"
+      ],
+      "tags": [
+        "data privacy",
+        "model training",
+        "terms of service"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "European data hosting for open weights",
+      "description": "Possibility to host open weight models like Qwen K 3.1 Pro in European data centers using Azure Foundry, ensuring data processing remains under user control.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 2667.5,
+      "t_end": 2692.2,
+      "is_demoed": false,
+      "caveats": [],
+      "tags": [
+        "data sovereignty",
+        "european compliance",
+        "cloud hosting"
+      ],
+      "system": "platform"
+    }
+  ],
+  "objects": [
+    {
+      "type": "codeunit",
+      "name": "posting code unit",
+      "t": 831.2
+    },
+    {
+      "type": "codeunit",
+      "name": "codeunit from a clear spec",
+      "t": 2343.6
+    }
+  ],
+  "presenters": [
+    {
+      "name": "Gert Hector",
+      "confidence": "high"
+    },
+    {
+      "name": "Tina Starič",
+      "confidence": "high"
+    },
+    {
+      "name": "Torben",
+      "confidence": "medium"
+    },
+    {
+      "name": "Maria",
+      "confidence": "high"
+    }
+  ],
+  "quotes": [
+    {
+      "t": 205.7,
+      "text": "in June, I think everybody received this shock when GitHub Copilot switched from a subscription billing model to we're going to charge you for",
+      "why_it_matters": "Marks the trigger event that made this topic relevant and caused widespread billing increases across organizations using GitHub Copilot",
+      "check": "exact"
+    },
+    {
+      "t": 289.3,
+      "text": "in 2026, just these two model providers, so OpenAI and Anthropic are releasing a new one every 18 days",
+      "why_it_matters": "Shows the acceleration of model proliferation making it impossible for organizations to optimize model selection across their use cases",
+      "check": "snapped"
+    },
+    {
+      "t": 400.2,
+      "text": "if you look at how many tokens you get from 25 licenses with GitHub Copilot, for us, just one person already burns through all",
+      "why_it_matters": "Quantifies the scale of the problem for typical organizations - even a single power user can exhaust token allowances designed for 25 licenses",
+      "check": "exact"
+    },
+    {
+      "t": 503.4,
+      "text": "if you're a huge organization where, for example, you need more than 150 Claude seats, then you will no longer be able to use",
+      "why_it_matters": "Reveals that subscription alternatives have limits and larger enterprises cannot escape per-token billing regardless of which provider they choose",
+      "check": "exact"
+    },
+    {
+      "t": 710.5,
+      "text": "A simple hi cost me 102,000 tokens",
+      "why_it_matters": "Demonstrates the hidden costs in prompts - a two-token message actually cost over 100,000 tokens due to system prompts, tool definitions, and context, illustrating why bills exploded",
+      "check": "exact"
+    },
+    {
+      "t": 819.6,
+      "text": "The real reason why our costs are going up is agentic development. The model has to reprocess the whole history any time it makes",
+      "why_it_matters": "Identifies the primary cost driver going forward - as AI adoption moves toward agentic workflows, costs will escalate exponentially beyond current token usage patterns",
+      "check": "exact"
+    },
+    {
+      "t": 898.2,
+      "text": "if the model has already seen a sequence of tokens before, if it has already processed them, then the next time it has to",
+      "why_it_matters": "Provides a cost mitigation strategy through token caching that organizations can leverage to reduce agentic development expenses",
+      "check": "exact"
+    },
+    {
+      "t": 938.3,
+      "text": "If you started the conversation with Opus and then in the middle of the conversation you switch to Sonnet, suddenly you don't have all",
+      "why_it_matters": "Demonstrates a common mistake that breaks cache and eliminates cost savings.",
+      "check": "exact"
+    },
+    {
+      "t": 980.9,
+      "text": "For Claude users, the window when the tokens are cashed is by default one hour. So you can do a lot of work before",
+      "why_it_matters": "Specifies the cache expiration window for Claude, a critical parameter for cost planning.",
+      "check": "exact"
+    },
+    {
+      "t": 1465.8,
+      "text": "If there's one thing I want you to remember from this second section, it's that price per token isn't the price price per finished",
+      "why_it_matters": "Reframes the correct mental model for comparing model costs - task completion rather than token pricing.",
+      "check": "exact"
+    },
+    {
+      "t": 1540.2,
+      "text": "The problem with using Opus for everything is that then eventually you're paying for capability that's quite huge. I mean, Opus has an artificial",
+      "why_it_matters": "Illustrates the cost inefficiency of using oversized models for simple tasks.",
+      "check": "exact"
+    },
+    {
+      "t": 1579.8,
+      "text": "don't compare the models based on how much a million output tokens cost. Compare the models based on how much a solved task actually",
+      "why_it_matters": "Reframes cost comparison from per-token pricing to total task cost, accounting for token efficiency differences between models.",
+      "check": "exact"
+    },
+    {
+      "t": 1723.3,
+      "text": "How long should the models think for before they give you an answer? And you know, even thinking is actually just more next word",
+      "why_it_matters": "Explains that model thinking is fundamentally another form of token generation, establishing the basis for understanding effort as a cost factor.",
+      "check": "exact"
+    },
+    {
+      "t": 1865.9,
+      "text": "The thinking is built as output. So it's built at the most expensive rate. The longer the model thinks for, the more we have",
+      "why_it_matters": "Clarifies that thinking tokens are charged at output rate (not cached rate), making extended thinking expensive even though invisible to users.",
+      "check": "exact"
+    },
+    {
+      "t": 1925.7,
+      "text": "you then force these weaker models to think and think and think and think and think and try to get to the solution even",
+      "why_it_matters": "Demonstrates that banning expensive models and forcing small models to compensate is counterproductive and more expensive overall.",
+      "check": "exact"
+    },
+    {
+      "t": 1965.6,
+      "text": "with extra high uh haiku, you can get the same capability as low Opus or even better than medium Sonnet at a fraction of",
+      "why_it_matters": "Shows concrete example of how increased effort on small models can be more cost-effective than using larger models at lower effort.",
+      "check": "exact"
+    },
+    {
+      "t": 2054.2,
+      "text": "And what Maria shared with me is her framework called NSDAV that she uses to decide do I need a big model and should",
+      "why_it_matters": "Introduces the NSDAV decision framework as the structured approach to model and effort selection.",
+      "check": "exact"
+    },
+    {
+      "t": 2250.1,
+      "text": "volume isn't difficulty. Even though there's 4,000 captions to be translated, this still warrants a small model. You just call it multiple times.",
+      "why_it_matters": "Clarifies that high-volume tasks do not require expensive models if each individual task is simple and repetitive.",
+      "check": "exact"
+    },
+    {
+      "t": 2420,
+      "text": "You should put in the effort of figuring out what model you should use only if the work is repeatable.",
+      "why_it_matters": "Establishes the principle that model optimization effort should be invested proportional to work repeatability and long-term impact.",
+      "check": "exact"
+    },
+    {
+      "t": 2574.2,
+      "text": "The model remembers nothing. When you send a prompt into the model, it does not remember any of that content.",
+      "why_it_matters": "Clarifies a common misconception about model data retention and sets up the distinction between model behavior and provider data policies.",
+      "check": "exact"
+    },
+    {
+      "t": 2717.6,
+      "text": "Qwen 4 actually has an artificial analysis intelligence index of 25, which is okay for some tasks, but when you get used to using",
+      "why_it_matters": "Provides specific capability comparison scores showing why higher-performing models may be necessary despite local hosting advantages.",
+      "check": "exact"
+    },
+    {
+      "t": 2788.6,
+      "text": "For 80 uh $800,000, you can get 80,000 Opus tasks processed.",
+      "why_it_matters": "Puts a number on the self-hosting argument: what the hardware money would buy in API tasks instead.",
+      "check": "exact"
+    },
+    {
+      "t": 2851.3,
+      "text": "without a queue of work, a local GPU is just an expensive heater",
+      "why_it_matters": "Memorable summary explaining that local LLM hosting only makes economic sense if consistently utilized.",
+      "check": "exact"
+    },
+    {
+      "t": 2884.4,
+      "text": "don't break the cache. If you break the cache, you pay higher prices",
+      "why_it_matters": "Key cost optimization principle - maintaining cache continuity is critical for controlling token expenses in production systems.",
+      "check": "exact"
+    },
+    {
+      "t": 2928.8,
+      "text": "open weights, yes, but not hosted under your desk",
+      "why_it_matters": "Concluding position statement: endorsing open weight models but through cloud provisioning rather than self-hosting infrastructure.",
+      "check": "exact"
+    }
+  ],
+  "disclaimers": [
+    {
+      "t": 585.4,
+      "kind": "other",
+      "text": "Until Friday last week, I was a strategist with Companial. However, I've decided to find a new step in my career adventure. So currently, I'm still figuring out what that is."
+    },
+    {
+      "t": 1018.8,
+      "kind": "other",
+      "text": "If you just change the thinking effort, a lot of the cash can be busted."
+    },
+    {
+      "t": 2980.4,
+      "kind": "other",
+      "text": "I actually don't know how Fusion works underneath the hood"
+    },
+    {
+      "t": 3020.1,
+      "kind": "other",
+      "text": "I wouldn't quote myself on it because I have not gone too much into the background of how Fusion manages all of that"
+    }
+  ],
+  "checks": {
+    "quotes_kept": 26,
+    "quotes_dropped": 0,
+    "evidence_verified": 0,
+    "evidence_unverified": 26
+  },
+  "windows": 4,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.025037999999999998
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.023894
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.035255
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.027204
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.072466
+    }
+  ]
+}

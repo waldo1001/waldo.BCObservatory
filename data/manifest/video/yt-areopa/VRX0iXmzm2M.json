@@ -7,7 +7,7 @@
   "url": "https://www.youtube.com/watch?v=VRX0iXmzm2M",
   "published_at": "2026-12-22T19:26:42.000Z",
   "language": "en",
-  "state": "captioned",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-23T00:11:52.399Z"
@@ -25,6 +25,50 @@
       "words": 7607,
       "lang": "en-orig",
       "kind": "auto"
+    },
+    "extracted": {
+      "at": "2026-12-23T00:18:22.108Z",
+      "path": "data/extract/video/VRX0iXmzm2M.json",
+      "prompt": "extract-video@1",
+      "windows": 4,
+      "trimmed_for_policy": 1,
+      "features": 26,
+      "quotes": 26,
+      "quotes_dropped": 0,
+      "models": [
+        "claude-haiku-4-5-20251001"
+      ],
+      "cost_usd": 0.183857
+    },
+    "summarized": {
+      "at": "2026-12-23T00:18:30.319Z",
+      "path": "data/summary/video/VRX0iXmzm2M.json",
+      "prompt": "summarize-video@2",
+      "model": "claude-sonnet-5-5",
+      "cost_usd": 0.036728
+    },
+    "linked": {
+      "at": "2026-12-23T00:18:30.322Z",
+      "systems": [
+        "copilot",
+        "development",
+        "platform"
+      ],
+      "topics": 12,
+      "objects_as_heard": 2
+    },
+    "reviewed": {
+      "at": "2026-12-23T00:18:58.456Z",
+      "path": "data/review/video/VRX0iXmzm2M.json",
+      "verdict": "fix",
+      "applied": 2,
+      "rejected_edits": 0,
+      "model": "claude-opus-5-5",
+      "cost_usd": 0.248872
+    },
+    "published": {
+      "at": "2026-12-23T00:18:58.605Z",
+      "path": "content/videos/VRX0iXmzm2M.md"
     }
   },
   "input_hash": null,
@@ -40,5 +84,10 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "48c13f71077a3aa8edbf0cfc8b2c464761c6ea8db036b062d6733b087eb73395"
+  "output_hash": "c5c612207c4cf987ea93116b0fdbc8067b555b29b869da4c93242e8b53b0b162",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-23T00:18:58.416Z"
+  }
 }

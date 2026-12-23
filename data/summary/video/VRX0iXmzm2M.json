@@ -1,0 +1,28 @@
+{
+  "video_id": "VRX0iXmzm2M",
+  "item_id": "video/yt-areopa/VRX0iXmzm2M",
+  "summary": "Webinar on controlling AI token costs in GitHub Copilot and agentic development after the switch to token-based billing. Covers token caching, cost per task, thinking tokens and effort levels, the NSDAV framework for model selection, and open weight models.",
+  "overview": "The session explains why Copilot bills grow: GitHub Copilot moved from subscription to token billing in June, and agentic development reprocesses the whole context for every model decision. Tokens are charged for system prompts, tool definitions, MCP configurations, instructions and history, not only the visible prompt. One demo showed a simple \"hi\" costing 102,000 tokens.\n\nThe presenter argues that price per token is the wrong measure and that cost per solved task should be used instead. The session covers cache behavior, thinking tokens billed at the output rate, and model effort levels. It then presents the NSDAV framework (steps, scope, dependency, ambiguity, verification) for choosing small, balanced or strong models. It ends with open weight models, data privacy and a Q&A on Copilot Fusion, where the speaker says they do not know the internals.",
+  "key_points": [
+    "Copilot bills include system prompts, tool definitions, MCP configuration, instructions, context and history. A simple 'hi' was shown costing 102,000 tokens.",
+    "Cached tokens cost 90 to 95% less. Claude's default cache window is one hour. Switching model, agent, mode or MCP servers busts the cache, as does one hour of inactivity.",
+    "Compare models by cost per solved task, not by cost per million output tokens. ai.shadows.dk benchmarks models on AL tasks, including cost per AL task.",
+    "Thinking tokens are billed at the output rate and are not visible. Too much thinking can lower quality. Extra high effort Haiku can match low Opus or medium Sonnet at a fraction of the cost.",
+    "NSDAV scores a task on steps, scope, dependency, ambiguity and verification. Low scores point to small models, 4-6 to balanced, 8 and above to strong. Coding from a clear spec scores medium.",
+    "Volume is not difficulty: 4,000 captions to translate still suit a small model called repeatedly. Optimize model choice only for repeatable work.",
+    "Claude subscriptions (20 to 100 per month) suit smaller organizations. Above 150 seats, billing moves to enterprise per-token pricing."
+  ],
+  "audience": [
+    "developer",
+    "administrator",
+    "decision maker",
+    "functional consultant"
+  ],
+  "extraction_hash": "f0392226aaa43167e248ff7c192ef77c64e3097878e666edf169e5802bbdc541",
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.036728
+  }
+}

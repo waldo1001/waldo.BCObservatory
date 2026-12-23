@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15633",
+  "number": 15633,
+  "title": "[Main]-Slice 638116: [Expense Agent][VENDOR] Adding interim approver to the workflow (January '27)",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The Expense Agent workflow now includes interim approvers to handle approval chains in the expense report process, with supporting updates to approval management, capabilities, and setup components.",
+  "key_points": [
+    "Added interim approver support to the Expense Report Approval workflow",
+    "Updated Expense Capabilities Provider to reflect new interim approver capability",
+    "Modified Expense Agent Setup configuration to store interim approver settings",
+    "Enhanced test coverage for interim approval scenarios",
+    "Refactored related enum, page, and table definitions"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.007474,
+    "changes_in_call": 1
+  }
+}

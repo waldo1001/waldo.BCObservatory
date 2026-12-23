@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15695",
+  "number": 15695,
+  "title": "[main] Adopt Business Skills enablement callback for agents",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Custom Agent and Sales Order Agent migrate from experimental BusinessIQ opt-in to the standard IAgentTaskExecution callback for controlling business skills enablement per agent.",
+  "key_points": [
+    "Removes obsolete experimental BusinessIQ registrations from both agents",
+    "Implements IAgentTaskExecution.IsBusinessSkillsEnabledForAgent callback to replace opt-in mechanism",
+    "Preserves existing per-agent settings and default behavior",
+    "Updates Custom Agent test coverage to invoke callback through registered task-execution interface",
+    "Requires platform callback from already-merged platform PR"
+  ],
+  "change_kind": "feature",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "sales"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004171,
+    "changes_in_call": 1
+  }
+}
