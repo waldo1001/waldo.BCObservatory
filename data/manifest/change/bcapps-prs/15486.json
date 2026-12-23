@@ -1,0 +1,62 @@
+{
+  "id": "change/bcapps-prs/15486",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Avoid repeated reads in No. Series, GenerateGUID, Cost Accounting and Setup Storage",
+  "url": "https://github.com/microsoft/BCApps/pull/15486",
+  "published_at": "2026-12-22T11:02:32Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-23T00:11:52.399Z"
+    },
+    "fetched": {
+      "at": "2026-12-23T00:13:14.625Z",
+      "change_class": "code",
+      "files": 7,
+      "al": 3,
+      "objects": 2,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-23T00:13:21.391Z",
+      "prompt": "extract-change@1",
+      "kind": "performance",
+      "behavior": false,
+      "cost_usd": 0.004193
+    },
+    "linked": {
+      "at": "2026-12-23T00:13:21.669Z",
+      "objects": 2,
+      "unjoined": 1,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-23T00:13:21.683Z",
+      "path": "content/changes/bcapps/15486.md"
+    }
+  },
+  "input_hash": "fcf0f13d2d6e184f24ceed3f9cf58699c08cb81c:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15486,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "fcf0f13d2d6e184f24ceed3f9cf58699c08cb81c",
+    "author": "jehelles",
+    "author_type": "User",
+    "labels": [
+      "AL: Business Foundation",
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": false,
+    "title_key": "avoid repeated reads in no series generateguid cost accounting and setup storage"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "b0730d18f00e6d5827294c0b31c7eadaa6ecb18f43cd1b73d6c456a95e0f0fea"
+}

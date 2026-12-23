@@ -1,0 +1,34 @@
+{
+  "id": "change/bcapps-prs/15695",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[main] Adopt Business Skills enablement callback for agents",
+  "url": "https://github.com/microsoft/BCApps/pull/15695",
+  "published_at": "2026-12-22T09:48:24Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-23T00:11:52.399Z"
+    }
+  },
+  "input_hash": "6f3afa01035f1ff133bed4283e14f9ff8443843b:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15695,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "6f3afa01035f1ff133bed4283e14f9ff8443843b",
+    "author": "nikolakukrika",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Ownership: Needs Review",
+      "Team: Other"
+    ],
+    "community_contribution": false,
+    "title_key": "adopt business skills enablement callback for agents"
+  }
+}

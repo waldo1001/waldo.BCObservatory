@@ -1,0 +1,118 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15582,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15582",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-22T21:27:23Z",
+  "merge_commit_sha": "90251e724660ab63bfdbfa5e49ba1473ddd1173c",
+  "author": "Shikhverma",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[MAIN] GST e-invoicing (IRN) not supported for RCM self-invoices (RCMDOM/RCMIMP)",
+  "body_hash": "701128f6fe99f086d021d7865f887730bf1cef627e19a15e1c3d8fd6bddac16b",
+  "fixes_issues": [],
+  "work_items": [
+    658630
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/IN/INGST/app/GSTBase/src/PageExtension/GSTGeneralLedgerSetupExt.PageExt.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/IN/INGST/app/GSTBase/src/TableExtension/GSTGeneralLedgerSetupExt.TableExt.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/IN/INGST/app/GSTPurchase/src/Codeunit/GSTPurchaseSubscribers.codeunit.al",
+      "status": "modified",
+      "additions": 441,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/IN/INGST/app/GSTPurchase/src/PageExtension/GSTPostedPurchInvoiceExt.PageExt.al",
+      "status": "modified",
+      "additions": 23,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 4,
+    "additions": 474,
+    "deletions": 0,
+    "al": 4
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/IN/INGST/app/GSTBase/src/PageExtension/GSTGeneralLedgerSetupExt.PageExt.al",
+        "status": "modified",
+        "key": "pageextension/18004",
+        "type": "pageextension",
+        "id": 18004,
+        "name": "GST General Ledger Setup Ext",
+        "app": "INGST",
+        "cc": "in",
+        "page": "pageextension/18004-in"
+      },
+      {
+        "path": "src/Apps/IN/INGST/app/GSTBase/src/TableExtension/GSTGeneralLedgerSetupExt.TableExt.al",
+        "status": "modified",
+        "key": "tableextension/18003",
+        "type": "tableextension",
+        "id": 18003,
+        "name": "GST General Ledger Setup Ext",
+        "app": "INGST",
+        "cc": "in",
+        "page": "tableextension/18003-in"
+      },
+      {
+        "path": "src/Apps/IN/INGST/app/GSTPurchase/src/Codeunit/GSTPurchaseSubscribers.codeunit.al",
+        "status": "modified",
+        "key": "codeunit/18080",
+        "type": "codeunit",
+        "id": 18080,
+        "name": "GST Purchase Subscribers",
+        "app": "INGST",
+        "cc": "in",
+        "page": "codeunit/18080-in"
+      },
+      {
+        "path": "src/Apps/IN/INGST/app/GSTPurchase/src/PageExtension/GSTPostedPurchInvoiceExt.PageExt.al",
+        "status": "modified",
+        "key": "pageextension/18081",
+        "type": "pageextension",
+        "id": 18081,
+        "name": "GST Posted Purch. Invoice Ext",
+        "app": "INGST",
+        "cc": "in",
+        "page": "pageextension/18081-in"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance",
+    "purchasing"
+  ],
+  "apps": [
+    "INGST"
+  ]
+}

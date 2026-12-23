@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15545",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Item Tracking] Audit tracking code changes on save with indirect insert permission",
+  "url": "https://github.com/microsoft/BCApps/pull/15545",
+  "published_at": "2026-12-22T10:46:45Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-23T00:11:52.399Z"
+    },
+    "fetched": {
+      "at": "2026-12-23T00:13:29.661Z",
+      "change_class": "code",
+      "files": 27,
+      "al": 25,
+      "objects": 23,
+      "unjoined": 2
+    },
+    "extracted": {
+      "at": "2026-12-23T00:13:37.273Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.005653
+    },
+    "linked": {
+      "at": "2026-12-23T00:13:37.600Z",
+      "objects": 23,
+      "unjoined": 2,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-23T00:13:37.634Z",
+      "path": "content/changes/bcapps/15545.md"
+    }
+  },
+  "input_hash": "1aad39d83989a52395940d3304c993581973ed1e:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15545,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "1aad39d83989a52395940d3304c993581973ed1e",
+    "author": "AleksandricMarko",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "item tracking audit tracking code changes on save with indirect insert permission"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "46bc2d3fae038e50305329edf8409f170047a2a2f7877fdb734726dba6f9b4de"
+}

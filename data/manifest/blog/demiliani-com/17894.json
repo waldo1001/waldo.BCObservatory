@@ -1,0 +1,45 @@
+{
+  "id": "blog/demiliani-com/17894",
+  "pillar": "blog",
+  "source": "demiliani-com",
+  "tier": "community",
+  "title": "Copilots & Agents for BC #8: who’s in charge here?",
+  "url": "https://demiliani.com/2026/12/22/copilots-agents-for-bc-8-whos-in-charge-here/",
+  "published_at": "2026-12-22T07:42:17.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-23T00:11:52.399Z"
+    },
+    "fetched": {
+      "at": "2026-12-23T00:12:18.277Z",
+      "path": "vault:posts/demiliani-com/17894.md",
+      "words": 808
+    },
+    "extracted": {
+      "at": "2026-12-23T00:12:29.901Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.005924
+    },
+    "summarized": {
+      "at": "2026-12-23T00:12:29.903Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-23T00:12:29.904Z"
+    },
+    "published": {
+      "at": "2026-12-23T00:12:29.914Z",
+      "path": "content/posts/demiliani-com/17894.md"
+    }
+  },
+  "input_hash": "2026-12-22T07:42:17.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "c6328dfcd8626f025d40deec908b84e7eca299fe0d77bb327c3b9002ab2b3237"
+}

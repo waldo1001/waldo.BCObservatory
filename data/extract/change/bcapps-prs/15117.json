@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15117",
+  "number": 15117,
+  "title": "[29.x]-Bug 662482 Calculate and Post VAT Settlement does not update analysis views with Update on Posting",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "The Calculate and Post VAT Settlement report now updates analysis views when analysis view update on posting is enabled, matching expected behavior when VAT settlement is posted.",
+  "key_points": [
+    "Fixed VAT settlement posting to reliably update analysis view entries",
+    "Added regression tests for Australia, Belgium, and Spain verifying analysis view updates occur during posting",
+    "Manual analysis views and calculation-only runs remain unaffected by the change",
+    "Localized versions of the report updated consistently across regions"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "Calculate and Post VAT Settlement should update the analysis view after posting when Update on Posting is enabled.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003912,
+    "changes_in_call": 1
+  }
+}

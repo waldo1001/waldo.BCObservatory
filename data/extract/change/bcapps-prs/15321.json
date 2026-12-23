@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15321",
+  "number": 15321,
+  "title": "Payables Agent review parity: feedback on agent-created purchase documents, V2 cues and review instructions",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Purchase Invoice and Purchase Credit Memo pages now display feedback actions for documents created by the Payables Agent, recognizing both V1 and V2 documents, with feedback visibility controlled by tenant settings and agent session state.",
+  "key_points": [
+    "Feedback action added to Purchase Invoice and Purchase Credit Memo for agent-created documents only, never in agent sessions",
+    "Agent document recognition checks V2 work item outcome and V1 e-document link without adding new fields",
+    "Ready for review cue shown only for V1 documents; V2 review requests already counted under Need attention",
+    "V2 instructions now report all discrepancies in final review and check for duplicate vendor invoices once",
+    "No performance impact to hot pages beyond indexed existence checks with caching until record change"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005011,
+    "changes_in_call": 1
+  }
+}

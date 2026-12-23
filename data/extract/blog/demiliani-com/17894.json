@@ -1,0 +1,60 @@
+{
+  "item_id": "blog/demiliani-com/17894",
+  "url": "https://demiliani.com/2026/12/22/copilots-agents-for-bc-8-whos-in-charge-here/",
+  "title": "Copilots & Agents for BC #8: who’s in charge here?",
+  "source": "demiliani-com",
+  "published_at": "2026-12-22T07:42:17.000Z",
+  "words": 808,
+  "summary": "Handing off customer requests between AI agents using Azure Logic Apps Agent Loop enables Business Central to route conversations to specialist agents based on context. When a customer asks multiple questions requiring different expertise (like sales inquiries and billing requests), the system maintains conversation history and transfers ownership to the appropriate specialist instead of forcing customers to restart.",
+  "key_points": [
+    "Azure Logic Apps Agent Loop manages handoffs between multiple specialized agents rather than giving one agent all tools",
+    "Each specialist agent has its own instructions, tools, and permissions scoped to its business responsibility",
+    "Conversation context transfers between agents so customers don't repeat information when requests shift between teams",
+    "Agent decisions depend on actual conversation flow rather than a fixed predetermined sequence",
+    "Workflow designer remains explicit about what each tool does while the Agent Loop decides which tool to use"
+  ],
+  "systems": [
+    "copilot",
+    "integration",
+    "sales"
+  ],
+  "topics": [
+    "agent handoffs",
+    "ai orchestration",
+    "azure logic apps",
+    "conversational workflows",
+    "multi-agent systems",
+    "business central integration"
+  ],
+  "objects": [],
+  "features": [
+    "Azure Logic Apps Agent Loop",
+    "AI agent handoffs",
+    "Conversational workflows",
+    "Sales Specialist agent",
+    "Billing Specialist agent",
+    "Agent context preservation",
+    "Model Context Protocol (MCP)",
+    "Agent responsibility routing"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "They shouldn't have to start over just because the second question belongs to a different team.",
+      "why_it_matters": "Explains the core user experience benefit of agent handoffs - maintaining context across conversation boundaries"
+    },
+    {
+      "text": "Split agents by responsibility, not by API call. A specialist should own a recognizable business job.",
+      "why_it_matters": "Key design principle for multi-agent systems - agents should align with business functions rather than technical operations"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005924,
+    "posts_in_call": 1
+  }
+}

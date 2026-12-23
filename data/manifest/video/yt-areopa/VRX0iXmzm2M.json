@@ -1,0 +1,44 @@
+{
+  "id": "video/yt-areopa/VRX0iXmzm2M",
+  "pillar": "video",
+  "source": "yt-areopa",
+  "tier": "community",
+  "title": "20261221 - Your Copilot Bill Is About to Explode Choose Wisely",
+  "url": "https://www.youtube.com/watch?v=VRX0iXmzm2M",
+  "published_at": "2026-12-22T19:26:42.000Z",
+  "language": "en",
+  "state": "captioned",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-23T00:11:52.399Z"
+    },
+    "fetched": {
+      "at": "2026-12-23T00:12:28.880Z",
+      "captions": "auto:en-orig",
+      "duration_s": 3155
+    },
+    "captioned": {
+      "at": "2026-12-23T00:12:37.933Z",
+      "path": "vault:captions/community/yt-areopa/VRX0iXmzm2M.vtt",
+      "vtt_sha256": "48c13f71077a3aa8edbf0cfc8b2c464761c6ea8db036b062d6733b087eb73395",
+      "segments": 239,
+      "words": 7607,
+      "lang": "en-orig",
+      "kind": "auto"
+    }
+  },
+  "input_hash": null,
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "channel_id": "UCWL0RbbT6ILzzCd6Ix7t0AQ",
+    "duration_s": 3155,
+    "captions_track": {
+      "kind": "auto",
+      "lang": "en-orig"
+    }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "48c13f71077a3aa8edbf0cfc8b2c464761c6ea8db036b062d6733b087eb73395"
+}

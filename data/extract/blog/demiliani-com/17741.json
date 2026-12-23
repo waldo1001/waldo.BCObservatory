@@ -4,64 +4,45 @@
   "title": "Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.",
   "source": "demiliani-com",
   "published_at": "2026-12-07T08:27:07.000Z",
-  "words": 1080,
-  "summary": "This series hub introduces eight AI agents built around a fictional conference management scenario in Business Central, explaining when to use copilots versus custom agents, how to set boundaries, and why testing business outcomes matters more than fluent AI responses. It's the starting point for learning how to architect AI solutions in BC across real workflows.",
+  "words": 1079,
+  "summary": "This is the hub for a nine-part series on building AI agents for Business Central using a conference management scenario. It explains how large language models work with tools, when to use agents versus fixed workflows, and key design principles like setting boundaries before adding autonomy, testing business outcomes, and monitoring costs.",
   "key_points": [
-    "The book and blog series follow Cronus Events, a fictional conference organizer, through its CronusConf event on Business Central. This post is the hub for nine posts across four blogs.",
-    "Prefer focused agents that each target a measurable bottleneck over one large agent that does everything.",
-    "Decide what data an agent can read, what it can do and what needs human approval before giving it autonomy.",
-    "Copilot Studio and the standard BC MCP server cover attendee questions. AL copilots built with the AI Development Toolkit turn the brief and proposals into BC data. The built-in Payables and Sales Agents handle finance, and a custom agent handles room assignment.",
-    "Test the actual BC outcome and keep track of cost and traceability, rather than judging the agent by how fluent its replies are."
+    "AI agents in BC must combine language understanding with business rules and human approval points; they are not one-size-fits-all solutions",
+    "Start with a measurable bottleneck and test real workflows rather than giving agents broad access to all data",
+    "Set clear permissions and data boundaries before designing agent autonomy to avoid trust and cost issues",
+    "Use existing agents like the Payables and Sales Agents when available, and custom agents only where needed",
+    "Trace agent actions in BC to verify business outcomes, not just fluent responses; validate that records were created correctly"
   ],
   "systems": [
     "copilot",
-    "platform",
-    "development"
+    "finance",
+    "integration"
   ],
   "topics": [
     "ai agents",
     "copilot studio",
-    "conference management",
-    "workflow automation",
-    "business outcomes",
-    "al development",
-    "testing"
+    "large language models",
+    "agent design patterns",
+    "business central automation",
+    "agent testing",
+    "mcp server",
+    "autonomous workflows"
   ],
   "objects": [
     {
-      "type": "other",
-      "name": "AI Development Toolkit"
-    },
-    {
-      "type": "other",
+      "type": "api",
       "name": "Model Context Protocol (MCP) server"
-    },
-    {
-      "type": "other",
-      "name": "Azure Logic Apps Agent Loop"
-    },
-    {
-      "type": "other",
-      "name": "Microsoft Agent Framework"
-    },
-    {
-      "type": "other",
-      "name": "Payables Agent"
-    },
-    {
-      "type": "other",
-      "name": "Sales Agent"
     }
   ],
   "features": [
     "Copilot Studio",
-    "AI agents in Business Central",
+    "AI agents",
     "Large language models",
-    "Custom agent development",
-    "Model Context Protocol integration",
-    "Agent testing and validation",
-    "Business rule enforcement",
-    "Agent autonomy and boundaries"
+    "AL copilots with AI Development Toolkit",
+    "Payables Agent",
+    "Sales Agent",
+    "Azure Logic Apps Agent Loop",
+    ".NET and Microsoft Agent Framework"
   ],
   "versions": [],
   "language": "en",
@@ -71,7 +52,7 @@
   "llm": {
     "model": "claude-haiku-4-5-20251001",
     "cached": false,
-    "cost_usd": 0.007688,
+    "cost_usd": 0.007163,
     "posts_in_call": 1
   }
 }

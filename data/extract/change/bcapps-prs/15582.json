@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/15582",
+  "number": 15582,
+  "title": "[MAIN] GST e-invoicing (IRN) not supported for RCM self-invoices (RCMDOM/RCMIMP)",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance",
+    "purchasing"
+  ],
+  "summary": "GST e-invoicing (IRN) support for reverse-charge mechanism self-invoices now generates purchase e-invoice JSON manually or automatically based on setup configuration.",
+  "key_points": [
+    "Enables purchase e-invoice JSON generation for eligible RCM self-invoices (RCMDOM/RCMIMP)",
+    "Adds manual export capability for posted purchase invoices",
+    "Provides automatic export option controlled by setup configuration",
+    "Addresses Indian GST compliance requirement effective January 1, 2027",
+    "Modifies GST General Ledger Setup and purchase invoice pages"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "Enables purchase e-invoice JSON generation for eligible reverse-charge self-invoices.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00377,
+    "changes_in_call": 1
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15429,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15429",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-22T16:42:05Z",
+  "merge_commit_sha": "db77b2bc72570f2b0d76cc2b3d78cf4c0056331e",
+  "author": "6CRIPT",
+  "author_type": "User",
+  "labels": [
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "[Manufacturing] Line no. can be added to the page now.",
+  "body_hash": "d383da439803fefc623cb00d06a11c409989fe571e2915edbe2af45c5619201d",
+  "fixes_issues": [],
+  "work_items": [
+    665302
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/IT/BaseApp/Manufacturing/Document/ProdOrderComponent.Table.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Manufacturing/Document/ProdOrderComponents.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Document/ProdOrderComponent.Table.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Document/ProdOrderComponents.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Document/ProdOrderLine.Table.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Document/ReleasedProdOrderLines.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "additions": 21,
+    "deletions": 0,
+    "al": 6
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Document/ProdOrderComponent.Table.al",
+        "status": "modified",
+        "key": "table/5407",
+        "type": "table",
+        "id": 5407,
+        "name": "Prod. Order Component",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/5407"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Document/ProdOrderComponents.Page.al",
+        "status": "modified",
+        "key": "page/99000818",
+        "type": "page",
+        "id": 99000818,
+        "name": "Prod. Order Components",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/99000818"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Document/ProdOrderLine.Table.al",
+        "status": "modified",
+        "key": "table/5406",
+        "type": "table",
+        "id": 5406,
+        "name": "Prod. Order Line",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/5406"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Document/ReleasedProdOrderLines.Page.al",
+        "status": "modified",
+        "key": "page/99000832",
+        "type": "page",
+        "id": 99000832,
+        "name": "Released Prod. Order Lines",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/99000832"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Layers/IT/BaseApp/Manufacturing/Document/ProdOrderComponent.Table.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/IT/BaseApp/Manufacturing/Document/ProdOrderComponents.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "manufacturing"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

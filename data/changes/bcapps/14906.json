@@ -1,0 +1,40 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 14906,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/14906",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-22T17:42:33Z",
+  "merge_commit_sha": "9616a70c4f5fd5d4f02bd42a97f843b033feb887",
+  "author": "kmhansen",
+  "author_type": "User",
+  "labels": [
+    "AL: Tools",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "AI Test Toolkit: let evals report scores, metrics and tags as JSON on the log entry",
+  "body_hash": "fa1a5e4816589d6607614f27683846ad8f215167ff7976852d240e6997000454",
+  "fixes_issues": [],
+  "work_items": [
+    665386
+  ],
+  "change_class": "non-code",
+  "files": [],
+  "totals": {
+    "files": 11,
+    "additions": 344,
+    "deletions": 1,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

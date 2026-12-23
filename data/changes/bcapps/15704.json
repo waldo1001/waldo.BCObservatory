@@ -1,0 +1,91 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15704,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15704",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-22T10:44:24Z",
+  "merge_commit_sha": "6fac2e6368baf2e833879e7fb26f1e8d974b8e93",
+  "author": "JakovljevicDusan",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[main] Limit posted-document currency-factor updates to intended fields",
+  "body_hash": "a3eafce34cc16ce2114b2cbcd3fdd477ce4a85ba596f517cbc521686171c9ae7",
+  "fixes_issues": [],
+  "work_items": [
+    666333
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/IT/Tests/ERM-Finance/ERMUpdateCurrencySales.Codeunit.al",
+      "status": "modified",
+      "additions": 78,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/RU/Tests/ERM-Finance/ERMUpdateCurrencySales.Codeunit.al",
+      "status": "modified",
+      "additions": 78,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Finance/Currency/UpdateCurrencyFactor.Codeunit.al",
+      "status": "modified",
+      "additions": 20,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/ERM-Finance/ERMUpdateCurrencyPurchase.Codeunit.al",
+      "status": "modified",
+      "additions": 78,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/W1/Tests/ERM-Finance/ERMUpdateCurrencySales.Codeunit.al",
+      "status": "modified",
+      "additions": 78,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "additions": 332,
+    "deletions": 0,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Finance/Currency/UpdateCurrencyFactor.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/325",
+        "type": "codeunit",
+        "id": 325,
+        "name": "Update Currency Factor",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/325"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15429",
+  "number": 15429,
+  "title": "[Manufacturing] Line no. can be added to the page now.",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "Line No. field controls added to Production Order Components and Released Production Order Lines pages, allowing users to show and sort by line numbers through personalization without changing default layouts.",
+  "key_points": [
+    "Line No. field control added to both pages with Visible=false and Editable=false by default",
+    "Users can now add the field through personalization but cannot edit it",
+    "Tooltips added to Line No. fields on both tables to describe their purpose",
+    "Change applied to both W1 and IT layer copies",
+    "No business logic changes or schema modifications"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing"
+  ],
+  "quote": "Users cannot see or sort by the line number of production order lines or components, even though the field exists on both tables.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00381,
+    "changes_in_call": 1
+  }
+}

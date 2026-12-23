@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15545",
+  "number": 15545,
+  "title": "[Item Tracking] Audit tracking code changes on save with indirect insert permission",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "administration",
+    "inventory"
+  ],
+  "summary": "Item tracking code changes are now audited at save time rather than during validation, preventing audit entries for unsaved changes and ensuring the audit insert operates within the item's save transaction with proper company isolation.",
+  "key_points": [
+    "Moved audit insert from field validation to Item OnBeforeModifyEvent to log only changes that are actually saved",
+    "Audit path uses the item's company context throughout, preventing cross-company isolation issues",
+    "Validation and confirmation logic remain in place but no longer trigger audit entries prematurely",
+    "Logger now receives the full Item record instead of only the item number for better context",
+    "Added ITEM TRACKING CHANGE read permission to 15 W1 license entitlements and changed Item insert permission from direct to indirect"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory"
+  ],
+  "quote": "Validating an Item Tracking Code without saving the item could leave an immutable audit entry for a change that never happened.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005653,
+    "changes_in_call": 1
+  }
+}

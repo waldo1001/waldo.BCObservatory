@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15498",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[MCP] Respect Agent Tools availability in server configurations",
+  "url": "https://github.com/microsoft/BCApps/pull/15498",
+  "published_at": "2026-12-22T10:46:45Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-23T00:11:52.399Z"
+    },
+    "fetched": {
+      "at": "2026-12-23T00:13:28.402Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 3,
+      "objects": 3,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-23T00:13:33.335Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.003422
+    },
+    "linked": {
+      "at": "2026-12-23T00:13:33.575Z",
+      "objects": 3,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-23T00:13:33.585Z",
+      "path": "content/changes/bcapps/15498.md"
+    }
+  },
+  "input_hash": "ef1f001212a8d4a0a1296332bf44d884846e5e8d:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15498,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "ef1f001212a8d4a0a1296332bf44d884846e5e8d",
+    "author": "divyanshukapoor",
+    "author_type": "User",
+    "labels": [
+      "AL: System Application",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "mcp respect agent tools availability in server configurations"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "82afadbab06da5283a0834a855ab596abf4ca13a1584e53b2d3beb5798ffaec0"
+}

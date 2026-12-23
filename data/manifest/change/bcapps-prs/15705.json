@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15705",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[main] Limit item application cost-flag updates to intended fields",
+  "url": "https://github.com/microsoft/BCApps/pull/15705",
+  "published_at": "2026-12-22T10:33:33Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-23T00:11:52.399Z"
+    },
+    "fetched": {
+      "at": "2026-12-23T00:13:36.444Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-23T00:13:48.834Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.00337
+    },
+    "linked": {
+      "at": "2026-12-23T00:13:49.043Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-23T00:13:49.050Z",
+      "path": "content/changes/bcapps/15705.md"
+    }
+  },
+  "input_hash": "ee0ced19c23e080714106232e28c5cc1c216e274:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15705,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "ee0ced19c23e080714106232e28c5cc1c216e274",
+    "author": "JakovljevicDusan",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "limit item application cost flag updates to intended fields"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "74adb5647fb5be7048aab614c572724a33579449729c07770955bb08429ac25c"
+}

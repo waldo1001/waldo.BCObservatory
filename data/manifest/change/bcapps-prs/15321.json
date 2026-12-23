@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15321",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Payables Agent review parity: feedback on agent-created purchase documents, V2 cues and review instructions",
+  "url": "https://github.com/microsoft/BCApps/pull/15321",
+  "published_at": "2026-12-22T20:27:55Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-23T00:11:52.399Z"
+    },
+    "fetched": {
+      "at": "2026-12-23T00:12:19.627Z",
+      "change_class": "code",
+      "files": 13,
+      "al": 8,
+      "objects": 5,
+      "unjoined": 3
+    },
+    "extracted": {
+      "at": "2026-12-23T00:12:29.921Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.005011
+    },
+    "linked": {
+      "at": "2026-12-23T00:12:30.165Z",
+      "objects": 5,
+      "unjoined": 3,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-23T00:12:30.175Z",
+      "path": "content/changes/bcapps/15321.md"
+    }
+  },
+  "input_hash": "551aa8c54b1577369bed09a1b35057f79fd82edb:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15321,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "551aa8c54b1577369bed09a1b35057f79fd82edb",
+    "author": "Explorer986",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "payables agent review parity feedback on agent created purchase documents v2 cues and review instructions"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "acd8886eb5f63a52c00784b8dcc6892229926bd015e352dccbf06b87430889ee"
+}

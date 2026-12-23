@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/14655",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 654802: [Subcontracting] Changing worksheet vendor replaces the production location and leaves the routing subcontractor unchanged",
+  "url": "https://github.com/microsoft/BCApps/pull/14655",
+  "published_at": "2026-12-22T16:15:55Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-23T00:11:52.399Z"
+    }
+  },
+  "input_hash": "d3ce3960c148bf4f2e4a957fb4a00578c5649002:c1",
+  "attempts": 1,
+  "flags": [],
+  "meta": {
+    "number": 14655,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "d3ce3960c148bf4f2e4a957fb4a00578c5649002",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 654802 subcontracting changing worksheet vendor replaces the production location and leaves the routing subcontractor unchanged"
+  },
+  "last_error": "The operation was aborted due to timeout",
+  "retry_after": "2026-12-23T02:13:12.438Z"
+}

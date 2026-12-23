@@ -1,0 +1,208 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15321,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15321",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-22T20:27:55Z",
+  "merge_commit_sha": "551aa8c54b1577369bed09a1b35057f79fd82edb",
+  "author": "Explorer986",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Payables Agent review parity: feedback on agent-created purchase documents, V2 cues and review instructions",
+  "body_hash": "46c901bf023351a2905a6927a1f80c5199c5818503a4cbd352785e97f705fa4d",
+  "fixes_issues": [],
+  "work_items": [
+    659523
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/.resources/Prompts/PayablesAgent-AgentInstructions-V2.md",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1,
+      "class": "docs"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/Capabilities/Feedback/PAPurchaseCrMemoFeedback.PageExt.al",
+      "status": "added",
+      "additions": 46,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/Capabilities/Feedback/PAPurchaseDocFeedback.Codeunit.al",
+      "status": "added",
+      "additions": 92,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/Capabilities/Feedback/PAPurchaseInvoiceFeedback.PageExt.al",
+      "status": "added",
+      "additions": 46,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/Entities/Setup/PASetup.Codeunit.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/Entities/WorkItem/PAWorkItem.Codeunit.al",
+      "status": "modified",
+      "additions": 25,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/Flows/Supervision/PayablesAgentActivities.Page.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/Shared/Security/PAAgentAccess.Codeunit.al",
+      "status": "modified",
+      "additions": 16,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/Shared/Telemetry/PATelemetry.Codeunit.al",
+      "status": "modified",
+      "additions": 25,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/app/architecture.md",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 3,
+      "class": "docs"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/test/src/PAReviewParityUITests.Codeunit.al",
+      "status": "added",
+      "additions": 119,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/test/src/PASetupTests.Codeunit.al",
+      "status": "modified",
+      "additions": 22,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/PayablesAgent/test/src/PAWorkItemOutcomeTests.Codeunit.al",
+      "status": "added",
+      "additions": 62,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 13,
+    "additions": 467,
+    "deletions": 4,
+    "al": 8
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Entities/Setup/PASetup.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/3343",
+        "type": "codeunit",
+        "id": 3343,
+        "name": "PA Setup",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3343"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Entities/WorkItem/PAWorkItem.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/3341",
+        "type": "codeunit",
+        "id": 3341,
+        "name": "PA Work Item",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3341"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Flows/Supervision/PayablesAgentActivities.Page.al",
+        "status": "modified",
+        "key": "page/3310",
+        "type": "page",
+        "id": 3310,
+        "name": "Payables Agent Activities",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "page/3310"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Shared/Security/PAAgentAccess.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/3350",
+        "type": "codeunit",
+        "id": 3350,
+        "name": "PA Agent Access",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3350"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Shared/Telemetry/PATelemetry.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/3325",
+        "type": "codeunit",
+        "id": 3325,
+        "name": "PA Telemetry",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "codeunit/3325"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Capabilities/Feedback/PAPurchaseCrMemoFeedback.PageExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Capabilities/Feedback/PAPurchaseDocFeedback.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Capabilities/Feedback/PAPurchaseInvoiceFeedback.PageExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "PayablesAgent"
+  ]
+}

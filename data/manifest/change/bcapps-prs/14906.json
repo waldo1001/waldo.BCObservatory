@@ -1,0 +1,36 @@
+{
+  "id": "change/bcapps-prs/14906",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "AI Test Toolkit: let evals report scores, metrics and tags as JSON on the log entry",
+  "url": "https://github.com/microsoft/BCApps/pull/14906",
+  "published_at": "2026-12-22T17:42:33Z",
+  "state": "skipped",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-23T00:11:52.399Z"
+    }
+  },
+  "input_hash": "9616a70c4f5fd5d4f02bd42a97f843b033feb887:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14906,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "9616a70c4f5fd5d4f02bd42a97f843b033feb887",
+    "author": "kmhansen",
+    "author_type": "User",
+    "labels": [
+      "AL: Tools",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "ai test toolkit let evals report scores metrics and tags as json on the log entry"
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-23T00:12:46.062Z",
+  "retry_after": null
+}

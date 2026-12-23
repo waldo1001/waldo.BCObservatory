@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15704",
+  "number": 15704,
+  "title": "[main] Limit posted-document currency-factor updates to intended fields",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Currency factor updates for posted documents now persist only the intended factor change, discarding any other pending modifications in the record buffer.",
+  "key_points": [
+    "Four posted-document update methods in Update Currency Factor codeunit now reload the header record by primary key after saving the factor",
+    "Other pending changes in the supplied record buffer are discarded to ensure only the currency factor is modified",
+    "Applies to posted sales invoices, sales credit memos, purchase invoices, and purchase credit memos",
+    "Method signatures, permissions, and Modify trigger behavior remain unchanged",
+    "Test coverage added for sales and purchase document scenarios"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "Its four posted-document update methods persist only the intended currency factor change.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003569,
+    "changes_in_call": 1
+  }
+}

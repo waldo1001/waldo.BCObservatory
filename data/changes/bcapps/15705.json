@@ -1,0 +1,88 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15705,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15705",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-22T10:33:33Z",
+  "merge_commit_sha": "ee0ced19c23e080714106232e28c5cc1c216e274",
+  "author": "JakovljevicDusan",
+  "author_type": "User",
+  "labels": [
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "[main] Limit item application cost-flag updates to intended fields",
+  "body_hash": "d2ab8db0291e990f1b65c75b5224b2af7fb06e50484397d91fc4c64fa4229b5d",
+  "fixes_issues": [],
+  "work_items": [
+    666337
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/RU/BaseApp/Inventory/Ledger/ItemApplicationEntry.Table.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Ledger/ItemApplicationEntry.Table.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM-Costing/CostAdjustmentFeatures.Codeunit.al",
+      "status": "modified",
+      "additions": 121,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 123,
+    "deletions": 0,
+    "al": 2
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/RU/BaseApp/Inventory/Ledger/ItemApplicationEntry.Table.al",
+        "status": "modified",
+        "key": "table/339",
+        "type": "table",
+        "id": 339,
+        "name": "Item Application Entry",
+        "app": "Base Application",
+        "cc": "ru",
+        "page": "table/339"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Ledger/ItemApplicationEntry.Table.al",
+        "status": "modified",
+        "key": "table/339",
+        "type": "table",
+        "id": 339,
+        "name": "Item Application Entry",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/339"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "inventory"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

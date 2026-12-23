@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15429",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Manufacturing] Line no. can be added to the page now.",
+  "url": "https://github.com/microsoft/BCApps/pull/15429",
+  "published_at": "2026-12-22T16:42:05Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-23T00:11:52.399Z"
+    },
+    "fetched": {
+      "at": "2026-12-23T00:12:39.458Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 6,
+      "objects": 4,
+      "unjoined": 2
+    },
+    "extracted": {
+      "at": "2026-12-23T00:12:45.732Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.00381
+    },
+    "linked": {
+      "at": "2026-12-23T00:12:46.047Z",
+      "objects": 4,
+      "unjoined": 2,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-23T00:12:46.058Z",
+      "path": "content/changes/bcapps/15429.md"
+    }
+  },
+  "input_hash": "db77b2bc72570f2b0d76cc2b3d78cf4c0056331e:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15429,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "db77b2bc72570f2b0d76cc2b3d78cf4c0056331e",
+    "author": "6CRIPT",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "manufacturing line no can be added to the page now"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "fbb743bd3979d820378a78ccd2952d1aa00149e503cdbd7985c1a9c0a4b835b5"
+}

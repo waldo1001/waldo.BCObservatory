@@ -1,0 +1,55 @@
+{
+  "item_id": "blog/yzhums-com/77996",
+  "url": "https://yzhums.com/77996/",
+  "title": "Dynamics 365 Business Central Blog Series: JavaScript Control Add-ins",
+  "source": "yzhums-com",
+  "published_at": "2026-12-22T03:47:49.000Z",
+  "words": 571,
+  "summary": "A collection of practical articles demonstrating how to use JavaScript Control Add-ins to extend Business Central's user interface with custom functionality like calculators, signature pads, widgets, navigation menus, Kanban boards, and barcode scanning.",
+  "key_points": [
+    "Control Add-ins enable developers to integrate custom user interfaces and JavaScript functionality into Business Central pages",
+    "Developers can combine AL, JavaScript, HTML, and CSS to create interactive experiences",
+    "Examples include calculators, signature pads, weather widgets, tree navigation menus, Kanban boards, and barcode scanners",
+    "Control Add-ins allow customization of sales order pages, role centers, and other Business Central elements",
+    "The series demonstrates how to build both simple and complex UI extensions"
+  ],
+  "systems": [
+    "development",
+    "sales"
+  ],
+  "topics": [
+    "control add-ins",
+    "javascript",
+    "user interface",
+    "customization",
+    "al development",
+    "extensibility"
+  ],
+  "objects": [],
+  "features": [
+    "Control Add-ins",
+    "Custom UI Integration",
+    "JavaScript Functionality",
+    "Sales Order Customization",
+    "Role Center Widgets",
+    "Drag and Drop Kanban",
+    "Barcode Scanning",
+    "Base64 Image Viewer"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Control Add-ins allow developers to integrate custom user interfaces and JavaScript functionality into Business Central pages.",
+      "why_it_matters": "Explains the core capability of Control Add-ins for extending Business Central"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005337,
+    "posts_in_call": 1
+  }
+}

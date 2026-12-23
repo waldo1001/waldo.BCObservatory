@@ -1,0 +1,499 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15545,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15545",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-22T10:46:45Z",
+  "merge_commit_sha": "1aad39d83989a52395940d3304c993581973ed1e",
+  "author": "AleksandricMarko",
+  "author_type": "User",
+  "labels": [
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "[Item Tracking] Audit tracking code changes on save with indirect insert permission",
+  "body_hash": "f214e89ba2249ff78c9d663a40a9e4479cd4da1fbf76c1502bbf822a3aee1619",
+  "fixes_issues": [],
+  "work_items": [
+    435436
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/APAC/BaseApp/Inventory/Item/Item.Table.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/CH/BaseApp/Inventory/Item/Item.Table.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Inventory/Item/Item.Table.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Inventory/Item/Item.Table.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Inventory/Item/Item.Table.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Inventory/Item/Item.Table.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Inventory/Item/Item.Table.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Entitlements/AzureADApplicationApiBaseApp.Entitlement.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Entitlements/AzureADApplicationAutomationBaseApp.Entitlement.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Entitlements/DelegatedHelpdeskagentPartnerBaseApp.Entitlement.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365AccountantHubBaseApp.Entitlement.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralBasicFinancialsBaseApp.Entitlement.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralDeviceBaseApp.Entitlement.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralDeviceEmbeddedBaseApp.Entitlement.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralEssentialAttachBaseApp.Entitlement.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralEssentialEmbeddedBaseApp.Entitlement.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralExternalAccountantBaseApp.Entitlement.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralPremiumEmbeddedBaseApp.Entitlement.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralPremiumPartnerSandboxBaseApp.Entitlement.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralTeamMemberBaseApp.Entitlement.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralTeamMemberEmbeddedBaseApp.Entitlement.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralforIWsBaseApp.Entitlement.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Item/Item.Table.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Tracking/ItemTrackingChangeLogger.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Tracking/ItemTrackingCodeChangeMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 42,
+      "deletions": 8,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM/ItemTrackingCodeChanges.Codeunit.al",
+      "status": "modified",
+      "additions": 310,
+      "deletions": 13,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM/ItemTrackingCodeChangesUI.Codeunit.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 8,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 27,
+    "additions": 380,
+    "deletions": 49,
+    "al": 25
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Layers/APAC/BaseApp/Inventory/Item/Item.Table.al",
+        "status": "modified",
+        "key": "table/27",
+        "type": "table",
+        "id": 27,
+        "name": "Item",
+        "app": "Base Application",
+        "cc": "au",
+        "page": "table/27"
+      },
+      {
+        "path": "src/Layers/CH/BaseApp/Inventory/Item/Item.Table.al",
+        "status": "modified",
+        "key": "table/27",
+        "type": "table",
+        "id": 27,
+        "name": "Item",
+        "app": "Base Application",
+        "cc": "ch",
+        "page": "table/27"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Inventory/Item/Item.Table.al",
+        "status": "modified",
+        "key": "table/27",
+        "type": "table",
+        "id": 27,
+        "name": "Item",
+        "app": "Base Application",
+        "cc": "es",
+        "page": "table/27"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Inventory/Item/Item.Table.al",
+        "status": "modified",
+        "key": "table/27",
+        "type": "table",
+        "id": 27,
+        "name": "Item",
+        "app": "Base Application",
+        "cc": "gb",
+        "page": "table/27"
+      },
+      {
+        "path": "src/Layers/IT/BaseApp/Inventory/Item/Item.Table.al",
+        "status": "modified",
+        "key": "table/27",
+        "type": "table",
+        "id": 27,
+        "name": "Item",
+        "app": "Base Application",
+        "cc": "it",
+        "page": "table/27"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Inventory/Item/Item.Table.al",
+        "status": "modified",
+        "key": "table/27",
+        "type": "table",
+        "id": 27,
+        "name": "Item",
+        "app": "Base Application",
+        "cc": "ca",
+        "page": "table/27"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Inventory/Item/Item.Table.al",
+        "status": "modified",
+        "key": "table/27",
+        "type": "table",
+        "id": 27,
+        "name": "Item",
+        "app": "Base Application",
+        "cc": "ru",
+        "page": "table/27"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Entitlements/AzureADApplicationApiBaseApp.Entitlement.al",
+        "status": "modified",
+        "key": "entitlement/azure ad application api baseapp",
+        "type": "entitlement",
+        "id": null,
+        "name": "Azure AD Application Api BaseApp",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "entitlement/azure-ad-application-api-baseapp"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Entitlements/AzureADApplicationAutomationBaseApp.Entitlement.al",
+        "status": "modified",
+        "key": "entitlement/azure ad application automation baseapp",
+        "type": "entitlement",
+        "id": null,
+        "name": "Azure AD Application Automation BaseApp",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "entitlement/azure-ad-application-automation-baseapp"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Entitlements/DelegatedHelpdeskagentPartnerBaseApp.Entitlement.al",
+        "status": "modified",
+        "key": "entitlement/delegated helpdesk agent - partner baseapp",
+        "type": "entitlement",
+        "id": null,
+        "name": "Delegated Helpdesk agent - Partner BaseApp",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "entitlement/delegated-helpdesk-agent-partner-baseapp"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365AccountantHubBaseApp.Entitlement.al",
+        "status": "modified",
+        "key": "entitlement/dynamics 365 - accountant hub baseapp",
+        "type": "entitlement",
+        "id": null,
+        "name": "Dynamics 365 - Accountant Hub BaseApp",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "entitlement/dynamics-365-accountant-hub-baseapp"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralBasicFinancialsBaseApp.Entitlement.al",
+        "status": "modified",
+        "key": "entitlement/dynamics 365 business central basic financials baseapp",
+        "type": "entitlement",
+        "id": null,
+        "name": "Dynamics 365 Business Central Basic Financials BaseApp",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "entitlement/dynamics-365-business-central-basic-financials-baseapp"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralDeviceBaseApp.Entitlement.al",
+        "status": "modified",
+        "key": "entitlement/dynamics 365 business central device baseapp",
+        "type": "entitlement",
+        "id": null,
+        "name": "Dynamics 365 Business Central Device BaseApp",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "entitlement/dynamics-365-business-central-device-baseapp"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralDeviceEmbeddedBaseApp.Entitlement.al",
+        "status": "modified",
+        "key": "entitlement/dynamics 365 business central device - embedded baseapp",
+        "type": "entitlement",
+        "id": null,
+        "name": "Dynamics 365 Business Central Device - Embedded BaseApp",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "entitlement/dynamics-365-business-central-device-embedded-baseapp"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralEssentialAttachBaseApp.Entitlement.al",
+        "status": "modified",
+        "key": "entitlement/dynamics 365 business central essential - attach baseapp",
+        "type": "entitlement",
+        "id": null,
+        "name": "Dynamics 365 Business Central Essential - Attach BaseApp",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "entitlement/dynamics-365-business-central-essential-attach-baseapp"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralEssentialEmbeddedBaseApp.Entitlement.al",
+        "status": "modified",
+        "key": "entitlement/dynamics 365 business central essential - embedded baseapp",
+        "type": "entitlement",
+        "id": null,
+        "name": "Dynamics 365 Business Central Essential - Embedded BaseApp",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "entitlement/dynamics-365-business-central-essential-embedded-baseapp"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralExternalAccountantBaseApp.Entitlement.al",
+        "status": "modified",
+        "key": "entitlement/dynamics 365 business central external accountant baseapp",
+        "type": "entitlement",
+        "id": null,
+        "name": "Dynamics 365 Business Central External Accountant BaseApp",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "entitlement/dynamics-365-business-central-external-accountant-baseapp"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralPremiumEmbeddedBaseApp.Entitlement.al",
+        "status": "modified",
+        "key": "entitlement/dynamics 365 business central premium - embedded baseapp",
+        "type": "entitlement",
+        "id": null,
+        "name": "Dynamics 365 Business Central Premium - Embedded BaseApp",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "entitlement/dynamics-365-business-central-premium-embedded-baseapp"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralPremiumPartnerSandboxBaseApp.Entitlement.al",
+        "status": "modified",
+        "key": "entitlement/dynamics 365 business central premium partner sandbox baseapp",
+        "type": "entitlement",
+        "id": null,
+        "name": "Dynamics 365 Business Central Premium Partner Sandbox BaseApp",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "entitlement/dynamics-365-business-central-premium-partner-sandbox-baseapp"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralTeamMemberBaseApp.Entitlement.al",
+        "status": "modified",
+        "key": "entitlement/dynamics 365 business central team member baseapp",
+        "type": "entitlement",
+        "id": null,
+        "name": "Dynamics 365 Business Central Team Member BaseApp",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "entitlement/dynamics-365-business-central-team-member-baseapp"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralTeamMemberEmbeddedBaseApp.Entitlement.al",
+        "status": "modified",
+        "key": "entitlement/dynamics 365 business central team member - embedded baseapp",
+        "type": "entitlement",
+        "id": null,
+        "name": "Dynamics 365 Business Central Team Member - Embedded BaseApp",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "entitlement/dynamics-365-business-central-team-member-embedded-baseapp"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralforIWsBaseApp.Entitlement.al",
+        "status": "modified",
+        "key": "entitlement/dynamics 365 business central for iws baseapp",
+        "type": "entitlement",
+        "id": null,
+        "name": "Dynamics 365 Business Central for IWs BaseApp",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "entitlement/dynamics-365-business-central-for-iws-baseapp"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Item/Item.Table.al",
+        "status": "modified",
+        "key": "table/27",
+        "type": "table",
+        "id": 27,
+        "name": "Item",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/27"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Tracking/ItemTrackingChangeLogger.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Tracking/ItemTrackingCodeChangeMgt.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "administration",
+    "inventory"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

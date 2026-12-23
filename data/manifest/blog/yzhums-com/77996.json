@@ -1,0 +1,45 @@
+{
+  "id": "blog/yzhums-com/77996",
+  "pillar": "blog",
+  "source": "yzhums-com",
+  "tier": "community",
+  "title": "Dynamics 365 Business Central Blog Series: JavaScript Control Add-ins",
+  "url": "https://yzhums.com/77996/",
+  "published_at": "2026-12-22T03:47:49.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-23T00:11:52.399Z"
+    },
+    "fetched": {
+      "at": "2026-12-23T00:12:18.682Z",
+      "path": "vault:posts/yzhums-com/77996.md",
+      "words": 571
+    },
+    "extracted": {
+      "at": "2026-12-23T00:12:28.661Z",
+      "prompt": "extract-post@1",
+      "quotes": 1,
+      "trimmed": 0,
+      "cost_usd": 0.005337
+    },
+    "summarized": {
+      "at": "2026-12-23T00:12:28.663Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-23T00:12:28.664Z"
+    },
+    "published": {
+      "at": "2026-12-23T00:12:28.835Z",
+      "path": "content/posts/yzhums-com/77996.md"
+    }
+  },
+  "input_hash": "2026-12-22T03:47:50.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "23fffed26fa2c2fe255fc94360eba72fe7d1e0cbc890ff2effefcd8f6e6c18f9"
+}

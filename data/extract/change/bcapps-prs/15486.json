@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15486",
+  "number": 15486,
+  "title": "Avoid repeated reads in No. Series, GenerateGUID, Cost Accounting and Setup Storage",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "development",
+    "platform"
+  ],
+  "summary": "Multiple codeunits optimized to avoid repeated database reads in No. Series lookups, GUID generation, Cost Accounting setup checks, and test setup restoration that don't affect results.",
+  "key_points": [
+    "No. Series header read deferred until usage date is before the line's Last Date Used",
+    "GenerateGUID now attempts direct series lookup before acquiring locks and reads",
+    "Cost Account Mgt skips redundant reads by checking alignment setting first",
+    "Setup Storage restoration skips modify operations when no values have changed"
+  ],
+  "change_kind": "performance",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "development",
+    "platform"
+  ],
+  "quote": "This removes reads that can't change the result",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004193,
+    "changes_in_call": 1
+  }
+}

@@ -926,6 +926,15 @@
       "title_key": "support customer registration number as e document party identifier for de"
     }
   ],
+  "12692": [
+    {
+      "number": 15686,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-22T13:52:54Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15686",
+      "title_key": "shopify schedule tma eval suites in us pipeline"
+    }
+  ],
   "12696": [
     {
       "number": 12899,
@@ -1923,6 +1932,24 @@
       "merged_at": "2026-12-18T12:59:47Z",
       "url": "https://github.com/microsoft/BCApps/pull/15474",
       "title_key": "e document read zugferd and factur x pdfs from embedded xml"
+    }
+  ],
+  "15408": [
+    {
+      "number": 15659,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-22T14:13:54Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15659",
+      "title_key": "bug 666194 prevent order planning batch collisions"
+    }
+  ],
+  "15416": [
+    {
+      "number": 15660,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-22T14:16:25Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15660",
+      "title_key": "bug 666195 guard project planning line numbers on posting"
     }
   ],
   "15500": [
@@ -3970,6 +3997,34 @@
       "merged_at": "2026-12-21T10:52:32Z",
       "url": "https://github.com/microsoft/BCApps/pull/15099",
       "title_key": "purchase line allows reservation of a non inventory item reserve never against a prod order component leaving an orphan reservation entry that blocks purchase order posting"
+    },
+    {
+      "number": 15688,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-22T00:27:21Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15688",
+      "title_key": "bug de xrechnung zugferd export writes 17530101 for empty dates and omits dates equal to today"
+    },
+    {
+      "number": 15379,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-22T04:02:15Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15379",
+      "title_key": "warehouse pick cannot be updated with newly received quantity after purchase receipt has been posted downport to 29 x"
+    },
+    {
+      "number": 15728,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-22T14:31:49Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15728",
+      "title_key": "expense agent trip time zones for travel requests and per diem"
+    },
+    {
+      "number": 15583,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-22T20:05:47Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15583",
+      "title_key": "gst e invoicing irn not supported for rcm self invoices rcmdom rcmimp"
     }
   ]
 }

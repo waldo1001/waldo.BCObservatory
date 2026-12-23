@@ -1,0 +1,181 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15117,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15117",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-22T13:39:39Z",
+  "merge_commit_sha": "a4034b1d98628695721d7381a6417a2a0d5d8846",
+  "author": "v-praghav",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[29.x]-Bug 662482 Calculate and Post VAT Settlement does not update analysis views with Update on Posting",
+  "body_hash": "5c3a72345e4adfec401123c38497a1b46f8391f5bad21238869801811e7b58d8",
+  "fixes_issues": [],
+  "work_items": [
+    662482
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/AU/BaseApp/Finance/VAT/Reporting/CalcandPostVATSettlement.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/AU/Tests/VAT/ERMReverseAndVATSettlement.Codeunit.al",
+      "status": "modified",
+      "additions": 86,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/BE/BaseApp/Finance/VAT/Reporting/CalcandPostVATSettlement.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/BE/Tests/VAT/ERMReverseAndVATSettlement.Codeunit.al",
+      "status": "modified",
+      "additions": 89,
+      "deletions": 1,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Finance/VAT/Reporting/CalcandPostVATSettlement.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/Tests/VAT/ERMReverseAndVATSettlement.Codeunit.al",
+      "status": "modified",
+      "additions": 86,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Finance/VAT/Reporting/CalcandPostVATSettlement.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NO/BaseApp/Finance/VAT/Reporting/CalcandPostVATSettlement.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Finance/VAT/Reporting/CalcandPostVATSettlement.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/VAT/ERMReverseAndVATSettlement.Codeunit.al",
+      "status": "modified",
+      "additions": 86,
+      "deletions": 1,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 10,
+    "additions": 383,
+    "deletions": 2,
+    "al": 6
+  },
+  "join": {
+    "major": "29",
+    "commit": "4b5f348fc7f7c656984e244ab3c225709bad3de0",
+    "objects": [
+      {
+        "path": "src/Layers/AU/BaseApp/Finance/VAT/Reporting/CalcandPostVATSettlement.Report.al",
+        "status": "modified",
+        "key": "report/20",
+        "type": "report",
+        "id": 20,
+        "name": "Calc. and Post VAT Settlement",
+        "app": "Base Application",
+        "cc": "au",
+        "page": "report/20"
+      },
+      {
+        "path": "src/Layers/BE/BaseApp/Finance/VAT/Reporting/CalcandPostVATSettlement.Report.al",
+        "status": "modified",
+        "key": "report/20",
+        "type": "report",
+        "id": 20,
+        "name": "Calc. and Post VAT Settlement",
+        "app": "Base Application",
+        "cc": "be",
+        "page": "report/20"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Finance/VAT/Reporting/CalcandPostVATSettlement.Report.al",
+        "status": "modified",
+        "key": "report/20",
+        "type": "report",
+        "id": 20,
+        "name": "Calc. and Post VAT Settlement",
+        "app": "Base Application",
+        "cc": "es",
+        "page": "report/20"
+      },
+      {
+        "path": "src/Layers/IT/BaseApp/Finance/VAT/Reporting/CalcandPostVATSettlement.Report.al",
+        "status": "modified",
+        "key": "report/20",
+        "type": "report",
+        "id": 20,
+        "name": "Calc. and Post VAT Settlement",
+        "app": "Base Application",
+        "cc": "it",
+        "page": "report/20"
+      },
+      {
+        "path": "src/Layers/NO/BaseApp/Finance/VAT/Reporting/CalcandPostVATSettlement.Report.al",
+        "status": "modified",
+        "key": "report/20",
+        "type": "report",
+        "id": 20,
+        "name": "Calc. and Post VAT Settlement",
+        "app": "Base Application",
+        "cc": "no",
+        "page": "report/20"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Finance/VAT/Reporting/CalcandPostVATSettlement.Report.al",
+        "status": "modified",
+        "key": "report/20",
+        "type": "report",
+        "id": 20,
+        "name": "Calc. and Post VAT Settlement",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "report/20"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}
