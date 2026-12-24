@@ -1,0 +1,62 @@
+{
+  "id": "change/bcapps-prs/15516",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Add Expense Agent V2 consumption and billing overview support",
+  "url": "https://github.com/microsoft/BCApps/pull/15516",
+  "published_at": "2026-12-23T17:17:00Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-24T00:12:12.002Z"
+    },
+    "fetched": {
+      "at": "2026-12-24T00:12:39.258Z",
+      "change_class": "code",
+      "files": 18,
+      "al": 10,
+      "objects": 10,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-24T00:12:50.159Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.005092
+    },
+    "linked": {
+      "at": "2026-12-24T00:12:50.391Z",
+      "objects": 10,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-24T00:12:50.403Z",
+      "path": "content/changes/bcapps/15516.md"
+    }
+  },
+  "input_hash": "ee4c3d022aef4622d5c083fc77eb284dca6ddd4f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15516,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "ee4c3d022aef4622d5c083fc77eb284dca6ddd4f",
+    "author": "encimita",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "AL: System Application",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "add expense agent v2 consumption and billing overview support"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e43264b67b120e69e68d433b39a35c7d9521da83783ecebc686c30cecb6a2c06"
+}

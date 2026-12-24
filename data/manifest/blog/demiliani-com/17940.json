@@ -1,0 +1,45 @@
+{
+  "id": "blog/demiliani-com/17940",
+  "pillar": "blog",
+  "source": "demiliani-com",
+  "tier": "community",
+  "title": "Copilots & Agents for BC #9: The conference is over. The learning isn’t.",
+  "url": "https://demiliani.com/2026/12/23/copilots-agents-for-bc-9-the-conference-is-over-the-learning-isnt/",
+  "published_at": "2026-12-23T08:23:24.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-24T00:12:12.002Z"
+    },
+    "fetched": {
+      "at": "2026-12-24T00:12:37.753Z",
+      "path": "vault:posts/demiliani-com/17940.md",
+      "words": 885
+    },
+    "extracted": {
+      "at": "2026-12-24T00:12:49.963Z",
+      "prompt": "extract-post@1",
+      "quotes": 1,
+      "trimmed": 0,
+      "cost_usd": 0.00669
+    },
+    "summarized": {
+      "at": "2026-12-24T00:12:49.964Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-24T00:12:49.964Z"
+    },
+    "published": {
+      "at": "2026-12-24T00:12:50.122Z",
+      "path": "content/posts/demiliani-com/17940.md"
+    }
+  },
+  "input_hash": "2026-12-23T08:23:24.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "486262b684da423f332e89435aca6bdc6f21f951d039e32c4c63ba36b13b26b6"
+}

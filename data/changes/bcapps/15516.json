@@ -1,0 +1,284 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15516,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15516",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-23T17:17:00Z",
+  "merge_commit_sha": "ee4c3d022aef4622d5c083fc77eb284dca6ddd4f",
+  "author": "encimita",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "AL: System Application",
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Add Expense Agent V2 consumption and billing overview support",
+  "body_hash": "161fca996bad0da94fdc056726d19d7fe6dde014edcd4dac3f3503c979db9c3d",
+  "fixes_issues": [],
+  "work_items": [
+    647829
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/ExpenseAgent/README.md",
+      "status": "modified",
+      "additions": 105,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/ExpenseUserConsAPI.Page.al",
+      "status": "modified",
+      "additions": 64,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Capabilities/ExpenseCapabilitiesProvider.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Capabilities/ExpenseCapability.Enum.al",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Consumption/EABillingOverview.Page.al",
+      "status": "modified",
+      "additions": 101,
+      "deletions": 27,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Consumption/ExpenseAgentEnvConsumption.Table.al",
+      "status": "modified",
+      "additions": 110,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Consumption/ExpenseAgentQuota.Interface.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Consumption/ExpenseAgentQuotaImpl.Codeunit.al",
+      "status": "modified",
+      "additions": 18,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/app/src/Consumption/ExpenseConsumptionHandler.Codeunit.al",
+      "status": "modified",
+      "additions": 116,
+      "deletions": 13,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/API/ExpenseCapabilitiesAPITest.Codeunit.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/EABillingOverviewUITest.Codeunit.al",
+      "status": "added",
+      "additions": 126,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/ExpenseAgentQuotaMock.Codeunit.al",
+      "status": "modified",
+      "additions": 51,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/ExpenseConsumptionTest.Codeunit.al",
+      "status": "modified",
+      "additions": 98,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/ExpensePermissionsTest.Codeunit.al",
+      "status": "modified",
+      "additions": 71,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/ExpenseAgent/test/src/ExpenseQuotaTest.Codeunit.al",
+      "status": "modified",
+      "additions": 571,
+      "deletions": 7,
+      "class": "al-test"
+    },
+    {
+      "path": "src/System Application/App/AI/README.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "docs"
+    },
+    {
+      "path": "src/System Application/App/AI/src/Copilot/Consumption and Billing/CopilotQuota.Codeunit.al",
+      "status": "modified",
+      "additions": 39,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/AI/src/Copilot/Consumption and Billing/CopilotQuotaImpl.Codeunit.al",
+      "status": "modified",
+      "additions": 34,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 18,
+    "additions": 1534,
+    "deletions": 55,
+    "al": 10
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/ExpenseUserConsAPI.Page.al",
+        "status": "modified",
+        "key": "page/6968",
+        "type": "page",
+        "id": 6968,
+        "name": "Expense User Cons. API",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/6968"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Capabilities/ExpenseCapabilitiesProvider.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6906",
+        "type": "codeunit",
+        "id": 6906,
+        "name": "Expense Capabilities Provider",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/6906"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Capabilities/ExpenseCapability.Enum.al",
+        "status": "modified",
+        "key": "enum/6984",
+        "type": "enum",
+        "id": 6984,
+        "name": "Expense Capability",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "enum/6984"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Consumption/EABillingOverview.Page.al",
+        "status": "modified",
+        "key": "page/7079",
+        "type": "page",
+        "id": 7079,
+        "name": "EA Billing Overview",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/7079"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Consumption/ExpenseAgentEnvConsumption.Table.al",
+        "status": "modified",
+        "key": "table/6969",
+        "type": "table",
+        "id": 6969,
+        "name": "Expense Agent Env. Consumption",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "table/6969"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Consumption/ExpenseAgentQuota.Interface.al",
+        "status": "modified",
+        "key": "interface/expense agent quota",
+        "type": "interface",
+        "id": null,
+        "name": "Expense Agent Quota",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "interface/expense-agent-quota"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Consumption/ExpenseAgentQuotaImpl.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6923",
+        "type": "codeunit",
+        "id": 6923,
+        "name": "Expense Agent Quota Impl.",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/6923"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Consumption/ExpenseConsumptionHandler.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6969",
+        "type": "codeunit",
+        "id": 6969,
+        "name": "Expense Consumption Handler",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/6969"
+      },
+      {
+        "path": "src/System Application/App/AI/src/Copilot/Consumption and Billing/CopilotQuota.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7785",
+        "type": "codeunit",
+        "id": 7785,
+        "name": "Copilot Quota",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/7785"
+      },
+      {
+        "path": "src/System Application/App/AI/src/Copilot/Consumption and Billing/CopilotQuotaImpl.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7786",
+        "type": "codeunit",
+        "id": 7786,
+        "name": "Copilot Quota Impl.",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/7786"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "ExpenseAgent",
+    "System Application"
+  ]
+}

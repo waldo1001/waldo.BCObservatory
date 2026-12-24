@@ -1,0 +1,45 @@
+{
+  "id": "blog/gerardorenteria-blog/15691",
+  "pillar": "blog",
+  "source": "gerardorenteria-blog",
+  "tier": "community",
+  "title": "📝 Why Changed? Capturing the reason behind a setup change in Business Central",
+  "url": "https://gerardorenteria.blog/2026/12/23/%f0%9f%93%9d-why-changed-capturing-the-reason-behind-a-setup-change-in-business-central/",
+  "published_at": "2026-12-23T08:18:52.000Z",
+  "language": "es",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-24T00:12:12.002Z"
+    },
+    "fetched": {
+      "at": "2026-12-24T00:12:37.889Z",
+      "path": "vault:posts/gerardorenteria-blog/15691.md",
+      "words": 1726
+    },
+    "extracted": {
+      "at": "2026-12-24T00:12:57.143Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.019759
+    },
+    "summarized": {
+      "at": "2026-12-24T00:12:57.144Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-24T00:12:57.145Z"
+    },
+    "published": {
+      "at": "2026-12-24T00:12:57.162Z",
+      "path": "content/posts/gerardorenteria-blog/15691.md"
+    }
+  },
+  "input_hash": "2026-12-23T08:18:52.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "84cec4c497dfb4dcc63c0d36a09d355af9e8fd4087b2e6629d9f3c034401154c"
+}

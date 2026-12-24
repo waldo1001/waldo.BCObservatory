@@ -1,0 +1,45 @@
+{
+  "id": "blog/thatnavguy-com/https://thatnavguy.com/blog/2026/finding-mistakes-is-how-you-learn-ai/",
+  "pillar": "blog",
+  "source": "thatnavguy-com",
+  "tier": "community",
+  "title": "Finding the Mistakes Is How You Learn AI",
+  "url": "https://thatnavguy.com/blog/2026/finding-mistakes-is-how-you-learn-ai/",
+  "published_at": "2026-12-23T00:00:00.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-24T00:12:12.002Z"
+    },
+    "fetched": {
+      "at": "2026-12-24T00:13:05.353Z",
+      "path": "vault:posts/thatnavguy-com/https-thatnavguy-com-blog-2026-finding-mistakes-is-how-you-learn-ai--b9d0d3ec19.md",
+      "words": 296
+    },
+    "extracted": {
+      "at": "2026-12-24T00:13:14.347Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.004468
+    },
+    "summarized": {
+      "at": "2026-12-24T00:13:14.349Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-24T00:13:14.350Z"
+    },
+    "published": {
+      "at": "2026-12-24T00:13:14.359Z",
+      "path": "content/posts/thatnavguy-com/https-thatnavguy-com-blog-2026-finding-mistakes-is-how-you-learn-ai--b9d0d3ec19.md"
+    }
+  },
+  "input_hash": null,
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "37c59bb05f08d0d3fdff034119e2ef82f468c3deb3433ac0f6babd6b5e3222ce"
+}

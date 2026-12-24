@@ -1,0 +1,33 @@
+{
+  "id": "change/bcapps-prs/14886",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Sales: Reopen only credited item tracking when a corrective credit memo restores the order",
+  "url": "https://github.com/microsoft/BCApps/pull/14886",
+  "published_at": "2026-12-23T08:22:09Z",
+  "state": "discovered",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-24T00:12:12.002Z"
+    }
+  },
+  "input_hash": "ef1b99e8253451ef2053ac60c59350e9a91b734c:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14886,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "ef1b99e8253451ef2053ac60c59350e9a91b734c",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "Engineering Factory",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "sales reopen only credited item tracking when a corrective credit memo restores the order"
+  }
+}

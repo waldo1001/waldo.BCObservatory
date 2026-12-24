@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15699",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Fix AI consumption navigation, totals and permission coverage",
+  "url": "https://github.com/microsoft/BCApps/pull/15699",
+  "published_at": "2026-12-23T12:43:59Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-24T00:12:12.002Z"
+    },
+    "fetched": {
+      "at": "2026-12-24T00:12:38.690Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 3,
+      "objects": 1,
+      "unjoined": 2
+    },
+    "extracted": {
+      "at": "2026-12-24T00:12:48.467Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004475
+    },
+    "linked": {
+      "at": "2026-12-24T00:12:48.784Z",
+      "objects": 1,
+      "unjoined": 2,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-24T00:12:48.951Z",
+      "path": "content/changes/bcapps/15699.md"
+    }
+  },
+  "input_hash": "f96523704c6f1d4f34ea60a64bdb5315d23badca:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15699,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "f96523704c6f1d4f34ea60a64bdb5315d23badca",
+    "author": "nikolakukrika",
+    "author_type": "User",
+    "labels": [
+      "AL: System Application",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "fix ai consumption navigation totals and permission coverage"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "8a29f1ea27439d33a32b68250562fc7579a9ae21a10aec23ad9d11cb3e27a602"
+}

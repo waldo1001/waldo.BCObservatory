@@ -1,0 +1,103 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15699,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15699",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-23T12:43:59Z",
+  "merge_commit_sha": "f96523704c6f1d4f34ea60a64bdb5315d23badca",
+  "author": "nikolakukrika",
+  "author_type": "User",
+  "labels": [
+    "AL: System Application",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Fix AI consumption navigation, totals and permission coverage",
+  "body_hash": "07ddc94adccb26b2bc9dce68ec6984efdd4c52cea05581a6cc3c068ffdbb4b6a",
+  "fixes_issues": [],
+  "work_items": [
+    649856
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/Tests/Permissions/PermissionTestVerification.Codeunit.al",
+      "status": "modified",
+      "additions": 29,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/System Application/App/AI/src/Copilot/Consumption and Billing/AIConsumption.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 9,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Agent/Monetization/AgentAIConsumption.Page.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/App/Agent/Monetization/AgentConsumptionOverview.Page.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/System Application/Test/AI/src/AIConsumptionPageTest.Codeunit.al",
+      "status": "modified",
+      "additions": 73,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "additions": 118,
+    "deletions": 15,
+    "al": 3
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/System Application/App/Agent/Monetization/AgentConsumptionOverview.Page.al",
+        "status": "modified",
+        "key": "page/4333",
+        "type": "page",
+        "id": 4333,
+        "name": "Agent Consumption Overview",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/4333"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/System Application/App/AI/src/Copilot/Consumption and Billing/AIConsumption.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/System Application/App/Agent/Monetization/AgentAIConsumption.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "copilot"
+  ],
+  "apps": [
+    "System Application"
+  ]
+}

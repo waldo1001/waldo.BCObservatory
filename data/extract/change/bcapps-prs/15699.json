@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15699",
+  "number": 15699,
+  "title": "Fix AI consumption navigation, totals and permission coverage",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Fixed AI Consumption page navigation to prevent advancing past the current month, recalculates totals on record refresh, and added permission tests to verify page access.",
+  "key_points": [
+    "Next month button now rejects advancement when date range starts in or after current month",
+    "AI Consumption totals recalculate when the current record refreshes instead of using cached values",
+    "Added page-access permission tests verifying AI Consumption Summary read access and raw-ledger denial",
+    "Three new date-navigation tests cover partial current-month ranges and month-end boundaries",
+    "No breaking changes to public API or permission sets"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "copilot",
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004475,
+    "changes_in_call": 1
+  }
+}

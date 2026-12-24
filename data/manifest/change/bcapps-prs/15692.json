@@ -1,0 +1,62 @@
+{
+  "id": "change/bcapps-prs/15692",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[29.x]-PaymentMeans node should be exported as 59, and mandate reference (BT-89), debited account (BT-91), and creditor identifier (BT-90) are missing in the XML exported from XRECHNUNG and ZUGFeRD for the German version.",
+  "url": "https://github.com/microsoft/BCApps/pull/15692",
+  "published_at": "2026-12-23T10:38:30Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-24T00:12:12.002Z"
+    },
+    "fetched": {
+      "at": "2026-12-24T00:13:08.821Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 3,
+      "objects": 3,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-24T00:13:15.017Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004072
+    },
+    "linked": {
+      "at": "2026-12-24T00:13:15.240Z",
+      "objects": 3,
+      "unjoined": 0,
+      "commit": "51c441815489a421b9faeddf5a5dfbcfb01a5000"
+    },
+    "published": {
+      "at": "2026-12-24T00:13:15.249Z",
+      "path": "content/changes/bcapps/15692.md"
+    }
+  },
+  "input_hash": "0a758ff58aab22c0f4c145f1e7877a56dd11adb7:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15692,
+    "repo": "microsoft/BCApps",
+    "base": "releases/29.x",
+    "major": "29",
+    "merge_commit_sha": "0a758ff58aab22c0f4c145f1e7877a56dd11adb7",
+    "author": "DhavalMore88",
+    "author_type": "User",
+    "labels": [
+      "ADO: Sync",
+      "From Fork",
+      "Team: Finance"
+    ],
+    "community_contribution": true,
+    "title_key": "paymentmeans node should be exported as 59 and mandate reference bt 89 debited account bt 91 and creditor identifier bt 90 are missing in the xml exported from xrechnung and zugferd for the german version"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4d96f75dd20859e66bc83ebdb771477110d03a3b3f81a0654ec55f2d9f09d370"
+}

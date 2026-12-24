@@ -4,44 +4,48 @@
   "title": "Dynamics 365 Business Central Blog Series: JavaScript Control Add-ins",
   "source": "yzhums-com",
   "published_at": "2026-12-22T03:47:49.000Z",
-  "words": 571,
-  "summary": "A collection of practical articles demonstrating how to use JavaScript Control Add-ins to extend Business Central's user interface with custom functionality like calculators, signature pads, widgets, navigation menus, Kanban boards, and barcode scanning.",
+  "words": 601,
+  "summary": "A collection of practical articles demonstrating how to extend Business Central user interfaces using JavaScript Control Add-ins. The series covers building custom interactive components like calculators, signature pads, weather widgets, navigation menus, Kanban boards, and barcode scanners by combining AL, JavaScript, HTML, and CSS.",
   "key_points": [
-    "The post collects the author's earlier articles on extending the Business Central UI with JavaScript control add-ins",
-    "The add-ins combine AL with JavaScript, HTML and CSS to make pages more interactive",
-    "Main examples: a calculator and a signature pad on the sales order page, a mini widget on the Role Center, a tree navigation menu, and a drag-and-drop sales order Kanban board",
-    "Related examples: a Base64 image viewer and continuous barcode scanning started from AL",
-    "The author calls these sample implementations to adapt to business needs and plans to keep the list updated"
+    "Control Add-ins allow developers to integrate custom JavaScript functionality and user interfaces into Business Central pages",
+    "Multiple practical examples are provided including calculators, signature pads, mini widgets, tree navigation menus, and Kanban boards",
+    "These implementations can extend standard page layouts with more interactive and customized experiences",
+    "Components can be further customized based on specific business requirements"
   ],
   "systems": [
     "development",
+    "platform",
     "sales"
   ],
   "topics": [
     "control add-ins",
     "javascript",
-    "user interface",
-    "customization",
-    "al development",
-    "extensibility"
+    "user interface customization",
+    "page extensions",
+    "custom widgets",
+    "al development"
   ],
   "objects": [],
   "features": [
-    "Control Add-ins",
-    "Custom UI Integration",
-    "JavaScript Functionality",
-    "Sales Order Customization",
-    "Role Center Widgets",
-    "Drag and Drop Kanban",
-    "Barcode Scanning",
-    "Base64 Image Viewer"
+    "JavaScript Control Add-ins",
+    "calculator",
+    "signature pad",
+    "mini widgets",
+    "tree navigation menu",
+    "Kanban board",
+    "barcode scanning",
+    "image viewer"
   ],
   "versions": [],
   "language": "en",
   "quotes": [
     {
       "text": "Control Add-ins allow developers to integrate custom user interfaces and JavaScript functionality into Business Central pages.",
-      "why_it_matters": "Explains the core capability of Control Add-ins for extending Business Central"
+      "why_it_matters": "This is the core concept explaining what Control Add-ins enable, essential for understanding their purpose and capability."
+    },
+    {
+      "text": "These are just sample implementations. You can further customize them based on your business requirements.",
+      "why_it_matters": "This clarifies that the examples are templates that can be adapted, helping developers understand how to apply them to their specific needs."
     }
   ],
   "trimmed_for_policy": 0,
@@ -49,7 +53,7 @@
   "llm": {
     "model": "claude-haiku-4-5-20251001",
     "cached": false,
-    "cost_usd": 0.005337,
+    "cost_usd": 0.005626,
     "posts_in_call": 1
   }
 }

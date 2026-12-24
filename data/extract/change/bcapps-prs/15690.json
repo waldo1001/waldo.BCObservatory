@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15690",
+  "number": 15690,
+  "title": "[Main]-PaymentMeans node should be exported as 59, and mandate reference (BT-89), debited account (BT-91), and creditor identifier (BT-90) are missing in the XML exported from XRECHNUNG and ZUGFeRD for the German version.",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Payment means node export code, mandate reference, debited account, and creditor identifier fields are now correctly included in XRECHNUNG and ZUGFeRD XML exports for German e-invoicing.",
+  "key_points": [
+    "PaymentMeans node exports with code 59 instead of incorrect value",
+    "Mandate reference (BT-89) now included in XML exports",
+    "Debited account (BT-91) now included in XML exports",
+    "Creditor identifier (BT-90) now included in XML exports",
+    "Test coverage added for XRECHNUNG and ZUGFeRD exports"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004054,
+    "changes_in_call": 1
+  }
+}

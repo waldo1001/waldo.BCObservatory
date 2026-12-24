@@ -4,50 +4,54 @@
   "title": "Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.",
   "source": "demiliani-com",
   "published_at": "2026-12-07T08:27:07.000Z",
-  "words": 1079,
-  "summary": "This is the hub for a nine-part series on building AI agents for Business Central using a conference management scenario. It explains how large language models work with tools, when to use agents versus fixed workflows, and key design principles like setting boundaries before adding autonomy, testing business outcomes, and monitoring costs.",
+  "words": 1078,
+  "summary": "This hub post introduces an eight-part series about building production AI agents in Business Central through a fictional conference management scenario. It explains how agents differ from simple copilots, when to use them, and key design principles like setting boundaries before adding autonomy and testing business outcomes rather than just model responses.",
   "key_points": [
-    "AI agents in BC must combine language understanding with business rules and human approval points; they are not one-size-fits-all solutions",
-    "Start with a measurable bottleneck and test real workflows rather than giving agents broad access to all data",
-    "Set clear permissions and data boundaries before designing agent autonomy to avoid trust and cost issues",
-    "Use existing agents like the Payables and Sales Agents when available, and custom agents only where needed",
-    "Trace agent actions in BC to verify business outcomes, not just fluent responses; validate that records were created correctly"
+    "AI agents in BC should solve measurable bottlenecks with clear success metrics, not provide generic chatbot access",
+    "Agents need defined permissions: specify which data they read, what actions they take, and which decisions require human approval",
+    "Different tasks need different tools - session selection needs trustworthy information while invoice handling needs business rules and human checkpoints",
+    "Test the actual business outcome in BC and trace actions; a fluent response doesn't prove correct data was created",
+    "Built-in agents like Payables and Sales agents can be a starting point instead of building everything custom"
   ],
   "systems": [
     "copilot",
-    "finance",
-    "integration"
+    "integration",
+    "platform"
   ],
   "topics": [
     "ai agents",
     "copilot studio",
-    "large language models",
-    "agent design patterns",
-    "business central automation",
-    "agent testing",
-    "mcp server",
-    "autonomous workflows"
+    "conference management",
+    "business process automation",
+    "agent design",
+    "testing",
+    "permissions"
   ],
   "objects": [],
   "features": [
-    "Copilot Studio",
     "AI agents",
-    "Large language models",
-    "AL copilots with AI Development Toolkit",
-    "Payables Agent",
+    "Copilot Studio",
+    "Model Context Protocol (MCP)",
+    "AI Development Toolkit",
     "Sales Agent",
+    "Payables Agent",
     "Azure Logic Apps Agent Loop",
-    ".NET and Microsoft Agent Framework"
+    "Microsoft Agent Framework"
   ],
   "versions": [],
   "language": "en",
-  "quotes": [],
+  "quotes": [
+    {
+      "text": "Knowing which problem you have is more valuable than knowing how to build the most autonomous version of it.",
+      "why_it_matters": "It emphasizes that agent design should start with understanding your use case before optimizing for autonomy"
+    }
+  ],
   "trimmed_for_policy": 0,
   "prompt_version": 1,
   "llm": {
     "model": "claude-haiku-4-5-20251001",
     "cached": false,
-    "cost_usd": 0.007163,
+    "cost_usd": 0.006688,
     "posts_in_call": 1
   }
 }

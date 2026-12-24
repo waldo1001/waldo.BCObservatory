@@ -1,0 +1,96 @@
+{
+  "item_id": "blog/gerardorenteria-blog/15691",
+  "url": "https://gerardorenteria.blog/2026/12/23/%f0%9f%93%9d-why-changed-capturing-the-reason-behind-a-setup-change-in-business-central/",
+  "title": "📝 Why Changed? Capturing the reason behind a setup change in Business Central",
+  "source": "gerardorenteria-blog",
+  "published_at": "2026-12-23T08:18:52.000Z",
+  "words": 1726,
+  "summary": "A custom extension that extends Business Central's change log to capture the reason behind setup field changes. When users modify critical configuration fields through the UI, they are prompted to provide a justification, and all changes with their reasons are stored in an audit history accessible for compliance and troubleshooting.",
+  "key_points": [
+    "Extension monitors critical setup fields and prompts users for a reason when values change via the user interface",
+    "Uses two event subscribers per field (OnAfterValidateEvent and OnAfterModifyEvent) to capture changes and validate reason input",
+    "Maintains a complete audit trail showing old value, new value, user, timestamp, and reason for each change",
+    "Supports retroactive reason entry for changes made through API or code that bypass the UI prompt",
+    "Includes notifications on setup pages to flag unexplained changes and provide option to add missing reasons"
+  ],
+  "systems": [
+    "administration",
+    "development",
+    "reporting"
+  ],
+  "topics": [
+    "change tracking",
+    "audit trail",
+    "configuration management",
+    "event subscribers",
+    "setup pages",
+    "compliance"
+  ],
+  "objects": [
+    {
+      "type": "table",
+      "name": "GDRGChangeEntry"
+    },
+    {
+      "type": "codeunit",
+      "name": "GDRGChangeCapture"
+    },
+    {
+      "type": "codeunit",
+      "name": "GDRGUnexplainedChanges"
+    },
+    {
+      "type": "page",
+      "name": "GDRGChangeReason"
+    },
+    {
+      "type": "page",
+      "name": "GDRGChangeEntries"
+    },
+    {
+      "type": "page",
+      "name": "WCD Change Entries"
+    },
+    {
+      "type": "other",
+      "name": "GDRG Inv. Setup Ext."
+    },
+    {
+      "type": "other",
+      "name": "GDRG GL Setup Ext."
+    },
+    {
+      "type": "permissionset",
+      "name": "GDRGWhyChanged"
+    }
+  ],
+  "features": [
+    "change reason capture",
+    "audit history",
+    "setup field monitoring",
+    "unexplained change notifications",
+    "retroactive reason entry",
+    "event subscriber pattern",
+    "change validation dialog"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "If someone changes the value through an API, an import or code, the change is still recorded, but without a reason.",
+      "why_it_matters": "Explains how the extension handles non-UI changes and allows retroactive justification entry"
+    },
+    {
+      "text": "Watch only setup fields that are not sensitive.",
+      "why_it_matters": "Important security consideration when implementing the solution - the history stores values in clear text"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.019759,
+    "posts_in_call": 1
+  }
+}

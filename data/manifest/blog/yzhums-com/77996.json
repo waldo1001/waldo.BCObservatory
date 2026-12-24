@@ -13,35 +13,35 @@
       "at": "2026-12-23T00:11:52.399Z"
     },
     "fetched": {
-      "at": "2026-12-23T00:12:18.682Z",
+      "at": "2026-12-24T00:12:55.904Z",
       "path": "vault:posts/yzhums-com/77996.md",
-      "words": 571
+      "words": 601
     },
     "extracted": {
-      "at": "2026-12-23T00:12:28.661Z",
+      "at": "2026-12-24T00:13:05.290Z",
       "prompt": "extract-post@1",
-      "quotes": 1,
+      "quotes": 2,
       "trimmed": 0,
-      "cost_usd": 0.005337
+      "cost_usd": 0.005626
     },
     "summarized": {
-      "at": "2026-12-23T00:12:28.663Z",
+      "at": "2026-12-24T00:13:05.291Z",
       "from": "extract-post"
     },
     "linked": {
-      "at": "2026-12-23T00:12:28.664Z"
+      "at": "2026-12-24T00:13:05.292Z"
     },
     "published": {
-      "at": "2026-12-23T00:12:28.835Z",
+      "at": "2026-12-24T00:13:05.303Z",
       "path": "content/posts/yzhums-com/77996.md"
     }
   },
-  "input_hash": "2026-12-22T03:47:50.000Z",
+  "input_hash": "2026-12-23T02:06:49.000Z",
   "attempts": 0,
   "flags": [],
   "last_error": null,
   "retry_after": null,
-  "output_hash": "23fffed26fa2c2fe255fc94360eba72fe7d1e0cbc890ff2effefcd8f6e6c18f9",
+  "output_hash": "ace726406716b7269dc7194044e31bc1c4090b9c295dde2ef94882f3bf9ca404",
   "review": {
     "state": "reviewed",
     "by": "opus",

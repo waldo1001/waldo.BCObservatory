@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15516",
+  "number": 15516,
+  "title": "Add Expense Agent V2 consumption and billing overview support",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Expense Agent now supports V2 AI consumption and billing overview details, with new Copilot Quota APIs for principal-specific quota checks and enhanced billing display showing both V1 and V2 consumption information.",
+  "key_points": [
+    "Expose Copilot Quota APIs for principal-specific quota checks and Entra user consumption tracking",
+    "Advertise Expense Agent ConsumptionV2 capability independently of pipeline activation",
+    "Add new reporting endpoint for Entra user consumption with fixed capability and task ID",
+    "Display V1 and V2 consumption details in billing overview with creation date, sorted newest first",
+    "Deprecate V1-only FlowFields and implement principal-mismatch warning with dedicated telemetry"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": "Add Copilot Quota APIs for explicit-principal quota checks and Entra user consumption.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005092,
+    "changes_in_call": 1
+  }
+}

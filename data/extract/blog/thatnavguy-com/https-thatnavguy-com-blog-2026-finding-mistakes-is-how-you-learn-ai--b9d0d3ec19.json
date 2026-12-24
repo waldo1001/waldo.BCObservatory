@@ -1,0 +1,58 @@
+{
+  "item_id": "blog/thatnavguy-com/https://thatnavguy.com/blog/2026/finding-mistakes-is-how-you-learn-ai/",
+  "url": "https://thatnavguy.com/blog/2026/finding-mistakes-is-how-you-learn-ai/",
+  "title": "Finding the Mistakes Is How You Learn AI",
+  "source": "thatnavguy-com",
+  "published_at": "2026-12-23T00:00:00.000Z",
+  "words": 296,
+  "summary": "Learning to use AI agents effectively requires actively looking for and analyzing their mistakes rather than passively accepting outputs. Finding errors early helps catch unclear instructions, bad assumptions, and missed requirements before they become costly problems.",
+  "key_points": [
+    "Mistake-finding is a learning strategy that prevents over-reliance on AI outputs",
+    "AI agents can produce technically correct results while missing actual business requirements",
+    "Early verification through questioning, comparison, and testing saves effort compared to discovering problems later",
+    "Errors reveal gaps in instructions, assumptions, or understanding that need correction"
+  ],
+  "systems": [
+    "copilot",
+    "development"
+  ],
+  "topics": [
+    "ai learning",
+    "agent verification",
+    "mistake identification",
+    "quality assurance",
+    "testing methodology"
+  ],
+  "objects": [
+    {
+      "type": "codeunit",
+      "name": "AL test codeunit"
+    }
+  ],
+  "features": [
+    "AI agent testing",
+    "output verification",
+    "requirement validation",
+    "instruction clarity"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "If you never find a mistake in an AI agent's work, you may be overlooking it.",
+      "why_it_matters": "This challenges the assumption that perfect outputs indicate proper use - spotting errors is essential to effective AI use"
+    },
+    {
+      "text": "The test checks that the process runs without an error, but not whether it produced the intended business requirement.",
+      "why_it_matters": "This illustrates how technically passing tests can mask missed business logic, a critical distinction in validating AI-generated code"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004468,
+    "posts_in_call": 1
+  }
+}

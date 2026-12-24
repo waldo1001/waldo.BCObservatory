@@ -1,0 +1,73 @@
+{
+  "item_id": "blog/yzhums-com/78009",
+  "url": "https://yzhums.com/78009/",
+  "title": "Dynamics 365 Business Central: How to export Item List to Excel with pictures (Using JavaScript Control Add-in and ExcelJS)",
+  "source": "yzhums-com",
+  "published_at": "2026-12-23T01:59:05.000Z",
+  "words": 1196,
+  "summary": "This post explains how to export an Item List from Business Central to Excel including item pictures by combining a JavaScript Control Add-in with the ExcelJS library, since the standard Open in Excel and Report export features do not support binary image data.",
+  "key_points": [
+    "Standard Business Central export methods (Open in Excel, Reports, Configuration Packages) cannot export binary image data like pictures",
+    "ExcelJS is a JavaScript library that can be packaged in a Control Add-in to generate Excel files with embedded images",
+    "AL code retrieves item data and picture content from the Tenant Media table, converts images to Base64 strings, and passes JSON data to JavaScript",
+    "The solution generates a single .xlsx file with item information and embedded pictures that work offline, though images are positioned over cells rather than using Excel's native Place in Cell feature",
+    "Performance considerations exist for large datasets since pictures are converted to Base64 strings and sent to JavaScript"
+  ],
+  "systems": [
+    "development",
+    "inventory",
+    "integration"
+  ],
+  "topics": [
+    "export",
+    "excel",
+    "javascript",
+    "control add-in",
+    "pictures",
+    "customization",
+    "exceljs"
+  ],
+  "objects": [
+    {
+      "type": "table",
+      "name": "Item"
+    },
+    {
+      "type": "table",
+      "name": "Tenant Media"
+    },
+    {
+      "type": "table",
+      "name": "Company Information"
+    }
+  ],
+  "features": [
+    "Export to Excel with pictures",
+    "JavaScript Control Add-in",
+    "ExcelJS library integration",
+    "Base64 image encoding",
+    "Excel file generation",
+    "Item picture export",
+    "Data to JSON conversion"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "The standard Open in Excel functionality does not export the actual item pictures into the Excel worksheet.",
+      "why_it_matters": "Identifies the core limitation that the customization solution addresses"
+    },
+    {
+      "text": "Unlike the previous ZIP export solution, we don't need to download and manage the images separately. Everything is included in one Excel workbook.",
+      "why_it_matters": "Demonstrates the key advantage of this approach over alternative methods"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.007086,
+    "posts_in_call": 1
+  }
+}

@@ -13,35 +13,35 @@
       "at": "2026-12-08T00:12:59.335Z"
     },
     "fetched": {
-      "at": "2026-12-23T00:12:36.861Z",
+      "at": "2026-12-24T00:13:12.373Z",
       "path": "vault:posts/demiliani-com/17741.md",
-      "words": 1079
+      "words": 1078
     },
     "extracted": {
-      "at": "2026-12-23T00:12:51.022Z",
+      "at": "2026-12-24T00:13:24.892Z",
       "prompt": "extract-post@1",
-      "quotes": 0,
+      "quotes": 1,
       "trimmed": 0,
-      "cost_usd": 0.007163
+      "cost_usd": 0.006688
     },
     "summarized": {
-      "at": "2026-12-23T00:12:51.024Z",
+      "at": "2026-12-24T00:13:24.894Z",
       "from": "extract-post"
     },
     "linked": {
-      "at": "2026-12-23T00:12:51.025Z"
+      "at": "2026-12-24T00:13:24.896Z"
     },
     "published": {
-      "at": "2026-12-23T00:12:51.039Z",
+      "at": "2026-12-24T00:13:24.912Z",
       "path": "content/posts/demiliani-com/17741.md"
     }
   },
-  "input_hash": "2026-12-22T07:45:36.000Z",
+  "input_hash": "2026-12-23T08:25:30.000Z",
   "attempts": 0,
   "flags": [],
   "last_error": null,
   "retry_after": null,
-  "output_hash": "8f27ec1cb70582f5046e97f5bf9baeaefe33e8bc021fec5d16574d5e531fa616",
+  "output_hash": "8857c93d9737b08f5d527ef00b74b2b3761f45717d764a5c8dd5008c181ac972",
   "review": {
     "state": "reviewed",
     "by": "opus",
