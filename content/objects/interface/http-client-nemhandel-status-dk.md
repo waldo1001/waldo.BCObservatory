@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T00:54:12.810Z"
+  at: "2026-12-24T00:55:31.519Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 72869d40d5ba8382f3a6a2622a737e6bcd2993c284207b4da500db8cba953816
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Apps/DK/NemhandelNotification/app/src/Interfaces/HttpClientNemhandelStatus.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Apps/DK/NemhandelNotification/app/src/Interfaces/HttpClientNemhandelStatus.Interface.al
     title: src/Apps/DK/NemhandelNotification/app/src/Interfaces/HttpClientNemhandelStatus.Interface.al (releases/29.x)
     date: null
-    commit: 51c441815489a421b9faeddf5a5dfbcfb01a5000
+    commit: 0a758ff58aab22c0f4c145f1e7877a56dd11adb7
     t: null
     quote: null
 links:
@@ -74,7 +74,7 @@ relations:
 
 > Interface "Http Client Nemhandel Status" (DK) in the DK country layer (Microsoft.EServices). 2 public procedures. Introduced in BC29, still in BC30.
 
-DK country layer · Microsoft.EServices · BC29-30 · [source at 51c44181](https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Apps/DK/NemhandelNotification/app/src/Interfaces/HttpClientNemhandelStatus.Interface.al) · facts from BC29
+DK country layer · Microsoft.EServices · BC29-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Apps/DK/NemhandelNotification/app/src/Interfaces/HttpClientNemhandelStatus.Interface.al) · facts from BC29
 
 An object of the [DK localization](../../localizations/dk.md), not part of W1.
 

@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T00:54:12.810Z"
+  at: "2026-12-24T00:55:31.519Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 01b4c4840fa73b5695c8af6c4cb16a15931585bd09931875226090c874ceec0a
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Apps/W1/ClientAddIns/app/src/oauth/OAuthAddIn.ControlAddin.al
+    url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Apps/W1/ClientAddIns/app/src/oauth/OAuthAddIn.ControlAddin.al
     title: src/Apps/W1/ClientAddIns/app/src/oauth/OAuthAddIn.ControlAddin.al (releases/29.x)
     date: null
-    commit: 51c441815489a421b9faeddf5a5dfbcfb01a5000
+    commit: 0a758ff58aab22c0f4c145f1e7877a56dd11adb7
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Control add-in "OAuthAddIn" in ClientAddIns (System.Security.Authentication). 1 public procedures. Introduced in BC29, still in BC30.
 
-ClientAddIns · System.Security.Authentication · BC29-30 · [source at 51c44181](https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Apps/W1/ClientAddIns/app/src/oauth/OAuthAddIn.ControlAddin.al) · facts from BC29
+ClientAddIns · System.Security.Authentication · BC29-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Apps/W1/ClientAddIns/app/src/oauth/OAuthAddIn.ControlAddin.al) · facts from BC29
 
 ## Procedures
 

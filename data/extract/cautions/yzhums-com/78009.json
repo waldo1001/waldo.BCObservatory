@@ -1,0 +1,40 @@
+{
+  "item_id": "blog/yzhums-com/78009",
+  "page_id": "post/yzhums-com/78009",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "gotcha",
+      "quote": "The standard Open in Excel functionality does not export the actual item pictures into the Excel worksheet.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "gotcha",
+      "quote": "Binary data, such as images, isn't included in the export. Binary data in a field, like an image, isn't exported.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "gotcha",
+      "quote": "If data other than multiline text is stored in the Blob Type, it cannot be exported. For example, Picture field in Company Information table.",
+      "objects": [
+        {
+          "type": "table",
+          "name": "Company Information"
+        }
+      ],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005118,
+    "posts_in_call": 4
+  }
+}

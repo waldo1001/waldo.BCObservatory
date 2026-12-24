@@ -12,7 +12,7 @@ review:
   at: "2026-12-23T01:03:40.847Z"
   flags: []
 generated:
-  at: "2026-12-23T01:03:45.974Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -368,6 +368,10 @@ links:
     - change/bcapps/13599
     - change/bcapps/13761
     - change/bcapps/14154
+    - change/bcapps/14848
+    - change/bcapps/14894
+    - change/bcapps/15101
+    - change/bcapps/15145
 learn_toc_path:
   - Copilot and agent capabilities
 toc_file: business-central/TOC.md
@@ -488,6 +492,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13599 [SOA] Setup can be saved while the agent remains inactive without warning](../../changes/bcapps/13599.md) (code change): "Sales Order Agent setup page now shows a confirmation when saving"
 - [#13761 SOA search selection adjustments](../../changes/bcapps/13761.md) (code change): "Sales Order Agent's broader item search was adjusted"
 - [#14154 [SOA] Keep email attachments next to the current message](../../changes/bcapps/14154.md) (code change): "The Attachments part on the SOA Email Message page moved directly below the Message"
+- [#14848 Payables Agent V2: make Item References read-only for the agent](../../changes/bcapps/14848.md) (code change): "Payables Agent V2 profile now shows Item References as read-only"
+- [#14894 [SOA] Rename Contextual intelligence setup heading to Business Skills](../../changes/bcapps/14894.md) (code change): "Sales Order Agent setup page, the section heading 'Contextual intelligence"
+- [#15101 removing PA-adhoc assigning of permissionsets](../../changes/bcapps/15101.md) (code change): "Removed custom permission set assignment code from Payables Agent"
+- [#15145 PA V2 fixes to some failure modes](../../changes/bcapps/15145.md) (code change): "Payables Agent V2 fixes agent confusion about external document numbers"
 - [Quick Tip: Business Central Launch Event 2025 Wave 2: 47 Must-Watch Videos](../../posts/thinkaboutit-be/7169.md) (community post): "Major focus on Copilot and AI integration for automation and decision-making"
 - [Quick Tip: Business Central Launch Edition 2026 Wave 1: 37 Sessions](../../posts/thinkaboutit-be/7797.md) (community post): "New Payables Agent and Business Central integration with Microsoft Copilot Studio"
 - [Dynamics 365 Business Central: All Copilot and agent capabilities](../../posts/yzhums-com/69476.md) (community post): "Business Central offers multiple AI-powered Copilot features for productivity"

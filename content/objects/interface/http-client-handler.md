@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T00:54:12.810Z"
+  at: "2026-12-24T00:55:31.519Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: da3cf7c2bb12bbaeee1b23d26ae60fc03e805040df59512787dbcfda55faacdd
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/System%20Application/App/Rest%20Client/src/HttpClientHandler/HttpClientHandler.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/System%20Application/App/Rest%20Client/src/HttpClientHandler/HttpClientHandler.Interface.al
     title: src/System Application/App/Rest Client/src/HttpClientHandler/HttpClientHandler.Interface.al (releases/29.x)
     date: null
-    commit: 51c441815489a421b9faeddf5a5dfbcfb01a5000
+    commit: 0a758ff58aab22c0f4c145f1e7877a56dd11adb7
     t: null
     quote: null
 links:
@@ -83,7 +83,7 @@ relations:
 
 > Interface "Http Client Handler" in System Application (System.RestClient). 1 public procedures. Present since at least BC23, still in BC30, changed in BC26.
 
-System Application · System.RestClient · BC23-30 · [source at 51c44181](https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/System%20Application/App/Rest%20Client/src/HttpClientHandler/HttpClientHandler.Interface.al) · facts from BC29
+System Application · System.RestClient · BC23-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/System%20Application/App/Rest%20Client/src/HttpClientHandler/HttpClientHandler.Interface.al) · facts from BC29
 
 ## Procedures
 

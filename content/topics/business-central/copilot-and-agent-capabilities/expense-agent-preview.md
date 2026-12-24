@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T01:03:45.974Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -193,17 +193,28 @@ links:
     - change/bcapps/14389
     - change/bcapps/14405
     - change/bcapps/14409
+    - change/bcapps/14492
+    - change/bcapps/14526
     - change/bcapps/14527
     - change/bcapps/14528
+    - change/bcapps/14541
     - change/bcapps/14598
+    - change/bcapps/14685
     - change/bcapps/14706
-    - change/bcapps/14739
-    - change/bcapps/14804
-    - change/bcapps/14810
-    - change/bcapps/14817
+    - change/bcapps/14723
+    - change/bcapps/14734
+    - change/bcapps/14760
+    - change/bcapps/14839
     - change/bcapps/14840
+    - change/bcapps/14882
+    - change/bcapps/14884
+    - change/bcapps/14915
+    - change/bcapps/14946
+    - change/bcapps/14984
+    - change/bcapps/15015
     - change/bcapps/15021
     - change/bcapps/15105
+    - change/bcapps/15226
 learn_toc_path:
   - Copilot and agent capabilities
   - Expense Agent (preview)
@@ -320,17 +331,28 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14389 [Main] - Slice 641538: [Expense Agent][VENDOR] Travel Request Approvals](../../../changes/bcapps/14389.md) (code change): "Expense Agent gains a travel request approval workflow"
 - [#14405 [Expense Agent] Renumber codeunits that collide with deprecated country apps](../../../changes/bcapps/14405.md) (code change): "Three Expense Agent codeunits are renumbered to avoid collisions"
 - [#14409 [Main] - Slice 638116: [Expense Agent][VENDOR] Adding interim approver to the workflow (January '27)](../../../changes/bcapps/14409.md) (code change): "Expense Agent workflow now supports configurable interim approvers"
+- [#14492 [Main] Expense Agent: register the Copilot capability as generally available](../../../changes/bcapps/14492.md) (code change): "The Expense Agent Copilot capability is now registered as Generally Available"
+- [#14526 Warn when the Payables Agent setup is opened for another company's agent](../../../changes/bcapps/14526.md) (code change): "Warn when the Payables Agent setup is opened for another company's agent"
 - [#14527 Don't reuse a Payables Agent user that has no permissions in the company](../../../changes/bcapps/14527.md) (code change): "Don't reuse a Payables Agent user that has no permissions"
 - [#14528 Deliverable 660629: [29.x] BCApps part of No Receipt expenses](../../../changes/bcapps/14528.md) (code change): "Expense Agent now allows users to submit expenses with missing original receipts"
-- [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../changes/bcapps/14598.md) (code change): "Corporate card transactions can now be added to expense reports"
-- [#14706 [main] Clarify Expense Agent evaluation wording](../../../changes/bcapps/14706.md) (code change): "clarified that evaluation processing is subject to change"
-- [#14739 Opting in for Data query tools in Agent metadata for PA](../../../changes/bcapps/14739.md) (code change): "Payables Agent now supports data query tools and benefits from refined"
-- [#14804 Bug 661559: [Expense Agent] Remove Preview badge from setup wizard](../../../changes/bcapps/14804.md) (code change): "Expense Agent setup wizard page since the agent is now generally available"
-- [#14810 Deliverable 660642: Handle Receipt number required vs. no receipt](../../../changes/bcapps/14810.md) (code change): "Expense Agent now allows missing receipt numbers for expenses below"
-- [#14817 [Expense Agent] Provider-specific corporate card identification, numbering, and samples](../../../changes/bcapps/14817.md) (code change): "Expense Agent corporate cards now support provider-specific identification"
-- [#14840 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../changes/bcapps/14840.md) (code change): "Part of the Expense Agent app on BC29"
-- [#15021 [Expense Agent] Do not reuse an agent without access to the current company](../../../changes/bcapps/15021.md) (code change): "Expense Agent setup now validates company access when reusing an existing agent"
-- [#15105 Bug 662975: [Expense Agent Bugbash] Use 'Lost Receipt' instead of 'No Receipt'](../../../changes/bcapps/15105.md) (code change): "Terminology in the Expense Agent has been updated to use 'Lost Receipt'"
+- [#14541 [Expense Agent] Send company scope header on company-bound requests](../../../changes/bcapps/14541.md) (code change): "Expense Agent now sends an X-ERP-Scope header on company-bound requests"
+- [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../changes/bcapps/14598.md) (code change): "Corporate card transactions can now be added to expense reports before receipt"
+- [#14685 Bug 660019: [SOA] Email configuration change is not saved if Monitor emails is not active](../../../changes/bcapps/14685.md) (code change): "Sales Order Agent now saves email configuration changes even when"
+- [#14706 [main] Clarify Expense Agent evaluation wording](../../../changes/bcapps/14706.md) (code change): "Expense Agent setup wizard now clarifies that the evaluation"
+- [#14723 Deliverable 660001: [AI Monetization 2.0][Sales Order Agent] Check the AI quota with Daybreak too, and update custom billing views](../../../changes/bcapps/14723.md) (code change): "Sales Order Agent now checks AI quota using Daybreak and migrates billing views"
+- [#14734 [Expense Agent] Expose itemization support and refine validation](../../../changes/bcapps/14734.md) (code change): "Expenses Agent exposes itemization capability support and refines validation rules"
+- [#14760 [Main] - Bug 660523: [Expense Agent] Duplicate detection treats a blank receipt number as a match](../../../changes/bcapps/14760.md) (code change): "Duplicate detection for expenses and report lines is now skipped when the receipt number is blank"
+- [#14839 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../changes/bcapps/14839.md) (code change): "Create Expense GL Account codeunit in the Expense Agent app now applies safer filtering"
+- [#14840 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../changes/bcapps/14840.md) (code change): "String field filtering in the Create Expense GL Account codeunit was updated"
+- [#14882 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../changes/bcapps/14882.md) (code change): "Filtering in the Create Expense GL Account codeunit now uses the more robust approach"
+- [#14884 [Expense Agent] Replace the receipt of a corporate card expense](../../../changes/bcapps/14884.md) (code change): "Expense Agent now supports replacing receipts on corporate card expenses"
+- [#14915 [Main] - Bug 661937: Deprecate unused Expense Agent setup settings](../../../changes/bcapps/14915.md) (code change): "Deprecate unused Expense Agent setup settings. Unused prepayment, cash advance"
+- [#14946 [Expense Agent] Show actionable errors when ERP registration fails](../../../changes/bcapps/14946.md) (code change): "Show actionable errors when ERP registration fails. The Expense Agent HTTP client"
+- [#14984 [Main] - Bug 661938: [ExpenseAgent] Obsolete unused Expense Agent Setup fields (report creation/reminder, calendar tolerance, communication channel, grouping)](../../../changes/bcapps/14984.md) (code change): "Obsolete unused Expense Agent Setup fields (report creation/reminder, calendar tolerance"
+- [#15015 [Expense Agent] Card line lost-receipt declaration and receipt requirement check API](../../../changes/bcapps/15015.md) (code change): "Card line lost-receipt declaration and receipt requirement check API. New APIs and capabilities"
+- [#15021 [Expense Agent] Do not reuse an agent without access to the current company](../../../changes/bcapps/15021.md) (code change): "Expense Agent setup now validates company access when reusing"
+- [#15105 Bug 662975: [Expense Agent Bugbash] Use 'Lost Receipt' instead of 'No Receipt'](../../../changes/bcapps/15105.md) (code change): "Use 'Lost Receipt' instead of 'No Receipt'"
+- [#15226 [Expense Agent] Lost receipt under the no-receipt limit, and payment changes on manual-expense report lines](../../../changes/bcapps/15226.md) (code change): "Lost receipt declarations under the no-receipt limit are now preserved when users manually declare them"
 - [Expense Agent just got half as expensive, and you can now try it for free](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241.md) (community post): "Expense Agent pricing is cut in half to 25 Copilot Credits per receipt"
 - [Quick Tip: What’s in Business Central Update 28.4](../../../posts/thinkaboutit-be/8062.md) (community post): "Payables Agent known senders to skip redundant email classification"
 - [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?](../../../posts/thinkaboutit-be/8393.md) (community post): "Expense Agent for trip-based reports with interim approver support"

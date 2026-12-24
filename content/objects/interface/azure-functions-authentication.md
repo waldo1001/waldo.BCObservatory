@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T00:54:12.810Z"
+  at: "2026-12-24T00:55:31.519Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 506ebbbdab4f1ea0819cd0031f2bd8a6faf7a2178d4b5218ce8482c0b884ec6b
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/System%20Application/App/Azure%20Function/AzureFunctionsAuthentication.interface.al
+    url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/System%20Application/App/Azure%20Function/AzureFunctionsAuthentication.interface.al
     title: src/System Application/App/Azure Function/AzureFunctionsAuthentication.interface.al (releases/29.x)
     date: null
-    commit: 51c441815489a421b9faeddf5a5dfbcfb01a5000
+    commit: 0a758ff58aab22c0f4c145f1e7877a56dd11adb7
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Interface "Azure Functions Authentication" in System Application (System.Azure.Functions). 1 public procedures. Present since at least BC23, still in BC30.
 
-System Application · System.Azure.Functions · BC23-30 · [source at 51c44181](https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/System%20Application/App/Azure%20Function/AzureFunctionsAuthentication.interface.al) · facts from BC29
+System Application · System.Azure.Functions · BC23-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/System%20Application/App/Azure%20Function/AzureFunctionsAuthentication.interface.al) · facts from BC29
 
 ## Procedures
 

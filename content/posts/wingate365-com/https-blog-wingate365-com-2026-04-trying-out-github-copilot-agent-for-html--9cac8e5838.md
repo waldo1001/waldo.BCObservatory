@@ -20,7 +20,7 @@ review:
   at: "2026-10-29T22:03:30.374Z"
   flags: []
 generated:
-  at: "2026-11-29T00:16:19.301Z"
+  at: "2026-12-24T00:12:12.002Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -89,6 +89,11 @@ links:
       label: possibly related
       why: both name Table 27 "Item"
       by: code
+    - to: post/yzhums-com/78009
+      title: "Dynamics 365 Business Central: How to export Item List to Excel with pictures (Using JavaScript Control Add-in and ExcelJS)"
+      label: possibly related
+      why: both name Table 27 "Item"
+      by: code
     - to: post/yzhums-com/65762
       title: "Dynamics 365 Business Central: How to quickly check whether the user has write (Insert, Delete, and Modify) permission for the table in AL"
       label: possibly related
@@ -98,11 +103,6 @@ links:
       title: "Dynamics 365 Business Central: How to set the minimum and maximum numeric values ​​for a field"
       label: possibly related
       why: both name Table 23 "Vendor"
-      by: code
-    - to: post/yzhums-com/57334
-      title: "Dynamics 365 Business Central: Why are the newly added fields in drop-down not displayed? (e.g., adding item Search Description to DropDown fieldgroup)"
-      label: possibly related
-      why: both name Table 27 "Item"
       by: code
 post_id: https://blog.wingate365.com/2026/04/trying-out-github-copilot-agent-for.html
 source_id: wingate365-com
@@ -175,9 +175,9 @@ No source states these links: they share an object, a model read them, or a pers
 - [Dynamics 365 Business Central: How to add Filter by item attributes to the Item Ledger Entries page](../../posts/yzhums-com/74458.md) — possibly related: both name Table 27 "Item"
 - [Dynamics 365 Business Central: How to bulk import marketing text to items – Customization](../../posts/yzhums-com/65326.md) — possibly related: both name Table 27 "Item"
 - [Dynamics 365 Business Central: How to change Zero (0) of Flowfield field to Dash (-) on the page](../../posts/yzhums-com/65156.md) — possibly related: both name Table 27 "Item"
+- [Dynamics 365 Business Central: How to export Item List to Excel with pictures (Using JavaScript Control Add-in and ExcelJS)](../../posts/yzhums-com/78009.md) — possibly related: both name Table 27 "Item"
 - [Dynamics 365 Business Central: How to quickly check whether the user has write (Insert, Delete, and Modify) permission for the table in AL](../../posts/yzhums-com/65762.md) — possibly related: both name Table 23 "Vendor"
 - [Dynamics 365 Business Central: How to set the minimum and maximum numeric values ​​for a field](../../posts/yzhums-com/68658.md) — possibly related: both name Table 23 "Vendor"
-- [Dynamics 365 Business Central: Why are the newly added fields in drop-down not displayed? (e.g., adding item Search Description to DropDown fieldgroup)](../../posts/yzhums-com/57334.md) — possibly related: both name Table 27 "Item"
 
 ## Context
 

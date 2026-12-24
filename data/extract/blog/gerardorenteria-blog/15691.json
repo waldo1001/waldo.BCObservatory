@@ -7,16 +7,15 @@
   "words": 1726,
   "summary": "A custom extension that extends Business Central's change log to capture the reason behind setup field changes. When users modify critical configuration fields through the UI, they are prompted to provide a justification, and all changes with their reasons are stored in an audit history accessible for compliance and troubleshooting.",
   "key_points": [
-    "Extension monitors critical setup fields and prompts users for a reason when values change via the user interface",
-    "Uses two event subscribers per field (OnAfterValidateEvent and OnAfterModifyEvent) to capture changes and validate reason input",
-    "Maintains a complete audit trail showing old value, new value, user, timestamp, and reason for each change",
-    "Supports retroactive reason entry for changes made through API or code that bypass the UI prompt",
-    "Includes notifications on setup pages to flag unexplained changes and provide option to add missing reasons"
+    "Each watched setup field needs a field OnAfterValidateEvent subscriber that asks for a reason and a table OnAfterModifyEvent subscriber that writes the history entry",
+    "Cancelling the reason dialog raises an error so the change is undone; blank or whitespace reasons are rejected",
+    "History records table, field, old and new value, user, date and reason on the WCD Change Entries page",
+    "Changes made via API, import or code are logged without a reason; setup pages show a notification with an Explain action to fill the reason once",
+    "Limitations: Modify(false) is not captured, values are stored in clear text, and readers of the history see values they may not otherwise access"
   ],
   "systems": [
     "administration",
-    "development",
-    "reporting"
+    "development"
   ],
   "topics": [
     "change tracking",

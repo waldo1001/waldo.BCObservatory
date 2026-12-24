@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T00:54:12.810Z"
+  at: "2026-12-24T00:55:31.519Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: aac404a6afea6df0e6df804bd4e7d2af5b418799bb173369c52b8124557d4d59
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralEssentialEmbedded.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralEssentialEmbedded.Entitlement.al
     title: src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralEssentialEmbedded.Entitlement.al (releases/29.x)
     date: null
-    commit: 51c441815489a421b9faeddf5a5dfbcfb01a5000
+    commit: 0a758ff58aab22c0f4c145f1e7877a56dd11adb7
     t: null
     quote: null
 links:
@@ -83,7 +83,7 @@ relations:
 
 > Entitlement "EA - Dynamics 365 Business Central Essential - Embedded" in ExpenseAgent (Microsoft.ExpenseAgent). Introduced in BC29, still in BC30.
 
-ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 51c44181](https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralEssentialEmbedded.Entitlement.al) · facts from BC29
+ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Apps/W1/ExpenseAgent/app/src/Entitlements/ServicePlans/EADynamics365BusinessCentralEssentialEmbedded.Entitlement.al) · facts from BC29
 
 ## Recent changes
 

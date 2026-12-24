@@ -1,0 +1,37 @@
+{
+  "item_id": "blog/gerardorenteria-blog/15691",
+  "page_id": "post/gerardorenteria-blog/15691",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "gotcha",
+      "quote": "Only fields that have their two subscribers are watched. A field without them leaves no trace.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "gotcha",
+      "quote": "A Modify(false) is not recorded, because the table event is not raised in that case.",
+      "objects": [],
+      "events": [
+        "OnAfterModifyEvent"
+      ],
+      "versions": []
+    },
+    {
+      "kind": "warning",
+      "quote": "The history stores the values in clear text, and a reason may contain sensitive data. Watch only setup fields that are not sensitive.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005118,
+    "posts_in_call": 4
+  }
+}

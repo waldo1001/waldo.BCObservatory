@@ -32551,10 +32551,10 @@
     "video/01GoAUnpBnw": {
       "kind": "video",
       "key": "video/01GoAUnpBnw",
-      "hash": "5b10b9a34280257f2c090077fe86ff1100330d9c8d9db5513db9b4e33f80e1d6",
+      "hash": "6983d36c645649913e37724c7ec23b24525fc4efd9c7645141da4452bb5245d5",
       "video_id": "01GoAUnpBnw",
       "title": "What's New: Migrate Record Links and Notes (2025 release wave 2)",
-      "at": "2026-12-19T01:00:30.989Z",
+      "at": "2026-12-24T00:59:32.128Z",
       "matches": []
     },
     "video/06vgkq2EXmA": {
@@ -32577,18 +32577,11 @@
     "video/07G7aC14Y_w": {
       "kind": "video",
       "key": "video/07G7aC14Y_w",
-      "hash": "a435fed3d053198a15352f35b24d37b427adc700d741764fff27db81f204bbcf",
+      "hash": "42b2238cf1cf6e6390c5ccea5ae82ba6dc9809150946b41ad6c0b775b3532e0e",
       "video_id": "07G7aC14Y_w",
       "title": "What's new in E-Documents: Overview (2026 release wave 2)",
-      "at": "2026-12-19T01:00:38.024Z",
+      "at": "2026-12-24T00:59:33.186Z",
       "matches": [
-        {
-          "feature": 0,
-          "name": "EDI functionality in Business Central",
-          "t": 6,
-          "roadmap_id": "573305",
-          "quote": "New capability to exchange order information, order confirmations, and related documents electronically using EDI standards"
-        },
         {
           "feature": 1,
           "name": "Purchase order EDI document type",
@@ -32601,7 +32594,7 @@
           "name": "Sales order automatic creation from EDI",
           "t": 91,
           "roadmap_id": "573305",
-          "quote": "When a buyer sends a purchase order via EDI, a sales order is automatically created on the seller side"
+          "quote": "Sales order is automatically created on the seller side, which can then be accepted or rejected"
         },
         {
           "feature": 3,
@@ -32615,7 +32608,7 @@
           "name": "Remittance advice EDI document",
           "t": 104,
           "roadmap_id": "573305",
-          "quote": "When posting a purchase invoice, the buyer can send a remittance advice file to the seller"
+          "quote": "Remittance advice file to the seller, enabling payment reporting through the e-documents framework"
         },
         {
           "feature": 5,
@@ -32629,14 +32622,14 @@
           "name": "Electronic identifier support for EDI",
           "t": 189,
           "roadmap_id": "573305",
-          "quote": "Support for electronic identifiers such as JIN or VT registration numbers on buyer and seller sides"
+          "quote": "Electronic identifier support for EDI. Support for electronic identifiers such as JIN"
         },
         {
           "feature": 7,
           "name": "Item reference support for EDI matching",
           "t": 201,
           "roadmap_id": "573305",
-          "quote": "Support for item reference or JIN codes on items to ensure correct item matching"
+          "quote": "Item reference support for EDI matching. Support for item reference or JIN codes on items"
         },
         {
           "feature": 8,
@@ -32644,13 +32637,6 @@
           "t": 231,
           "roadmap_id": "573305",
           "quote": "Log functionality for each EDI exchange showing which files were created"
-        },
-        {
-          "feature": 9,
-          "name": "PPPLE format for EDI",
-          "t": 143,
-          "roadmap_id": "573305",
-          "quote": "Use of PPPLE format as the underlying technology for EDI exchanges, leveraging existing e-documents"
         },
         {
           "feature": 10,
@@ -32665,13 +32651,6 @@
           "t": 561,
           "roadmap_id": "576832",
           "quote": "Regulatory lifecycle events for French e-reporting are stored as messages and linked to original invoice"
-        },
-        {
-          "feature": 12,
-          "name": "EDI purchase order to sales order linkage",
-          "t": 311,
-          "roadmap_id": "573305",
-          "quote": "New linkage functionality that allows easy navigation between purchase orders, e-documents, and sales orders"
         }
       ]
     },
@@ -32904,10 +32883,10 @@
     "video/205F8ljmInU": {
       "kind": "video",
       "key": "video/205F8ljmInU",
-      "hash": "70ef1c597def07175df11cd81d686d04f28421b0a4bb76c2811a7ca80033b37b",
+      "hash": "c4ab289ac808eb7b9527ccd09935df32f5e0805d977f12f6c59ae26ddb0901a3",
       "video_id": "205F8ljmInU",
       "title": "What's New: The Danish Bookkeeping Act (2023 release wave 2)",
-      "at": "2026-12-19T01:00:43.197Z",
+      "at": "2026-12-24T00:59:31.138Z",
       "matches": []
     },
     "video/22duXC6j_No": {
@@ -32963,10 +32942,10 @@
     "video/2N2NhNH7dsk": {
       "kind": "video",
       "key": "video/2N2NhNH7dsk",
-      "hash": "909245c324bc87dd863ffe0f1d7bc05e271c3ae794bedb216f06c0ac54ada7b4",
+      "hash": "8cb09c159722fde838373827f03e145ce10ce97aac943d7e586316acad4e83bf",
       "video_id": "2N2NhNH7dsk",
       "title": "What's new in reporting: Layout Management and Report Inbox API's (2026 release wave 2)",
-      "at": "2026-11-15T00:43:52.459Z",
+      "at": "2026-12-24T00:59:31.488Z",
       "matches": [
         {
           "feature": 0,
@@ -32987,7 +32966,7 @@
           "name": "Layout administrator control of user visibility",
           "t": 100,
           "roadmap_id": "573320",
-          "quote": "Users only see approved layouts in the report layout control on the request page"
+          "quote": "Users only see approved layouts in the report layout control"
         },
         {
           "feature": 4,
@@ -33135,10 +33114,10 @@
     "video/3tmaVpPTQLw": {
       "kind": "video",
       "key": "video/3tmaVpPTQLw",
-      "hash": "0309d72bd03af8873fd2391879319db3d71681936e58807b2f21b9a18f70d26e",
+      "hash": "f381b3c57137df32bc27c343d5b86ee17cd7b87f5564e87c27d7889bb3e4bc49",
       "video_id": "3tmaVpPTQLw",
       "title": "What's New: Shopify Connector B2B Functionality (2024 release wave 1)",
-      "at": "2026-12-20T00:36:25.426Z",
+      "at": "2026-12-24T00:59:34.940Z",
       "matches": [
         {
           "feature": 7,
@@ -33148,88 +33127,88 @@
           "quote": "Enhanced integration between Shopify B2B and Microsoft Business Central enabling seamless synchronization"
         },
         {
-          "feature": 7,
-          "name": "B2B Business Central Integration",
-          "t": 442,
-          "roadmap_id": "576836",
-          "quote": "Enhanced integration between Shopify B2B and Microsoft Business Central enabling"
-        },
-        {
           "feature": 9,
           "name": "B2B Company Synchronization",
           "t": 580,
           "roadmap_id": "573342",
-          "quote": "B2B Company Synchronization. Synchronized settings for B2B company export"
+          "quote": "B2B Company Synchronization. Synchronized settings for B2B company export to Shopify"
         },
         {
           "feature": 10,
           "name": "Default Contact Permissions Configuration",
           "t": 580,
           "roadmap_id": "573342",
-          "quote": "Default Contact Permissions Configuration. Settings to configure default permissions"
+          "quote": "Default Contact Permissions Configuration. Settings to configure default permissions for main contacts"
         },
         {
           "feature": 11,
           "name": "Automatic Catalog Creation for Companies",
           "t": 600,
           "roadmap_id": "573342",
-          "quote": "Automatic Catalog Creation for Companies. Optional automatic catalog creation"
+          "quote": "Automatic Catalog Creation for Companies. Optional automatic catalog creation when new companies"
         },
         {
           "feature": 12,
           "name": "B2B Catalog Management",
           "t": 706,
           "roadmap_id": "573342",
-          "quote": "B2B Catalog Management. Manual and flexible catalog creation for B2B companies"
+          "quote": "B2B Catalog Management. Manual and flexible catalog creation for B2B companies allowing selective product"
         },
         {
           "feature": 15,
           "name": "Get Catalogs Action",
           "t": 968,
           "roadmap_id": "573342",
-          "quote": "Get Catalogs Action. A new action in Business Central to retrieve catalogs"
+          "quote": "Get Catalogs Action. A new action in Business Central to retrieve catalogs from Shopify"
         },
         {
           "feature": 16,
           "name": "Catalog Price Synchronization",
           "t": 988,
           "roadmap_id": "573342",
-          "quote": "Catalog Price Synchronization. Ability to sync prices from catalogs to Shopify"
+          "quote": "Catalog Price Synchronization. Ability to sync prices from catalogs to Shopify storefront"
         },
         {
           "feature": 18,
           "name": "B2B vs D2C Order Differentiation",
           "t": 1098,
           "roadmap_id": "573342",
-          "quote": "B2B vs D2C Order Differentiation. Orders placed by B2B users are assigned"
+          "quote": "B2B vs D2C Order Differentiation. Orders placed by B2B users are assigned to the company"
         },
         {
           "feature": 19,
           "name": "Cancel Order Action",
           "t": 1142,
           "roadmap_id": "573343",
-          "quote": "Cancel Order Action. New action to cancel orders imported from Shopify"
+          "quote": "Cancel Order Action. New action to cancel orders imported from Shopify with ability"
         },
         {
           "feature": 21,
           "name": "Order Editing with Refunds",
           "t": 1223,
           "roadmap_id": "573343",
-          "quote": "Order Editing with Refunds. Merchants can edit orders in Shopify after placement"
+          "quote": "Order Editing with Refunds. Merchants can edit orders in Shopify after placement, including removing items"
         },
         {
           "feature": 22,
           "name": "Intelligent Credit Memo Creation",
           "t": 1401,
           "roadmap_id": "573343",
-          "quote": "Intelligent Credit Memo Creation. Business Central automatically creates credit memos"
+          "quote": "Intelligent Credit Memo Creation. Business Central automatically creates credit memos only from refunds"
         },
         {
           "feature": 26,
           "name": "Automatic Credit Memo Creation for Refunds",
           "t": 1766,
           "roadmap_id": "573343",
-          "quote": "Automatic Credit Memo Creation for Refunds. System can automatically create credit memos"
+          "quote": "Automatic Credit Memo Creation for Refunds. System can automatically create credit memos when Shopify"
+        },
+        {
+          "feature": 8,
+          "name": "D2C Customer Synchronization Control",
+          "t": 518,
+          "roadmap_id": "573340",
+          "quote": "D2C Customer Synchronization Control. Improved customer synchronization allowing merchants to select specific"
         }
       ]
     },
@@ -33245,10 +33224,10 @@
     "video/3uVf6BEXt1w": {
       "kind": "video",
       "key": "video/3uVf6BEXt1w",
-      "hash": "c1a9870bd079bc1ca43f8a54c4ced111135438956c23b614b6fa00703921fbc2",
+      "hash": "9f31bcdc535deb025f363798755051a0ebf94abb8bce27f49ff91bbf5041ce26",
       "video_id": "3uVf6BEXt1w",
       "title": "Why Onboarding Experiences are Important",
-      "at": "2026-12-20T00:36:19.982Z",
+      "at": "2026-12-24T00:59:32.928Z",
       "matches": []
     },
     "video/3Xus5tm2xKI": {
@@ -33608,10 +33587,10 @@
     "video/5OZ0g5IgC8Q": {
       "kind": "video",
       "key": "video/5OZ0g5IgC8Q",
-      "hash": "4c9f85731c95c87789f931eb29f203964e1d03508b909555dc06fc48a4043086",
+      "hash": "943576a4e9994bf78ab51ecf64d4a264e1deb99f95c96dc3b26980742e78a15c",
       "video_id": "5OZ0g5IgC8Q",
       "title": "What's new: Shopify Tax Matching (preview) (2026 release wave 2)",
-      "at": "2026-12-20T00:36:28.493Z",
+      "at": "2026-12-24T00:59:35.877Z",
       "matches": [
         {
           "feature": 0,
@@ -33649,6 +33628,13 @@
           "quote": "System detects when tax rates differ between Shopify and Business Central"
         },
         {
+          "feature": 6,
+          "name": "Shopify Order Number as Sales Document Number",
+          "t": 573,
+          "roadmap_id": "573340",
+          "quote": "uses the Shopify order number as the sales order document number"
+        },
+        {
           "feature": 7,
           "name": "Automatic Refund Document Creation",
           "t": 597,
@@ -33660,10 +33646,10 @@
     "video/5Qfc7r618OM": {
       "kind": "video",
       "key": "video/5Qfc7r618OM",
-      "hash": "88e35a8ffd2869a539a7c7c6fb8400b1563243f5d8977be87ada0bc5f4e7c079",
+      "hash": "18b73a27a861a79930b1d92a797ad1e6377d6a239a853d6bb5520fea7e92f8c0",
       "video_id": "5Qfc7r618OM",
       "title": "What's New in Shopify Connector: Troubleshoot export issues -skipped records page (2025)",
-      "at": "2026-11-16T00:54:23.210Z",
+      "at": "2026-12-24T00:59:38.782Z",
       "matches": []
     },
     "video/5qWLFUqFsi0": {
@@ -33687,10 +33673,10 @@
     "video/5xeATIUFiGg": {
       "kind": "video",
       "key": "video/5xeATIUFiGg",
-      "hash": "b324c66e9aeb5b046e3760ffc4254b1c8adb48b2b4e5045a2370023b042b7aa9",
+      "hash": "45ff61f8d6d1930376bd953a0dbe886c4d50d91ba2971fe8759d56eab1b8f250",
       "video_id": "5xeATIUFiGg",
       "title": "20261012 - Unlocking Subscription Billing in Dynamics 365 Business Central",
-      "at": "2026-12-20T00:36:29.561Z",
+      "at": "2026-12-24T00:59:37.680Z",
       "matches": []
     },
     "video/5zXQ_aIT03s": {
@@ -33747,10 +33733,10 @@
     "video/6bX7Ab4KYMA": {
       "kind": "video",
       "key": "video/6bX7Ab4KYMA",
-      "hash": "a95373a56ba168dae184ec241372127682793756f2c942f79e704ea3f3629dc7",
+      "hash": "3123549e2d5cda7371f69d56fba0be4f61ffb02af769775811c03a8e508091ca",
       "video_id": "6bX7Ab4KYMA",
       "title": "What's New: Cloud Migration Tooling (2026 release wave 1)",
-      "at": "2026-12-21T00:43:13.573Z",
+      "at": "2026-12-24T00:59:38.673Z",
       "matches": []
     },
     "video/6d6iajwQQ-c": {
@@ -33862,10 +33848,10 @@
     "video/6vHJQggN4F4": {
       "kind": "video",
       "key": "video/6vHJQggN4F4",
-      "hash": "3a30a4728c6cfd28552a01badad6325656c41812275e596f4249f448b0ec4478",
+      "hash": "77568f2beabee4294c2d51d7edb8c491e41be20fb6415b02a513e59c0afd2a43",
       "video_id": "6vHJQggN4F4",
       "title": "What's New: Product Information Management in Shopify Connector (2026 release wave 1)",
-      "at": "2026-11-17T00:54:24.215Z",
+      "at": "2026-12-24T00:59:41.804Z",
       "matches": []
     },
     "video/6WVsS3j-HTw": {
@@ -33897,11 +33883,26 @@
     "video/6zj34hjbpGU": {
       "kind": "video",
       "key": "video/6zj34hjbpGU",
-      "hash": "05be99d2f5b9cb7ffb683077af2bac88748cfb53207cd8e7ce6defd303d250dd",
+      "hash": "5ea6cc5352640778a5e2db840366738592a5a72b01c8bdf515e1b0c63625660b",
       "video_id": "6zj34hjbpGU",
       "title": "How Business Central Integrates with Microsoft Excel (2025)",
-      "at": "2026-11-17T00:54:26.438Z",
-      "matches": []
+      "at": "2026-12-24T00:59:40.291Z",
+      "matches": [
+        {
+          "feature": 1,
+          "name": "Open or Edit in Excel option",
+          "t": 31,
+          "roadmap_id": "573317",
+          "quote": "Open or Edit in Excel option on list pages"
+        },
+        {
+          "feature": 6,
+          "name": "Excel addin pane",
+          "t": 124,
+          "roadmap_id": "573317",
+          "quote": "Excel addin pane displays controls to refresh filter and publish data"
+        }
+      ]
     },
     "video/7lxkboRGw28": {
       "kind": "video",
@@ -33984,10 +33985,10 @@
     "video/88s0QjsaCUQ": {
       "kind": "video",
       "key": "video/88s0QjsaCUQ",
-      "hash": "08b5b2763c9c034ca16f6601635d4d4e3230a629f854a0b3380452ae4332d95a",
+      "hash": "891f15c28bc931ed25b19db3ec428c91935ed4acd26a89d37b0eeb586ef96925",
       "video_id": "88s0QjsaCUQ",
       "title": "Understanding the Sign Up Context and Using it for Profiling Customers",
-      "at": "2026-12-21T00:43:24.860Z",
+      "at": "2026-12-24T00:59:42.484Z",
       "matches": []
     },
     "video/8C9JmtHdExM": {
@@ -34011,10 +34012,10 @@
     "video/8hz-uNsKQbk": {
       "kind": "video",
       "key": "video/8hz-uNsKQbk",
-      "hash": "4deeb65ab67a5cd48f2650ebbc72a7f7a84fea74fd7d5d26e7267d4ada95032e",
+      "hash": "bd5f8c32d1061b884ea56ed4d5f5d3e03f667801117447adf13bd99f21371aef",
       "video_id": "8hz-uNsKQbk",
       "title": "How partners responds to the #BCTalent initiative: Reskill",
-      "at": "2026-11-18T00:52:54.474Z",
+      "at": "2026-12-24T00:59:44.763Z",
       "matches": []
     },
     "video/8IOEXgk7q5I": {
@@ -34097,38 +34098,38 @@
     "video/8VRtBLNAOiI": {
       "kind": "video",
       "key": "video/8VRtBLNAOiI",
-      "hash": "83473660a2166c3f39c9d27ff691e4f403ce9ef937b24a5db4836120b5df236f",
+      "hash": "cfaed4fe1777a4a50d3907f709ab9783c8c1a7cacccbea636631225f39ba2f9c",
       "video_id": "8VRtBLNAOiI",
       "title": "Introducing: Self-Billing Invoices (2026 release wave 1)",
-      "at": "2026-11-18T00:52:54.104Z",
+      "at": "2026-12-24T00:59:42.690Z",
       "matches": [
         {
           "feature": 0,
           "name": "Self-Billing Invoices",
           "t": 7,
           "roadmap_id": "576881",
-          "quote": "create invoices on behalf of their vendors for goods or services"
+          "quote": "create invoices on behalf of their vendors for goods or services received"
         },
         {
           "feature": 1,
           "name": "Self-Billing Agreement Field on Vendor Card",
           "t": 127,
           "roadmap_id": "576881",
-          "quote": "boolean field on the invoicing fast tab of the vendor card"
+          "quote": "boolean field on the invoicing fast tab of the vendor card that enables automatic self-billing"
         },
         {
           "feature": 2,
           "name": "Posted Self-Billing Invoice Number Series",
           "t": 144,
           "roadmap_id": "573307",
-          "quote": "number series configuration in Purchase and Payable Setup"
+          "quote": "number series configuration in Purchase and Payable Setup that serves as the external document number"
         },
         {
-          "feature": 3,
-          "name": "Self-Billing Invoice Report Selection",
-          "t": 186,
-          "roadmap_id": "576881",
-          "quote": "report selection for self-billing invoices in Purchase"
+          "feature": 4,
+          "name": "Electronic Invoicing for Self-Billing",
+          "t": 410,
+          "roadmap_id": "573612",
+          "quote": "Electronic invoicing capability based on self-billing invoices"
         }
       ]
     },
@@ -34269,10 +34270,10 @@
     "video/9i6hVsw9x_U": {
       "kind": "video",
       "key": "video/9i6hVsw9x_U",
-      "hash": "e8afb635994a00a861945dc9420e0bad07dbc9c293bb11688c3279fe28362fcd",
+      "hash": "d2dda3a3ed3b53d3bd3d9f0c0d5a5a3181bfe8ab77fe2708c3ddb84b4b27778a",
       "video_id": "9i6hVsw9x_U",
       "title": "AppSource App Previews",
-      "at": "2026-12-21T00:43:31.367Z",
+      "at": "2026-12-24T00:59:45.864Z",
       "matches": []
     },
     "video/9PWBpwv4LhQ": {
@@ -34614,17 +34615,17 @@
     "video/AR2FiD64wbw": {
       "kind": "video",
       "key": "video/AR2FiD64wbw",
-      "hash": "230b01b006163f0695cd97bd97a114dd4425a6fae27d209fd8e46c9f11ba0ed7",
+      "hash": "40f5cd795914f79ebc8a38317b9b8eb215bf79ca2742037b4889fffcd575d439",
       "video_id": "AR2FiD64wbw",
       "title": "What's New: Shopify Connector (2024 release wave 2) in 2 minutes",
-      "at": "2026-11-18T00:53:04.465Z",
+      "at": "2026-12-24T00:59:44.621Z",
       "matches": [
         {
           "feature": 2,
           "name": "Company Catalogs Pricing Sync",
           "t": 42,
           "roadmap_id": "573342",
-          "quote": "Company Catalogs Pricing Sync. Use company catalogs in Business Central to synchronize company-specific prices and discounts"
+          "quote": "company catalogs in Business Central to synchronize company-specific prices"
         }
       ]
     },
@@ -34711,11 +34712,39 @@
     "video/B-pxLlb-UN0": {
       "kind": "video",
       "key": "video/B-pxLlb-UN0",
-      "hash": "ecfad6b8abdf04a3ea50cf1126ce27f64f80b58274b3efde686319149887bf3b",
+      "hash": "dc2812d0d76b6696315fea1292776068ad8fb2ecca2a3fdd5ea4936ab439a67d",
       "video_id": "B-pxLlb-UN0",
       "title": "What's New: Shopify Connector - Overview (2026 release wave 1)",
-      "at": "2026-11-18T00:53:09.250Z",
+      "at": "2026-12-24T00:59:50.287Z",
       "matches": [
+        {
+          "feature": 4,
+          "name": "Separated product and price update controls",
+          "t": 243,
+          "roadmap_id": "573342",
+          "quote": "Ability to isolate product information and price synchronization processes"
+        },
+        {
+          "feature": 5,
+          "name": "Unit cost in price synchronization",
+          "t": 262,
+          "roadmap_id": "573342",
+          "quote": "Unit cost is now included in regular price synchronization"
+        },
+        {
+          "feature": 7,
+          "name": "Presentment currency in sales documents",
+          "t": 339,
+          "roadmap_id": "573340",
+          "quote": "Support for presentment currency in sales documents imported from Shopify"
+        },
+        {
+          "feature": 9,
+          "name": "Fulfillment limitations removed",
+          "t": 499,
+          "roadmap_id": "573343",
+          "quote": "Previous limitations on fulfillment have been resolved"
+        },
         {
           "feature": 10,
           "name": "Shopify API field changes for return information",
@@ -34728,7 +34757,7 @@
           "name": "Shopify API version upgrade to January 2026 release",
           "t": 588,
           "roadmap_id": "573341",
-          "quote": "Upgrade to Shopify API version released in January with validity through December 2026"
+          "quote": "Upgrade to Shopify API version released in January with validity"
         }
       ]
     },
@@ -34969,17 +34998,17 @@
     "video/BlkW7VC52c0": {
       "kind": "video",
       "key": "video/BlkW7VC52c0",
-      "hash": "d1b8d3d4062792c6cf2622f5f9d4c8be93995ad06c95491adfa97c5bc288eca8",
+      "hash": "5d61b8a2a2fc0c60280580f26a082e508731d74c23753f679d4af1554aa26820",
       "video_id": "BlkW7VC52c0",
       "title": "Copy Data Between Companies in Business Central (2 Built-In Methods You're Probably Missing)",
-      "at": "2026-12-22T00:48:08.329Z",
+      "at": "2026-12-24T00:59:48.109Z",
       "matches": [
         {
           "feature": 0,
           "name": "Master Data Management Setup",
           "t": 46,
           "roadmap_id": "573613",
-          "quote": "configure which tables and specific fields to synchronize"
+          "quote": "pulling data from a source company to a target company using a pull strategy"
         }
       ]
     },

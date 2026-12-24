@@ -1,0 +1,28 @@
+{
+  "item_id": "blog/demiliani-com/17940",
+  "page_id": "post/demiliani-com/17940",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "warning",
+      "quote": "Decide what happens when search finds nothing. The sample can fall back to a general answer when it has no document context.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "warning",
+      "quote": "Before opening the app to users, secure PDF uploads and decide who should be able to retrieve which material.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005118,
+    "posts_in_call": 4
+  }
+}

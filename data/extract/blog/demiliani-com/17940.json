@@ -7,11 +7,11 @@
   "words": 885,
   "summary": "Post-conference AI agent uses retrieval-augmented generation and Microsoft Agent Framework to search speaker PDFs and answer attendee questions with document citations. The same web app runs in Azure and embeds in Business Central via AL control add-in, keeping the document store separate from BC while allowing internal access.",
   "key_points": [
-    "Sequential agent orchestration uses a RAG agent to retrieve and answer, then a summary agent to condense while preserving citations",
-    "ASP.NET Core backend indexes speaker PDFs in Azure AI Search with vector embeddings combined with keyword matching",
-    "React and TypeScript UI with SignalR connects the web app to Business Central through an AL control add-in",
-    "Distinguish when search finds no relevant documents to avoid returning unsupported answers",
-    "Test both detailed and summary modes with edge cases to verify retrieval quality and latency"
+    "Sequential orchestration: a RAG agent writes the detailed answer, then a Summary Agent condenses it and is told to keep citations",
+    "ASP.NET Core backend indexes speaker PDFs in Azure AI Search, combining vector embeddings with keyword matching and storing title and page for references",
+    "React and TypeScript chat UI gets streamed responses over SignalR; the app is hosted on Azure App Service and shown on a BC page through an AL control add-in",
+    "Make it visible when search finds no supporting documents instead of silently falling back to a general answer",
+    "Test detailed and summary modes separately with edge cases, and track latency and cost of the extra model pass"
   ],
   "systems": [
     "copilot",

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -72,7 +72,8 @@ links:
     - topic/dev-itpro/integration/integrating-business-central-with-office
     - topic/dev-itpro/integration/integrating-business-central-with-office/integrating-with-microsoft-teams/tabs
   localizations: []
-  videos: []
+  videos:
+    - video/_OClSlushOU
   posts:
     - post/yzhums-com/70836
     - post/yzhums-com/72611
@@ -88,7 +89,7 @@ children:
 coverage:
   learn: 6
   code: 0
-  video: 0
+  video: 1
   blog: 2
   guideline: 0
 bc_forms: []
@@ -139,5 +140,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Dynamics 365 Business Central: Set up access to Business Central with Microsoft 365 licenses within BC (Not in Admin Center)](../../../../posts/yzhums-com/70836.md) (community post): "Microsoft Teams users can access Business Central data using Microsoft 365 licenses"
 - [Business Central 2026 release wave 1 (BC28): Copy contacts from BC to Microsoft 365 (Outlook & Teams)](../../../../posts/yzhums-com/72611.md) (community post): "copy contacts from BC to Microsoft 365 Outlook and Teams"
+- [Work Seamlessly with Microsoft Outlook, Excel, and Teams](../../../../videos/_OClSlushOU.md) (video): "Business Central records in Teams chat links; Sales order modification"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

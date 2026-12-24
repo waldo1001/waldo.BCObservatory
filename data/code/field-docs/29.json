@@ -3,9 +3,9 @@
     7,
     [
       1,
-      "51c441815489a421b9faeddf5a5dfbcfb01a5000",
+      "0a758ff58aab22c0f4c145f1e7877a56dd11adb7",
       "5",
-      "51c441815489a421b9faeddf5a5dfbcfb01a5000",
+      "0a758ff58aab22c0f4c145f1e7877a56dd11adb7",
       "5"
     ]
   ],
@@ -13,11 +13,11 @@
   "major": "29",
   "stats": {
     "tooltips": 19002,
-    "bound": 12892,
-    "unparsed": 3009,
+    "bound": 12889,
+    "unparsed": 3012,
     "unmatched": 3101,
     "tables": 1097,
-    "fields": 9070
+    "fields": 9069
   },
   "tables": {
     "table/4": {
@@ -33468,11 +33468,6 @@
         "tooltip": "Specifies the billing type of this Copilot.",
         "page": "page/7770",
         "control": "Billing Type"
-      },
-      "Capability": {
-        "tooltip": "Specifies the Copilot capability's name.",
-        "page": "page/7770",
-        "control": "Capability"
       }
     },
     "table/8000": {

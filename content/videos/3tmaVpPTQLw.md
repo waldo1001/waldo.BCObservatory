@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:11:24.186Z"
   flags: []
 generated:
-  at: "2026-12-20T00:37:10.477Z"
+  at: "2026-12-24T01:00:25.978Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -169,7 +169,7 @@ links:
   learn: []
   objects: []
   features:
-    - feature/576836
+    - feature/573342
   topics: []
   localizations: []
   videos: []
@@ -250,12 +250,10 @@ features:
     verified: false
     status_source: video
   - name: B2B Business Central Integration
-    status: ga
+    status: unclear
     t: 442
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "576836"
+    status_source: video
   - name: D2C Customer Synchronization Control
     status: unclear
     t: 518
@@ -307,10 +305,12 @@ features:
     verified: false
     status_source: video
   - name: B2B vs D2C Order Differentiation
-    status: unclear
+    status: ga
     t: 1098
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573342"
   - name: Cancel Order Action
     status: unclear
     t: 1142
@@ -476,7 +476,7 @@ The main part is a demo of B2B with Business Central. It covers D2C customer and
 | Default Refunds and Returns Importing | status not stated | [4:08](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=248s) |
 | B2B on Shopify Platform | status not stated, demoed | [4:28](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=268s) |
 | B2B Customizable Buying Experience | status not stated, demoed | [6:24](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=384s) |
-| B2B Business Central Integration | generally available (roadmap [Sell to business customers on more Shopify plans with B2B company sync](../features/576836.md)), demoed | [7:22](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=442s) |
+| B2B Business Central Integration | status not stated, demoed | [7:22](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=442s) |
 | D2C Customer Synchronization Control | status not stated, demoed | [8:38](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=518s) |
 | B2B Company Synchronization | status not stated, demoed | [9:40](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=580s) |
 | Default Contact Permissions Configuration | status not stated, demoed | [9:40](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=580s) |
@@ -487,7 +487,7 @@ The main part is a demo of B2B with Business Central. It covers D2C customer and
 | Get Catalogs Action | status not stated, demoed | [16:08](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=968s) |
 | Catalog Price Synchronization | status not stated, demoed | [16:28](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=988s) |
 | B2B Checkout with Company Assignment | status not stated, demoed | [17:19](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1039s) |
-| B2B vs D2C Order Differentiation | status not stated, demoed | [18:18](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1098s) |
+| B2B vs D2C Order Differentiation | generally available (roadmap [Manage Shopify B2B companies, catalogs, and pricing](../features/573342.md)), demoed | [18:18](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1098s) |
 | Cancel Order Action | status not stated, demoed | [19:02](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1142s) |
 | Order Status Synchronization | status not stated, demoed | [19:22](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1162s) |
 | Order Editing with Refunds | status not stated, demoed | [20:23](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1223s) |

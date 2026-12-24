@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.961Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -121,6 +121,7 @@ links:
     - video/WACQbAEVOJg
   posts:
     - post/olofsimren-com/3696
+    - post/olofsimren-com/4044
   guidelines: []
   changes:
     - change/bcapps/12322
@@ -144,7 +145,7 @@ coverage:
   learn: 11
   code: 7
   video: 2
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 20400
@@ -214,6 +215,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13560 [QM] Move Inventory: allow destination location for non-directed item](../../../changes/bcapps/13560.md) (code change): "Quality Management Move Inventory report now allows a destination location to be set"
 - [#14219 [QM] Copy template doesn't ignore target description anymore](../../../changes/bcapps/14219.md) (code change): "The Qlty. Inspection Copy Template report (20402) in Quality Management no longer ignores"
 - [Quality Management in Business Central Version 28](../../../posts/olofsimren-com/3696.md) (community post): "native Quality Management module for inspecting goods at purchase receipt"
+- [Business Central Case Study: Scaling Specialty Chemical Manufacturing at EFC Gases & Advanced Materials](../../../posts/olofsimren-com/4044.md) (community post): "Business Central was integrated with EFC's quality management software so that lot history"
 - [Introducing: Quality Management (2026 release wave 1)](../../../videos/m8-7-JKq4dc.md) (video): "quality inspection; item tracking; non-compliant items; test results; automatic triggering; inspection blocking"
 - [What's new in SCM: Overview (2026 release wave 2)](../../../videos/WACQbAEVOJg.md) (video): "quality management; routing; inventory put-away; machine center calendar; in-transit locations"
 

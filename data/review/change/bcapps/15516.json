@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15516",
+  "input_hash": "64a328130a8be5be81a4cf4181fc68a989d4a47b5de5aaa840581ca5254e7f38",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-24T01:03:18.311Z",
+  "issues": [
+    "Key point 5 implied the principal-mismatch warning is new; the description only says it gets its own telemetry event ID.",
+    "FlowField deprecation and obsolete page controls kept for compatibility support breaking=false."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025066,
+    "changes_in_call": 5
+  }
+}

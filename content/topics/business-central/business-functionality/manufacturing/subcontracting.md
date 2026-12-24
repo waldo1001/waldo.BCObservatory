@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -124,11 +124,18 @@ links:
     - change/bcapps/14510
     - change/bcapps/14539
     - change/bcapps/14645
+    - change/bcapps/14653
+    - change/bcapps/14787
     - change/bcapps/14844
     - change/bcapps/14847
+    - change/bcapps/14896
     - change/bcapps/14897
     - change/bcapps/14918
     - change/bcapps/14991
+    - change/bcapps/15158
+    - change/bcapps/15197
+    - change/bcapps/15510
+    - change/bcapps/8643
     - change/bcapps/8747
     - change/bcapps/8750
     - change/bcapps/8752
@@ -266,11 +273,18 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14510 [master][Subcontracting] Cannot delete an unposted receipt invoice while WIP remains at the subcontractor](../../../../changes/bcapps/14510.md) (code change): "Cannot delete an unposted receipt invoice while WIP remains"
 - [#14539 [Master]- Onward WIP shipment records the destination work center on the source operation's ledger entry](../../../../changes/bcapps/14539.md) (code change): "Fixes a subcontracting issue where posting an onward WIP shipment"
 - [#14645 [29.x][Subcontracting] Create Return includes components and WIP from unrelated purchase orders- #14502](../../../../changes/bcapps/14645.md) (code change): "Return transfer orders in subcontracting now correctly filter by purchase order number"
+- [#14653 [main] Bug 654803 [Subcontracting] Changing vendor unexpectedly resets the worksheet Due Date](../../../../changes/bcapps/14653.md) (code change): "Changing a vendor in a subcontracting worksheet no longer unexpectedly resets"
+- [#14787 [Backport 29.x] [Extensibility Request] [SCM] 2026-12-01](../../../../changes/bcapps/14787.md) (code change): "Also changes Subcontracting and Quality Management codeunits"
 - [#14844 Subcontracting: Skip subcontracting price calculation for routing lines without a work center](../../../../changes/bcapps/14844.md) (code change): "Subcontracting price calculation now skips routing lines without a work center"
 - [#14847 Subcontracting: Don't offer WIP transfer receipt lines for item charges](../../../../changes/bcapps/14847.md) (code change): "Item Charge Assignment in subcontracting no longer offers WIP transfer receipt lines"
+- [#14896 Subcontracting: Keep the purchase unit of measure when synchronizing component lines](../../../../changes/bcapps/14896.md) (code change): "Subcontracting: Keep the purchase unit of measure when synchronizing component lines"
 - [#14897 Subcontracting: Report component synchronization problems for every purchase order](../../../../changes/bcapps/14897.md) (code change): "component synchronization notifications now receive unique IDs"
 - [#14918 [MAIN]-Bug 660833 [Subcontracting] Create Return reports nothing to return when an open return order exists](../../../../changes/bcapps/14918.md) (code change): "Create Return reports nothing to return when an open return order exists"
 - [#14991 [29.x]-Bug 660833 [Subcontracting] Create Return reports nothing to return when an open return order exists](../../../../changes/bcapps/14991.md) (code change): "Create Return previously reported nothing to return if an open return order already existed"
+- [#15158 [29.x][Subcontracting] Cannot delete an unposted receipt invoice while WIP remains at the subcontractor](../../../../changes/bcapps/15158.md) (code change): "Cannot delete an unposted receipt invoice while WIP remains"
+- [#15197 Expose subcontractor lookup event to extensions](../../../../changes/bcapps/15197.md) (code change): "Expose subcontractor lookup event to extensions"
+- [#15510 Bug 659213: [Subcontracting] Transfer order to subcontractor doesn't apply the SKU Flushing Method on Prod. Order Components](../../../../changes/bcapps/15510.md) (code change): "Transfer order to subcontractor doesn't apply the SKU Flushing Method on Prod. Order Components"
+- [#8643 Fix Subcontracting feature flag handler ObsoleteReason](../../../../changes/bcapps/8643.md) (code change): "The Subcontracting feature flag handler's obsolete messages are clarified"
 - [#8747 [Subcontracting] Disable "WIP Item Transfer" for Machine Center](../../../../changes/bcapps/8747.md) (code change): "Transfer WIP Item field on routing lines is now restricted"
 - [#8750 [Bug Fix] #638688: Suppress availability warning for Transfer WIP Item lines](../../../../changes/bcapps/8750.md) (code change): "WIP items are intermediate goods managed by subcontracting"
 - [#8752 [Bug Fix] #638531: Disable Open TO from PO actions on non-subcontracting lines](../../../../changes/bcapps/8752.md) (code change): "Open TO from PO actions on subcontracting purchase order lines"

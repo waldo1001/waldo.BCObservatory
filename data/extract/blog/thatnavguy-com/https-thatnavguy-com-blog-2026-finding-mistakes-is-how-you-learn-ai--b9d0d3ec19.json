@@ -13,7 +13,6 @@
     "Errors reveal gaps in instructions, assumptions, or understanding that need correction"
   ],
   "systems": [
-    "copilot",
     "development"
   ],
   "topics": [
@@ -23,12 +22,7 @@
     "quality assurance",
     "testing methodology"
   ],
-  "objects": [
-    {
-      "type": "codeunit",
-      "name": "AL test codeunit"
-    }
-  ],
+  "objects": [],
   "features": [
     "AI agent testing",
     "output verification",

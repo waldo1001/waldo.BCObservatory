@@ -19,7 +19,7 @@ review:
   at: "2026-11-01T00:19:38.845Z"
   flags: []
 generated:
-  at: "2026-11-30T14:55:02.403Z"
+  at: "2026-12-24T01:00:25.978Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -96,28 +96,28 @@ chapters:
     title: Closing
 features:
   - name: Copilot Chat
-    status: ga
+    status: preview
     t: 0
     verified: false
     status_source: roadmap
     roadmap_ids:
       - "573362"
   - name: Multi-Turn Conversations
-    status: ga
+    status: preview
     t: 34
     verified: false
     status_source: roadmap
     roadmap_ids:
       - "573362"
   - name: Business Data Search Across Customizations
-    status: ga
+    status: preview
     t: 21
     verified: false
     status_source: roadmap
     roadmap_ids:
       - "573362"
   - name: Permission-Based Data Filtering
-    status: ga
+    status: preview
     t: 47
     verified: false
     status_source: roadmap
@@ -174,10 +174,10 @@ The video shows Copilot keeping context across several questions, so follow-ups 
 
 | Feature | Status | At |
 |---|---|---|
-| Copilot Chat | generally available (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [0:00](https://www.youtube.com/watch?v=wBx8TkIHJ04&t=0s) |
-| Multi-Turn Conversations | generally available (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [0:34](https://www.youtube.com/watch?v=wBx8TkIHJ04&t=34s) |
-| Business Data Search Across Customizations | generally available (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [0:21](https://www.youtube.com/watch?v=wBx8TkIHJ04&t=21s) |
-| Permission-Based Data Filtering | generally available (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)) | [0:47](https://www.youtube.com/watch?v=wBx8TkIHJ04&t=47s) |
+| Copilot Chat | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [0:00](https://www.youtube.com/watch?v=wBx8TkIHJ04&t=0s) |
+| Multi-Turn Conversations | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [0:34](https://www.youtube.com/watch?v=wBx8TkIHJ04&t=34s) |
+| Business Data Search Across Customizations | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [0:21](https://www.youtube.com/watch?v=wBx8TkIHJ04&t=21s) |
+| Permission-Based Data Filtering | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)) | [0:47](https://www.youtube.com/watch?v=wBx8TkIHJ04&t=47s) |
 
 A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 

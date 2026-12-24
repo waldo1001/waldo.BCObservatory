@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/15699",
+  "input_hash": "7ac69ad42a35e8c20542586d6f14a8b898143ae8df586b409d15476f5edb1285",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-24T01:03:18.311Z",
+  "issues": [
+    "The summary mentioned only the AI Consumption page; the Next month fix also covers both agent-consumption pages."
+  ],
+  "applied": [
+    "summary rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025066,
+    "changes_in_call": 5
+  }
+}

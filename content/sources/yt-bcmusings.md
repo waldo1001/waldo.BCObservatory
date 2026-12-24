@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T00:11:52.399Z"
+  at: "2026-12-24T00:12:12.002Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 14e5459a56eee836f1f930537a7eeaac7dbdff76436964b77997538650c5bd23
@@ -184,7 +184,7 @@ Items per quarter, oldest first:
 ## Roadmap features it demonstrates
 
 - [Cross-environment Master Data Management](../features/573613.md): Finance, in preview, GA 2027-01, 1 video
-- [Enable Microsoft Copilot chat experience](../features/573362.md): Copilot and agents, generally available, GA 2026-10, 1 video
+- [Enable Microsoft Copilot chat experience](../features/573362.md): Copilot and agents, in preview, GA 2027-01, 1 video
 - [Envision and design AI agents in Business Central](../features/578068.md): Copilot and agents, in preview, GA 2027-04, 1 video
 - [Fill forms faster with Autofill - Auto paste](../features/579980.md): Copilot and agents, in preview, GA 2027-04, 1 video
 - [Improve purchase order matching in Payables Agent](../features/573380.md): Copilot and agents, generally available, GA 2026-10, 1 video

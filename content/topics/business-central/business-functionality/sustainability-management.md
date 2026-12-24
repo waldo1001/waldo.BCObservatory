@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.732Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -535,7 +535,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [End To End Sustainability Tracking and Reporting for SMBs](../../../videos/uan4dV9eVCA.md) (video): "End To End Sustainability Tracking and Reporting for SMBs"
 - [What's New in Sustainability: Measure All Gasses as Carbon Equivalents (2025 release wave 2)](../../../videos/UKVp28M5TtU.md) (video): "Measure All Gasses as Carbon Equivalents carbon equivalents; emission factors; sustainability setup"
 - [What's new in Sustainability: EUDR Certificate Capture (2026 release wave 2)](../../../videos/WZUQ9X26MLo.md) (video): "EUDR Certificate Capture; item tracking; deforestation regulation"
-- [What's New in Sustainability: Sustainability Journals Approval (2025 release wave 2)](../../../videos/XYr0xwgpomA.md) (video): "sustainability journal approval; approval workflow; compliance reporting"
+- [What's New in Sustainability: Sustainability Journals Approval (2025 release wave 2)](../../../videos/XYr0xwgpomA.md) (video): "Sustainability journal approval; approval workflow; compliance reporting"
 
 ## Business Central pages and reports
 

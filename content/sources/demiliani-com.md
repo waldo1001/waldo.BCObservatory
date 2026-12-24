@@ -2,7 +2,7 @@
 id: source/demiliani-com
 type: source
 title: Stefano Demiliani
-summary: "Stefano Demiliani (MVP): 107 posts in the knowledge base, 2025-04-07 to 2026-12-22, mostly about development, platform, integration."
+summary: "Stefano Demiliani (MVP): 108 posts in the knowledge base, 2025-04-07 to 2026-12-23, mostly about development, platform, integration."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T00:11:52.399Z"
+  at: "2026-12-24T00:12:12.002Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 01cf97c31ac2ffea98f1068c2651357c3b2072d3e4a20cc6d667d93708601a98
+  input_hash: a1c7956a7b714de8f8471b1eba4fd38f0716dcbf8d0cc99d4f1c4f5c48c16176
 evidence:
   - kind: blog
     url: https://demiliani.com
@@ -140,6 +140,7 @@ links:
     - post/demiliani-com/17843
     - post/demiliani-com/17867
     - post/demiliani-com/17894
+    - post/demiliani-com/17940
   guidelines: []
 source_id: demiliani-com
 kind: blog
@@ -147,18 +148,18 @@ url: https://demiliani.com
 author: Stefano Demiliani
 mvp: true
 full_text: false
-item_count: 107
+item_count: 108
 footprint:
   systems:
     - id: development
-      weight: 84
+      weight: 85
     - id: platform
-      weight: 80
+      weight: 81
     - id: integration
-      weight: 77
-    - id: administration
-      weight: 53
+      weight: 78
     - id: copilot
+      weight: 55
+    - id: administration
       weight: 53
     - id: purchasing
       weight: 3
@@ -170,7 +171,7 @@ footprint:
     - id: al development
       weight: 11
     - id: ai agents
-      weight: 8
+      weight: 9
     - id: agents
       weight: 7
     - id: azure logic apps
@@ -210,12 +211,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2025-04-07"
-last_item: "2026-12-22"
+last_item: "2026-12-23"
 ---
 
 # Stefano Demiliani
 
-> Stefano Demiliani (MVP): 107 posts in the knowledge base, 2025-04-07 to 2026-12-22, mostly about development, platform, integration.
+> Stefano Demiliani (MVP): 108 posts in the knowledge base, 2025-04-07 to 2026-12-23, mostly about development, platform, integration.
 
 [https://demiliani.com](https://demiliani.com) · blog · tier community
 
@@ -223,11 +224,11 @@ last_item: "2026-12-22"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (84) | security (15) | api API v2.0 (1) |
-| platform (80) | performance (13) | api Dynamics 365 Business Central connector (1) |
-| integration (77) | al development (11) | codeunit Agent (1) |
-| administration (53) | ai agents (8) | codeunit AOAI Chat Completion Params (1) |
-| copilot (53) | agents (7) | codeunit AOAI Chat Messages (1) |
+| development (85) | security (15) | api API v2.0 (1) |
+| platform (81) | performance (13) | api Dynamics 365 Business Central connector (1) |
+| integration (78) | al development (11) | codeunit Agent (1) |
+| copilot (55) | ai agents (9) | codeunit AOAI Chat Completion Params (1) |
+| administration (53) | agents (7) | codeunit AOAI Chat Messages (1) |
 | purchasing (3) | azure logic apps (7) | codeunit AOAI Operation Response (1) |
 |  | on-premises (7) | codeunit AOAI Token (1) |
 |  | automation (6) | codeunit AzureOpenAI (1) |
@@ -246,10 +247,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ************* 13
 - 2026-Q2: ************* 13
 - 2026-Q3: ***************** 17
-- 2026-Q4: ******************** 20
+- 2026-Q4: ********************* 21
 
 ## Most recent
 
+- [Copilots & Agents for BC #9: The conference is over. The learning isn’t.](../posts/demiliani-com/17940.md) (2026-12-23)
 - [Copilots & Agents for BC #8: who’s in charge here?](../posts/demiliani-com/17894.md) (2026-12-22)
 - [Skills over MCP: shipping agent know-how with your tools.](../posts/demiliani-com/17867.md) (2026-12-21)
 - [Dynamics 365 Business Central: sharing packaged resources between apps in AL.](../posts/demiliani-com/17843.md) (2026-12-18)
@@ -269,6 +271,5 @@ Items per quarter, oldest first:
 - [Me @ Directions EMEA 2026](../posts/demiliani-com/17508.md) (2026-10-21)
 - [Securing your Azure Storage Account: a guide to enabling Business Central-only access using Network Security Perimeter (part2) – now with Service Tags.](../posts/demiliani-com/17492.md) (2026-10-13)
 - [End of .NET 8 support and what it means for Dynamics 365 Business Central on-prem.](../posts/demiliani-com/17480.md) (2026-10-12)
-- [Dynamics 365 Business Central license keys: what changes from version 28.](../posts/demiliani-com/17470.md) (2026-10-05)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T00:54:12.810Z"
+  at: "2026-12-24T00:55:31.519Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: db23c8f112aaaeed9edb47696c6257643e85f4c57faec0a6372c16203066d73c
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Layers/W1/BaseApp/Warehouse/RoleCenters/Warehouse.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Layers/W1/BaseApp/Warehouse/RoleCenters/Warehouse.Profile.al
     title: src/Layers/W1/BaseApp/Warehouse/RoleCenters/Warehouse.Profile.al (releases/29.x)
     date: null
-    commit: 51c441815489a421b9faeddf5a5dfbcfb01a5000
+    commit: 0a758ff58aab22c0f4c145f1e7877a56dd11adb7
     t: null
     quote: null
 links:
@@ -83,7 +83,7 @@ relations:
 
 > Profile "WAREHOUSE" in Base Application (Microsoft.Warehouse.RoleCenters). Present since at least BC23, still in BC30, changed in BC25.
 
-Base Application · Microsoft.Warehouse.RoleCenters · captioned "Inventory and Warehouse" · BC23-30 · [source at 51c44181](https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Layers/W1/BaseApp/Warehouse/RoleCenters/Warehouse.Profile.al) · facts from BC29
+Base Application · Microsoft.Warehouse.RoleCenters · captioned "Inventory and Warehouse" · BC23-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Layers/W1/BaseApp/Warehouse/RoleCenters/Warehouse.Profile.al) · facts from BC29
 
 ## Properties
 

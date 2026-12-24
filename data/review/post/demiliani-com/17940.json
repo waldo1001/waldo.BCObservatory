@@ -1,0 +1,22 @@
+{
+  "item_id": "blog/demiliani-com/17940",
+  "input_hash": "822ce19fc601af5aae2842d89677f600b8bd935e6ec3f699dc91da5847b3cee7",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-24T01:03:00.052Z",
+  "issues": [
+    "Key point 3 wrongly says SignalR connects the web app to Business Central; in the post SignalR carries responses from the .NET backend to the browser, and the AL control add-in is what surfaces the app in BC.",
+    "Summary, quote, objects, features and systems are supported."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.039058,
+    "posts_in_call": 4
+  }
+}

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.121Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -79,6 +79,7 @@ links:
     - change/bcapps/12322
     - change/bcapps/13104
     - change/bcapps/13429
+    - change/bcapps/14787
 learn_toc_path:
   - Business functionality
   - Quality management
@@ -141,6 +142,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12322 [QM] Destination bin code is now visible and usable for the user](../../../../changes/bcapps/12322.md) (code change): "destination bin code is now visible and usable for the user"
 - [#13104 update tests and enable them](../../../../changes/bcapps/13104.md) (code change): "Quality Result Condition Mgmt. and the Qlty. Inspection Result table is also revised"
 - [#13429 [Quality Management] Receiving setup guide: don't offer the warehouse receipt Create trigger](../../../../changes/bcapps/13429.md) (code change): "The Receiving setup guide now prevents creating Quality Management rules with unsupported warehouse receipt triggers"
+- [#14787 [Backport 29.x] [Extensibility Request] [SCM] 2026-12-01](../../../../changes/bcapps/14787.md) (code change): "adding extensibility points in Base Application objects"
 - [Quality Management in Business Central Version 28](../../../../posts/olofsimren-com/3696.md) (community post): "Inspection templates hold user-defined test codes with value types"
 
 ## Business Central pages and reports

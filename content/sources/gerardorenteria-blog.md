@@ -2,7 +2,7 @@
 id: source/gerardorenteria-blog
 type: source
 title: Gerardo Renteria
-summary: "Gerardo Renteria: 82 posts in the knowledge base, 2025-04-11 to 2026-12-01, mostly about development, finance, administration."
+summary: "Gerardo Renteria: 83 posts in the knowledge base, 2025-04-11 to 2026-12-23, mostly about development, administration, finance."
 tier: community
 language: es
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:12:29.038Z"
+  at: "2026-12-24T00:12:12.002Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 1bf5a8466d37b9db14137fdf15ea6bbef8f1184ac0bba09e5929e6ccabfa08f4
+  input_hash: 9cf8dddcfc9524eae087cf7ba49df9018796edfe210358aed7754eae7b1a0143
 evidence:
   - kind: blog
     url: https://gerardorenteria.blog
@@ -115,6 +115,7 @@ links:
     - post/gerardorenteria-blog/1968
     - post/gerardorenteria-blog/15515
     - post/gerardorenteria-blog/15686
+    - post/gerardorenteria-blog/15691
   guidelines: []
 source_id: gerardorenteria-blog
 kind: blog
@@ -122,15 +123,15 @@ url: https://gerardorenteria.blog
 author: Gerardo Renteria
 mvp: false
 full_text: false
-item_count: 82
+item_count: 83
 footprint:
   systems:
     - id: development
-      weight: 89
+      weight: 90
+    - id: administration
+      weight: 33
     - id: finance
       weight: 32
-    - id: administration
-      weight: 31
     - id: copilot
       weight: 27
     - id: platform
@@ -185,12 +186,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2025-04-11"
-last_item: "2026-12-01"
+last_item: "2026-12-23"
 ---
 
 # Gerardo Renteria
 
-> Gerardo Renteria: 82 posts in the knowledge base, 2025-04-11 to 2026-12-01, mostly about development, finance, administration.
+> Gerardo Renteria: 83 posts in the knowledge base, 2025-04-11 to 2026-12-23, mostly about development, administration, finance.
 
 [https://gerardorenteria.blog](https://gerardorenteria.blog) · blog · tier community
 
@@ -198,9 +199,9 @@ last_item: "2026-12-01"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (89) | feature requests (16) | codeunit MyCodeunit (2) |
-| finance (32) | al development (13) | codeunit MyCodeunitTests (2) |
-| administration (31) | localization (13) | other Item Ledger Entry (2) |
+| development (90) | feature requests (16) | codeunit MyCodeunit (2) |
+| administration (33) | al development (13) | codeunit MyCodeunitTests (2) |
+| finance (32) | localization (13) | other Item Ledger Entry (2) |
 | copilot (27) | copilot (10) | other Value Entry (2) |
 | platform (25) | user experience (10) | page Customer Card (2) |
 | sales (24) | cumulative updates (9) | table Vendor Ledger Entries (2) |
@@ -221,10 +222,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ************* 13
 - 2026-Q2: *********** 11
 - 2026-Q3: ********** 10
-- 2026-Q4: ******* 7
+- 2026-Q4: ******** 8
 
 ## Most recent
 
+- [📝 Why Changed? Capturing the reason behind a setup change in Business Central](../posts/gerardorenteria-blog/15691.md) (2026-12-23)
 - [New Application Ideas of Dynamics 365 Business Central (2026 NOV)](../posts/gerardorenteria-blog/15686.md) (2026-12-01)
 - [🌍 Amount Conversion to Favorite Currencies in Business Central](../posts/gerardorenteria-blog/15515.md) (2026-11-15)
 - [Visual Studio Code – versions](../posts/gerardorenteria-blog/1968.md) (2026-11-11)
@@ -244,6 +246,5 @@ Items per quarter, oldest first:
 - [New Application Ideas of Dynamics 365 Business Central (2026 JUN)](../posts/gerardorenteria-blog/14979.md) (2026-07-07)
 - [💸The answer is the expensive part: controlling output tokens](../posts/gerardorenteria-blog/14894.md) (2026-06-21)
 - [World Cup in Business Central: predictions and results ⚽🥅](../posts/gerardorenteria-blog/14816.md) (2026-06-11)
-- [🪶 How to slim down the prompt and spend fewer credits in Github Copilot](../posts/gerardorenteria-blog/14730.md) (2026-06-04)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

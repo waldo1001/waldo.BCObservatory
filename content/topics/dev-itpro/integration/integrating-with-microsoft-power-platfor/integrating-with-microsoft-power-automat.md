@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:25:03.316Z"
   flags: []
 generated:
-  at: "2026-12-23T01:03:45.974Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -72,7 +72,6 @@ links:
     - post/aardvarklabs-blog/3579
     - post/aardvarklabs-blog/3631
     - post/aardvarklabs-blog/3704
-    - post/demiliani-com/17894
     - post/yzhums-com/61951
     - post/yzhums-com/63749
     - post/yzhums-com/63762
@@ -91,7 +90,7 @@ coverage:
   learn: 5
   code: 0
   video: 2
-  blog: 8
+  blog: 7
   guideline: 0
 bc_forms: []
 member_hash: d83985e3f53052e05e48c65c878b806990be809f7b8b581f42a7ef7809a3e59f
@@ -136,7 +135,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Creating a Low-Cost RFID System with Business Central and Power Automate](../../../../posts/aardvarklabs-blog/3579.md) (community post): "Power Automate sits in the middle so the device avoids OAuth; its HTTP trigger"
 - [Using Power Automate for Business Central SFTP](../../../../posts/aardvarklabs-blog/3631.md) (community post): "Use Power Automate to retrieve SFTP files and post them to Business Central"
 - [Push Documents from Business Central to SFTP via Power Automate](../../../../posts/aardvarklabs-blog/3704.md) (community post): "Power Automate listens for the business event, retrieves the file and metadata"
-- [Copilots & Agents for BC #8: who’s in charge here?](../../../../posts/demiliani-com/17894.md) (community post): "Azure Logic Apps Agent Loop manages handoffs between multiple specialized agents"
 - [Dynamics 365 Business Central: How to disable/hide Power Automate action group for all users](../../../../posts/yzhums-com/61951.md) (community post): "Power Automate Automate action group was introduced in BC20 on all pages"
 - [Dynamics 365 Business Central Blog Series: Integrate Business Central with OneDrive](../../../../posts/yzhums-com/63749.md) (community post): "Power Automate offers no-code solutions to synchronize files and data between OneDrive and Business Central"
 - [Dynamics 365 Business Central Blog Series: Import and Export data](../../../../posts/yzhums-com/63762.md) (community post): "Power Automate flows allow no-code data transfer between Business Central, CSV files, Google Sheets, and OneDrive"

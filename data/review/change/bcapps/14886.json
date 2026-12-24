@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/14886",
+  "input_hash": "58acf9384500f83cb287cc42acf0d3af079dbe50bc71a73e53a7f2edd1a56872",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-24T01:03:18.311Z",
+  "issues": [
+    "Accurate. It leaves out the return order variant and the sequential credit memo failure fix, but nothing it says is wrong."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025066,
+    "changes_in_call": 5
+  }
+}

@@ -21,7 +21,7 @@ review:
   at: "2026-10-07T22:49:05.377Z"
   flags: []
 generated:
-  at: "2026-11-18T00:53:46.429Z"
+  at: "2026-12-24T01:00:25.978Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -81,6 +81,7 @@ links:
   learn: []
   objects: []
   features:
+    - feature/573612
     - feature/576881
   topics: []
   localizations: []
@@ -141,17 +142,17 @@ features:
     verified: false
     status_source: video
   - name: Self-Billing Invoice Report Selection
-    status: ga
+    status: unclear
     t: 186
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "576881"
+    status_source: video
   - name: Electronic Invoicing for Self-Billing
-    status: announced
+    status: preview
     t: 410
     verified: true
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573612"
 objects_mentioned:
   - report self-billing invoice
 quotes:
@@ -213,8 +214,8 @@ The video walks through setup and then demos it: the vendor card, a purchase inv
 | Self-Billing Invoices | generally available (roadmap [Use self-billed invoices](../features/576881.md)), demoed | [0:07](https://www.youtube.com/watch?v=8VRtBLNAOiI&t=7s) |  |
 | Self-Billing Agreement Field on Vendor Card | generally available (roadmap [Use self-billed invoices](../features/576881.md)), demoed | [2:07](https://www.youtube.com/watch?v=8VRtBLNAOiI&t=127s) |  |
 | Posted Self-Billing Invoice Number Series | status not stated, demoed | [2:24](https://www.youtube.com/watch?v=8VRtBLNAOiI&t=144s) |  |
-| Self-Billing Invoice Report Selection | generally available (roadmap [Use self-billed invoices](../features/576881.md)), demoed | [3:06](https://www.youtube.com/watch?v=8VRtBLNAOiI&t=186s) |  |
-| Electronic Invoicing for Self-Billing | announced | [6:50](https://www.youtube.com/watch?v=8VRtBLNAOiI&t=410s) | "this is something what we plan to deliver uh next release because first we want to get the feedback" ([7:07](https://www.youtube.com/watch?v=8VRtBLNAOiI&t=427s)) |
+| Self-Billing Invoice Report Selection | status not stated, demoed | [3:06](https://www.youtube.com/watch?v=8VRtBLNAOiI&t=186s) |  |
+| Electronic Invoicing for Self-Billing | preview (roadmap [Self-billing enablement](../features/573612.md)) | [6:50](https://www.youtube.com/watch?v=8VRtBLNAOiI&t=410s) | "this is something what we plan to deliver uh next release because first we want to get the feedback" ([7:07](https://www.youtube.com/watch?v=8VRtBLNAOiI&t=427s)) |
 
 A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 

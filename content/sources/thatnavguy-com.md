@@ -2,7 +2,7 @@
 id: source/thatnavguy-com
 type: source
 title: That NAV Guy
-summary: "That NAV Guy (Teddy Herryanto, MVP): 77 posts in the knowledge base, 2025-04-11 to 2026-11-13, mostly about development, administration, platform."
+summary: "That NAV Guy (Teddy Herryanto, MVP): 78 posts in the knowledge base, 2025-04-11 to 2026-12-23, mostly about development, administration, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-15T00:17:15.357Z"
+  at: "2026-12-24T00:12:12.002Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 09774c56d7bb1eb13ef93e7752e35d1b11d07d2e8cfd73e73bba8b31a89c7e20
+  input_hash: 2d1f29a7c92c89744faf40d324e0c611f74cca74ba6ead039429cb085f6855cf
 evidence:
   - kind: blog
     url: https://thatnavguy.com
@@ -110,6 +110,7 @@ links:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-introducing-bc-mission-control--6418abfaea
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-88-extract-apps-from-docker-container--81ac3df1ac
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-finding-mistakes-is-how-you-learn-ai--b9d0d3ec19
   guidelines: []
 source_id: thatnavguy-com
 kind: blog
@@ -117,11 +118,11 @@ url: https://thatnavguy.com
 author: Teddy Herryanto
 mvp: true
 full_text: false
-item_count: 77
+item_count: 78
 footprint:
   systems:
     - id: development
-      weight: 76
+      weight: 78
     - id: administration
       weight: 30
     - id: platform
@@ -180,12 +181,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2025-04-11"
-last_item: "2026-11-13"
+last_item: "2026-12-23"
 ---
 
 # That NAV Guy
 
-> That NAV Guy (Teddy Herryanto, MVP): 77 posts in the knowledge base, 2025-04-11 to 2026-11-13, mostly about development, administration, platform.
+> That NAV Guy (Teddy Herryanto, MVP): 78 posts in the knowledge base, 2025-04-11 to 2026-12-23, mostly about development, administration, platform.
 
 [https://thatnavguy.com](https://thatnavguy.com) · blog · tier community
 
@@ -193,7 +194,7 @@ last_item: "2026-11-13"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (76) | al development (22) | table Sales Header (4) |
+| development (78) | al development (22) | table Sales Header (4) |
 | administration (30) | user experience (9) | table Sales Invoice Header (3) |
 | platform (26) | extensions (7) | table Item (2) |
 | integration (12) | best practices (6) | table Sales Line (2) |
@@ -216,10 +217,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ******* 7
 - 2026-Q2: *********** 11
 - 2026-Q3: ********** 10
-- 2026-Q4: ******** 8
+- 2026-Q4: ********* 9
 
 ## Most recent
 
+- [Finding the Mistakes Is How You Learn AI](../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-finding-mistakes-is-how-you-learn-ai--b9d0d3ec19.md) (2026-12-23)
 - [BC Friday Tips #88 Extract Apps from a Docker Container](../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-88-extract-apps-from-docker-container--81ac3df1ac.md) (2026-11-13)
 - [BC Friday Tips #87 Check for Microsoft Apps on AppSource](../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88.md) (2026-11-06)
 - [Introducing BC Mission Control](../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-introducing-bc-mission-control--6418abfaea.md) (2026-11-04)
@@ -239,6 +241,5 @@ Items per quarter, oldest first:
 - [BC Friday Tips #76 Barcode Fonts in RDL Reports](../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-76-barcode-fonts-in-rdl--2785e5dd8e.md) (2026-07-24)
 - [BC Friday Tips #75 Dynamics BC Excel Reports](../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-75-dynamics-bc-excel-reports--cd3c716212.md) (2026-07-17)
 - [BC Friday Tips #74 Copy Document and Custom Field](../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-74-copy-document--70de705561.md) (2026-06-26)
-- [BC Tech Days 2026](../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-tech-days-2026--908b4ceb5d.md) (2026-06-12)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

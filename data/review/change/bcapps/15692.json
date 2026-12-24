@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15692",
+  "input_hash": "3a612b12f5cff56e5d300d6f31579d3fdbefade8931786efaae70cd0b4b54fb5",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-24T01:03:18.311Z",
+  "issues": [
+    "Backport of the same fix to 29.x; the content matches the title and files."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025066,
+    "changes_in_call": 5
+  }
+}

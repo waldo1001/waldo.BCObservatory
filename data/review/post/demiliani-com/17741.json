@@ -1,22 +1,22 @@
 {
   "item_id": "blog/demiliani-com/17741",
-  "input_hash": "854b02a05a4b08a82cf7256fa8a2892e867b3818f044a33fe13a184f90613fb4",
+  "input_hash": "da3aafcf8aa0611162d15e33edfe9415e4709d3ac143960d6ed5acb39af8f162",
   "verdict": "fix",
   "by": "opus",
-  "at": "2026-12-23T01:01:50.176Z",
+  "at": "2026-12-24T01:02:51.691Z",
   "issues": [
-    "The listed object, the MCP server, is a standard Business Central service and not an AL object the post names, so it is dropped.",
-    "Summary, key points, systems and features match the series hub post."
+    "The summary calls it an eight-part series, but the post says part 1 of 9 with nine chapters. Only the title mentions eight agents.",
+    "Key points, features, systems and the quote are supported."
   ],
   "applied": [
-    "dropped 1 object(s)"
+    "summary rewritten"
   ],
   "rejected_edits": [],
   "prompt_version": 1,
   "llm": {
     "model": "claude-opus-5-5",
     "cached": false,
-    "cost_usd": 0.042145,
-    "posts_in_call": 3
+    "cost_usd": 0.038782,
+    "posts_in_call": 2
   }
 }

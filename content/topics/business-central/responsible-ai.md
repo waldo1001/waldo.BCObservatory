@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T01:03:45.974Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -156,11 +156,8 @@ links:
     - post/bertverbeek-nl/1290
     - post/demiliani-com/17741
     - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-finding-mistakes-is-how-you-learn-ai--b9d0d3ec19
   guidelines: []
-  changes:
-    - change/bcapps/14540
-    - change/bcapps/14784
-    - change/bcapps/14848
 learn_toc_path:
   - Responsible AI
 toc_file: business-central/TOC.md
@@ -170,7 +167,7 @@ coverage:
   learn: 15
   code: 0
   video: 7
-  blog: 3
+  blog: 4
   guideline: 0
 bc_forms: []
 member_hash: dee924cf32bbd2c6aa7b572757816fe90f49498e6b1bee66071818cee41bd7e1
@@ -220,16 +217,14 @@ Start with the overview page "Responsible AI FAQs for Dynamics 365 Business Cent
 - [Responsible AI FAQ for summarize (preview)](https://learn.microsoft.com/dynamics365/business-central/faqs-summarize): Learn about the AI technology of summarize in Business Central, considerations, details about how AI is used, tested, evaluated, and limitations.
 - [Responsible AI FAQs for Dynamics 365 Business Central](https://learn.microsoft.com/dynamics365/business-central/responsible-ai-overview): Responsible AI FAQs provide information about the AI technology used in Business Central, along with key considerations and details about how the AI is used, how it was tested and evaluated, and any specific limitations.
 
-## Videos, posts and code changes
+## Videos and posts
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#14540 Add read-only troubleshooting session pages](../../changes/bcapps/14540.md) (code change): "saved AI troubleshooting sessions filtered by status, with the ability to show all sessions"
-- [#14784 [Payables Agent] Enable V2 preview for shared production tenant](../../changes/bcapps/14784.md) (code change): "No automatic V2 activation, schema changes, or permission modifications"
-- [#14848 Payables Agent V2: make Item References read-only for the agent](../../changes/bcapps/14848.md) (code change): "Task pass rate improved from 14% to 53% in full eval run"
 - [Agents in Business Central – part 6 – The conclusion](../../posts/bertverbeek-nl/1290.md) (community post): "Future agent-to-agent protocol support could combine BC robustness with better chat interfaces"
-- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../posts/demiliani-com/17741.md) (community post): "AI agents in BC must combine language understanding with business rules"
+- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../posts/demiliani-com/17741.md) (community post): "Agents need defined permissions: specify which data they read, what actions they take"
 - [Can an AI model be brainwashed?](../../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (community post): "AI models can be manipulated through training data or fine-tuning to exhibit hidden behaviors or biased outputs"
+- [Finding the Mistakes Is How You Learn AI](../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-finding-mistakes-is-how-you-learn-ai--b9d0d3ec19.md) (community post): "AI agents can produce technically correct results while missing actual business requirements"
 - [Business Central Under the Hood episode 4: How we built Copilot Chat in Business Central](../../videos/06vgkq2EXmA.md) (video): "jailbreak prevention; harmful input detection; llm evaluation"
 - [What's New: Item Substitution with Copilot (2024 release wave 2)](../../videos/bCIcq1zESKk.md) (video): "responsible ai; llm; embedding; product information"
 - [Microsoft presents: Behind the scenes of how we build the new Expense Agent](../../videos/cVfZoDwKYpI.md) (video): "agentic engineering; evaluation; llm testing; Offline Evaluation Methodology"

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:59.414Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -46,6 +46,7 @@ links:
     - video/W2yhU8eXT5w
   posts:
     - post/aardvarklabs-blog/3680
+    - post/demiliani-com/17940
     - post/gerardorenteria-blog/12801
     - post/jpearson-blog/1583
     - post/yzhums-com/70008
@@ -64,7 +65,7 @@ coverage:
   learn: 2
   code: 0
   video: 2
-  blog: 7
+  blog: 8
   guideline: 0
 bc_forms: []
 member_hash: 3d20b4404dfd3d105a8c3efeda9a8cb0aeb66c7a3cac01e9f0546de2b6c119f3
@@ -105,6 +106,7 @@ Then use the Control Add-in Style Guide when the add-in shows charts, maps, or t
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Step-by-Step Guide to Custom User Controls in Business Central](../../../../posts/aardvarklabs-blog/3680.md) (community post): "Custom user controls in Business Central use HTML, JavaScript, and AL to create bespoke UI components"
+- [Copilots & Agents for BC #9: The conference is over. The learning isn’t.](../../../../posts/demiliani-com/17940.md) (community post): "React and TypeScript UI with SignalR connects the web app to Business Central through an AL control add-in"
 - [📊 Mermaid Diagrams in Business Central: Dynamic Visual Intelligence 🎨](../../../../posts/gerardorenteria-blog/12801.md) (community post): "extension that turns live BC data into Mermaid.js diagrams such as flowcharts"
 - [Embed Visual Studio Code in Business Central](../../../../posts/jpearson-blog/1583.md) (community post): "Embedding Visual Studio Code's Monaco editor in a Business Central control add-in"
 - [Dynamics 365 Business Central: Add a Scan Barcode action and scan multiple/Continious scanning (Invoke barcode scanning programmatically from AL)](../../../../posts/yzhums-com/70008.md) (community post): "invoke barcode scanning programmatically from AL"

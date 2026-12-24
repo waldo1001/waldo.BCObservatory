@@ -12,7 +12,7 @@ review:
   at: "2026-11-28T01:08:02.450Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -460,14 +460,19 @@ links:
     - change/bcapps/13463
     - change/bcapps/13616
     - change/bcapps/13628
+    - change/bcapps/14065
     - change/bcapps/14105
     - change/bcapps/14138
     - change/bcapps/14225
     - change/bcapps/14429
     - change/bcapps/14608
     - change/bcapps/14771
+    - change/bcapps/14835
     - change/bcapps/14879
     - change/bcapps/14903
+    - change/bcapps/15050
+    - change/bcapps/15124
+    - change/bcapps/15127
     - change/bcapps/8959
     - change/bcapps/9044
     - change/bcapps/9084
@@ -673,14 +678,19 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13463 [29x] Add Maintenance Code field on purchase order subpage and purchase invoice subpage](../../../changes/bcapps/13463.md) (code change): "Maintenance Code field added to Purchase Order Subform"
 - [#13616 [main] but 657849 - Refactor TableRelation logic and disable validation for Bank Account fields in multiple table extensions](../../../changes/bcapps/13616.md) (code change): "SWIFT Code validation is made consistent across Czech localization by disabling table relation validation"
 - [#13628 [main] Bug 657281 [Drop Shipment] Your Reference, , Vendor Order No., and Vendor Shipment No. are blank on Posted Purchase Receipt Lines](../../../changes/bcapps/13628.md) (code change): "Drop shipment receipts now correctly populate Your Reference, Vendor Order No., and Vendor Shipment No."
+- [#14065 [Main]Decimal range error when reducing Direct Unit Cost on a purchase line linked to a foreign-currency project](../../../changes/bcapps/14065.md) (code change): "Fixes decimal overflow error in purchase line cost calculations for foreign-currency projects"
 - [#14105 [29.x]-Project Ledger Entry does not get the modified amount from Purchase Order Statistics if the Purchase line is of type G/L Account in the Spanish version.](../../../changes/bcapps/14105.md) (code change): "Purchase order G/L Account lines with projects now correctly pass"
 - [#14138 [MAIN] Fix undo of final subcontracting operation after earlier operation undo (Bug 653934)](../../../changes/bcapps/14138.md) (code change): "Fixed a bug where undoing the final subcontracting operation on a posted purchase receipt"
 - [#14225 [Master]-Purchase Credit Memo – "Get Return Shipment Lines" fails for Non-Inventory items with "corrective credit memo can only reverse the original posted invoice" error (regression from Bug 636861)](../../../changes/bcapps/14225.md) (code change): "Get Return Shipment Lines fails for Non-Inventory items with corrective credit memo error"
 - [#14429 [29.x]-Purchase Credit Memo – "Get Return Shipment Lines" fails for Non-Inventory items with "corrective credit memo can only reverse the original posted invoice" error (regression from Bug 636861)](../../../changes/bcapps/14429.md) (code change): "Get Return Shipment Lines on purchase credit memos works again for non-inventory items"
 - [#14608 [main] Purchase Line allows reservation of a Non-Inventory item (Reserve = Never) against a Prod. Order Component, leaving an orphan reservation entry that blocks Purchase Order posting](../../../changes/bcapps/14608.md) (code change): "Purchase line reservation validation now prevents reservations of non-inventory items"
 - [#14771 [Master]-Purchase Invoice Statistics Does Not Display Tax Jurisdictions When First Opened - Copy](../../../changes/bcapps/14771.md) (code change): "Purchase Invoice Statistics now shows tax jurisdictions when it is first opened"
+- [#14835 [Main] -Tax modifications under Purchase Statistics page are not kept in the Canadian version.](../../../changes/bcapps/14835.md) (code change): "In the Canadian version, a new purchase invoice with sales tax"
 - [#14879 Purchases: Restore order quantities when posting a corrective credit memo from the list](../../../changes/bcapps/14879.md) (code change): "Posting a corrective purchase credit memo from the Purchase Credit Memos list now properly restores order quantities"
 - [#14903 [master] Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount from Statistics when Prices Including VAT is enabled.](../../../changes/bcapps/14903.md) (code change): "Fixed incorrect recalculation of unit cost (LCY) when VAT amount is adjusted"
+- [#15050 [29.x][ALL-E] Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount from Statistics when Prices Including VAT is enabled.](../../../changes/bcapps/15050.md) (code change): "Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount"
+- [#15124 [master]Prevent Non-Inventory Purchase Lines from Reserving against Unrelated Production Components](../../../changes/bcapps/15124.md) (code change): "Purchase line reservation now validates the item's Reserve setting"
+- [#15127 [W1][Event Request] Codeunit 1313 "Correct Posted Purch. Invoice" - OnBeforeUpdatePurchaseOrderLinesFromCancelledInvoice](../../../changes/bcapps/15127.md) (code change): "purchase invoice correction, allowing subscribers to handle or modify the update logic"
 - [#8959 Deliverable 638799: Spend Requests in Base App](../../../changes/bcapps/8959.md) (code change): "purchase documents can reference a spend request number, which updates the request on posting"
 - [#9044 [Master] Contact email is no validated during creation purchase documents_New](../../../changes/bcapps/9044.md) (code change): "Contact email validation is restored during purchase document creation"
 - [#9084 Bug 640321: Blanket Purch. Order to Order drops extended text for later items](../../../changes/bcapps/9084.md) (code change): "Fixes a bug where extended text lines are dropped when converting blanket purchase orders"

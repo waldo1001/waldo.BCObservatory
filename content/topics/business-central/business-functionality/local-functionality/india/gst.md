@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:01:01.827Z"
   flags: []
 generated:
-  at: "2026-10-28T11:04:14.111Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -357,7 +357,6 @@ links:
   guidelines: []
   changes:
     - change/bcapps/10100
-    - change/bcapps/11154
     - change/bcapps/11648
     - change/bcapps/8935
     - change/bcapps/9199
@@ -495,7 +494,6 @@ Later pages cover compliance and period-end work: credit adjustments, GST liabil
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#10100 [Bug 644091] Separate B2B and B2C HSN summaries in GSTR-1 report](../../../../../changes/bcapps/10100.md) (code change): "The GSTR-1 report now handles B2B and B2C HSN summaries separately"
-- [#11154 Fix AL0254 compile error in Stock Register for Job Work report](../../../../../changes/bcapps/11154.md) (code change): "Stock Register for Job Work report in GST Subcontracting (IN) now compiles"
 - [#11648 [MAIN]: When receiving a payment from an SEZ (Special Economic Zone) customer under the "Without Payment of Duty" scenario, GST is being calculated incorrectly in the Bank Receipt Voucher in the Indian version.](../../../../../changes/bcapps/11648.md) (code change): "Fixed GST calculation for Special Economic Zone customers in Bank Receipt"
 - [#8935 [Main]-[Escalated] [Strategic] [BC-IN]Online: Performance issue in General journal line from June 17th 2026 - 2606170030006074](../../../../../changes/bcapps/8935.md) (code change): "Removed a redundant CurrPage.SaveRecord() call from 31 India journal and voucher page extensions in the GST"
 - [#9199 [Main]-Incident 21000001049308 : [BC-IN] Purchase invoice with a deferral schedule and Non-availment GST is not functioning correctly](../../../../../changes/bcapps/9199.md) (code change): "purchase invoice with Non-availment GST can now be posted when a default deferral template is configured"

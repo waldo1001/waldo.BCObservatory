@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:57.224Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -210,7 +210,9 @@ links:
     - change/bcapps/12098
     - change/bcapps/12370
     - change/bcapps/12986
+    - change/bcapps/14112
     - change/bcapps/14811
+    - change/bcapps/15331
     - change/bcapps/9067
     - change/bcapps/9122
     - change/bcapps/9123
@@ -367,7 +369,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12098 [29.X]-[Planning Worksheet] Production Copy to Req. Wksh fails because destination fields are missing](../../../../changes/bcapps/12098.md) (code change): "carrying out planning worksheet action messages for production"
 - [#12370 Guard removed Manufacturing Setup fields with CLEANSCHEMA30 preprocessor](../../../../changes/bcapps/12370.md) (code change): "Manufacturing Setup fields marked as removed in version 30.0"
 - [#12986 Fix Work Center field persistence when auto-save is disabled](../../../../changes/bcapps/12986.md) (code change): "Validation of Subcontractor No. now saves the record before refreshing the page"
+- [#14112 Slice 638981: Add default production order location to Manufacturing Setup](../../../../changes/bcapps/14112.md) (code change): "Manufacturing Setup gets a Default Location Code that fills in once on new"
 - [#14811 [main] Manufacturing – Changing Starting Date-Time on a Prod. Order Routing line fails with "The sum of setup, move and wait time exceeds the available time in the period" when Queue Time is set and Schedule Manually is enabled](../../../../changes/bcapps/14811.md) (code change): "queue time was set and manual scheduling was enabled"
+- [#15331 Skip production-order warning when Manufacturing Setup is missing](../../../../changes/bcapps/15331.md) (code change): "Skip production-order warning when Manufacturing Setup is missing"
 - [#9067 Production Definition Wizard - Implementation](../../../../changes/bcapps/9067.md) (code change): "New wizard pages and configuration fields added to Manufacturing Setup"
 - [#9122 Bug 641488: Add "Calendar Entries Available Until" FlowField to Work/Machine Center](../../../../changes/bcapps/9122.md) (code change): "new FlowField called Calendar Entries Available Until has been added to Work Center and Machine Center"
 - [#9123 Bug 641489: Show Next/Previous Operation No. on routing lines when Type = Parallel](../../../../changes/bcapps/9123.md) (code change): "Next Operation No. and Previous Operation No. fields on routing lines"

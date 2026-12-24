@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T01:03:45.974Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -84,10 +84,15 @@ links:
   guidelines: []
   changes:
     - change/bcapps/14218
-    - change/bcapps/14329
+    - change/bcapps/14498
     - change/bcapps/14540
-    - change/bcapps/14804
-    - change/bcapps/14848
+    - change/bcapps/14784
+    - change/bcapps/14795
+    - change/bcapps/14802
+    - change/bcapps/14829
+    - change/bcapps/15206
+    - change/bcapps/15321
+    - change/bcapps/15374
 learn_toc_path:
   - Copilot and agent capabilities
   - Manage Copilot and agent capabilities
@@ -146,10 +151,15 @@ Start with the configuration page, then read the data movement and Azure OpenAI 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#14218 Show notification only to super users in env. where copilot substitution suggestion was used](../../../changes/bcapps/14218.md) (code change): "notification about retired Copilot item substitution suggestions"
-- [#14329 Optimizing check for PA eligibility](../../../changes/bcapps/14329.md) (code change): "Speeds up opening the Purchase Invoice page and the agent runtime eligibility check"
-- [#14540 Add read-only troubleshooting session pages](../../../changes/bcapps/14540.md) (code change): "New read-only troubleshooting session pages in System Application let users search and review saved AI troubleshooting sessions"
-- [#14804 Bug 661559: [Expense Agent] Remove Preview badge from setup wizard](../../../changes/bcapps/14804.md) (code change): "Remove Preview badge from setup wizard affecting badge display"
-- [#14848 Payables Agent V2: make Item References read-only for the agent](../../../changes/bcapps/14848.md) (code change): "Payables Agent V2 profile now shows Item References as read-only"
+- [#14498 Return the saved description for accessible Agent Builder agents](../../../changes/bcapps/14498.md) (code change): "Agent Builder now returns the saved description for accessible agents after verifying"
+- [#14540 Add read-only troubleshooting session pages](../../../changes/bcapps/14540.md) (code change): "New read-only troubleshooting session pages in System Application let users search"
+- [#14784 [Payables Agent] Enable V2 preview for shared production tenant](../../../changes/bcapps/14784.md) (code change): "Payables Agent V2 preview opt-in now supports an additional shared production tenant"
+- [#14795 [AI Monetization 2.0] Migrate agent quota checks and consumption to AI consumption V2](../../../changes/bcapps/14795.md) (code change): "Agent quota checks, notifications and consumption reads now use AI Monetization V2"
+- [#14802 Bug 661109: [Expense Agent] Concurrent expense API creates deadlock on Expense Rule Violation: pre-insert ApplyRule(false, true) writes violations under blank Expense No.](../../../changes/bcapps/14802.md) (code change): "Expense Agent now uses read isolation for an IsEmpty check on Expense Rule Violation"
+- [#14829 [SOA] Respect review settings and remove Business Skills setup notification](../../../changes/bcapps/14829.md) (code change): "Sales Order Agent now respects review settings and removes Business Skills activation notification"
+- [#15206 [Agent] Uptake platform consumption summaries and quota APIs](../../../changes/bcapps/15206.md) (code change): "Agent consumption tracking adopts the platform's V2 APIs for summaries and quotas"
+- [#15321 Payables Agent review parity: feedback on agent-created purchase documents, V2 cues and review instructions](../../../changes/bcapps/15321.md) (code change): "Purchase Invoice and Purchase Credit Memo pages now display feedback actions for documents created by the Payables Agent"
+- [#15374 [SOA] Fix incoming email contact warnings and sender display](../../../changes/bcapps/15374.md) (code change): "Sales Order Agent incoming email review page now displays senders correctly"
 - [Agents in Business Central – part 4 – troubleshooting](../../../posts/bertverbeek-nl/1263.md) (community post): "troubleshoot Business Central agents when they don't behave as expected"
 - [BC Friday Tips #45 Hide Agents Icon](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-45-hide-agents-icon--83847372e0.md) (community post): "You can hide the Agents icon by going to Copilot & agent capabilities and deactivating Agents"
 - [Business Central 2025 wave 2 (BC27): Understand how each Copilot and agent capability is billed (Billing Type)](../../../posts/yzhums-com/67462.md) (community post): "Billing Type column on the Copilot and Agent Capabilities page"

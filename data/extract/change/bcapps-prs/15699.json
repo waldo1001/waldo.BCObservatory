@@ -6,7 +6,7 @@
   "systems_joined": [
     "copilot"
   ],
-  "summary": "Fixed AI Consumption page navigation to prevent advancing past the current month, recalculates totals on record refresh, and added permission tests to verify page access.",
+  "summary": "Next month navigation on the AI Consumption page and both agent-consumption pages no longer advances once the selected range starts in or reaches the current month. AI Consumption totals are now recalculated on every record refresh. New tests cover page access under the AI Consumption View permission set and the date navigation cases.",
   "key_points": [
     "Next month button now rejects advancement when date range starts in or after current month",
     "AI Consumption totals recalculate when the current record refreshes instead of using cached values",

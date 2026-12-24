@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15690",
+  "input_hash": "31ef15273b59d63a88c715bda5e350faf3460ce622e6d326ce7e397235c03325",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-24T01:03:18.311Z",
+  "issues": [
+    "Matches the bug title and the changed files; the fix is on main."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025066,
+    "changes_in_call": 5
+  }
+}

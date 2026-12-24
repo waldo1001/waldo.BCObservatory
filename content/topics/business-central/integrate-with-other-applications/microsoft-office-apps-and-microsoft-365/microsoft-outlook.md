@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.213Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -51,8 +51,7 @@ links:
   topics:
     - topic/business-central/integrate-with-other-applications/microsoft-office-apps-and-microsoft-365
   localizations: []
-  videos:
-    - video/_OClSlushOU
+  videos: []
   posts: []
   guidelines: []
 learn_toc_path:
@@ -65,7 +64,7 @@ children: []
 coverage:
   learn: 3
   code: 2
-  video: 1
+  video: 0
   blog: 0
   guideline: 0
 bc_forms:
@@ -105,12 +104,6 @@ For organizations that do not use Outlook, the Set Up Email assisted setup guide
 - [Get the Business Central Add-in for Outlook](https://learn.microsoft.com/dynamics365/business-central/admin-outlook): Learn how to download and install the Business Central add-in for Outlook for your own use, or deploy it to users and groups in your organization.
 - [Save Business Contacts to Microsoft Outlook](https://learn.microsoft.com/dynamics365/business-central/save-business-contacts-to-outlook): Learn how to synchronize Business Central contacts with Microsoft Outlook and Teams to streamline communication and access contact details effortlessly.
 - [Use Business Central Without Outlook](https://learn.microsoft.com/dynamics365/business-central/admin-no-outlook): If you don't have Outlook, you can't use Business Central as your business inbox in Outlook, but you can work in a browser or on your mobile device.
-
-## Videos and posts
-
-Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
-
-- [Work Seamlessly with Microsoft Outlook, Excel, and Teams](../../../../videos/_OClSlushOU.md) (video): "Business Central in Outlook; Email attachment linking to customer records"
 
 ## Business Central pages and reports
 

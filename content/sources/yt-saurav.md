@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-27T00:13:11.976Z"
+  at: "2026-12-24T00:12:12.002Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: c31bd4902dc051674dea968fa6271db804810d7d8f6c8ed767e01e886e0a8497
@@ -192,7 +192,7 @@ Items per quarter, oldest first:
 - [Administrators can turn SIFT indexes on/off](../features/573316.md): Governance and administration, generally available, GA 2026-10, 1 video
 - [Calculate withholding tax automatically in expense reports](../features/573304.md): Expense Agent, in preview, GA 2027-04, 1 video
 - [Developers can define indexes that span fields from a base table and its table extensions](../features/573315.md): Development, generally available, GA 2026-10, 1 video
-- [Enable Microsoft Copilot chat experience](../features/573362.md): Copilot and agents, generally available, GA 2026-10, 1 video
+- [Enable Microsoft Copilot chat experience](../features/573362.md): Copilot and agents, in preview, GA 2027-01, 1 video
 - [Evolve AL interfaces with default implementations](../features/573352.md): Development, generally available, GA 2026-10, 1 video
 - [Faster data loading with improved data model for table extensions](../features/573332.md): Service and platform, generally available, GA 2026-10, 1 video
 - [Restrict global symbol resolution to a minor version](../features/573357.md): Development, generally available, GA 2026-10, 1 video

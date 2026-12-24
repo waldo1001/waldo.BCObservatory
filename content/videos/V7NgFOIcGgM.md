@@ -22,7 +22,7 @@ review:
   at: "2026-10-07T22:45:27.294Z"
   flags: []
 generated:
-  at: "2026-11-30T14:55:02.403Z"
+  at: "2026-12-24T01:00:25.978Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -117,7 +117,7 @@ chapters:
     title: "Q&A: Feedback and closing remarks"
 features:
   - name: Microsoft Copilot Chat in Business Central
-    status: ga
+    status: preview
     t: 5
     verified: false
     status_source: roadmap
@@ -154,7 +154,7 @@ features:
     verified: false
     status_source: video
   - name: Copilot and Agent Capabilities Control
-    status: ga
+    status: preview
     t: 623
     verified: false
     status_source: roadmap
@@ -263,14 +263,14 @@ The second half explains how Copilot works: intent detection from conversation h
 
 | Feature | Status | At |
 |---|---|---|
-| Microsoft Copilot Chat in Business Central | generally available (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [0:05](https://www.youtube.com/watch?v=V7NgFOIcGgM&t=5s) |
+| Microsoft Copilot Chat in Business Central | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [0:05](https://www.youtube.com/watch?v=V7NgFOIcGgM&t=5s) |
 | Business Central Tools | status not stated, demoed | [7:09](https://www.youtube.com/watch?v=V7NgFOIcGgM&t=429s) |
 | Agentic Loop | status not stated, demoed | [6:37](https://www.youtube.com/watch?v=V7NgFOIcGgM&t=397s) |
 | Intent Detection | status not stated | [6:26](https://www.youtube.com/watch?v=V7NgFOIcGgM&t=386s) |
 | Multi-source Data Integration | status not stated, demoed | [7:09](https://www.youtube.com/watch?v=V7NgFOIcGgM&t=429s) |
 | Citations and Verification | status not stated, demoed | [13:18](https://www.youtube.com/watch?v=V7NgFOIcGgM&t=798s) |
 | Permission Enforcement | status not stated | [9:36](https://www.youtube.com/watch?v=V7NgFOIcGgM&t=576s) |
-| Copilot and Agent Capabilities Control | generally available (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)) | [10:23](https://www.youtube.com/watch?v=V7NgFOIcGgM&t=623s) |
+| Copilot and Agent Capabilities Control | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)) | [10:23](https://www.youtube.com/watch?v=V7NgFOIcGgM&t=623s) |
 | MCP Server Technology | status not stated | [11:17](https://www.youtube.com/watch?v=V7NgFOIcGgM&t=677s) |
 | Extension Guidelines for Copilot | status not stated | [12:36](https://www.youtube.com/watch?v=V7NgFOIcGgM&t=756s) |
 | Conversational Context and Suggestions | status not stated, demoed | [8:40](https://www.youtube.com/watch?v=V7NgFOIcGgM&t=520s) |

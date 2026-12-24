@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:03:12.177Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -70,7 +70,8 @@ links:
     - topic/business-central/business-functionality/local-functionality/united-kingdom
   localizations: []
   videos: []
-  posts: []
+  posts:
+    - post/yzhums-com/69120
   guidelines: []
   changes:
     - change/bcapps/12135
@@ -87,7 +88,7 @@ coverage:
   learn: 5
   code: 4
   video: 0
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 39
@@ -147,6 +148,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#12135 Fix Reverse Charge VAT upgrade migration](../../../../../changes/bcapps/12135.md) (code change): "Reverse Charge VAT upgrade migration to properly transfer legacy values"
 - [#12813 [GB] Fix reverse charge VAT sales posting](../../../../../changes/bcapps/12813.md) (code change): "GB reverse-charge VAT sales posting now correctly handles zero-quantity lines"
+- [Business Central 2025 wave 2 (BC27): Install UK localization as an extension to the base app (UK Delocalization)](../../../../../posts/yzhums-com/69120.md) (community post): "UK localization for Business Central 2025 wave 2 (BC27) is now available as extensions"
 
 ## Business Central pages and reports
 

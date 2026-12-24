@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-24T01:04:47.222Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -351,7 +351,7 @@ narrative: generated
 
 > Administration of Business Central on-premises: the Administration Shell and Administration Center tool, server, web server and database configuration, authentication, encryption, session timeout, monitoring, and setup of Entra ID, Key Vault, Excel and Outlook add-ins. It answers how-to and where-to-configure questions for on-premises admins.
 
-Path: [Business Central on-premises](../business-central-on-premises.md) > Administration · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../business-central-on-premises.md) > Administration · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 

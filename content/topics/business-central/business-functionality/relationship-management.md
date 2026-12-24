@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.714Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -337,7 +337,8 @@ links:
     - topic/business-central/business-functionality/relationship-management/manage-sales-opportunities
     - topic/business-central/business-functionality/relationship-management/use-dynamics-365-for-sales-from-business
   localizations: []
-  videos: []
+  videos:
+    - video/iAr5S8Qcfqg
   posts: []
   guidelines: []
 learn_toc_path:
@@ -355,7 +356,7 @@ children:
 coverage:
   learn: 43
   code: 24
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -427,6 +428,12 @@ The subtopics follow the working flow. Manage contacts covers creating, classify
 - [Manage Business Relationships and Marketing](https://learn.microsoft.com/dynamics365/business-central/marketing-relationship-management): Use relationship management features to streamline sales, access detailed contact and prospect information, and improve customer service efficiency.
 - [Set Up Marketing and Contact Management](https://learn.microsoft.com/dynamics365/business-central/marketing-setup-marketing): Set up marketing and contact management to strengthen relationships with prospects and customers, and enhance the effectiveness of your campaigns and promotions.
   - In the observatory: [Page 5050 "Contact Card"](../../../objects/page/5050.md), [Page 5094 "Marketing Setup"](../../../objects/page/5094.md)
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [Introduction and walkthrough of Better CRM for Business Central](../../../videos/iAr5S8Qcfqg.md) (video): "Introduction and walkthrough of Better CRM for Business Central"
 
 ## Business Central pages and reports
 

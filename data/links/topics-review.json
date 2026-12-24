@@ -4054,166 +4054,190 @@
       }
     },
     "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview": {
-      "video/egE6UdOfar0@e5d0955ff84c71c4": {
+      "video/ARKckFygbWQ@78a1b2081ecc7d85": {
         "verdict": "keep",
-        "reason": "Introduces the Expense Agent, including setup, receipt processing and licensing.",
-        "at": "2026-12-20T00:39:10.639Z",
+        "reason": "Demonstrates the Expense Agent web app experience: receipt capture, extraction and categorization.",
+        "at": "2026-12-24T01:02:28.504Z",
         "v": 2
       },
-      "video/Fz8NLByllRc@b2aede21b05eeb79": {
+      "video/cVfZoDwKYpI@3b017ef6fc08ed6c": {
         "verdict": "keep",
-        "reason": "Covers how the Expense Agent handles mileage allowances.",
-        "at": "2026-12-20T00:39:10.639Z",
+        "reason": "Covers how the Expense Agent works and is set up (categories, policies, approvers, posting), along with how it was built.",
+        "at": "2026-12-24T01:02:28.504Z",
+        "v": 2
+      },
+      "video/cWVhWBMbXb4@78e38718a06d450c": {
+        "verdict": "keep",
+        "reason": "Covers how mileage allowances are set up in the Expense Agent.",
+        "at": "2026-12-24T01:02:28.504Z",
+        "v": 2
+      },
+      "video/e_x5QF0vXgs@81e9a49a33f01697": {
+        "verdict": "keep",
+        "reason": "Demonstrates the Expense Agent mobile app for submitting expenses.",
+        "at": "2026-12-24T01:02:28.504Z",
+        "v": 2
+      },
+      "video/egE6UdOfar0@e5d0955ff84c71c4": {
+        "verdict": "keep",
+        "reason": "Introduces the Expense Agent, including setup, licensing and workflow.",
+        "at": "2026-12-24T01:02:28.504Z",
+        "v": 2
+      },
+      "video/Fz8NLByllRc@bb502643269d87fd": {
+        "verdict": "keep",
+        "reason": "Shows how mileage allowances are created and configured in the Expense Agent.",
+        "at": "2026-12-24T01:02:28.504Z",
         "v": 2
       },
       "video/GwrMf1umTFg@0f96f4111c90fc3a": {
         "verdict": "keep",
-        "reason": "Covers project handling in the Expense Agent.",
-        "at": "2026-12-20T00:39:10.639Z",
+        "reason": "Covers project handling for expenses in the Expense Agent.",
+        "at": "2026-12-24T01:02:28.504Z",
         "v": 2
       },
-      "video/kDixaZFPYE8@070570a075401a46": {
+      "video/kDixaZFPYE8@fa1e3d393bb4ddf4": {
         "verdict": "keep",
         "reason": "Covers which countries and languages the Expense Agent supports.",
-        "at": "2026-12-20T00:39:10.639Z",
+        "at": "2026-12-24T01:02:28.504Z",
         "v": 2
       },
       "video/M0IzeLSn7qU@6c3a3b5914229941": {
         "verdict": "keep",
-        "reason": "Covers improvements to the Expense Agent's approval process.",
-        "at": "2026-12-20T00:39:10.639Z",
+        "reason": "Covers changes to the Expense Agent's approval process.",
+        "at": "2026-12-24T01:02:28.504Z",
         "v": 2
       },
-      "video/o94V_lF8oNM@2f5f258c0a2f57c2": {
+      "video/NI6WYze-JSU@517ce18e17638783": {
         "verdict": "keep",
-        "reason": "Covers how the Expense Agent checks expenses against travel and expense policies.",
-        "at": "2026-12-20T00:39:10.639Z",
+        "reason": "Shows how project expenses are set up and assigned in the Expense Agent.",
+        "at": "2026-12-24T01:02:28.504Z",
         "v": 2
       },
-      "video/P1V4jy08YM8@47d56528114138b9": {
+      "video/o94V_lF8oNM@8517466b54df4dbf": {
         "verdict": "keep",
-        "reason": "Shows the Expense Agent configuration wizard and its settings.",
-        "at": "2026-12-20T00:39:10.639Z",
-        "v": 2
-      },
-      "video/pjML7lXSsd0@d9c0810037258280": {
-        "verdict": "keep",
-        "reason": "Covers expense management, which is the base the Expense Agent works on, including agent-driven categorization and agent report workflows.",
-        "at": "2026-12-20T00:39:10.639Z",
-        "v": 2
-      },
-      "video/q-udoJPGUKE@16263ae56cf01a23": {
-        "verdict": "keep",
-        "reason": "Demonstrates the Expense Agent web app and AI receipt extraction.",
-        "at": "2026-12-20T00:39:10.639Z",
-        "v": 2
-      },
-      "video/rSGCNMIBcpc@6dd2afb3c151c4f5": {
-        "verdict": "keep",
-        "reason": "Covers approvals in the Expense Agent.",
-        "at": "2026-12-20T00:39:10.639Z",
-        "v": 2
-      },
-      "video/s3d9vW6tuT8@db3f119e16215f5c": {
-        "verdict": "keep",
-        "reason": "Covers travel requests in the Expense Agent, which link to expense reports.",
-        "at": "2026-12-20T00:39:10.639Z",
-        "v": 2
-      },
-      "video/tj1vvsmAMVs@71e136b968a7550d": {
-        "verdict": "keep",
-        "reason": "Gives an overview of the new Expense Agent features in 2026 release wave 2.",
-        "at": "2026-12-20T00:39:10.639Z",
-        "v": 2
-      },
-      "video/Wc8WlLZUCJc@31383a919e466b7f": {
-        "verdict": "drop",
-        "reason": "It is a partner's AI transformation story about automating supplier invoices, and it does not cover the Expense Agent.",
-        "at": "2026-12-20T00:39:10.639Z",
+        "reason": "Covers AI checks of expenses against travel and expense policies in the Expense Agent.",
+        "at": "2026-12-24T01:02:28.504Z",
         "v": 2
       },
       "post/freddysblog/https://freddysblog.com/2026/11/24/can-an-ai-model-be-brainwashed@a7e6f1a8670ed8a7": {
         "verdict": "drop",
-        "reason": "Covers AI model integrity and governance of agents in general, not the Expense Agent.",
-        "at": "2026-12-20T00:39:12.734Z",
+        "reason": "General AI model security and fraud controls; it doesn't discuss the Expense Agent.",
+        "at": "2026-12-24T01:02:33.225Z",
         "v": 2
       },
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4301562050938159536@ba40fd0928d4beaf": {
+      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4301562050938159536@fcbff6d1b0b8aed9": {
         "verdict": "keep",
-        "reason": "Covers Expense Agent pricing per receipt and the free trial.",
-        "at": "2026-12-20T00:39:12.734Z",
+        "reason": "Covers Expense Agent pricing and the free trial.",
+        "at": "2026-12-24T01:02:33.225Z",
         "v": 2
       },
       "post/thinkaboutit-be/7052@324e8232522fc852": {
         "verdict": "drop",
-        "reason": "A release wave overview that names other Copilot features but not the Expense Agent.",
-        "at": "2026-12-20T00:39:12.734Z",
+        "reason": "Release wave roundup that doesn't mention the Expense Agent.",
+        "at": "2026-12-24T01:02:33.225Z",
         "v": 2
       },
       "post/thinkaboutit-be/7284@8672673b06d26f9a": {
         "verdict": "drop",
-        "reason": "About the Payables Agent and Sales Order Agent; it does not mention the Expense Agent.",
-        "at": "2026-12-20T00:39:12.734Z",
+        "reason": "Update roundup about the Payables and Sales Order agents, with no Expense Agent content.",
+        "at": "2026-12-24T01:02:33.225Z",
         "v": 2
       },
       "post/thinkaboutit-be/8062@9013ebbd6e77dcea": {
         "verdict": "keep",
-        "reason": "States that the Azure OpenAI privacy notice must be approved before the Expense Agent can be used, which is a setup prerequisite.",
-        "at": "2026-12-20T00:39:12.734Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8348@6c35f85cccb4784c": {
-        "verdict": "keep",
-        "reason": "The recap explicitly covers the Expense Agent among its topics.",
-        "at": "2026-12-20T00:39:12.734Z",
+        "reason": "Notes that Azure OpenAI privacy notice approval is required before using the Expense Agent, which is a setup prerequisite.",
+        "at": "2026-12-24T01:02:33.225Z",
         "v": 2
       },
       "post/thinkaboutit-be/8393@7c788c80868810fb": {
         "verdict": "keep",
-        "reason": "Describes new Expense Agent capabilities: trip-based reports and interim approvers.",
-        "at": "2026-12-20T00:39:12.734Z",
+        "reason": "Describes new Expense Agent trip-based reports and interim approver support.",
+        "at": "2026-12-24T01:02:33.225Z",
         "v": 2
       },
       "post/thinkaboutit-be/8456@9ddc9c716a036bde": {
         "verdict": "keep",
-        "reason": "Details which Expense Agent capabilities are now generally available and which are new previews.",
-        "at": "2026-12-20T00:39:12.734Z",
+        "reason": "Details Expense Agent capabilities reaching general availability and new preview features.",
+        "at": "2026-12-24T01:02:33.225Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8472@25dab382c58e78ae": {
+        "verdict": "keep",
+        "reason": "Announces Expense Agent general availability and describes its features.",
+        "at": "2026-12-24T01:02:33.225Z",
         "v": 2
       },
       "video/4TE8uwIi91k@ced98479041cb664": {
         "verdict": "keep",
-        "reason": "Demonstrates the Expense Agent mobile app: receipt scanning, mileage and approvals.",
-        "at": "2026-12-20T00:39:12.734Z",
+        "reason": "Demonstrates the Expense Agent mobile app for capturing, submitting and approving expenses.",
+        "at": "2026-12-24T01:02:33.225Z",
         "v": 2
       },
       "video/54uIhzZq3Os@06ff17cb2ccbfed2": {
         "verdict": "keep",
-        "reason": "Shows how Expense Agent expense reports flow into dimensions, ledger entries and employee payments.",
-        "at": "2026-12-20T00:39:12.734Z",
+        "reason": "Demonstrates how Expense Agent expense reports flow into dimensions, ledger entries and employee payments.",
+        "at": "2026-12-24T01:02:33.225Z",
         "v": 2
       },
       "video/6rm45dSB6xg@b8aeca62ba757cab": {
         "verdict": "keep",
-        "reason": "Shows the Expense Agent's in-product feedback feature.",
-        "at": "2026-12-20T00:39:12.734Z",
+        "reason": "Shows the Expense Agent's in-product feedback mechanism.",
+        "at": "2026-12-24T01:02:33.225Z",
         "v": 2
       },
-      "video/ARKckFygbWQ@78a1b2081ecc7d85": {
+      "video/P1V4jy08YM8@47d56528114138b9": {
         "verdict": "keep",
-        "reason": "Demonstrates the Expense Agent web app: receipt extraction, categorization and compliance checks.",
-        "at": "2026-12-20T00:39:12.734Z",
+        "reason": "Walks through setting up the Expense Agent with its configuration wizard, which is part of what this section documents.",
+        "at": "2026-12-24T01:02:35.670Z",
         "v": 2
       },
-      "video/cWVhWBMbXb4@af70657ee81d869b": {
+      "video/pjML7lXSsd0@d9c0810037258280": {
         "verdict": "keep",
-        "reason": "Covers mileage rate setup for the Expense Agent.",
-        "at": "2026-12-20T00:39:12.734Z",
+        "reason": "Introduces expense management with the Expense Agent at its centre: AI categorization, collecting expenses and agent-driven expense reports.",
+        "at": "2026-12-24T01:02:35.670Z",
         "v": 2
       },
-      "video/e_x5QF0vXgs@14240eb451d3c53c": {
+      "video/q-udoJPGUKE@773c617f815af067": {
         "verdict": "keep",
-        "reason": "Demonstrates the Expense Agent mobile experience and AI extraction of expense details.",
-        "at": "2026-12-20T00:39:12.734Z",
+        "reason": "Demonstrates the Expense Agent web app, which reads receipts with AI and creates expense reports.",
+        "at": "2026-12-24T01:02:35.670Z",
+        "v": 2
+      },
+      "video/qZALauRY_So@055751412c87cfe4": {
+        "verdict": "keep",
+        "reason": "Covers how approvals work in the Expense Agent, including AI suggestions before approval.",
+        "at": "2026-12-24T01:02:35.670Z",
+        "v": 2
+      },
+      "video/rSGCNMIBcpc@6dd2afb3c151c4f5": {
+        "verdict": "keep",
+        "reason": "Shows the Expense Agent's approval process: setting approvers, email notifications and reminders.",
+        "at": "2026-12-24T01:02:35.670Z",
+        "v": 2
+      },
+      "video/s3d9vW6tuT8@db3f119e16215f5c": {
+        "verdict": "keep",
+        "reason": "Covers the new travel request capability in the Expense Agent, which feeds into expense reports.",
+        "at": "2026-12-24T01:02:35.670Z",
+        "v": 2
+      },
+      "video/tj1vvsmAMVs@7af415e06386ad5f": {
+        "verdict": "keep",
+        "reason": "Gives an overview of what is new in the Expense Agent.",
+        "at": "2026-12-24T01:02:35.670Z",
+        "v": 2
+      },
+      "video/vyQnSxRGJDA@078a6444396e96d1": {
+        "verdict": "keep",
+        "reason": "Demonstrates how per diem allowances are set up and calculated in the Expense Agent.",
+        "at": "2026-12-24T01:02:35.670Z",
+        "v": 2
+      },
+      "video/Wc8WlLZUCJc@31383a919e466b7f": {
+        "verdict": "drop",
+        "reason": "About a partner's internal AI transformation and supplier invoicing automation; it does not cover the Expense Agent.",
+        "at": "2026-12-24T01:02:35.670Z",
         "v": 2
       }
     },
@@ -4654,82 +4678,94 @@
       }
     },
     "topic/business-central/copilot-and-agent-capabilities/payables-agent": {
-      "post/demiliani-com/12076@9c9452439d52067b": {
+      "post/demiliani-com/12076@1a299cc5a77b80ba": {
         "verdict": "keep",
-        "reason": "Introduces the Payables Agent, its setup and how it processes invoices.",
-        "at": "2026-11-30T00:45:51.933Z",
+        "reason": "Introduces the Payables Agent, its setup and how it processes vendor invoices.",
+        "at": "2026-12-24T01:02:38.033Z",
         "v": 2
       },
-      "post/thinkaboutit-be/7496@3f7e5cd09e4014c6": {
+      "post/thinkaboutit-be/7496@b01bea9a75428f28": {
         "verdict": "keep",
-        "reason": "Covers Payables Agent improvements in 27.3: invoice-to-order matching, confidence scores and more regions.",
-        "at": "2026-11-30T00:45:51.933Z",
+        "reason": "Covers Payables Agent improvements in 27.3: matching invoices to orders, confidence scores and more regions.",
+        "at": "2026-12-24T01:02:38.033Z",
         "v": 2
       },
-      "post/yzhums-com/65721@d05b7912b7d17eda": {
+      "post/yzhums-com/65721@9d7e8ca623b467f9": {
         "verdict": "keep",
-        "reason": "Walks through activating and configuring the Payables Agent.",
-        "at": "2026-11-30T00:45:51.933Z",
+        "reason": "Walks through activating and setting up the Payables Agent and how it works.",
+        "at": "2026-12-24T01:02:38.033Z",
         "v": 2
       },
-      "post/yzhums-com/68482@75dc3fca129f91e9": {
-        "verdict": "keep",
-        "reason": "Explains deactivating the Payables Agent and hiding its icon, which relates to how the agent is turned on and off.",
-        "at": "2026-11-30T00:45:51.933Z",
+      "post/yzhums-com/68482@89cf3841859502bf": {
+        "verdict": "drop",
+        "reason": "Its subject is deactivating capabilities on the Copilot & agent capabilities page, which the sibling Manage section documents more exactly.",
+        "at": "2026-12-24T01:02:38.033Z",
         "v": 2
       },
-      "post/yzhums-com/72842@29dac7310bc3c530": {
+      "post/yzhums-com/68484@fe9902ea6e8905f3": {
         "verdict": "keep",
-        "reason": "Covers the Payables Agent creating purchase invoices from uploaded PDFs.",
-        "at": "2026-11-30T00:45:51.933Z",
+        "reason": "Gives the Payables Agent's own billing rates (credits per invoice and per line), which readers of this section will want.",
+        "at": "2026-12-24T01:02:38.033Z",
         "v": 2
       },
-      "post/yzhums-com/75245@676559edfab6ddab": {
-        "verdict": "keep",
-        "reason": "Covers the Known Senders and email review settings of the Payables Agent.",
-        "at": "2026-11-30T00:45:51.933Z",
+      "post/yzhums-com/69256@6bcff7996c502cf2": {
+        "verdict": "drop",
+        "reason": "Its subject is a promotion for free credits; the Payables Agent is only an example of what uses credits.",
+        "at": "2026-12-24T01:02:38.033Z",
         "v": 2
       },
-      "video/FBrZwXpOhmM@506c6e81cbf95c03": {
+      "post/yzhums-com/72842@76a2f5f6758f7ba3": {
         "verdict": "keep",
-        "reason": "Demonstrates how the Payables Agent shows its reasoning for field suggestions.",
-        "at": "2026-11-30T00:45:51.933Z",
+        "reason": "Describes the Payables Agent creating purchase invoices from uploaded PDFs.",
+        "at": "2026-12-24T01:02:38.033Z",
         "v": 2
       },
-      "video/H5EuObmeF4o@e94a48d9dfb55854": {
+      "post/yzhums-com/75245@76d00b4a0f0351c2": {
         "verdict": "keep",
-        "reason": "Wave overview with several Payables Agent features: invoice drafts, order matching and confidence levels.",
-        "at": "2026-11-30T00:45:51.933Z",
+        "reason": "Covers the Payables Agent's Known Senders and email review settings.",
+        "at": "2026-12-24T01:02:38.033Z",
         "v": 2
       },
-      "video/OvI9jaA1mJY@68d5b1c58de62331": {
+      "video/_JkZCp64jNw@b71178f907b1f668": {
         "verdict": "keep",
-        "reason": "Dedicated video on what's new in the Payables Agent for 2026 wave 1.",
-        "at": "2026-11-30T00:45:51.933Z",
+        "reason": "The launch event includes a Payables Agent segment showing its public preview and the purchase document draft page.",
+        "at": "2026-12-24T01:02:38.033Z",
         "v": 2
       },
-      "video/uh5S1i7uDlo@2f0351db3089fe37": {
+      "video/H5EuObmeF4o@12f4a348edc39171": {
+        "verdict": "keep",
+        "reason": "Covers several 2025 wave 2 Payables Agent features: matching invoices to orders, confidence levels and more countries.",
+        "at": "2026-12-24T01:02:38.033Z",
+        "v": 2
+      },
+      "video/OvI9jaA1mJY@03585312c890aea0": {
+        "verdict": "keep",
+        "reason": "A dedicated video on what's new in the Payables Agent for 2026 wave 1.",
+        "at": "2026-12-24T01:02:38.033Z",
+        "v": 2
+      },
+      "video/uh5S1i7uDlo@1d51525ccd59a5b6": {
         "verdict": "keep",
         "reason": "Demonstrates vendor invoice processing with the Payables Agent.",
-        "at": "2026-11-30T00:45:51.933Z",
+        "at": "2026-12-24T01:02:38.033Z",
         "v": 2
       },
-      "video/Xc3ISQ7NAaQ@dd1708aa3d981673": {
+      "video/Xc3ISQ7NAaQ@ccbf426fc1318bba": {
         "verdict": "keep",
-        "reason": "Dedicated video on Payables Agent updates for 2025 wave 2.",
-        "at": "2026-11-30T00:45:51.933Z",
+        "reason": "A dedicated video on Payables Agent updates in 2025 wave 2.",
+        "at": "2026-12-24T01:02:38.033Z",
         "v": 2
       },
       "video/xJ8gYzvWnTI@c35c64bfa5d8707f": {
         "verdict": "keep",
-        "reason": "Shows agent task pane and review experiences that include the Payables Agent.",
-        "at": "2026-11-30T00:45:51.933Z",
+        "reason": "Shows the Payables Agent with the new agent task pane and review bar, which is related enough to keep.",
+        "at": "2026-12-24T01:02:38.033Z",
         "v": 2
       },
-      "video/YsmwHqxL1Zc@18176f8f99f6621d": {
+      "video/YsmwHqxL1Zc@c1cf6e9a5cd45695": {
         "verdict": "keep",
-        "reason": "Introduces the Payables Agent and its E-Documents-based workflow.",
-        "at": "2026-11-30T00:45:51.933Z",
+        "reason": "A dedicated introduction to the Payables Agent and how it works.",
+        "at": "2026-12-24T01:02:38.033Z",
         "v": 2
       }
     },
@@ -11316,94 +11352,268 @@
       }
     },
     "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c": {
+      "post/olofsimren-com/3585@15ba5b5a0e881166": {
+        "verdict": "keep",
+        "reason": "Builds a Copilot extension with Microsoft's AL Copilot capability tools and Azure OpenAI, including setup and system prompt.",
+        "at": "2026-12-24T01:02:36.183Z",
+        "v": 2
+      },
+      "post/olofsimren-com/3630@6b0fd3846f4092a2": {
+        "verdict": "keep",
+        "reason": "Custom extension that calls Azure OpenAI through Copilot with predefined prompts and JSON output, which is what this section covers.",
+        "at": "2026-12-24T01:02:36.183Z",
+        "v": 2
+      },
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-7674654517960739875@6f73990c21cad57e": {
+        "verdict": "drop",
+        "reason": "About using GitHub Copilot to help write code, not building Copilot features in Business Central.",
+        "at": "2026-12-24T01:02:36.183Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7299@a66c13e9f08239bf": {
+        "verdict": "drop",
+        "reason": "Covers GitHub Copilot modes in VS Code, not the Business Central Copilot developer tools.",
+        "at": "2026-12-24T01:02:36.183Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7352@e3c58f6b35d5bd05": {
+        "verdict": "drop",
+        "reason": "About GitHub Copilot Agent mode for writing code, not building Copilot capabilities.",
+        "at": "2026-12-24T01:02:36.183Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8331@9aace12bc41bce82": {
+        "verdict": "drop",
+        "reason": "Benchmarks AI coding agents, a subject this section does not cover.",
+        "at": "2026-12-24T01:02:36.183Z",
+        "v": 2
+      },
+      "post/vondervoort-be/84@76d6c845b8b82118": {
+        "verdict": "drop",
+        "reason": "Covers building AI agents (a sibling section) and Copilot pair programming, not the Copilot developer tools.",
+        "at": "2026-12-24T01:02:36.183Z",
+        "v": 2
+      },
+      "video/06vgkq2EXmA@528ea01754622423": {
+        "verdict": "keep",
+        "reason": "Shows how Copilot Chat was built, including prompt engineering, Copilot developer tools and prompt storage in Key Vault.",
+        "at": "2026-12-24T01:02:36.183Z",
+        "v": 2
+      },
+      "video/7SSNcUMFtCw@d5490bdb669b3523": {
+        "verdict": "keep",
+        "reason": "Covers AI resources for developers: the Azure OpenAI codeunit, bringing your own subscription, system prompts and billing.",
+        "at": "2026-12-24T01:02:36.183Z",
+        "v": 2
+      },
+      "video/9zQZHfXK-PQ@b7f21fd4306dffe6": {
+        "verdict": "drop",
+        "reason": "Uses GitHub Copilot to automate documentation, not to build Copilot features in Business Central.",
+        "at": "2026-12-24T01:02:36.183Z",
+        "v": 2
+      },
+      "video/c91E6IykUnk@f6e298ea60c4a4dc": {
+        "verdict": "drop",
+        "reason": "About AI-assisted AL coding and report layouts with GitHub Copilot, not the Copilot developer tools.",
+        "at": "2026-12-24T01:02:36.183Z",
+        "v": 2
+      },
+      "video/D56EVy3JgHA@473f5b06e3eab033": {
+        "verdict": "drop",
+        "reason": "Shows a finished Copilot feature for end users, not developer tools for building Copilot.",
+        "at": "2026-12-24T01:02:36.183Z",
+        "v": 2
+      },
+      "video/e4S2LXKAARs@01444c363f837e78": {
+        "verdict": "drop",
+        "reason": "About AI-assisted test planning in VS Code, not building Copilot capabilities.",
+        "at": "2026-12-24T01:02:36.183Z",
+        "v": 2
+      },
+      "video/FUtePZVZLKs@0e26e74618fa30f5": {
+        "verdict": "drop",
+        "reason": "Short clip on AI-generated documentation with nothing on the Copilot developer tools.",
+        "at": "2026-12-24T01:02:36.183Z",
+        "v": 2
+      },
+      "video/gd2TycVywv4@c13d27e23ba440b2": {
+        "verdict": "drop",
+        "reason": "About an agentic coding mindset with GitHub Copilot, not building Copilot features in Business Central.",
+        "at": "2026-12-24T01:02:36.183Z",
+        "v": 2
+      },
+      "video/jdevJbGgB-k@3b95c296c2040e38": {
+        "verdict": "keep",
+        "reason": "Covers developing AI features in Business Central with the AI developer toolkit, prompting and function calling.",
+        "at": "2026-12-24T01:02:36.719Z",
+        "v": 2
+      },
+      "video/jfvUkNa4gyg@e5db3db2dfaaae41": {
+        "verdict": "drop",
+        "reason": "About using Claude Code agents to write AL code, not about building Copilot features in Business Central.",
+        "at": "2026-12-24T01:02:36.719Z",
+        "v": 2
+      },
+      "video/jWJc_D67Vfw@ded634f4df1fffa4": {
+        "verdict": "drop",
+        "reason": "About a personal approach to learning AI tools, not about the Copilot developer tools.",
+        "at": "2026-12-24T01:02:36.719Z",
+        "v": 2
+      },
+      "video/LDzOda1IOnE@68e5e51ca6c5bc66": {
+        "verdict": "drop",
+        "reason": "About opening VS Code from the web client; the Copilot mention is just coding help with symbol search.",
+        "at": "2026-12-24T01:02:36.719Z",
+        "v": 2
+      },
+      "video/lNASlydCidI@2788aa3736ab7ba6": {
+        "verdict": "keep",
+        "reason": "Directly demonstrates the generative AI developer toolkit, the PromptDialog page type and the AI module.",
+        "at": "2026-12-24T01:02:36.719Z",
+        "v": 2
+      },
+      "video/nMiLzdfidos@7de923170320d356": {
+        "verdict": "drop",
+        "reason": "AL language release notes whose AI parts are GitHub Copilot coding help and MCP servers, not building Copilot features.",
+        "at": "2026-12-24T01:02:36.719Z",
+        "v": 2
+      },
+      "video/OyXkgR5X4do@c0b8e7c9af27d400": {
+        "verdict": "drop",
+        "reason": "About using a local model to generate AL code, which is AI-assisted coding rather than extending Copilot.",
+        "at": "2026-12-24T01:02:36.719Z",
+        "v": 2
+      },
+      "video/Q-oazDEucLE@0be41d0d668352fe": {
+        "verdict": "drop",
+        "reason": "About using AI agents to refactor and test legacy AL code, not about Copilot developer tools.",
+        "at": "2026-12-24T01:02:36.719Z",
+        "v": 2
+      },
+      "video/qFGTq40UinE@d9a497a64fa23b3b": {
+        "verdict": "drop",
+        "reason": "About GitHub Copilot as a coding assistant in VS Code, not about building Copilot capabilities in Business Central.",
+        "at": "2026-12-24T01:02:36.719Z",
+        "v": 2
+      },
+      "video/RfHVHa_Qiqk@cc0c8bf13e8f1e08": {
+        "verdict": "keep",
+        "reason": "Discusses the AI test toolkit and how to measure the accuracy of AI features, which are part of the Copilot developer tooling.",
+        "at": "2026-12-24T01:02:36.719Z",
+        "v": 2
+      },
+      "video/sycmF3cJa_s@0055d7202fe4643d": {
+        "verdict": "drop",
+        "reason": "Demos a partner's Copilot scheduling feature with no discussion of how it was developed.",
+        "at": "2026-12-24T01:02:36.719Z",
+        "v": 2
+      },
+      "video/VRX0iXmzm2M@7cb781ae22519600": {
+        "verdict": "drop",
+        "reason": "About GitHub Copilot billing and choosing models for coding, not about Business Central Copilot development.",
+        "at": "2026-12-24T01:02:36.719Z",
+        "v": 2
+      },
+      "video/YL50nOTAPIY@5d246f0ff26b5690": {
+        "verdict": "drop",
+        "reason": "About the separate Copilot for Finance product, not about extending Copilot in Business Central with AL.",
+        "at": "2026-12-24T01:02:36.719Z",
+        "v": 2
+      },
+      "video/ytYKvn2MiGs@8d19f5b048dab7c9": {
+        "verdict": "keep",
+        "reason": "Directly covers extending Copilot with AL: the prompt dialog, function calling, token counting and the AI module.",
+        "at": "2026-12-24T01:02:36.719Z",
+        "v": 2
+      },
       "post/aardvarklabs-blog/1609@b4585a6b729f5024": {
         "verdict": "keep",
-        "reason": "Builds a Copilot feature in AL with Azure OpenAI, capability registration and prompts, which is what this section documents.",
-        "at": "2026-12-23T01:01:27.845Z",
+        "reason": "Walks through building a custom Copilot feature in AL with Azure OpenAI, including capability registration and prompts.",
+        "at": "2026-12-24T01:02:37.304Z",
         "v": 2
       },
       "post/aardvarklabs-blog/1816@2950bf61bf4cfaa2": {
         "verdict": "keep",
-        "reason": "Builds a Copilot codeunit in AL that sends prompts to Azure OpenAI using customer data.",
-        "at": "2026-12-23T01:01:27.845Z",
+        "reason": "Builds a Copilot in AL that generates text from Business Central data through Azure OpenAI, which is what this section covers.",
+        "at": "2026-12-24T01:02:37.304Z",
         "v": 2
       },
       "post/aardvarklabs-blog/1891@acd02c808815148e": {
         "verdict": "keep",
-        "reason": "Builds an AI-assisted process in AL that calls the model to pull out keywords, an example of extending Copilot in Business Central.",
-        "at": "2026-12-23T01:01:27.845Z",
+        "reason": "Shows an AL feature that calls AI to extract keywords for item recommendations, which is extending Copilot in Business Central.",
+        "at": "2026-12-24T01:02:37.304Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2467@848efaa7afe2cec5": {
         "verdict": "keep",
-        "reason": "Uses Azure OpenAI from AL with a system prompt to match addresses, a custom Copilot-style feature.",
-        "at": "2026-12-23T01:01:27.845Z",
+        "reason": "An AL address-matching feature built on Azure OpenAI chat completion, using the developer Copilot tooling.",
+        "at": "2026-12-24T01:02:37.304Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2663@8922993c3a103e02": {
         "verdict": "keep",
-        "reason": "Compares the two System.AI authorization methods (your own resource vs the Microsoft-managed one) used when building Copilot features.",
-        "at": "2026-12-23T01:01:27.845Z",
+        "reason": "Compares the SetAuthorization and SetManagedResourceAuthorization calls that AL code uses to reach Azure OpenAI from Business Central.",
+        "at": "2026-12-24T01:02:37.304Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2759@5080d2061f00297c": {
         "verdict": "keep",
-        "reason": "Shows the PromptDialog page and Azure OpenAI chat completion used to build a Copilot feature in AL.",
-        "at": "2026-12-23T01:01:27.845Z",
+        "reason": "Builds a Copilot prompt dialog page with chat completion in AL, which is core material for this section.",
+        "at": "2026-12-24T01:02:37.304Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3564@6e75b1d333dd4bae": {
         "verdict": "drop",
-        "reason": "About VS Code skills for AI-assisted coding, not about building Copilot features in Business Central.",
-        "at": "2026-12-23T01:01:27.845Z",
+        "reason": "About VS Code skills for AI-assisted coding, not extending Copilot inside Business Central.",
+        "at": "2026-12-24T01:02:37.304Z",
         "v": 2
       },
       "post/aardvarklabs-blog/4198@8067f01978c6a5b9": {
         "verdict": "drop",
-        "reason": "About managing GitHub Copilot agents to speed up developer work, not about the Business Central Copilot developer tools.",
-        "at": "2026-12-23T01:01:27.845Z",
+        "reason": "Topic tags show it is about managing GitHub Copilot coding agents for developer productivity, which this section doesn't document.",
+        "at": "2026-12-24T01:02:37.304Z",
         "v": 2
       },
       "post/demiliani-com/13611@686b4f57a9dc5057": {
         "verdict": "keep",
-        "reason": "Discusses how Business Central's System.AI wraps Azure OpenAI Chat Completions and how it could change.",
-        "at": "2026-12-23T01:01:27.845Z",
+        "reason": "Discusses how Business Central's System.AI module wraps Chat Completions and how it could change, which bears directly on the Copilot developer tooling.",
+        "at": "2026-12-24T01:02:37.304Z",
         "v": 2
       },
       "post/demiliani-com/17508@9452654ce2671c30": {
         "verdict": "drop",
-        "reason": "Covers fine-tuning local models and monitoring agents, neither of which this section documents.",
-        "at": "2026-12-23T01:01:27.845Z",
+        "reason": "Conference announcement about fine-tuning local language models and monitoring agents; neither is documented in this section.",
+        "at": "2026-12-24T01:02:37.304Z",
         "v": 2
       },
       "post/gerardorenteria-blog/14522@bad4b76377204575": {
         "verdict": "drop",
-        "reason": "About VS Code agent hooks for coding assistants, not about extending Copilot in Business Central.",
-        "at": "2026-12-23T01:01:27.845Z",
+        "reason": "VS Code agent hooks for coding assistants, not Business Central Copilot development.",
+        "at": "2026-12-24T01:02:37.304Z",
         "v": 2
       },
       "post/gerardorenteria-blog/14663@1b6ca2e438286ef2": {
         "verdict": "drop",
-        "reason": "About memory settings for a VS Code coding agent, not about Business Central Copilot development.",
-        "at": "2026-12-23T01:01:27.845Z",
+        "reason": "Memory settings for a VS Code coding agent, which are unrelated to extending Copilot in Business Central.",
+        "at": "2026-12-24T01:02:37.304Z",
         "v": 2
       },
       "post/gerardorenteria-blog/14730@291342724016cef4": {
         "verdict": "drop",
-        "reason": "About cutting GitHub Copilot credit use, not about Business Central Copilot development.",
-        "at": "2026-12-23T01:01:27.845Z",
+        "reason": "About cutting GitHub Copilot credit spend, not the Business Central Copilot developer tools.",
+        "at": "2026-12-24T01:02:37.304Z",
         "v": 2
       },
       "post/gerardorenteria-blog/15298@fd9dd06bc5970be6": {
         "verdict": "drop",
-        "reason": "About a GitHub Copilot chat skill for labeling claims, not about building Copilot features in Business Central.",
-        "at": "2026-12-23T01:01:27.845Z",
+        "reason": "A GitHub Copilot chat skill for labelling claims, not something this section documents.",
+        "at": "2026-12-24T01:02:37.304Z",
         "v": 2
       },
       "post/katson-com/5556@529e50336d29a05b": {
         "verdict": "keep",
-        "reason": "Builds copilots with the AI Development Toolkit using PromptDialog, System.AI, capability registration and tool calling.",
-        "at": "2026-12-23T01:01:27.845Z",
+        "reason": "Builds copilots with the AI Development Toolkit using a prompt dialog page, the System.AI module, capability registration and tool calling.",
+        "at": "2026-12-24T01:02:37.304Z",
         "v": 2
       }
     },

@@ -759,418 +759,403 @@
     "573305": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-extend-edocuments.md@f944ee279eac90a3": {
         "verdict": "drop",
-        "reason": "General extensibility framework page for e-documents; it doesn't mention EDI or order exchange.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "General e-documents extensibility framework, not EDI order/remittance exchange.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-23-3.md@70390aec75891c1f": {
         "verdict": "drop",
-        "reason": "Older update about NemHandel e-invoicing, which is unrelated to EDI document exchange.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Older update covering NemHandel e-invoicing, not EDI.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-24-2.md@962969ff0786b0c6": {
         "verdict": "drop",
-        "reason": "Older update; e-documents matching is a different capability.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Older update with e-document matching, unrelated to EDI exchange.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-1.md@61057c2e42803890": {
         "verdict": "drop",
-        "reason": "Older e-document improvements (PEPPOL reminders and similar), not EDI order exchange.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Older update with PEPPOL reminders export, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-2.md@0dbe130864423696": {
         "verdict": "drop",
-        "reason": "Older e-document updates about attachments and providers, not EDI.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Older update about PEPPOL attachments and providers, not EDI.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-27-5.md@a0bf3303b97edaeb": {
         "verdict": "drop",
-        "reason": "Service participants setup is a separate feature; EDI isn't described.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Service participants setup not described as EDI order/remittance exchange.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-smb-docs/business-central/about-validated-localization-apps.md@627c0f6fe53723f9": {
         "verdict": "drop",
-        "reason": "General guidance on building localization apps.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "General localization app guidance.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-smb-docs/business-central/across-about-the-data-exchange-framework.md@e76d3804aaca5d25": {
         "verdict": "drop",
-        "reason": "Older Data Exchange Framework, not the EDI extension of e-documents.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "General Data Exchange Framework page, older capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-smb-docs/business-central/across-data-exchange.md@771a6926fe2ab76e": {
         "verdict": "drop",
-        "reason": "General data exchange page, unrelated to the new EDI capability.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "General electronic document exchange page, not this feature.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-smb-docs/business-central/across-exchange-data.md@f3940c8e910022e6": {
         "verdict": "drop",
-        "reason": "General data exchange overview.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "General data exchange page.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-smb-docs/business-central/across-how-to-create-workflows.md@070211fb696158eb": {
         "verdict": "drop",
-        "reason": "General workflow page; it only mentions e-document workflows.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "General workflow page.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-smb-docs/business-central/across-how-to-set-up-a-document-exchange-service.md@ba3d8e6b05978d23": {
         "verdict": "drop",
-        "reason": "Legacy Tradeshift document exchange service.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Older Tradeshift document exchange service.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-smb-docs/business-central/across-how-to-set-up-electronic-document-sending-and-receiving.md@f5d101469ae69330": {
         "verdict": "drop",
-        "reason": "Legacy PEPPOL sending and receiving setup from before 2023 release wave 2.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Legacy PEPPOL sending/receiving setup.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-smb-docs/business-central/finance-how-use-edocuments-purchase.md@ab487be007bf7eab": {
         "verdict": "drop",
-        "reason": "Covers receiving e-invoices in purchasing, not EDI order exchange.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Existing purchase e-document receiving, not EDI order exchange.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/Australia/how-to-au-einvoice.md@35d0a52097a28558": {
         "verdict": "drop",
         "reason": "Australian e-invoicing localization.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/Denmark/ui-extensions-oioubl.md@fca2029c672fcdb5": {
         "verdict": "drop",
-        "reason": "Danish OIOUBL invoicing extension.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Danish OIOUBL invoicing, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-smb-docs/business-central/purchasing-how-to-receive-and-convert-electronic-documents.md@3a1c6efe0ed2277c": {
         "verdict": "drop",
-        "reason": "Legacy receiving of PEPPOL invoices.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Legacy PEPPOL receiving.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "docs/learn-smb-docs/business-central/sales-how-to-send-electronic-documents.md@ba45b6374806874a": {
         "verdict": "drop",
-        "reason": "Legacy sending of PEPPOL invoices.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Legacy PEPPOL sending.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
-      "video/07G7aC14Y_w#0@a435fed3d053198a": {
+      "video/07G7aC14Y_w#1@42b2238cf1cf6e63": {
         "verdict": "keep",
-        "reason": "Announces EDI order exchange built on the e-documents framework.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Shows purchase order EDI document type sent via e-documents.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
-      "video/07G7aC14Y_w#1@a435fed3d053198a": {
+      "video/07G7aC14Y_w#2@42b2238cf1cf6e63": {
         "verdict": "keep",
-        "reason": "Shows purchase orders being sent as EDI e-documents.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Shows sales order creation from received EDI order.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
-      "video/07G7aC14Y_w#12@a435fed3d053198a": {
+      "video/07G7aC14Y_w#3@42b2238cf1cf6e63": {
         "verdict": "keep",
-        "reason": "Shows the linkage between EDI purchase orders and the sales orders they create.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Shows order response messaging, part of order exchange.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
-      "video/07G7aC14Y_w#2@a435fed3d053198a": {
+      "video/07G7aC14Y_w#4@42b2238cf1cf6e63": {
         "verdict": "keep",
-        "reason": "Shows sales orders being created automatically from incoming EDI purchase orders.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Shows remittance advice EDI document.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
-      "video/07G7aC14Y_w#3@a435fed3d053198a": {
+      "video/07G7aC14Y_w#5@42b2238cf1cf6e63": {
         "verdict": "keep",
-        "reason": "Shows the order response step of the EDI order exchange.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Shows EDI document direction configuration.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
-      "video/07G7aC14Y_w#4@a435fed3d053198a": {
+      "video/07G7aC14Y_w#6@42b2238cf1cf6e63": {
         "verdict": "keep",
-        "reason": "Shows sending remittance advice, which the feature explicitly includes.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Shows electronic identifier support for EDI matching.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
-      "video/07G7aC14Y_w#5@a435fed3d053198a": {
+      "video/07G7aC14Y_w#7@42b2238cf1cf6e63": {
         "verdict": "keep",
-        "reason": "Shows the inbound/outbound direction setting for EDI exchanges.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Shows item reference support for EDI matching.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
-      "video/07G7aC14Y_w#6@a435fed3d053198a": {
+      "video/07G7aC14Y_w#8@42b2238cf1cf6e63": {
         "verdict": "keep",
-        "reason": "Shows electronic identifier setup used for EDI matching.",
-        "at": "2026-12-19T01:01:13.585Z"
-      },
-      "video/07G7aC14Y_w#7@a435fed3d053198a": {
-        "verdict": "keep",
-        "reason": "Shows item reference matching for EDI exchanges.",
-        "at": "2026-12-19T01:01:13.585Z"
-      },
-      "video/07G7aC14Y_w#8@a435fed3d053198a": {
-        "verdict": "keep",
-        "reason": "Shows logging of each EDI exchange.",
-        "at": "2026-12-19T01:01:13.585Z"
-      },
-      "video/07G7aC14Y_w#9@a435fed3d053198a": {
-        "verdict": "keep",
-        "reason": "Explains that the Peppol format underlies EDI exchange, as the feature describes.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Shows logging for EDI exchanges.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/gVjrKPHlrgM#2@e1be53a19e117b49": {
         "verdict": "drop",
-        "reason": "ZUGFeRD format is a different capability.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "ZUGFeRD format, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/gVjrKPHlrgM#3@e1be53a19e117b49": {
         "verdict": "drop",
-        "reason": "ZUGFeRD inbound processing is a different capability.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "ZUGFeRD inbound, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/hba7KVWrIwY#0@ad901bf414543abf": {
         "verdict": "drop",
-        "reason": "Older connectors feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Connectors from older wave.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/hba7KVWrIwY#5@ad901bf414543abf": {
         "verdict": "drop",
-        "reason": "Older Peppol format showcase, not EDI.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Older Peppol format availability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/hba7KVWrIwY#7@ad901bf414543abf": {
         "verdict": "drop",
-        "reason": "Avalara integration is a different capability.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Avalara integration, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/hba7KVWrIwY#8@ad901bf414543abf": {
         "verdict": "drop",
-        "reason": "Older document sending profile feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Document sending profile, older capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/hba7KVWrIwY#9@ad901bf414543abf": {
         "verdict": "drop",
-        "reason": "Older scheduled import feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Scheduled import, older capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/hL4PUhjyhNY#1@60eda977e3628143": {
         "verdict": "drop",
-        "reason": "Older global Peppol format, not EDI.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Older Peppol format availability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/hL4PUhjyhNY#2@60eda977e3628143": {
         "verdict": "drop",
         "reason": "German localization.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/hL4PUhjyhNY#3@60eda977e3628143": {
         "verdict": "drop",
-        "reason": "German-specific field requirement.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "German localization field.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/hL4PUhjyhNY#4@60eda977e3628143": {
         "verdict": "drop",
-        "reason": "German-specific customer card setting.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "German localization field.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/hL4PUhjyhNY#5@60eda977e3628143": {
         "verdict": "drop",
-        "reason": "Spanish invoicing format.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Spanish format.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/hL4PUhjyhNY#6@60eda977e3628143": {
         "verdict": "drop",
         "reason": "Spanish credit memo requirement.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/hL4PUhjyhNY#7@60eda977e3628143": {
         "verdict": "drop",
-        "reason": "Australia and New Zealand localization.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "AU/NZ localization.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/hL4PUhjyhNY#8@60eda977e3628143": {
         "verdict": "drop",
-        "reason": "PDF/A support is a different capability.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "PDF/A support, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/hL4PUhjyhNY#9@60eda977e3628143": {
         "verdict": "drop",
-        "reason": "Older connectors feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Service connectors, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/kAFdLxb2ghc#0@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Introduction of the older e-documents core app.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Core app from older wave.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/kAFdLxb2ghc#1@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Older access point integration app.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Access point integration, older capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/kAFdLxb2ghc#10@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Older workflow automation feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Older workflow automation.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/kAFdLxb2ghc#11@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Older line matching feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Line matching, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/kAFdLxb2ghc#13@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Older purchase order update feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "PO update from invoice, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/kAFdLxb2ghc#14@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Older sales invoice export feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Sales invoice export, older capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/kAFdLxb2ghc#16@bf7dce2ae3450790": {
         "verdict": "drop",
         "reason": "General framework extensibility.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/kAFdLxb2ghc#17@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Older format interface.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Format interface, older capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/kAFdLxb2ghc#18@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Older integration interface.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Integration interface, older capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/kAFdLxb2ghc#2@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Older data exchange definition feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Data exchange definitions, older capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/kAFdLxb2ghc#23@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Older audit trail feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "General audit trail.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/kAFdLxb2ghc#26@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Older dashboard feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Dashboard, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/kAFdLxb2ghc#8@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "General introduction of the original framework.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "General framework introduction.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/kAFdLxb2ghc#9@bf7dce2ae3450790": {
         "verdict": "drop",
-        "reason": "Older Peppol service feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Older Peppol service.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/QGIr_XPp8lk#0@19e7b6e06b0b453d": {
         "verdict": "drop",
-        "reason": "Developer interface change, not EDI.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Sender interface, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/QGIr_XPp8lk#1@19e7b6e06b0b453d": {
         "verdict": "drop",
-        "reason": "Developer interface change, not EDI.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Response handler interface, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/QGIr_XPp8lk#2@19e7b6e06b0b453d": {
         "verdict": "drop",
-        "reason": "Developer interface change, not EDI.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Receiver interface, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/QGIr_XPp8lk#3@19e7b6e06b0b453d": {
         "verdict": "drop",
-        "reason": "Developer interface change, not EDI.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Received marker interface, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/QGIr_XPp8lk#4@19e7b6e06b0b453d": {
         "verdict": "drop",
-        "reason": "Developer interface change, not EDI.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Action interface, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/QGIr_XPp8lk#5@19e7b6e06b0b453d": {
         "verdict": "drop",
-        "reason": "Error handling improvement, not EDI.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Error handling improvements, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/QGIr_XPp8lk#6@19e7b6e06b0b453d": {
         "verdict": "drop",
-        "reason": "Developer interface change, not EDI.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Send context wrapper, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/QGIr_XPp8lk#7@19e7b6e06b0b453d": {
         "verdict": "drop",
-        "reason": "Developer interface change, not EDI.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Receive context, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/QGIr_XPp8lk#8@19e7b6e06b0b453d": {
         "verdict": "drop",
         "reason": "Avalara connector update.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/S5Xw-b8YF-c#0@b736e10676eef3c3": {
         "verdict": "drop",
-        "reason": "E-documents APIs are a different feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "E-document APIs, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/S5Xw-b8YF-c#2@b736e10676eef3c3": {
         "verdict": "drop",
-        "reason": "API feature, not EDI.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "API creation from external sources, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/S5Xw-b8YF-c#3@b736e10676eef3c3": {
         "verdict": "drop",
-        "reason": "Business events feature, not EDI.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Business events, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/tCmDKBszA1w#0@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Introduction of the older core app.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Core app from 2023, older capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/tCmDKBszA1w#1@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Older e-invoicing introduction.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Generic e-invoicing intro.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/tCmDKBszA1w#10@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Older workflow feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Older workflow.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/tCmDKBszA1w#12@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Older status tracking feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Older status tracking.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/tCmDKBszA1w#13@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Older manual actions feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Manual actions, older capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/tCmDKBszA1w#14@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Older background receiving feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Background receiving, older capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/tCmDKBszA1w#15@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Older purchase invoice import feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Purchase invoice import, older capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/tCmDKBszA1w#18@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Older sales e-invoice feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Sales e-invoices, older capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/tCmDKBszA1w#19@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Older credit memo handling.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Credit memo handling, older capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/tCmDKBszA1w#5@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Older access point messaging concept.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Older messaging system for invoices.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/tCmDKBszA1w#9@06bdddfb93f67be5": {
         "verdict": "drop",
-        "reason": "Older service setup feature.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Service setup, older capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       },
       "video/zy-Tg9bBtHc#1@ad959670b89569e5": {
         "verdict": "drop",
-        "reason": "E-transfer shipments is a different extension of the framework.",
-        "at": "2026-12-19T01:01:13.585Z"
+        "reason": "Transfer shipments, different capability.",
+        "at": "2026-12-24T01:00:17.607Z"
       }
     },
     "573306": {
@@ -1243,28 +1228,28 @@
     "573307": {
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-22-5.md@6e64be6fe0caa055": {
         "verdict": "drop",
-        "reason": "Covers unique numbering for French invoices, a different localization feature from vendor-specific self-billing number series.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "Unique numbering for French invoices is a different, older localization feature, not vendor-specific self-billing number series.",
+        "at": "2026-12-24T01:00:06.454Z"
       },
       "docs/learn-smb-docs/business-central/purchasing-how-register-new-vendors.md@7db8653dfe0e3fd7": {
         "verdict": "drop",
-        "reason": "General page about the vendor card that mentions self-billing agreements but not vendor-specific number series.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "This general vendor registration page mentions self-billing agreements but doesn't describe per-vendor number series.",
+        "at": "2026-12-24T01:00:06.454Z"
       },
       "docs/learn-smb-docs/business-central/ui-create-number-series.md@02c05abedb0ede26": {
         "verdict": "drop",
-        "reason": "Generic number series setup page that doesn't describe per-vendor self-billing numbering.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "This is general documentation on number series and says nothing about self-billing or per-vendor assignment.",
+        "at": "2026-12-24T01:00:06.454Z"
       },
-      "video/8VRtBLNAOiI#2@83473660a2166c3f": {
+      "video/8VRtBLNAOiI#2@cfaed4fe1777a4a5": {
         "verdict": "drop",
-        "reason": "Describes the earlier single number series in Purchases & Payables Setup, not the per-vendor series this feature adds.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "It describes the original single number series in Purchases & Payables Setup, the older capability, not one per vendor.",
+        "at": "2026-12-24T01:00:06.454Z"
       },
       "video/N_J1HB_fUCM#5@f043d1f13254135e": {
         "verdict": "keep",
-        "reason": "Directly announces choosing a number series for each self-billing vendor, falling back to the Purchases & Payables Setup series when none is set.",
-        "at": "2026-11-30T14:55:02.370Z"
+        "reason": "It directly announces choosing a specific number series for each self-billing vendor, falling back to the setup default.",
+        "at": "2026-12-24T01:00:06.454Z"
       }
     },
     "573308": {
@@ -1882,33 +1867,43 @@
     "573317": {
       "docs/learn-devitpro/dev-itpro/administration/administration-center-api_ telemetry.md@c746ddadbcce8d0f": {
         "verdict": "drop",
-        "reason": "Describes the general Admin Center telemetry endpoint, not Open in Excel telemetry.",
-        "at": "2026-11-30T14:55:02.352Z"
+        "reason": "This is a general Admin Center telemetry API page and says nothing about Open in Excel telemetry.",
+        "at": "2026-12-24T00:59:57.229Z"
       },
       "docs/learn-devitpro/dev-itpro/administration/telemetry-available-telemetry.md@99905221eeebba73": {
         "verdict": "drop",
-        "reason": "A general overview of telemetry events that doesn't mention Open in Excel logging.",
-        "at": "2026-11-30T14:55:02.352Z"
+        "reason": "This is a general list of telemetry events and doesn't describe Open in Excel logging.",
+        "at": "2026-12-24T00:59:57.229Z"
       },
       "docs/learn-devitpro/dev-itpro/administration/telemetry-open-in-excel-trace.md@ce344029a50d1793": {
         "verdict": "keep",
-        "reason": "Documents the Open in Excel telemetry event (RT0056) that tracks data exports.",
-        "at": "2026-11-30T14:55:02.352Z"
+        "reason": "It documents the Open in Excel telemetry event RT0056, which tracks export actions.",
+        "at": "2026-12-24T00:59:57.229Z"
+      },
+      "video/6zj34hjbpGU#1@5ea6cc5352640778": {
+        "verdict": "drop",
+        "reason": "It covers the existing Open/Edit in Excel action and doesn't mention telemetry.",
+        "at": "2026-12-24T00:59:57.229Z"
+      },
+      "video/6zj34hjbpGU#6@5ea6cc5352640778": {
+        "verdict": "drop",
+        "reason": "It covers the Excel add-in pane, which is not the telemetry capability.",
+        "at": "2026-12-24T00:59:57.229Z"
       },
       "video/gMyp9JkXf9g#5@9f9c616acde5d1f6": {
         "verdict": "drop",
-        "reason": "Covers only the older Open in Excel capability, with no telemetry.",
-        "at": "2026-11-30T14:55:02.352Z"
+        "reason": "It covers the general Open in Excel feature and doesn't mention telemetry.",
+        "at": "2026-12-24T00:59:57.229Z"
       },
       "video/Sh3ySQSTw-o#11@ab5f899d72a2f29f": {
         "verdict": "keep",
-        "reason": "Demonstrates the new RT0056 telemetry that audits who opens data in Excel.",
-        "at": "2026-11-30T14:55:02.352Z"
+        "reason": "It announces the RT0056 telemetry that audits who opens data in Excel.",
+        "at": "2026-12-24T00:59:57.229Z"
       },
       "video/VoiUhPb6HQ0#10@c840914b64993063": {
         "verdict": "drop",
-        "reason": "Covers only the general Open in Excel action on list pages, with no telemetry.",
-        "at": "2026-11-30T14:55:02.352Z"
+        "reason": "It covers the general Open in Excel feature on list pages and doesn't mention telemetry.",
+        "at": "2026-12-24T00:59:57.229Z"
       }
     },
     "573318": {
@@ -2098,73 +2093,73 @@
     "573320": {
       "docs/learn-devitpro/dev-itpro/administration/telemetry-report-layout-lifecycle-trace.md@2af6e59333e05004": {
         "verdict": "drop",
-        "reason": "Covers telemetry for adding, editing, exporting and deleting layouts, not setting layout status.",
-        "at": "2026-12-23T00:58:56.801Z"
+        "reason": "Telemetry on layout add/edit/delete actions, not setting layout status to control availability.",
+        "at": "2026-12-24T01:00:03.196Z"
       },
       "docs/learn-smb-docs/business-central/ui-get-started-layouts.md@eb24ffab05a007dc": {
         "verdict": "keep",
-        "reason": "Documents managing layout status and retirement on the Report Layouts page, which is the core of this feature.",
-        "at": "2026-12-23T00:58:56.801Z"
+        "reason": "Documents managing layout status and retirement on the Report Layouts page, which is this feature's capability.",
+        "at": "2026-12-24T01:00:03.196Z"
       },
       "video/-vdhfNMNZQk#9@484bb18a1442bce0": {
         "verdict": "keep",
-        "reason": "Shows that setting a layout to retired or draft hides it from users, even for layouts Microsoft ships.",
-        "at": "2026-12-23T00:58:56.801Z"
+        "reason": "Shows setting a status on layouts, including Microsoft-shipped ones, to hide them from users.",
+        "at": "2026-12-24T01:00:03.196Z"
       },
-      "video/2N2NhNH7dsk#0@909245c324bc87dd": {
+      "video/2N2NhNH7dsk#0@8cb09c159722fde8": {
         "verdict": "keep",
-        "reason": "Says layout status now applies to app-supplied and Microsoft-shipped layouts, not just user-defined ones.",
-        "at": "2026-12-23T00:58:56.801Z"
+        "reason": "Explicitly extends layout status to app-supplied and Microsoft-shipped layouts.",
+        "at": "2026-12-24T01:00:03.196Z"
       },
-      "video/2N2NhNH7dsk#1@909245c324bc87dd": {
+      "video/2N2NhNH7dsk#1@8cb09c159722fde8": {
         "verdict": "keep",
-        "reason": "Shows the lifecycle states and the layout status menu used to set them, which is one step of the feature.",
-        "at": "2026-12-23T00:58:56.801Z"
+        "reason": "Shows the status states and the layout status menu used to manage them, which are part of this feature.",
+        "at": "2026-12-24T01:00:03.196Z"
       },
-      "video/2N2NhNH7dsk#2@909245c324bc87dd": {
+      "video/2N2NhNH7dsk#2@8cb09c159722fde8": {
         "verdict": "keep",
-        "reason": "Explains how status controls which layouts users can see, which is the feature's main behavior.",
-        "at": "2026-12-23T00:58:56.801Z"
+        "reason": "Explains the visibility behavior: users see only approved layouts, which is how the feature controls availability.",
+        "at": "2026-12-24T01:00:03.196Z"
       },
       "video/2u5_F9Ztt7U#7@c5dc5f69fe2bd156": {
         "verdict": "keep",
         "reason": "Announces lifecycle control for any layout in the system through status stages.",
-        "at": "2026-12-23T00:58:56.801Z"
+        "at": "2026-12-24T01:00:03.196Z"
       },
       "video/G0avZpiDFtI#15@3a06a4247d47f133": {
         "verdict": "drop",
-        "reason": "Covers new properties on the Report Layouts page (deprecated, last modified), not layout status.",
-        "at": "2026-12-23T00:58:56.801Z"
+        "reason": "Other Report Layouts page properties, not status control.",
+        "at": "2026-12-24T01:00:03.196Z"
       },
       "video/G0avZpiDFtI#16@3a06a4247d47f133": {
         "verdict": "drop",
-        "reason": "Covers the validate action, which is a different capability.",
-        "at": "2026-12-23T00:58:56.801Z"
+        "reason": "Layout validation is a different capability.",
+        "at": "2026-12-24T01:00:03.196Z"
       },
       "video/mS6NDhj20yI#4@abd33439ebae895b": {
         "verdict": "drop",
-        "reason": "Covers the older status option for user-defined layouts only, not all layout types.",
-        "at": "2026-12-23T00:58:56.801Z"
+        "reason": "Covers status only for user-defined layouts, the earlier capability this feature extends.",
+        "at": "2026-12-24T01:00:03.196Z"
       },
       "video/uxQRfChp96c#2@061212d3b3f262cc": {
         "verdict": "drop",
-        "reason": "Covers status for financial report definitions, not report layouts.",
-        "at": "2026-12-23T00:58:56.801Z"
+        "reason": "Status for financial report definitions, not report layouts.",
+        "at": "2026-12-24T01:00:03.196Z"
       },
       "video/W003w36Isto#2@273910026fa8d69c": {
         "verdict": "drop",
-        "reason": "Covers setting Excel layout properties, which is unrelated to layout status.",
-        "at": "2026-12-23T00:58:56.801Z"
+        "reason": "Excel layout property setting, unrelated to layout status.",
+        "at": "2026-12-24T01:00:03.196Z"
       },
       "video/W003w36Isto#3@273910026fa8d69c": {
         "verdict": "drop",
-        "reason": "Covers layout validation, which is a different capability.",
-        "at": "2026-12-23T00:58:56.801Z"
+        "reason": "Layout validation is a different capability.",
+        "at": "2026-12-24T01:00:03.196Z"
       },
       "video/W003w36Isto#4@273910026fa8d69c": {
         "verdict": "drop",
-        "reason": "Covers the layout info action, not controlling layout status.",
-        "at": "2026-12-23T00:58:56.801Z"
+        "reason": "Layout info action for troubleshooting, not status control.",
+        "at": "2026-12-24T01:00:03.196Z"
       }
     },
     "573321": {
@@ -3346,63 +3341,73 @@
     "573340": {
       "docs/learn-smb-docs/business-central/shopify/background.md@674f8aa219648a2b": {
         "verdict": "drop",
-        "reason": "Covers background sync and job queues, not sales document creation controls.",
-        "at": "2026-12-14T00:40:10.609Z"
+        "reason": "This page covers background and recurring sync tasks, not order numbering, contact review or return document type.",
+        "at": "2026-12-24T00:59:59.776Z"
       },
       "docs/learn-smb-docs/business-central/shopify/get-started.md@9f67e047769369ae": {
         "verdict": "drop",
-        "reason": "General setup page; auto create sales documents is an existing setting, not this feature.",
-        "at": "2026-12-14T00:40:10.609Z"
+        "reason": "This general setup page mentions auto-creating sales documents but not this feature's new controls.",
+        "at": "2026-12-24T00:59:59.776Z"
       },
       "docs/learn-smb-docs/business-central/shopify/shopify-connector-overview.md@f2dcaad05577ca44": {
         "verdict": "drop",
-        "reason": "General connector overview without mention of order number, contacts, or return document type.",
-        "at": "2026-12-14T00:40:10.609Z"
+        "reason": "This is a general overview of the connector and doesn't describe this feature.",
+        "at": "2026-12-24T00:59:59.776Z"
       },
       "docs/learn-smb-docs/business-central/shopify/shopify-pos.md@2d728adf2f85c997": {
         "verdict": "drop",
-        "reason": "About Shopify POS handling, a different capability.",
-        "at": "2026-12-14T00:40:10.609Z"
+        "reason": "This page is about Shopify POS order handling, which is a different topic.",
+        "at": "2026-12-24T00:59:59.776Z"
       },
-      "video/5OZ0g5IgC8Q#6@80be909b3bbbd2cd": {
+      "video/3tmaVpPTQLw#8@f381b3c57137df32": {
+        "verdict": "drop",
+        "reason": "This segment covers choosing which D2C customers to export, a different capability.",
+        "at": "2026-12-24T00:59:59.776Z"
+      },
+      "video/5OZ0g5IgC8Q#6@943576a4e9994bf7": {
         "verdict": "keep",
-        "reason": "Announces the new setting using the Shopify order number as the sales document number.",
-        "at": "2026-12-14T00:40:10.609Z"
+        "reason": "It announces the new setting that uses the Shopify order number as the Business Central sales document number.",
+        "at": "2026-12-24T00:59:59.776Z"
+      },
+      "video/B-pxLlb-UN0#7@dc2812d0d76b6696": {
+        "verdict": "drop",
+        "reason": "Presentment currency support is a different capability.",
+        "at": "2026-12-24T00:59:59.776Z"
       },
       "video/e5Dr3jzCLM8#0@2ef62e424c6214a4": {
         "verdict": "drop",
-        "reason": "Generic 2023 introduction to the Shopify integration.",
-        "at": "2026-12-14T00:40:10.609Z"
+        "reason": "This is a general introduction to the Shopify integration.",
+        "at": "2026-12-24T00:59:59.776Z"
       },
       "video/lClKXB8xXIE#12@078fabdbff412d15": {
         "verdict": "drop",
-        "reason": "Describes the older orders-to-import buffer table, not this feature.",
-        "at": "2026-12-14T00:40:10.609Z"
+        "reason": "The orders-to-import buffer table is an older, different capability.",
+        "at": "2026-12-24T00:59:59.776Z"
       },
       "video/lClKXB8xXIE#13@078fabdbff412d15": {
         "verdict": "drop",
-        "reason": "Describes the older Get Orders to Import action.",
-        "at": "2026-12-14T00:40:10.609Z"
+        "reason": "The Get Orders to Import action is an older, different capability.",
+        "at": "2026-12-24T00:59:59.776Z"
       },
       "video/NMO822Jf_4E#0@15c5331ae954c0d6": {
         "verdict": "drop",
-        "reason": "About presentment currency processing, a different feature.",
-        "at": "2026-12-14T00:40:10.609Z"
+        "reason": "Presentment currency processing is a different capability.",
+        "at": "2026-12-24T00:59:59.776Z"
       },
       "video/NMO822Jf_4E#1@15c5331ae954c0d6": {
         "verdict": "drop",
-        "reason": "Currency handling field is a different shop card setting.",
-        "at": "2026-12-14T00:40:10.609Z"
+        "reason": "The currency handling field is a different shop card setting.",
+        "at": "2026-12-24T00:59:59.776Z"
       },
       "video/NMO822Jf_4E#2@15c5331ae954c0d6": {
         "verdict": "drop",
-        "reason": "Processed currency field belongs to the presentment currency feature.",
-        "at": "2026-12-14T00:40:10.609Z"
+        "reason": "The processed currency field belongs to the presentment currency feature.",
+        "at": "2026-12-24T00:59:59.776Z"
       },
       "video/YSDfDjrMUb0#9@edf9401ef5096ab0": {
         "verdict": "keep",
-        "reason": "Describes the new Use Shopify Order No. setting for sales documents.",
-        "at": "2026-12-14T00:40:10.609Z"
+        "reason": "It describes the new Use Shopify Order No. setting that controls how the order number goes into sales documents.",
+        "at": "2026-12-24T00:59:59.776Z"
       }
     },
     "573341": {
@@ -3456,199 +3461,214 @@
       "docs/learn-smb-docs/business-central/shopify/shopify-pos.md@2d728adf2f85c997": {
         "verdict": "drop",
         "reason": "Shopify POS is a different capability from B2B companies and catalogs.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "docs/learn-smb-docs/business-central/shopify/synchronize-customers.md@cbeaa7bee4b815b1": {
         "verdict": "keep",
-        "reason": "Documents company import, company mapping and company tax ID mapping, which this feature covers.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "Documents company import, company mapping and company tax ID mapping, which the feature covers.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "docs/learn-smb-docs/business-central/shopify/synchronize-prices.md@51ad49348eee9464": {
         "verdict": "keep",
-        "reason": "Documents B2B catalog and market-specific price synchronization, which this feature covers.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "Documents B2B catalog and market-specific price synchronization, which the feature's catalog pricing covers.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
-      "video/3tmaVpPTQLw#10@0309d72bd03af887": {
+      "video/3tmaVpPTQLw#10@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "Default contact permissions are an older 2024 B2B setting that this feature doesn't mention.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "Default contact permissions are not part of this feature.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
-      "video/3tmaVpPTQLw#11@0309d72bd03af887": {
+      "video/3tmaVpPTQLw#11@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "Automatic catalog creation from 2024 is an older capability, not the new terminology or pricing improvements.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "Describes the older automatic catalog creation setting; the feature only renames its caption.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
-      "video/3tmaVpPTQLw#12@0309d72bd03af887": {
+      "video/3tmaVpPTQLw#12@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "General 2024 B2B catalog management is an older capability.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "Describes older manual catalog management, not the market catalogs or duplicate-sync prevention.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
-      "video/3tmaVpPTQLw#15@0309d72bd03af887": {
+      "video/3tmaVpPTQLw#15@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "Introduces the 2024 Get Catalogs action, not the new tooltip guidance.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "Describes the older Get Catalogs action; the feature only changes its tooltip.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
-      "video/3tmaVpPTQLw#16@0309d72bd03af887": {
+      "video/3tmaVpPTQLw#16@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "2024 catalog price sync is an older capability without duplicate-sync prevention.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "General older catalog price sync, not the market catalog or duplicate-price-sync changes.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
-      "video/3tmaVpPTQLw#18@0309d72bd03af887": {
-        "verdict": "drop",
-        "reason": "The 2024 B2B/D2C order distinction is an older, general capability.",
-        "at": "2026-12-20T00:36:57.334Z"
+      "video/3tmaVpPTQLw#18@f381b3c57137df32": {
+        "verdict": "keep",
+        "reason": "Shows B2B orders being assigned to the company, part of the B2B order processing described.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
-      "video/3tmaVpPTQLw#7@0309d72bd03af887": {
+      "video/3tmaVpPTQLw#7@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "Too general: a 2024 overview of the B2B integration.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "Too general an overview of the B2B integration.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
-      "video/3tmaVpPTQLw#9@0309d72bd03af887": {
+      "video/3tmaVpPTQLw#9@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "2024 company export settings are an older capability.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "Company export settings for contact permissions and catalogs are not what this feature adds.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
-      "video/AR2FiD64wbw#2@230b01b006163f06": {
+      "video/AR2FiD64wbw#2@40f5cd795914f79e": {
         "verdict": "drop",
-        "reason": "2024 company catalog pricing is an older capability.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "Older company catalog pricing capability, not the new duplicate-prevention or market catalogs.",
+        "at": "2026-12-24T01:00:25.974Z"
+      },
+      "video/B-pxLlb-UN0#4@dc2812d0d76b6696": {
+        "verdict": "drop",
+        "reason": "Separate product and price update controls are a different capability.",
+        "at": "2026-12-24T01:00:25.974Z"
+      },
+      "video/B-pxLlb-UN0#5@dc2812d0d76b6696": {
+        "verdict": "drop",
+        "reason": "Unit cost in price sync is a different capability.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/BwBR8JwwQa4#0@7bd4205992410d84": {
-        "verdict": "drop",
-        "reason": "The 2025 company location import is an older capability.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "verdict": "keep",
+        "reason": "Shows importing Shopify company locations, part of company synchronization.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/BwBR8JwwQa4#1@7bd4205992410d84": {
-        "verdict": "drop",
-        "reason": "Tax ID entity mapping shipped in 2025, so it is an older capability.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "verdict": "keep",
+        "reason": "Shows tax IDs being used to map Shopify companies to customers, part of the tax registration mapping.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/BwBR8JwwQa4#2@7bd4205992410d84": {
-        "verdict": "drop",
-        "reason": "Customer export with tax ID shipped in 2025 and differs from the new tax ID field mapping.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "verdict": "keep",
+        "reason": "Shows tax IDs included in customer/company export, related to the tax registration mapping.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/BwBR8JwwQa4#3@7bd4205992410d84": {
         "verdict": "drop",
-        "reason": "Payment terms mapping isn't part of this feature.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "Payment terms mapping is not part of this feature.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/BwBR8JwwQa4#4@7bd4205992410d84": {
         "verdict": "drop",
-        "reason": "2025 automatic catalog creation with customer pricing is an older capability.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "Older automatic catalog creation with customer pricing, not a described change.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/BwBR8JwwQa4#5@7bd4205992410d84": {
-        "verdict": "drop",
-        "reason": "The 2025 shop card tax ID export field is an older capability.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "verdict": "keep",
+        "reason": "Shows the setting that maps the tax ID to the registration or VAT registration field, as described.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/BwBR8JwwQa4#6@7bd4205992410d84": {
         "verdict": "drop",
-        "reason": "The company attention field isn't part of this feature.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "The company/attention field is not part of this feature.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/p-pwG6f5srY#3@ca55c7fb3ebf87a3": {
         "verdict": "drop",
-        "reason": "2024 customer-specific catalog pricing is an older capability.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "Older customer-specific catalog pricing, not the described changes.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/VjYMhjjc3uw#0@11c2ba66ad06d518": {
-        "verdict": "drop",
-        "reason": "The 2025 multi-location company import is an older capability.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "verdict": "keep",
+        "reason": "Shows importing B2B companies with multiple locations, part of company synchronization.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/VjYMhjjc3uw#2@11c2ba66ad06d518": {
-        "verdict": "drop",
-        "reason": "The 2025 Shopify Companies list is older and doesn't show the new role center navigation.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "verdict": "keep",
+        "reason": "Shows the Shopify Companies list that the feature makes reachable from navigation.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/VjYMhjjc3uw#3@11c2ba66ad06d518": {
-        "verdict": "drop",
-        "reason": "The 2025 locations list is an older capability.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "verdict": "keep",
+        "reason": "Shows the company locations list with customer mapping fields, part of company sync.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/VjYMhjjc3uw#4@11c2ba66ad06d518": {
-        "verdict": "drop",
-        "reason": "Location-to-customer mapping shipped in 2025, so it is an older capability.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "verdict": "keep",
+        "reason": "Shows mapping locations to sell-to and bill-to customers, part of B2B order processing.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/VjYMhjjc3uw#5@11c2ba66ad06d518": {
-        "verdict": "drop",
-        "reason": "Order customer assignment by location shipped in 2025, so it is an older capability.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "verdict": "keep",
+        "reason": "Shows orders resolving customers from the location mapping, matching the B2B order processing.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/VjYMhjjc3uw#6@11c2ba66ad06d518": {
         "verdict": "drop",
-        "reason": "Pushing Business Central customers as Shopify companies is an older capability not in this feature.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "Creating Shopify companies from Business Central customers is not described in this feature.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/YSDfDjrMUb0#5@edf9401ef5096ab0": {
         "verdict": "keep",
-        "reason": "Shows company synchronization available on all Shopify plans.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "Announces company synchronization on all Shopify plans, the feature's core change.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/YSDfDjrMUb0#6@edf9401ef5096ab0": {
         "verdict": "keep",
-        "reason": "Shows market catalogs that prevent duplicate price synchronization.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "Shows market-based catalogs that prevent duplicate price synchronization, as described.",
+        "at": "2026-12-24T01:00:25.974Z"
       },
       "video/YSDfDjrMUb0#7@edf9401ef5096ab0": {
         "verdict": "keep",
-        "reason": "Shows import of tax registration IDs used to map companies to customers.",
-        "at": "2026-12-20T00:36:57.334Z"
+        "reason": "Shows company location tax registration IDs imported and used for mapping, as described.",
+        "at": "2026-12-24T01:00:25.974Z"
       }
     },
     "573343": {
-      "video/3tmaVpPTQLw#19@0309d72bd03af887": {
+      "video/3tmaVpPTQLw#19@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "Cancelling orders is a different capability from processing exchanges and refunds.",
-        "at": "2026-12-20T00:36:42.492Z"
+        "reason": "Cancelling Shopify orders is a different capability from processing exchanges and refunds.",
+        "at": "2026-12-24T01:00:01.621Z"
       },
-      "video/3tmaVpPTQLw#21@0309d72bd03af887": {
+      "video/3tmaVpPTQLw#21@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "This covers the older 2024 support for Shopify order edits, not exchange items on credit memos or return orders.",
-        "at": "2026-12-20T00:36:42.492Z"
+        "reason": "Describes the older 2024 wave 1 order-editing support, not the new exchange handling with credit memos and return orders.",
+        "at": "2026-12-24T01:00:01.621Z"
       },
-      "video/3tmaVpPTQLw#22@0309d72bd03af887": {
+      "video/3tmaVpPTQLw#22@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "Filtering out zero-value refunds is an older 2024 capability, not exchange handling.",
-        "at": "2026-12-20T00:36:42.492Z"
+        "reason": "Describes the older 2024 filtering of zero-value refunds, not the exchange lines or Move Negative Lines.",
+        "at": "2026-12-24T01:00:01.621Z"
       },
-      "video/3tmaVpPTQLw#26@0309d72bd03af887": {
+      "video/3tmaVpPTQLw#26@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "Creating credit memos automatically for edit refunds is an older 2024 capability, not the exchange and move-lines feature.",
-        "at": "2026-12-20T00:36:42.492Z"
+        "reason": "Describes older 2024 credit memo creation for refunds, not the exchange behaviour this feature adds.",
+        "at": "2026-12-24T01:00:01.621Z"
       },
-      "video/5OZ0g5IgC8Q#7@4c9f85731c95c877": {
+      "video/5OZ0g5IgC8Q#7@943576a4e9994bf7": {
         "verdict": "drop",
-        "reason": "This is about tax configuration on refund documents, not exchange items or splitting lines.",
-        "at": "2026-12-20T00:36:42.492Z"
+        "reason": "Covers tax matching on refund documents, not exchange-item handling.",
+        "at": "2026-12-24T01:00:01.621Z"
       },
-      "video/B-pxLlb-UN0#10@ecfad6b8abdf04a3": {
+      "video/B-pxLlb-UN0#10@dc2812d0d76b6696": {
         "verdict": "drop",
-        "reason": "This is a Shopify API field change for return information, not the exchange processing capability.",
-        "at": "2026-12-20T00:36:42.492Z"
+        "reason": "A Shopify API field change for return information is too general to show the exchange and refund processing.",
+        "at": "2026-12-24T01:00:01.621Z"
+      },
+      "video/B-pxLlb-UN0#9@dc2812d0d76b6696": {
+        "verdict": "drop",
+        "reason": "Covers fulfillment limitations, which is a different capability.",
+        "at": "2026-12-24T01:00:01.621Z"
       },
       "video/p-pwG6f5srY#12@ca55c7fb3ebf87a3": {
         "verdict": "drop",
-        "reason": "Reconciling multiple payments is a different capability.",
-        "at": "2026-12-20T00:36:42.492Z"
+        "reason": "Multi-payment reconciliation is a different capability.",
+        "at": "2026-12-24T01:00:01.621Z"
       },
       "video/p-pwG6f5srY#7@ca55c7fb3ebf87a3": {
         "verdict": "drop",
-        "reason": "The return location setting is a different, older refund setting.",
-        "at": "2026-12-20T00:36:42.492Z"
+        "reason": "The return location setting is an older, separate refund-processing option.",
+        "at": "2026-12-24T01:00:01.621Z"
       },
       "video/YSDfDjrMUb0#11@edf9401ef5096ab0": {
         "verdict": "keep",
-        "reason": "It describes support for Shopify exchanges and returns that produce multiple lines on sales documents, which is this feature.",
-        "at": "2026-12-20T00:36:42.492Z"
+        "reason": "Shows support for Shopify exchanges and returns that produce multiple lines on Business Central sales documents.",
+        "at": "2026-12-24T01:00:01.621Z"
       },
       "video/YSDfDjrMUb0#12@edf9401ef5096ab0": {
         "verdict": "keep",
-        "reason": "It shows refunds processed as return orders with two lines of positive and negative quantities, which is part of the exchange handling.",
-        "at": "2026-12-20T00:36:42.492Z"
+        "reason": "Shows Shopify refunds processed as return orders with two lines, one positive and one negative quantity, which matches the exchange behaviour.",
+        "at": "2026-12-24T01:00:01.621Z"
       }
     },
     "573344": {
@@ -6441,42 +6461,42 @@
       "docs/learn-smb-docs/business-central/shopify-tax-matching-application-card.md@43ec79731cb44a7b": {
         "verdict": "keep",
         "reason": "The application card documents Shopify Tax Matching itself, including its matching, review, confidence and auto-create features.",
-        "at": "2026-12-20T00:36:32.626Z"
+        "at": "2026-12-24T00:59:50.505Z"
       },
-      "video/5OZ0g5IgC8Q#0@4c9f85731c95c877": {
+      "video/5OZ0g5IgC8Q#0@943576a4e9994bf7": {
         "verdict": "keep",
         "reason": "The video introduces the AI capability that matches Shopify order tax information to tax jurisdictions.",
-        "at": "2026-12-20T00:36:32.626Z"
+        "at": "2026-12-24T00:59:50.505Z"
       },
-      "video/5OZ0g5IgC8Q#1@4c9f85731c95c877": {
+      "video/5OZ0g5IgC8Q#1@943576a4e9994bf7": {
         "verdict": "keep",
         "reason": "It shows the AI assigning tax area codes and creating missing tax areas, which is part of this feature.",
-        "at": "2026-12-20T00:36:32.626Z"
+        "at": "2026-12-24T00:59:50.505Z"
       },
-      "video/5OZ0g5IgC8Q#2@4c9f85731c95c877": {
+      "video/5OZ0g5IgC8Q#2@943576a4e9994bf7": {
         "verdict": "keep",
         "reason": "It shows the review and approval window for AI-suggested jurisdictions and rates, which the feature describes.",
-        "at": "2026-12-20T00:36:32.626Z"
+        "at": "2026-12-24T00:59:50.505Z"
       },
-      "video/5OZ0g5IgC8Q#4@4c9f85731c95c877": {
+      "video/5OZ0g5IgC8Q#4@943576a4e9994bf7": {
         "verdict": "keep",
         "reason": "It shows the configuration settings for review mode and permission to create jurisdictions and areas.",
-        "at": "2026-12-20T00:36:32.626Z"
+        "at": "2026-12-24T00:59:50.505Z"
       },
-      "video/5OZ0g5IgC8Q#5@4c9f85731c95c877": {
+      "video/5OZ0g5IgC8Q#5@943576a4e9994bf7": {
         "verdict": "keep",
         "reason": "It shows rate-difference detection and review, which the feature says always requires review.",
-        "at": "2026-12-20T00:36:32.626Z"
+        "at": "2026-12-24T00:59:50.505Z"
       },
       "video/YSDfDjrMUb0#14@edf9401ef5096ab0": {
         "verdict": "drop",
         "reason": "Showing a tax fact box on refunds and orders is a different connector capability, not AI tax matching.",
-        "at": "2026-12-20T00:36:32.626Z"
+        "at": "2026-12-24T00:59:50.505Z"
       },
       "video/YSDfDjrMUb0#15@edf9401ef5096ab0": {
         "verdict": "drop",
         "reason": "Manually overriding the tax area code is a separate connector capability, not AI-suggested jurisdiction matching.",
-        "at": "2026-12-20T00:36:32.626Z"
+        "at": "2026-12-24T00:59:50.505Z"
       }
     },
     "576751": {
@@ -6894,57 +6914,57 @@
       "docs/learn-smb-docs/business-central/across-data-exchange.md@771a6926fe2ab76e": {
         "verdict": "drop",
         "reason": "General page on electronic data exchange with nothing specific to French e-invoicing.",
-        "at": "2026-12-19T01:01:08.168Z"
+        "at": "2026-12-24T00:59:57.230Z"
       },
       "docs/learn-smb-docs/business-central/across-how-to-set-up-a-document-exchange-service.md@ba3d8e6b05978d23": {
         "verdict": "drop",
         "reason": "Describes the older Tradeshift document exchange service, not the French e-invoicing feature.",
-        "at": "2026-12-19T01:01:08.168Z"
+        "at": "2026-12-24T00:59:57.230Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/France/electronic-reporting-france.md@abc6c58a9af1b9e1": {
         "verdict": "keep",
         "reason": "Documents the French e-reporting format that the feature uses for transactions reported through PDPs.",
-        "at": "2026-12-19T01:01:08.168Z"
+        "at": "2026-12-24T00:59:57.230Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/France/enable-electronic-invoicing-france.md@a43951203ca075e0": {
         "verdict": "keep",
         "reason": "Documents French e-invoicing with PEPPOL BIS 3.0 and Factur-X, for both sending and receiving.",
-        "at": "2026-12-19T01:01:08.168Z"
+        "at": "2026-12-24T00:59:57.230Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/France/france-local-functionality.md@804134ee4ac1d5e3": {
         "verdict": "keep",
         "reason": "The France local functionality page explicitly lists e-invoicing (UBL 2.1 and Factur-X) and e-reporting for 2026 wave 2.",
-        "at": "2026-12-19T01:01:08.168Z"
+        "at": "2026-12-24T00:59:57.230Z"
       },
-      "video/07G7aC14Y_w#10@a435fed3d053198a": {
+      "video/07G7aC14Y_w#10@42b2238cf1cf6e63": {
         "verdict": "keep",
         "reason": "Shows the new French e-document formats being set up in the E-Document service.",
-        "at": "2026-12-19T01:01:08.168Z"
+        "at": "2026-12-24T00:59:57.230Z"
       },
-      "video/07G7aC14Y_w#11@a435fed3d053198a": {
+      "video/07G7aC14Y_w#11@42b2238cf1cf6e63": {
         "verdict": "keep",
         "reason": "Shows tracking of French lifecycle statuses linked to invoice e-documents, which is part of this feature.",
-        "at": "2026-12-19T01:01:08.168Z"
+        "at": "2026-12-24T00:59:57.230Z"
       },
       "video/hL4PUhjyhNY#1@60eda977e3628143": {
         "verdict": "drop",
         "reason": "Covers the global Peppol format from 2025 wave 1, not the French localization.",
-        "at": "2026-12-19T01:01:08.168Z"
+        "at": "2026-12-24T00:59:57.230Z"
       },
       "video/N_J1HB_fUCM#9@f043d1f13254135e": {
         "verdict": "keep",
         "reason": "Announces that French e-invoicing is generally available.",
-        "at": "2026-12-19T01:01:08.168Z"
+        "at": "2026-12-24T00:59:57.230Z"
       },
       "video/oL8OlbEoUnQ#7@ac6282ebd693e168": {
         "verdict": "keep",
         "reason": "Names this French e-invoicing feature as work in progress and points to the release plan.",
-        "at": "2026-12-19T01:01:08.168Z"
+        "at": "2026-12-24T00:59:57.230Z"
       },
       "video/tCmDKBszA1w#3@06bdddfb93f67be5": {
         "verdict": "drop",
         "reason": "Explains the three-corner model in general and has nothing specific to the French five-corner feature.",
-        "at": "2026-12-19T01:01:08.168Z"
+        "at": "2026-12-24T00:59:57.230Z"
       }
     },
     "576836": {
@@ -7204,28 +7224,23 @@
     "576881": {
       "docs/learn-smb-docs/business-central/purchasing-how-record-purchases.md@ba2b9fe511c7c64d": {
         "verdict": "drop",
-        "reason": "General purchase invoice page with no mention of self-billing.",
-        "at": "2026-11-30T14:55:02.389Z"
+        "reason": "This is a general page about purchase invoices and says nothing about self-billing.",
+        "at": "2026-12-24T01:00:01.597Z"
       },
       "docs/learn-smb-docs/business-central/SRB/working-with-contracts/vendor-contract-integration-purchase-invoice.md@79d505e86581cfe2": {
         "verdict": "drop",
-        "reason": "Covers vendor subscription contract linking, which is a different capability.",
-        "at": "2026-11-30T14:55:02.389Z"
+        "reason": "Vendor subscription contract integration is a different capability from self-billed invoices.",
+        "at": "2026-12-24T01:00:01.597Z"
       },
-      "video/8VRtBLNAOiI#0@83473660a2166c3f": {
+      "video/8VRtBLNAOiI#0@cfaed4fe1777a4a5": {
         "verdict": "keep",
-        "reason": "Introduces self-billed invoices that buyers create on behalf of vendors.",
-        "at": "2026-11-30T14:55:02.389Z"
+        "reason": "This video segment introduces self-billing invoices, where buyers create invoices on behalf of their vendors.",
+        "at": "2026-12-24T01:00:01.597Z"
       },
-      "video/8VRtBLNAOiI#1@83473660a2166c3f": {
+      "video/8VRtBLNAOiI#1@cfaed4fe1777a4a5": {
         "verdict": "keep",
-        "reason": "Shows the new self-billing agreement Boolean field on the Vendor Card.",
-        "at": "2026-11-30T14:55:02.389Z"
-      },
-      "video/8VRtBLNAOiI#3@83473660a2166c3f": {
-        "verdict": "keep",
-        "reason": "Shows the new self-billing invoice report layout and report selection.",
-        "at": "2026-11-30T14:55:02.389Z"
+        "reason": "This segment shows the new Boolean self-billing agreement field on the Vendor Card, which is one part of the feature.",
+        "at": "2026-12-24T01:00:01.597Z"
       }
     },
     "577820": {

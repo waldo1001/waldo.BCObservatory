@@ -5,7 +5,7 @@
   "source": "demiliani-com",
   "published_at": "2026-12-07T08:27:07.000Z",
   "words": 1078,
-  "summary": "This hub post introduces an eight-part series about building production AI agents in Business Central through a fictional conference management scenario. It explains how agents differ from simple copilots, when to use them, and key design principles like setting boundaries before adding autonomy and testing business outcomes rather than just model responses.",
+  "summary": "Hub post for a nine-part blog series, based on the book Copilots and Agents for Dynamics 365 Business Central, that follows a fictional conference organizer (Cronus Events) using copilots and AI agents in BC. It outlines where agents fit compared with fixed workflows, the tools used in each chapter (Copilot Studio, the BC MCP server, the AI Development Toolkit, built-in Payables and Sales agents, Logic Apps Agent Loop, Agent Framework) and design advice on boundaries, testing and cost.",
   "key_points": [
     "AI agents in BC should solve measurable bottlenecks with clear success metrics, not provide generic chatbot access",
     "Agents need defined permissions: specify which data they read, what actions they take, and which decisions require human approval",

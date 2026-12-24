@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T00:54:12.810Z"
+  at: "2026-12-24T00:55:31.519Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: fdf6c3899a5a22a52eb50d1cd0113472e9916c8798896c6092d9cf812db42dc4
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Apps/W1/APIV1/app/src/Entitlements/D365BusinessCentralInfrastructureAPIV1.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Apps/W1/APIV1/app/src/Entitlements/D365BusinessCentralInfrastructureAPIV1.Entitlement.al
     title: src/Apps/W1/APIV1/app/src/Entitlements/D365BusinessCentralInfrastructureAPIV1.Entitlement.al (releases/29.x)
     date: null
-    commit: 51c441815489a421b9faeddf5a5dfbcfb01a5000
+    commit: 0a758ff58aab22c0f4c145f1e7877a56dd11adb7
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Entitlement "D365 Business Central Infrastructure APIV1" in APIV1 (Microsoft.API.V1). Introduced in BC29, still in BC30.
 
-APIV1 · Microsoft.API.V1 · BC29-30 · [source at 51c44181](https://github.com/microsoft/BCApps/blob/51c441815489a421b9faeddf5a5dfbcfb01a5000/src/Apps/W1/APIV1/app/src/Entitlements/D365BusinessCentralInfrastructureAPIV1.Entitlement.al) · facts from BC29
+APIV1 · Microsoft.API.V1 · BC29-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Apps/W1/APIV1/app/src/Entitlements/D365BusinessCentralInfrastructureAPIV1.Entitlement.al) · facts from BC29
 
 ## Across versions
 

@@ -12,7 +12,7 @@ review:
   at: "2026-12-22T00:52:55.119Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -427,6 +427,7 @@ links:
     - topic/business-central/business-functionality/manufacturing/subcontracting
   localizations: []
   videos:
+    - video/bnqxycPzbeI
     - video/GEuUFcgFZF0
     - video/giNi8WtCX_s
     - video/oIoH3gxc0uk
@@ -441,6 +442,7 @@ links:
   posts:
     - post/olofsimren-com/3545
     - post/olofsimren-com/3981
+    - post/olofsimren-com/4044
     - post/yzhums-com/63708
     - post/yzhums-com/65570
     - post/yzhums-com/71239
@@ -471,6 +473,9 @@ links:
     - change/bcapps/14014
     - change/bcapps/14111
     - change/bcapps/14811
+    - change/bcapps/15428
+    - change/bcapps/15429
+    - change/bcapps/15510
     - change/bcapps/9067
     - change/bcapps/9075
     - change/bcapps/9087
@@ -492,8 +497,8 @@ children:
 coverage:
   learn: 63
   code: 109
-  video: 11
-  blog: 8
+  video: 12
+  blog: 9
   guideline: 0
 bc_forms:
   - 50
@@ -686,6 +691,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14014 Bug 648872: [UX][Manufacturing] Many actions are enabled on an empty "Released Produciton Orders" page resulting in errors when clicked](../../../changes/bcapps/14014.md) (code change): "Actions on the Released Production Orders page are now disabled when the page opens"
 - [#14111 Slice 636866: [Subcontracting] Subcontracting Summary Factbox on Released Production Order Card](../../../changes/bcapps/14111.md) (code change): "New FactBox displays nine order-level indicators for subcontracting orders"
 - [#14811 [main] Manufacturing – Changing Starting Date-Time on a Prod. Order Routing line fails with "The sum of setup, move and wait time exceeds the available time in the period" when Queue Time is set and Schedule Manually is enabled](../../../changes/bcapps/14811.md) (code change): "Changing Starting Date-Time on a Prod. Order Routing line"
+- [#15428 [Manufacturing] Quantity field is now available in Production BOM lines](../../../changes/bcapps/15428.md) (code change): "Quantity field is now available in Production BOM lines"
+- [#15429 [Manufacturing] Line no. can be added to the page now.](../../../changes/bcapps/15429.md) (code change): "Line no. can be added to the page now"
+- [#15510 Bug 659213: [Subcontracting] Transfer order to subcontractor doesn't apply the SKU Flushing Method on Prod. Order Components](../../../changes/bcapps/15510.md) (code change): "Outbound subcontracting transfers now let location validation apply the destination SKU's flushing method to production order components"
 - [#9067 Production Definition Wizard - Implementation](../../../changes/bcapps/9067.md) (code change): "Production Definition Wizard is introduced as a guided multi-step interface for configuring"
 - [#9075 Bug 598820: Item Availability by Event from Prod. Order ignores demand after Due Date](../../../changes/bcapps/9075.md) (code change): "Item Availability by Event from Prod. Order ignores demand after Due Date"
 - [#9087 Bug 641331: Copy Production Order Document lookup shows the current document](../../../changes/bcapps/9087.md) (code change): "Copy Production Order Document report now excludes the current production order from the document lookup"
@@ -698,12 +706,14 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9967 [Main]-Production BOM Version certification does not check Variant Mandatory on lines](../../../changes/bcapps/9967.md) (code change): "Production BOM Version certification now validates that variant codes are populated"
 - [Reopen Finished Production Orders](../../../posts/olofsimren-com/3545.md) (community post): "reopen finished production orders, converting them back to released status"
 - [Shop Floor and Warehouse Mobile for Business Central](../../../posts/olofsimren-com/3981.md) (community post): "enables real-time data capture directly on shop floors and in warehouses"
+- [Business Central Case Study: Scaling Specialty Chemical Manufacturing at EFC Gases & Advanced Materials](../../../posts/olofsimren-com/4044.md) (community post): "specialty chemical manufacturer moved from on-premises Dynamics NAV to Business Central"
 - [Business Central 2025 wave 1 (BC26): Experience improved usability in manufacturing](../../../posts/yzhums-com/63708.md) (community post): "bulk status changes for production orders, new fields and FactBoxes"
 - [Dynamics 365 Business Central Blog Series: Adding Barcodes](../../../posts/yzhums-com/65570.md) (community post): "printing barcodes from production orders work without customization"
 - [Business Central 2026 release wave 1 (BC28): Add the Description 2 field to various pages to gain more insight (planning, routing, production order creation, and related processes)](../../../posts/yzhums-com/71239.md) (community post): "Description 2 field is now available for personalization on multiple pages in Business Central 2026"
 - [Business Central 2026 release wave 1 (BC28): Experience improved usability in manufacturing](../../../posts/yzhums-com/72006.md) (community post): "improves manufacturing usability by enhancing serial-tracked item handling in output journals"
 - [Dynamics 365 Business Central: How to quickly create Production Orders from Sales Orders](../../../posts/yzhums-com/74091.md) (community post): "Production orders can be created directly from sales orders in Business Central"
 - [Dynamics 365 Business Central: How to flow/pass custom field values from Sales Order to Production Order](../../../posts/yzhums-com/74172.md) (community post): "pass values from Sales Order to Production Order by subscribing to events"
+- [What's New: Value Chain Automation with Transfer Orders (2025 release wave 1)](../../../videos/bnqxycPzbeI.md) (video): "Emissions from Production and Assembly Orders; automatic emission updates"
 - [Manufacturing Foundations BOM (2026)](../../../videos/GEuUFcgFZF0.md) (video): "bill of materials; bom; production order; assembly; replenishment; components"
 - [What's New in Manufacturing: Streamline Product Design (2025 release wave 1)](../../../videos/giNi8WtCX_s.md) (video): "production bom; document attachments; bom versions; version comparison; subassembly display; bulk editing; version certification"
 - [Execution & Control Flushing Methods (2026)](../../../videos/oIoH3gxc0uk.md) (video): "flushing methods; production orders; material consumption; routing link codes; forward flushing; backward flushing"

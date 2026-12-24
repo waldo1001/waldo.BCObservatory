@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T01:03:45.974Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -99,6 +99,7 @@ links:
     - post/demiliani-com/12644
     - post/demiliani-com/13814
     - post/demiliani-com/17529
+    - post/demiliani-com/17940
     - post/katson-com/5614
     - post/kauffmann-nl/8436
     - post/thinkaboutit-be/8400
@@ -203,7 +204,7 @@ coverage:
   learn: 8
   code: 0
   video: 4
-  blog: 8
+  blog: 9
   guideline: 0
 bc_forms: []
 member_hash: 69eac98ac3509b30b15900079714f9d3546b4ea11aac6d5b7228ce8677ee298c
@@ -347,6 +348,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: debugging agent sessions.](../../../../posts/demiliani-com/12644.md) (community post): "AL Language extension runtime 17.0 introduces debugging support for agent sessions in Business Central"
 - [Dynamics 365 Business Central: new model choice in Agent definition.](../../../../posts/demiliani-com/13814.md) (community post): "new Agent codeunit methods: SetModelId, SetModelIdToAuto, GetModelId"
 - [Copilots and agents for Dynamics 365 Business Central: our new book is out!](../../../../posts/demiliani-com/17529.md) (community post): "covering copilots, agents, and various implementation approaches using AL"
+- [Copilots & Agents for BC #9: The conference is over. The learning isn’t.](../../../../posts/demiliani-com/17940.md) (community post): "Sequential agent orchestration uses a RAG agent to retrieve and answer, then a summary agent"
 - [Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It](../../../../posts/katson-com/5614.md) (community post): "Production agents require AL implementation for versioning and upgrades"
 - [Designing Agents for Business Central](../../../../posts/kauffmann-nl/8436.md) (community post): "Production agents require manual conversion to AL code"
 - [Business Central 29: What’s New in the MCP Server?](../../../../posts/thinkaboutit-be/8400.md) (community post): "AI agents dynamically construct and execute AL queries to analyze data across multiple tables"

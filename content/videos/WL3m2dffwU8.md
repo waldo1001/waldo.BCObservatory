@@ -21,7 +21,7 @@ review:
   flags:
     - quote-check
 generated:
-  at: "2026-10-30T08:03:27.657Z"
+  at: "2026-12-24T01:00:25.978Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -95,7 +95,7 @@ chapters:
     title: Availability and next steps
 features:
   - name: Unified Microsoft Copilot Chat
-    status: ga
+    status: preview
     t: 18
     verified: false
     status_source: roadmap
@@ -107,28 +107,28 @@ features:
     verified: false
     status_source: video
   - name: Copilot button in Business Central
-    status: ga
+    status: preview
     t: 92
     verified: false
     status_source: roadmap
     roadmap_ids:
       - "573362"
   - name: Copilot question answering on Business Central data
-    status: ga
+    status: preview
     t: 103
     verified: false
     status_source: roadmap
     roadmap_ids:
       - "573362"
   - name: Side-by-side data viewing with Copilot
-    status: ga
+    status: preview
     t: 162
     verified: false
     status_source: roadmap
     roadmap_ids:
       - "573362"
   - name: Multi-turn Copilot conversation
-    status: ga
+    status: preview
     t: 162
     verified: false
     status_source: roadmap
@@ -185,12 +185,12 @@ The demo shows Copilot answering general questions and questions about Business 
 
 | Feature | Status | At |
 |---|---|---|
-| Unified Microsoft Copilot Chat | generally available (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [0:18](https://www.youtube.com/watch?v=WL3m2dffwU8&t=18s) |
+| Unified Microsoft Copilot Chat | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [0:18](https://www.youtube.com/watch?v=WL3m2dffwU8&t=18s) |
 | Copilot with Work IQ integration | status not stated | [0:49](https://www.youtube.com/watch?v=WL3m2dffwU8&t=49s) |
-| Copilot button in Business Central | generally available (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [1:32](https://www.youtube.com/watch?v=WL3m2dffwU8&t=92s) |
-| Copilot question answering on Business Central data | generally available (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [1:43](https://www.youtube.com/watch?v=WL3m2dffwU8&t=103s) |
-| Side-by-side data viewing with Copilot | generally available (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [2:42](https://www.youtube.com/watch?v=WL3m2dffwU8&t=162s) |
-| Multi-turn Copilot conversation | generally available (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [2:42](https://www.youtube.com/watch?v=WL3m2dffwU8&t=162s) |
+| Copilot button in Business Central | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [1:32](https://www.youtube.com/watch?v=WL3m2dffwU8&t=92s) |
+| Copilot question answering on Business Central data | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [1:43](https://www.youtube.com/watch?v=WL3m2dffwU8&t=103s) |
+| Side-by-side data viewing with Copilot | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [2:42](https://www.youtube.com/watch?v=WL3m2dffwU8&t=162s) |
+| Multi-turn Copilot conversation | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [2:42](https://www.youtube.com/watch?v=WL3m2dffwU8&t=162s) |
 
 A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T01:03:45.974Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -73,15 +73,10 @@ links:
     - change/bcapps/12817
     - change/bcapps/12821
     - change/bcapps/13760
-    - change/bcapps/14492
-    - change/bcapps/14541
-    - change/bcapps/14598
-    - change/bcapps/14706
-    - change/bcapps/14734
     - change/bcapps/14802
-    - change/bcapps/14839
-    - change/bcapps/14884
-    - change/bcapps/15226
+    - change/bcapps/14804
+    - change/bcapps/14810
+    - change/bcapps/14817
     - change/bcapps/9910
 learn_toc_path:
   - Copilot and agent capabilities
@@ -143,15 +138,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12817 [SOA] Use company display name in default email signature](../../../../changes/bcapps/12817.md) (code change): "Sales Order Agent now uses company display name instead of internal company identifier"
 - [#12821 [SOA] Copy manual task attachments to sales quotes](../../../../changes/bcapps/12821.md) (code change): "Sales Order Agent now copies manual task attachments to sales quotes"
 - [#13760 [Expense Agent] Allow receipt submission with unresolved VAT setup](../../../../changes/bcapps/13760.md) (code change): "VAT posting group and posting setup checks move from receipt submission to posting"
-- [#14492 [Main] Expense Agent: register the Copilot capability as generally available](../../../../changes/bcapps/14492.md) (code change): "Expense Agent Copilot capability is now registered as Generally Available"
-- [#14541 [Expense Agent] Send company scope header on company-bound requests](../../../../changes/bcapps/14541.md) (code change): "Expense Agent now sends an X-ERP-Scope header on company-bound requests"
-- [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../../changes/bcapps/14598.md) (code change): "receipts can be matched, attached, and their extracted data applied to expenses"
-- [#14706 [main] Clarify Expense Agent evaluation wording](../../../../changes/bcapps/14706.md) (code change): "Expense Agent setup wizard now clarifies that the evaluation is experimental"
-- [#14734 [Expense Agent] Expose itemization support and refine validation](../../../../changes/bcapps/14734.md) (code change): "Expenses Agent exposes itemization capability support and refines validation"
 - [#14802 Bug 661109: [Expense Agent] Concurrent expense API creates deadlock on Expense Rule Violation: pre-insert ApplyRule(false, true) writes violations under blank Expense No.](../../../../changes/bcapps/14802.md) (code change): "The Expense Agent now uses read isolation for an IsEmpty check"
-- [#14839 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../../changes/bcapps/14839.md) (code change): "Create Expense GL Account codeunit in the Expense Agent app now applies safer filtering"
-- [#14884 [Expense Agent] Replace the receipt of a corporate card expense](../../../../changes/bcapps/14884.md) (code change): "Expense Agent now supports replacing receipts on corporate card expenses"
-- [#15226 [Expense Agent] Lost receipt under the no-receipt limit, and payment changes on manual-expense report lines](../../../../changes/bcapps/15226.md) (code change): "Lost receipt declarations under the no-receipt limit are now preserved when users manually declare them"
+- [#14804 Bug 661559: [Expense Agent] Remove Preview badge from setup wizard](../../../../changes/bcapps/14804.md) (code change): "The Preview badge has been removed from the Expense Agent setup wizard"
+- [#14810 Deliverable 660642: Handle Receipt number required vs. no receipt](../../../../changes/bcapps/14810.md) (code change): "Expense Agent now allows missing receipt numbers for expenses below the category limit"
+- [#14817 [Expense Agent] Provider-specific corporate card identification, numbering, and samples](../../../../changes/bcapps/14817.md) (code change): "Expense Agent corporate cards now support provider-specific identification digit lengths"
 - [#9910 [SOA] Move attachment processing to direct model reading](../../../../changes/bcapps/9910.md) (code change): "Sales Order Agent now processes PDF and image attachments directly with GPT-4.1 mini"
 - [Quick Tip: What’s in Business Central Update 28.1](../../../../posts/thinkaboutit-be/7920.md) (community post): "Expense Agent automates receipt extraction, categorization, per diem calculation"
 - [Quick Tip: What’s in Business Central Update 28.3](../../../../posts/thinkaboutit-be/8022.md) (community post): "Expense Agent adds support for Danish, French, Spanish languages with German coming soon"

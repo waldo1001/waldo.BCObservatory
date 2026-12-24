@@ -1,22 +1,21 @@
 {
   "item_id": "blog/yzhums-com/77996",
-  "input_hash": "12e833f9424e12cfd98883060905aa72597a5b7c5f22413c50032f0e39d1f32b",
-  "verdict": "fix",
+  "input_hash": "0f894c2684588d5e934a0dffce7a0a588136ce5cdc5556971b35207a429aef3e",
+  "verdict": "approve",
   "by": "opus",
-  "at": "2026-12-23T01:01:50.176Z",
+  "at": "2026-12-24T01:02:51.691Z",
   "issues": [
-    "Summary, quote and features match this collection of control add-in articles.",
-    "The last key point says the series covers both simple and complex extensions, which the post never says. Replaced the key points without it."
+    "Summary, key points and features are all supported by the post. The weather widget and barcode scanner appear in the listed or related articles.",
+    "Quote 2 leaves out a short opening phrase from the original but keeps its meaning.",
+    "The sales system tag is a loose fit but acceptable, since several examples are built on the sales order page."
   ],
-  "applied": [
-    "key points rewritten"
-  ],
+  "applied": [],
   "rejected_edits": [],
   "prompt_version": 1,
   "llm": {
     "model": "claude-opus-5-5",
     "cached": false,
-    "cost_usd": 0.042145,
-    "posts_in_call": 3
+    "cost_usd": 0.038782,
+    "posts_in_call": 2
   }
 }

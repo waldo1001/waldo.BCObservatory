@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-10-24T00:57:10.969Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 6f1ff7c877e7bd9691609ba8eec02334298517a260fa2afd4b1b70fa14cd77a5
@@ -163,6 +163,9 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/12702
+    - change/bcapps/12708
 learn_toc_path:
   - Deprecated features
   - Local functionality
@@ -206,5 +209,12 @@ Path: [Deprecated features](../deprecated-features.md) > Local functionality · 
 - [Swiss features that are moved, removed, or replaced \| Microsoft Docs](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-ch): We're constantly streamlining and adjusting our app in-step with market developments. Read about the features for Switzerland that we have moved, removed, or replaced.
 - [UK Features that are Moved, Removed, or Replaced \| Microsoft Docs](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-uk): We are constantly streamlining and adjusting our app in-step with market developments. Read about the features for the UK that we have moved, removed, or replaced.
 - [United States Features that are Moved, Removed, or Replaced \| Microsoft Docs](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-us): We are constantly streamlining and adjusting our app in-step with market developments. Read about the features for the United States that we have moved, removed, or replaced.
+
+## Videos, posts and code changes
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [#12702 Remove duplicate AU layer files](../../../changes/bcapps/12702.md) (code change): "Two duplicate AU layer source files that are compiler-equivalent to their W1 counterparts"
+- [#12708 Remove duplicate DACH layer files](../../../changes/bcapps/12708.md) (code change): "Duplicate DACH layer source files that were compiler-token equivalent to their W1 counterparts"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

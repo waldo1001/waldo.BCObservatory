@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.005Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -160,8 +160,8 @@ links:
     - change/bcapps/12770
     - change/bcapps/13358
     - change/bcapps/13447
-    - change/bcapps/14065
     - change/bcapps/14096
+    - change/bcapps/14853
     - change/bcapps/9578
     - change/bcapps/9984
 learn_toc_path:
@@ -299,8 +299,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12770 [Main]-Project Ledger Entry does not get the modified amount from Purchase Order Statistics if the Purchase line is of type G/L Account in the Spanish version.](../../../../../changes/bcapps/12770.md) (code change): "Modified invoice discounts on G/L Account lines in purchase orders, even though G/L entries were correct"
 - [#13358 [main] bug 656582 Add Maintenance Code field on purchase order subpage and purchase invoice subpage](../../../../../changes/bcapps/13358.md) (code change): "Maintenance Code field added to the Purch. Invoice Subform page"
 - [#13447 [master]"El título Importe pendiente resulta ambiguo entre varios campos de la tabla Mov. proveedor." error if you try to Create Payment for some Vendor Ledger Entries filtered by Remaining Amount <> 0 in the Spanish version.](../../../../../changes/bcapps/13447.md) (code change): "Create Payment for some Vendor Ledger Entries filtered by Remaining Amount"
-- [#14065 [Main]Decimal range error when reducing Direct Unit Cost on a purchase line linked to a foreign-currency project](../../../../../changes/bcapps/14065.md) (code change): "decimal range error occurring when reducing Direct Unit Cost on purchase lines"
 - [#14096 [29.x]-"El título Importe pendiente resulta ambiguo entre varios campos de la tabla Mov. proveedor." error if you try to Create Payment for some Vendor Ledger Entries filtered by Remaining Amount <> 0 in the Spanish version.](../../../../../changes/bcapps/14096.md) (code change): "Create Payment no longer fails with an ambiguous 'Importe pendiente' caption error"
+- [#14853 Report 400: convert applied refunds into the payment currency for the total](../../../../../changes/bcapps/14853.md) (code change): "Report 400 now converts applied refunds to the payment's currency"
 - [#9578 [E-Documents Core] - Enabling remittance advice export via E-Documents (payment journal + posted payments)](../../../../../changes/bcapps/9578.md) (code change): "remittance advice export via E-Documents payment journal posted payments"
 - [#9984 [Main] Error with unposted prepayment amounts on Order](../../../../../changes/bcapps/9984.md) (code change): "Error with unposted prepayment amounts on Order"
 - [Comparing the Pay Vendor Process in Dynamics SL with Dynamics 365 Business Central](../../../../../videos/fpc_XlVEnWw.md) (video): "Payment journals; Suggest vendor payments wizard; Vendor priority functionality"

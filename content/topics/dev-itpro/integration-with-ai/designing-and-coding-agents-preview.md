@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T01:03:45.974Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -232,18 +232,12 @@ links:
     - change/bcapps/11040
     - change/bcapps/13811
     - change/bcapps/13831
-    - change/bcapps/14498
-    - change/bcapps/14598
     - change/bcapps/14623
     - change/bcapps/14651
+    - change/bcapps/14665
     - change/bcapps/14695
     - change/bcapps/14720
-    - change/bcapps/14723
-    - change/bcapps/14848
-    - change/bcapps/15015
-    - change/bcapps/15101
-    - change/bcapps/15140
-    - change/bcapps/15145
+    - change/bcapps/14739
     - change/bcapps/8967
     - change/bcapps/9359
     - change/bcquality/137
@@ -324,18 +318,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11040 [Agent Archiving] Payables and Expense agent implementation for IAgentArchiving](../../../changes/bcapps/11040.md) (code change): "Payables and Expense agents now implement the IAgentArchiving interface"
 - [#13811 Enable custom agent task creation from the timeline](../../../changes/bcapps/13811.md) (code change): "Custom agents now support creating tasks directly from the timeline"
 - [#13831 [Agent Design Experience] Use native Markdown for custom-agent instructions](../../../changes/bcapps/13831.md) (code change): "Custom agent instructions now use the native Markdown field"
-- [#14498 Return the saved description for accessible Agent Builder agents](../../../changes/bcapps/14498.md) (code change): "Agent Builder agents returns the saved description for accessible agents"
-- [#14598 [Expense Agent] Corporate card transactions as expense report lines](../../../changes/bcapps/14598.md) (code change): "new APIs.. The Card Expense Matches API finds a card expense"
-- [#14623 Allow agent eval suites to run on a selected model from UI](../../../changes/bcapps/14623.md) (code change): "Agent eval suites now support selecting a model from the UI"
+- [#14623 Allow agent eval suites to run on a selected model from UI](../../../changes/bcapps/14623.md) (code change): "Agent eval suites to run on a selected model from UI"
 - [#14651 Polish Business Skill Card guidance and activation visibility](../../../changes/bcapps/14651.md) (code change): "Copilot and agents use name and description to find matching skills"
-- [#14695 Support Markdown files in Business Skills import](../../../changes/bcapps/14695.md) (code change): "Support Markdown files in Business Skills import with YAML frontmatter parsing"
+- [#14665 Group Business Skill content actions under Actions](../../../changes/bcapps/14665.md) (code change): "Business Skill Content Part page now groups View history and Download"
+- [#14695 Support Markdown files in Business Skills import](../../../changes/bcapps/14695.md) (code change): "Support Markdown files in Business Skills import"
 - [#14720 [MCP][Agent] Show agent descriptions in configuration and selection](../../../changes/bcapps/14720.md) (code change): "Agent descriptions are now displayed in read-only columns on MCP"
-- [#14723 Deliverable 660001: [AI Monetization 2.0][Sales Order Agent] Check the AI quota with Daybreak too, and update custom billing views](../../../changes/bcapps/14723.md) (code change): "Sales Order Agent now checks AI quota using Daybreak"
-- [#14848 Payables Agent V2: make Item References read-only for the agent](../../../changes/bcapps/14848.md) (code change): "Agent evaluation tests showed 42 of 42 task stalls eliminated"
-- [#15015 [Expense Agent] Card line lost-receipt declaration and receipt requirement check API](../../../changes/bcapps/15015.md) (code change): "New APIs and capabilities added to the Expense Agent"
-- [#15101 removing PA-adhoc assigning of permissionsets](../../../changes/bcapps/15101.md) (code change): "Agent system module now handles permission set assignment at creation based on metadata"
-- [#15140 [SOA] Add Business Skills customization guide](../../../changes/bcapps/15140.md) (code change): "A customization guide resource was added to the Sales Order Agent app"
-- [#15145 PA V2 fixes to some failure modes](../../../changes/bcapps/15145.md) (code change): "Payables Agent V2 fixes agent confusion about external document numbers"
+- [#14739 Opting in for Data query tools in Agent metadata for PA](../../../changes/bcapps/14739.md) (code change): "Payables Agent now supports data query tools and benefits from refined prompt instructions"
 - [#8967 Ability to archive agents](../../../changes/bcapps/8967.md) (code change): "Agents can now be archived by admins from the Agent List"
 - [#9359 Sales Order Agent: ignore attachments larger than 25 MB during email retrieval](../../../changes/bcapps/9359.md) (code change): "Sales Order Agent now ignores email attachments larger than 25 MB"
 - [#137 Add community guidance and review support for Business Central agents](../../../changes/bcquality/137.md) (code change): "Business Central agent developers gain 20 community-authored guidance rules covering agent registration"
@@ -348,8 +336,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Agents in Business Central – part 2 – the prompt](../../../posts/bertverbeek-nl/1237.md) (community post): "Building effective agents in Business Central requires well-structured prompts with clear responsibilities"
 - [Agents in Business Central – part 5 – Creating agent from code](../../../posts/bertverbeek-nl/1272.md) (community post): "explains how to create, configure, and register agents programmatically in Business Central using AL code"
 - [Agents in Business Central – part 6 – The conclusion](../../../posts/bertverbeek-nl/1290.md) (community post): "Agents built directly in Business Central with those created in Copilot Studio"
-- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../../posts/demiliani-com/17741.md) (community post): "building AI agents for Business Central using a conference management scenario"
-- [Copilots & Agents for BC #8: who’s in charge here?](../../../posts/demiliani-com/17894.md) (community post): "Handing off customer requests between AI agents using Azure Logic Apps"
+- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../../posts/demiliani-com/17741.md) (community post): "AI agents in BC should solve measurable bottlenecks with clear success metrics"
+- [Copilots & Agents for BC #8: who’s in charge here?](../../../posts/demiliani-com/17894.md) (community post): "Azure Logic Apps Agent Loop manages handoffs between multiple specialized agents"
 - [Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It](../../../posts/katson-com/5614.md) (community post): "Custom agents in Business Central execute complex, reasoning-intensive tasks autonomously"
 - [Designing Agents for Business Central](../../../posts/kauffmann-nl/8436.md) (community post): "The Agent Design Experience in Business Central v27.4 is a sandbox tool"
 - [Directions EMEA 2026, Day 2: Cowork, Agentic Development and Fabric](../../../posts/thinkaboutit-be/8359.md) (community post): "agentic AL development with BCQuality for Business Central-specific knowledge"

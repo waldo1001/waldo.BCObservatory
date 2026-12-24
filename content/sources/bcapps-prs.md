@@ -2,7 +2,7 @@
 id: source/bcapps-prs
 type: source
 title: microsoft/BCApps pull requests
-summary: "microsoft/BCApps pull requests: 1750 code changes in the knowledge base, 2026-07-07 to 2026-12-22, mostly about development, finance, integration."
+summary: "microsoft/BCApps pull requests: 1755 code changes in the knowledge base, 2026-07-07 to 2026-12-23, mostly about development, finance, integration."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T00:11:52.399Z"
+  at: "2026-12-24T00:12:12.002Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: eb3163188cf855a6eab75ab87c6ea46a52c740f271aca8a6ac28ee0b2f15e074
+  input_hash: 657ffdacafa4c81af6e5c65ec8937c80580ffcd156f8806ea08a90a6eb8e45f1
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
@@ -1785,13 +1785,18 @@ links:
     - change/bcapps/15429
     - change/bcapps/15321
     - change/bcapps/15582
+    - change/bcapps/14886
+    - change/bcapps/15692
+    - change/bcapps/15690
+    - change/bcapps/15699
+    - change/bcapps/15516
 source_id: bcapps-prs
 kind: github-pr
 url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 1750
+item_count: 1755
 footprint:
   systems:
     - id: development
@@ -1799,26 +1804,26 @@ footprint:
     - id: finance
       weight: 686
     - id: integration
-      weight: 522
+      weight: 526
     - id: inventory
-      weight: 346
+      weight: 347
     - id: copilot
-      weight: 322
+      weight: 326
     - id: sales
-      weight: 308
+      weight: 310
   topics:
     - id: bc30
-      weight: 1578
+      weight: 1582
     - id: main
-      weight: 1578
+      weight: 1582
     - id: fix
-      weight: 1102
+      weight: 1106
     - id: feature
-      weight: 470
+      weight: 471
     - id: bc29
-      weight: 172
+      weight: 173
     - id: releases/29.x
-      weight: 172
+      weight: 173
     - id: refactor
       weight: 83
     - id: performance
@@ -1832,13 +1837,15 @@ footprint:
       weight: 38
     - id: page Expense Agent Setup Wizard
       weight: 32
+    - id: codeunit Export XRechnung Document
+      weight: 27
     - id: table Expense Agent Setup
       weight: 27
     - id: table Expense Report Header
       weight: 27
     - id: table Expense Report Line
       weight: 26
-    - id: codeunit Export XRechnung Document
+    - id: codeunit Export ZUGFeRD Document
       weight: 25
     - id: page Expense Agent Setup
       weight: 25
@@ -1846,20 +1853,18 @@ footprint:
       weight: 24
     - id: table Purchase Line
       weight: 24
-    - id: codeunit Export ZUGFeRD Document
-      weight: 23
     - id: permissionset Expense Agent - Objects
       weight: 23
     - id: table Expense
       weight: 22
   features: []
 first_item: "2026-07-07"
-last_item: "2026-12-22"
+last_item: "2026-12-23"
 ---
 
 # microsoft/BCApps pull requests
 
-> microsoft/BCApps pull requests: 1750 code changes in the knowledge base, 2026-07-07 to 2026-12-22, mostly about development, finance, integration.
+> microsoft/BCApps pull requests: 1755 code changes in the knowledge base, 2026-07-07 to 2026-12-23, mostly about development, finance, integration.
 
 [https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -1867,16 +1872,16 @@ last_item: "2026-12-22"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (688) | bc30 (1578) | codeunit Gen. Jnl.-Post Line (38) |
-| finance (686) | main (1578) | page Expense Agent Setup Wizard (32) |
-| integration (522) | fix (1102) | table Expense Agent Setup (27) |
-| inventory (346) | feature (470) | table Expense Report Header (27) |
-| copilot (322) | bc29 (172) | table Expense Report Line (26) |
-| sales (308) | releases/29.x (172) | codeunit Export XRechnung Document (25) |
-|  | refactor (83) | page Expense Agent Setup (25) |
-|  | performance (46) | permissionset Expense Management - Objects (24) |
-|  | codeunit gen. jnl.-post line (32) | table Purchase Line (24) |
-|  | other (28) | codeunit Export ZUGFeRD Document (23) |
+| development (688) | bc30 (1582) | codeunit Gen. Jnl.-Post Line (38) |
+| finance (686) | main (1582) | page Expense Agent Setup Wizard (32) |
+| integration (526) | fix (1106) | codeunit Export XRechnung Document (27) |
+| inventory (347) | feature (471) | table Expense Agent Setup (27) |
+| copilot (326) | bc29 (173) | table Expense Report Header (27) |
+| sales (310) | releases/29.x (173) | table Expense Report Line (26) |
+|  | refactor (83) | codeunit Export ZUGFeRD Document (25) |
+|  | performance (46) | page Expense Agent Setup (25) |
+|  | codeunit gen. jnl.-post line (32) | permissionset Expense Management - Objects (24) |
+|  | other (28) | table Purchase Line (24) |
 |  |  | permissionset Expense Agent - Objects (23) |
 |  |  | table Expense (22) |
 
@@ -1885,10 +1890,15 @@ last_item: "2026-12-22"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 882
-- 2026-Q4: **************************************** 868
+- 2026-Q4: **************************************** 873
 
 ## Most recent
 
+- [#15516 Add Expense Agent V2 consumption and billing overview support](../changes/bcapps/15516.md) (2026-12-23)
+- [#15699 Fix AI consumption navigation, totals and permission coverage](../changes/bcapps/15699.md) (2026-12-23)
+- [#15690 [Main]-PaymentMeans node should be exported as 59, and mandate reference (BT-89), debited account (BT-91), and creditor identifier (BT-90) are missing in the XML exported from XRECHNUNG and ZUGFeRD for the German version.](../changes/bcapps/15690.md) (2026-12-23)
+- [#15692 [29.x]-PaymentMeans node should be exported as 59, and mandate reference (BT-89), debited account (BT-91), and creditor identifier (BT-90) are missing in the XML exported from XRECHNUNG and ZUGFeRD for the German version.](../changes/bcapps/15692.md) (2026-12-23)
+- [#14886 Sales: Reopen only credited item tracking when a corrective credit memo restores the order](../changes/bcapps/14886.md) (2026-12-23)
 - [#15582 [MAIN] GST e-invoicing (IRN) not supported for RCM self-invoices (RCMDOM/RCMIMP)](../changes/bcapps/15582.md) (2026-12-22)
 - [#15321 Payables Agent review parity: feedback on agent-created purchase documents, V2 cues and review instructions](../changes/bcapps/15321.md) (2026-12-22)
 - [#15429 [Manufacturing] Line no. can be added to the page now.](../changes/bcapps/15429.md) (2026-12-22)
@@ -1904,10 +1914,5 @@ Items per quarter, oldest first:
 - [#15510 Bug 659213: [Subcontracting] Transfer order to subcontractor doesn't apply the SKU Flushing Method on Prod. Order Components](../changes/bcapps/15510.md) (2026-12-21)
 - [#13055 Pause the Sales Order Agent automatically in unattended companies](../changes/bcapps/13055.md) (2026-12-21)
 - [#15472 Add AI consumption overview page for all tenant AI consumption](../changes/bcapps/15472.md) (2026-12-21)
-- [#14156 [Main] Expense Agent: fix paging of expense activity log API](../changes/bcapps/14156.md) (2026-12-21)
-- [#15430 [main] bug 665400 - Update VAT Control Report for legislative changes and improve related functionalities](../changes/bcapps/15430.md) (2026-12-21)
-- [#15111 [main] bug 663307 - Fix "Post Payment VAT and Send" action of Sales Advance Letter](../changes/bcapps/15111.md) (2026-12-21)
-- [#15110 [main] bug 663305 - Fix validation blocking Original Document VAT Date changes when VAT Date Usage is disabled](../changes/bcapps/15110.md) (2026-12-21)
-- [#15633 [Main]-Slice 638116: [Expense Agent][VENDOR] Adding interim approver to the workflow (January '27)](../changes/bcapps/15633.md) (2026-12-21)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

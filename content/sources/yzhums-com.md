@@ -2,7 +2,7 @@
 id: source/yzhums-com
 type: source
 title: Dynamics 365 Lab - Yun Zhu
-summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 424 posts in the knowledge base, 2025-04-28 to 2026-12-22, mostly about development, administration, platform."
+summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 425 posts in the knowledge base, 2025-04-28 to 2026-12-23, mostly about development, administration, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T00:11:52.399Z"
+  at: "2026-12-24T00:12:12.002Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 44f577141585869d72839c6a3a4ce9f176f6a2802b244202986af4d0dc0f5e1e
+  input_hash: 62c92a1991de0052bf9e26dff6afef9f1442d4d79e5a3961fdc8781ddb4986a0
 evidence:
   - kind: blog
     url: https://yzhums.com
@@ -457,6 +457,7 @@ links:
     - post/yzhums-com/20603
     - post/yzhums-com/22831
     - post/yzhums-com/77996
+    - post/yzhums-com/78009
   guidelines: []
 source_id: yzhums-com
 kind: blog
@@ -464,21 +465,21 @@ url: https://yzhums.com
 author: Yun Zhu
 mvp: true
 full_text: false
-item_count: 424
+item_count: 425
 footprint:
   systems:
     - id: development
-      weight: 306
+      weight: 308
     - id: administration
       weight: 224
     - id: platform
-      weight: 209
+      weight: 210
     - id: sales
       weight: 95
+    - id: integration
+      weight: 80
     - id: reporting
       weight: 80
-    - id: integration
-      weight: 79
   topics:
     - id: al development
       weight: 72
@@ -521,18 +522,18 @@ footprint:
       weight: 6
     - id: page Vendor Card
       weight: 6
+    - id: table Item
+      weight: 6
     - id: codeunit Type Helper
-      weight: 5
-    - id: page Item Ledger Entries
       weight: 5
   features: []
 first_item: "2025-04-28"
-last_item: "2026-12-22"
+last_item: "2026-12-23"
 ---
 
 # Dynamics 365 Lab - Yun Zhu
 
-> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 424 posts in the knowledge base, 2025-04-28 to 2026-12-22, mostly about development, administration, platform.
+> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 425 posts in the knowledge base, 2025-04-28 to 2026-12-23, mostly about development, administration, platform.
 
 [https://yzhums.com](https://yzhums.com) · blog · tier community
 
@@ -540,18 +541,18 @@ last_item: "2026-12-22"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (306) | al development (72) | table Customer (14) |
+| development (308) | al development (72) | table Customer (14) |
 | administration (224) | bc28 (27) | table Sales Header (12) |
-| platform (209) | customization (24) | page Customer Card (10) |
+| platform (210) | customization (24) | page Customer Card (10) |
 | sales (95) | bc27 (23) | page Item List (10) |
-| reporting (80) | bc29 (23) | page Item Card (9) |
-| integration (79) | release wave 2 (21) | page Customer List (8) |
+| integration (80) | bc29 (23) | page Item Card (9) |
+| reporting (80) | release wave 2 (21) | page Customer List (8) |
 |  | on-premises (19) | page Sales Order (8) |
 |  | admin center (18) | table Sales Line (7) |
 |  | al language (16) | codeunit Temp Blob (6) |
 |  | copilot (16) | page Vendor Card (6) |
+|  |  | table Item (6) |
 |  |  | codeunit Type Helper (5) |
-|  |  | page Item Ledger Entries (5) |
 
 ## Flight path
 
@@ -563,10 +564,11 @@ Items per quarter, oldest first:
 - 2026-Q1: **************************************** 68
 - 2026-Q2: **************************************** 54
 - 2026-Q3: **************************************** 71
-- 2026-Q4: **************************************** 54
+- 2026-Q4: **************************************** 55
 
 ## Most recent
 
+- [Dynamics 365 Business Central: How to export Item List to Excel with pictures (Using JavaScript Control Add-in and ExcelJS)](../posts/yzhums-com/78009.md) (2026-12-23)
 - [Dynamics 365 Business Central Blog Series: JavaScript Control Add-ins](../posts/yzhums-com/77996.md) (2026-12-22)
 - [Dynamics 365 Business Central: How to set/validate field values by their text names (Using Codeunit 701 “Data Type Management”)](../posts/yzhums-com/22831.md) (2026-12-18)
 - [Dynamics 365 Business Central: 5 ways to check whether a string starts or ends with specific text in AL](../posts/yzhums-com/20603.md) (2026-12-17)
@@ -586,6 +588,5 @@ Items per quarter, oldest first:
 - [Dynamics 365 Business Central: How to pad a string to a specified length with a character (GetPaddedString)](../posts/yzhums-com/77663.md) (2026-11-26)
 - [Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)](../posts/yzhums-com/75960.md) (2026-11-25)
 - [Business Central 2026 release wave 2 (BC29): New API Overview page to view all available APIs (Discover APIs with the API Overview page)](../posts/yzhums-com/77607.md) (2026-11-24)
-- [Dynamics 365 Business Central: How to easily check users and their licenses (User Details)](../posts/yzhums-com/77046.md) (2026-11-20)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

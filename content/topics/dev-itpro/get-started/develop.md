@@ -6,12 +6,12 @@ summary: Develop covers building, customizing, publishing and maintaining Busine
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-24T01:04:47.698Z"
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-24T01:04:48.187Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -315,7 +315,7 @@ narrative: generated
 
 > Develop covers building, customizing, publishing and maintaining Business Central apps. It answers questions on app components, tenant customization, localization, Marketplace submission and validation, app lifecycle, Microsoft versus partner responsibilities, and embed apps.
 
-Path: [Get started](../get-started.md) > Develop · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../get-started.md) > Develop · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -18,7 +18,7 @@ review:
   at: "2026-11-23T00:56:29.997Z"
   flags: []
 generated:
-  at: "2026-11-23T00:15:10.597Z"
+  at: "2026-12-24T00:12:12.002Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -83,7 +83,7 @@ preview:
   image_h: null
   site_name: BC Captain
   favicon: https://bccaptain.com.au/favicon.svg
-  probed_at: "2026-11-23T00:53:20.577Z"
+  probed_at: "2026-12-24T00:59:15.437Z"
 ---
 
 # BC Word Layout MCP 2.1.0: What changes when you print with a report theme?
