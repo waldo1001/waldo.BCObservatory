@@ -6,10 +6,35 @@
   "title": "Sales: Reopen only credited item tracking when a corrective credit memo restores the order",
   "url": "https://github.com/microsoft/BCApps/pull/14886",
   "published_at": "2026-12-23T08:22:09Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-24T00:12:12.002Z"
+    },
+    "fetched": {
+      "at": "2026-12-24T00:13:40.659Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 4,
+      "objects": 3,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-24T00:13:48.977Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.0048
+    },
+    "linked": {
+      "at": "2026-12-24T00:13:49.492Z",
+      "objects": 3,
+      "unjoined": 1,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-24T00:13:49.507Z",
+      "path": "content/changes/bcapps/14886.md"
     }
   },
   "input_hash": "ef1b99e8253451ef2053ac60c59350e9a91b734c:c1",
@@ -29,5 +54,8 @@
     ],
     "community_contribution": false,
     "title_key": "sales reopen only credited item tracking when a corrective credit memo restores the order"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "9073485fa4c52ad470b548d05aa7fae2cb88c3815baf18e5f8000a0d40d2adaf"
 }

@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/14886",
+  "number": 14886,
+  "title": "Sales: Reopen only credited item tracking when a corrective credit memo restores the order",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales",
+    "inventory"
+  ],
+  "summary": "When restoring order quantities on returns, corrective credit memos now reopen only the item tracking entries that were actually credited, instead of reopening all entries from the original invoice line.",
+  "key_points": [
+    "Corrective credit memos now selectively reopen item tracking based on what was actually credited, not all invoiced items",
+    "Partial credit memos for items with serial, lot, or package tracking now correctly restore only the reversed quantities",
+    "Prevents reopening unrelated item tracking entries when crediting a subset of tracked items",
+    "Uses new FilterItemLedgEntriesByReversedTracking helper and RevertPostedItemTracking overload",
+    "Full corrective credit memos continue to reopen everything as before; behavior unchanged when setting is disabled"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "inventory"
+  ],
+  "quote": "reopened the item tracking of every entry on the original invoice line",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.0048,
+    "changes_in_call": 1
+  }
+}
