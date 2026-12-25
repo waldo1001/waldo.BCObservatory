@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -77,7 +77,6 @@ links:
     - change/bcquality/193
     - change/bcquality/227
     - change/bcquality/228
-    - change/bcquality/249
     - change/bcquality/251
     - change/bcquality/273
     - change/bcquality/323
@@ -149,7 +148,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#193 Clarify locale-safe DateFormula Evaluate inputs](../../../../../changes/bcquality/193.md) (code change): "Clarify locale-safe DateFormula Evaluate inputs. Adds a Microsoft Style article"
 - [#227 Evaluation: keep sample comments for the two articles whose rule is about comments](../../../../../changes/bcquality/227.md) (code change): "articles about comments themselves retain full-line comments in samples"
 - [#228 Knowledge: isolated events, FilterGroup scope, BLOB CalcFields and stream text encoding](../../../../../changes/bcquality/228.md) (code change): "Six knowledge articles added to guide developers on isolated events, FilterGroup scope, BLOB CalcFields"
-- [#249 Route guard-dependent and/or conditions to the short-circuit article](../../../../../changes/bcquality/249.md) (code change): "AL performance review skill gains a targeted cue to worklist the boolean-operators-do-not-short-circuit article"
 - [#251 Clarify 20-character limit for assignable permission set names](../../../../../changes/bcquality/251.md) (code change): "Assignable permission sets have a 20-character name limit, not the general 30-character limit"
 - [#273 knowledge(style): SetFilter date operands as replacement values; product name via ProductName](../../../../../changes/bcquality/273.md) (code change): "SetFilter rule prevents date text parsing issues by requiring date operands"
 - [#323 Remove the local Label example from mechanical suggested-code fixes](../../../../../changes/bcquality/323.md) (code change): "Remove the local Label example from mechanical suggested-code fixes"

@@ -35120,37 +35120,30 @@
     "video/BwBR8JwwQa4": {
       "kind": "video",
       "key": "video/BwBR8JwwQa4",
-      "hash": "7bd4205992410d8455a19c5eb0080a7a0e9ab12f6b5a916dffb1f17b44b26b85",
+      "hash": "61db64003498b43bca89c4a83df8f5ce489459e577541b807f5c3049ecb87b47",
       "video_id": "BwBR8JwwQa4",
       "title": "What's New in Shopify Connector: Shopify B2B Companies and Company Locations (2025 release wave 1)",
-      "at": "2026-11-19T00:53:04.360Z",
+      "at": "2026-12-25T00:42:11.539Z",
       "matches": [
         {
           "feature": 0,
           "name": "Shopify B2B company locations import",
           "t": 5,
           "roadmap_id": "573342",
-          "quote": "Shopify connector now imports all company locations from Shopify into Business Central"
+          "quote": "Shopify connector now imports all company locations from Shopify"
         },
         {
           "feature": 0,
           "name": "Shopify B2B company locations import",
           "t": 5,
           "roadmap_id": "576836",
-          "quote": "Shopify connector now imports all company locations from Shopify into Business Central"
+          "quote": "Shopify connector now imports all company locations from Shopify"
         },
         {
           "feature": 1,
           "name": "Tax ID automatic entity mapping",
           "t": 5,
           "roadmap_id": "573342",
-          "quote": "Tax ID information imported from Shopify can be used for automatic entity mapping"
-        },
-        {
-          "feature": 1,
-          "name": "Tax ID automatic entity mapping",
-          "t": 5,
-          "roadmap_id": "576836",
           "quote": "Tax ID information imported from Shopify can be used for automatic entity mapping"
         },
         {
@@ -35158,55 +35151,34 @@
           "name": "Customer export with tax ID and company ID",
           "t": 25,
           "roadmap_id": "573342",
-          "quote": "When exporting customer data from Business Central to Shopify, the connector now includes tax ID"
+          "quote": "connector now includes tax ID and company ID information"
         },
         {
           "feature": 3,
           "name": "Payment terms mapping",
           "t": 69,
           "roadmap_id": "573342",
-          "quote": "Payment terms can be mapped between Shopify and Business Central, with payment term details transferring"
-        },
-        {
-          "feature": 3,
-          "name": "Payment terms mapping",
-          "t": 69,
-          "roadmap_id": "576836",
-          "quote": "Payment terms can be mapped between Shopify and Business Central, with payment term details transferring"
+          "quote": "Payment terms can be mapped between Shopify and Business Central"
         },
         {
           "feature": 4,
           "name": "Automatic catalog creation with customer-specific pricing",
           "t": 25,
           "roadmap_id": "573342",
-          "quote": "Shopify connector can automatically create catalogs ensuring prices are equal between Shopify"
-        },
-        {
-          "feature": 4,
-          "name": "Automatic catalog creation with customer-specific pricing",
-          "t": 25,
-          "roadmap_id": "576836",
-          "quote": "Shopify connector can automatically create catalogs ensuring prices are equal between Shopify"
+          "quote": "automatically create catalogs ensuring prices are equal between Shopify and Business Central"
         },
         {
           "feature": 5,
           "name": "Shopify shop card tax ID mapping field",
           "t": 131,
           "roadmap_id": "573342",
-          "quote": "New field on Shopify shop card page allows configuration of which tax ID to send to Shopify"
+          "quote": "New field on Shopify shop card page allows configuration of which tax ID"
         },
         {
           "feature": 6,
           "name": "Company attention field in location",
           "t": 186,
           "roadmap_id": "573342",
-          "quote": "Shopify connector fills in the company/attention field in the created company location"
-        },
-        {
-          "feature": 6,
-          "name": "Company attention field in location",
-          "t": 186,
-          "roadmap_id": "576836",
           "quote": "Shopify connector fills in the company/attention field in the created company location"
         }
       ]
@@ -35214,10 +35186,10 @@
     "video/ByRoL46n-Gg": {
       "kind": "video",
       "key": "video/ByRoL46n-Gg",
-      "hash": "1940f8ec32fe72ca44a063bcb2a6bbaef0158e9b54df773bf004b469663899f6",
+      "hash": "12a4681c75efc09749d5fbfcbf6149e53e6299ff87d7ea41b9829152b21daad9",
       "video_id": "ByRoL46n-Gg",
       "title": "Introducing: Dynamics 365 Field Service Integration with Business Central (2024 release wave 1)",
-      "at": "2026-11-19T00:53:04.886Z",
+      "at": "2026-12-25T00:42:12.834Z",
       "matches": []
     },
     "video/BZF4MrVfvfY": {
@@ -35272,11 +35244,33 @@
     "video/C5OdiYfxozc": {
       "kind": "video",
       "key": "video/C5OdiYfxozc",
-      "hash": "b4daffb3c415ebc250d08f6e8aae969c768395bcb7e7ebe415a0ac1772721d44",
+      "hash": "3c292b5aa9ff87db0d05d4bd7de235c35779c2e03c9d5d39ea10e2751ba7039f",
       "video_id": "C5OdiYfxozc",
       "title": "Going Stargazing with the Business Central Observatory",
-      "at": "2026-12-22T00:48:07.907Z",
-      "matches": []
+      "at": "2026-12-25T00:42:11.652Z",
+      "matches": [
+        {
+          "feature": 2,
+          "name": "MCP server for BC Observatory",
+          "t": 136,
+          "roadmap_id": "573312",
+          "quote": "MCP server for BC Observatory. A Model Context Protocol server that provides programmatic access to the BC Observatory data"
+        },
+        {
+          "feature": 2,
+          "name": "MCP server for BC Observatory",
+          "t": 136,
+          "roadmap_id": "576789",
+          "quote": "MCP server for BC Observatory. A Model Context Protocol server that provides programmatic access"
+        },
+        {
+          "feature": 5,
+          "name": "Field schema queries via MCP",
+          "t": 242,
+          "roadmap_id": "573312",
+          "quote": "Field schema queries via MCP. Ability to query AL table field definitions through MCP"
+        }
+      ]
     },
     "video/c91E6IykUnk": {
       "kind": "video",
@@ -35308,10 +35302,10 @@
     "video/CCIGX86ljYQ": {
       "kind": "video",
       "key": "video/CCIGX86ljYQ",
-      "hash": "3ed830e9f335ef5f5eeb4212ffe230b465186ccf9c801cc4942d153aa58d075d",
+      "hash": "1cf5c6d52242fdd9fb333c195805161baece9cb3d27bd9c886d1fbbf33f11c01",
       "video_id": "CCIGX86ljYQ",
       "title": "What's New: Document Preview in E-Documents (2025 release wave 1)",
-      "at": "2026-12-22T00:48:12.320Z",
+      "at": "2026-12-25T00:42:12.356Z",
       "matches": []
     },
     "video/Ccmzcoqzox0": {
@@ -36309,10 +36303,10 @@
     "video/EVntnDFE1R4": {
       "kind": "video",
       "key": "video/EVntnDFE1R4",
-      "hash": "b1757e951d7f39ffcfa3aff0ec30e922021e870d8c363b4cc630415426c4656e",
+      "hash": "5738f737bcc162455a86f1f26c93d3f981ea743507342a3c3c26365253665e93",
       "video_id": "EVntnDFE1R4",
       "title": "What's New: Business Central Integration with Power Platform (2023 release wave 2)",
-      "at": "2026-12-23T00:58:16.161Z",
+      "at": "2026-12-25T00:42:13.254Z",
       "matches": []
     },
     "video/EwN3xb2q7vE": {
@@ -36882,10 +36876,10 @@
     "video/GM0DNxu39LM": {
       "kind": "video",
       "key": "video/GM0DNxu39LM",
-      "hash": "bd8700a11667134e1fee33447eb43613574208d2f059036f17af3add88a2aed7",
+      "hash": "1846bd1acdd1faac4c89a04935fdaece24d6b2d83bf9f1b54c16d19ca2856f86",
       "video_id": "GM0DNxu39LM",
       "title": "What's New: E-Documents Connectors (2025 release wave 1)",
-      "at": "2026-12-23T00:58:28.921Z",
+      "at": "2026-12-25T00:42:15.146Z",
       "matches": []
     },
     "video/gMyp9JkXf9g": {
@@ -37271,10 +37265,10 @@
     "video/Hdp4KbbGpQA": {
       "kind": "video",
       "key": "video/Hdp4KbbGpQA",
-      "hash": "db2627e42986d7550033136cfd13b5e19cf9107f52ddd2634427508a066bf526",
+      "hash": "77f5c35ea9bce334343c960844085d53dac01bdb6fbbd3ac9190a840ed3c7f4f",
       "video_id": "Hdp4KbbGpQA",
       "title": "Business Central Under the Hood episode 15: BC-Bench: How we evaluate AI on AL tasks",
-      "at": "2026-12-17T01:00:41.045Z",
+      "at": "2026-12-25T00:42:17.911Z",
       "matches": []
     },
     "video/HI7VcPzR2OE": {
@@ -37289,24 +37283,24 @@
     "video/HixajKEd-A4": {
       "kind": "video",
       "key": "video/HixajKEd-A4",
-      "hash": "ee3197493b5dcae2e28ac21db53f36198017765aff3328abc26554ace124653a",
+      "hash": "8ab7b8e407f0129237b7bac7a33ef6df0f2413caefb3dabfc4ad80cdf3f74884",
       "video_id": "HixajKEd-A4",
       "title": "What's new: Match Production Database Configuration (2026 release wave 2)",
-      "at": "2026-12-17T01:00:40.312Z",
+      "at": "2026-12-25T00:42:16.760Z",
       "matches": [
         {
           "feature": 0,
           "name": "Match Production Configuration",
           "t": 7,
           "roadmap_id": "574127",
-          "quote": "temporarily match the configuration of a sandbox database to that of a typical production"
+          "quote": "temporarily match the configuration of a sandbox database to that of a typical production database"
         },
         {
           "feature": 1,
           "name": "Match Production Configuration Button",
           "t": 43,
           "roadmap_id": "574127",
-          "quote": "new button in the admin center for sandbox environments labeled match production configuration"
+          "quote": "match production configuration that initiates the configuration matching process"
         },
         {
           "feature": 2,
@@ -37327,11 +37321,47 @@
     "video/HjsOuhThGKk": {
       "kind": "video",
       "key": "video/HjsOuhThGKk",
-      "hash": "08bba49ecd426c9cc491f0b246c7d3102df8f10e68359255b3d8ce1fc69faee3",
+      "hash": "5f6c3f10d1d0d9f48319a1d844ad8afa803ce2fecde54a92be3b6196cdce907d",
       "video_id": "HjsOuhThGKk",
       "title": "What's New: Summarize with Copilot (2025 release wave 1)",
-      "at": "2026-11-21T00:52:21.013Z",
-      "matches": []
+      "at": "2026-12-25T00:42:19.859Z",
+      "matches": [
+        {
+          "feature": 0,
+          "name": "Summary fact box",
+          "t": 65,
+          "roadmap_id": "573362",
+          "quote": "concise and simple summaries of key information tailored to the user's role"
+        },
+        {
+          "feature": 1,
+          "name": "Interactive summary drill-down",
+          "t": 99,
+          "roadmap_id": "573362",
+          "quote": "click on summary bullet points to drill down into the source information"
+        },
+        {
+          "feature": 2,
+          "name": "Show more and copilot pane",
+          "t": 201,
+          "roadmap_id": "573362",
+          "quote": "opens the copilot pane with expanded summaries and the ability to ask follow-up questions"
+        },
+        {
+          "feature": 3,
+          "name": "Summary on posted sales invoice",
+          "t": 284,
+          "roadmap_id": "573362",
+          "quote": "Copilot provides summaries not only on customer cards but also on posted sales invoice pages"
+        },
+        {
+          "feature": 4,
+          "name": "Refresh summary button",
+          "t": 341,
+          "roadmap_id": "573362",
+          "quote": "Refresh summary button to regenerate summaries to get the latest information"
+        }
+      ]
     },
     "video/hL4PUhjyhNY": {
       "kind": "video",
@@ -37593,10 +37623,10 @@
     "video/HvgGcTnYo9g": {
       "kind": "video",
       "key": "video/HvgGcTnYo9g",
-      "hash": "c46cc9f5ab37e956b113df17a5483541303706768f3d502385d990c811ebb5ac",
+      "hash": "6dc65e48c8595d88f8db965abc8604b84865e1615246d4d02eaf64eb88322981",
       "video_id": "HvgGcTnYo9g",
       "title": "Bartek Ingredients Inc.",
-      "at": "2026-11-21T00:52:17.665Z",
+      "at": "2026-12-25T00:42:16.785Z",
       "matches": []
     },
     "video/hX2zkeUvvdY": {
@@ -37697,41 +37727,48 @@
     "video/IAacWsvav1E": {
       "kind": "video",
       "key": "video/IAacWsvav1E",
-      "hash": "c16510166e903e32d727c0b9d7e9358e1d65ed2266deb92f7370a48496cd9abe",
+      "hash": "dcac297b6df5086d03302818172eff02f994b9ec64206859d52595475184f456",
       "video_id": "IAacWsvav1E",
       "title": "What's New: Enhanced Index Management (2026 release wave 1)",
-      "at": "2026-12-17T01:00:39.037Z",
+      "at": "2026-12-25T00:42:17.263Z",
       "matches": [
         {
           "feature": 2,
           "name": "Runtime Index Toggle Capability in Client",
           "t": 179,
           "roadmap_id": "573316",
-          "quote": "ability to turn indexes on and off directly in the Business Central client"
+          "quote": "turn indexes on and off directly in the Business Central client at runtime"
         }
       ]
     },
     "video/IDYhxt-8ImI": {
       "kind": "video",
       "key": "video/IDYhxt-8ImI",
-      "hash": "ba769eb7ec4432c940041d68777912ee3f1b1c20f87900c3cf65d5f89ac79f7e",
+      "hash": "21b7dc6a34697f5b2aabd7a80b06539b3dfa9d3ae4aa00303f4b624217f592dd",
       "video_id": "IDYhxt-8ImI",
       "title": "20260629 - AI Enabled Delivery for Consultants",
-      "at": "2026-12-17T01:00:43.933Z",
+      "at": "2026-12-25T00:42:20.726Z",
       "matches": [
         {
           "feature": 22,
           "name": "Model Context Protocol (MCP)",
           "t": 2245,
           "roadmap_id": "573312",
-          "quote": "MCP is a standard way for AI agents to interact with Business Central APIs without requiring direct integrations"
+          "quote": "Model Context Protocol (MCP). MCP is a standard way for AI agents to interact with Business Central APIs"
+        },
+        {
+          "feature": 22,
+          "name": "Model Context Protocol (MCP)",
+          "t": 2245,
+          "roadmap_id": "576789",
+          "quote": "Model Context Protocol (MCP). MCP is a standard way for AI agents to interact with Business Central APIs"
         },
         {
           "feature": 23,
           "name": "Copilot Studio agents for Business Central",
           "t": 2302,
           "roadmap_id": "576789",
-          "quote": "Copilot Studio allows building AI agents that can query Business Central data using MCP"
+          "quote": "Copilot Studio agents for Business Central. Copilot Studio allows building AI agents that can query Business Central data using MCP"
         }
       ]
     },
@@ -37747,10 +37784,10 @@
     "video/IIdtxatSw7A": {
       "kind": "video",
       "key": "video/IIdtxatSw7A",
-      "hash": "f8d3585c4b4e0c0154ee172e29a745bef3a8053c23fd4011acd332a6119c19a3",
+      "hash": "8cf0aec7eaa21f368b9650835accbbf0eb20af254a2a7f3343545aa438a317be",
       "video_id": "IIdtxatSw7A",
       "title": "Business Central Under the Hood episode 10: Hackers Are at the Gate! Business Central & Security.",
-      "at": "2026-12-17T01:00:47.198Z",
+      "at": "2026-12-25T00:42:20.306Z",
       "matches": []
     },
     "video/ijaOx9sSfkw": {
@@ -37765,10 +37802,10 @@
     "video/ILaWnh0V394": {
       "kind": "video",
       "key": "video/ILaWnh0V394",
-      "hash": "89197005c458973a99bd925a62e7883eae475fe9e381602d57765b4de15a9931",
+      "hash": "f6542212584ac00698d3a633c1a1405468c1d04ce410ae143a8fff6face30d90",
       "video_id": "ILaWnh0V394",
       "title": "Bridging the talent gap together!",
-      "at": "2026-11-22T00:53:49.897Z",
+      "at": "2026-12-25T00:42:22.284Z",
       "matches": []
     },
     "video/inuqqx12yJ8": {
@@ -37792,19 +37829,19 @@
     "video/Ir5BCNHgLm8": {
       "kind": "video",
       "key": "video/Ir5BCNHgLm8",
-      "hash": "a1349937a3a9c8ef5d59c154156835066126e2ccf3490e45bb1aeac8dcbc2ca4",
+      "hash": "e5badd78d617ef060d3122909d242414c3334cc357417db16e233a3b1dbd54f5",
       "video_id": "Ir5BCNHgLm8",
       "title": "I Built an AI Course That Writes AL Code With You — Here's What It Looks Like",
-      "at": "2026-11-22T00:53:51.605Z",
+      "at": "2026-12-25T00:42:24.985Z",
       "matches": []
     },
     "video/ItuCEHpaI1E": {
       "kind": "video",
       "key": "video/ItuCEHpaI1E",
-      "hash": "a8d40e058cb1f7bdb55ed233583242236b66b7ee686eafa45a4ace079e8c029f",
+      "hash": "e23f4bfb471445b186af7f2bd17da26a1d314156fce8f7412980847bf94ff125",
       "video_id": "ItuCEHpaI1E",
       "title": "What's New: Auto-Applying Templates in Integration with Dataverse (2024 release wave 2)",
-      "at": "2026-11-22T00:53:54.998Z",
+      "at": "2026-12-25T00:42:24.694Z",
       "matches": []
     },
     "video/iViHfCgL2L8": {
@@ -37921,10 +37958,10 @@
     "video/Jbo2DOCd7Pw": {
       "kind": "video",
       "key": "video/Jbo2DOCd7Pw",
-      "hash": "de1870fafc27b0ee3bff002e2bf0145aa029645a7cb0c4fdab2befccdae05cc8",
+      "hash": "68f6083236cb4f5d2c233fc608ff44e0e37104857fc5cb5a05c176a1cbeb18ee",
       "video_id": "Jbo2DOCd7Pw",
       "title": "What's New: Integration with Dynamics 365 Field Service (2025 release wave 1)",
-      "at": "2026-12-17T01:00:47.458Z",
+      "at": "2026-12-25T00:42:27.392Z",
       "matches": []
     },
     "video/jdevJbGgB-k": {
@@ -37965,63 +38002,20 @@
     "video/JI5KlMxrtoA": {
       "kind": "video",
       "key": "video/JI5KlMxrtoA",
-      "hash": "f4a09134e3d5d3e5a6adaecf4139a8869aeccb1c3762f559142ad41bc0e8ae6c",
+      "hash": "10267488479b0d437c39f4b91d292f407c8a76199ba85cc2859e949536ab759d",
       "video_id": "JI5KlMxrtoA",
       "title": "How Good Can AL Code Get? — A Live ISO 5055 Review",
-      "at": "2026-12-17T01:00:47.212Z",
+      "at": "2026-12-25T00:42:23.542Z",
       "matches": []
     },
     "video/JI9OpaBx0nk": {
       "kind": "video",
       "key": "video/JI9OpaBx0nk",
-      "hash": "a857513fe5e00429a38ba38d582d99a881e610f57312504d3a54bad678631dcf",
+      "hash": "e659cf093a98566df0b890602a24fd055998608b78cfb88a569870ef836aa0f3",
       "video_id": "JI9OpaBx0nk",
       "title": "Introducing: How to Mock Outbound Http Calls for Easier Testing (2025 release wave 1)",
-      "at": "2026-12-17T01:00:47.545Z",
-      "matches": [
-        {
-          "feature": 0,
-          "name": "HTTP client Handler",
-          "t": 85,
-          "roadmap_id": "573333",
-          "quote": "new test Handler that intercepts outbound HTTP requests"
-        },
-        {
-          "feature": 1,
-          "name": "HTTP client Handler attribute",
-          "t": 146,
-          "roadmap_id": "573333",
-          "quote": "attribute used to mark a procedure as an HTTP client Handler"
-        },
-        {
-          "feature": 2,
-          "name": "Handler functions attribute",
-          "t": 164,
-          "roadmap_id": "573333",
-          "quote": "attribute used to attach an HTTP client Handler to a test method"
-        },
-        {
-          "feature": 4,
-          "name": "Fall-through mechanism",
-          "t": 316,
-          "roadmap_id": "573333",
-          "quote": "decide in the Handler whether to mock a response"
-        },
-        {
-          "feature": 5,
-          "name": "Test HTTP request policy",
-          "t": 500,
-          "roadmap_id": "573334",
-          "quote": "new property that can be added to test codeunits"
-        },
-        {
-          "feature": 8,
-          "name": "Block outbound requests policy",
-          "t": 608,
-          "roadmap_id": "573334",
-          "quote": "prevent automated CI/CD pipelines from hitting actual endpoints"
-        }
-      ]
+      "at": "2026-12-25T00:42:27.058Z",
+      "matches": []
     },
     "video/jJxBswIy_Xw": {
       "kind": "video",
@@ -38035,10 +38029,10 @@
     "video/JKsLjwSh0SQ": {
       "kind": "video",
       "key": "video/JKsLjwSh0SQ",
-      "hash": "bd604cb1e0454fcb2d57c26969d17254e29561fecdbf72395f3fda50dfd62397",
+      "hash": "d1e6c1ac8af668df82cb61f58e92ca11b6ac44ab6a1303f8b45e0e519ec447c8",
       "video_id": "JKsLjwSh0SQ",
       "title": "What's New in AL: Dependency Publishing (2024 release wave 2)",
-      "at": "2026-12-17T01:00:46.497Z",
+      "at": "2026-12-25T00:42:27.452Z",
       "matches": []
     },
     "video/JoGW2xlIq0I": {

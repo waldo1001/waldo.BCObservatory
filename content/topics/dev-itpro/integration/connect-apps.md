@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:55:53.587Z"
   flags: []
 generated:
-  at: "2026-11-29T00:47:26.279Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -76,6 +76,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15574
 learn_toc_path:
   - Integration
   - Connect apps
@@ -136,5 +138,11 @@ The remaining pages support day-to-day API use: filter expressions in OData call
   - Limit: Applications cannot be assigned SUPER permission set; use least-privilege principle and assign only required permissions for integration.
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
+
+## Videos, posts and code changes
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [#15574 Bug 665960: [Document Exchange Service] Harden setup token handling](../../../changes/bcapps/15574.md) (code change): "Document Exchange Service setup now clears stored OAuth tokens"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

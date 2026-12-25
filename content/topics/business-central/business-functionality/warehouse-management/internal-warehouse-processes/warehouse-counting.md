@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:27:45.452Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -54,7 +54,6 @@ links:
   posts: []
   guidelines: []
   changes:
-    - change/bcapps/13201
     - change/bcapps/14701
 learn_toc_path:
   - Business functionality
@@ -111,7 +110,6 @@ Start with "Count and adjust inventory" for the document-based process, or "Coun
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#13201 [main] Bug 592028 Retention policy fails: Bin Mandatory must be equal to 'No' in Location. Current value is 'Yes'.](../../../../../changes/bcapps/13201.md) (code change): "retention policy deletion; CheckLocation validation error when retention engine deletes headers"
 - [#14701 [29x] Warehouse pick fails with "Nothing to handle" when an earlier unshipped pick uses a non-default shipment bin-](../../../../../changes/bcapps/14701.md) (code change): "basic warehouse locations; shipment bins; picked quantities; Subsequent picks no longer fail with 'Nothing to handle'"
 - [What's New: Warehouse Management (2023 release wave 2)](../../../../../videos/8KMcu4B_eTk.md) (video): "Nothing to Handle Error Summary Report; Pickable Quantity Analysis"
 

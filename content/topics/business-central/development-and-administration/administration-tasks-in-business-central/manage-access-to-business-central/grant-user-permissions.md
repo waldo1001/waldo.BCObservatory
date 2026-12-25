@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.256Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -70,10 +70,8 @@ links:
     - post/yzhums-com/73365
   guidelines: []
   changes:
-    - change/bcapps/13435
+    - change/bcapps/11989
     - change/bcapps/14288
-    - change/bcapps/9599
-    - change/bcapps/9692
 learn_toc_path:
   - Development and administration
   - Administration tasks in Business Central
@@ -153,10 +151,8 @@ Then use "Define granular permissions" when the standard permission sets are not
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#13435 Adding Work Type read permissions](../../../../../changes/bcapps/13435.md) (code change): "Added missing Work Type read permissions to Time Sheets"
+- [#11989 [Bug 500351] Allow Effective Permissions for delegated admins and helpdesk](../../../../../changes/bcapps/11989.md) (code change): "The Effective Permissions page now works for delegated admins and helpdesk users"
 - [#14288 Grant report layout override permissions for non-SUPER users](../../../../../changes/bcapps/14288.md) (code change): "Grant report layout override permissions for non-SUPER users"
-- [#9599 Add event subscriber for OpenPermissionSetPage](../../../../../changes/bcapps/9599.md) (code change): "enables programmatic opening of the permission set details card based on client signals"
-- [#9692 Fix effective permission filtering](../../../../../changes/bcapps/9692.md) (code change): "Permission buffer population prioritizes exact object IDs over wildcard object ID 0"
 - [Dynamics 365 Business Central – Why when I create new users do they get full access by default](../../../../../posts/thedynamicsexplorer-com/37042.md) (community post): "edit the licence, turn on Customise Permissions and delete permission sets"
 - [Dynamics 365 Business Central: How to disable/hide Power Automate action group for all users](../../../../../posts/yzhums-com/61951.md) (community post): "can be hidden per user via permission 9630 Allow Action Automate"
 - [Business Central 2026 release wave 1 (BC28): Audit user and group permissions across apps (new Permissions Overview page)](../../../../../posts/yzhums-com/71200.md) (community post): "centralized visibility into permission sets across all installed apps and extensions"

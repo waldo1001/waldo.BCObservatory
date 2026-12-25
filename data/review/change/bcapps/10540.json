@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/10540",
+  "input_hash": "c6abf9c21a6bf80cb0a029fc8a9870a17b6ca3fa0ec074c319d7b2d2c6445efa",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-25T00:46:04.630Z",
+  "issues": [
+    "Key point about Format Document using the new enum is not stated in the description; only that the codeunit file was modified.",
+    "Existing values and persisted ordinals are retained, so user-visible behaviour does not change; behavior_change set to false."
+  ],
+  "applied": [
+    "key points rewritten",
+    "behaviour change false"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.030442,
+    "changes_in_call": 4
+  }
+}

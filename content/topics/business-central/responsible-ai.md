@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -148,15 +148,13 @@ links:
     - video/06vgkq2EXmA
     - video/bCIcq1zESKk
     - video/cVfZoDwKYpI
-    - video/cZCSi6khZFo
     - video/eA7CENx7se0
     - video/NE7NIjpkX3c
     - video/oFG9gBkd2NU
   posts:
-    - post/bertverbeek-nl/1290
     - post/demiliani-com/17741
+    - post/demiliani-com/17748
     - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
-    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-finding-mistakes-is-how-you-learn-ai--b9d0d3ec19
   guidelines: []
 learn_toc_path:
   - Responsible AI
@@ -166,8 +164,8 @@ children: []
 coverage:
   learn: 15
   code: 0
-  video: 7
-  blog: 4
+  video: 6
+  blog: 3
   guideline: 0
 bc_forms: []
 member_hash: dee924cf32bbd2c6aa7b572757816fe90f49498e6b1bee66071818cee41bd7e1
@@ -221,14 +219,12 @@ Start with the overview page "Responsible AI FAQs for Dynamics 365 Business Cent
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Agents in Business Central – part 6 – The conclusion](../../posts/bertverbeek-nl/1290.md) (community post): "Future agent-to-agent protocol support could combine BC robustness with better chat interfaces"
-- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../posts/demiliani-com/17741.md) (community post): "Agents need defined permissions: specify which data they read, what actions they take"
+- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../posts/demiliani-com/17741.md) (community post): "AI agents need defined permissions: specify which data they read, what actions they take"
+- [Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.](../../posts/demiliani-com/17748.md) (community post): "Permissions have three layers: a risk table for each tool"
 - [Can an AI model be brainwashed?](../../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (community post): "AI models can be manipulated through training data or fine-tuning to exhibit hidden behaviors or biased outputs"
-- [Finding the Mistakes Is How You Learn AI](../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-finding-mistakes-is-how-you-learn-ai--b9d0d3ec19.md) (community post): "AI agents can produce technically correct results while missing actual business requirements"
 - [Business Central Under the Hood episode 4: How we built Copilot Chat in Business Central](../../videos/06vgkq2EXmA.md) (video): "jailbreak prevention; harmful input detection; llm evaluation"
 - [What's New: Item Substitution with Copilot (2024 release wave 2)](../../videos/bCIcq1zESKk.md) (video): "responsible ai; llm; embedding; product information"
 - [Microsoft presents: Behind the scenes of how we build the new Expense Agent](../../videos/cVfZoDwKYpI.md) (video): "agentic engineering; evaluation; llm testing; Offline Evaluation Methodology"
-- [Introducing: Sales Lines Suggestions with Copilot ( 2024 release wave 1)](../../videos/cZCSi6khZFo.md) (video): "ai-powered search; confidence scoring; item matching"
 - [What's New: Testing Copilot in Business Central (2024 release wave 2)](../../videos/eA7CENx7se0.md) (video): "prompt engineering; responsible ai; test automation"
 - [What's New: Prepare Your Copilot Extension - Practical Considerations (2025 release wave 1)](../../videos/NE7NIjpkX3c.md) (video): "Hallucinations and Fabrications Management; LLM Response Validation"
 - [What's New: Enhancements to Chat with Copilot (2025 release wave 2)](../../videos/oFG9gBkd2NU.md) (video): "Copilot Safety and Data Handling"

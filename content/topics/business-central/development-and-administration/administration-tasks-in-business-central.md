@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.749Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -383,8 +383,8 @@ links:
   guidelines: []
   changes:
     - change/bcapps/11489
+    - change/bcapps/13598
     - change/bcapps/9400
-    - change/bcapps/9716
 learn_toc_path:
   - Development and administration
   - Administration tasks in Business Central
@@ -559,8 +559,8 @@ Three subtopics go deeper. Manage access to Business Central covers licenses, us
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#11489 Clear Early Access Preview feature list](../../../changes/bcapps/11489.md) (code change): "Early Access Preview feature list is cleared to an empty array"
+- [#13598 Fix concurrent initialization of My Notifications](../../../changes/bcapps/13598.md) (code change): "Fix concurrent initialization of My Notifications"
 - [#9400 Route early preview feedback to the correct OCV area](../../../changes/bcapps/9400.md) (code change): "Early Access Preview feedback now routes to the correct OCV feedback area"
-- [#9716 Expose AppService location and EUDB membership on Environment Information for internal consumption](../../../changes/bcapps/9716.md) (code change): "Environment Information now exposes App Service location and EU Data Boundary membership"
 - [Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta](../../../posts/thinkaboutit-be/8428.md) (community post): "capture the failure details from the Operations log, reproduce the error in a sandbox"
 - [Dynamics 365 Business Central: How to disable/hide OneDrive action group for all users](../../../posts/yzhums-com/63803.md) (community post): "Administrators can disable OneDrive features for all users through the OneDrive Setup assisted setup guide"
 - [Business Central 2026 release wave 1 (BC28.1): Control the lifecycle of report layouts (Layout Status)](../../../posts/yzhums-com/72933.md) (community post): "Layout statuses control approval stages: Draft, Pending Approval, Approved, and Retired"

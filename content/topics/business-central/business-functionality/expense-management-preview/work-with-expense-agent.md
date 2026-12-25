@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -101,6 +101,7 @@ links:
     - change/bcapps/14725
     - change/bcapps/14982
     - change/bcapps/15013
+    - change/bcapps/15633
 learn_toc_path:
   - Business functionality
   - Expense management (preview)
@@ -172,6 +173,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14725 [SOA] Fail fast after technical item search errors](../../../../changes/bcapps/14725.md) (code change): "Sales Order Agent now fails fast and shows a clear error after the first technical item search failure"
 - [#14982 [Main] - Bug 651044: [Expense Agent] Enforce attestation statement rule violation](../../../../changes/bcapps/14982.md) (code change): "Enforce attestation statement rule violation. Expense reports now enforce a rule violation"
 - [#15013 Deliverable 660642: Handle Receipt number required vs. no receipt](../../../../changes/bcapps/15013.md) (code change): "Handle Receipt number required vs. no receipt. Backport to 29.x: expense rule validation"
+- [#15633 [Main]-Slice 638116: [Expense Agent][VENDOR] Adding interim approver to the workflow (January '27)](../../../../changes/bcapps/15633.md) (code change): "Adding interim approver to the workflow"
 - [Expense Agent just got half as expensive, and you can now try it for free](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241.md) (community post): "Free trial of 50 expenses allows full workflow evaluation"
 - [Introducing: Web App for Expense Agent (2026 release wave 1)](../../../../videos/q-udoJPGUKE.md) (video): "Web App for Expense Agent; AI Receipt Extraction"
 - [What's new in Expense Agent: Use Travel Request (2026 release wave 2)](../../../../videos/s3d9vW6tuT8.md) (video): "Travel Request; Travel Request Line Items; Expense Ledger Entries"

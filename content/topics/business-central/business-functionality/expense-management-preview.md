@@ -6,12 +6,12 @@ summary: Expense management (preview) in Business Central covers how employees s
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-25T00:47:23.462Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -359,7 +359,7 @@ narrative: generated
 
 > Expense management (preview) in Business Central covers how employees submit, approve, post and get reimbursed for expenses, manually or with the AI-powered Expense Agent. It answers questions about concepts, setup, daily use and troubleshooting.
 
-Path: [Business functionality](../business-functionality.md) > Expense management (preview) · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../business-functionality.md) > Expense management (preview) · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

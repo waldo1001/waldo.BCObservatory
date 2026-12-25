@@ -12,7 +12,7 @@ review:
   at: "2026-12-08T01:06:00.550Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -320,6 +320,7 @@ links:
     - post/vjeko-com/https-vjeko-com-2026-03-09-al-object-id-ninja-3-2-1-a-lot-has-happened-in-four-days--fb9c8e152a
   guidelines: []
   changes:
+    - change/bcapps/14118
     - change/bcapps/6857
 learn_toc_path:
   - Development
@@ -395,6 +396,7 @@ For daily work, "Working with apps" covers app identity, runtime version, packag
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#14118 Refactor index list refresh and index-disable confirmations](../../../changes/bcapps/14118.md) (code change): "Refactor index list refresh and index-disable confirmations"
 - [#6857 [BC Idea][TableInformation] : Enhance Indexes List Part with SIFT details, visual indicators, and improved index management #6856](../../../changes/bcapps/6857.md) (code change): "Indexes List Part page gains SIFT details, visual indicators, and improved index management"
 - [Be careful with Visual Studio Code extensions…](../../../posts/demiliani-com/13761.md) (community post): "Be careful with Visual Studio Code extensions"
 - [Business Central on Linux? Here, hold my beer!](../../../posts/sshadows-dk/https-sshadows-dk-blog-business-central-on-linux--f313e38282.md) (community post): "Running Business Central on Linux via Wine required implementing missing Windows APIs"

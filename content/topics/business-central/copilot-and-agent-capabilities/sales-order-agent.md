@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:56:29.120Z"
   flags: []
 generated:
-  at: "2026-12-23T01:03:45.974Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -70,7 +70,6 @@ links:
     - video/kwGEoxN46hk
     - video/Qmd6_5vYKDg
     - video/UIL8ej7mSKQ
-    - video/Vq9Nk6_uxmQ
     - video/XhO4oFmoh1M
   posts:
     - post/demiliani-com/11739
@@ -78,7 +77,6 @@ links:
     - post/wingate365-com/https-blog-wingate365-com-2025-12-ask-ai-about-dynamics-licensing-html--28d5fb7f97
     - post/yzhums-com/68482
     - post/yzhums-com/68484
-    - post/yzhums-com/69256
   guidelines: []
   changes:
     - change/bcapps/10005
@@ -94,8 +92,8 @@ children: []
 coverage:
   learn: 4
   code: 2
-  video: 12
-  blog: 6
+  video: 11
+  blog: 5
   guideline: 0
 bc_forms:
   - 4400
@@ -149,7 +147,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Ask AI about Dynamics Licensing](../../../posts/wingate365-com/https-blog-wingate365-com-2025-12-ask-ai-about-dynamics-licensing-html--28d5fb7f97.md) (community post): "Sales Order Agent reads customer emails to capture orders, asks follow-up questions"
 - [Dynamics 365 Business Central: How to hide the Sales Order Agent and Payables Agent icons in the upper right corner](../../../posts/yzhums-com/68482.md) (community post): "Sales Order Agent automates sales order capturing in Business Central"
 - [Dynamics 365 Business Central: Regarding the cost of the Copilot/Agent features (Manage consumption-based billing for agent capabilities)](../../../posts/yzhums-com/68484.md) (community post): "Sales Order Agent and Payables Agent use consumption-based billing measured in Copilot Credits"
-- [Dynamics 365 Business Central: Black Friday 1K AI Power-Up campaign (Free copilot credits)](../../../posts/yzhums-com/69256.md) (community post): "Sales Order Agent and Payables Agent consume credits per action"
 - [Business Central Launch Event 2025 Release Wave 1 - Recording of Live Opening](../../../videos/_JkZCp64jNw.md) (video): "Sales Order Agent; Sales Order Agent Item Availability"
 - [Sales Order Agent - Working with a Personal or Shared Folder (2026)](../../../videos/1ht5nxubZ9c.md) (video): "Sales Order Agent; Outlook folder configuration; email account setup"
 - [Getting Started With Agents: Set Up Sales Order Agent - New 'Try it out' experience (2026)](../../../videos/2ujWYYecA2c.md) (video): "Sales Order Agent; Try It Out Experience; Email Attachment Detection"
@@ -160,7 +157,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Getting Started With Agents: Run Multiple Sales Order Agents in Parallel (2026 release wave 1)](../../../videos/kwGEoxN46hk.md) (video): "Multiple Sales Order Agents in Parallel; Dedicated Folder Configuration for Agents"
 - [Less Searching More Selling with Sales Order Agent (2025)](../../../videos/Qmd6_5vYKDg.md) (video): "Sales Order Agent natural language processing item search email processing"
 - [Dynamics 365 Business Central 2025 Release Wave 2](../../../videos/UIL8ej7mSKQ.md) (video): "Sales order agent automatic email processing"
-- [Business Central Under the Hood episode 14: Building Agents in Business Central](../../../videos/Vq9Nk6_uxmQ.md) (video): "Sales Order Agent; Payables Agent; Agent Instructions; Agent Profiles"
 - [Introducing: Sales Order Agent (2025 release wave 1)](../../../videos/XhO4oFmoh1M.md) (video): "Sales Order Agent email automation quote processing item search"
 
 ## Business Central pages and reports

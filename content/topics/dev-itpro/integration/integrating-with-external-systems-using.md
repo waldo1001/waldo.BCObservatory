@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:23:51.650Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -54,7 +54,11 @@ links:
     - change/bcapps/13208
     - change/bcapps/13214
     - change/bcapps/13579
+    - change/bcapps/15403
+    - change/bcapps/15690
+    - change/bcapps/15692
     - change/bcapps/9124
+    - change/bcapps/9603
 learn_toc_path:
   - Integration
   - Integrating with external systems using events
@@ -114,7 +118,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13208 [E-Documents] XRechnung: Events to override buyer, delivery and order reference values](../../../changes/bcapps/13208.md) (code change): "New integration events allow partners to override buyer, delivery, and order reference values"
 - [#13214 [E-Documents] ZUGFeRD: Events to override buyer and delivery values and to extend ApplicableHeaderTradeDelivery](../../../changes/bcapps/13214.md) (code change): "New integration events allow partners to override buyer, delivery, and agreement values in ZUGFeRD export"
 - [#13579 Fix synchronization error event record context](../../../changes/bcapps/13579.md) (code change): "LogSynchError passes the populated, inserted IntegrationSynchJobErrors record to OnAfterLogSynchError event"
+- [#15403 [Bug][E-Document] ZUGFeRD and Factur-X PDFs are read with Copilot instead of their embedded XML](../../../changes/bcapps/15403.md) (code change): "ZUGFeRD and Factur-X PDFs that embed a Cross Industry Invoice"
+- [#15690 [Main]-PaymentMeans node should be exported as 59, and mandate reference (BT-89), debited account (BT-91), and creditor identifier (BT-90) are missing in the XML exported from XRECHNUNG and ZUGFeRD for the German version.](../../../changes/bcapps/15690.md) (code change): "PaymentMeans node exports with code 59 instead of incorrect value"
+- [#15692 [29.x]-PaymentMeans node should be exported as 59, and mandate reference (BT-89), debited account (BT-91), and creditor identifier (BT-90) are missing in the XML exported from XRECHNUNG and ZUGFeRD for the German version.](../../../changes/bcapps/15692.md) (code change): "PaymentMeans node now exports with correct code 59 instead of previous"
 - [#9124 [E-Document] [Payables Agent] Users can personalize-in the Name column on the draft page](../../../changes/bcapps/9124.md) (code change): "New OnAfterGetMatchedEntityName integration event for connector apps"
+- [#9603 fix: avoid webhook workflow to crash when processing user does not have required read permission on notifiable table](../../../changes/bcapps/9603.md) (code change): "Webhook notification processing now gracefully handles cases where the processing user lacks read permission"
 - [Debugging Business Event Subscriptions in Business Central](../../../posts/aardvarklabs-blog/2907.md) (community post): "Business Event Subscriptions page lists all subscriptions events and notification URLs"
 - [Dynamics 365 Business Central: How to deprecate external business events (ExternalBusinessEvent)](../../../posts/yzhums-com/65857.md) (community post): "deprecate external business events predictably so that external integrations can transition"
 

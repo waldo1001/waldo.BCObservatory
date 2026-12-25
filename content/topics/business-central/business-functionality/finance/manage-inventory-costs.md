@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:18:33.535Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -162,7 +162,6 @@ links:
     - change/bcapps/11144
     - change/bcapps/11309
     - change/bcapps/11906
-    - change/bcapps/12153
     - change/bcapps/12868
     - change/bcapps/13442
     - change/bcapps/14186
@@ -265,7 +264,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11144 [Master]-Post Inventory Cost to G/L fails when concatenated dimension text exceeds 250 characters](../../../../changes/bcapps/11144.md) (code change): "Post Inventory Cost to G/L no longer fails when the concatenated dimension text is longer"
 - [#11309 [29.X]-Post Inventory Cost to G/L fails when concatenated dimension text exceeds 250 characters](../../../../changes/bcapps/11309.md) (code change): "Post Inventory Cost to G/L report now handles dimension text longer than"
 - [#11906 [Main]-Incident 51000001968459: Issue while creating any import purchase invoice](../../../../changes/bcapps/11906.md) (code change): "Custom Duty is now included in inventory cost for import invoices"
-- [#12153 [Main]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](../../../../changes/bcapps/12153.md) (code change): "Post Inventory Cost to G/L failures on standard cost items after production order reopening"
 - [#12868 [29x]-Adjust Cost creates an additional unexpected variance amount due to rounding precision during cost adjustment](../../../../changes/bcapps/12868.md) (code change): "rounding precision issue in the Adjust Cost process that was creating unexpected variance"
 - [#13442 [SCM] Post Inventory Cost to G/L: stop using marks, add clean-up for Post Value Entry to G/L](../../../../changes/bcapps/13442.md) (code change): "Post Inventory Cost to G/L: stop using marks, add clean-up"
 - [#14186 [Master]-Production Order - WIP shows different WIP depending on Starting Date after revaluing reversed consumption](../../../../changes/bcapps/14186.md) (code change): "WIP value no longer depends on the Starting Date used"

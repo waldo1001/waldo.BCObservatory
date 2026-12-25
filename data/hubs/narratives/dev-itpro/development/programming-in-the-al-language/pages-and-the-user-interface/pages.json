@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.039122000000000004
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-25T00:47:21.260Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the fixed control key point gives '2023 release wave 1, version 22.0' without saying what the version marks. The source lists the version but not its significance, so the wording could be read as the release that introduced the control.",
+      "Minor: SubPageView is listed as a sorting feature in the FactBox source, but the source summary also says it filters data, so 'filtered with SubPageLink or SubPageView' is acceptable.",
+      "Minor omission: the new Summary part visibility control for FactBoxes (2025 release wave 2) is not mentioned. It could be a useful addition but is not required."
+    ],
+    "input_hash": "c71082637ca7a8afb9bf46128085fb315b724836401496c28070e97a98b22d3e",
+    "cost_usd": 0.08405599999999999
   }
 }

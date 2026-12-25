@@ -16,7 +16,7 @@ review:
   at: "2026-11-24T01:03:16.845Z"
   flags: []
 generated:
-  at: "2026-11-24T00:13:35.655Z"
+  at: "2026-12-25T00:11:47.195Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -77,7 +77,7 @@ preview:
   image_h: 630
   site_name: DvlprLife.com
   favicon: https://www.dvlprlife.com/wp-content/uploads/2026/04/cropped-avatar-transparent-250-270x270.png
-  probed_at: "2026-11-24T01:00:16.088Z"
+  probed_at: "2026-12-25T00:41:57.522Z"
 ---
 
 # Business Central Trivia Recap: November 16–20, 2026

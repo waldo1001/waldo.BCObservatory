@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:59.414Z"
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -46,13 +46,13 @@ links:
     - video/W2yhU8eXT5w
   posts:
     - post/aardvarklabs-blog/3680
-    - post/demiliani-com/17940
     - post/gerardorenteria-blog/12801
     - post/jpearson-blog/1583
     - post/yzhums-com/70008
     - post/yzhums-com/74975
     - post/yzhums-com/75704
     - post/yzhums-com/77915
+    - post/yzhums-com/78009
   guidelines: []
 learn_toc_path:
   - Development
@@ -106,13 +106,13 @@ Then use the Control Add-in Style Guide when the add-in shows charts, maps, or t
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Step-by-Step Guide to Custom User Controls in Business Central](../../../../posts/aardvarklabs-blog/3680.md) (community post): "Custom user controls in Business Central use HTML, JavaScript, and AL to create bespoke UI components"
-- [Copilots & Agents for BC #9: The conference is over. The learning isn’t.](../../../../posts/demiliani-com/17940.md) (community post): "React and TypeScript UI with SignalR connects the web app to Business Central through an AL control add-in"
 - [📊 Mermaid Diagrams in Business Central: Dynamic Visual Intelligence 🎨](../../../../posts/gerardorenteria-blog/12801.md) (community post): "extension that turns live BC data into Mermaid.js diagrams such as flowcharts"
 - [Embed Visual Studio Code in Business Central](../../../../posts/jpearson-blog/1583.md) (community post): "Embedding Visual Studio Code's Monaco editor in a Business Central control add-in"
 - [Dynamics 365 Business Central: Add a Scan Barcode action and scan multiple/Continious scanning (Invoke barcode scanning programmatically from AL)](../../../../posts/yzhums-com/70008.md) (community post): "invoke barcode scanning programmatically from AL"
 - [Dynamics 365 Business Central: Add a calculator to the sales order page](../../../../posts/yzhums-com/74975.md) (community post): "add a calculator control to the sales order page using control add-in objects built with AL and JavaScript"
 - [Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in](../../../../posts/yzhums-com/75704.md) (community post): "Building a custom tree navigation menu in Business Central using a Control Add-in"
 - [Dynamics 365 Business Central: How to create a Sales Order Kanban Board using Control Add-in (Drag & Drop)](../../../../posts/yzhums-com/77915.md) (community post): "Learn how to build a Sales Order Kanban Board in Business Central using a Control Add-in"
+- [Dynamics 365 Business Central: How to export Item List to Excel with pictures (Using JavaScript Control Add-in and ExcelJS)](../../../../posts/yzhums-com/78009.md) (community post): "export an Item List from Business Central to Excel including item pictures by combining a JavaScript Control Add-in"
 - [Building the World's Best ControlAddIn for AL code in Business Central](../../../../videos/CBRjbRd7uLM.md) (video): "Building the World's Best ControlAddIn for AL code in Business Central"
 - [What's new: Business Central Mobile App and Barcode Scanning (2024 release wave 1)](../../../../videos/W2yhU8eXT5w.md) (video): "Control Addin; control add-in API for barcode scanning; Location provider via control add-in"
 

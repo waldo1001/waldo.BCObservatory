@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:22:43.200Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -89,6 +89,7 @@ links:
     - change/bcapps/11171
     - change/bcapps/12133
     - change/bcapps/12194
+    - change/bcapps/12620
 learn_toc_path:
   - Integration
   - Web services
@@ -157,6 +158,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11171 [Security][Hardening] Validate integration URLs stored in setup tables](../../../../changes/bcapps/11171.md) (code change): "Integration endpoint URLs stored in setup tables are now validated against their expected host and scheme"
 - [#12133 Block file scheme in Web Request Helper](../../../../changes/bcapps/12133.md) (code change): "Security fix that stops crafted URLs from reading files"
 - [#12194 Harden web request helpers: opt-in default credentials](../../../../changes/bcapps/12194.md) (code change): "default credentials by default and require callers to opt in"
+- [#12620 Migrate SOAP Web Service Request Mgt. off DotNet HTTP (GetWebResponse/GetWebResponseError callers)](../../../../changes/bcapps/12620.md) (code change): "Preserves SOAP envelope, authentication, and error fault parsing"
 - [Dynamics 365 Business Central Blog Series: REST API web services (APIs)](../../../../posts/yzhums-com/63801.md) (community post): "OAuth 2.0 authentication is required for API access"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

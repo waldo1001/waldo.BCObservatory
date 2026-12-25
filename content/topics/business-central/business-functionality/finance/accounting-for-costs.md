@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.004Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -152,6 +152,7 @@ links:
     - change/bcapps/14579
     - change/bcapps/14755
     - change/bcapps/14774
+    - change/bcapps/15426
     - change/bcapps/9545
     - change/bcapps/9943
 learn_toc_path:
@@ -265,6 +266,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14579 [29.x][Genrate Lines from Allocation Account Line leaves incorrect Non-deductible VAT amounts when Prices Including VAT is enabled.](../../../../changes/bcapps/14579.md) (code change): "allocation account entries calculated incorrect non-deductible VAT amounts"
 - [#14755 [Main] [All-e][BCApps Uptake][ES] Four allocation-account prices-including-VAT tests calculate unexpected amounts](../../../../changes/bcapps/14755.md) (code change): "Purchase allocation-account handling in the ES layer now uses the VAT-exclusive purchase line amount"
 - [#14774 [29x]Track failed BCApps validation](../../../../changes/bcapps/14774.md) (code change): "Purchase Alloc. Acc. Mgt. codeunit for purchase allocation accounts"
+- [#15426 [29.x]Allocation Accounts produce inconsistent results in purchase header and posted entries.](../../../../changes/bcapps/15426.md) (code change): "Allocation Accounts produce inconsistent results in purchase header and posted entries"
 - [#9545 636017 Move Cost Accounting report action tooltips to report objects](../../../../changes/bcapps/9545.md) (code change): "Report action tooltips for Cost Accounting reports are moved from page actions to report objects"
 - [#9943 [Master]-Purchase invoice in USD with deferral shows 0 "Amount LCY" in Deferral Schedule View"](../../../../changes/bcapps/9943.md) (code change): "Purchase invoices in a foreign currency with deferrals"
 - [What's New in Manufacturing: Costing (2025 release wave 1)](../../../../videos/DHODFt_jVO4.md) (video): "standard costing; stock keeping unit; production bill of material; cost rollup"

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -118,8 +118,6 @@ links:
   posts:
     - post/yzhums-com/67705
   guidelines: []
-  changes:
-    - change/bcapps/13598
 learn_toc_path:
   - Development
   - Development environment
@@ -187,11 +185,10 @@ Other pages cover running and extending tests. These include running AL tests in
 - [Testing the application overview](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-testing-application): Learn about how to use automated tests in Business Central
 - [Use the page scripting tool for acceptance testing](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-page-scripting): Learn how to record, edit, replay, and automate page scripts in Business Central to validate business processes and user acceptance tests.
 
-## Videos, posts and code changes
+## Videos and posts
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#13598 Fix concurrent initialization of My Notifications](../../../../changes/bcapps/13598.md) (code change): "Added five deterministic regression tests covering all three table helpers"
 - [Business Central 2025 wave 2 (BC27): Record and edit easier with enhanced page scripting tool](../../../../posts/yzhums-com/67705.md) (community post): "These features make user acceptance testing easier by allowing consultants and stakeholders"
 - [In Preview: User Acceptance Testing with the Page Scripting Tool (2024 release wave 1)](../../../../videos/B8cWQGwajwQ.md) (video): "user acceptance testing; page scripting tool; script recording and playback"
 

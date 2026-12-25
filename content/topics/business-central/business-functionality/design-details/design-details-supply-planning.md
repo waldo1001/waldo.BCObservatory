@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:21:00.486Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -99,8 +99,6 @@ links:
     - change/bcapps/11222
     - change/bcapps/11411
     - change/bcapps/11476
-    - change/bcapps/12098
-    - change/bcapps/12124
     - change/bcapps/12188
     - change/bcapps/12464
     - change/bcapps/12690
@@ -186,8 +184,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11222 Improve Low-Level Code Calculator performance](../../../../changes/bcapps/11222.md) (code change): "Low-Level Code Calculator performance improved by filtering out items without"
 - [#11411 [Master]-Item Availability by BOM Level Produces Inconsistent Able-to-Make Results When G-TOP-BOM-02 Replenishment Changes from Assembly to Purchase - 2606050050002529](../../../../changes/bcapps/11411.md) (code change): "Fixed inconsistent able-to-make calculations in BOM analysis when a component's"
 - [#11476 [29.X]-Item Availability by BOM Level Produces Inconsistent Able-to-Make Results When G-TOP-BOM-02 Replenishment Changes from Assembly to Purchase - 2606050050002529- #11411](../../../../changes/bcapps/11476.md) (code change): "Fixed inconsistent able-to-make results in Item Availability by BOM Level"
-- [#12098 [29.X]-[Planning Worksheet] Production Copy to Req. Wksh fails because destination fields are missing](../../../../changes/bcapps/12098.md) (code change): "carrying out planning worksheet action messages for production"
-- [#12124 Fix default bin assignment when creating purchase orders for drop shipments](../../../../changes/bcapps/12124.md) (code change): "Fixed default bin assignment for drop shipments when creating purchase orders"
 - [#12188 [Master]-Reserved quantities do not match the expected quantities after planning - regression due to correction](../../../../changes/bcapps/12188.md) (code change): "reserved quantities did not match the expected quantities after planning"
 - [#12464 [Master]-Order Planning Calculate Plan Stops on Blocked Item and Does Not Process Remaining Valid Demand.](../../../../changes/bcapps/12464.md) (code change): "Order Planning feature now correctly processes remaining valid demand"
 - [#12690 [Master]-You must assign a serial number for item xxx" when trying to reverse Capacity Ledger Entry](../../../../changes/bcapps/12690.md) (code change): "reversing capacity entries without requiring serial number assignment"

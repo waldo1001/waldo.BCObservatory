@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:28:18.791Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -67,6 +67,10 @@ links:
     - post/yzhums-com/74594
     - post/yzhums-com/77070
   guidelines: []
+  changes:
+    - change/bcapps/14480
+    - change/bcapps/15348
+    - change/bcapps/15399
 learn_toc_path:
   - Development
   - Development environment
@@ -115,10 +119,13 @@ A third page explains how to set up a development sandbox with different user pl
 - [Working with sandboxes and entitlements](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-work-sandbox-entitlements): Learn about development sandboxes and entitlements.
   - In the observatory: [Page 1 "Company Information"](../../../../objects/page/1.md), [Table 9005 "User Plan"](../../../../objects/table/9005.md)
 
-## Videos and posts
+## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#14480 Show release versions and getting-started steps in the EAP cockpit](../../../../changes/bcapps/14480.md) (code change): "Early Access Preview cockpit now displays release versions"
+- [#15348 List financial report row and column definition preview in EAP](../../../../changes/bcapps/15348.md) (code change): "preview financial report definitions feature to Early Access Preview"
+- [#15399 Play direct EAP MP4 videos inside Business Central](../../../../changes/bcapps/15399.md) (code change): "embedded video player that plays MP4 feature videos directly inside Business Central"
 - [Business Central’s New Match Production Configuration Feature Explained](../../../../posts/aardvarklabs-blog/4257.md) (community post): "sandbox environments temporarily adopt the same database performance characteristics as production"
 - [Dynamics 365 Business Central: update sandbox environments to preview versions.](../../../../posts/demiliani-com/12482.md) (community post): "Partners can now update existing sandbox environments to preview versions"
 - [Dynamics 365 Business Central: accessing Early Access Preview in online sandboxes.](../../../../posts/demiliani-com/12613.md) (community post): "early access preview sandboxes for partners to test the next major release"

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: c35b52418517b206e7222b77fe3ea5221ccd041467fb8a71a776097ef0e2a4e7
@@ -63,6 +63,8 @@ links:
   guidelines: []
   changes:
     - change/bcapps/13438
+    - change/bcapps/13572
+    - change/bcapps/14006
 learn_toc_path:
   - Administration
   - Cloud Migration API
@@ -98,7 +100,9 @@ Path: [Administration](../../administration.md) > [Cloud Migration API](../cloud
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#13438 Fix Cloud Migration recovery when Tenant Media is unavailable](../../../../changes/bcapps/13438.md) (code change): "Shared read-only try function for media counts prevents replication webhook abort"
+- [#13438 Fix Cloud Migration recovery when Tenant Media is unavailable](../../../../changes/bcapps/13438.md) (code change): "Cloud migration recovery now handles Tenant Media read failures gracefully"
+- [#13572 Fix cloud migration company delete removing the wrong hybrid company](../../../../changes/bcapps/13572.md) (code change): "Cloud migration company deletion now removes the correct hybrid company"
+- [#14006 GP - Better item transaction duplicate handling](../../../../changes/bcapps/14006.md) (code change): "GP - Better item transaction duplicate handling. Fixes duplicate records during GP migration"
 - [Business Central Cloud Migration: be careful on reusing the same self-hosted runtime.](../../../../posts/demiliani-com/13676.md) (community post): "Cloud migration in Dynamics 365 Business Central uses integration runtime to replicate data"
 - [NAV to Business Central: What Actually Moves, and What Needs to Change?](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7706250162700204847--ff7a1d395b.md) (community post): "replicate data to online via Integration Runtime"
 

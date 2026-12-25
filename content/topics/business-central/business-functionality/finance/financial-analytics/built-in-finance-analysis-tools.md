@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:25:16.803Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -107,6 +107,7 @@ links:
   changes:
     - change/bcapps/10179
     - change/bcapps/12213
+    - change/bcapps/15117
     - change/bcapps/15334
 learn_toc_path:
   - Business functionality
@@ -207,7 +208,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10179 [master] Financial Report Recalculate clears Global Dimension filters](../../../../../changes/bcapps/10179.md) (code change): "Recalculating a financial report no longer clears Global Dimension filters"
 - [#12213 [Financial Reports] Add row and column definition preview](../../../../../changes/bcapps/12213.md) (code change): "Financial report row and column definitions now include preview capability"
-- [#15334 [main] FinRep: Dimension Perspectives feature does not work with Statistical Account](../../../../../changes/bcapps/15334.md) (code change): "Statistical accounts can now use Dimension Perspectives in financial reports"
+- [#15117 [29.x]-Bug 662482 Calculate and Post VAT Settlement does not update analysis views with Update on Posting](../../../../../changes/bcapps/15117.md) (code change): "Calculate and Post VAT Settlement report now updates analysis views"
+- [#15334 [main] FinRep: Dimension Perspectives feature does not work with Statistical Account](../../../../../changes/bcapps/15334.md) (code change): "Dimension Perspectives in financial reports now work for statistical account rows"
 - [What's New: Enhanced Financial Analytics (2026 release wave 1)](../../../../../videos/fxrVyBD8UoU.md) (video): "Enhanced Financial Analytics 2026 release wave 1 trial balance"
 
 ## Business Central pages and reports

@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/14655",
+  "input_hash": "7f669cf8ab97467c22877cd6376bbb2f60199bd31bfbe6073b4c2aa952fa1c00",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-25T00:46:04.630Z",
+  "issues": [
+    "Key point 1 claims vendor changes no longer automatically update the operation, but per the title the operation was previously left unchanged; the fix stops replacing the production location and offers an optional operation update."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.030442,
+    "changes_in_call": 4
+  }
+}

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-25T00:47:21.260Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -343,7 +343,7 @@ narrative: generated
 
 > Pages in AL for Business Central: page objects and extensions, page types (Card, List, Document, RoleCenter, parts, NavigatePage, PromptDialog, ConfigurationDialog), layout controls, FactBoxes, tiles, field formatting, discoverability and user assistance. It answers how to design, lay out, extend and document pages.
 
-Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Pages and the user interface](../pages-and-the-user-interface.md) > Pages · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Pages and the user interface](../pages-and-the-user-interface.md) > Pages · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 

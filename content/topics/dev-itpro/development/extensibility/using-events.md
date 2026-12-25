@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -107,6 +107,7 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/gerardorenteria-blog/15691
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-68-always-use-field-validation--cd6c5b4b3a
     - post/waldo-be/317951
     - post/waldo-be/318335
@@ -151,7 +152,7 @@ coverage:
   learn: 10
   code: 0
   video: 0
-  blog: 8
+  blog: 9
   guideline: 0
 bc_forms: []
 member_hash: 333d762410d8da9593a67b5f251849371d43d059d2186deb5309f4efe220cfad
@@ -229,6 +230,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#281 fix: align READ domain examples and the event parameter addition article](../../../../changes/bcquality/281.md) (code change): "subscribers never break at any position; the only exception is callers"
 - [#289 workflow-library-registration](../../../../changes/bcquality/289.md) (code change): "custom workflow events, responses and table relations should be registered through the workflow library"
 - [#98 Add P0 event and interface compatibility knowledge](../../../../changes/bcquality/98.md) (code change): "Event parameter compatibility rules clarified: local/internal subscribers bind by name"
+- [📝 Why Changed? Capturing the reason behind a setup change in Business Central](../../../../posts/gerardorenteria-blog/15691.md) (community post): "Each watched setup field needs a field OnAfterValidateEvent subscriber that asks for a reason"
 - [BC Friday Tips #68 Always Use Field Validation](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-68-always-use-field-validation--cd6c5b4b3a.md) (community post): "Other apps can subscribe to field validation events in the extension model"
 - [Obsoleted and “no longer invoked” events in v26 Business Central](../../../../posts/waldo-be/317951.md) (community post): "82 obsoleted events from the legacy invoice posting system"
 - [Troubleshooting Series – Ep4 – Event Recorder](../../../../posts/waldo-be/318335.md) (community post): "Event Recorder captures events in order of execution with event type"

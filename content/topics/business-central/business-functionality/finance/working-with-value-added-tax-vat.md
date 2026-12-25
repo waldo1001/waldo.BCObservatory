@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.893Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -205,6 +205,7 @@ links:
     - video/fdzTWZyT6mI
     - video/MWXwtRr6-Wk
   posts:
+    - post/gerardorenteria-blog/15686
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-prices-incl-vat-prod-posting-group--3b717ab825
     - post/thedynamicsexplorer-com/9815
     - post/thinkaboutit-be/8456
@@ -240,11 +241,13 @@ links:
     - change/bcapps/13415
     - change/bcapps/13854
     - change/bcapps/14008
+    - change/bcapps/14117
     - change/bcapps/14373
     - change/bcapps/14481
     - change/bcapps/14507
     - change/bcapps/14579
     - change/bcapps/15116
+    - change/bcapps/15117
     - change/bcapps/15176
     - change/bcapps/9089
     - change/bcapps/9260
@@ -264,7 +267,7 @@ coverage:
   learn: 15
   code: 60
   video: 2
-  blog: 3
+  blog: 4
   guideline: 0
 bc_forms:
   - 7
@@ -413,11 +416,13 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13415 [29.X]-Reverse Charge VAT with 100% Non-Deductible VAT Posts Incorrectly in Foreign Currency Transactions](../../../../changes/bcapps/13415.md) (code change): "Reverse Charge VAT with 100% non-deductible VAT in foreign currency"
 - [#13854 [Main]-All VAT Entries are gone through without filters with "Set G/L Account No." function.](../../../../changes/bcapps/13854.md) (code change): "VAT Entries page and G/L - VAT Reconciliation report now respect user filters"
 - [#14008 [MAIN] Fix customer GST application posting sequence (Bug 659070)](../../../../changes/bcapps/14008.md) (code change): "Fixed a posting sequence error when applying GST advance payments"
+- [#14117 Bug 659454: [29.x] - Withholding tax for employees - wrong calculation](../../../../changes/bcapps/14117.md) (code change): "Withholding tax calculation for employees is corrected"
 - [#14373 [MAIN] Subcontracting Receipt Extensibility Events.](../../../../changes/bcapps/14373.md) (code change): "Integration events are added to subcontracting receipt posting in the India GST application"
 - [#14481 [Main] Generate Lines from Allocation Account Line leaves incorrect Non-deductible VAT amounts when Prices Including VAT is enabled.](../../../../changes/bcapps/14481.md) (code change): "generating lines from allocation account lines produced incorrect non-deductible VAT amounts"
 - [#14507 [29.x]-All VAT Entries are gone through without filters with "Set G/L Account No." function.](../../../../changes/bcapps/14507.md) (code change): "Set G/L Account No. action on the VAT Entries page now correctly processes"
 - [#14579 [29.x][Genrate Lines from Allocation Account Line leaves incorrect Non-deductible VAT amounts when Prices Including VAT is enabled.](../../../../changes/bcapps/14579.md) (code change): "non-deductible VAT amounts when Prices Including VAT is enabled"
 - [#15116 [MAIN]-Bug 662786 Calculate and Post VAT Settlement does not update analysis views with Update on Posting](../../../../changes/bcapps/15116.md) (code change): "Calculate and Post VAT Settlement report now updates analysis views set to Update on Posting"
+- [#15117 [29.x]-Bug 662482 Calculate and Post VAT Settlement does not update analysis views with Update on Posting](../../../../changes/bcapps/15117.md) (code change): "Calculate and Post VAT Settlement now updates analysis views when analysis view update on posting is enabled"
 - [#15176 SAF-T: blank tax codes, VAT totals, line accounts, products, asset valuations, 2.1 checks of exported sections](../../../../changes/bcapps/15176.md) (code change): "VAT totals for documents without VAT entries, ensures G/L account lines export with their own accounts"
 - [#9089 Merge-ES-Excluded-from-Calculation-to-W1](../../../../changes/bcapps/9089.md) (code change): "ES Excluded from Calculation functionality is merged into W1"
 - [#9260 Bug 637507: [master] [Report 743 VAT Reconciliation Report] Incorrect VAT Base and Amount when using Non-Deductible VAT](../../../../changes/bcapps/9260.md) (code change): "VAT Reconciliation Report now includes a configurable option to report either the total VAT amount"
@@ -425,6 +430,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9485 [main]-Multiple error messages when posting to period with VAT Return already in status Released](../../../../changes/bcapps/9485.md) (code change): "Posting to a period whose VAT Return is already in status Released"
 - [#9570 [Master]-Rounding Differences in ARAP with Deferrals and Non-Deductible VAT](../../../../changes/bcapps/9570.md) (code change): "Rounding Differences in ARAP with Deferrals and Non-Deductible VAT"
 - [#9734 [Master]-Performance issue when calculating the VAT advance return / VAT statement (Base Application, German environment) - Copy](../../../../changes/bcapps/9734.md) (code change): "performance issue when calculating the VAT advance return"
+- [New Application Ideas of Dynamics 365 Business Central (2026 NOV)](../../../../posts/gerardorenteria-blog/15686.md) (community post): "Financial management improvements needed for payment reconciliation, VAT handling"
 - [Change Behaviour on VAT Prod. Posting Group - Prices Incl. VAT in v28.2](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-prices-incl-vat-prod-posting-group--3b717ab825.md) (community post): "VAT Product Posting Group changes; Prices Incl. VAT; vat; pricing"
 - [Dynamics 365 Business Central – How to change the VAT amount on a Purchase Invoice or Purchase Order](../../../../posts/thedynamicsexplorer-com/9815.md) (community post): "Adjusting VAT amounts on purchase invoices and orders when Business Central's calculations differ"
 - [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.2?](../../../../posts/thinkaboutit-be/8456.md) (community post): "VAT reporting and improved duplicate detection"

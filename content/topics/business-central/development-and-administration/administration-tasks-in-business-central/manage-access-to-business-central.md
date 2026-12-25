@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.029Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -121,8 +121,6 @@ links:
     - post/thedynamicsexplorer-com/9364
     - post/yzhums-com/63097
   guidelines: []
-  changes:
-    - change/bcapps/11989
 learn_toc_path:
   - Development and administration
   - Administration tasks in Business Central
@@ -211,11 +209,10 @@ The overview page "Manage Access to Business Central" is the best starting point
 - [Control Access Using Security Groups](https://learn.microsoft.com/dynamics365/business-central/ui-security-groups): This article describes how to use security groups to define user permissions.
 - [Manage Access to Business Central](https://learn.microsoft.com/dynamics365/business-central/admin-access-overview): Administrators use a layered approach to controlling access to Business Central and its capabilities.
 
-## Videos, posts and code changes
+## Videos and posts
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#11989 [Bug 500351] Allow Effective Permissions for delegated admins and helpdesk](../../../../changes/bcapps/11989.md) (code change): "Effective Permissions page now works for delegated admins and helpdesk"
 - [BC Friday Tips #31 Block Users using Security Group](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-31-block-users-using-security-group--195514d4be.md) (community post): "Environment-level security groups in Azure AD restrict access to Business Central"
 - [Dynamics 365 Business Central – A Closer look at the Free “Internal Administrator” and “Dynamics 365 Administrator” Licences](../../../../posts/thedynamicsexplorer-com/9364.md) (community post): "managing users, assigning permissions and creating permission sets"
 - [Dynamics 365 Business Central: How to quickly change your password](../../../../posts/yzhums-com/63097.md) (community post): "Users can change passwords via account.microsoft.com by navigating to Security"

@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:28.780Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -163,6 +163,9 @@ links:
     - change/bcapps/12067
     - change/bcapps/12142
     - change/bcapps/13868
+    - change/bcapps/15110
+    - change/bcapps/15111
+    - change/bcapps/15430
     - change/bcapps/9598
 learn_toc_path:
   - Business functionality
@@ -244,6 +247,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12067 [main] bug 652323 - Move creating VAT Period to setup demo data level](../../../../../changes/bcapps/12067.md) (code change): "VAT periods exist when setup-level processes depend on them"
 - [#12142 [main] bug 652254 - Statutory Reporting Setup - new field for Official Name](../../../../../changes/bcapps/12142.md) (code change): "Czech statutory reporting now supports official company names"
 - [#13868 [main] bug 658615 - Fix print of VAT Statement with Opposite Sign option](../../../../../changes/bcapps/13868.md) (code change): "The Czech VAT Statement report now prints amounts with the correct sign"
+- [#15110 [main] bug 663305 - Fix validation blocking Original Document VAT Date changes when VAT Date Usage is disabled](../../../../../changes/bcapps/15110.md) (code change): "Change limited to Czech localization with no impact on VAT Reporting Date"
+- [#15111 [main] bug 663307 - Fix "Post Payment VAT and Send" action of Sales Advance Letter](../../../../../changes/bcapps/15111.md) (code change): "Limited scope affects only the Czech advance payments localization"
+- [#15430 [main] bug 665400 - Update VAT Control Report for legislative changes and improve related functionalities](../../../../../changes/bcapps/15430.md) (code change): "The Czech VAT Control Report is updated to support legislative changes effective January 1, 2027"
 - [#9598 [main] bug 633618 - Add VAT Statement Calc. Events CZL codeunit and integrate with VAT Statement Calculation CZL](../../../../../changes/bcapps/9598.md) (code change): "VAT Statement Calculation CZL were moved to a new codeunit"
 
 ## Business Central pages and reports

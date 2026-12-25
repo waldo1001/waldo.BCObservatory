@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:16:53.515Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -315,7 +315,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10430 [Master]-ACY amount on Value Entries is recalculated from LCY when the document currency equals the Additional Reporting Currency, causing a mismatch with G/L Entries]](../../../../changes/bcapps/10430.md) (code change): "ACY amount on Value Entries is recalculated from LCY"
 - [#10663 [Main]-Stock card report shows incorrect received quantity](../../../../changes/bcapps/10663.md) (code change): "Stock Card report now correctly shows received quantities and costs when purchase receipts are split"
 - [#11714 [Main]-Adjust Cost creates an additional unexpected variance amount due to rounding precision during cost adjustment.](../../../../changes/bcapps/11714.md) (code change): "Cost adjustment for assembly items now uses unit-amount rounding precision"
-- [#12153 [Main]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](../../../../changes/bcapps/12153.md) (code change): "variance value entries incorrectly marked as expected cost instead of actual cost"
+- [#12153 [Main]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](../../../../changes/bcapps/12153.md) (code change): "reversing a finished production order and reposting output caused Adjust Cost"
 - [#12868 [29x]-Adjust Cost creates an additional unexpected variance amount due to rounding precision during cost adjustment](../../../../changes/bcapps/12868.md) (code change): "Adjust Cost creates an additional unexpected variance amount due to rounding precision"
 - [#13206 [29x]- "You must assign a serial number for item xxx" when trying to reverse Capacity Ledger Entry](../../../../changes/bcapps/13206.md) (code change): "reversing Capacity Ledger Entry for items requiring serial number assignment"
 - [#13220 Fix average cost adjustment overflow on same-period transfers](../../../../changes/bcapps/13220.md) (code change): "Same-period transfers no longer cause average cost adjustments to overflow"

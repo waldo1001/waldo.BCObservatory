@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:11:24.186Z"
   flags: []
 generated:
-  at: "2026-12-24T01:00:25.978Z"
+  at: "2026-12-25T00:42:57.472Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -168,8 +168,7 @@ evidence:
 links:
   learn: []
   objects: []
-  features:
-    - feature/573342
+  features: []
   topics: []
   localizations: []
   videos: []
@@ -305,12 +304,10 @@ features:
     verified: false
     status_source: video
   - name: B2B vs D2C Order Differentiation
-    status: ga
+    status: unclear
     t: 1098
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573342"
+    status_source: video
   - name: Cancel Order Action
     status: unclear
     t: 1142
@@ -487,7 +484,7 @@ The main part is a demo of B2B with Business Central. It covers D2C customer and
 | Get Catalogs Action | status not stated, demoed | [16:08](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=968s) |
 | Catalog Price Synchronization | status not stated, demoed | [16:28](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=988s) |
 | B2B Checkout with Company Assignment | status not stated, demoed | [17:19](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1039s) |
-| B2B vs D2C Order Differentiation | generally available (roadmap [Manage Shopify B2B companies, catalogs, and pricing](../features/573342.md)), demoed | [18:18](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1098s) |
+| B2B vs D2C Order Differentiation | status not stated, demoed | [18:18](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1098s) |
 | Cancel Order Action | status not stated, demoed | [19:02](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1142s) |
 | Order Status Synchronization | status not stated, demoed | [19:22](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1162s) |
 | Order Editing with Refunds | status not stated, demoed | [20:23](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1223s) |
@@ -499,8 +496,6 @@ The main part is a demo of B2B with Business Central. It covers D2C customer and
 | Edit and Refund Processing for Paid Orders | status not stated, demoed | [29:05](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1745s) |
 | Edit Support for Unpaid Orders | status not stated | [29:05](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1745s) |
 | User Notification for Conflicting Documents | status not stated, demoed | [29:46](https://www.youtube.com/watch?v=3tmaVpPTQLw&t=1786s) |
-
-A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## Quotes
 

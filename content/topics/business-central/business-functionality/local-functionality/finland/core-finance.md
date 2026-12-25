@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:56:35.662Z"
   flags: []
 generated:
-  at: "2026-10-24T00:57:10.969Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -55,6 +55,7 @@ links:
   posts: []
   guidelines: []
   changes:
+    - change/bcapps/15177
     - change/bcapps/9405
 learn_toc_path:
   - Business functionality
@@ -110,6 +111,7 @@ To start, read the automatic account codes page for the concept, then follow the
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#15177 [FI] Delocalize Finnish G/L Register into FI Core](../../../../../changes/bcapps/15177.md) (code change): "The Finnish G/L Register report moves from the FI BaseApp layer into the FI Core"
 - [#9405 [FI] Delocalize FI Currency Exchange Rate import into FI Core](../../../../../changes/bcapps/9405.md) (code change): "Finnish currency exchange rate import functionality moved from the base application"
 
 ## Business Central pages and reports

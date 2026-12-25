@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -77,6 +77,8 @@ links:
     - change/bcapps/14804
     - change/bcapps/14810
     - change/bcapps/14817
+    - change/bcapps/15417
+    - change/bcapps/15674
     - change/bcapps/9910
 learn_toc_path:
   - Copilot and agent capabilities
@@ -142,6 +144,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14804 Bug 661559: [Expense Agent] Remove Preview badge from setup wizard](../../../../changes/bcapps/14804.md) (code change): "The Preview badge has been removed from the Expense Agent setup wizard"
 - [#14810 Deliverable 660642: Handle Receipt number required vs. no receipt](../../../../changes/bcapps/14810.md) (code change): "Expense Agent now allows missing receipt numbers for expenses below the category limit"
 - [#14817 [Expense Agent] Provider-specific corporate card identification, numbering, and samples](../../../../changes/bcapps/14817.md) (code change): "Expense Agent corporate cards now support provider-specific identification digit lengths"
+- [#15417 [SOA] Allow the Sales Order Agent to update Application Area Setup](../../../../changes/bcapps/15417.md) (code change): "Sales Order Agent role now has direct Modify permission"
+- [#15674 Bug 659977: [SOA] Enable item search before setup writes](../../../../changes/bcapps/15674.md) (code change): "Item search initialization for Sales Order Agent now occurs before setup writes"
 - [#9910 [SOA] Move attachment processing to direct model reading](../../../../changes/bcapps/9910.md) (code change): "Sales Order Agent now processes PDF and image attachments directly with GPT-4.1 mini"
 - [Quick Tip: What’s in Business Central Update 28.1](../../../../posts/thinkaboutit-be/7920.md) (community post): "Expense Agent automates receipt extraction, categorization, per diem calculation"
 - [Quick Tip: What’s in Business Central Update 28.3](../../../../posts/thinkaboutit-be/8022.md) (community post): "Expense Agent adds support for Danish, French, Spanish languages with German coming soon"

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.020Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -123,7 +123,8 @@ links:
     - change/bcapps/11184
     - change/bcapps/11561
     - change/bcapps/12152
-    - change/bcapps/12429
+    - change/bcapps/13201
+    - change/bcapps/9291
 learn_toc_path:
   - Development and administration
   - Administration tasks in Business Central
@@ -209,8 +210,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10991 [Main]Cannot Rename User Due to Financial Report Audit Log Permissions - Copy](../../../../changes/bcapps/10991.md) (code change): "audit records reflect the new user name instead of keeping obsolete"
 - [#11184 [29.x][All-e][FTE][SaaS] Cannot Rename User Due to Financial Report Audit Log Permissions](../../../../changes/bcapps/11184.md) (code change): "Audit log entries are updated to reflect the new user name"
 - [#11561 [Permissions] Fix read-only error in obsolete permission cleanup](../../../../changes/bcapps/11561.md) (code change): "cleanup works correctly on SaaS infrastructure"
-- [#12152 [MCP] Clear environment description after environment copy](../../../../changes/bcapps/12152.md) (code change): "Clear environment description after environment copy"
-- [#12429 Skip enabling incomplete existing retention policies on install/upgrade](../../../../changes/bcapps/12429.md) (code change): "Skip enabling incomplete retention policies during install and upgrade"
+- [#12152 [MCP] Clear environment description after environment copy](../../../../changes/bcapps/12152.md) (code change): "Environment descriptions are now cleared when an environment is copied"
+- [#13201 [main] Bug 592028 Retention policy fails: Bin Mandatory must be equal to 'No' in Location. Current value is 'Yes'.](../../../../changes/bcapps/13201.md) (code change): "Retention policy now works correctly with posted inventory documents"
+- [#9291 Add [NonDebuggable] to Cryptography Management encrypt/decrypt procedures](../../../../changes/bcapps/9291.md) (code change): "prevent AL debugger access to sensitive cleartext data"
 - [Record Deletion Tool for Business Central in AppSource](../../../../posts/olofsimren-com/3564.md) (community post): "Allows cleanup of test transactions in a company."
 - [BC Friday Tips #79 Change Log Deletion on One Field](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-79-change-log-deletion-on-one-field--e06c352acf.md) (community post): "Enable deletion logging on only one field in the primary key"
 - [Dynamics 365 Business Central: How to easily check who created an environment, company and record and when](../../../../posts/yzhums-com/63913.md) (community post): "Every table has four system audit fields created and modified, at and by"

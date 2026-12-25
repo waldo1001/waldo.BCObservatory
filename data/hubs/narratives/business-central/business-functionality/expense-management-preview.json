@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013441
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-25T00:47:23.462Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the overview's suggested reading order (overview page, then concepts, then setup) is the writer's advice rather than something stated in the sources. It is harmless guidance.",
+      "Minor: the sources list receipt scanning and categorization as a feature of expense management, not of Expense Agent specifically. Crediting it to the agent is a fair reading given that the agent captures receipts."
+    ],
+    "input_hash": "91ce95a338a9edab69b0d2f225b636c9d721c7338647a2b9bf4a47a3d9378b89",
+    "cost_usd": 0.046287999999999996
   }
 }

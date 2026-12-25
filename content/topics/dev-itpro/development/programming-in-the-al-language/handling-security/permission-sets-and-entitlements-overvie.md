@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -152,10 +152,16 @@ links:
     - change/bcapps/10449
     - change/bcapps/10579
     - change/bcapps/11561
+    - change/bcapps/11961
     - change/bcapps/12255
-    - change/bcapps/14288
+    - change/bcapps/13435
+    - change/bcapps/14890
+    - change/bcapps/15649
     - change/bcapps/8947
+    - change/bcapps/9281
     - change/bcapps/9599
+    - change/bcapps/9692
+    - change/bcquality/199
     - change/bcquality/310
     - change/bcquality/321
     - change/bcquality/325
@@ -243,10 +249,16 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10449 Remove permission set ref and move the Page Inspector changes to BCApps](../../../../../changes/bcapps/10449.md) (code change): "Removes references to the soon-to-be-obsoleted table Extension Execution Info from permission sets"
 - [#10579 [Bug 638696] Add teaching tip to Effective Permissions page 9852](../../../../../changes/bcapps/10579.md) (code change): "teaching tip to explain what effective permissions are"
 - [#11561 [Permissions] Fix read-only error in obsolete permission cleanup](../../../../../changes/bcapps/11561.md) (code change): "Remove Obsolete Permissions action now deletes only from the Tenant Permission table"
-- [#12255 Fix overwrite import of exported system permission sets](../../../../../changes/bcapps/12255.md) (code change): "System permission set imports with overwrite option now correctly"
-- [#14288 Grant report layout override permissions for non-SUPER users](../../../../../changes/bcapps/14288.md) (code change): "Reporting - Edit permission set now grants necessary permissions for non-SUPER users"
-- [#8947 [Permissions] Add Where-Used and Permissions Overview navigation actions](../../../../../changes/bcapps/8947.md) (code change): "Permission Sets list gains Where-Used and Permissions Overview actions"
-- [#9599 Add event subscriber for OpenPermissionSetPage](../../../../../changes/bcapps/9599.md) (code change): "A new event subscriber codeunit enables programmatic opening of the permission set"
+- [#11961 Cache security group resolution in Effective Permissions](../../../../../changes/bcapps/11961.md) (code change): "Cache security group resolution in Effective Permissions"
+- [#12255 Fix overwrite import of exported system permission sets](../../../../../changes/bcapps/12255.md) (code change): "System permission set imports with overwrite option now correctly delete permissions"
+- [#13435 Adding Work Type read permissions](../../../../../changes/bcapps/13435.md) (code change): "Work Type read permissions were added to the Time Sheets Edit permission set"
+- [#14890 Manufacturing: Open Subcontracting Worksheet without extension permissions](../../../../../changes/bcapps/14890.md) (code change): "without extension management permissions can now open"
+- [#15649 Bug 662999: [SOA] Allow session-close time registration through inherent permissions](../../../../../changes/bcapps/15649.md) (code change): "LogInManagement now has inherent permissions to create and modify User Time Register entries"
+- [#8947 [Permissions] Add Where-Used and Permissions Overview navigation actions](../../../../../changes/bcapps/8947.md) (code change): "Navigation actions have been added to Permission Sets, Permission Set cards, Table Information"
+- [#9281 Add read isolation support to Isolated Storage Management](../../../../../changes/bcapps/9281.md) (code change): "Isolated Storage Management codeunit now provides Get method overloads that accept an IsolationLevel parameter"
+- [#9599 Add event subscriber for OpenPermissionSetPage](../../../../../changes/bcapps/9599.md) (code change): "enables programmatic opening of the permission set details card"
+- [#9692 Fix effective permission filtering](../../../../../changes/bcapps/9692.md) (code change): "The Effective Permissions page now displays specific object permissions correctly"
+- [#199 Fix indirect permission letters: `ri` is indirect read plus insert](../../../../../changes/bcquality/199.md) (code change): "permission letters r, i, m, d each represent one permission"
 - [#310 Correct inherent permissions least-privilege guidance](../../../../../changes/bcquality/310.md) (code change): "inherent permissions least-privilege by using extension-owned setup tables"
 - [#321 Clarify DataClassification inheritance and AS0016 in privacy reviews](../../../../../changes/bcquality/321.md) (code change): "DataClassification inheritance and AS0016 in privacy reviews"
 - [#325 Clarify company selection after Reset and test intentional remote reads](../../../../../changes/bcquality/325.md) (code change): "clarify how to distinguish legitimate cross-company lookups from unauthorized data exposure"

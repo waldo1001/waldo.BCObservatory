@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-25T00:47:21.345Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -351,7 +351,7 @@ narrative: generated
 
 > Troubleshooting for Business Central development covers tools and guides for finding and fixing problems: in-client diagnostics, AL debugging and profiling, telemetry in Application Insights, and troubleshooting guides (TSGs). It answers questions on diagnosing errors, slow code or reports, locks, and web service or server startup failures.
 
-Path: [Development](../development.md) > Troubleshooting · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../development.md) > Troubleshooting · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 

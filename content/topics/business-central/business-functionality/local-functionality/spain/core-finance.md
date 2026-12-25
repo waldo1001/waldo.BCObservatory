@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:02:37.851Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -94,6 +94,7 @@ links:
   guidelines: []
   changes:
     - change/bcapps/14624
+    - change/bcapps/14947
     - change/bcapps/9306
     - change/bcapps/9886
 learn_toc_path:
@@ -163,6 +164,7 @@ For reporting, use Print Account Book Reports (Official Account Book and Summari
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#14624 missing W1 key in ES in AnalysisViewBudgetEntry](../../../../../changes/bcapps/14624.md) (code change): "database key present in the W1 localization for Analysis View Budget Entry"
+- [#14947 [29x]-Fix Invoice Discount Test](../../../../../changes/bcapps/14947.md) (code change): "Specific to the ES localization layer"
 - [#9306 [Main] Unbalanced G/L Entries if you apply a Payment and a Posted Purchase Invoice having both different Posting Groups and using the "Applies-to Document No." on the line instead of using Apply Entries in the Spanish version.Initial commit](../../../../../changes/bcapps/9306.md) (code change): "Fixed unbalanced G/L entries when applying a payment to a purchase invoice"
 - [#9886 [Master] Expense Report posting FCY rounding mismatch "Expense Report Posting Test" fail in Spain only (Source Currency Amount 649.97 vs 650](../../../../../changes/bcapps/9886.md) (code change): "foreign currency rounding mismatch in expense report posting for Spain"
 

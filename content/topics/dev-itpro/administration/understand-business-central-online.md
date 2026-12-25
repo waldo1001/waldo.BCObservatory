@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -122,6 +122,8 @@ links:
     - post/thinkaboutit-be/7897
     - post/yzhums-com/69332
   guidelines: []
+  changes:
+    - change/bcapps/9716
 learn_toc_path:
   - Administration
   - Understand Business Central online
@@ -236,10 +238,11 @@ Start with the infrastructure page to learn the tenant and environment model. Th
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
 
-## Videos and posts
+## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#9716 Expose AppService location and EUDB membership on Environment Information for internal consumption](../../../changes/bcapps/9716.md) (code change): "Environment Information now exposes App Service location and EU Data Boundary membership"
 - [Dynamics 365 Business Central: announcing Italy North availability.](../../../posts/demiliani-com/12734.md) (community post): "Italy North (Milan) hosting for Italian Business Central tenants starts with version 27.3"
 - [Dynamics 365 Business Central on Italy North Datacenter: here we are!](../../../posts/demiliani-com/15895.md) (community post): "Italy North datacenter starting with version 28.5. New IT customers will be deployed there automatically"
 - [How to choose the best Update Window in Dynamics 365 Business Central Online](../../../posts/duiliotacconi-com/1537.md) (community post): "application hotfixes, which follow the 6-hour window set in Tenant Admin Center"

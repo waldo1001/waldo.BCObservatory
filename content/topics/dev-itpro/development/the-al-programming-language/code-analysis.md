@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T01:03:45.974Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3ee08ce36ed002f91ed98ef858f5a1924674bfb16cf4f0159250341b35e40911
@@ -100,7 +100,6 @@ links:
     - change/bcapps/11682
     - change/bcquality/109
     - change/bcquality/110
-    - change/bcquality/112
     - change/bcquality/118
     - change/bcquality/124
     - change/bcquality/146
@@ -113,6 +112,7 @@ links:
     - change/bcquality/204
     - change/bcquality/218
     - change/bcquality/234
+    - change/bcquality/249
     - change/bcquality/273
 learn_toc_path:
   - Development
@@ -163,7 +163,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11682 [Expense Agent] Remove migration TODO and analyzer suppressions](../../../../changes/bcapps/11682.md) (code change): "Code validated with BCApps ruleset and analyzers"
 - [#109 style-review: calibrate variable-declaration order (AA0021) to info](../../../../changes/bcquality/109.md) (code change): "variable-declaration-order rule (AA0021) severity is calibrated down from minor to info level"
 - [#110 review: stop reference-less agent findings in privacy and UI/accessibility leaves](../../../../changes/bcquality/110.md) (code change): "review skills now report only findings backed by a BCQuality knowledge file"
-- [#112 Add precision guards for systematic agent false-positive patterns](../../../../changes/bcquality/112.md) (code change): "precision guards against recurring agent false positives"
 - [#118 knowledge: 3 FP-suppression guards from BC apps negative feedback](../../../../changes/bcquality/118.md) (code change): "Three knowledge articles are added to clarify AL facts that were incorrectly flagged"
 - [#124 Add FP guards: field relocation to tableextension + event parameter addition (bug 642303)](../../../../changes/bcquality/124.md) (code change): "BCQuality adds two false-positive guards to prevent incorrect breaking-change flags"
 - [#146 knowledge: three false-positive guards from BCApps PR 10277, 10278 and 10346](../../../../changes/bcquality/146.md) (code change): "three false-positive guards from BCApps PR 10277, 10278 and 10346"
@@ -176,6 +175,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#204 Validate composed reviews against the expected leaf worklist](../../../../changes/bcquality/204.md) (code change): "Validate composed reviews against the expected leaf worklist. The findings-report validator"
 - [#218 Harden findings-report producer constraints](../../../../changes/bcquality/218.md) (code change): "Finding IDs must match a pattern rejecting citation paths with hash fragments"
 - [#234 knowledge(ui): define per-record page outputs on every control-flow path](../../../../changes/bcquality/234.md) (code change): "page outputs assigned conditionally in OnAfterGetRecord might retain values from previous records"
+- [#249 Route guard-dependent and/or conditions to the short-circuit article](../../../../changes/bcquality/249.md) (code change): "AL performance review skill gains a targeted cue to worklist the boolean-operators"
 - [#273 knowledge(style): SetFilter date operands as replacement values; product name via ProductName](../../../../changes/bcquality/273.md) (code change): "Two new code style rules guide developers to use replacement values"
 - [AL Language extension for Microsoft Dynamics 365 Business Central version 16.2.1869542 (New version)](../../../../posts/gerardorenteria-blog/11565.md) (community post): "Analyzer rule additions validate field classifications (AS0138, AS0139, PTE0026)"
 - [BC Code Intelligence: Your New VS Code AI Development Partner](../../../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122.md) (community post): "code quality; performance optimization; security; testing; alguidelines"

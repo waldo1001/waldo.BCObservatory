@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:28:14.151Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -55,6 +55,9 @@ links:
   posts:
     - post/waldo-be/318581
   guidelines: []
+  changes:
+    - change/bcapps/12947
+    - change/bcapps/9402
 learn_toc_path:
   - Development
   - Development environment
@@ -104,10 +107,12 @@ Start with Inspecting pages or Viewing table data for day-to-day debugging. Use 
 - [The Txt2Al Conversion Tool](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-txt2al-tool): Description of the converter tool that allows you to take C/AL objects and convert them into .al format.
 - [Viewing table data](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-view-table-data): View tables in browser for troubleshooting
 
-## Videos and posts
+## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#12947 [MCP] Provide environment and company descriptions to the platform](../../../../changes/bcapps/12947.md) (code change): "Provide environment and company descriptions to the platform"
+- [#9402 Fix RSA private key PEM import](../../../../changes/bcapps/9402.md) (code change): "RSA private key import from PEM format now works correctly"
 - [BC Telemetry Buddy .. now with (community) knowledge](../../../../posts/waldo-be/318581.md) (community post): "BC Telemetry Buddy now includes a two-layer knowledge base that shares telemetry troubleshooting patterns"
 - [What's New in AL: Easy Access to Source Code with Open In VS Code and GitHub Projects (2024)](../../../../videos/8t3WaWh7K9Y.md) (video): "AL-Go for GitHub automatic population of source control details"
 - [AL-Go for Github April Office Hour](../../../../videos/LDRziYUdlAg.md) (video): "AL-Go for Github April Office Hour"

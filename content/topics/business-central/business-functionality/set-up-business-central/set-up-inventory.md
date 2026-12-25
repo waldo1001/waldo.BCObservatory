@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.962Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -143,7 +143,6 @@ links:
   guidelines: []
   changes:
     - change/bcapps/11155
-    - change/bcapps/12124
     - change/bcapps/14147
     - change/bcapps/14427
     - change/bcapps/14432
@@ -239,7 +238,6 @@ The remaining pages cover where and how inventory is held. Locations define ware
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#11155 Fix missing default item journal batch in Contoso Inventory setup](../../../../changes/bcapps/11155.md) (code change): "Inventory's default item journal batch is now created with its template"
-- [#12124 Fix default bin assignment when creating purchase orders for drop shipments](../../../../changes/bcapps/12124.md) (code change): "Prevent default-bin assignment for drop shipments during validation"
 - [#14147 Fix reactivated direct transfer and BEANS issues](../../../../changes/bcapps/14147.md) (code change): "direct transfer orders now use the posting mode from their transfer route"
 - [#14427 [main] Bug 660065 Direct transfer with "Shipment and Receipt" posting can't be posted when an In-Transit Code is specified](../../../../changes/bcapps/14427.md) (code change): "allowing the shipment leg to post to a real in-transit location instead of requiring a blank location"
 - [#14432 [Main]- Item Journal approval link fails after approver switches batches](../../../../changes/bcapps/14432.md) (code change): "Item Journal approval link fails after approver switches batches"

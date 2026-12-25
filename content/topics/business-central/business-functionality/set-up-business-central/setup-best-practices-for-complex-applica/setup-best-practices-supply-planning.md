@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:02.904Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -62,6 +62,7 @@ links:
     - post/olofsimren-com/3630
   guidelines: []
   changes:
+    - change/bcapps/12098
     - change/bcapps/12469
     - change/bcapps/13439
     - change/bcapps/14243
@@ -121,6 +122,7 @@ Start with the introductory page, then read the reordering policies page to choo
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#12098 [29.X]-[Planning Worksheet] Production Copy to Req. Wksh fails because destination fields are missing](../../../../../changes/bcapps/12098.md) (code change): "planning worksheet action messages for production with the Copy to Req. Wksh"
 - [#12469 [main] carry out overwrites changed req wksh direct unit cost](../../../../../changes/bcapps/12469.md) (code change): "Preserve manually entered direct unit costs in requisition worksheets"
 - [#13439 Validate negative Reorder Quantity for Fixed Reorder Qty. planning](../../../../../changes/bcapps/13439.md) (code change): "Validate negative Reorder Quantity for Fixed Reorder Qty. planning"
 - [#14243 [Main]- Lot-for-Lot accumulation splits supply into multiple requisition lines when Dampener Period and Safety Stock are enabled](../../../../../changes/bcapps/14243.md) (code change): "Lot-for-Lot items with both Dampener Period and Safety Stock set"

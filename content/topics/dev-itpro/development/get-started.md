@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-25T00:47:22.928Z"
   flags: []
 generated:
-  at: "2026-12-23T01:03:45.974Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -282,7 +282,7 @@ narrative: generated
 
 > Getting started with AL development for Business Central: setting up Visual Studio Code and the AL Language extension, building a first extension, using editor tools (code actions, formatter, explorer, outline, shortcuts, Designer), telemetry, translations, runtime packages, ALTool, and AppSource publishing and validation.
 
-Path: [Development](../development.md) > Get started · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../development.md) > Get started · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 

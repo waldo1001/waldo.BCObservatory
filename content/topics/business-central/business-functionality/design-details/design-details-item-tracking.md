@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:34.661Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -123,6 +123,7 @@ links:
     - change/bcapps/14240
     - change/bcapps/14281
     - change/bcapps/14506
+    - change/bcapps/15545
     - change/bcapps/8905
     - change/bcapps/9465
     - change/bcapps/9466
@@ -214,6 +215,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14240 [Main]-"Cannot match item tracking" when partially posting an Inventory Pick for lot-tracked items with Strict Expiration Posting enabled](../../../../changes/bcapps/14240.md) (code change): "lot-tracked items with Strict Expiration Posting enabled"
 - [#14281 Fix manufacturing enum fallback in item journals](../../../../changes/bcapps/14281.md) (code change): "item tracking validation, recurring journal selection"
 - [#14506 [29.x]-"Cannot match item tracking" when partially posting an Inventory Pick for lot-tracked items with Strict Expiration Posting enabled](../../../../changes/bcapps/14506.md) (code change): "inventory picks for lot-tracked items with Strict Expiration Posting enabled"
+- [#15545 [Item Tracking] Audit tracking code changes on save with indirect insert permission](../../../../changes/bcapps/15545.md) (code change): "Item tracking code changes are now audited at save time"
 - [#8905 [Master] Different source reference on reservation entries created directly from Job Planning Line and via a warehouse pick.](../../../../changes/bcapps/8905.md) (code change): "source reference on reservation entries created from Job Planning Line"
 - [#9465 [Extensibility Request] issue 30350: add OnBeforeTestFirstApplyItemLedgerEntryTracking event](../../../../changes/bcapps/9465.md) (code change): "A new integration event OnBeforeTestFirstApplyItemLedgerEntryTracking was added to codeunit 22 so extensions can validate item tracking"
 - [#9466 [Extensibility Request] issue 30351: extend OnCheckExpirationDateOnBeforeAssignExpirationDate event](../../../../changes/bcapps/9466.md) (code change): "extend OnCheckExpirationDateOnBeforeAssignExpirationDate event"

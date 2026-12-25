@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.024325
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-25T00:47:22.928Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 6 links namespace-aware translation IDs to runtime 18. Runtime 18 is the only version listed on the XLIFF page, so this is a reasonable inference, but the page summary doesn't state the link explicitly.",
+      "The summary field leaves out context-sensitive Help links and the C/SIDE vs AL differences page. The overview covers both, so this is acceptable.",
+      "Copilot project templates, listed as a feature on the Get started with AL page, aren't mentioned. Adding them is optional."
+    ],
+    "input_hash": "7c94ca0a607dc68f28cc231ce8f423b30e8d6ce668407be300088bbf73662d4b",
+    "cost_usd": 0.067764
   }
 }

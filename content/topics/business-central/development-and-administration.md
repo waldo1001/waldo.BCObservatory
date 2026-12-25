@@ -12,7 +12,7 @@ review:
   at: "2026-12-21T00:47:53.245Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -483,9 +483,6 @@ links:
     - video/Zm_qlPtUhNM
   posts: []
   guidelines: []
-  changes:
-    - change/bcapps/9281
-    - change/bcapps/9291
 learn_toc_path:
   - Development and administration
 toc_file: business-central/TOC.md
@@ -784,12 +781,10 @@ Start with the Administration of Business Central Online page for tenant-level w
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
 
-## Videos, posts and code changes
+## Videos and posts
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#9281 Add read isolation support to Isolated Storage Management](../../changes/bcapps/9281.md) (code change): "Isolated Storage Management codeunit now provides Get method overloads"
-- [#9291 Add [NonDebuggable] to Cryptography Management encrypt/decrypt procedures](../../changes/bcapps/9291.md) (code change): "Cryptography Management system application now marks all encryption and decryption procedures"
 - [Introducing: Contoso Demo Tool (2023 release wave 2)](../../videos/bvGdaxC3sq8.md) (video): "demo data; contoso; demo modules; rapid start package"
 - [BCTalent Stories: Sabre Limited](../../videos/Zm_qlPtUhNM.md) (video): "talent acquisition; workforce development; reskill program; training and coaching"
 

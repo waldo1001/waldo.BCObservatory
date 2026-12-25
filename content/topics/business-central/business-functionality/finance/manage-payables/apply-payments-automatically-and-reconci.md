@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.111Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -87,6 +87,7 @@ links:
     - change/bcapps/14420
     - change/bcapps/14574
     - change/bcapps/14891
+    - change/bcapps/15352
     - change/bcapps/9051
     - change/bcapps/9356
     - change/bcapps/9674
@@ -165,6 +166,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14420 [Main]-Export Electronic Payments: one vendor's missing email can clear another vendor's Document No.](../../../../../changes/bcapps/14420.md) (code change): "exporting electronic payments could incorrectly clear one vendor's Document No."
 - [#14574 [Main]ERM Purchase Payables.UnreliazedGainLossEntrieAreClearWhenUsingMultiplePostingGroups fails (G/L account not balanced)- #13241](../../../../../changes/bcapps/14574.md) (code change): "payment and invoice used different vendor posting groups"
 - [#14891 Bank: Keep automatic matches when Apply Automatically runs again](../../../../../changes/bcapps/14891.md) (code change): "Automatic bank payment matching now deletes previous journal applications"
+- [#15352 [master] Financial void of a check posted with an alternative customer/employee posting group posts to the posting group of the customer/employee card](../../../../../changes/bcapps/15352.md) (code change): "Fixed check void posting to use the posting group from the original check"
 - [#9051 [639592][ALAppExtensions #30277][Event Request] Codeunit 426 "Payment Tolerance Management" OnPmtTolGenJnlOnAfterCheckConditions](../../../../../changes/bcapps/9051.md) (code change): "Codeunit 426 Payment Tolerance Management exposes event allowing subscribers to modify general journal lines"
 - [#9356 [Main]-Payment XML file generated from EB Payment Journal upon selecting "FCY Symbol" includes currency text](../../../../../changes/bcapps/9356.md) (code change): "Payment XML files exported from EB Payment Journal now correctly exclude currency text"
 - [#9674 Fix missing table permissions on Stale Check action in Check Management Subscriber](../../../../../changes/bcapps/9674.md) (code change): "Stale Check action was failing due to missing Modify permissions"

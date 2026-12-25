@@ -1,28 +1,22 @@
 {
   "week": "2026-W52",
-  "input_hash": "344f4757ec0bb4375492f346ee25714b01d16f6c25d37973f55dd0a118ade861",
-  "text": "Of the week's 25 BCApps pull requests, 23 change behaviour and none is breaking. Agent work is the largest area. The Sales Order Agent now pauses itself in unattended companies (#13055), and #15674 and #15649 fix a setup transaction conflict and session-close permission errors. The Expense Agent gains V2 consumption and billing support (#15516) and an interim approver (#15633), and its activity log API paging is fixed in #14156. Payables Agent document feedback arrives in #15321. AI consumption gets a tenant-wide overview page (#15472) and navigation and totals fixes (#15699). Data handling fixes are also notable: #14886 makes corrective sales credit memos reopen only the item tracking that was credited, #15705 and #15704 stop Item Application Entry and Update Currency Factor from saving unrelated pending changes, and #15545 audits item tracking code changes at save time. German XRechnung and ZUGFeRD exports get the payment means node and the missing BT-89, BT-90 and BT-91 fields (#15690 on main, #15692 on 29.x). Czech work covers the VAT Control Report for 2027 rules (#15430) and two VAT fixes (#15111, #15110), and India gets GST e-invoicing for RCM self-invoices (#15582). Smaller fixes touch VAT settlement analysis views (#15117), MCP (#15498), production line numbers (#15429) and subcontracting flushing (#15510). The refactor #15695 and performance change #15486 do not change behaviour.",
-  "changes": 25,
+  "input_hash": "9570b96b0bf444ac01fcb91506ecc466b18a8a1cf45593f5af4ae612b0c7464b",
+  "text": "Most of the week's 29 merged pull requests in BCApps change behaviour, though none are marked as breaking. Several fixes narrow what gets saved or reopened: #15788 makes Copy Item reset operational fields, #14886 reopens only credited item tracking on corrective credit memos, and #15705 and #15704 stop unrelated pending field changes from being written to Item Application Entry and posted-document currency factors. #15545 moves item tracking code auditing to save time. German e-documents get the same payment means and mandate fixes in #15690 and #15692, covering XRECHNUNG and ZUGFeRD exports. Localization work includes GST e-invoicing for RCM self-invoices in #15582 and #15806, Czech VAT Control Report changes for 2027 in #15430, and Czech fixes in #15111 and #15110. #15117 makes VAT settlement update analysis views. Agent work is broad: #13055 pauses the Sales Order Agent in unattended companies, #15674 and #15649 fix its setup and permissions, #15516 and #15633 extend the Expense Agent, #14156 fixes its activity log paging, and #15321 adds Payables Agent feedback. AI consumption gets a tenant-wide page in #15472 and fixes in #15699. Subcontracting fixes are #14655 and #15510. Smaller items are #15498, #15429, #10540, #15695 and #15486.",
+  "changes": 29,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.034752,
-  "at": "2026-12-24T00:12:12.002Z",
+  "cost_usd": 0.038608,
+  "at": "2026-12-25T00:11:47.195Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-24T01:03:56.487Z",
-    "verdict": "fix",
+    "at": "2026-12-25T00:46:28.352Z",
+    "verdict": "approve",
     "issues": [
-      "#15674 is described as fixing a setup permission problem; it actually moves Sales Order Agent item search initialization before setup writes to avoid SQL Server transaction conflicts. Only #15649 is a permission fix.",
-      "The claim that data handling fixes are the largest group is not supported: that group has four pull requests, while agent and AI consumption work has about eight.",
-      "#15117 is listed as localization work, but it is a general Calc. and Post VAT Settlement report fix (a 29.x backport).",
-      "The paragraph does not say that #15695 and #15486 have no behaviour change, or that no pull request is flagged as breaking.",
-      "The paragraph is about 226 words, over the 220-word limit."
+      "Minor: the 'smaller items' sentence groups two behaviour changes (#15498, the MCP Agent Tools availability fix, and #15429, the Line No. fields on manufacturing pages) with the three that change no behaviour (#10540, #15695, #15486). That isn't wrong, but a reader could take all five as non-behavioural."
     ],
-    "input_hash": "344f4757ec0bb4375492f346ee25714b01d16f6c25d37973f55dd0a118ade861",
-    "cost_usd": 0.13839999999999997,
-    "applied": [
-      "text"
-    ],
+    "input_hash": "9570b96b0bf444ac01fcb91506ecc466b18a8a1cf45593f5af4ae612b0c7464b",
+    "cost_usd": 0.108708,
+    "applied": [],
     "rejected_edits": []
   }
 }

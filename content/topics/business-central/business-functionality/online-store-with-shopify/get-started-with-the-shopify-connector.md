@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T01:08:55.831Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -62,6 +62,8 @@ links:
   changes:
     - change/bcapps/11400
     - change/bcapps/13678
+    - change/bcapps/15045
+    - change/bcapps/15175
     - change/bcapps/9313
     - change/bcapps/9316
     - change/bcapps/9318
@@ -128,6 +130,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#11400 [Shopify] Handle missing variant mapping in product action](../../../../changes/bcapps/11400.md) (code change): "Show product in Shopify action on the Item Card and Item List is now enabled only when"
 - [#13678 [Shopify] Set the shop before looking up payment terms for a customer created from a company](../../../../changes/bcapps/13678.md) (code change): "Payment terms lookup for Shopify customers created from companies now uses the correct shop code filter"
+- [#15045 [Shopify] Share the offline access token across companies connected to the same store](../../../../changes/bcapps/15045.md) (code change): "Shopify connector now stores offline access tokens in a shared per-store table"
+- [#15175 [Shopify] Keep refund processing running when a shop is missing](../../../../changes/bcapps/15175.md) (code change): "Shopify refund processing now continues when encountering a missing shop"
 - [#9313 [Shopify] Fix Product Sync deleting mapped variants on stale Updated At timestamp](../../../../changes/bcapps/9313.md) (code change): "Shopify variant sync now correctly distinguishes between variants that have stale"
 - [#9316 [Shopify] Preserve manually set Sell-to Customer No. when Bill-to mapping fails](../../../../changes/bcapps/9316.md) (code change): "Preserve manually set Sell-to Customer No. when Bill-to mapping fails"
 - [#9318 [Shopify] Fix Get Catalogs tooltip to explain company dependency](../../../../changes/bcapps/9318.md) (code change): "Get Catalogs action now displays a clearer tooltip explaining that it only retrieves"

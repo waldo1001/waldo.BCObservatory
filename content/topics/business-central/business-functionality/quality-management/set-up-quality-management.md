@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.121Z"
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -75,6 +75,7 @@ links:
     - post/olofsimren-com/3696
   guidelines: []
   changes:
+    - change/bcapps/11028
     - change/bcapps/12291
     - change/bcapps/12322
     - change/bcapps/13104
@@ -138,6 +139,7 @@ This section covers the setup work needed before quality inspections can run. It
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#11028 [Quality Management] Add public rule engine facade for automatic inspection creation](../../../../changes/bcapps/11028.md) (code change): "Add public rule engine facade for automatic inspection creation"
 - [#12291 [Quality Management] Pass the single tracking record and clear the right filter in the purchase receipt subscriber](../../../../changes/bcapps/12291.md) (code change): "Quality Management purchase receipt subscriber. Filter cleanup now clears Quantity Handled"
 - [#12322 [QM] Destination bin code is now visible and usable for the user](../../../../changes/bcapps/12322.md) (code change): "destination bin code is now visible and usable for the user"
 - [#13104 update tests and enable them](../../../../changes/bcapps/13104.md) (code change): "Quality Result Condition Mgmt. and the Qlty. Inspection Result table is also revised"

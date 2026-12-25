@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:38.666Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -135,7 +135,7 @@ links:
     - change/bcapps/10364
     - change/bcapps/11522
     - change/bcapps/11994
-    - change/bcapps/12098
+    - change/bcapps/12124
     - change/bcapps/12464
     - change/bcapps/9224
     - change/bcapps/9538
@@ -238,7 +238,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10364 Create released production orders from planning worksheet](../../../changes/bcapps/10364.md) (code change): "Create released production orders from planning worksheet"
 - [#11522 [main] [Order Planning] Production copy allows Req. worksheet templates that cannot create production orders](../../../changes/bcapps/11522.md) (code change): "Production order copying in Order Planning now restricts the destination"
 - [#11994 [Master]- [Planning Worksheet] Production Copy to Req. Wksh fails because destination fields are missing](../../../changes/bcapps/11994.md) (code change): "Copying production planning lines to a requisition worksheet through the Carry Out Action"
-- [#12098 [29.X]-[Planning Worksheet] Production Copy to Req. Wksh fails because destination fields are missing](../../../changes/bcapps/12098.md) (code change): "carrying out planning worksheet action messages for production"
+- [#12124 Fix default bin assignment when creating purchase orders for drop shipments](../../../changes/bcapps/12124.md) (code change): "default bin assignment for drop shipments when creating purchase orders"
 - [#12464 [Master]-Order Planning Calculate Plan Stops on Blocked Item and Does Not Process Remaining Valid Demand.](../../../changes/bcapps/12464.md) (code change): "Order Planning feature now correctly processes remaining valid demand"
 - [#9224 [main] GitHub event batch 1746](../../../changes/bcapps/9224.md) (code change): "Calculate Plan - Plan. Wksh. and Whse.-Source - Create Document reports"
 - [#9538 [main]- Requests to Approve: Open Record shows wrong Requisition Worksheet batch after viewing a different batch](../../../changes/bcapps/9538.md) (code change): "Requisition Worksheet batch after viewing a different batch"

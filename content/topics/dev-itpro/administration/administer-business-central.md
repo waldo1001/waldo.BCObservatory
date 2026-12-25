@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -140,6 +140,9 @@ links:
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c
     - post/yzhums-com/71559
   guidelines: []
+  changes:
+    - change/bcapps/13764
+    - change/bcapps/13893
 learn_toc_path:
   - Administration
   - Administer Business Central
@@ -236,10 +239,12 @@ Start with Environment types to pick the right environment, then use the extensi
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
 
-## Videos and posts
+## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#13764 List the SIFT of a key that is disabled in metadata on the Indexes part](../../../changes/bcapps/13764.md) (code change): "List the SIFT of a key that is disabled in metadata"
+- [#13893 Add index management actions to update statistics per table or index](../../../changes/bcapps/13893.md) (code change): "Add index management actions to update statistics per table"
 - [Manage Database Index Usage in Business Central.](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c.md) (community post): "manage database indexes directly from the client without SQL access"
 - [Business Central 2026 release wave 1 (BC28): New Early Access Preview Features page (1965, List)](../../../posts/yzhums-com/71559.md) (community post): "New optional features are initially disabled and can be individually enabled by administrators"
 

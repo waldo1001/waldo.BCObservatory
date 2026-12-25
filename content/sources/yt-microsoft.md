@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:12:12.002Z"
+  at: "2026-12-25T00:11:47.195Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 9ac4704aaf3fd4174ba3aeb9c81a81de415d1e0dea116ac158f5ed930120fb0f
@@ -115,6 +115,7 @@ links:
     - feature/576813
     - feature/576815
     - feature/576832
+    - feature/576836
     - feature/576841
     - feature/576844
     - feature/576864
@@ -726,13 +727,13 @@ footprint:
       weight: 6
     - id: feature/577820
       weight: 5
-    - id: feature/573342
-      weight: 4
     - id: feature/573362
       weight: 4
     - id: feature/573265
       weight: 3
     - id: feature/573320
+      weight: 3
+    - id: feature/573342
       weight: 3
     - id: feature/576832
       weight: 3
@@ -792,11 +793,11 @@ Items per quarter, oldest first:
 - [AI-Driven Approvals](../features/573255.md): Expense Agent, in preview, GA 2026-12, 6 videos
 - [Use AI resources for your Copilot extensions](../features/577820.md): Copilot and agents, in preview, GA 2027-04, 5 videos
 - [Enable Microsoft Copilot chat experience](../features/573362.md): Copilot and agents, in preview, GA 2027-01, 4 videos
-- [Manage Shopify B2B companies, catalogs, and pricing](../features/573342.md): Ecommerce, generally available, GA 2026-10, 4 videos
 - [Control the lifecycle of all report layouts](../features/573320.md): Reporting and data analysis, generally available, GA 2026-10, 3 videos
 - [Enable electronic invoicing in France](../features/576832.md): Country and regional, generally available, GA 2026-08, 3 videos
 - [Envision and design AI agents in Business Central](../features/578068.md): Copilot and agents, in preview, GA 2027-04, 3 videos
 - [Expense Agent mobile app](../features/573265.md): generally available, GA 2026-10, 3 videos
+- [Manage Shopify B2B companies, catalogs, and pricing](../features/573342.md): Ecommerce, generally available, GA 2026-10, 3 videos
 - [Actions on reports and pages can now inherit tooltips](../features/573313.md): Development, generally available, GA 2026-10, 2 videos
 - [Add an interim approver when you submit an expense report](../features/573260.md): Expense Agent, in preview, GA 2026-11, 2 videos
 - [Add date ranges and vehicle types in your mileage calculation](../features/573254.md): Expense Agent, in preview, GA 2026-10, 2 videos
@@ -864,6 +865,7 @@ Items per quarter, oldest first:
 - [Run AL tests from command-line and CI/CD workflows](../features/573334.md): Development, generally available, GA 2026-10, 1 video
 - [Run multiple financial reports and get a single PDF output](../features/573323.md): Reporting and data analysis, generally available, GA 2026-10, 1 video
 - [Run multiple Sales Order Agents per company with smarter item matching, relevance filtering, and streamlined setup](../features/578065.md): Copilot and agents, generally available, GA 2026-07, 1 video
+- [Sell to business customers on more Shopify plans with B2B company sync](../features/576836.md): Ecommerce, generally available, GA 2026-07, 1 video
 - [Set expense spend limits in Expense Management](../features/573607.md): Expense Agent, announced, GA 2027-04, 1 video
 - [Show avatars for record creators and modifiers in list](../features/573364.md): Copilot and agents, generally available, GA 2026-10, 1 video
 - [Synchronize tariff numbers and origin values with Shopify](../features/573344.md): Ecommerce, generally available, GA 2026-10, 1 video

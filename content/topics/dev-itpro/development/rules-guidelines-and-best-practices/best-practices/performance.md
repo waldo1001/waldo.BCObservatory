@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -53,18 +53,22 @@ links:
     - post/aardvarklabs-blog/4054
     - post/demiliani-com/11962
     - post/demiliani-com/12836
+    - post/demiliani-com/13961
     - post/duiliotacconi-com/1894
-    - post/duiliotacconi-com/1983
-    - post/duiliotacconi-com/2001
     - post/duiliotacconi-com/2149
     - post/duiliotacconi-com/2290
     - post/jeremyvyska-com/https-jeremyvyska-com-2025-09-09-testing-github-copilot-knowledge-engineering-what-actually-works-an--1633a81f24
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3728891053687741480--7cb5bca9a9
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5876765753602227342--dc85fd75c1
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-6265805346314332006--6288317504
+    - post/stefanmaron-com/https-stefanmaron-com-posts-al-runner-run-al-tests-without-bc--693c9fd16b
+    - post/stefanmaron-com/https-stefanmaron-com-posts-bc-linux-boot-time-and-al-go-fast-lane--3ddf109c8d
     - post/stefanmaron-com/https-stefanmaron-com-posts-modify-deserves-the-same-rule-as-validate--71cb43acff
+    - post/stefanmaron-com/https-stefanmaron-com-posts-optimizing-bc-code-history-range-requests--ad9c9f15cb
     - post/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97
+    - post/stefanmaron-com/https-stefanmaron-com-posts-unittestswithoutbaseapp--b93d0ec831
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-30-dataaccessintent--bb244afad1
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2025-progress-dialog-making-business-central-responsive--19fb296c9c
     - post/thinkaboutit-be/7846
     - post/waldo-be/317845
     - post/yzhums-com/67343
@@ -79,6 +83,7 @@ links:
     - change/bcapps/12186
     - change/bcapps/12609
     - change/bcapps/15109
+    - change/bcapps/15486
     - change/bcquality/134
     - change/bcquality/135
     - change/bcquality/148
@@ -104,7 +109,7 @@ coverage:
   learn: 2
   code: 0
   video: 5
-  blog: 24
+  blog: 28
   guideline: 0
 bc_forms: []
 member_hash: 87e0401ecfb45548d0ce9048fe69d8ae348b7da98d89e7045ac6d9370b225de2
@@ -151,6 +156,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12186 Set several fields in one ModifyAll call](../../../../../changes/bcapps/12186.md) (code change): "Consecutive ModifyAll calls on the same filtered record merged"
 - [#12609 Confirm before deleting attachments from an unfiltered Doc. Attachment List Factbox](../../../../../changes/bcapps/12609.md) (code change): "A confirmation dialog now prevents accidental bulk deletion of attachments"
 - [#15109 [Performance] Disable Sales Tax and Project related indexes in companies that don't use them](../../../../../changes/bcapps/15109.md) (code change): "improving insert performance on large ledger tables by removing unnecessary key maintenance"
+- [#15486 Avoid repeated reads in No. Series, GenerateGUID, Cost Accounting and Setup Storage](../../../../../changes/bcapps/15486.md) (code change): "Multiple codeunits optimized to avoid repeated database reads"
 - [#134 knowledge(performance): add community rules for performance](../../../../../changes/bcquality/134.md) (code change): "16 community performance rules added, each with markdown file and bad/good AL samples"
 - [#135 Correct severe misconception about SetCurrentKey in the knowledge base](../../../../../changes/bcquality/135.md) (code change): "SetCurrentKey generates ORDER BY clauses, not SQL index hints"
 - [#148 Add Job Queue reliability and scheduling guidance](../../../../../changes/bcquality/148.md) (code change): "idempotency requirements, UI independence, failure propagation, category-based serialization"
@@ -169,18 +175,22 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central Query ReadState Explained: SQL Locking, Use Cases, and the New ReadCommitted Option](../../../../../posts/aardvarklabs-blog/4054.md) (community post): "ReadUncommitted is best for dashboards and reporting"
 - [Dynamics 365 Business Central: compressing API responses at max.](../../../../../posts/demiliani-com/11962.md) (community post): "Brotli significantly decreases bandwidth usage and transfer times for high-volume API calls"
 - [Dynamics 365 Business Central: use sequential GUIDs when possible.](../../../../../posts/demiliani-com/12836.md) (community post): "Performance benchmarks showed 42% improvement on inserts and 31% on updates"
+- [Dynamics 365 Business Central: the mistery around the “Parallel Session Management” codeunit.](../../../../../posts/demiliani-com/13961.md) (community post): "blocking wait patterns occupy shared sessions against governance policies"
 - [FlowFields with same filters and table in a single OUTER APPLY](../../../../../posts/duiliotacconi-com/1894.md) (community post): "removes duplicate data retrieval and changes the execution plan"
-- [Dynamics 365 Business Central 2026 Wave 1. What’s New in Performance.](../../../../../posts/duiliotacconi-com/1983.md) (community post): "ability to enable or disable database indexes directly in the UI"
-- [Index Management with Dynamics 365 Business Central 2026 Wave 1](../../../../../posts/duiliotacconi-com/2001.md) (community post): "ability to disable and enable indexes on demand, allowing organizations to improve write performance"
 - [Partial Record vs NST Caching : the strange case of Calculate Low Level Code](../../../../../posts/duiliotacconi-com/2149.md) (community post): "Partial record optimization using SetLoadFields can unexpectedly cause performance regressions"
 - [Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application](../../../../../posts/duiliotacconi-com/2290.md) (community post): "enable concurrent inventory posting and Job Queue background posting"
 - [Testing GitHub Copilot Knowledge Engineering: What Actually Works and What Doesn’t](../../../../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-09-09-testing-github-copilot-knowledge-engineering-what-actually-works-an--1633a81f24.md) (community post): "testing how different knowledge sources affect GitHub Copilot when optimizing Business Central AL performance"
 - [Business Central 2026 Release Wave 2: Turn SIFT Indexes On or Off](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3728891053687741480--7cb5bca9a9.md) (community post): "administrators can now turn SIFT indexes on or off"
 - [Business Central 29.0: Major Change to Table Extensions and SQL Storage.](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5876765753602227342--dc85fd75c1.md) (community post): "can improve query performance, and requires developers to avoid direct SQL"
 - [Business Central 29: How Many Fields Can a Table Really Have?](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-6265805346314332006--6288317504.md) (community post): "new BC 29 compiler warning signals when tables approach SQL extensibility"
+- [AL Runner: Run AL Unit Tests Without a BC Service Tier](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-run-al-tests-without-bc--693c9fd16b.md) (community post): "making it ideal for CI pre-checks and AI coding agents that need fast feedback loops"
+- [BC on Linux: A Working Web Client, Faster Boots, Local Dev on Mac and Linux, and a Fast Lane in AL-Go](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-bc-linux-boot-time-and-al-go-fast-lane--3ddf109c8d.md) (community post): "Cold boot time reduced from 209 to 79 seconds"
 - [I Can Turn Off My Code. I Can't Turn Off Yours.](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-modify-deserves-the-same-rule-as-validate--71cb43acff.md) (community post): "merging three Modify calls per line into one gave about 20% speedup"
+- [Optimizing BC Code History Downloads with HTTP Range Requests](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-optimizing-bc-code-history-range-requests--ad9c9f15cb.md) (community post): "Optimizing the MSDyn365BC.Sandbox.Code.History repository's daily download pipeline"
 - [Planning Table Indexes for the Best Performance](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97.md) (community post): "Every added index increases insert or update time by 10-20% and can raise deadlock risk"
+- [You don't need the base app to run your unit tests](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-unittestswithoutbaseapp--b93d0ec831.md) (community post): "Test pipeline execution time reduced from 8 minutes to under 2 minutes"
 - [BC Friday Tips #30 DataAccessIntent](../../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-30-dataaccessintent--bb244afad1.md) (community post): "DataAccessIntent property signals the server to use a replica database"
+- [Progress Dialog: Making Business Central Responsive](../../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-progress-dialog-making-business-central-responsive--19fb296c9c.md) (community post): "Progress Dialog prevents user frustration and duplicate entries by showing that a process"
 - [Quick Tip: CalcFields vs SetAutoCalcFields in AL](../../../../../posts/thinkaboutit-be/7846.md) (community post): "SetAutoCalcFields is scoped to the record variable, not the table"
 - [Handling Business Central Telemetry like a boss: iFacto Telemetry – Pt. 3](../../../../../posts/waldo-be/317845.md) (community post): "Performance tracking via start/stop markers on custom methods enables comparison of execution duration"
 - [Business Central 2025 wave 2 (BC27): Truncating table data with new AL method (procedure Truncate)](../../../../../posts/yzhums-com/67343.md) (community post): "improves performance over row-by-row DeleteAll operations by locking the table"

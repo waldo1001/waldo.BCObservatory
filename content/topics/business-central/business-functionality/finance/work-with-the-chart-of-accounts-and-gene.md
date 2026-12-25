@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.958Z"
   flags: []
 generated:
-  at: "2026-12-23T01:03:45.974Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -385,7 +385,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9343 [master][Event Request] Request at table 98 "General Ledger Setup",](../../../../changes/bcapps/9343.md) (code change): "New events were added to table 98 General Ledger Setup"
 - [#9415 [ALAppExtensions #30294][Event Change Request] Report 12121 "G/L Book - Print" - "OnPreDataItemOnAfterSetGLBookEntryFilters"](../../../../changes/bcapps/9415.md) (code change): "A new integration event is added to the G/L Book - Print report"
 - [#9421 [Event Request] codeunit 367 "CheckManagement": add OnFinancialVoidCh…](../../../../changes/bcapps/9421.md) (code change): "balance-account posting logic in financial void check operations"
-- [#9455 Update permissions for G/L Transaction table](../../../../changes/bcapps/9455.md) (code change): "Access to the G/L Transaction table is added across Base Application"
+- [#9455 Update permissions for G/L Transaction table](../../../../changes/bcapps/9455.md) (code change): "Access to the G/L Transaction table is added across Base Application layers"
 - [#9570 [Master]-Rounding Differences in ARAP with Deferrals and Non-Deductible VAT](../../../../changes/bcapps/9570.md) (code change): "Changes the core posting logic in codeunit 12"
 - [#9587 Concurrent posting for General Ledger entries](../../../../changes/bcapps/9587.md) (code change): "Modifies Gen. Jnl.-Post Line, Gen. Jnl.-Post Batch and Gen. Jnl.-Post Reverse"
 - [#57 Add source-verified Finance knowledge and review domain](../../../../changes/bcquality/57.md) (code change): "posting ledger entries, dimension sets, applying entries, due dates, reversals, journal balance"

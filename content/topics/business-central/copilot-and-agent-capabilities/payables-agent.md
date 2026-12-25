@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -79,6 +79,7 @@ links:
     - video/YsmwHqxL1Zc
   posts:
     - post/demiliani-com/12076
+    - post/gerardorenteria-blog/15686
     - post/thinkaboutit-be/7496
     - post/yzhums-com/65721
     - post/yzhums-com/68484
@@ -100,7 +101,7 @@ coverage:
   learn: 5
   code: 4
   video: 7
-  blog: 6
+  blog: 7
   guideline: 0
 bc_forms:
   - 3304
@@ -153,6 +154,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14442 Offer the Payables Agent again in a company recreated with the same name](../../../changes/bcapps/14442.md) (code change): "The Payables Agent is now offered again in the plus menu"
 - [#9572 Obsolete E-Document Purchase Order Matching Copilot](../../../changes/bcapps/9572.md) (code change): "Obsolete E-Document Purchase Order Matching Copilot. The five E-Document Purchase Order Matching Copilot objects are marked obsolete"
 - [Dynamics 365 Business Central: introducing the Payables Agent.](../../../posts/demiliani-com/12076.md) (community post): "Payables Agent automates AP workflows by retrieving vendor invoices from email and SharePoint"
+- [New Application Ideas of Dynamics 365 Business Central (2026 NOV)](../../../posts/gerardorenteria-blog/15686.md) (community post): "Agent and Copilot enhancements requested for payables processing, sales orders"
 - [Quick Tip: Business Central Update 27.3 – What’s New](../../../posts/thinkaboutit-be/7496.md) (community post): "Payables Agent now matches purchase invoices to orders intelligently"
 - [Business Central 2025 wave 1 (BC26.3): Automate payables processes with the Payables Agent](../../../posts/yzhums-com/65721.md) (community post): "The Payables Agent in Business Central 2025 wave 1 automates"
 - [Dynamics 365 Business Central: Regarding the cost of the Copilot/Agent features (Manage consumption-based billing for agent capabilities)](../../../posts/yzhums-com/68484.md) (community post): "Payables Agent are billed by consumption in Copilot Credits"

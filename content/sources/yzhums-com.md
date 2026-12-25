@@ -2,7 +2,7 @@
 id: source/yzhums-com
 type: source
 title: Dynamics 365 Lab - Yun Zhu
-summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 425 posts in the knowledge base, 2025-04-28 to 2026-12-23, mostly about development, administration, platform."
+summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 426 posts in the knowledge base, 2025-04-28 to 2026-12-24, mostly about development, administration, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:12:12.002Z"
+  at: "2026-12-25T00:11:47.195Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 62c92a1991de0052bf9e26dff6afef9f1442d4d79e5a3961fdc8781ddb4986a0
+  input_hash: 6dbd0b2289718579e91c71b26474ef5190a2043dd7e24fb0571ae682fbeadeec
 evidence:
   - kind: blog
     url: https://yzhums.com
@@ -458,6 +458,7 @@ links:
     - post/yzhums-com/22831
     - post/yzhums-com/77996
     - post/yzhums-com/78009
+    - post/yzhums-com/78063
   guidelines: []
 source_id: yzhums-com
 kind: blog
@@ -465,7 +466,7 @@ url: https://yzhums.com
 author: Yun Zhu
 mvp: true
 full_text: false
-item_count: 425
+item_count: 426
 footprint:
   systems:
     - id: development
@@ -528,12 +529,12 @@ footprint:
       weight: 5
   features: []
 first_item: "2025-04-28"
-last_item: "2026-12-23"
+last_item: "2026-12-24"
 ---
 
 # Dynamics 365 Lab - Yun Zhu
 
-> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 425 posts in the knowledge base, 2025-04-28 to 2026-12-23, mostly about development, administration, platform.
+> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 426 posts in the knowledge base, 2025-04-28 to 2026-12-24, mostly about development, administration, platform.
 
 [https://yzhums.com](https://yzhums.com) · blog · tier community
 
@@ -564,10 +565,11 @@ Items per quarter, oldest first:
 - 2026-Q1: **************************************** 68
 - 2026-Q2: **************************************** 54
 - 2026-Q3: **************************************** 71
-- 2026-Q4: **************************************** 55
+- 2026-Q4: **************************************** 56
 
 ## Most recent
 
+- [My Dynamics 365 Community life in 2026](../posts/yzhums-com/78063.md) (2026-12-24)
 - [Dynamics 365 Business Central: How to export Item List to Excel with pictures (Using JavaScript Control Add-in and ExcelJS)](../posts/yzhums-com/78009.md) (2026-12-23)
 - [Dynamics 365 Business Central Blog Series: JavaScript Control Add-ins](../posts/yzhums-com/77996.md) (2026-12-22)
 - [Dynamics 365 Business Central: How to set/validate field values by their text names (Using Codeunit 701 “Data Type Management”)](../posts/yzhums-com/22831.md) (2026-12-18)
@@ -587,6 +589,5 @@ Items per quarter, oldest first:
 - [Dynamics 365 Business Central Blog Series: Configuration Packages](../posts/yzhums-com/77109.md) (2026-11-30)
 - [Dynamics 365 Business Central: How to pad a string to a specified length with a character (GetPaddedString)](../posts/yzhums-com/77663.md) (2026-11-26)
 - [Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)](../posts/yzhums-com/75960.md) (2026-11-25)
-- [Business Central 2026 release wave 2 (BC29): New API Overview page to view all available APIs (Discover APIs with the API Overview page)](../posts/yzhums-com/77607.md) (2026-11-24)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

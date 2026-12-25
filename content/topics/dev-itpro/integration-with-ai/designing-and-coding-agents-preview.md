@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -220,6 +220,7 @@ links:
     - post/bertverbeek-nl/1272
     - post/bertverbeek-nl/1290
     - post/demiliani-com/17741
+    - post/demiliani-com/17867
     - post/demiliani-com/17894
     - post/katson-com/5614
     - post/kauffmann-nl/8436
@@ -238,11 +239,9 @@ links:
     - change/bcapps/14695
     - change/bcapps/14720
     - change/bcapps/14739
-    - change/bcapps/8967
+    - change/bcapps/15695
     - change/bcapps/9359
-    - change/bcquality/137
     - change/bcquality/182
-    - change/bcquality/231
     - change/bcquality/314
 learn_toc_path:
   - Integration with AI
@@ -255,7 +254,7 @@ coverage:
   learn: 23
   code: 0
   video: 9
-  blog: 14
+  blog: 15
   guideline: 0
 bc_forms: []
 member_hash: 2363f50364b2a6e5ec17552aa75d99987877fc7bce7ed791a7189963ccc729d0
@@ -324,11 +323,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14695 Support Markdown files in Business Skills import](../../../changes/bcapps/14695.md) (code change): "Support Markdown files in Business Skills import"
 - [#14720 [MCP][Agent] Show agent descriptions in configuration and selection](../../../changes/bcapps/14720.md) (code change): "Agent descriptions are now displayed in read-only columns on MCP"
 - [#14739 Opting in for Data query tools in Agent metadata for PA](../../../changes/bcapps/14739.md) (code change): "Payables Agent now supports data query tools and benefits from refined prompt instructions"
-- [#8967 Ability to archive agents](../../../changes/bcapps/8967.md) (code change): "Agents can now be archived by admins from the Agent List"
+- [#15695 [main] Adopt Business Skills enablement callback for agents](../../../changes/bcapps/15695.md) (code change): "Custom Agent and Sales Order Agent migrate from experimental BusinessIQ opt-in"
 - [#9359 Sales Order Agent: ignore attachments larger than 25 MB during email retrieval](../../../changes/bcapps/9359.md) (code change): "Sales Order Agent now ignores email attachments larger than 25 MB"
-- [#137 Add community guidance and review support for Business Central agents](../../../changes/bcquality/137.md) (code change): "Business Central agent developers gain 20 community-authored guidance rules covering agent registration"
 - [#182 Add machine-readable review orchestration contract](../../../changes/bcquality/182.md) (code change): "Enables BC-ALAgents to consume a stable, mechanically-owned orchestration contract"
-- [#231 al-agents-review: derive the target BC version from app.json](../../../changes/bcquality/231.md) (code change): "al-agents-review skill now derives the target Business Central version from app.json"
 - [#314 Measure and improve how agents discover knowledge (ADO 663696)](../../../changes/bcquality/314.md) (code change): "Measure and improve how agents discover knowledge articles"
 - [Step-by-Step Guide: Create Agents in AL Code](../../../posts/aardvarklabs-blog/3097.md) (community post): "Building agents in Business Central AL involves creating setup tables, pages, codeunits, and enums"
 - [Step-by-Step Guide to Secure Business Central Agent Implementations in AL](../../../posts/aardvarklabs-blog/3348.md) (community post): "demonstrates how to secure AI agents in Business Central by implementing restrictive profiles"
@@ -337,6 +334,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Agents in Business Central – part 5 – Creating agent from code](../../../posts/bertverbeek-nl/1272.md) (community post): "explains how to create, configure, and register agents programmatically in Business Central using AL code"
 - [Agents in Business Central – part 6 – The conclusion](../../../posts/bertverbeek-nl/1290.md) (community post): "Agents built directly in Business Central with those created in Copilot Studio"
 - [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../../posts/demiliani-com/17741.md) (community post): "AI agents in BC should solve measurable bottlenecks with clear success metrics"
+- [Skills over MCP: shipping agent know-how with your tools.](../../../posts/demiliani-com/17867.md) (community post): "Skills are YAML-frontmattered markdown files paired with references and assets that capture company-specific know-how"
 - [Copilots & Agents for BC #8: who’s in charge here?](../../../posts/demiliani-com/17894.md) (community post): "Azure Logic Apps Agent Loop manages handoffs between multiple specialized agents"
 - [Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It](../../../posts/katson-com/5614.md) (community post): "Custom agents in Business Central execute complex, reasoning-intensive tasks autonomously"
 - [Designing Agents for Business Central](../../../posts/kauffmann-nl/8436.md) (community post): "The Agent Design Experience in Business Central v27.4 is a sandbox tool"

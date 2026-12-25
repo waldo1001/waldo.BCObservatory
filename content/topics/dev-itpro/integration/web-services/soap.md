@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:58.266Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -61,6 +61,8 @@ links:
   posts:
     - post/demiliani-com/11654
   guidelines: []
+  changes:
+    - change/bcapps/12620
 learn_toc_path:
   - Integration
   - Web services
@@ -107,10 +109,11 @@ Start with Use SystemService to Find Companies if your client needs a company na
 - [Use SystemService to Find Companies](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/webservices/use-systemservice-to-find-companies)
 - [Using Properties Indicate the Presence of a Value in a Field](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/webservices/use-properties-to-indicate-field-value): Using properties with Visual Studio to indicate the presence of a value in a field.
 
-## Videos and posts
+## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#12620 Migrate SOAP Web Service Request Mgt. off DotNet HTTP (GetWebResponse/GetWebResponseError callers)](../../../../changes/bcapps/12620.md) (code change): "Migrate SOAP Web Service Request Mgt. off DotNet HTTP"
 - [Dynamics 365 Business Central 2025 Wave 1 release: the state of SOAP deprecation.](../../../../posts/demiliani-com/11654.md) (community post): "SOAP exposure for Microsoft UI pages is disabled by default in version 26"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

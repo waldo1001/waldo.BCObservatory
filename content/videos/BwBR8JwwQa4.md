@@ -22,7 +22,7 @@ review:
   at: "2026-10-07T23:00:20.769Z"
   flags: []
 generated:
-  at: "2026-12-24T01:00:25.978Z"
+  at: "2026-12-25T00:42:57.472Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -76,6 +76,7 @@ links:
   objects: []
   features:
     - feature/573342
+    - feature/576836
   topics: []
   localizations: []
   videos: []
@@ -111,6 +112,7 @@ features:
     status_source: roadmap
     roadmap_ids:
       - "573342"
+      - "576836"
   - name: Tax ID automatic entity mapping
     status: ga
     t: 5
@@ -119,12 +121,10 @@ features:
     roadmap_ids:
       - "573342"
   - name: Customer export with tax ID and company ID
-    status: ga
+    status: unclear
     t: 25
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573342"
+    status_source: video
   - name: Payment terms mapping
     status: unclear
     t: 69
@@ -205,9 +205,9 @@ It also shows the export direction: customer export now sends tax ID and company
 
 | Feature | Status | At |
 |---|---|---|
-| Shopify B2B company locations import | generally available (roadmap [Manage Shopify B2B companies, catalogs, and pricing](../features/573342.md)), demoed | [0:05](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=5s) |
+| Shopify B2B company locations import | generally available (roadmap [Manage Shopify B2B companies, catalogs, and pricing](../features/573342.md), [Sell to business customers on more Shopify plans with B2B company sync](../features/576836.md)), demoed | [0:05](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=5s) |
 | Tax ID automatic entity mapping | generally available (roadmap [Manage Shopify B2B companies, catalogs, and pricing](../features/573342.md)), demoed | [0:05](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=5s) |
-| Customer export with tax ID and company ID | generally available (roadmap [Manage Shopify B2B companies, catalogs, and pricing](../features/573342.md)), demoed | [0:25](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=25s) |
+| Customer export with tax ID and company ID | status not stated, demoed | [0:25](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=25s) |
 | Payment terms mapping | status not stated, demoed | [1:09](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=69s) |
 | Automatic catalog creation with customer-specific pricing | status not stated, demoed | [0:25](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=25s) |
 | Shopify shop card tax ID mapping field | generally available (roadmap [Manage Shopify B2B companies, catalogs, and pricing](../features/573342.md)), demoed | [2:11](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=131s) |

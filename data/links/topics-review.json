@@ -4562,118 +4562,112 @@
       }
     },
     "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr": {
-      "post/demiliani-com/12439@cbcbc2474effa44a": {
-        "verdict": "drop",
-        "reason": "This post is about the Copilot Summary FactBox, which the Summarize (preview) section next to this one documents more exactly.",
-        "at": "2026-12-19T01:03:33.178Z",
-        "v": 2
-      },
-      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-1848764778201254677@b50dc0a1d78761fa": {
-        "verdict": "keep",
-        "reason": "It explains the unified Copilot chat in Business Central and how admins switch it on from the Copilot & Agent Capabilities page.",
-        "at": "2026-12-19T01:03:33.178Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8342@3ff8d6091deec1f5": {
-        "verdict": "keep",
-        "reason": "It explores the new unified Copilot chat in BC29: how it works, how permissions apply and how users check its answers.",
-        "at": "2026-12-19T01:03:33.178Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8348@6c35f85cccb4784c": {
-        "verdict": "keep",
-        "reason": "Edit with Copilot extends the Copilot chat in Business Central so users can change records in natural language.",
-        "at": "2026-12-19T01:03:33.178Z",
-        "v": 2
-      },
-      "post/yzhums-com/65164@58b70bb97b57d7c9": {
-        "verdict": "drop",
-        "reason": "Ask Learn is an AI assistant on the Microsoft Learn website, not Copilot inside Business Central.",
-        "at": "2026-12-19T01:03:33.178Z",
-        "v": 2
-      },
-      "post/yzhums-com/65781@122a4adf915d7f1f": {
-        "verdict": "keep",
-        "reason": "It covers Copilot chat in Business Central answering questions about installed add-on apps, an earlier form of the chat this section documents.",
-        "at": "2026-12-19T01:03:33.178Z",
-        "v": 2
-      },
-      "post/yzhums-com/67542@63d1f73752e6bba5": {
-        "verdict": "keep",
-        "reason": "It describes what Copilot chat can do inside Business Central, including finding data, guiding tasks and explaining fields.",
-        "at": "2026-12-19T01:03:33.178Z",
-        "v": 2
-      },
-      "post/yzhums-com/67675@4367633bdb1dbcd3": {
-        "verdict": "keep",
-        "reason": "Resizing the Copilot pane affects how users work with the Copilot chat in Business Central.",
-        "at": "2026-12-19T01:03:33.178Z",
-        "v": 2
-      },
-      "post/yzhums-com/75811@ffb4672174d40231": {
-        "verdict": "keep",
-        "reason": "It describes the unified Copilot chat in BC29 and its features, which is the subject of this section.",
-        "at": "2026-12-19T01:03:33.178Z",
-        "v": 2
-      },
-      "post/yzhums-com/77170@95af7ec1608b2f30": {
-        "verdict": "keep",
-        "reason": "It covers licensing bundles and access to Copilot directly inside Business Central, which relates to who can use the chat.",
-        "at": "2026-12-19T01:03:33.178Z",
-        "v": 2
-      },
       "video/06vgkq2EXmA@528ea01754622423": {
         "verdict": "keep",
-        "reason": "Explains how Copilot Chat in Business Central was designed and built, the chat capability this section documents.",
-        "at": "2026-12-19T01:03:42.873Z",
+        "reason": "Explains how Copilot Chat in Business Central was built: intent detection, grounding and safety, which is background for this chat section.",
+        "at": "2026-12-25T00:45:18.550Z",
         "v": 2
       },
       "video/2isrH3RcSK8@49c665d4a6153c78": {
         "verdict": "keep",
-        "reason": "Launch event includes Copilot Chat for data inquiries and multilingual support, one part of this section.",
-        "at": "2026-12-19T01:03:42.873Z",
+        "reason": "A broad launch event, but it includes Copilot Chat for data inquiries and its multilingual support, so part of it covers this section.",
+        "at": "2026-12-25T00:45:18.550Z",
         "v": 2
       },
-      "video/mhfjycxWTyY@1585c20a53667211": {
+      "video/mhfjycxWTyY@850b71cbc40795ae": {
         "verdict": "keep",
-        "reason": "Covers the new unified Microsoft Copilot Chat experience in Business Central, including licensing and admin enablement.",
-        "at": "2026-12-19T01:03:42.873Z",
+        "reason": "Covers the new unified Microsoft Copilot Chat experience in Business Central, including admin enablement and licensing.",
+        "at": "2026-12-25T00:45:18.550Z",
         "v": 2
       },
       "video/RtG0l-4zlCI@3ebf8e4f3de3fae1": {
         "verdict": "drop",
-        "reason": "Thin evidence about a data-editing preview; the Copilot Chat in this section is read-only, so this capability isn't documented here.",
-        "at": "2026-12-19T01:03:42.873Z",
+        "reason": "Editing data with Copilot is a separate early-access capability, and the evidence gives nothing tying it to the read-only Copilot Chat this section documents.",
+        "at": "2026-12-25T00:45:18.550Z",
         "v": 2
       },
       "video/TSLXzbeyE7Y@f4b2f89a613e9e42": {
         "verdict": "keep",
-        "reason": "Demonstrates the new Microsoft Copilot Chat in Business Central with sales analysis scenarios.",
-        "at": "2026-12-19T01:03:42.873Z",
+        "reason": "Demonstrates using the new Microsoft Copilot Chat in Business Central for sales analysis and setup help.",
+        "at": "2026-12-25T00:45:18.550Z",
         "v": 2
       },
-      "video/V7NgFOIcGgM@63b75175f25c6b12": {
+      "video/V7NgFOIcGgM@5408f236dcdbc20d": {
         "verdict": "keep",
-        "reason": "Explains how the new Microsoft Copilot Chat works: tools, agentic loop, citations, permissions.",
-        "at": "2026-12-19T01:03:42.873Z",
+        "reason": "Explains how the new Copilot Chat works: agentic loop, citations, permissions and capability controls.",
+        "at": "2026-12-25T00:45:18.550Z",
         "v": 2
       },
-      "video/wBx8TkIHJ04@dc3d2b8dd84c6624": {
+      "video/wBx8TkIHJ04@e7d139a38521d280": {
         "verdict": "keep",
-        "reason": "Introduces Copilot Chat in Business Central with multi-turn queries and permission-based filtering.",
-        "at": "2026-12-19T01:03:42.873Z",
+        "reason": "Introduces Copilot Chat in Business Central, with business data queries and permission-based filtering.",
+        "at": "2026-12-25T00:45:18.550Z",
         "v": 2
       },
-      "video/WL3m2dffwU8@875181de76274573": {
+      "video/WL3m2dffwU8@12590f159ea273ed": {
         "verdict": "keep",
-        "reason": "Introduces the unified Microsoft Copilot Chat in Business Central and its data access.",
-        "at": "2026-12-19T01:03:42.873Z",
+        "reason": "Introduces the new Microsoft Copilot Chat in Business Central and shows it answering questions on Business Central data.",
+        "at": "2026-12-25T00:45:18.550Z",
         "v": 2
       },
-      "video/YX9UfUF0EsA@ef862883f4584cd8": {
+      "video/YX9UfUF0EsA@369b421d2dad47fb": {
         "verdict": "keep",
-        "reason": "Presents M365 Copilot Chat in Business Central, including licensing, admin control and permissions.",
-        "at": "2026-12-19T01:03:42.873Z",
+        "reason": "A detailed presentation of M365 Copilot Chat in Business Central, covering data access, licensing, admin controls and its read-only model.",
+        "at": "2026-12-25T00:45:18.550Z",
+        "v": 2
+      },
+      "post/demiliani-com/12439@756d82c2d042aba6": {
+        "verdict": "drop",
+        "reason": "The Summary FactBox/system part belongs to the sibling Summarize (preview) section.",
+        "at": "2026-12-25T00:45:20.676Z",
+        "v": 2
+      },
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-1848764778201254677@a956f3636975d680": {
+        "verdict": "keep",
+        "reason": "Covers the unified Copilot chat in Business Central and how admins turn it on, which is what this section documents.",
+        "at": "2026-12-25T00:45:20.676Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8342@db12efb86f1c31b6": {
+        "verdict": "keep",
+        "reason": "Explores the new Microsoft Copilot chat in BC29, including permissions and how users check answers.",
+        "at": "2026-12-25T00:45:20.676Z",
+        "v": 2
+      },
+      "post/yzhums-com/65164@58b70bb97b57d7c9": {
+        "verdict": "drop",
+        "reason": "Ask Learn is an AI assistant on the Microsoft Learn site, not a Copilot feature inside Business Central.",
+        "at": "2026-12-25T00:45:20.676Z",
+        "v": 2
+      },
+      "post/yzhums-com/65781@cd9929436dd4ed5e": {
+        "verdict": "keep",
+        "reason": "Covers what Copilot chat in Business Central can do, here answering questions about installed add-on apps.",
+        "at": "2026-12-25T00:45:20.676Z",
+        "v": 2
+      },
+      "post/yzhums-com/67542@c9c1ae826662e957": {
+        "verdict": "keep",
+        "reason": "Describes Copilot chat for finding data, getting task help and explaining fields, the chat this section covers.",
+        "at": "2026-12-25T00:45:20.676Z",
+        "v": 2
+      },
+      "post/yzhums-com/67675@4367633bdb1dbcd3": {
+        "verdict": "keep",
+        "reason": "Covers resizing the Copilot chat pane, a usability detail of the chat experience.",
+        "at": "2026-12-25T00:45:20.676Z",
+        "v": 2
+      },
+      "post/yzhums-com/75811@b8ad36e8124eed82": {
+        "verdict": "keep",
+        "reason": "Describes the unified Copilot chat built into Business Central in BC29, which is the subject of this section.",
+        "at": "2026-12-25T00:45:20.676Z",
+        "v": 2
+      },
+      "post/yzhums-com/77170@3ce099281ec54896": {
+        "verdict": "keep",
+        "reason": "Discusses Copilot being available directly in Business Central as a unified chat, plus licensing.",
+        "at": "2026-12-25T00:45:20.676Z",
         "v": 2
       }
     },
@@ -4802,100 +4796,124 @@
       }
     },
     "topic/business-central/copilot-and-agent-capabilities/sales-order-agent": {
-      "video/4nFViDASGhg@98ea1c8f26b8a0c6": {
-        "verdict": "keep",
-        "reason": "Covers Sales Order Agent enhancements such as attachment analysis, custom instructions and autonomous processing.",
-        "at": "2026-12-21T00:45:57.330Z",
-        "v": 2
-      },
-      "video/7QJeTXzZaEk@a544c58c0c7b7119": {
-        "verdict": "keep",
-        "reason": "Walks through test-driving the Sales Order Agent, including how it connects to a shared mailbox.",
-        "at": "2026-12-21T00:45:57.330Z",
-        "v": 2
-      },
-      "video/I7i25zBfyEQ@7bf470fdfa747866": {
-        "verdict": "keep",
-        "reason": "Shows how the Sales Order Agent is set up, how it creates quotes and how its work is approved.",
-        "at": "2026-12-21T00:45:57.330Z",
-        "v": 2
-      },
-      "video/j6gadQyB4gM@8fb817ca9982b064": {
-        "verdict": "keep",
-        "reason": "Covers custom email signatures, a Sales Order Agent setting.",
-        "at": "2026-12-21T00:45:57.330Z",
-        "v": 2
-      },
-      "video/kwGEoxN46hk@675e51dcbcbf050b": {
-        "verdict": "keep",
-        "reason": "Shows how to set up several Sales Order Agents to run in parallel.",
-        "at": "2026-12-21T00:45:57.330Z",
-        "v": 2
-      },
-      "video/Qmd6_5vYKDg@42d2a923260a5c8f": {
-        "verdict": "keep",
-        "reason": "Shows how the Sales Order Agent finds and matches items when it processes emails.",
-        "at": "2026-12-21T00:45:57.330Z",
-        "v": 2
-      },
-      "video/UIL8ej7mSKQ@c17c9a4e48f54578": {
-        "verdict": "keep",
-        "reason": "This release overview covers several Sales Order Agent features in detail, including email processing, delivery dates and natural-language guidance.",
-        "at": "2026-12-21T00:45:57.330Z",
-        "v": 2
-      },
-      "video/XhO4oFmoh1M@387a1012343b69b5": {
-        "verdict": "keep",
-        "reason": "Introduces the Sales Order Agent and how to configure it, set its permissions and use it.",
-        "at": "2026-12-21T00:45:57.330Z",
-        "v": 2
-      },
       "post/aardvarklabs-blog/2965@a38109fce595bda0": {
         "verdict": "drop",
-        "reason": "Describes a custom-built AI campaign agent that modifies sales orders, not the Sales Order Agent this section documents.",
-        "at": "2026-12-21T00:46:01.009Z",
+        "reason": "It describes custom AL-built AI agents for marketing campaigns, not the Sales Order Agent.",
+        "at": "2026-12-25T00:45:18.906Z",
         "v": 2
       },
-      "post/demiliani-com/11739@d2a01470befed8d3": {
+      "post/demiliani-com/11739@6162caadb3482daf": {
         "verdict": "keep",
-        "reason": "Explains the Sales Order Agent's email quote processing and its billing setup and costs.",
-        "at": "2026-12-21T00:46:01.009Z",
+        "reason": "It explains what the Sales Order Agent does and how its use is billed.",
+        "at": "2026-12-25T00:45:18.906Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/15686@f8472826c1b682b6": {
+        "verdict": "drop",
+        "reason": "It's a general roundup of feature ideas with no real Sales Order Agent content.",
+        "at": "2026-12-25T00:45:18.906Z",
         "v": 2
       },
       "post/wingate365-com/https://blog.wingate365.com/2025/05/lets-setup-sales-order-agent-in.html@9388c6253e11960e": {
         "verdict": "keep",
-        "reason": "Recaps a session demonstrating Sales Order Agent setup and live order processing.",
-        "at": "2026-12-21T00:46:01.009Z",
+        "reason": "It recaps a session demoing how to set up the Sales Order Agent and process orders with it.",
+        "at": "2026-12-25T00:45:18.906Z",
         "v": 2
       },
-      "post/wingate365-com/https://blog.wingate365.com/2025/12/ask-ai-about-dynamics-licensing.html@ccd469fb4452222b": {
+      "post/wingate365-com/https://blog.wingate365.com/2025/12/ask-ai-about-dynamics-licensing.html@8fa5985ad29ec7b1": {
         "verdict": "keep",
-        "reason": "Covers Sales Order Agent capabilities and the licensing/Copilot Credits needed to use it.",
-        "at": "2026-12-21T00:46:01.009Z",
+        "reason": "It describes the Sales Order Agent's capabilities and the license and Copilot Credits it needs.",
+        "at": "2026-12-25T00:45:18.906Z",
         "v": 2
       },
-      "post/yzhums-com/68482@75dc3fca129f91e9": {
+      "post/yzhums-com/68482@89cf3841859502bf": {
+        "verdict": "keep",
+        "reason": "It shows how to deactivate the Sales Order Agent and hide its icon, which a reader of this section would want.",
+        "at": "2026-12-25T00:45:18.906Z",
+        "v": 2
+      },
+      "post/yzhums-com/68484@fe9902ea6e8905f3": {
+        "verdict": "keep",
+        "reason": "It details how many Copilot Credits a typical Sales Order Agent flow consumes and what that costs.",
+        "at": "2026-12-25T00:45:18.906Z",
+        "v": 2
+      },
+      "post/yzhums-com/69256@6bcff7996c502cf2": {
         "verdict": "drop",
-        "reason": "About deactivating capabilities on the Copilot & agent capabilities page, which the sibling Manage Copilot and agent capabilities section documents more exactly.",
-        "at": "2026-12-21T00:46:01.009Z",
+        "reason": "It's about a time-limited promotion of free credits, not about how the Sales Order Agent works.",
+        "at": "2026-12-25T00:45:18.906Z",
         "v": 2
       },
-      "video/_JkZCp64jNw@35ccd72dde971d1e": {
+      "video/_JkZCp64jNw@b71178f907b1f668": {
         "verdict": "keep",
-        "reason": "Launch event shows multiple Sales Order Agent features such as item availability, email insights and auto-create customer.",
-        "at": "2026-12-21T00:46:01.009Z",
+        "reason": "The launch event demos several Sales Order Agent features, such as item availability, email insights and PDF preview.",
+        "at": "2026-12-25T00:45:18.906Z",
         "v": 2
       },
       "video/1ht5nxubZ9c@05b86a8ff1291efc": {
         "verdict": "keep",
-        "reason": "Demonstrates configuring the Sales Order Agent's personal or shared mailbox folder.",
-        "at": "2026-12-21T00:46:01.009Z",
+        "reason": "It demonstrates setting up the Sales Order Agent's mailbox and folder (personal or shared).",
+        "at": "2026-12-25T00:45:18.906Z",
         "v": 2
       },
       "video/2ujWYYecA2c@26d5960da09f7108": {
         "verdict": "keep",
-        "reason": "Walks through Sales Order Agent setup and the Try it out testing experience.",
-        "at": "2026-12-21T00:46:01.009Z",
+        "reason": "Demonstrates setting up and testing the Sales Order Agent, including inbox and review configuration.",
+        "at": "2026-12-25T00:45:19.258Z",
+        "v": 2
+      },
+      "video/4nFViDASGhg@98ea1c8f26b8a0c6": {
+        "verdict": "keep",
+        "reason": "Covers Sales Order Agent enhancements such as attachment analysis, custom instructions and review settings.",
+        "at": "2026-12-25T00:45:19.258Z",
+        "v": 2
+      },
+      "video/7QJeTXzZaEk@a544c58c0c7b7119": {
+        "verdict": "keep",
+        "reason": "Test drive of the Sales Order Agent with mailbox integration and contact creation.",
+        "at": "2026-12-25T00:45:19.258Z",
+        "v": 2
+      },
+      "video/I7i25zBfyEQ@7bf470fdfa747866": {
+        "verdict": "keep",
+        "reason": "Overview of Sales Order Agent setup, quote creation and approval workflow.",
+        "at": "2026-12-25T00:45:19.258Z",
+        "v": 2
+      },
+      "video/j6gadQyB4gM@07152bf3db8267fd": {
+        "verdict": "keep",
+        "reason": "Covers the custom email signature setting of the Sales Order Agent.",
+        "at": "2026-12-25T00:45:19.258Z",
+        "v": 2
+      },
+      "video/kwGEoxN46hk@f59076d9b74534f4": {
+        "verdict": "keep",
+        "reason": "Shows configuring multiple Sales Order Agent instances, folders, review settings and contact matching.",
+        "at": "2026-12-25T00:45:19.258Z",
+        "v": 2
+      },
+      "video/Qmd6_5vYKDg@42d2a923260a5c8f": {
+        "verdict": "keep",
+        "reason": "Demonstrates how the Sales Order Agent searches and matches items from emails.",
+        "at": "2026-12-25T00:45:19.258Z",
+        "v": 2
+      },
+      "video/UIL8ej7mSKQ@c17c9a4e48f54578": {
+        "verdict": "keep",
+        "reason": "Release overview that covers several Sales Order Agent capabilities in detail.",
+        "at": "2026-12-25T00:45:19.258Z",
+        "v": 2
+      },
+      "video/Vq9Nk6_uxmQ@3bdbfa26918f7925": {
+        "verdict": "drop",
+        "reason": "Mainly about building custom agents; the Sales Order Agent is just an example.",
+        "at": "2026-12-25T00:45:19.258Z",
+        "v": 2
+      },
+      "video/XhO4oFmoh1M@387a1012343b69b5": {
+        "verdict": "keep",
+        "reason": "Introduces the Sales Order Agent, its configuration, permissions, profile and processing.",
+        "at": "2026-12-25T00:45:19.258Z",
         "v": 2
       }
     },
@@ -5524,106 +5542,130 @@
       }
     },
     "topic/business-central/responsible-ai": {
-      "post/aardvarklabs-blog/3081@04921797f1d10980": {
-        "verdict": "drop",
-        "reason": "About using AI for card game design, not responsible AI in Business Central.",
-        "at": "2026-12-08T01:03:26.539Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/3099@8a2b383955b44aa0": {
-        "verdict": "drop",
-        "reason": "An event announcement for a hackathon, with nothing on responsible AI practices.",
-        "at": "2026-12-08T01:03:26.539Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/3227@dcd68c71a907a0c2": {
-        "verdict": "drop",
-        "reason": "General workforce strategy on human-AI teams, not Business Central's responsible AI documentation.",
-        "at": "2026-12-08T01:03:26.539Z",
-        "v": 2
-      },
-      "post/demiliani-com/15935@c0d6ceb9dcbef380": {
-        "verdict": "keep",
-        "reason": "Covers Copilot data movement across geographies, consent and compliance, which are part of responsible AI data handling in Business Central.",
-        "at": "2026-12-08T01:03:26.539Z",
-        "v": 2
-      },
-      "post/demiliani-com/17741@52f761fbdfcca7c5": {
-        "verdict": "drop",
-        "reason": "A series on building custom agents; agent development and capability sections cover this more exactly.",
-        "at": "2026-12-08T01:03:26.539Z",
-        "v": 2
-      },
-      "post/demiliani-com/17748@08f0fa61e9ccc6f0": {
-        "verdict": "drop",
-        "reason": "Azure architecture for always-on agents is an integration and development topic, not responsible AI documentation.",
-        "at": "2026-12-08T01:03:26.539Z",
-        "v": 2
-      },
-      "post/freddysblog/https://freddysblog.com/2026/11/07/directions-emea-2026@c0f1843cfd04ffbc": {
-        "verdict": "drop",
-        "reason": "Conference reflections that only mention AI in passing.",
-        "at": "2026-12-08T01:03:26.539Z",
-        "v": 2
-      },
-      "post/vjeko-com/https://vjeko.com/2026/05/28/the-lump-of-labour-fallacy-fallacy/@e8f160d0029ec643": {
-        "verdict": "drop",
-        "reason": "An economic essay on automation and jobs, not about Business Central's responsible AI.",
-        "at": "2026-12-08T01:03:26.539Z",
-        "v": 2
-      },
-      "post/waldo-be/318712@c1c2e2e75f8d3e2f": {
-        "verdict": "drop",
-        "reason": "A tool for navigating release-wave videos, unrelated to responsible AI.",
-        "at": "2026-12-08T01:03:26.539Z",
-        "v": 2
-      },
-      "post/wingate365-com/https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html@415bb1a56e982734": {
-        "verdict": "drop",
-        "reason": "A yearly roundup of community content statistics, not about responsible AI.",
-        "at": "2026-12-08T01:03:26.637Z",
-        "v": 2
-      },
       "post/yzhums-com/71694@89057afde8e81e57": {
         "verdict": "drop",
-        "reason": "Event photos with no responsible AI content in the evidence.",
-        "at": "2026-12-08T01:03:26.637Z",
+        "reason": "Event photo post with no responsible AI content.",
+        "at": "2026-12-25T00:45:19.951Z",
         "v": 2
       },
-      "video/bCIcq1zESKk@d2a605f0f6c1dfe1": {
-        "verdict": "drop",
-        "reason": "About the item substitution Copilot feature itself, which the Copilot capabilities section covers better; responsible AI is only a tag.",
-        "at": "2026-12-08T01:03:26.637Z",
-        "v": 2
-      },
-      "video/cWVhWBMbXb4@af70657ee81d869b": {
-        "verdict": "drop",
-        "reason": "Mileage rate setup for the Expense Agent has nothing to do with responsible AI.",
-        "at": "2026-12-08T01:03:26.637Z",
-        "v": 2
-      },
-      "video/eA7CENx7se0@8e6f234036c87407": {
+      "video/06vgkq2EXmA@528ea01754622423": {
         "verdict": "keep",
-        "reason": "Testing Copilot for accuracy and quality is a responsible AI practice for Copilot features.",
-        "at": "2026-12-08T01:03:26.637Z",
+        "reason": "Covers jailbreak prevention, harmful input detection and LLM evaluation for Copilot Chat, which are core responsible AI practices.",
+        "at": "2026-12-25T00:45:19.951Z",
+        "v": 2
+      },
+      "video/bCIcq1zESKk@1d4ac779476303ec": {
+        "verdict": "keep",
+        "reason": "Feature demo that explicitly discusses responsible AI and confidence scoring for a Copilot capability.",
+        "at": "2026-12-25T00:45:19.951Z",
+        "v": 2
+      },
+      "video/cVfZoDwKYpI@3b017ef6fc08ed6c": {
+        "verdict": "keep",
+        "reason": "Includes harmful-eval testing, red teaming and LLM-judge evaluation of the Expense Agent, which are responsible AI practices.",
+        "at": "2026-12-25T00:45:19.951Z",
+        "v": 2
+      },
+      "video/cZCSi6khZFo@7fa388458a48a29e": {
+        "verdict": "drop",
+        "reason": "Feature demo of sales line suggestions with no responsible AI discussion; the Copilot capabilities section fits it better.",
+        "at": "2026-12-25T00:45:19.951Z",
+        "v": 2
+      },
+      "video/eA7CENx7se0@59a752fd1bf966eb": {
+        "verdict": "keep",
+        "reason": "Covers testing Copilot features for accuracy and quality, with responsible AI listed as a topic.",
+        "at": "2026-12-25T00:45:19.951Z",
         "v": 2
       },
       "video/jWJc_D67Vfw@ded634f4df1fffa4": {
         "verdict": "drop",
-        "reason": "A personal approach to learning AI tools; privacy comes up only in passing, not as Business Central responsible AI.",
-        "at": "2026-12-08T01:03:26.637Z",
+        "reason": "A personal approach to learning general AI tools, not Business Central responsible AI.",
+        "at": "2026-12-25T00:45:19.951Z",
+        "v": 2
+      },
+      "video/NE7NIjpkX3c@b424dd7d0a42e5a6": {
+        "verdict": "keep",
+        "reason": "Discusses managing hallucinations, validating LLM responses and responsible AI for Copilot extensions.",
+        "at": "2026-12-25T00:45:19.951Z",
         "v": 2
       },
       "video/oFG9gBkd2NU@fbc33232b0c863ad": {
         "verdict": "keep",
-        "reason": "Covers Copilot safety and data handling, which this section documents.",
-        "at": "2026-12-08T01:03:26.637Z",
+        "reason": "Covers Copilot safety and data handling, which the responsible AI documentation addresses.",
+        "at": "2026-12-25T00:45:19.951Z",
         "v": 2
       },
       "video/Wc8WlLZUCJc@31383a919e466b7f": {
         "verdict": "drop",
-        "reason": "A partner's story of adopting AI in its own organisation, not about responsible AI.",
-        "at": "2026-12-08T01:03:26.637Z",
+        "reason": "A partner's internal AI transformation story with no responsible AI content.",
+        "at": "2026-12-25T00:45:19.951Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/3081@04921797f1d10980": {
+        "verdict": "drop",
+        "reason": "Personal card-game design story using Copilot; nothing about responsible AI in Business Central.",
+        "at": "2026-12-25T00:45:22.341Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/3099@8a2b383955b44aa0": {
+        "verdict": "drop",
+        "reason": "Hackathon event announcement, not about responsible AI practices.",
+        "at": "2026-12-25T00:45:22.341Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/3227@dcd68c71a907a0c2": {
+        "verdict": "drop",
+        "reason": "Workforce and productivity strategy for AI, not responsible AI use in Business Central.",
+        "at": "2026-12-25T00:45:22.341Z",
+        "v": 2
+      },
+      "post/bertverbeek-nl/1290@85bd3afda92b77b6": {
+        "verdict": "drop",
+        "reason": "Compares BC agents with Copilot Studio; Copilot and agent capabilities covers that better.",
+        "at": "2026-12-25T00:45:22.341Z",
+        "v": 2
+      },
+      "post/demiliani-com/17741@972408c184aad975": {
+        "verdict": "keep",
+        "reason": "Gives agent design guidance on permissions, human approval and checking results, which are responsible AI practices for BC agents.",
+        "at": "2026-12-25T00:45:22.341Z",
+        "v": 2
+      },
+      "post/demiliani-com/17748@08f0fa61e9ccc6f0": {
+        "verdict": "keep",
+        "reason": "Discusses agent permission layers, prompt shields and human approval for a BC agent, which relates to safe AI operation.",
+        "at": "2026-12-25T00:45:22.341Z",
+        "v": 2
+      },
+      "post/freddysblog/https://freddysblog.com/2026/11/07/directions-emea-2026@c0f1843cfd04ffbc": {
+        "verdict": "drop",
+        "reason": "Conference recap that only mentions responsibility for AI-written code in passing.",
+        "at": "2026-12-25T00:45:22.341Z",
+        "v": 2
+      },
+      "post/freddysblog/https://freddysblog.com/2026/11/24/can-an-ai-model-be-brainwashed@a7e6f1a8670ed8a7": {
+        "verdict": "keep",
+        "reason": "Covers AI model integrity risks and the governance controls (least privilege, human approval) needed for BC agents.",
+        "at": "2026-12-25T00:45:22.341Z",
+        "v": 2
+      },
+      "post/vjeko-com/https://vjeko.com/2026/05/28/the-lump-of-labour-fallacy-fallacy/@e8f160d0029ec643": {
+        "verdict": "drop",
+        "reason": "Economics essay on jobs and automation, not BC responsible AI.",
+        "at": "2026-12-25T00:45:22.341Z",
+        "v": 2
+      },
+      "post/waldo-be/318712@c1c2e2e75f8d3e2f": {
+        "verdict": "drop",
+        "reason": "Tool for finding features in release videos; unrelated to responsible AI.",
+        "at": "2026-12-25T00:45:22.341Z",
+        "v": 2
+      },
+      "post/wingate365-com/https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html@415bb1a56e982734": {
+        "verdict": "drop",
+        "reason": "Yearly count of community content; not about responsible AI.",
+        "at": "2026-12-25T00:45:22.341Z",
         "v": 2
       }
     },
@@ -10184,232 +10226,76 @@
       }
     },
     "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance": {
-      "post/waldo-be/318212@942a3bf0912b7120": {
-        "verdict": "keep",
-        "reason": "Covers analysing and adding missing indexes through apps, a core performance practice for developers.",
-        "at": "2026-12-15T00:58:12.582Z",
-        "v": 2
-      },
-      "post/yzhums-com/67343@e0b4c4c1548d835b": {
-        "verdict": "keep",
-        "reason": "The Truncate method speeds up bulk deletes compared with DeleteAll, which is a data-operation performance practice.",
-        "at": "2026-12-15T00:58:12.582Z",
-        "v": 2
-      },
-      "post/yzhums-com/67858@912dd80d0149984f": {
-        "verdict": "keep",
-        "reason": "Lock timeout control relates to the locking behaviour that the performance guidance covers.",
-        "at": "2026-12-15T00:58:12.582Z",
-        "v": 2
-      },
-      "post/yzhums-com/68433@f1fd62ef2d2b9973": {
-        "verdict": "keep",
-        "reason": "Sequential GUIDs perform better as table keys, which ties to the key and index performance guidance.",
-        "at": "2026-12-15T00:58:12.582Z",
-        "v": 2
-      },
-      "post/yzhums-com/75894@c50d0013e86efb5d": {
-        "verdict": "keep",
-        "reason": "Covers turning SIFT indexes on or off; the section discusses how SIFT and keys affect performance.",
-        "at": "2026-12-15T00:58:12.582Z",
-        "v": 2
-      },
-      "post/yzhums-com/76505@6e1c6c974afc8aa6": {
-        "verdict": "keep",
-        "reason": "How table extension data is stored affects the extension performance the section discusses.",
-        "at": "2026-12-15T00:58:12.582Z",
-        "v": 2
-      },
-      "video/-_TaZY2Clh0@6b525aa32a908ea5": {
-        "verdict": "keep",
-        "reason": "Shows locking, concurrency and deadlock-avoidance patterns in AL, which are central to performance practice.",
-        "at": "2026-12-15T00:58:12.582Z",
-        "v": 2
-      },
-      "video/1xdpUmeun-s@45bb85301e74c2d0": {
-        "verdict": "keep",
-        "reason": "Covers AL performance features such as SetLoadFields, read isolation and set-based operations.",
-        "at": "2026-12-15T00:58:12.582Z",
-        "v": 2
-      },
-      "video/bVPFIhkvZEA@955939f0c64219e2": {
-        "verdict": "keep",
-        "reason": "Covers SIFT index management, which the section's discussion of SIFT and keys relates to.",
-        "at": "2026-12-15T00:58:12.582Z",
-        "v": 2
-      },
-      "video/lpwDSdEJrIQ@85a6737aa6287a45": {
-        "verdict": "keep",
-        "reason": "Directly about writing fast AL code: indexing, SetLoadFields, caching and FlowFields.",
-        "at": "2026-12-15T00:58:12.582Z",
-        "v": 2
-      },
-      "video/M1S2_bgLd3Q@f03840388c935358": {
-        "verdict": "keep",
-        "reason": "Shows performance-related AL methods: sequential GUIDs, Truncate, lock timeout and FlowField optimisation.",
-        "at": "2026-12-15T00:58:12.582Z",
-        "v": 2
-      },
-      "video/tDcT_51ktqo@5ecc09f858ecc505": {
-        "verdict": "drop",
-        "reason": "Mostly error handling, secret text and permissions; its performance parts are platform speed-ups, not developer practices.",
-        "at": "2026-12-15T00:58:12.582Z",
-        "v": 2
-      },
-      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-6265805346314332006@07c192a3cb51ca36": {
-        "verdict": "keep",
-        "reason": "Discusses table-extension storage and SQL record limits, which ties to the table extension design guidance in performance best practices.",
-        "at": "2026-12-15T00:58:12.747Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-run-al-tests-without-bc/@33fed09204573b9a": {
-        "verdict": "drop",
-        "reason": "About a unit-test runner tool, which belongs with Testing rather than runtime performance guidance.",
-        "at": "2026-12-15T00:58:12.747Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/bc-background-processing-make-it-feel-fast/@b89e069c8563df52": {
-        "verdict": "keep",
-        "reason": "Covers Page Background Tasks, StartSession and TaskScheduler, which are background-processing techniques in the performance guidance.",
-        "at": "2026-12-15T00:58:12.747Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/bc-linux-boot-time-and-al-go-fast-lane/@4e873165245b1247": {
-        "verdict": "drop",
-        "reason": "About running BC containers on Linux and CI boot times, not AL code performance.",
-        "at": "2026-12-15T00:58:12.747Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/modify-deserves-the-same-rule-as-validate/@43b3cd7bc17d64da": {
-        "verdict": "keep",
-        "reason": "Discusses RunTrigger, bulk ModifyAll/DeleteAll and reducing Modify calls for speed, which are bulk-operation performance practices.",
-        "at": "2026-12-15T00:58:12.747Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/optimizing-bc-code-history-range-requests/@753e3ff0abee5cb3": {
-        "verdict": "drop",
-        "reason": "About optimizing a GitHub download pipeline, unrelated to BC performance best practices.",
-        "at": "2026-12-15T00:58:12.747Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/planning-table-indexes-bc-performance/@490d610814c5fb61": {
-        "verdict": "keep",
-        "reason": "Explains index, SIFT and covering-index trade-offs, which are core to table performance guidance.",
-        "at": "2026-12-15T00:58:12.747Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/unittestswithoutbaseapp/@e9c7bf37964f4cb3": {
-        "verdict": "drop",
-        "reason": "About structuring unit tests to avoid base-app dependency in pipelines, which is a testing topic.",
-        "at": "2026-12-15T00:58:12.747Z",
-        "v": 2
-      },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-30-dataaccessintent/@8a1ff565ddaaf4f2": {
-        "verdict": "keep",
-        "reason": "DataAccessIntent ReadOnly with read-scale-out replicas is a documented performance practice.",
-        "at": "2026-12-15T00:58:12.747Z",
-        "v": 2
-      },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/progress-dialog-making-business-central-responsive/@9cac88350174e835": {
-        "verdict": "drop",
-        "reason": "About writing progress dialog messages for user experience, not code performance.",
-        "at": "2026-12-15T00:58:12.747Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/7846@221c28f5f79407ab": {
-        "verdict": "keep",
-        "reason": "SetAutoCalcFields vs CalcFields for FlowField efficiency is a documented performance practice.",
-        "at": "2026-12-15T00:58:12.747Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8379@3e0cb4be1dba17d5": {
-        "verdict": "keep",
-        "reason": "Matching production database configuration in a sandbox supports performance testing of extensions.",
-        "at": "2026-12-15T00:58:12.747Z",
-        "v": 2
-      },
-      "post/waldo-be/317845@491d234240c181f4": {
-        "verdict": "keep",
-        "reason": "Telemetry extension measuring function performance and missing indexes helps monitor what the performance guidance addresses.",
-        "at": "2026-12-15T00:58:12.747Z",
-        "v": 2
-      },
       "post/aardvarklabs-blog/3761@7733486ca7304468": {
         "verdict": "keep",
-        "reason": "Covers designing and benchmarking table indexes in AL, which is core developer performance guidance.",
-        "at": "2026-12-15T00:58:14.229Z",
+        "reason": "Covers designing AL index keys and benchmarking them, weighing faster reads against slower writes, which is core developer performance practice.",
+        "at": "2026-12-25T00:45:37.128Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3983@585d5428f4b157ad": {
         "verdict": "keep",
-        "reason": "Explains how table extension storage affects performance and indexing, which is relevant to performance best practices.",
-        "at": "2026-12-15T00:58:14.229Z",
+        "reason": "Explains how table extensions are stored in SQL and what that means for performance and index design, including best practices for extension fields.",
+        "at": "2026-12-25T00:45:37.128Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/4054@c30aa463cc138baf": {
+        "verdict": "keep",
+        "reason": "Covers the query ReadState options and their locking and concurrency trade-offs, which is developer performance guidance.",
+        "at": "2026-12-25T00:45:37.128Z",
         "v": 2
       },
       "post/aardvarklabs-blog/4100@2cce2e8d125fee5b": {
         "verdict": "drop",
-        "reason": "The post is about a record-state detection method; performance is only a side benefit.",
-        "at": "2026-12-15T00:58:14.229Z",
+        "reason": "Its subject is a new method for detecting record changes; performance is a side benefit, and the AL code section fits it better.",
+        "at": "2026-12-25T00:45:37.128Z",
         "v": 2
       },
       "post/demiliani-com/11962@ef4961a0f7a7cbc0": {
         "verdict": "keep",
-        "reason": "Discusses web service/API response performance, which is part of developer performance guidance.",
-        "at": "2026-12-15T00:58:14.229Z",
-        "v": 2
-      },
-      "post/demiliani-com/12820@972b623726b3a6d7": {
-        "verdict": "drop",
-        "reason": "Covers SQL Server 2025 infrastructure features for on-premises installs, not development performance practices.",
-        "at": "2026-12-15T00:58:14.229Z",
+        "reason": "Shows how to shrink API responses with compression, part of web service performance practice.",
+        "at": "2026-12-25T00:45:37.128Z",
         "v": 2
       },
       "post/demiliani-com/12836@2bd891adb769240b": {
         "verdict": "keep",
-        "reason": "Sequential GUIDs as primary keys is an AL data-design performance practice backed by benchmarks.",
-        "at": "2026-12-15T00:58:14.229Z",
+        "reason": "Explains why sequential GUID keys reduce index fragmentation and speed up inserts, a developer performance best practice.",
+        "at": "2026-12-25T00:45:37.128Z",
         "v": 2
       },
       "post/demiliani-com/13961@b9d9efbda9c0db38": {
-        "verdict": "drop",
-        "reason": "Mainly about why an on-premises session orchestrator doesn't suit multi-tenant SaaS, not performance best practices.",
-        "at": "2026-12-15T00:58:14.229Z",
-        "v": 2
-      },
-      "post/demiliani-com/14031@15193a1bf4b7c112": {
         "verdict": "keep",
-        "reason": "ReadIsolation and the server (NST) record cache directly affect AL data-access performance.",
-        "at": "2026-12-15T00:58:14.229Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/1850@6c28aa6cd73e9727": {
-        "verdict": "keep",
-        "reason": "Compares Truncate and DeleteAll performance and gives guidance on when to use each.",
-        "at": "2026-12-15T00:58:14.229Z",
+        "reason": "Discusses patterns for running work in parallel sessions and recommends async and Job Queue alternatives, which relates to background processing for performance.",
+        "at": "2026-12-25T00:45:37.128Z",
         "v": 2
       },
       "post/duiliotacconi-com/1894@7020a12de27e2234": {
         "verdict": "keep",
-        "reason": "Explains how FlowField SQL generation was optimized and how to check its effect in telemetry, which is relevant to developer performance.",
-        "at": "2026-12-15T00:58:14.229Z",
+        "reason": "Explains how FlowField SQL is generated and optimized, and how to check the effect in telemetry, which bears on FlowField performance practice.",
+        "at": "2026-12-25T00:45:37.128Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/1983@83f0f4166bcd712c": {
+        "verdict": "drop",
+        "reason": "Its subject is an admin feature for turning indexes on and off in the client, not developer coding practice.",
+        "at": "2026-12-25T00:45:37.128Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/2001@03f77c45ce380b75": {
+        "verdict": "drop",
+        "reason": "Covers administrators managing indexes on the Index Management page, which the admin-side documentation covers more exactly.",
+        "at": "2026-12-25T00:45:37.128Z",
         "v": 2
       },
       "post/duiliotacconi-com/2149@e92cc2ef5d873b2b": {
         "verdict": "keep",
-        "reason": "Covers using partial records (SetLoadFields) and how they interact with caching, a core performance best practice.",
-        "at": "2026-12-15T00:58:14.229Z",
+        "reason": "Shows when partial records (SetLoadFields) help or hurt performance because of server caching, which is directly about developer performance guidance.",
+        "at": "2026-12-25T00:45:37.128Z",
         "v": 2
       },
-      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3728891053687741480@0691b2fdbf9bff6e": {
+      "post/duiliotacconi-com/2290@e8d26bfd71d27c26": {
         "verdict": "keep",
-        "reason": "Explains the read-versus-write trade-off of SIFT indexes, which is relevant to performance design even though the toggle itself is for admins.",
-        "at": "2026-12-15T00:58:14.229Z",
-        "v": 2
-      },
-      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-5876765753602227342@80d58bc08135462c": {
-        "verdict": "keep",
-        "reason": "Discusses how table extension storage affects query performance, indexing and SetLoadFields use.",
-        "at": "2026-12-15T00:58:14.229Z",
+        "reason": "Covers locking and concurrent posting performance and advises reviewing extension code that uses LockTable with FindLast.",
+        "at": "2026-12-25T00:45:37.128Z",
         "v": 2
       }
     },

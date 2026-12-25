@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -136,6 +136,7 @@ links:
     - change/bcapps/14390
     - change/bcapps/14699
     - change/bcapps/14789
+    - change/bcapps/15240
     - change/bcapps/8554
     - change/bcapps/8577
     - change/bcapps/8587
@@ -278,6 +279,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14390 [main] [E-Documents][PEPPOL] V1 import fails for UBL invoices using alternate cac/cbc namespace prefixes](../../../changes/bcapps/14390.md) (code change): "PEPPOL import for UBL invoices now handles alternate"
 - [#14699 [main] XML InvoicePA file name should only contain 5-digit sequential number in the Italian version.](../../../changes/bcapps/14699.md) (code change): "Italian FatturaPA XML invoice filename now uses a 5-digit sequential number"
 - [#14789 [Shopify] Import restocking and return-shipping fees](../../../changes/bcapps/14789.md) (code change): "Shopify return refunds now import restocking and return-shipping fees"
+- [#15240 [Shopify] Preserve credit for returns before payment capture](../../../changes/bcapps/15240.md) (code change): "Credit memos for Shopify returns before payment capture now preserve"
 - [#8554 [Shopify] Fix incorrect G/L line on credit memo for refund with exchange item](../../../changes/bcapps/8554.md) (code change): "Shopify connector now correctly handles credit memos for refunds"
 - [#8577 [Shopify] Fix #7724: Resolve Option 1 Name from existing Shopify Variant records](../../../changes/bcapps/8577.md) (code change): "Fix #7724: Resolve Option 1 Name from existing Shopify Variant records"
 - [#8587 [Shopify] Make codeunit 30272 "Shpfy Update Price Source" public](../../../changes/bcapps/8587.md) (code change): "Make codeunit 30272 "Shpfy Update Price Source" public. Codeunit 30272"

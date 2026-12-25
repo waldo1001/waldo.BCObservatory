@@ -5220,6 +5220,20 @@
         }
       ]
     },
+    "change/bcapps/11028": {
+      "kind": "change",
+      "key": "change/bcapps/11028",
+      "hash": "356b6d020990a3b75712541d78ad65ee03202d248bdb82875368f6e88c929d0d",
+      "title": "#11028 [Quality Management] Add public rule engine facade for automatic inspection creation",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:57.307Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/quality-management/set-up-quality-management",
+          "quote": "Add public rule engine facade for automatic inspection creation"
+        }
+      ]
+    },
     "change/bcapps/11036": {
       "kind": "change",
       "key": "change/bcapps/11036",
@@ -8071,11 +8085,16 @@
     "change/bcapps/11961": {
       "kind": "change",
       "key": "change/bcapps/11961",
-      "hash": "2a0ed4662d82fc582b2217a3182096c543ba74ce560869cd3b18e0e7f657a00d",
+      "hash": "4ff68a44bf38fad77d9cb5bb7cb8efb58b8d3f88ca66657e1b9e619f33abb231",
       "title": "#11961 Cache security group resolution in Effective Permissions",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:13.101Z",
-      "matches": []
+      "at": "2026-12-25T00:43:49.107Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "Cache security group resolution in Effective Permissions"
+        }
+      ]
     },
     "change/bcapps/11967": {
       "kind": "change",
@@ -8117,14 +8136,14 @@
     "change/bcapps/11989": {
       "kind": "change",
       "key": "change/bcapps/11989",
-      "hash": "a2bf2709acfa87a4cff2dc5a354c075c31a351b9af517a2b56a6203435221dfb",
+      "hash": "3cd9e721446da83848f875363e205431066c51f1c62864511c71452b4297e173",
       "title": "#11989 [Bug 500351] Allow Effective Permissions for delegated admins and helpdesk",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:13.101Z",
+      "at": "2026-12-25T00:43:49.107Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central",
-          "quote": "Effective Permissions page now works for delegated admins and helpdesk"
+          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
+          "quote": "The Effective Permissions page now works for delegated admins and helpdesk users"
         }
       ]
     },
@@ -8446,14 +8465,14 @@
     "change/bcapps/12082": {
       "kind": "change",
       "key": "change/bcapps/12082",
-      "hash": "cee7acba5fcc2042aa2e4d68a681d59f2b344d2c72c1d8cad87cbd9dcf7ac743",
+      "hash": "bad6c397a238010bbd5f86d3c23705003781d4a996cd53b88700b4b6b8f30bd2",
       "title": "#12082 Bug 650429: [Repair Item] [Subcontracting] Show Document opens the wrong transfer order from Transfer Lines (Page 5749)",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:19.828Z",
+      "at": "2026-12-25T00:43:57.307Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/manufacturing/subcontracting",
-          "quote": "Show Document on the Transfer Lines page no longer opens the wrong transfer order for legacy subcontracting"
+          "quote": "Italian legacy subcontracting navigation regression test"
         }
       ]
     },
@@ -8501,22 +8520,14 @@
     "change/bcapps/12098": {
       "kind": "change",
       "key": "change/bcapps/12098",
-      "hash": "be7d0094c08a03e63f9a4441e9b0c7164e83044dfcaf8cb2a7615599a932d311",
+      "hash": "fd88bda16c6475c19a0466b47d08bfbaf94414d10da5ae8bbac92aaf32da0fc5",
       "title": "#12098 [29.X]-[Planning Worksheet] Production Copy to Req. Wksh fails because destination fields are missing",
       "source": "bcapps-prs",
-      "at": "2026-10-20T08:46:58.023Z",
+      "at": "2026-12-25T00:43:57.307Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "carrying out planning worksheet action messages for production"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/planning",
-          "quote": "carrying out planning worksheet action messages for production"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-manufacturing",
-          "quote": "carrying out planning worksheet action messages for production"
+          "topic": "topic/business-central/business-functionality/set-up-business-central/setup-best-practices-for-complex-applica/setup-best-practices-supply-planning",
+          "quote": "planning worksheet action messages for production with the Copy to Req. Wksh"
         }
       ]
     },
@@ -8569,18 +8580,14 @@
     "change/bcapps/12124": {
       "kind": "change",
       "key": "change/bcapps/12124",
-      "hash": "946b1639635b9fbf14ead1a6b2929dc21acd2f469eeadb1132433a8be7f10853",
+      "hash": "8e35cb9bb24129066acaba9219054e03c985422846f29038abe4829a99a49790",
       "title": "#12124 Fix default bin assignment when creating purchase orders for drop shipments",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:19.859Z",
+      "at": "2026-12-25T00:43:57.307Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "Fixed default bin assignment for drop shipments when creating purchase orders"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
-          "quote": "Prevent default-bin assignment for drop shipments during validation"
+          "topic": "topic/business-central/business-functionality/planning",
+          "quote": "default bin assignment for drop shipments when creating purchase orders"
         }
       ]
     },
@@ -8773,32 +8780,28 @@
     "change/bcapps/12152": {
       "kind": "change",
       "key": "change/bcapps/12152",
-      "hash": "cecc9d4c96a3eaaedc9fc10abffac519cf18b91009e4389ba12ddf65a6ecdd4d",
+      "hash": "994f84de66b52ded55f77316fe8cd301592bd79c1d6021ebedd806657e883915",
       "title": "#12152 [MCP] Clear environment description after environment copy",
       "source": "bcapps-prs",
-      "at": "2026-10-07T13:35:53.962Z",
+      "at": "2026-12-25T00:43:49.107Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data",
-          "quote": "Clear environment description after environment copy"
+          "quote": "Environment descriptions are now cleared when an environment is copied"
         }
       ]
     },
     "change/bcapps/12153": {
       "kind": "change",
       "key": "change/bcapps/12153",
-      "hash": "0d48efdf5c044ac1763537e56f16b6174871ed677c4d6fb43616d6085a5e9a20",
+      "hash": "e944cb6d1464f6fb6458f3ee1ff82ba28053760e3d808316af940ef1d19b57b3",
       "title": "#12153 [Main]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.",
       "source": "bcapps-prs",
-      "at": "2026-11-28T01:04:53.964Z",
+      "at": "2026-12-25T00:43:57.307Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
-          "quote": "variance value entries incorrectly marked as expected cost instead of actual cost"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
-          "quote": "Post Inventory Cost to G/L failures on standard cost items after production order reopening"
+          "quote": "reversing a finished production order and reposting output caused Adjust Cost"
         }
       ]
     },
@@ -9105,14 +9108,14 @@
     "change/bcapps/12255": {
       "kind": "change",
       "key": "change/bcapps/12255",
-      "hash": "9c8724d2d67c0af326de1d092a5e48ae462030d5918daeadc18272d7a591e2fe",
+      "hash": "53a47bb9563ee665a6052a5e17390d9793a88f095e02abaa094c910ad2de1576",
       "title": "#12255 Fix overwrite import of exported system permission sets",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:13.101Z",
+      "at": "2026-12-25T00:43:49.107Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
-          "quote": "System permission set imports with overwrite option now correctly"
+          "quote": "System permission set imports with overwrite option now correctly delete permissions"
         }
       ]
     },
@@ -9272,10 +9275,10 @@
     "change/bcapps/12308": {
       "kind": "change",
       "key": "change/bcapps/12308",
-      "hash": "e4e444b707e7abdb5975694c305dc4216eb32cd0a57176442af3b89fc1b8c89d",
+      "hash": "f6c68d7d5d75106af8382ae54f14e2816ed31b20dbe9d4ea600096d2a1138f9a",
       "title": "#12308 Don't block approval workflow when foreground notification email fails",
       "source": "bcapps-prs",
-      "at": "2026-10-18T00:54:09.078Z",
+      "at": "2026-12-25T00:43:49.107Z",
       "matches": []
     },
     "change/bcapps/12309": {
@@ -9295,10 +9298,10 @@
     "change/bcapps/12320": {
       "kind": "change",
       "key": "change/bcapps/12320",
-      "hash": "22e098524e0a9811b829a1db2ac9ec5d92720fd8c204376dde861cddf7d7ae64",
+      "hash": "79c227eb2722f04abbdfd94466ba7a181af5bf34d5840b4979ac0fda2dba45b9",
       "title": "#12320 Fix 409 conflict in APIV2 Company Info E2E description test",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:10.390Z",
+      "at": "2026-12-25T00:43:46.727Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/development-environment/compile-publish-and-debug",
@@ -9488,14 +9491,14 @@
     "change/bcapps/12429": {
       "kind": "change",
       "key": "change/bcapps/12429",
-      "hash": "a89d24fecd2e1f5cb0a748c5b47b91ef6a970bb9a18b2bf888fe5c4595a6ca4d",
+      "hash": "d2f21ff16c99067d44f2a40592f3e0eba8850801162987bef70d7460cbab1296",
       "title": "#12429 Skip enabling incomplete existing retention policies on install/upgrade",
       "source": "bcapps-prs",
-      "at": "2026-10-20T08:46:58.017Z",
+      "at": "2026-12-25T00:43:46.727Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data",
-          "quote": "Skip enabling incomplete retention policies during install and upgrade"
+          "topic": "topic/business-central/development-and-administration/migrate-to-business-central-online",
+          "quote": "Skip enabling incomplete existing retention policies on install/upgrade"
         }
       ]
     },
@@ -10158,6 +10161,24 @@
         }
       ]
     },
+    "change/bcapps/12620": {
+      "kind": "change",
+      "key": "change/bcapps/12620",
+      "hash": "973f54e3d4a90826f73b821061c21611c9349d8e1851f17a13b9a8a5e1a9e4cc",
+      "title": "#12620 Migrate SOAP Web Service Request Mgt. off DotNet HTTP (GetWebResponse/GetWebResponseError callers)",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:46.884Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/web-services/soap",
+          "quote": "Migrate SOAP Web Service Request Mgt. off DotNet HTTP"
+        },
+        {
+          "topic": "topic/dev-itpro/integration/web-services/web-services-security",
+          "quote": "Preserves SOAP envelope, authentication, and error fault parsing"
+        }
+      ]
+    },
     "change/bcapps/12622": {
       "kind": "change",
       "key": "change/bcapps/12622",
@@ -10197,6 +10218,20 @@
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
           "quote": "Changed from Page.RunModal() to Page.Run() to avoid write transaction conflicts"
+        }
+      ]
+    },
+    "change/bcapps/12632": {
+      "kind": "change",
+      "key": "change/bcapps/12632",
+      "hash": "17b55e4dfbd7600bc70b57d82dd860d740dd8e8e567ec6a08509c1c4d5bb6c75",
+      "title": "#12632 Retire XML DOM Management: Warehouse ADCS (native XML)",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:55.546Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/warehouse-management",
+          "quote": "Warehouse ADCS migrates from DotNet XML to native AL XML types"
         }
       ]
     },
@@ -11067,14 +11102,14 @@
     "change/bcapps/12947": {
       "kind": "change",
       "key": "change/bcapps/12947",
-      "hash": "50aa5ff3fc94c07cf2a2e99f61fa8aafc8849927c0d9a2df44ce6dc3f04b2429",
+      "hash": "14aa295baf45fbdf3546833fc07d76147cb53dd850f6554f6e4a64c958ad0e78",
       "title": "#12947 [MCP] Provide environment and company descriptions to the platform",
       "source": "bcapps-prs",
-      "at": "2026-11-16T00:55:36.879Z",
+      "at": "2026-12-25T00:43:46.727Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-power-platfor",
-          "quote": "The MCP server's list_companies tool can then return company descriptions"
+          "topic": "topic/dev-itpro/development/development-environment/other-tools",
+          "quote": "Provide environment and company descriptions to the platform"
         }
       ]
     },
@@ -11717,18 +11752,18 @@
     "change/bcapps/13201": {
       "kind": "change",
       "key": "change/bcapps/13201",
-      "hash": "ef32ddb5e6d433e096fa7e1dcd4be57bca2d7352a68c7d4bd0f58086465c2021",
+      "hash": "2733e32e3e483eac7a60d6acfe8510c79051105922e44e59fd47ee9d87b73c39",
       "title": "#13201 [main] Bug 592028 Retention policy fails: Bin Mandatory must be equal to 'No' in Location. Current value is 'Yes'.",
       "source": "bcapps-prs",
-      "at": "2026-12-14T00:40:57.214Z",
+      "at": "2026-12-25T00:43:55.546Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/warehouse-management",
-          "quote": "Bin Mandatory must be equal to 'No' in Location; Posted Invt. Pick Header and Posted Invt. Put-away Header"
+          "quote": "Retention policy now works correctly with posted inventory documents"
         },
         {
-          "topic": "topic/business-central/business-functionality/warehouse-management/internal-warehouse-processes/warehouse-counting",
-          "quote": "retention policy deletion; CheckLocation validation error when retention engine deletes headers"
+          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data",
+          "quote": "Retention policy now works correctly with posted inventory documents"
         }
       ]
     },
@@ -12537,32 +12572,28 @@
     "change/bcapps/13435": {
       "kind": "change",
       "key": "change/bcapps/13435",
-      "hash": "b3215e19ad0f0b1fe6c24e9029cc308a96e9892b7a6454526dd8deec0af12274",
+      "hash": "064b835370f97552fd014c29bef72546f35519b5bcc12adb61bd25bef2e01078",
       "title": "#13435 Adding Work Type read permissions",
       "source": "bcapps-prs",
-      "at": "2026-10-30T01:07:40.178Z",
+      "at": "2026-12-25T00:43:46.727Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
-          "quote": "Added missing Work Type read permissions to Time Sheets"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "Work Type read permissions were added to the Time Sheets Edit permission set"
         }
       ]
     },
     "change/bcapps/13438": {
       "kind": "change",
       "key": "change/bcapps/13438",
-      "hash": "095ecdf35d2b426e27c10a8bdf510ee91ac8ec43c4a562273f27c31f71d2644f",
+      "hash": "984efae16566f84f66be9d037a2ae4fada1523d339a880d4a8b24e57213a7a04",
       "title": "#13438 Fix Cloud Migration recovery when Tenant Media is unavailable",
       "source": "bcapps-prs",
-      "at": "2026-11-05T00:50:27.123Z",
+      "at": "2026-12-25T00:43:46.727Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise/replicate-data",
-          "quote": "Cloud migration recovery now handles Tenant Media read failures gracefully"
-        },
-        {
           "topic": "topic/dev-itpro/administration/cloud-migration-api/setup-cloud-migration",
-          "quote": "Shared read-only try function for media counts prevents replication webhook abort"
+          "quote": "Cloud migration recovery now handles Tenant Media read failures gracefully"
         }
       ]
     },
@@ -13034,13 +13065,13 @@
     "change/bcapps/13572": {
       "kind": "change",
       "key": "change/bcapps/13572",
-      "hash": "62e806b6f4a797aaa8475b12bc6e76d0b7c7bd83766fa0a0b4b4dba4864781ae",
+      "hash": "11b6bd0a79a07068fef22c2eaee34be1a6c431d18cc4207688515152a64d7189",
       "title": "#13572 Fix cloud migration company delete removing the wrong hybrid company",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:16.012Z",
+      "at": "2026-12-25T00:43:46.727Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-business-central-on-premise/replicate-data",
+          "topic": "topic/dev-itpro/administration/cloud-migration-api/setup-cloud-migration",
           "quote": "Cloud migration company deletion now removes the correct hybrid company"
         }
       ]
@@ -13094,14 +13125,14 @@
     "change/bcapps/13598": {
       "kind": "change",
       "key": "change/bcapps/13598",
-      "hash": "e65dd5d402a8864d174edc740b7345daec96ad38e76d98a235282ee6dda572dc",
+      "hash": "6f6be20b54f69c6c14c3f777c52f3ce294851cc6527ccb0fe2752b748b0017e6",
       "title": "#13598 Fix concurrent initialization of My Notifications",
       "source": "bcapps-prs",
-      "at": "2026-11-10T00:52:45.405Z",
+      "at": "2026-12-25T00:43:52.563Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/development-environment/testing",
-          "quote": "Added five deterministic regression tests covering all three table helpers"
+          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central",
+          "quote": "Fix concurrent initialization of My Notifications"
         }
       ]
     },
@@ -13703,11 +13734,16 @@
     "change/bcapps/13764": {
       "kind": "change",
       "key": "change/bcapps/13764",
-      "hash": "f4e4323813ae8b664061028f022da118bfbe8d7dacb1c2649c5674068bf0d22d",
+      "hash": "4fbbcc93fe62109d8a7012d107a3a418f55ad2488bd8c106f54658c6ed081985",
       "title": "#13764 List the SIFT of a key that is disabled in metadata on the Indexes part",
       "source": "bcapps-prs",
-      "at": "2026-11-16T00:55:36.879Z",
-      "matches": []
+      "at": "2026-12-25T00:43:52.563Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/administration/administer-business-central",
+          "quote": "List the SIFT of a key that is disabled in metadata"
+        }
+      ]
     },
     "change/bcapps/13765": {
       "kind": "change",
@@ -14022,11 +14058,16 @@
     "change/bcapps/13893": {
       "kind": "change",
       "key": "change/bcapps/13893",
-      "hash": "f9fd8bcc1a5062bda374272f7f2d7dffe3e0890025dc53c7febd756aeed63e0d",
+      "hash": "3fd08c7158e421eb36859b4cc417cd9058f506adafe0f328c73e7ee734c3030f",
       "title": "#13893 Add index management actions to update statistics per table or index",
       "source": "bcapps-prs",
-      "at": "2026-11-16T00:55:36.879Z",
-      "matches": []
+      "at": "2026-12-25T00:43:52.563Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/administration/administer-business-central",
+          "quote": "Add index management actions to update statistics per table"
+        }
+      ]
     },
     "change/bcapps/13898": {
       "kind": "change",
@@ -14342,14 +14383,14 @@
     "change/bcapps/14006": {
       "kind": "change",
       "key": "change/bcapps/14006",
-      "hash": "144350e89ab413bffec72bb093c1ed962c22487570affde2d1a5b760c30b05b7",
+      "hash": "c702480a22c7ba7aa3d8fc55789b51633b139eee100af077d18998cad8d77117",
       "title": "#14006 GP - Better item transaction duplicate handling",
       "source": "bcapps-prs",
-      "at": "2026-11-19T00:54:30.932Z",
+      "at": "2026-12-25T00:43:52.563Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/migrate-to-business-central-online/migrate-from-dynamics-gp",
-          "quote": "Fixes duplicate records during GP migration when inventory transactions contain multiple lot"
+          "topic": "topic/dev-itpro/administration/cloud-migration-api/setup-cloud-migration",
+          "quote": "GP - Better item transaction duplicate handling. Fixes duplicate records during GP migration"
         }
       ]
     },
@@ -14666,14 +14707,33 @@
         }
       ]
     },
+    "change/bcapps/14117": {
+      "kind": "change",
+      "key": "change/bcapps/14117",
+      "hash": "d634703cb96cbb8ff0fdf3dff931b29b10b1ed431daa4d39016cdd9f2fc438f2",
+      "title": "#14117 Bug 659454: [29.x] - Withholding tax for employees - wrong calculation",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:46.884Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/working-with-value-added-tax-vat",
+          "quote": "Withholding tax calculation for employees is corrected"
+        }
+      ]
+    },
     "change/bcapps/14118": {
       "kind": "change",
       "key": "change/bcapps/14118",
-      "hash": "2927a541f9cc9d3e833936af1972b42fb815342c2e6029d4a8a3d64c11fb2294",
+      "hash": "43b401d4839afc0152a911dbff13b73b959aebaf1ebb62302f74cf7247b9502e",
       "title": "#14118 Refactor index list refresh and index-disable confirmations",
       "source": "bcapps-prs",
-      "at": "2026-11-17T00:55:41.895Z",
-      "matches": []
+      "at": "2026-12-25T00:43:52.563Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/development-environment",
+          "quote": "Refactor index list refresh and index-disable confirmations"
+        }
+      ]
     },
     "change/bcapps/14119": {
       "kind": "change",
@@ -15209,18 +15269,14 @@
     "change/bcapps/14288": {
       "kind": "change",
       "key": "change/bcapps/14288",
-      "hash": "165be864ad16c4ab3d8a49634638f263e45f3d7a3626bc734a1f8b002e512639",
+      "hash": "561d20c09fe7d54f16ff9adc33b618acb7526429378171e3e0c24dd3c0104283",
       "title": "#14288 Grant report layout override permissions for non-SUPER users",
       "source": "bcapps-prs",
-      "at": "2026-11-20T00:54:19.890Z",
+      "at": "2026-12-25T00:43:52.563Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
           "quote": "Grant report layout override permissions for non-SUPER users"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
-          "quote": "Reporting - Edit permission set now grants necessary permissions for non-SUPER users"
         }
       ]
     },
@@ -15619,6 +15675,15 @@
         }
       ]
     },
+    "change/bcapps/14440": {
+      "kind": "change",
+      "key": "change/bcapps/14440",
+      "hash": "3045c52bb469e5d055f93ddcb53ed9dbbc9ae958047eba2c031a2e1d801333a5",
+      "title": "#14440 [Bug][DE] XRechnung/ZUGFeRD export writes 17530101 for empty dates and omits dates equal to today",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:37.346Z",
+      "matches": []
+    },
     "change/bcapps/14442": {
       "kind": "change",
       "key": "change/bcapps/14442",
@@ -15709,11 +15774,16 @@
     "change/bcapps/14480": {
       "kind": "change",
       "key": "change/bcapps/14480",
-      "hash": "16391f28dc237117de7709b2718ebd3bffee6b7ca59f2021dab93b3659baf441",
+      "hash": "b2b34c669323954ae004f6dd9aae41a74769c6e200c2a17000356e5fc87e6b8e",
       "title": "#14480 Show release versions and getting-started steps in the EAP cockpit",
       "source": "bcapps-prs",
-      "at": "2026-11-27T01:01:30.405Z",
-      "matches": []
+      "at": "2026-12-25T00:43:52.122Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/development-environment/work-in-sandboxes",
+          "quote": "Early Access Preview cockpit now displays release versions"
+        }
+      ]
     },
     "change/bcapps/14481": {
       "kind": "change",
@@ -17196,6 +17266,15 @@
         }
       ]
     },
+    "change/bcapps/14880": {
+      "kind": "change",
+      "key": "change/bcapps/14880",
+      "hash": "1f9797c313ac06027444e203d05883f66157e8ad021e79ab015c530eba8b77e8",
+      "title": "#14880 [E-Documents] XRechnung: Export the deliver-to party name (BT-70)",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:37.346Z",
+      "matches": []
+    },
     "change/bcapps/14882": {
       "kind": "change",
       "key": "change/bcapps/14882",
@@ -17221,6 +17300,29 @@
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
           "quote": "Expense Agent now supports replacing receipts on corporate card expenses"
+        }
+      ]
+    },
+    "change/bcapps/14885": {
+      "kind": "change",
+      "key": "change/bcapps/14885",
+      "hash": "4ddec0e27819398739f3597c10cc17a04dbf818a363b5645d3b64e09ab6da633",
+      "title": "#14885 [E-Documents] XRechnung: Do not use the document no. and Pre-Assigned No. as order references",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:37.346Z",
+      "matches": []
+    },
+    "change/bcapps/14890": {
+      "kind": "change",
+      "key": "change/bcapps/14890",
+      "hash": "65befc7df5435d197799503f269575ab443e5f56908c7f3089cfc647fbb91731",
+      "title": "#14890 Manufacturing: Open Subcontracting Worksheet without extension permissions",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:52.122Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "without extension management permissions can now open"
         }
       ]
     },
@@ -17364,6 +17466,20 @@
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
           "quote": "Show actionable errors when ERP registration fails. The Expense Agent HTTP client"
+        }
+      ]
+    },
+    "change/bcapps/14947": {
+      "kind": "change",
+      "key": "change/bcapps/14947",
+      "hash": "9c6b18ef1891a48bbf6f0c9d7bf733a0fe8bf606d2f93de2b6bfb9dd83098229",
+      "title": "#14947 [29x]-Fix Invoice Discount Test",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:46.884Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/local-functionality/spain/core-finance",
+          "quote": "Specific to the ES localization layer"
         }
       ]
     },
@@ -17553,6 +17669,20 @@
         }
       ]
     },
+    "change/bcapps/15045": {
+      "kind": "change",
+      "key": "change/bcapps/15045",
+      "hash": "96df8e24f2d7fc88843cdfde39f3484fd284eed10ba691e95d15278eff8a8c83",
+      "title": "#15045 [Shopify] Share the offline access token across companies connected to the same store",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:37.346Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify/get-started-with-the-shopify-connector",
+          "quote": "Shopify connector now stores offline access tokens in a shared per-store table"
+        }
+      ]
+    },
     "change/bcapps/15050": {
       "kind": "change",
       "key": "change/bcapps/15050",
@@ -17682,6 +17812,34 @@
         }
       ]
     },
+    "change/bcapps/15110": {
+      "kind": "change",
+      "key": "change/bcapps/15110",
+      "hash": "16aa3fe7a41faf9cb734d6256e1c8cbe691650dc9dae629ebd6e040fd9b14640",
+      "title": "#15110 [main] bug 663305 - Fix validation blocking Original Document VAT Date changes when VAT Date Usage is disabled",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:46.884Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/local-functionality/czech-republic/vat",
+          "quote": "Change limited to Czech localization with no impact on VAT Reporting Date"
+        }
+      ]
+    },
+    "change/bcapps/15111": {
+      "kind": "change",
+      "key": "change/bcapps/15111",
+      "hash": "75fb218672227616857d077dbd14ade43efe3377ea257c42d3985ae967b4e246",
+      "title": "#15111 [main] bug 663307 - Fix \"Post Payment VAT and Send\" action of Sales Advance Letter",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:46.884Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/local-functionality/czech-republic/vat",
+          "quote": "Limited scope affects only the Czech advance payments localization"
+        }
+      ]
+    },
     "change/bcapps/15116": {
       "kind": "change",
       "key": "change/bcapps/15116",
@@ -17697,6 +17855,24 @@
         {
           "topic": "topic/business-central/business-functionality/finance/financial-analytics",
           "quote": "posting refreshes analysis views set to Update on Posting"
+        }
+      ]
+    },
+    "change/bcapps/15117": {
+      "kind": "change",
+      "key": "change/bcapps/15117",
+      "hash": "622309628137ac99f947da35e352fa68384a875f5a3c02c276a863cd7584c5a8",
+      "title": "#15117 [29.x]-Bug 662482 Calculate and Post VAT Settlement does not update analysis views with Update on Posting",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:47.404Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/working-with-value-added-tax-vat",
+          "quote": "Calculate and Post VAT Settlement now updates analysis views when analysis view update on posting is enabled"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/financial-analytics/built-in-finance-analysis-tools",
+          "quote": "Calculate and Post VAT Settlement report now updates analysis views"
         }
       ]
     },
@@ -17793,6 +17969,20 @@
         }
       ]
     },
+    "change/bcapps/15175": {
+      "kind": "change",
+      "key": "change/bcapps/15175",
+      "hash": "f49cab040ef6244fe27771e3ec057e12324c11f7cd507c0d3bfc5e975b1f8d64",
+      "title": "#15175 [Shopify] Keep refund processing running when a shop is missing",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:37.346Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify/get-started-with-the-shopify-connector",
+          "quote": "Shopify refund processing now continues when encountering a missing shop"
+        }
+      ]
+    },
     "change/bcapps/15176": {
       "kind": "change",
       "key": "change/bcapps/15176",
@@ -17808,6 +17998,20 @@
         {
           "topic": "topic/business-central/business-functionality/finance/work-with-the-chart-of-accounts-and-gene",
           "quote": "G/L account lines always export with their own account rather than inheriting from other lines"
+        }
+      ]
+    },
+    "change/bcapps/15177": {
+      "kind": "change",
+      "key": "change/bcapps/15177",
+      "hash": "8e0c149f9da9b1a28df8312d47ccd084e08b80c1eec52787436f266f40c5012c",
+      "title": "#15177 [FI] Delocalize Finnish G/L Register into FI Core",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:47.404Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/local-functionality/finland/core-finance",
+          "quote": "The Finnish G/L Register report moves from the FI BaseApp layer into the FI Core"
         }
       ]
     },
@@ -17876,6 +18080,20 @@
       "at": "2026-12-24T01:01:16.309Z",
       "matches": []
     },
+    "change/bcapps/15240": {
+      "kind": "change",
+      "key": "change/bcapps/15240",
+      "hash": "2656eed610ffb4c6dadf68da198680553569b49b030abfc3d88c3ac1d8d0f026",
+      "title": "#15240 [Shopify] Preserve credit for returns before payment capture",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:36.378Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
+          "quote": "Credit memos for Shopify returns before payment capture now preserve"
+        }
+      ]
+    },
     "change/bcapps/15275": {
       "kind": "change",
       "key": "change/bcapps/15275",
@@ -17916,14 +18134,46 @@
     "change/bcapps/15334": {
       "kind": "change",
       "key": "change/bcapps/15334",
-      "hash": "c268c46574993aafa753c8f5b3659e6e6c514449551c68fc0783c88c41328192",
+      "hash": "50c30e2e2083312299e0395aea04520c4e159df61b2081c2af031f0b5a5c09e0",
       "title": "#15334 [main] FinRep: Dimension Perspectives feature does not work with Statistical Account",
       "source": "bcapps-prs",
-      "at": "2026-12-20T00:37:58.634Z",
+      "at": "2026-12-25T00:43:47.404Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/finance/financial-analytics/built-in-finance-analysis-tools",
-          "quote": "Statistical accounts can now use Dimension Perspectives in financial reports"
+          "quote": "Dimension Perspectives in financial reports now work for statistical account rows"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/working-with-dimensions",
+          "quote": "Dimension Perspectives in financial reports now work for statistical account rows"
+        }
+      ]
+    },
+    "change/bcapps/15348": {
+      "kind": "change",
+      "key": "change/bcapps/15348",
+      "hash": "506d82c97695c9dac957dda704b2e42a5350cfffc2197be979fb06fb4bf5f496",
+      "title": "#15348 List financial report row and column definition preview in EAP",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:52.122Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/development-environment/work-in-sandboxes",
+          "quote": "preview financial report definitions feature to Early Access Preview"
+        }
+      ]
+    },
+    "change/bcapps/15352": {
+      "kind": "change",
+      "key": "change/bcapps/15352",
+      "hash": "bf278368cc715c9a287fe521d63e5dca42c2aee82c38f878b29796a8fb51a9b6",
+      "title": "#15352 [master] Financial void of a check posted with an alternative customer/employee posting group posts to the posting group of the customer/employee card",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:47.404Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-payables/apply-payments-automatically-and-reconci",
+          "quote": "Fixed check void posting to use the posting group from the original check"
         }
       ]
     },
@@ -17941,6 +18191,48 @@
         }
       ]
     },
+    "change/bcapps/15378": {
+      "kind": "change",
+      "key": "change/bcapps/15378",
+      "hash": "c7756c23bf51028b3c673e3655531a9e6abc73093af7bf85883194a370043bf3",
+      "title": "#15378 [Expense Agent] Explain missing corporate card setup before import",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:38.299Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Expense Agent now reports a provider-specific setup error when no corporate cards exist"
+        }
+      ]
+    },
+    "change/bcapps/15380": {
+      "kind": "change",
+      "key": "change/bcapps/15380",
+      "hash": "d906088bf0efa04b768fa9e4eb0c59c543f07d48123205d8b28dad48fda1b5f8",
+      "title": "#15380 Show readable troubleshooting report conversations",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:38.299Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
+          "quote": "Troubleshooting Session card now displays saved AI conversations as readable text with questions, answers"
+        }
+      ]
+    },
+    "change/bcapps/15389": {
+      "kind": "change",
+      "key": "change/bcapps/15389",
+      "hash": "6d275f75166b7f0ec0f5337535bd8f863fe05e5737b519f7dfcae91a8284d6b8",
+      "title": "#15389 [Expense Agent] Fix corporate card navigation, creation, and validity",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:38.299Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Corporate card setup and management in Expense Agent is improved with new navigation shortcuts, better card ID layout"
+        }
+      ]
+    },
     "change/bcapps/15390": {
       "kind": "change",
       "key": "change/bcapps/15390",
@@ -17952,6 +18244,20 @@
         {
           "topic": "topic/business-central/business-functionality/finance",
           "quote": "Integration events were added to India TDS and Tax Engine to enable"
+        }
+      ]
+    },
+    "change/bcapps/15399": {
+      "kind": "change",
+      "key": "change/bcapps/15399",
+      "hash": "f105946a05d5845228bf9945497cafb814000712da129ddfb47530f459b69a09",
+      "title": "#15399 Play direct EAP MP4 videos inside Business Central",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:52.122Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/development-environment/work-in-sandboxes",
+          "quote": "embedded video player that plays MP4 feature videos directly inside Business Central"
         }
       ]
     },
@@ -17972,11 +18278,30 @@
     "change/bcapps/15403": {
       "kind": "change",
       "key": "change/bcapps/15403",
-      "hash": "9664632355e9db340763d5a5a2eaf6901ac8033ac1b150778093839aaa07f24d",
+      "hash": "aa3f56e6ba49f1737b213ed1fb28bf9bc73623f3b8ed5ab9ebf1831484c9f4ab",
       "title": "#15403 [Bug][E-Document] ZUGFeRD and Factur-X PDFs are read with Copilot instead of their embedded XML",
       "source": "bcapps-prs",
-      "at": "2026-12-19T01:02:02.818Z",
-      "matches": []
+      "at": "2026-12-25T00:43:36.378Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
+          "quote": "ZUGFeRD and Factur-X PDFs that embed a Cross Industry Invoice"
+        }
+      ]
+    },
+    "change/bcapps/15405": {
+      "kind": "change",
+      "key": "change/bcapps/15405",
+      "hash": "305c2e4bbe391be5bf2d7e17caf2eac539e683342dc56f4d5902728bb182a748",
+      "title": "#15405 [Expense Agent] Restrict corporate card samples to evaluation companies",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:38.299Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Expense Agent corporate card sample creation is now restricted to evaluation companies to prevent sample data"
+        }
+      ]
     },
     "change/bcapps/15416": {
       "kind": "change",
@@ -17992,6 +18317,20 @@
         }
       ]
     },
+    "change/bcapps/15417": {
+      "kind": "change",
+      "key": "change/bcapps/15417",
+      "hash": "4e12dcdbde68a19c8f5316abbbfbd204c4af696fcf679ce964008c2cf73fb011",
+      "title": "#15417 [SOA] Allow the Sales Order Agent to update Application Area Setup",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:38.354Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
+          "quote": "Sales Order Agent role now has direct Modify permission"
+        }
+      ]
+    },
     "change/bcapps/15418": {
       "kind": "change",
       "key": "change/bcapps/15418",
@@ -18000,6 +18339,20 @@
       "source": "bcapps-prs",
       "at": "2026-12-19T01:02:02.818Z",
       "matches": []
+    },
+    "change/bcapps/15426": {
+      "kind": "change",
+      "key": "change/bcapps/15426",
+      "hash": "a1124bcdc17f37c5da1c5617d2e7c98ede37863d23fd3c0fe83786e1ff42fe52",
+      "title": "#15426 [29.x]Allocation Accounts produce inconsistent results in purchase header and posted entries.",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:47.404Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/accounting-for-costs",
+          "quote": "Allocation Accounts produce inconsistent results in purchase header and posted entries"
+        }
+      ]
     },
     "change/bcapps/15428": {
       "kind": "change",
@@ -18029,6 +18382,57 @@
         }
       ]
     },
+    "change/bcapps/15430": {
+      "kind": "change",
+      "key": "change/bcapps/15430",
+      "hash": "6a808f80fb18e63d60dedb252eab7771fefb966884e205054fd0be3466922136",
+      "title": "#15430 [main] bug 665400 - Update VAT Control Report for legislative changes and improve related functionalities",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:47.404Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/local-functionality/czech-republic/vat",
+          "quote": "The Czech VAT Control Report is updated to support legislative changes effective January 1, 2027"
+        }
+      ]
+    },
+    "change/bcapps/15472": {
+      "kind": "change",
+      "key": "change/bcapps/15472",
+      "hash": "febc80e750a2747cf59962ee139f436496ea1173c7149b5052cd8d9dc7419e37",
+      "title": "#15472 Add AI consumption overview page for all tenant AI consumption",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:52.122Z",
+      "matches": []
+    },
+    "change/bcapps/15473": {
+      "kind": "change",
+      "key": "change/bcapps/15473",
+      "hash": "a39833083e775b0f300c4aecd500311769edf6d865f4b38ec0ecf178de608342",
+      "title": "#15473 Slice 574064: Add a Manufacturing category to Manual Setup",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:52.122Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-manufacturing",
+          "quote": "Manufacturing category is now available in Manual Setup"
+        }
+      ]
+    },
+    "change/bcapps/15486": {
+      "kind": "change",
+      "key": "change/bcapps/15486",
+      "hash": "86ec02a0cff93ae4e0992cd36e15bb3a382c04d94d6b7abca8c92fe2f1c19407",
+      "title": "#15486 Avoid repeated reads in No. Series, GenerateGUID, Cost Accounting and Setup Storage",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:56.676Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
+          "quote": "Multiple codeunits optimized to avoid repeated database reads"
+        }
+      ]
+    },
     "change/bcapps/15487": {
       "kind": "change",
       "key": "change/bcapps/15487",
@@ -18037,6 +18441,20 @@
       "source": "bcapps-prs",
       "at": "2026-12-20T00:37:53.178Z",
       "matches": []
+    },
+    "change/bcapps/15498": {
+      "kind": "change",
+      "key": "change/bcapps/15498",
+      "hash": "575dffc7bb57608141b46b595a670083b816b18963345b6928d5d01740622843",
+      "title": "#15498 [MCP] Respect Agent Tools availability in server configurations",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:56.676Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "MCP server configuration pages now take into account whether the Agent Tools feature is available"
+        }
+      ]
     },
     "change/bcapps/15500": {
       "kind": "change",
@@ -18070,6 +18488,57 @@
         }
       ]
     },
+    "change/bcapps/15516": {
+      "kind": "change",
+      "key": "change/bcapps/15516",
+      "hash": "d4fcd753908424f40d08a95d0c31233d3e2cd630e361d30fadab37d37d8a3758",
+      "title": "#15516 Add Expense Agent V2 consumption and billing overview support",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:38.354Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Expense Agent now supports V2 AI consumption and billing overview details"
+        }
+      ]
+    },
+    "change/bcapps/15545": {
+      "kind": "change",
+      "key": "change/bcapps/15545",
+      "hash": "68f97ff3f237cd4e8ef8998f229cf25be8b719a9501892cac0c732c1be0d76eb",
+      "title": "#15545 [Item Tracking] Audit tracking code changes on save with indirect insert permission",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:52.038Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
+          "quote": "Item tracking code changes are now audited at save time"
+        }
+      ]
+    },
+    "change/bcapps/15551": {
+      "kind": "change",
+      "key": "change/bcapps/15551",
+      "hash": "4ad8dfe5b6677b2c16351d5dda71382e16daf8b70d73c59292086b2066f2dc1e",
+      "title": "#15551 [Master Data Management] Improve certificate setup flow for cross-environment synchronization",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:36.378Z",
+      "matches": []
+    },
+    "change/bcapps/15574": {
+      "kind": "change",
+      "key": "change/bcapps/15574",
+      "hash": "357e8ed7c0f7e9f91c287ec5b1a541d291a4adfe74280bbdcf8b82def2f1de5a",
+      "title": "#15574 Bug 665960: [Document Exchange Service] Harden setup token handling",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:36.378Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/connect-apps",
+          "quote": "Document Exchange Service setup now clears stored OAuth tokens"
+        }
+      ]
+    },
     "change/bcapps/15581": {
       "kind": "change",
       "key": "change/bcapps/15581",
@@ -18084,6 +18553,20 @@
         }
       ]
     },
+    "change/bcapps/15582": {
+      "kind": "change",
+      "key": "change/bcapps/15582",
+      "hash": "1cf22f63ad62ad1a32c92ab829a6449b9c89b80cdf7b779a648aea402eb7b433",
+      "title": "#15582 [MAIN] GST e-invoicing (IRN) not supported for RCM self-invoices (RCMDOM/RCMIMP)",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:48.078Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/set-up-and-use-e-documents",
+          "quote": "purchase e-invoice JSON generation for eligible RCM self-invoices"
+        }
+      ]
+    },
     "change/bcapps/15584": {
       "kind": "change",
       "key": "change/bcapps/15584",
@@ -18095,6 +18578,118 @@
         {
           "topic": "topic/business-central/business-functionality/finance/financial-analytics/built-in-finance-reports",
           "quote": "IRIS transmission validation fails with a User Params IRIS read-permission error"
+        }
+      ]
+    },
+    "change/bcapps/15633": {
+      "kind": "change",
+      "key": "change/bcapps/15633",
+      "hash": "e00e1754c5050f286e3b47f7e520676777c8a758f5929224f7e39241684d8ccf",
+      "title": "#15633 [Main]-Slice 638116: [Expense Agent][VENDOR] Adding interim approver to the workflow (January '27)",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:38.354Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
+          "quote": "Adding interim approver to the workflow"
+        }
+      ]
+    },
+    "change/bcapps/15649": {
+      "kind": "change",
+      "key": "change/bcapps/15649",
+      "hash": "2b49340780524c698db3e38974db94d48fc446078ea4334233c0ff736662894e",
+      "title": "#15649 Bug 662999: [SOA] Allow session-close time registration through inherent permissions",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:52.038Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "LogInManagement now has inherent permissions to create and modify User Time Register entries"
+        }
+      ]
+    },
+    "change/bcapps/15674": {
+      "kind": "change",
+      "key": "change/bcapps/15674",
+      "hash": "7eea639ee603cf735e5435d7f7f2ee6cbe12565afb67db1cf6cdaa0dac6d20c0",
+      "title": "#15674 Bug 659977: [SOA] Enable item search before setup writes",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:38.354Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
+          "quote": "Item search initialization for Sales Order Agent now occurs before setup writes"
+        }
+      ]
+    },
+    "change/bcapps/15690": {
+      "kind": "change",
+      "key": "change/bcapps/15690",
+      "hash": "49df5ab434b9f647608711eb141060c1bece52a2ef8df8b3710db3be15e1e8e1",
+      "title": "#15690 [Main]-PaymentMeans node should be exported as 59, and mandate reference (BT-89), debited account (BT-91), and creditor identifier (BT-90) are missing in the XML exported from XRECHNUNG and ZUGFeRD for the German version.",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:36.378Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
+          "quote": "PaymentMeans node exports with code 59 instead of incorrect value"
+        }
+      ]
+    },
+    "change/bcapps/15692": {
+      "kind": "change",
+      "key": "change/bcapps/15692",
+      "hash": "b91b8db14cee63de0384a3bc4f8bca5dab6a875cef30c33de3b137bd6e5713e2",
+      "title": "#15692 [29.x]-PaymentMeans node should be exported as 59, and mandate reference (BT-89), debited account (BT-91), and creditor identifier (BT-90) are missing in the XML exported from XRECHNUNG and ZUGFeRD for the German version.",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:36.378Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
+          "quote": "PaymentMeans node now exports with correct code 59 instead of previous"
+        }
+      ]
+    },
+    "change/bcapps/15695": {
+      "kind": "change",
+      "key": "change/bcapps/15695",
+      "hash": "a3c27f7f7e7053ba2a4d76f5ea1e95c25c2e5642bde605c4a6eaeb4e8526bf57",
+      "title": "#15695 [main] Adopt Business Skills enablement callback for agents",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:38.354Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "Custom Agent and Sales Order Agent migrate from experimental BusinessIQ opt-in"
+        }
+      ]
+    },
+    "change/bcapps/15699": {
+      "kind": "change",
+      "key": "change/bcapps/15699",
+      "hash": "cf38ad4b0303e5ca13302d01d2eb4b52e17dc69cc51f5fd2fcda60c1c416dfad",
+      "title": "#15699 Fix AI consumption navigation, totals and permission coverage",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:38.354Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
+          "quote": "AI Consumption page and both agent-consumption pages"
+        }
+      ]
+    },
+    "change/bcapps/15704": {
+      "kind": "change",
+      "key": "change/bcapps/15704",
+      "hash": "cf372788da52ab61ec62f60de72d56b104d361c141fd59628f7ff401a7254a10",
+      "title": "#15704 [main] Limit posted-document currency-factor updates to intended fields",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:48.078Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/working-with-currencies",
+          "quote": "Currency factor updates for posted documents now persist only"
         }
       ]
     },
@@ -18115,10 +18710,10 @@
     "change/bcapps/6857": {
       "kind": "change",
       "key": "change/bcapps/6857",
-      "hash": "0a5d26727d0077f044f2d3846c018019e4485bf9fa0d82b8b3eb4207e332fa04",
+      "hash": "aeaa3b4c31b6245b8a3f55d270610b694146cab3fe8211652b3c14ec6cc39c40",
       "title": "#6857 [BC Idea][TableInformation] : Enhance Indexes List Part with SIFT details, visual indicators, and improved index management #6856",
       "source": "bcapps-prs",
-      "at": "2026-11-07T01:00:57.167Z",
+      "at": "2026-12-25T00:43:52.038Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/development-environment",
@@ -18640,14 +19235,14 @@
     "change/bcapps/8947": {
       "kind": "change",
       "key": "change/bcapps/8947",
-      "hash": "50ad7fe0de48fd51b33d179f015e60b5eaa74b99302a6a9790b760e051afa551",
+      "hash": "b093d7491ddba757731dc1d5c66d44047ff19e4faf1e2c582c1dc96dc8b5a64f",
       "title": "#8947 [Permissions] Add Where-Used and Permissions Overview navigation actions",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:10.390Z",
+      "at": "2026-12-25T00:43:52.038Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
-          "quote": "Permission Sets list gains Where-Used and Permissions Overview actions"
+          "quote": "Navigation actions have been added to Permission Sets, Permission Set cards, Table Information"
         }
       ]
     },
@@ -18699,13 +19294,13 @@
     "change/bcapps/8967": {
       "kind": "change",
       "key": "change/bcapps/8967",
-      "hash": "3c2df0d70d0fa1ffda14d0afa4addd77aa3d85ddda730e9014f504b4285cbaa0",
+      "hash": "160a43df3955bddb852452ddf2a86ee6ac3b10dd112a9eec1574a56f7eac455b",
       "title": "#8967 Ability to archive agents",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:29.277Z",
+      "at": "2026-12-25T00:43:37.246Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
           "quote": "Agents can now be archived by admins from the Agent List"
         }
       ]
@@ -18713,14 +19308,14 @@
     "change/bcapps/8999": {
       "kind": "change",
       "key": "change/bcapps/8999",
-      "hash": "b4e6a2756cebac4c132c03488e827faa8ac6c549f17a736606192f033ebcedb5",
+      "hash": "552d66321340abdaf9ac74acc5c1165a7167091bf0bdd83df9b555cb8d9af2bb",
       "title": "#8999 Migrate Recommended Apps & Connectivity Apps to Official Marketplace Catalog API",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:10.390Z",
+      "at": "2026-12-25T00:43:52.038Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/using-azure-key-vault-for-app-secrets",
-          "quote": "Integrated Azure Key Vault for secure API key management"
+          "quote": "API key comes from Azure Key Vault and must be provisioned in the environment"
         }
       ]
     },
@@ -19999,14 +20594,14 @@
     "change/bcapps/9281": {
       "kind": "change",
       "key": "change/bcapps/9281",
-      "hash": "10b581e254e431caec588abaeb7ea8bae4f9f7f762508fa8ab34cc630dd7bd61",
+      "hash": "bd473b1c21bc43606bc1d1aa824c7b0eabfaca9eebd487e69f6ffa823f43407c",
       "title": "#9281 Add read isolation support to Isolated Storage Management ",
       "source": "bcapps-prs",
-      "at": "2026-10-07T13:35:54.640Z",
+      "at": "2026-12-25T00:43:52.038Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration",
-          "quote": "Isolated Storage Management codeunit now provides Get method overloads"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "Isolated Storage Management codeunit now provides Get method overloads that accept an IsolationLevel parameter"
         }
       ]
     },
@@ -20027,14 +20622,14 @@
     "change/bcapps/9291": {
       "kind": "change",
       "key": "change/bcapps/9291",
-      "hash": "f8fa347991893723de2ac5453b1a232b5c3338e7973da764e42df11e8401a716",
+      "hash": "b7e6d2e4395fdf4b36dcf7ed2ffad7dac9998417018526f3056ea51d9af143b5",
       "title": "#9291 Add [NonDebuggable] to Cryptography Management encrypt/decrypt procedures",
       "source": "bcapps-prs",
-      "at": "2026-10-07T13:35:54.640Z",
+      "at": "2026-12-25T00:43:52.055Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration",
-          "quote": "Cryptography Management system application now marks all encryption and decryption procedures"
+          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data",
+          "quote": "prevent AL debugger access to sensitive cleartext data"
         }
       ]
     },
@@ -20491,10 +21086,10 @@
     "change/bcapps/9359": {
       "kind": "change",
       "key": "change/bcapps/9359",
-      "hash": "9feee58cf873b7ab459056e340b5f1972ec6e2c93a4fae14d0766ae86975464c",
+      "hash": "eec1d50af1d31d3d9c95a435376a0ba0713817ccd05f535123d485c756ad290d",
       "title": "#9359 Sales Order Agent: ignore attachments larger than 25 MB during email retrieval",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:29.277Z",
+      "at": "2026-12-25T00:43:37.246Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
@@ -20654,10 +21249,10 @@
     "change/bcapps/9400": {
       "kind": "change",
       "key": "change/bcapps/9400",
-      "hash": "af5869519024c52f70dfca4416994853ad2bde8a569bda5130c031573806ab33",
+      "hash": "16da36c5099bc69fa176095fbca1aa282b4b4590e20e46fac9ca4f948a85cd81",
       "title": "#9400 Route early preview feedback to the correct OCV area",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:10.390Z",
+      "at": "2026-12-25T00:43:52.055Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central",
@@ -20682,11 +21277,16 @@
     "change/bcapps/9402": {
       "kind": "change",
       "key": "change/bcapps/9402",
-      "hash": "17bfe0dd2cc8252690a9c1a05f71f133d0482419e7216c94fcb373d0b25c899c",
+      "hash": "0ce1756e09febf39182b4d7cd7fa3ea1a1e020717cd8a7de21a046dab93b889b",
       "title": "#9402 Fix RSA private key PEM import",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:10.390Z",
-      "matches": []
+      "at": "2026-12-25T00:43:52.055Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/development-environment/other-tools",
+          "quote": "RSA private key import from PEM format now works correctly"
+        }
+      ]
     },
     "change/bcapps/9404": {
       "kind": "change",
@@ -21094,14 +21694,14 @@
     "change/bcapps/9455": {
       "kind": "change",
       "key": "change/bcapps/9455",
-      "hash": "f891c78d90a2edb8ceaa64a30a9efdd76009c188f0951dc0fe72c41d940d8a7f",
+      "hash": "9e48edd5927a09e25d9c93a05a08a468a31ea46a4be5adb12ef28932123d32ef",
       "title": "#9455 Update permissions for G/L Transaction table",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:10.390Z",
+      "at": "2026-12-25T00:43:52.055Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/finance/work-with-the-chart-of-accounts-and-gene",
-          "quote": "Access to the G/L Transaction table is added across Base Application"
+          "quote": "Access to the G/L Transaction table is added across Base Application layers"
         }
       ]
     },
@@ -21809,22 +22409,14 @@
     "change/bcapps/9599": {
       "kind": "change",
       "key": "change/bcapps/9599",
-      "hash": "9ceb9302c88d12714f57d07b0dc5d76ea7c44bd77be55a1b79701bcd4602adf7",
+      "hash": "ab497dd4c2e8338867e7e74fb0de64fc1e9a1d061c1fa72f4af3c86a45d3c161",
       "title": "#9599 Add event subscriber for OpenPermissionSetPage",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:10.339Z",
+      "at": "2026-12-25T00:43:52.055Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
-          "quote": "A new event subscriber codeunit enables programmatic opening of the permission set"
-        },
-        {
-          "topic": "topic/dev-itpro/administration/automation-api/permission-set",
-          "quote": "Adds the codeunit to the Permission Sets - Objects permission set"
-        },
-        {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
-          "quote": "enables programmatic opening of the permission set details card based on client signals"
+          "quote": "enables programmatic opening of the permission set details card"
         }
       ]
     },
@@ -21867,6 +22459,20 @@
         {
           "topic": "topic/business-central/business-functionality/inventory",
           "quote": "The user experience for adding attributes to item categories was corrected by modifying the item category attributes page"
+        }
+      ]
+    },
+    "change/bcapps/9603": {
+      "kind": "change",
+      "key": "change/bcapps/9603",
+      "hash": "f18c754a9a803178cab667a882a5c94132d1048c135212db024d3e7932f3b97a",
+      "title": "#9603 fix: avoid webhook workflow to crash when processing user does not have required read permission on notifiable table",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:46.162Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
+          "quote": "Webhook notification processing now gracefully handles cases where the processing user lacks read permission"
         }
       ]
     },
@@ -22294,14 +22900,14 @@
     "change/bcapps/9692": {
       "kind": "change",
       "key": "change/bcapps/9692",
-      "hash": "79257bf954203070b4e0fa5242be5914f07ba516c0f49b7ae9380b228353e23f",
+      "hash": "472c35e01bff7436ae9b29cc7f627ed055215a29109e4128227f021ee8f4c6db",
       "title": "#9692 Fix effective permission filtering",
       "source": "bcapps-prs",
-      "at": "2026-10-07T13:35:55.513Z",
+      "at": "2026-12-25T00:43:52.055Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central/grant-user-permissions",
-          "quote": "Permission buffer population prioritizes exact object IDs over wildcard object ID 0"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "The Effective Permissions page now displays specific object permissions correctly"
         }
       ]
     },
@@ -22434,13 +23040,13 @@
     "change/bcapps/9716": {
       "kind": "change",
       "key": "change/bcapps/9716",
-      "hash": "61bb756d2a210b40516ef22f865cdaf41eaa7961ac53f537f8a5930040c76035",
+      "hash": "2aa4a80a2288101e60e493f9e4aefcb7e4dbc75ecb469cce8b9d98cd1bc5579e",
       "title": "#9716 Expose AppService location and EUDB membership on Environment Information for internal consumption",
       "source": "bcapps-prs",
-      "at": "2026-10-07T13:35:55.513Z",
+      "at": "2026-12-25T00:43:56.279Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central",
+          "topic": "topic/dev-itpro/administration/understand-business-central-online",
           "quote": "Environment Information now exposes App Service location and EU Data Boundary membership"
         }
       ]
@@ -22956,10 +23562,10 @@
     "change/bcapps/9814": {
       "kind": "change",
       "key": "change/bcapps/9814",
-      "hash": "dad5eef34bea19ccce75a5dff89fe95924e9ed858e43cd2a9399212e4330f111",
+      "hash": "8e3835a1276c95cb637277b50d32e582a4e6a242a04fcd7013ef85cdde811a97",
       "title": "#9814 Revert \"Expose AppService location and EUDB membership on Environment Information for internal consumption (#9716)\"",
       "source": "bcapps-prs",
-      "at": "2026-10-07T13:35:55.513Z",
+      "at": "2026-12-25T00:43:56.279Z",
       "matches": []
     },
     "change/bcapps/9818": {
@@ -23438,10 +24044,10 @@
     "change/bcapps/9946": {
       "kind": "change",
       "key": "change/bcapps/9946",
-      "hash": "a5c6df1bec864bcba82d5b567ff5499a60acbb7d070da754b38aa8790ae1501e",
+      "hash": "cb9fb9233dff1c09ec5725208976c14b818017d16fbe655eeea9aad390ab971f",
       "title": "#9946 Fix Retrieve Users overwriting existing users' custom Role Center (AB#641534)",
       "source": "bcapps-prs",
-      "at": "2026-10-07T13:35:55.513Z",
+      "at": "2026-12-25T00:43:56.279Z",
       "matches": [
         {
           "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-user-settings",
@@ -23554,6 +24160,15 @@
           "quote": "XRechnung – Invalid XML Generated When Invoice Discount Percentage"
         }
       ]
+    },
+    "change/bcapps/9957": {
+      "kind": "change",
+      "key": "change/bcapps/9957",
+      "hash": "650b41e6613af45f74187ef863d0c3f9ff6f05aacf0b8d84d259b87fb4d2b114",
+      "title": "#9957 [Main]- Description field in the contact history is showing the number of the original unregistered reminder instead of the registered reminder number when using the reminder automation setup.",
+      "source": "bcapps-prs",
+      "at": "2026-12-25T00:43:46.162Z",
+      "matches": []
     },
     "change/bcapps/9958": {
       "kind": "change",
@@ -23697,10 +24312,10 @@
     "change/bcapps/9969": {
       "kind": "change",
       "key": "change/bcapps/9969",
-      "hash": "21ae882e73e7b9f39acb6d67d2edc331d0c122f9fd16f7dc1281bda6bbf091f7",
+      "hash": "40cb017775fb269328bdabf8406012d58e4fab8930ef2e4512161ebede19ec7f",
       "title": "#9969 Add AL fast prompt interface and wrappers",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:29.277Z",
+      "at": "2026-12-25T00:43:37.246Z",
       "matches": []
     },
     "change/bcapps/9973": {
@@ -23896,14 +24511,14 @@
     "change/bcquality/112": {
       "kind": "change",
       "key": "change/bcquality/112",
-      "hash": "98497144fcb0eaee99d8a482c329e0b776114ad6461885da5c54265f3044538b",
+      "hash": "cd4f61af2b4e0ef721c449a7f7553e4676df6a4df60b7731cd69ee6aee0f5a43",
       "title": "#112 Add precision guards for systematic agent false-positive patterns",
       "source": "bcquality-prs",
-      "at": "2026-11-13T00:57:29.277Z",
+      "at": "2026-12-25T00:43:37.246Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
-          "quote": "precision guards against recurring agent false positives"
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "Add precision guards for systematic agent false-positive patterns"
         }
       ]
     },
@@ -24123,13 +24738,13 @@
     "change/bcquality/137": {
       "kind": "change",
       "key": "change/bcquality/137",
-      "hash": "f22636657a1c12d6f706b977b2e05f627588818e7bd9525599e0e01ca8443efa",
+      "hash": "5c8995ae34e925e3e42712e298f9b77a3f673bc414397c1d4a227110ef1f34ee",
       "title": "#137 Add community guidance and review support for Business Central agents",
       "source": "bcquality-prs",
-      "at": "2026-11-13T00:57:33.130Z",
+      "at": "2026-12-25T00:43:37.246Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
           "quote": "Business Central agent developers gain 20 community-authored guidance rules covering agent registration"
         }
       ]
@@ -24515,14 +25130,14 @@
     "change/bcquality/177": {
       "kind": "change",
       "key": "change/bcquality/177",
-      "hash": "a594b8f869b60de12c3cb1830ed446d8885e0dd3bdc47a70acebe68434130140",
+      "hash": "ae8b2796cca644f72d94719363ce9ecf7bf6b8adb7e15c16a58f2808770aeecc",
       "title": "#177 Add retention policy knowledge to the privacy domain",
       "source": "bcquality-prs",
-      "at": "2026-10-07T13:35:55.513Z",
+      "at": "2026-12-25T00:43:56.279Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle",
-          "quote": "Added guidance to the privacy domain in BCQuality about registering extension-owned tables"
+          "quote": "registering extension-owned tables for retention policies and shipping default retention policy setups"
         }
       ]
     },
@@ -24722,11 +25337,16 @@
     "change/bcquality/199": {
       "kind": "change",
       "key": "change/bcquality/199",
-      "hash": "3c10bd962cb148b1c4e198cc927a4515c3cc03af2ee289420d884a2054392eab",
+      "hash": "14025ba5ed70eda82fd17ac59f0cd411493461be02f9a8443d1e83e4497ac564",
       "title": "#199 Fix indirect permission letters: `ri` is indirect read plus insert",
       "source": "bcquality-prs",
-      "at": "2026-10-07T13:35:55.513Z",
-      "matches": []
+      "at": "2026-12-25T00:43:56.279Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "permission letters r, i, m, d each represent one permission"
+        }
+      ]
     },
     "change/bcquality/202": {
       "kind": "change",
@@ -25028,14 +25648,14 @@
     "change/bcquality/229": {
       "kind": "change",
       "key": "change/bcquality/229",
-      "hash": "428d43cf9a96ab701680e92aa245e92e840e4f28b55489037fffae5e6db0ebd9",
+      "hash": "aa78de4640295c94e04b8f3ead57f509ab3d393475b01816b6bffe0cc47ce482",
       "title": "#229 Knowledge: Community Copilot domain (System.AI features) and review skill",
       "source": "bcquality-prs",
-      "at": "2026-11-13T00:57:33.130Z",
+      "at": "2026-12-25T00:43:37.246Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central",
-          "quote": "Community Copilot articles with good and bad samples: capability registration on install"
+          "quote": "Community Copilot domain covering System.AI module best practices like capability registration"
         }
       ]
     },
@@ -25064,13 +25684,13 @@
     "change/bcquality/231": {
       "kind": "change",
       "key": "change/bcquality/231",
-      "hash": "f603e67a5a8332c1d36c091692ae52c451b037a9778b3db01e3632fdc80413f7",
+      "hash": "b51770740a656db860351106632629fef20c7208fa74c475c592da16d9b56c8d",
       "title": "#231 al-agents-review: derive the target BC version from app.json",
       "source": "bcquality-prs",
-      "at": "2026-11-13T00:57:33.130Z",
+      "at": "2026-12-25T00:43:38.380Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
           "quote": "al-agents-review skill now derives the target Business Central version from app.json"
         }
       ]
@@ -25147,14 +25767,14 @@
     "change/bcquality/249": {
       "kind": "change",
       "key": "change/bcquality/249",
-      "hash": "f694c647762a0a54bd8ce49b4eaa7691b734468909b8a89b4a8776726a74be87",
+      "hash": "ede39f652f555099d1fbd6b8153e2d8c73098227b103670d6e32e42c6deef5f9",
       "title": "#249 Route guard-dependent and/or conditions to the short-circuit article",
       "source": "bcquality-prs",
-      "at": "2026-11-13T00:57:33.130Z",
+      "at": "2026-12-25T00:43:38.380Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/al-code",
-          "quote": "AL performance review skill gains a targeted cue to worklist the boolean-operators-do-not-short-circuit article"
+          "topic": "topic/dev-itpro/development/the-al-programming-language/code-analysis",
+          "quote": "AL performance review skill gains a targeted cue to worklist the boolean-operators"
         }
       ]
     },
@@ -29733,18 +30353,22 @@
     "post/demiliani-com/17741": {
       "kind": "post",
       "key": "post/demiliani-com/17741",
-      "hash": "fc1122e487d758201144e417af6ae67cadff0ebdfb6f6c28f4e5737112e090db",
+      "hash": "972408c184aad975e4c0de36b0b8e6228524f19efe59fce0b68f46d88afb14e3",
       "title": "Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.",
       "source": "demiliani-com",
-      "at": "2026-12-24T01:01:08.326Z",
+      "at": "2026-12-25T00:43:38.299Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
           "quote": "AI agents in BC should solve measurable bottlenecks with clear success metrics"
         },
         {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "tools used in each chapter Copilot Studio, the BC MCP server, the AI Development Toolkit"
+        },
+        {
           "topic": "topic/business-central/responsible-ai",
-          "quote": "Agents need defined permissions: specify which data they read, what actions they take"
+          "quote": "AI agents need defined permissions: specify which data they read, what actions they take"
         }
       ]
     },
@@ -29812,6 +30436,24 @@
         }
       ]
     },
+    "post/demiliani-com/17867": {
+      "kind": "post",
+      "key": "post/demiliani-com/17867",
+      "hash": "de33431b13ca53079d0ad54135f96ba4dcb4044df51a0ed5212e04a183848122",
+      "title": "Skills over MCP: shipping agent know-how with your tools.",
+      "source": "demiliani-com",
+      "at": "2026-12-25T00:43:37.346Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
+          "quote": "Skills Extension over MCP, lets an MCP server publish Agent Skills as resources"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "quote": "Skills are YAML-frontmattered markdown files paired with references and assets that capture company-specific know-how"
+        }
+      ]
+    },
     "post/demiliani-com/17894": {
       "kind": "post",
       "key": "post/demiliani-com/17894",
@@ -29829,18 +30471,14 @@
     "post/demiliani-com/17940": {
       "kind": "post",
       "key": "post/demiliani-com/17940",
-      "hash": "317e4942ecd76008119e81ea9abb15e85d34ab52e1487720de23a1cfb476d696",
+      "hash": "9641ef6ee5b66a4db7af14d99135a5f452dada7c5ea19941de5aa88664e4879b",
       "title": "Copilots & Agents for BC #9: The conference is over. The learning isn’t.",
       "source": "demiliani-com",
-      "at": "2026-12-24T01:01:08.326Z",
+      "at": "2026-12-25T00:43:38.299Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
-          "quote": "Sequential agent orchestration uses a RAG agent to retrieve and answer, then a summary agent"
-        },
-        {
-          "topic": "topic/dev-itpro/development/extensibility/developing-client-add-ins",
-          "quote": "React and TypeScript UI with SignalR connects the web app to Business Central through an AL control add-in"
+          "quote": "Sequential orchestration: a RAG agent writes the detailed answer, then a Summary Agent condenses it"
         }
       ]
     },
@@ -32547,6 +33185,42 @@
         }
       ]
     },
+    "post/gerardorenteria-blog/15686": {
+      "kind": "post",
+      "key": "post/gerardorenteria-blog/15686",
+      "hash": "f8472826c1b682b61c9c9ef1e6395196696893d50a4603e37272861f3cbe53d7",
+      "title": "New Application Ideas of Dynamics 365 Business Central (2026 NOV)",
+      "source": "gerardorenteria-blog",
+      "at": "2026-12-25T00:43:46.884Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/payables-agent",
+          "quote": "Agent and Copilot enhancements requested for payables processing, sales orders"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/sales-order-agent",
+          "quote": "Agent and Copilot enhancements requested for payables processing, sales orders"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/working-with-value-added-tax-vat",
+          "quote": "Financial management improvements needed for payment reconciliation, VAT handling"
+        }
+      ]
+    },
+    "post/gerardorenteria-blog/15691": {
+      "kind": "post",
+      "key": "post/gerardorenteria-blog/15691",
+      "hash": "7ed4d65eeb70f5d143ed02370eaa73764e4be4c00055aef2305db392a7003569",
+      "title": "📝 Why Changed? Capturing the reason behind a setup change in Business Central",
+      "source": "gerardorenteria-blog",
+      "at": "2026-12-25T00:43:49.107Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extensibility/using-events",
+          "quote": "Each watched setup field needs a field OnAfterValidateEvent subscriber that asks for a reason"
+        }
+      ]
+    },
     "post/gerardorenteria-blog/1940": {
       "kind": "post",
       "key": "post/gerardorenteria-blog/1940",
@@ -34879,14 +35553,14 @@
     "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-2394393585068521549": {
       "kind": "post",
       "key": "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-2394393585068521549",
-      "hash": "800b1d22d704b132aff9d3b510911d232198ea1da504332d44b7c7f9498115b1",
+      "hash": "fe1b5688e16bef6c22ae5bcf02dadbaa4f035a9229e4f9e32e428a22f12cd444",
       "title": "How to Use the Copy Location Feature in Business Central 2026 Wave 1 (BC28)",
       "source": "sauravdhyani-com",
-      "at": "2026-12-14T00:40:57.214Z",
+      "at": "2026-12-25T00:43:55.546Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-warehouse-management",
-          "quote": "Copy Location feature allows users to duplicate existing warehouse and location configurations"
+          "quote": "Copy Location duplicates warehouse configuration, settings, and operational setup"
         }
       ]
     },
@@ -37425,14 +38099,14 @@
     "post/thatnavguy-com/https://thatnavguy.com/blog/2026/finding-mistakes-is-how-you-learn-ai/": {
       "kind": "post",
       "key": "post/thatnavguy-com/https://thatnavguy.com/blog/2026/finding-mistakes-is-how-you-learn-ai/",
-      "hash": "8d9373ab54e7ed8bdace52e2ccea36fd3cb7015d45a70919dc845b20be36cd12",
+      "hash": "fe649df71a4a26413d5e7c3a1e52d73b2a0d5435361e18cccd102241faf93a09",
       "title": "Finding the Mistakes Is How You Learn AI",
       "source": "thatnavguy-com",
-      "at": "2026-12-24T01:01:08.326Z",
+      "at": "2026-12-25T00:43:56.676Z",
       "matches": [
         {
-          "topic": "topic/business-central/responsible-ai",
-          "quote": "AI agents can produce technically correct results while missing actual business requirements"
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "Learning to use AI agents effectively requires actively looking for and analyzing their mistakes"
         }
       ]
     },
@@ -45200,10 +45874,10 @@
     "post/yzhums-com/71758": {
       "kind": "post",
       "key": "post/yzhums-com/71758",
-      "hash": "5d51e90facb4ee9fbd32d74cf1ce881567ebdd56f8e859b0efc0462e5c0f6565",
+      "hash": "7fad0cd54c33f885552ddbecd0d369e461dc36d8c0572bccac5a1eebd97560e8",
       "title": "Business Central 2026 release wave 1 (BC28): Get item insights with advanced KPIs and Summary (new Item Statistics page)",
       "source": "yzhums-com",
-      "at": "2026-12-13T01:05:26.539Z",
+      "at": "2026-12-25T00:43:57.307Z",
       "matches": [
         {
           "topic": "topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports",
@@ -45211,7 +45885,7 @@
         },
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/summarize-preview",
-          "quote": "Enabling Summarize with Copilot automatically activates Copilot-powered item summaries"
+          "quote": "Copilot can summarize these insights automatically when enabled"
         },
         {
           "topic": "topic/business-central/business-functionality/inventory/inventory-analytics",
@@ -47812,6 +48486,29 @@
         {
           "topic": "topic/dev-itpro/development/extensibility/developing-client-add-ins",
           "quote": "Learn how to build a Sales Order Kanban Board in Business Central using a Control Add-in"
+        }
+      ]
+    },
+    "post/yzhums-com/77996": {
+      "kind": "post",
+      "key": "post/yzhums-com/77996",
+      "hash": "4278b50ed24111d23a657097ec9869c56f560b4e165ac1aa0108ff79e1606a96",
+      "title": "Dynamics 365 Business Central Blog Series: JavaScript Control Add-ins",
+      "source": "yzhums-com",
+      "at": "2026-12-25T00:43:56.676Z",
+      "matches": []
+    },
+    "post/yzhums-com/78009": {
+      "kind": "post",
+      "key": "post/yzhums-com/78009",
+      "hash": "46c2a74c121fa30292b7943310be03ea41c2658dbe2e11dfe2ce7891e299f9c9",
+      "title": "Dynamics 365 Business Central: How to export Item List to Excel with pictures (Using JavaScript Control Add-in and ExcelJS)",
+      "source": "yzhums-com",
+      "at": "2026-12-25T00:43:56.676Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extensibility/developing-client-add-ins",
+          "quote": "export an Item List from Business Central to Excel including item pictures by combining a JavaScript Control Add-in"
         }
       ]
     },

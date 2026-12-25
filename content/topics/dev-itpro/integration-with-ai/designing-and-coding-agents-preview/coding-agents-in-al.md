@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -102,6 +102,7 @@ links:
     - post/demiliani-com/17940
     - post/katson-com/5614
     - post/kauffmann-nl/8436
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-finding-mistakes-is-how-you-learn-ai--b9d0d3ec19
     - post/thinkaboutit-be/8400
     - post/yzhums-com/71363
   guidelines: []
@@ -172,6 +173,7 @@ links:
     - change/bcapps/11970
     - change/bcapps/12074
     - change/bcapps/12332
+    - change/bcapps/15498
     - change/bcapps/7546
     - change/bcapps/8875
     - change/bcapps/9310
@@ -187,8 +189,11 @@ links:
     - change/bcapps/9904
     - change/bcapps/9988
     - change/bcapps/9989
+    - change/bcquality/112
+    - change/bcquality/137
     - change/bcquality/176
     - change/bcquality/222
+    - change/bcquality/231
     - change/bcquality/295
     - change/bcquality/296
     - change/bcquality/300
@@ -204,7 +209,7 @@ coverage:
   learn: 8
   code: 0
   video: 4
-  blog: 9
+  blog: 10
   guideline: 0
 bc_forms: []
 member_hash: 69eac98ac3509b30b15900079714f9d3546b4ea11aac6d5b7228ce8677ee298c
@@ -323,6 +328,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11970 Allow Azure OpenAI privacy notice in evaluation](../../../../changes/bcapps/11970.md) (code change): "Azure OpenAI privacy notice assumed approved in evaluation"
 - [#12074 Expense Agent: travel request expense location, per-traveler reports, activity log and submitter comment](../../../../changes/bcapps/12074.md) (code change): "Expense Agent travel request feature now supports expense location selection using per diem rules"
 - [#12332 [MCP] Add Agent Tools server feature](../../../../changes/bcapps/12332.md) (code change): "MCP server now includes Agent Tools feature for managing and loading available custom agents"
+- [#15498 [MCP] Respect Agent Tools availability in server configurations](../../../../changes/bcapps/15498.md) (code change): "MCP server configuration pages now take into account whether the Agent Tools feature is available"
 - [#7546 [Payables Agent] Agent-driven line matching](../../../../changes/bcapps/7546.md) (code change): "Adds agent-driven line matching to the Payables Agent"
 - [#8875 [master] SOA: Bugbash for releases 28.x - Select an existing contact, or create a new one - Use another contact always](../../../../changes/bcapps/8875.md) (code change): "Sales Order Agent by adding a commit before opening the contact selection"
 - [#9310 SOA: Open Item Availability from Agent panel](../../../../changes/bcapps/9310.md) (code change): "The Sales Order Agent can now open the multi-item availability page"
@@ -338,8 +344,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9904 Let the agent see and set vendor posting groups and CIF or NIF](../../../../changes/bcapps/9904.md) (code change): "The payables agent can now see and set vendor posting groups"
 - [#9988 [Expense Agent] Fix Employee subscriber permissions](../../../../changes/bcapps/9988.md) (code change): "Expense Agent Employee event subscribers so they can sync and delete"
 - [#9989 [SOA] Skip Item Selector for exact items without variants](../../../../changes/bcapps/9989.md) (code change): "The Sales Order Agent no longer calls the Item Selector"
+- [#112 Add precision guards for systematic agent false-positive patterns](../../../../changes/bcquality/112.md) (code change): "Add precision guards for systematic agent false-positive patterns"
+- [#137 Add community guidance and review support for Business Central agents](../../../../changes/bcquality/137.md) (code change): "Business Central agent developers gain 20 community-authored guidance rules covering agent registration"
 - [#176 Complete partner contribution and knowledge consumption guides](../../../../changes/bcquality/176.md) (code change): "consuming skills in custom agents, with clarifications on metadata, integration"
 - [#222 Add cited knowledge consultation skill for Business Central](../../../../changes/bcquality/222.md) (code change): "A new knowledge consultation skill allows AL development agents to request guidance on Business Central solutions"
+- [#231 al-agents-review: derive the target BC version from app.json](../../../../changes/bcquality/231.md) (code change): "al-agents-review skill now derives the target Business Central version from app.json"
 - [#295 Add AL review guidance for inventory and warehouse flows](../../../../changes/bcquality/295.md) (code change): "Add AL review guidance for inventory and warehouse flows"
 - [#296 Add AL review guidance for sales, purchasing, and pricing](../../../../changes/bcquality/296.md) (code change): "Add AL review guidance for sales, purchasing, and pricing"
 - [#300 Complete the AL feature design maps and cross-domain links](../../../../changes/bcquality/300.md) (code change): "Complete the AL feature design maps and cross-domain links"
@@ -348,9 +357,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: debugging agent sessions.](../../../../posts/demiliani-com/12644.md) (community post): "AL Language extension runtime 17.0 introduces debugging support for agent sessions in Business Central"
 - [Dynamics 365 Business Central: new model choice in Agent definition.](../../../../posts/demiliani-com/13814.md) (community post): "new Agent codeunit methods: SetModelId, SetModelIdToAuto, GetModelId"
 - [Copilots and agents for Dynamics 365 Business Central: our new book is out!](../../../../posts/demiliani-com/17529.md) (community post): "covering copilots, agents, and various implementation approaches using AL"
-- [Copilots & Agents for BC #9: The conference is over. The learning isn’t.](../../../../posts/demiliani-com/17940.md) (community post): "Sequential agent orchestration uses a RAG agent to retrieve and answer, then a summary agent"
+- [Copilots & Agents for BC #9: The conference is over. The learning isn’t.](../../../../posts/demiliani-com/17940.md) (community post): "Sequential orchestration: a RAG agent writes the detailed answer, then a Summary Agent condenses it"
 - [Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It](../../../../posts/katson-com/5614.md) (community post): "Production agents require AL implementation for versioning and upgrades"
 - [Designing Agents for Business Central](../../../../posts/kauffmann-nl/8436.md) (community post): "Production agents require manual conversion to AL code"
+- [Finding the Mistakes Is How You Learn AI](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-finding-mistakes-is-how-you-learn-ai--b9d0d3ec19.md) (community post): "Learning to use AI agents effectively requires actively looking for and analyzing their mistakes"
 - [Business Central 29: What’s New in the MCP Server?](../../../../posts/thinkaboutit-be/8400.md) (community post): "AI agents dynamically construct and execute AL queries to analyze data across multiple tables"
 - [Business Central 2026 release wave 1 (BC28): New template for getting started with creating agents](../../../../posts/yzhums-com/71363.md) (community post): "Agent template to the AL: New Project command in VS Code"
 - [Getting Started With Agent Testing: How to Write Agent Evals in AL (Part 2)](../../../../videos/aNRzlbxVPWE.md) (video): "Agent evaluation; logging and validation"

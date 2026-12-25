@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:16:25.040Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -281,6 +281,7 @@ links:
     - change/bcapps/11157
     - change/bcapps/12293
     - change/bcapps/12541
+    - change/bcapps/12632
     - change/bcapps/13201
     - change/bcapps/13331
     - change/bcapps/14508
@@ -403,7 +404,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11157 [main] Bug 647991 Assembly-to-Order Item Incorrectly Blocks Shipment of Unrelated Sales Order Line](../../../changes/bcapps/11157.md) (code change): "Posting inventory picks for non-ATO lines no longer fails due to pending warehouse"
 - [#12293 Remove CLEAN27 from Warehouse](../../../changes/bcapps/12293.md) (code change): "Removes code guarded by CLEAN27 from warehouse codeunits"
 - [#12541 Preserve transfer line UOM when toggling Direct Transfer](../../../changes/bcapps/12541.md) (code change): "Preserve transfer line UOM when toggling Direct Transfer"
-- [#13201 [main] Bug 592028 Retention policy fails: Bin Mandatory must be equal to 'No' in Location. Current value is 'Yes'.](../../../changes/bcapps/13201.md) (code change): "Bin Mandatory must be equal to 'No' in Location; Posted Invt. Pick Header and Posted Invt. Put-away Header"
+- [#12632 Retire XML DOM Management: Warehouse ADCS (native XML)](../../../changes/bcapps/12632.md) (code change): "Warehouse ADCS migrates from DotNet XML to native AL XML types"
+- [#13201 [main] Bug 592028 Retention policy fails: Bin Mandatory must be equal to 'No' in Location. Current value is 'Yes'.](../../../changes/bcapps/13201.md) (code change): "Retention policy now works correctly with posted inventory documents"
 - [#13331 [Main]-Warehouse Picks Creating Incorrect Line Splitting final pick.](../../../changes/bcapps/13331.md) (code change): "Fixed lot quantity calculation in FEFO picking to respect unit of measure constraints"
 - [#14508 [29.x]-Warehouse Picks Creating Incorrect Line Splitting final pick.](../../../changes/bcapps/14508.md) (code change): "preventing incorrect line splitting and shipment shortages"
 - [#14701 [29x] Warehouse pick fails with "Nothing to handle" when an earlier unshipped pick uses a non-default shipment bin-](../../../changes/bcapps/14701.md) (code change): "Warehouse pick fails with Nothing to handle when an earlier unshipped pick uses a non-default shipment bin"

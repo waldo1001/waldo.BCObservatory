@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-25T00:47:23.464Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -93,6 +93,9 @@ links:
     - change/bcapps/15206
     - change/bcapps/15321
     - change/bcapps/15374
+    - change/bcapps/15380
+    - change/bcapps/15699
+    - change/bcapps/8967
 learn_toc_path:
   - Copilot and agent capabilities
   - Manage Copilot and agent capabilities
@@ -160,6 +163,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15206 [Agent] Uptake platform consumption summaries and quota APIs](../../../changes/bcapps/15206.md) (code change): "Agent consumption tracking adopts the platform's V2 APIs for summaries and quotas"
 - [#15321 Payables Agent review parity: feedback on agent-created purchase documents, V2 cues and review instructions](../../../changes/bcapps/15321.md) (code change): "Purchase Invoice and Purchase Credit Memo pages now display feedback actions for documents created by the Payables Agent"
 - [#15374 [SOA] Fix incoming email contact warnings and sender display](../../../changes/bcapps/15374.md) (code change): "Sales Order Agent incoming email review page now displays senders correctly"
+- [#15380 Show readable troubleshooting report conversations](../../../changes/bcapps/15380.md) (code change): "Troubleshooting Session card now displays saved AI conversations as readable text with questions, answers"
+- [#15699 Fix AI consumption navigation, totals and permission coverage](../../../changes/bcapps/15699.md) (code change): "AI Consumption page and both agent-consumption pages"
+- [#8967 Ability to archive agents](../../../changes/bcapps/8967.md) (code change): "Agents can now be archived by admins from the Agent List"
 - [Agents in Business Central – part 4 – troubleshooting](../../../posts/bertverbeek-nl/1263.md) (community post): "troubleshoot Business Central agents when they don't behave as expected"
 - [BC Friday Tips #45 Hide Agents Icon](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-45-hide-agents-icon--83847372e0.md) (community post): "You can hide the Agents icon by going to Copilot & agent capabilities and deactivating Agents"
 - [Business Central 2025 wave 2 (BC27): Understand how each Copilot and agent capability is billed (Billing Type)](../../../posts/yzhums-com/67462.md) (community post): "Billing Type column on the Copilot and Agent Capabilities page"
