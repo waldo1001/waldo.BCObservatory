@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15788",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[main] Reset inherited operational fields when copying items",
+  "url": "https://github.com/microsoft/BCApps/pull/15788",
+  "published_at": "2026-12-24T16:50:09Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-25T00:11:47.195Z"
+    },
+    "fetched": {
+      "at": "2026-12-25T00:12:12.859Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-25T00:12:22.648Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003432
+    },
+    "linked": {
+      "at": "2026-12-25T00:12:22.895Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-25T00:12:22.900Z",
+      "path": "content/changes/bcapps/15788.md"
+    }
+  },
+  "input_hash": "58b5e608f9775b0bf5d2ea4bfa5c90b48ed44754:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15788,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "58b5e608f9775b0bf5d2ea4bfa5c90b48ed44754",
+    "author": "JakovljevicDusan",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "reset inherited operational fields when copying items"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "23ef4779293984cf8bea2c92b2547ffff013118a91f1c98db69fdd2832aaf7cb"
+}

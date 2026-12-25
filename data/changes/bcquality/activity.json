@@ -1,6 +1,19 @@
 {
   "open": [
     {
+      "number": 330,
+      "title": "knowledge(subscription-billing): contract invoices are priced from the billing line's Unit Price, not its Amount",
+      "url": "https://github.com/microsoft/BCQuality/pull/330",
+      "base": "main",
+      "major": null,
+      "author": "davidcelekli",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-24T03:43:30Z",
+      "updated_at": "2026-12-24T03:43:31Z",
+      "community_contribution": false
+    },
+    {
       "number": 329,
       "title": "Check the emitted event ID when querying Session.LogMessage traces",
       "url": "https://github.com/microsoft/BCQuality/pull/329",

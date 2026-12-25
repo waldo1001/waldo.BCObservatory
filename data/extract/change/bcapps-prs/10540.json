@@ -1,0 +1,35 @@
+{
+  "item_id": "change/bcapps-prs/10540",
+  "number": 10540,
+  "title": "[Extensibility Request] issue 29518: make document logo position extensible",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales",
+    "development",
+    "platform",
+    "sustainability"
+  ],
+  "summary": "A new extensible enum converts the logo position field in Sales & Receivables Setup from a fixed option to support additional company logo placements on sales documents across all localization layers.",
+  "key_points": [
+    "New Logo Position on Documents enum created with existing positions and assignment compatibility",
+    "Sales & Receivables Setup field changed from Option type to the new extensible enum",
+    "Existing persisted ordinals retained for backward compatibility",
+    "Updates applied across W1 and all localization layers (ES, FR, NA, NO, etc.)",
+    "Format Document codeunit extended to use the new enum"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales"
+  ],
+  "quote": "Extensions need to support additional company logo placements on sales documents",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005383,
+    "changes_in_call": 1
+  }
+}

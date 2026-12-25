@@ -6,19 +6,19 @@
   "title": "StefanMaron/MSDyn365BC.Sandbox.Code.History w1-28 (BC28)",
   "url": "https://github.com/StefanMaron/MSDyn365BC.Sandbox.Code.History/tree/w1-28",
   "published_at": null,
-  "state": "stale",
+  "state": "extracted",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-12-21T00:13:04.870Z",
-      "commit": "a6ed6d4ea18288544a46e4f224b8cb768792ec66",
+      "at": "2026-12-25T00:12:16.563Z",
+      "commit": "733b443fa3078c8a8f739fe282f3373b313ba22c",
       "branch": "w1-28"
     },
     "extracted": {
-      "at": "2026-12-21T00:16:50.598Z",
-      "commit": "a6ed6d4ea18288544a46e4f224b8cb768792ec66",
+      "at": "2026-12-25T00:15:53.513Z",
+      "commit": "733b443fa3078c8a8f739fe282f3373b313ba22c",
       "w1_objects": 9419,
       "app_objects": 0,
       "test_objects": 2069,
@@ -53,15 +53,15 @@
       "at": "2026-12-21T00:37:23.080Z"
     }
   },
-  "input_hash": "22f6464d0c481cc4abe54991efa6c84d15c18cd6:x5:c007a153a",
+  "input_hash": "733b443fa3078c8a8f739fe282f3373b313ba22c:x5:c007a153a",
   "attempts": 0,
   "flags": [],
   "meta": {
     "major": "28",
     "branch": "w1-28",
-    "sha": "22f6464d0c481cc4abe54991efa6c84d15c18cd6"
+    "sha": "733b443fa3078c8a8f739fe282f3373b313ba22c"
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "392124dcc1c1e9864ac795fd0bd44b6942022f8139461605895b4be4fca0ad18"
+  "output_hash": "733b443fa3078c8a8f739fe282f3373b313ba22c"
 }

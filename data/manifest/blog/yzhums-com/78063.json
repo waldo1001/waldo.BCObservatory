@@ -1,0 +1,45 @@
+{
+  "id": "blog/yzhums-com/78063",
+  "pillar": "blog",
+  "source": "yzhums-com",
+  "tier": "community",
+  "title": "My Dynamics 365 Community life in 2026",
+  "url": "https://yzhums.com/78063/",
+  "published_at": "2026-12-24T02:02:17.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-25T00:11:47.195Z"
+    },
+    "fetched": {
+      "at": "2026-12-25T00:12:12.172Z",
+      "path": "vault:posts/yzhums-com/78063.md",
+      "words": 455
+    },
+    "extracted": {
+      "at": "2026-12-25T00:12:21.803Z",
+      "prompt": "extract-post@1",
+      "quotes": 1,
+      "trimmed": 0,
+      "cost_usd": 0.004994
+    },
+    "summarized": {
+      "at": "2026-12-25T00:12:21.804Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-25T00:12:21.805Z"
+    },
+    "published": {
+      "at": "2026-12-25T00:12:21.983Z",
+      "path": "content/posts/yzhums-com/78063.md"
+    }
+  },
+  "input_hash": "2026-12-24T02:05:59.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "3cc93e277f9ee7424252a3d84eaa78182e77c2b3d66b1d40409f5c31216db2b7"
+}

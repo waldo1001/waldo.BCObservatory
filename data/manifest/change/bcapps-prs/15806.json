@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15806",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[MAIN] GST e-invoicing (IRN) not supported for RCM self-invoices (RCMDOM/RCMIMP) Required by Notification 04/2026-CT from 1 Jan 2027",
+  "url": "https://github.com/microsoft/BCApps/pull/15806",
+  "published_at": "2026-12-24T21:37:07Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-25T00:11:47.195Z"
+    },
+    "fetched": {
+      "at": "2026-12-25T00:12:12.563Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 5,
+      "objects": 3,
+      "unjoined": 2
+    },
+    "extracted": {
+      "at": "2026-12-25T00:12:22.334Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.004032
+    },
+    "linked": {
+      "at": "2026-12-25T00:12:22.629Z",
+      "objects": 3,
+      "unjoined": 2,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-25T00:12:22.643Z",
+      "path": "content/changes/bcapps/15806.md"
+    }
+  },
+  "input_hash": "4e34da73bfe40f82a36cb9d0010b3f9df00817c2:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15806,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "4e34da73bfe40f82a36cb9d0010b3f9df00817c2",
+    "author": "Shikhverma",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "gst e invoicing irn not supported for rcm self invoices rcmdom rcmimp required by notification 04 2026 ct from 1 jan 2027"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "a85e2f0f258ae2ebdbdc27432cf6ccb33b3e70f02097c9fd9569ba2b887a1b41"
+}

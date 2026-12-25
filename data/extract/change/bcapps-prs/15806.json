@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/15806",
+  "number": 15806,
+  "title": "[MAIN] GST e-invoicing (IRN) not supported for RCM self-invoices (RCMDOM/RCMIMP) Required by Notification 04/2026-CT from 1 Jan 2027",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "purchasing",
+    "finance"
+  ],
+  "summary": "GST e-invoicing (IRN) now supports RCM self-invoices with response import, QR code display, and cancellation handling for Indian localization compliance.",
+  "key_points": [
+    "Added response import fields to store IRN acknowledgements and signed QR payloads for RCM self-invoices",
+    "Implemented JSON validation for e-invoice responses to ensure proper IRN acknowledgement processing",
+    "Added QR code display factbox to show e-invoice details on posted purchase invoices",
+    "Provided cancellation action with reason selection and JSON export for RCM invoice management",
+    "Addresses Notification 04/2026-CT compliance requirement effective from 1 January 2027"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "Adds purchase e-invoice response import and cancellation support for RCM self-invoices.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004032,
+    "changes_in_call": 1
+  }
+}

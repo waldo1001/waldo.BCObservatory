@@ -1,0 +1,62 @@
+{
+  "id": "change/bcapps-prs/10540",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Extensibility Request] issue 29518: make document logo position extensible",
+  "url": "https://github.com/microsoft/BCApps/pull/10540",
+  "published_at": "2026-12-24T12:52:33Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-25T00:11:47.195Z"
+    },
+    "fetched": {
+      "at": "2026-12-25T00:12:13.644Z",
+      "change_class": "code",
+      "files": 42,
+      "al": 41,
+      "objects": 33,
+      "unjoined": 8
+    },
+    "extracted": {
+      "at": "2026-12-25T00:12:21.987Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.005383
+    },
+    "linked": {
+      "at": "2026-12-25T00:12:22.314Z",
+      "objects": 33,
+      "unjoined": 8,
+      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"
+    },
+    "published": {
+      "at": "2026-12-25T00:12:22.329Z",
+      "path": "content/changes/bcapps/10540.md"
+    }
+  },
+  "input_hash": "9ddb129ff7cb1aab3817aeccce3d5f964cbb8983:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 10540,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "9ddb129ff7cb1aab3817aeccce3d5f964cbb8983",
+    "author": "AleksandricMarko",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM",
+      "enum-request"
+    ],
+    "community_contribution": false,
+    "title_key": "extensibility request issue 29518 make document logo position extensible"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "9f3e8b023099ca40feb24248b38bfeccbd1c94498019d8fb7c3f03702f6d6462"
+}

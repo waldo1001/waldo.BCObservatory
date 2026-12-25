@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15788",
+  "number": 15788,
+  "title": "[main] Reset inherited operational fields when copying items",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Copy Item now resets operational fields that should not transfer to a newly created item, including low-level code, online cost adjustment setting, and application worksheet lock.",
+  "key_points": [
+    "Low-Level Code resets to 0 regardless of BOM Components selection",
+    "Allow Online Adjustment is set to true for new items",
+    "Application Worksheet User ID is cleared",
+    "All three modification timestamps are refreshed",
+    "Existing resets of Created From Nonstock Item and Cost is Adjusted are preserved"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory"
+  ],
+  "quote": "Copy Item currently inherits operational fields that should not carry over to a newly created item.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003432,
+    "changes_in_call": 1
+  }
+}

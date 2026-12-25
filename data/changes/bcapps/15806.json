@@ -1,0 +1,125 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15806,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15806",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-24T21:37:07Z",
+  "merge_commit_sha": "4e34da73bfe40f82a36cb9d0010b3f9df00817c2",
+  "author": "Shikhverma",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[MAIN] GST e-invoicing (IRN) not supported for RCM self-invoices (RCMDOM/RCMIMP) Required by Notification 04/2026-CT from 1 Jan 2027",
+  "body_hash": "afd80042e3e8d044b4e82276896ba3dac9ca8009829fe23bf08b85473e4aebb4",
+  "fixes_issues": [],
+  "work_items": [
+    666718
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/IN/INGST/app/GSTPurchase/src/Codeunit/GSTPurchaseSubscribers.codeunit.al",
+      "status": "modified",
+      "additions": 185,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/IN/INGST/app/GSTPurchase/src/Page/PurchInvoiceCancelDialog.Page.al",
+      "status": "added",
+      "additions": 34,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/IN/INGST/app/GSTPurchase/src/Page/PurchInvoiceQRCode.Page.al",
+      "status": "added",
+      "additions": 28,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/IN/INGST/app/GSTPurchase/src/PageExtension/GSTPostedPurchInvoiceExt.PageExt.al",
+      "status": "modified",
+      "additions": 75,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/IN/INGST/app/GSTPurchase/src/tableextension/GSTPurchInvHeaderExt.TableExt.al",
+      "status": "modified",
+      "additions": 43,
+      "deletions": 0,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "additions": 365,
+    "deletions": 3,
+    "al": 5
+  },
+  "join": {
+    "major": "30",
+    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "objects": [
+      {
+        "path": "src/Apps/IN/INGST/app/GSTPurchase/src/Codeunit/GSTPurchaseSubscribers.codeunit.al",
+        "status": "modified",
+        "key": "codeunit/18080",
+        "type": "codeunit",
+        "id": 18080,
+        "name": "GST Purchase Subscribers",
+        "app": "INGST",
+        "cc": "in",
+        "page": "codeunit/18080-in"
+      },
+      {
+        "path": "src/Apps/IN/INGST/app/GSTPurchase/src/PageExtension/GSTPostedPurchInvoiceExt.PageExt.al",
+        "status": "modified",
+        "key": "pageextension/18081",
+        "type": "pageextension",
+        "id": 18081,
+        "name": "GST Posted Purch. Invoice Ext",
+        "app": "INGST",
+        "cc": "in",
+        "page": "pageextension/18081-in"
+      },
+      {
+        "path": "src/Apps/IN/INGST/app/GSTPurchase/src/tableextension/GSTPurchInvHeaderExt.TableExt.al",
+        "status": "modified",
+        "key": "tableextension/18088",
+        "type": "tableextension",
+        "id": 18088,
+        "name": "GST Purch. Inv. Header Ext.",
+        "app": "INGST",
+        "cc": "in",
+        "page": "tableextension/18088-in"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Apps/IN/INGST/app/GSTPurchase/src/Page/PurchInvoiceCancelDialog.Page.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/IN/INGST/app/GSTPurchase/src/Page/PurchInvoiceQRCode.Page.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "purchasing",
+    "finance"
+  ],
+  "apps": [
+    "INGST"
+  ]
+}

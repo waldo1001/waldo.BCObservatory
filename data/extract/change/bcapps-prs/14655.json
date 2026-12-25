@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14655",
+  "number": 14655,
+  "title": "Bug 654802: [Subcontracting] Changing worksheet vendor replaces the production location and leaves the routing subcontractor unchanged",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "Preserves the production receiving location when changing the worksheet vendor, with an optional confirmation to update the linked production operation. Adds safeguards for component supplier associations, WIP tracking, and partial posting scenarios.",
+  "key_points": [
+    "Worksheet vendor changes no longer automatically update the production location or operation",
+    "Users receive a confirmation dialog to also update the linked production operation",
+    "Enhanced guards prevent conflicting component supplier and location associations",
+    "Improved WIP source attribution and tracking for forward and return transfers",
+    "Comprehensive safeguards for partial posting, missing documents, and parallel operations"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "purchasing"
+  ],
+  "quote": "Preserves the production receiving location when the subcontracting worksheet vendor changes.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005375,
+    "changes_in_call": 1
+  }
+}
