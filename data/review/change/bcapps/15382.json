@@ -1,0 +1,24 @@
+{
+  "item_id": "change/bcapps-prs/15382",
+  "input_hash": "ed18b94b55d8dd60181b2d58706912e959aeee9d8b6e0749a7b3e9deec2afc20",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-26T00:39:34.913Z",
+  "issues": [
+    "breaking was set to true, but nothing given supports it. The fields are new, the existing CalculatePerDiemForSingleDay overload is kept and treats the trip as UTC, OnAfterCalculatePerDiemForSingleDay is unchanged, and no upgrade is needed.",
+    "Key point 5 overstates the defaulting. A blank time zone takes the user's My Settings time zone only when a start or end date-time is first entered on the pages. API calls get no default, and a stored blank Start Time Zone means UTC.",
+    "The summary, the change kind (feature) and behavior_change=true are supported by the description."
+  ],
+  "applied": [
+    "key points rewritten",
+    "breaking false"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.064272,
+    "changes_in_call": 1
+  }
+}

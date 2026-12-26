@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.961Z"
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -124,6 +124,7 @@ links:
     - post/olofsimren-com/4044
   guidelines: []
   changes:
+    - change/bcapps/12291
     - change/bcapps/12322
     - change/bcapps/13056
     - change/bcapps/13104
@@ -132,8 +133,8 @@ links:
     - change/bcapps/13261
     - change/bcapps/13325
     - change/bcapps/13427
+    - change/bcapps/13428
     - change/bcapps/13560
-    - change/bcapps/14219
 learn_toc_path:
   - Business functionality
   - Quality management
@@ -204,16 +205,17 @@ Once an inspection is finished, "Block or unblock lots" and "Process items that 
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#12322 [QM] Destination bin code is now visible and usable for the user](../../../changes/bcapps/12322.md) (code change): "destination bin code is now visible and usable for the user"
-- [#13056 [QM] Tracking specification quantity now is used properly](../../../changes/bcapps/13056.md) (code change): "Quality Management now uses the tracking specification quantity properly in its receiving integration"
-- [#13104 update tests and enable them](../../../changes/bcapps/13104.md) (code change): "Disabled Quality Management result condition tests are re-enabled"
-- [#13111 [Backport 29.x] #11046: [Extensibility Request] issue 10889: expose large text modal helper](../../../changes/bcapps/13111.md) (code change): "large text modal helper on page 20441 Qlty. Edit Large Text in Quality Management"
+- [#12291 [Quality Management] Pass the single tracking record and clear the right filter in the purchase receipt subscriber](../../../changes/bcapps/12291.md) (code change): "Quality Management purchase receipt subscriber. Filter cleanup now clears Quantity Handled"
+- [#12322 [QM] Destination bin code is now visible and usable for the user](../../../changes/bcapps/12322.md) (code change): "Quality Management now allows users to select and use destination bin codes"
+- [#13056 [QM] Tracking specification quantity now is used properly](../../../changes/bcapps/13056.md) (code change): "Quality Management now uses the tracking specification quantity properly"
+- [#13104 update tests and enable them](../../../changes/bcapps/13104.md) (code change): "Quality Management result condition tests are re-enabled and updated"
+- [#13111 [Backport 29.x] #11046: [Extensibility Request] issue 10889: expose large text modal helper](../../../changes/bcapps/13111.md) (code change): "large text modal helper on page 20441 Qlty. Edit Large Text in Quality Management is exposed"
 - [#13200 [Backport 29.x] Batch SCM extensibility requests](../../../changes/bcapps/13200.md) (code change): "Quality Management generation rules and result evaluation"
 - [#13261 [Backport 29.x] [Extensibility Request] [SCM] 2026-10-26](../../../changes/bcapps/13261.md) (code change): "Modifies Qlty. Result Condition Mgmt. and Qlty. Filter Helpers in Quality Management"
-- [#13325 [Quality Management] Certificate of analysis shows now full name instead of the ID.](../../../changes/bcapps/13325.md) (code change): "Certificate of Analysis, General Purpose Inspection and Non-Conformance reports now show a full name"
+- [#13325 [Quality Management] Certificate of analysis shows now full name instead of the ID.](../../../changes/bcapps/13325.md) (code change): "Quality Management Certificate of Analysis, General Purpose Inspection and Non-Conformance reports"
 - [#13427 [Quality Management] Confirm before finishing on Create Re-inspection](../../../changes/bcapps/13427.md) (code change): "Quality inspections now ask for confirmation before finishing when creating a re-inspection"
-- [#13560 [QM] Move Inventory: allow destination location for non-directed item](../../../changes/bcapps/13560.md) (code change): "Quality Management Move Inventory report now allows a destination location to be set"
-- [#14219 [QM] Copy template doesn't ignore target description anymore](../../../changes/bcapps/14219.md) (code change): "The Qlty. Inspection Copy Template report (20402) in Quality Management no longer ignores"
+- [#13428 [Quality Management] Keep Sample Size and Pass/Fail Quantity within Quantity (Base)](../../../changes/bcapps/13428.md) (code change): "Quality Management inspections now enforce that Sample Size and Pass/Fail Quantity cannot exceed Quantity"
+- [#13560 [QM] Move Inventory: allow destination location for non-directed item](../../../changes/bcapps/13560.md) (code change): "Quality Management Move Inventory report now allows a destination location"
 - [Quality Management in Business Central Version 28](../../../posts/olofsimren-com/3696.md) (community post): "native Quality Management module for inspecting goods at purchase receipt"
 - [Business Central Case Study: Scaling Specialty Chemical Manufacturing at EFC Gases & Advanced Materials](../../../posts/olofsimren-com/4044.md) (community post): "Business Central was integrated with EFC's quality management software so that lot history"
 - [Introducing: Quality Management (2026 release wave 1)](../../../videos/m8-7-JKq4dc.md) (video): "quality inspection; item tracking; non-compliant items; test results; automatic triggering; inspection blocking"

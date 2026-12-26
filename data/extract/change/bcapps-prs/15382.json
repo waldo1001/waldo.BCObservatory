@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15382",
+  "number": 15382,
+  "title": "[Expense Agent] Trip time zones for travel requests and per diem",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Expense management now tracks trip time zones separately for start and end dates, ensuring per diem calculations and travel times use the traveler's local calendar days instead of depending on the session user's time zone.",
+  "key_points": [
+    "New Start Time Zone and End Time Zone fields (Windows time zone IDs) on travel requests, expenses, expense report lines and posted expense report lines",
+    "Per diem days, amounts and Expense Date now use the traveler's local calendar days, including daylight saving time; a blank start time zone means UTC and a blank end time zone means the start time zone",
+    "startTimeZone and endTimeZone are exposed on the travelRequests, spendRequests, expenses, expenseReportLines and postedExpenseReportLines APIs",
+    "New Expense Capability value 18 PerDiemTimeZones, always enabled",
+    "Pages show time zones by display name with an assist-edit lookup and default a blank time zone to the user's My Settings time zone when a date-time is first entered; the APIs apply no default"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": "A trip now carries its own time zones, and per diem uses the traveler's local calendar days.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.010784,
+    "changes_in_call": 1
+  }
+}

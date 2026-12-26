@@ -3,8 +3,9 @@
 > Business Central blog posts as derived evidence: summary, key points, short verbatim quotes, objects as named, link to the original.
 > Tier community. Frontmatter: schemas/frontmatter.post.json.
 
-1235 posts, newest first.
+1236 posts, newest first.
 
+- [Copilot in Dynamics 365 Business Central: no more an halfway experience.](demiliani-com/17959.md): Dynamics 365 Business Central version 29 replaces the proprietary Chat with Copilot with Microsoft Copilot, offering the same conversational experience available across Microsoft 365 but enriched with ERP data and respecting user permissions. The integration enables users to ask questions about business data and work context in a single familiar assistant without switching between applications. (Stefano Demiliani, 2026-12-25)
 - [My Dynamics 365 Community life in 2026](yzhums-com/78063.md): An MVP shares their personal journey and gratitude for participating in the Dynamics 365 Community throughout 2026, highlighting how the forums and expert contributions support both beginners and experienced professionals in finding solutions and learning. (Dynamics 365 Lab - Yun Zhu, 2026-12-24)
 - [Copilots & Agents for BC #9: The conference is over. The learning isn’t.](demiliani-com/17940.md): Post-conference AI agent uses retrieval-augmented generation and Microsoft Agent Framework to search speaker PDFs and answer attendee questions with document citations. The same web app runs in Azure and embeds in Business Central via AL control add-in, keeping the document store separate from BC while allowing internal access. (Stefano Demiliani, 2026-12-23)
 - [📝 Why Changed? Capturing the reason behind a setup change in Business Central](gerardorenteria-blog/15691.md): A custom extension that extends Business Central's change log to capture the reason behind setup field changes. When users modify critical configuration fields through the UI, they are prompted to provide a justification, and all changes with their reasons are stored in an audit history accessible for compliance and troubleshooting. (Gerardo Renteria, 2026-12-23)

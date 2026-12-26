@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:38.666Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -137,7 +137,13 @@ links:
     - change/bcapps/11994
     - change/bcapps/12124
     - change/bcapps/12464
+    - change/bcapps/13012
+    - change/bcapps/13778
+    - change/bcapps/14330
+    - change/bcapps/14421
+    - change/bcapps/9196
     - change/bcapps/9224
+    - change/bcapps/9346
     - change/bcapps/9538
 learn_toc_path:
   - Business functionality
@@ -239,9 +245,15 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11522 [main] [Order Planning] Production copy allows Req. worksheet templates that cannot create production orders](../../../changes/bcapps/11522.md) (code change): "Production order copying in Order Planning now restricts the destination"
 - [#11994 [Master]- [Planning Worksheet] Production Copy to Req. Wksh fails because destination fields are missing](../../../changes/bcapps/11994.md) (code change): "Copying production planning lines to a requisition worksheet through the Carry Out Action"
 - [#12124 Fix default bin assignment when creating purchase orders for drop shipments](../../../changes/bcapps/12124.md) (code change): "default bin assignment for drop shipments when creating purchase orders"
-- [#12464 [Master]-Order Planning Calculate Plan Stops on Blocked Item and Does Not Process Remaining Valid Demand.](../../../changes/bcapps/12464.md) (code change): "Order Planning feature now correctly processes remaining valid demand"
+- [#12464 [Master]-Order Planning Calculate Plan Stops on Blocked Item and Does Not Process Remaining Valid Demand.](../../../changes/bcapps/12464.md) (code change): "Order Planning feature now correctly processes remaining valid demand items"
+- [#13012 [Subcontracting] Assign worksheet suggestions to existing purchase orders](../../../changes/bcapps/13012.md) (code change): "Assign worksheet suggestions to existing purchase orders with filtering and validation"
+- [#13778 []Main[ALL-E] Dimensions of components are incorrectly populated when creating Production Order through Order Planning](../../../changes/bcapps/13778.md) (code change): "ensuring consistent dimension assignment for production order components"
+- [#14330 Bulk accept, clear and reset action messages in planning, requisition and subcontracting worksheets](../../../changes/bcapps/14330.md) (code change): "Planners can now bulk accept, clear, or reset action message acceptances on planning, requisition, and subcontracting worksheets"
+- [#14421 [29x]- Lot-for-Lot accumulation splits supply into multiple requisition lines when Dampener Period and Safety Stock are enabled- #14243](../../../changes/bcapps/14421.md) (code change): "Lot-for-Lot planning no longer incorrectly splits accumulated supply across multiple requisition lines"
+- [#9196 [Master] - What If Impact on Planning and Supply](../../../changes/bcapps/9196.md) (code change): "supply what-if analysis to analyze the negative impact of supply changes on demand"
 - [#9224 [main] GitHub event batch 1746](../../../changes/bcapps/9224.md) (code change): "Calculate Plan - Plan. Wksh. and Whse.-Source - Create Document reports"
-- [#9538 [main]- Requests to Approve: Open Record shows wrong Requisition Worksheet batch after viewing a different batch](../../../changes/bcapps/9538.md) (code change): "Requisition Worksheet batch after viewing a different batch"
+- [#9346 [master]-Cannot delete Project Planning Line due to incorrect reservation entries](../../../changes/bcapps/9346.md) (code change): "Inventory Profile Offsetting codeunit, which is used for planning"
+- [#9538 [main]- Requests to Approve: Open Record shows wrong Requisition Worksheet batch after viewing a different batch](../../../changes/bcapps/9538.md) (code change): "Requisition batch when opened from an approval record"
 - [Approval Workflows for Item Journals and Requisition Worksheets](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-5164599344222477027--9edacb0c44.md) (community post): "requisition worksheets, and planning worksheets can require approval before converting lines"
 - [Create Purchase Orders from Drop Shipments](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7334878023159275001--89079995d0.md) (community post): "Create Purchase Orders action on sales orders; drop shipment lines in order planning calculations"
 - [Approval Workflows in Planning Worksheet](../../../posts/olofsimren-com/3779.md) (community post): "planners carry out planning suggestions and addresses compliance requirements"

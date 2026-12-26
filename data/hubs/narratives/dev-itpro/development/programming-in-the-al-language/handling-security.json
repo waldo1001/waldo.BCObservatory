@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012657
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-26T00:41:07.049Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: 'restricts assignments to debuggable types' copies the ambiguous source wording; the likely meaning is that SecretText values can't be assigned to debuggable types. Consider rewording on a later edit.",
+      "Minor: the overview pairs Isolated Storage, Key Vault and SecretText with storage, retrieval and debugging. That's a fair reading of the sources, not a stated fact."
+    ],
+    "input_hash": "fd39c35f68df82c3512f534eb47f98838a19a8355fd55600a50275843b4f40ec",
+    "cost_usd": 0.042416
   }
 }

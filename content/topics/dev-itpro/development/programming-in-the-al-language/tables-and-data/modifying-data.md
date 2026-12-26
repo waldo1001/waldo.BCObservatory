@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -99,12 +99,11 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/aardvarklabs-blog/2875
     - post/aardvarklabs-blog/4100
     - post/demiliani-com/12267
-    - post/demiliani-com/14031
     - post/duiliotacconi-com/1717
     - post/duiliotacconi-com/1850
-    - post/yzhums-com/61561
     - post/yzhums-com/64898
     - post/yzhums-com/67343
     - post/yzhums-com/76252
@@ -137,7 +136,7 @@ coverage:
   learn: 9
   code: 0
   video: 0
-  blog: 9
+  blog: 8
   guideline: 0
 bc_forms: []
 member_hash: 1242a3f477119c1dd5c8b2c5e078f53fa12519072c5f7804aaef3189aae77595
@@ -201,12 +200,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#264 knowledge(upgrade): clarify DataTransfer defaults and bypass safety](../../../../../changes/bcquality/264.md) (code change): "DataTransfer is preferred for equivalent field initialization and copies at any record count"
 - [#290 Attachment cleanup by document type](../../../../../changes/bcquality/290.md) (code change): "filtering by only table ID and number can inadvertently delete"
 - [#312 knowledge(sales-purchase): posting checks must accept credit documents the system creates](../../../../../changes/bcquality/312.md) (code change): "posting checks that must accept credit memos created by Correct Posted"
+- [Managing Optional Extensions in Business Central AL Code](../../../../../posts/aardvarklabs-blog/2875.md) (community post): "Use RecordRef and FieldRef with field numbers taken from page inspection"
 - [Business Central 29: The New IsDirty() Flag — Finally a Smarter Way to Detect Record Changes](../../../../../posts/aardvarklabs-blog/4100.md) (community post): "IsDirty() returns true if a record has changed since being loaded"
 - [Dynamics 365 Business Central: finally we’ll have TRUNCATE table in SaaS.](../../../../../posts/demiliani-com/12267.md) (community post): "Rec.Truncate AL method to enable efficient bulk deletion of table rows"
-- [Dynamics 365 Business Central: AL transaction isolation levels and cache usage.](../../../../../posts/demiliani-com/14031.md) (community post): "Record.ReadIsolation sets the isolation level for reads on a specific record instance"
 - [LockTimeoutDuration in AL](../../../../../posts/duiliotacconi-com/1717.md) (community post): "AL code can call Database.LockTimeoutDuration to raise or lower the lock timeout"
 - [Rec.Truncate in AL](../../../../../posts/duiliotacconi-com/1850.md) (community post): "Rec.Truncate is a new AL method based on SQL Server TRUNCATE TABLE"
-- [Dynamics 365 Business Central: How to calculate the total (sum) of a column in a table (Four ways)](../../../../../posts/yzhums-com/61561.md) (community post): "CalcSums totals a field using current filters, is fastest with matching SumIndexFields keys"
 - [Dynamics 365 Business Central: How to insert a record with a specified SystemId in AL](../../../../../posts/yzhums-com/64898.md) (community post): "insert a record with a specified SystemId in AL using the Insert method"
 - [Business Central 2025 wave 2 (BC27): Truncating table data with new AL method (procedure Truncate)](../../../../../posts/yzhums-com/67343.md) (community post): "new Rec.Truncate AL method for efficiently deleting large volumes of table data"
 - [Business Central 2026 release wave 2 (BC29): Check records for uncommitted changes (Added the IsDirty property to the Record API)](../../../../../posts/yzhums-com/76252.md) (community post): "IsDirty property to the Record API allowing developers to check whether a record instance has uncommitted changes"

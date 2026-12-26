@@ -7,12 +7,12 @@ tier: official
 language: en
 system: reporting
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-26T00:41:10.077Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -272,7 +272,7 @@ narrative: generated
 
 > Report layouts in Business Central: how to create, assign, and manage Word, Excel, and RDLC/RDL layouts, add barcodes and hyperlinks, define multiple layouts in AL, and build custom renderers. It answers questions about layout design, selection, fonts, and legacy (obsolete) layout procedures.
 
-Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Developing reports](../developing-reports.md) > Report layouts · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Developing reports](../developing-reports.md) > Report layouts · tier official · system reporting · narrative reviewed (checked by Opus)
 
 ## Overview
 

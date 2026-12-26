@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.753Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -316,8 +316,8 @@ links:
     - change/bcapps/12579
     - change/bcapps/13607
     - change/bcapps/13801
+    - change/bcapps/14186
     - change/bcapps/9081
-    - change/bcapps/9582
     - change/bcapps/9774
     - change/bcapps/9777
 learn_toc_path:
@@ -441,8 +441,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12579 [master] Item Age Composition by Quantity and Value report issue](../../../../../changes/bcapps/12579.md) (code change): "Item Age Composition report now displays correct header values"
 - [#13607 [Main][ALL-E] Report 713 "Inventory Custmer Sales" – Excel (data only) export generates one row per Item Ledger Entry with NULL values instead of one aggregated row per Item/Customer combinationInitial commit](../../../../../changes/bcapps/13607.md) (code change): "Report 713 now correctly exports aggregated rows per Item/Customer combination"
 - [#13801 [29.x][ALL-E] Report 713 "Inventory Custmer Sales" – Excel (data only) export generates one row per Item Ledger Entry with NULL values instead of one aggregated row per Item/Customer combination - Copy](../../../../../changes/bcapps/13801.md) (code change): "Report 713 Inventory - Customer Sales no longer emits intermediate rows"
-- [#9081 Bug 637846: Item Age Composition '...before' quantity reflected only last entry](../../../../../changes/bcapps/9081.md) (code change): "Report 5808 now correctly displays item age composition quantities"
-- [#9582 636017 Move Inventory report action tooltips to report objects](../../../../../changes/bcapps/9582.md) (code change): "Report action tooltips for 11 inventory reports are moved from page actions to the report objects themselves"
+- [#14186 [Master]-Production Order - WIP shows different WIP depending on Starting Date after revaluing reversed consumption](../../../../../changes/bcapps/14186.md) (code change): "Fixed the WIP calculation in report 5802 Inventory Valuation - WIP"
+- [#9081 Bug 637846: Item Age Composition '...before' quantity reflected only last entry](../../../../../changes/bcapps/9081.md) (code change): "Report 5808 now correctly displays item age composition quantities across all ledger entries"
 - [#9774 [Extensibility Request] issue 30378: add OnItemVariantOnAfterGetRecordOnBeforePrintOnlyIfSalesCheck event in Item Sales Statistics report](../../../../../changes/bcapps/9774.md) (code change): "Item Sales Statistics report when "Only Items with Sales" and "Breakdown By Variant" are both enabled"
 - [#9777 [Extensibility Request] issue 30377: add OnBeforePrintOnlyIfSalesCheck event in Item Sales Statistics report](../../../../../changes/bcapps/9777.md) (code change): "Item Sales Statistics report now exposes an integration event that allows extensions to override the skip decision"
 - [Business Central 2026 release wave 1 (BC28): Modernizing analytical reports for inventory](../../../../../posts/yzhums-com/71775.md) (community post): "modernizing inventory reports by replacing RDL layouts with Excel and Word formats"

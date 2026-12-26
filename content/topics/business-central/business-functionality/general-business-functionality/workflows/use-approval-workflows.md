@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:22:53.100Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -85,6 +85,7 @@ links:
   videos:
     - video/qZALauRY_So
   posts:
+    - post/demiliani-com/17748
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-5164599344222477027--9edacb0c44
     - post/olofsimren-com/3779
     - post/yzhums-com/71039
@@ -103,7 +104,7 @@ coverage:
   learn: 6
   code: 9
   video: 1
-  blog: 3
+  blog: 4
   guideline: 0
 bc_forms:
   - 654
@@ -162,6 +163,7 @@ Start with "Using approval workflows" for the concepts, then go to "Approve or r
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#8959 Deliverable 638799: Spend Requests in Base App](../../../../../changes/bcapps/8959.md) (code change): "Still incomplete: approvals, an amount check at posting and a report layout are missing"
+- [Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.](../../../../../posts/demiliani-com/17748.md) (community post): "Date changes and line splits always need the buyer's approval"
 - [Approval Workflows for Item Journals and Requisition Worksheets](../../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-5164599344222477027--9edacb0c44.md) (community post): "approval workflows for item journals, requisition worksheets, and planning worksheets"
 - [Approval Workflows in Planning Worksheet](../../../../../posts/olofsimren-com/3779.md) (community post): "approval workflow support to planning, requisition, and subcontracting worksheets"
 - [Business Central 2026 release wave 1 (BC28): Include approvals for requisition worksheets and item journals in your workflows (New standard workflows)](../../../../../posts/yzhums-com/71039.md) (community post): "extends approval workflows to item journals and requisition/planning worksheets"

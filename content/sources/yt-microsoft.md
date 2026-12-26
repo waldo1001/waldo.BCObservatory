@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-25T00:11:47.195Z"
+  at: "2026-12-26T00:11:35.142Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 9ac4704aaf3fd4174ba3aeb9c81a81de415d1e0dea116ac158f5ed930120fb0f
@@ -71,7 +71,6 @@ links:
     - feature/573338
     - feature/573339
     - feature/573340
-    - feature/573341
     - feature/573342
     - feature/573343
     - feature/573344
@@ -849,7 +848,6 @@ Items per quarter, oldest first:
 - [Faster data loading with improved data model for table extensions](../features/573332.md): Service and platform, generally available, GA 2026-10, 1 video
 - [Financial report changes are now always logged](../features/573325.md): Reporting and data analysis, generally available, GA 2026-10, 1 video
 - [Improve purchase order matching in Payables Agent](../features/573380.md): Copilot and agents, generally available, GA 2026-10, 1 video
-- [Keep Shopify connections current](../features/573341.md): Ecommerce, generally available, GA 2026-10, 1 video
 - [Let agents allocate free AL object IDs](../features/573346.md): Development, generally available, GA 2026-10, 1 video
 - [Manage tasks from all agents in dedicated task pane](../features/573363.md): Copilot and agents, generally available, GA 2026-10, 1 video
 - [Match sandbox database configuration to production](../features/574127.md): Governance & Administration, in preview, GA 2027-12, 1 video

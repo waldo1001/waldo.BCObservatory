@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:57.224Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -217,6 +217,7 @@ links:
     - change/bcapps/9122
     - change/bcapps/9123
     - change/bcapps/9177
+    - change/bcapps/9196
     - change/bcapps/9277
     - change/bcapps/9787
     - change/bcapps/9818
@@ -376,6 +377,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9122 Bug 641488: Add "Calendar Entries Available Until" FlowField to Work/Machine Center](../../../../changes/bcapps/9122.md) (code change): "new FlowField called Calendar Entries Available Until has been added to Work Center and Machine Center"
 - [#9123 Bug 641489: Show Next/Previous Operation No. on routing lines when Type = Parallel](../../../../changes/bcapps/9123.md) (code change): "Next Operation No. and Previous Operation No. fields on routing lines"
 - [#9177 [master] - Calculate Calendar reports missing from Work/Machine Center Cards and missing filter fields on request pages](../../../../changes/bcapps/9177.md) (code change): "Calculate Calendar reports are now accessible from Work Center and Machine Center Cards"
+- [#9196 [Master] - What If Impact on Planning and Supply](../../../../changes/bcapps/9196.md) (code change): "New Supply What-If Planning Engine codeunit and a manufacturing-specific engine codeunit"
 - [#9277 Add PRODUCED item template to Contoso Coffee manufacturing demo data](../../../../changes/bcapps/9277.md) (code change): "PRODUCED item template with manufacturing-specific settings like replenishment system, manufacturing policy"
 - [#9787 [Subcontracting] Added actionable notification when a vendor does not have a subcontracting location code](../../../../changes/bcapps/9787.md) (code change): "enabling early detection of missing configuration before downstream"
 - [#9818 [Subcontracting] Added assisted setup guide for initial app configuration](../../../../changes/bcapps/9818.md) (code change): "Added assisted setup guide for initial app configuration"

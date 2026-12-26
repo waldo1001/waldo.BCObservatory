@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-26T00:41:09.092Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -255,7 +255,7 @@ narrative: generated
 
 > Developer tools for Copilot in Business Central: what counts as a Copilot extension, the System.AI module and PromptDialog page type, Azure OpenAI setup, Microsoft-managed AI resources and billing, Help preparation, and a transparency note. It answers planning and setup questions for AL developers building generative AI features.
 
-Path: [Integration with AI](../integration-with-ai.md) > Integrate AI using developer tools for Copilot · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: [Integration with AI](../integration-with-ai.md) > Integrate AI using developer tools for Copilot · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 

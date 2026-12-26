@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.800Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -254,6 +254,7 @@ links:
     - post/yzhums-com/77717
   guidelines: []
   changes:
+    - change/bcapps/10540
     - change/bcapps/12538
     - change/bcapps/13642
 learn_toc_path:
@@ -387,6 +388,7 @@ The subscription billing subtopic covers setup for recurring billing: contract d
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#10540 [Extensibility Request] issue 29518: make document logo position extensible](../../../../changes/bcapps/10540.md) (code change): "Sales & Receivables Setup field changed from Option to the new enum"
 - [#12538 Remove CLEAN27 for Create Item from Item No. setup fields](../../../../changes/bcapps/12538.md) (code change): "Removes CLEAN27 code for the Create Item from Item No. fields in tables 311 and 312"
 - [#13642 Preserve work descriptions on posted sales prepayment documents](../../../../changes/bcapps/13642.md) (code change): "Posting sales prepayment invoices and credit memos now loads the order's Work Description"
 - [Business Central 2025 wave 1 (BC26): Edit price lists in Excel (New sales pricing experience)](../../../../posts/yzhums-com/64277.md) (community post): "Edit in Excel action now available on Sales Price List page"

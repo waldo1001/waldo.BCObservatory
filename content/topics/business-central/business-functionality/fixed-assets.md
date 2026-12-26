@@ -12,7 +12,7 @@ review:
   at: "2026-12-14T00:44:21.066Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -543,7 +543,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13340 [Master]-FA Posting Group is not updated in the Fixed Asset List after being changed on the Fixed Asset Card.](../../../changes/bcapps/13340.md) (code change): "Fixed Asset Card page now properly updates the Fixed Asset List"
 - [#13397 [main] Incorrect depreciation calculation for assets used less than 180 days under Income Tax Act rules](../../../changes/bcapps/13397.md) (code change): "Fixed depreciation calculation for Indian fixed assets used less than 180 days"
 - [#13813 [main] feature 624914 - Refactor depreciation calculation logic to use GetDepreciationCalculationBase for improved clarity and maintainability](../../../changes/bcapps/13813.md) (code change): "Refactor depreciation calculation logic to use GetDepreciationCalculationBase for improved clarity and maintainability"
-- [#9326 [FI] Delocalize Depreciation Differences into a first-party extension](../../../changes/bcapps/9326.md) (code change): "New extension app DepreciationDifferencesFI provides depreciation differences functionality"
+- [#9326 [FI] Delocalize Depreciation Differences into a first-party extension](../../../changes/bcapps/9326.md) (code change): "Finland's Depreciation Differences feature moves from the base application into a first-party extension"
 - [#9662 [Master]-Fixed Asset: Declining-Balance method - wrong calculation when running depreciation](../../../changes/bcapps/9662.md) (code change): "Fixed incorrect depreciation calculation when using the declining-balance method"
 - [#9687 [main] bug 642230 - Enhance FA General Report logic and add tests for Tax Deprec. Group and FA Posting Group handling](../../../changes/bcapps/9687.md) (code change): "Fixed a bug where the FA General Report procedures could clear the FA Posting Group"
 - [Business Central Trivia Recap: October 19–23, 2026](../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-10-business-central-trivia-recap-october-19-23-2026--51cacae81d.md) (community post): "Fixed Assets remained challenging for participants, appearing in bottom three difficulty categories"

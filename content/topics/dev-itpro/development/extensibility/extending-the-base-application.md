@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 8c438475be31a82b5ecc70dd46ca9a719ca65424fa05e1169543a2730c6789d0
@@ -150,6 +150,7 @@ links:
     - post/yzhums-com/74858
   guidelines: []
   changes:
+    - change/bcapps/10540
     - change/bcapps/9067
 learn_toc_path:
   - Development
@@ -199,6 +200,7 @@ Path: [Development](../../development.md) > [Extensibility](../extensibility.md)
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#10540 [Extensibility Request] issue 29518: make document logo position extensible](../../../../changes/bcapps/10540.md) (code change): "Extensions can now add their own logo placements"
 - [#9067 Production Definition Wizard - Implementation](../../../../changes/bcapps/9067.md) (code change): "Event publishers expanded with new parameters and integration points for extension flexibility"
 - [Introducing Nubimancy: Where Fantasy Storytelling Meets Real Business Central Development](../../../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-10-22-introducing-nubimancy-where-fantasy-storytelling-meets-real-busines--aa3832556d.md) (community post): "Five fictional heroes run businesses demonstrating warehouse management, asset lifecycle, project management"
 - [BC Friday Tips #59 Allocation Account Design](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-59-allocation-account-design--edfa12d35b.md) (community post): "Understanding this pattern helps with debugging and implementing similar functionality"

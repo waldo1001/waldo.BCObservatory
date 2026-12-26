@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.833Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -256,12 +256,13 @@ links:
     - change/bcapps/13336
     - change/bcapps/13601
     - change/bcapps/13861
-    - change/bcapps/14134
     - change/bcapps/14575
     - change/bcapps/14676
     - change/bcapps/14783
     - change/bcapps/14830
     - change/bcapps/14849
+    - change/bcapps/15258
+    - change/bcapps/15375
     - change/bcapps/9089
     - change/bcapps/9195
     - change/bcapps/9282
@@ -427,12 +428,13 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13336 [master] Create Reminders fails with "There is no Reminder Line within the filter" when all overdue entries are On Hold (new communication texts)](../../../../changes/bcapps/13336.md) (code change): "Create Reminders fails with "There is no Reminder Line within the filter" when all overdue entries are On Hold"
 - [#13601 Fixes #8840: Fix TryGetDictionaryValueFromKey in Customer Statistics FactBox](../../../../changes/bcapps/13601.md) (code change): "Fixed TryGetDictionaryValueFromKey method in the Customer Statistics FactBox"
 - [#13861 [Master]- Dispute Status – Inconsistent On Hold and Document Synchronization on Vendor Ledger Entries.](../../../../changes/bcapps/13861.md) (code change): "Adds missing dispute status code for on hold and document synchronization"
-- [#14134 [Master]-Cancel Posted Sales Credit Memo requires "Sales Line Disc. Account" in General Posting Setup even when Discount Posting = No Discounts and the document has no discounts-](../../../../changes/bcapps/14134.md) (code change): "Canceling posted sales credit memos no longer requires"
 - [#14575 [Main][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version](../../../../changes/bcapps/14575.md) (code change): "Fixed a bug where sales invoices created from customer subscription contracts incorrectly added VAT"
 - [#14676 [29.x][All-e]Sales Invoice created from Customer Subscription Contract adds VAT/GST on top of the Contract Amount if Customer has Prices Incl. VAT selected in version 29 - Regression.](../../../../changes/bcapps/14676.md) (code change): "Fixed billing calculations for subscription invoices when customers have prices including VAT enabled"
 - [#14783 [Performance] In Customer - Balance to Date report, avoid unnecessary checks of every closed entry in the customer's history](../../../../changes/bcapps/14783.md) (code change): "Customer - Balance to Date report now skips unnecessary checks on closed ledger entries"
 - [#14830 Initialize NoOfDetailedCustomerEntries in OnFindRecord - Fixes #13621](../../../../changes/bcapps/14830.md) (code change): "Customer Ledger Entry FactBox now correctly clears the detailed ledger entries count"
 - [#14849 Reminders: keep Create Reminders Setup filters when one is removed or the dialog is cancelled](../../../../changes/bcapps/14849.md) (code change): "Create Reminders Setup filters when one is removed"
+- [#15258 [Master]-[BCMVP #86] Field not copied to Finance Charge Memo in Finnish Localization](../../../../changes/bcapps/15258.md) (code change): "Finnish localization now copies a field to finance charge memos"
+- [#15375 [29.X]-[BCMVP #86]Field not copied to Finance Charge Memo in Finnish Localization](../../../../changes/bcapps/15375.md) (code change): "Field not copied to Finance Charge Memo in Finnish Localization"
 - [#9089 Merge-ES-Excluded-from-Calculation-to-W1](../../../../changes/bcapps/9089.md) (code change): "Customer, vendor, ledger entry and General Ledger Setup tables change"
 - [#9195 Fix Aged Accounts Receivable (Report 120) performance on large ledger history](../../../../changes/bcapps/9195.md) (code change): "Aged Accounts Receivable report (Report 120) now reads only the four columns"
 - [#9282 [Main]- Description field in the contact history is showing the number of the original unregistered reminder instead of the registered reminder number when using the reminder automation setup.](../../../../changes/bcapps/9282.md) (code change): "Contact history descriptions in reminder automation now display the registered reminder number"

@@ -2,7 +2,7 @@
 id: source/bcapps-prs
 type: source
 title: microsoft/BCApps pull requests
-summary: "microsoft/BCApps pull requests: 1759 code changes in the knowledge base, 2026-07-07 to 2026-12-24, mostly about development, finance, integration."
+summary: "microsoft/BCApps pull requests: 1760 code changes in the knowledge base, 2026-07-07 to 2026-12-24, mostly about development, finance, integration."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-25T00:11:47.195Z"
+  at: "2026-12-26T00:11:35.142Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 5e64f20830464b69e53411c96f43baf47543875c06c3a21c8699f0ffde1504d1
+  input_hash: 1f8aae03eb50369bbcd2f5bd73aee682f74b962e2d06481b33a36038842d027a
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
@@ -1771,6 +1771,7 @@ links:
     - change/bcapps/15430
     - change/bcapps/14156
     - change/bcapps/15472
+    - change/bcapps/15382
     - change/bcapps/13055
     - change/bcapps/15510
     - change/bcapps/15649
@@ -1800,7 +1801,7 @@ url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 1759
+item_count: 1760
 footprint:
   systems:
     - id: development
@@ -1812,18 +1813,18 @@ footprint:
     - id: inventory
       weight: 349
     - id: copilot
-      weight: 326
+      weight: 328
     - id: sales
       weight: 312
   topics:
     - id: bc30
-      weight: 1586
+      weight: 1587
     - id: main
-      weight: 1586
+      weight: 1587
     - id: fix
       weight: 1108
     - id: feature
-      weight: 473
+      weight: 474
     - id: bc29
       weight: 173
     - id: releases/29.x
@@ -1841,26 +1842,26 @@ footprint:
       weight: 38
     - id: page Expense Agent Setup Wizard
       weight: 32
+    - id: table Expense Report Header
+      weight: 28
     - id: codeunit Export XRechnung Document
       weight: 27
     - id: table Expense Agent Setup
       weight: 27
-    - id: table Expense Report Header
-      weight: 27
     - id: table Expense Report Line
-      weight: 26
+      weight: 27
     - id: codeunit Export ZUGFeRD Document
       weight: 25
     - id: page Expense Agent Setup
       weight: 25
     - id: permissionset Expense Management - Objects
+      weight: 25
+    - id: permissionset Expense Agent - Objects
       weight: 24
     - id: table Purchase Line
       weight: 24
-    - id: permissionset Expense Agent - Objects
-      weight: 23
     - id: table Expense
-      weight: 22
+      weight: 23
   features: []
 first_item: "2026-07-07"
 last_item: "2026-12-24"
@@ -1868,7 +1869,7 @@ last_item: "2026-12-24"
 
 # microsoft/BCApps pull requests
 
-> microsoft/BCApps pull requests: 1759 code changes in the knowledge base, 2026-07-07 to 2026-12-24, mostly about development, finance, integration.
+> microsoft/BCApps pull requests: 1760 code changes in the knowledge base, 2026-07-07 to 2026-12-24, mostly about development, finance, integration.
 
 [https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -1876,25 +1877,25 @@ last_item: "2026-12-24"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (689) | bc30 (1586) | codeunit Gen. Jnl.-Post Line (38) |
-| finance (687) | main (1586) | page Expense Agent Setup Wizard (32) |
-| integration (526) | fix (1108) | codeunit Export XRechnung Document (27) |
-| inventory (349) | feature (473) | table Expense Agent Setup (27) |
-| copilot (326) | bc29 (173) | table Expense Report Header (27) |
-| sales (312) | releases/29.x (173) | table Expense Report Line (26) |
+| development (689) | bc30 (1587) | codeunit Gen. Jnl.-Post Line (38) |
+| finance (687) | main (1587) | page Expense Agent Setup Wizard (32) |
+| integration (526) | fix (1108) | table Expense Report Header (28) |
+| inventory (349) | feature (474) | codeunit Export XRechnung Document (27) |
+| copilot (328) | bc29 (173) | table Expense Agent Setup (27) |
+| sales (312) | releases/29.x (173) | table Expense Report Line (27) |
 |  | refactor (83) | codeunit Export ZUGFeRD Document (25) |
 |  | performance (46) | page Expense Agent Setup (25) |
-|  | codeunit gen. jnl.-post line (32) | permissionset Expense Management - Objects (24) |
-|  | other (28) | table Purchase Line (24) |
-|  |  | permissionset Expense Agent - Objects (23) |
-|  |  | table Expense (22) |
+|  | codeunit gen. jnl.-post line (32) | permissionset Expense Management - Objects (25) |
+|  | other (28) | permissionset Expense Agent - Objects (24) |
+|  |  | table Purchase Line (24) |
+|  |  | table Expense (23) |
 
 ## Flight path
 
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 882
-- 2026-Q4: **************************************** 877
+- 2026-Q4: **************************************** 878
 
 ## Most recent
 

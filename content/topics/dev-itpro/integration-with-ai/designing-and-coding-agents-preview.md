@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-26T00:41:06.049Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -220,6 +220,7 @@ links:
     - post/bertverbeek-nl/1272
     - post/bertverbeek-nl/1290
     - post/demiliani-com/17741
+    - post/demiliani-com/17748
     - post/demiliani-com/17867
     - post/demiliani-com/17894
     - post/katson-com/5614
@@ -254,7 +255,7 @@ coverage:
   learn: 23
   code: 0
   video: 9
-  blog: 15
+  blog: 16
   guideline: 0
 bc_forms: []
 member_hash: 2363f50364b2a6e5ec17552aa75d99987877fc7bce7ed791a7189963ccc729d0
@@ -265,7 +266,7 @@ narrative: generated
 
 > Designing and coding agents (preview) covers how to design, prototype, run, and manage custom AI agents in Business Central with the AI development toolkit, and how to move them to AL. It answers questions about instructions, permissions, profiles, tasks, attachments, visibility, export/import, and the Tasks AL API.
 
-Path: [Integration with AI](../integration-with-ai.md) > Designing and coding agents (preview) · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: [Integration with AI](../integration-with-ai.md) > Designing and coding agents (preview) · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -334,6 +335,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Agents in Business Central – part 5 – Creating agent from code](../../../posts/bertverbeek-nl/1272.md) (community post): "explains how to create, configure, and register agents programmatically in Business Central using AL code"
 - [Agents in Business Central – part 6 – The conclusion](../../../posts/bertverbeek-nl/1290.md) (community post): "Agents built directly in Business Central with those created in Copilot Studio"
 - [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../../posts/demiliani-com/17741.md) (community post): "AI agents in BC should solve measurable bottlenecks with clear success metrics"
+- [Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.](../../../posts/demiliani-com/17748.md) (community post): "An always-on agent keeps working without user prompts by reacting to events"
 - [Skills over MCP: shipping agent know-how with your tools.](../../../posts/demiliani-com/17867.md) (community post): "Skills are YAML-frontmattered markdown files paired with references and assets that capture company-specific know-how"
 - [Copilots & Agents for BC #8: who’s in charge here?](../../../posts/demiliani-com/17894.md) (community post): "Azure Logic Apps Agent Loop manages handoffs between multiple specialized agents"
 - [Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It](../../../posts/katson-com/5614.md) (community post): "Custom agents in Business Central execute complex, reasoning-intensive tasks autonomously"

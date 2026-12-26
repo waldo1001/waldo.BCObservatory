@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:18:33.535Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -162,17 +162,19 @@ links:
     - change/bcapps/11144
     - change/bcapps/11309
     - change/bcapps/11906
-    - change/bcapps/12868
+    - change/bcapps/13220
     - change/bcapps/13442
-    - change/bcapps/14186
+    - change/bcapps/14332
     - change/bcapps/14450
-    - change/bcapps/14638
+    - change/bcapps/14658
     - change/bcapps/14803
-    - change/bcapps/9005
+    - change/bcapps/14834
+    - change/bcapps/15204
+    - change/bcapps/15788
     - change/bcapps/9212
     - change/bcapps/9224
+    - change/bcapps/9398
     - change/bcapps/9467
-    - change/bcapps/9531
 learn_toc_path:
   - Business functionality
   - Finance
@@ -264,17 +266,19 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11144 [Master]-Post Inventory Cost to G/L fails when concatenated dimension text exceeds 250 characters](../../../../changes/bcapps/11144.md) (code change): "Post Inventory Cost to G/L no longer fails when the concatenated dimension text is longer"
 - [#11309 [29.X]-Post Inventory Cost to G/L fails when concatenated dimension text exceeds 250 characters](../../../../changes/bcapps/11309.md) (code change): "Post Inventory Cost to G/L report now handles dimension text longer than"
 - [#11906 [Main]-Incident 51000001968459: Issue while creating any import purchase invoice](../../../../changes/bcapps/11906.md) (code change): "Custom Duty is now included in inventory cost for import invoices"
-- [#12868 [29x]-Adjust Cost creates an additional unexpected variance amount due to rounding precision during cost adjustment](../../../../changes/bcapps/12868.md) (code change): "rounding precision issue in the Adjust Cost process that was creating unexpected variance"
+- [#13220 Fix average cost adjustment overflow on same-period transfers](../../../../changes/bcapps/13220.md) (code change): "Skips transfer average-cost recalculation in Item-wide average costing"
 - [#13442 [SCM] Post Inventory Cost to G/L: stop using marks, add clean-up for Post Value Entry to G/L](../../../../changes/bcapps/13442.md) (code change): "Post Inventory Cost to G/L: stop using marks, add clean-up"
-- [#14186 [Master]-Production Order - WIP shows different WIP depending on Starting Date after revaluing reversed consumption](../../../../changes/bcapps/14186.md) (code change): "WIP value no longer depends on the Starting Date used"
-- [#14450 [29.x] Reversed output entry stays uninvoiced (Invoiced Quantity = 0) after reopening a finished production order, causing quantity discrepancy in Inventory Valuation](../../../../changes/bcapps/14450.md) (code change): "removes the quantity discrepancy it caused in Inventory Valuation"
-- [#14638 [29.x]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](../../../../changes/bcapps/14638.md) (code change): "ensures these entries are posted as actual cost with Expected Cost = No"
-- [#14803 [Master]-Adjust Cost - Item Entries fails with "Production Blocked is Output" error when creating a Rounding adjustment for existing output entries](../../../../changes/bcapps/14803.md) (code change): "Adjust Cost - Item Entries fails with Production Blocked is Output error"
-- [#9005 (Bug 641089) Guard Item Ledger/Value Entry No. allocation in Item Jnl.-Post Line with CommitBehavior::Ignore](../../../../changes/bcapps/9005.md) (code change): "Item journal posting now prevents duplicate-key errors in concurrent scenarios"
-- [#9212 Bug 629779: [Inventory] Show a single Export/Import item data action pair on Cost Adjustment and Item Card](../../../../changes/bcapps/9212.md) (code change): "Cost Adjustment and Item Card pages now show a single"
+- [#14332 Bug 660000: [64bit] Overflow in item application entry](../../../../changes/bcapps/14332.md) (code change): "Some variables in the Item Application Entry table were declared as Integer instead of BigInteger"
+- [#14450 [29.x] Reversed output entry stays uninvoiced (Invoiced Quantity = 0) after reopening a finished production order, causing quantity discrepancy in Inventory Valuation](../../../../changes/bcapps/14450.md) (code change): "Reversed output entry stays uninvoiced causing quantity discrepancy in Inventory Valuation"
+- [#14658 Preserve purchase order VAT group in Get Order Lines](../../../../changes/bcapps/14658.md) (code change): "Purchase Invoice Get Order Lines now preserves the VAT product posting group"
+- [#14803 [Master]-Adjust Cost - Item Entries fails with "Production Blocked is Output" error when creating a Rounding adjustment for existing output entries](../../../../changes/bcapps/14803.md) (code change): "Cost adjustment could fail while posting rounding adjustments for existing output entries"
+- [#14834 Inventory: Run Checks logs every item with residual cost for zero inventory](../../../../changes/bcapps/14834.md) (code change): "Cost Adjmt. Signals now correctly logs items with residual cost and zero inventory"
+- [#15204 Raise routing cost events in both production order cost overloads](../../../../changes/bcapps/15204.md) (code change): "Both production order cost calculation overloads now consistently raise routing cost events"
+- [#15788 [main] Reset inherited operational fields when copying items](../../../../changes/bcapps/15788.md) (code change): "Reset inherited operational fields when copying items"
+- [#9212 Bug 629779: [Inventory] Show a single Export/Import item data action pair on Cost Adjustment and Item Card](../../../../changes/bcapps/9212.md) (code change): "Cost Adjustment and Item Card pages now show a single Export/Import action pair"
 - [#9224 [main] GitHub event batch 1746](../../../../changes/bcapps/9224.md) (code change): "Item Jnl.-Post Line codeunit changed in the W1, APAC, CH, ES, IT and RU layers"
-- [#9467 [Extensibility Request] issue 30346: make InsertPostValueEntryToGL public in Item Jnl.-Post Line](../../../../changes/bcapps/9467.md) (code change): "reuse the standard General Ledger posting logic for inventory variances"
-- [#9531 [Master]- Report 152 "Calculate Low Level Code" terminates with error: "Cannot add instance as another with key %1 has already been added." after upgrade to v28.1](../../../../changes/bcapps/9531.md) (code change): "Report 152 "Calculate Low Level Code" terminates with error"
+- [#9398 [Main]Incorrect Cost Amount (Actual) in Value Entries after posting Assembly Process and calulating the assembly standard costsInitial commit](../../../../changes/bcapps/9398.md) (code change): "Incorrect Cost Amount (Actual) in Value Entries after posting Assembly"
+- [#9467 [Extensibility Request] issue 30346: make InsertPostValueEntryToGL public in Item Jnl.-Post Line](../../../../changes/bcapps/9467.md) (code change): "Extensions can now call standard value-entry-to-G/L posting logic"
 - [Reopen Finished Production Orders](../../../../posts/olofsimren-com/3545.md) (community post): "work in progress; inventory adjustment"
 - [Dynamics 365 Business Central – How to post a Sales Credit for an Item without affecting Inventory using an Item Charge](../../../../posts/thedynamicsexplorer-com/10326.md) (community post): "using an Item Charge linked to the original sales shipment"
 - [Dynamics 365 Business Central – Some Considerations when Changing Standard Cost on an Item Card](../../../../posts/thedynamicsexplorer-com/37371.md) (community post): "standard cost on an item card; stock keeping units; cost adjustment; inventory valuation"

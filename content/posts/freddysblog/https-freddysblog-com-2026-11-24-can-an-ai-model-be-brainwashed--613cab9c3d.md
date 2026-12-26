@@ -19,7 +19,7 @@ review:
   at: "2026-11-25T01:04:41.477Z"
   flags: []
 generated:
-  at: "2026-11-25T00:13:20.045Z"
+  at: "2026-12-26T00:11:35.142Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -82,7 +82,7 @@ preview:
   image_h: null
   site_name: Freddys blog
   favicon: https://freddysblog.com/assets/images/site/favicon.png
-  probed_at: "2026-11-25T01:00:46.378Z"
+  probed_at: "2026-12-26T00:35:25.021Z"
 ---
 
 # Can an AI model be brainwashed?

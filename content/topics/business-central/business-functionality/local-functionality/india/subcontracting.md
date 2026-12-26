@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:03:26.437Z"
   flags: []
 generated:
-  at: "2026-10-28T11:04:14.111Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -62,6 +62,7 @@ links:
   guidelines: []
   changes:
     - change/bcapps/11673
+    - change/bcapps/13012
 learn_toc_path:
   - Business functionality
   - Local functionality
@@ -121,5 +122,6 @@ Create GST Liability is used for overdue delivery challans. It filters by vendor
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#11673 #[MAIN]-Not enough inventory available at vendor location for this order](../../../../../changes/bcapps/11673.md) (code change): "India Localization subcontracting receipt now prevents duplicate component consumption"
+- [#13012 [Subcontracting] Assign worksheet suggestions to existing purchase orders](../../../../../changes/bcapps/13012.md) (code change): "Subcontracting worksheet users can now assign suggestions to existing open purchase orders"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

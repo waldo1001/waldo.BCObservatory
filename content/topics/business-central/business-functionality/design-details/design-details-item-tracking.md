@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:34.661Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -118,13 +118,16 @@ links:
     - change/bcapps/13056
     - change/bcapps/13206
     - change/bcapps/13552
-    - change/bcapps/13562
     - change/bcapps/14013
     - change/bcapps/14240
-    - change/bcapps/14281
     - change/bcapps/14506
+    - change/bcapps/14886
+    - change/bcapps/14907
+    - change/bcapps/14981
+    - change/bcapps/14994
     - change/bcapps/15545
     - change/bcapps/8905
+    - change/bcapps/9464
     - change/bcapps/9465
     - change/bcapps/9466
     - change/bcapps/9651
@@ -206,19 +209,22 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10934 [29.x][REPAIR] [ALL-E] Item tracking validation when lot numbers are assigned concerns the warehouse pick level rather than at the sales order level](../../../../changes/bcapps/10934.md) (code change): "Item tracking validation when lot numbers are assigned concerns the warehouse pick level"
 - [#11156 Allow controlled changes to item tracking codes](../../../../changes/bcapps/11156.md) (code change): "Item Tracking Code can be changed on items with posting history when inventory is zero"
 - [#12542 [Main]Incorrect Calculation of Remaining Prod. Order Comp.](../../../../changes/bcapps/12542.md) (code change): "Incorrect calculation of remaining production order component quantities"
-- [#12690 [Master]-You must assign a serial number for item xxx" when trying to reverse Capacity Ledger Entry](../../../../changes/bcapps/12690.md) (code change): "Disabled item tracking for reversing capacity ledger entries that have zero output quantity"
-- [#13056 [QM] Tracking specification quantity now is used properly](../../../../changes/bcapps/13056.md) (code change): "tracking specification quantity now is used properly"
-- [#13206 [29x]- "You must assign a serial number for item xxx" when trying to reverse Capacity Ledger Entry](../../../../changes/bcapps/13206.md) (code change): "serial number assignment, allowing these entries to be reversed"
-- [#13552 [Main]- Warehouse shipment item tracking inherits the source line's stale pick bin on the Transfer and Purchase-Return branches, so a second partial shipment fails with "You cannot select more than 0 units"](../../../../changes/bcapps/13552.md) (code change): "Warehouse shipment item tracking inherits the source line's stale pick bin"
-- [#13562 [29.X]-Production Order Fails to Finish Due to Quantity Rounding Difference Between Component Consumption and Item Tracking Quantity - Copy](../../../../changes/bcapps/13562.md) (code change): "component consumption and the item tracking quantity differ only by rounding"
-- [#14013 [29x]- Warehouse shipment item tracking inherits the source line's stale pick bin on the Transfer and Purchase-Return branches, so a second partial shipment fails with "You cannot select more than 0 units"](../../../../changes/bcapps/14013.md) (code change): "Warehouse shipment item tracking inherits the source line's stale pick bin"
-- [#14240 [Main]-"Cannot match item tracking" when partially posting an Inventory Pick for lot-tracked items with Strict Expiration Posting enabled](../../../../changes/bcapps/14240.md) (code change): "lot-tracked items with Strict Expiration Posting enabled"
-- [#14281 Fix manufacturing enum fallback in item journals](../../../../changes/bcapps/14281.md) (code change): "item tracking validation, recurring journal selection"
-- [#14506 [29.x]-"Cannot match item tracking" when partially posting an Inventory Pick for lot-tracked items with Strict Expiration Posting enabled](../../../../changes/bcapps/14506.md) (code change): "inventory picks for lot-tracked items with Strict Expiration Posting enabled"
+- [#12690 [Master]-You must assign a serial number for item xxx" when trying to reverse Capacity Ledger Entry](../../../../changes/bcapps/12690.md) (code change): "serial-tracked items. Disabled item tracking for reversing capacity"
+- [#13056 [QM] Tracking specification quantity now is used properly](../../../../changes/bcapps/13056.md) (code change): "Quality Management now uses the tracking specification quantity properly in its receiving integration"
+- [#13206 [29x]- "You must assign a serial number for item xxx" when trying to reverse Capacity Ledger Entry](../../../../changes/bcapps/13206.md) (code change): "reversing Capacity Ledger Entry for items requiring serial number assignment"
+- [#13552 [Main]- Warehouse shipment item tracking inherits the source line's stale pick bin on the Transfer and Purchase-Return branches, so a second partial shipment fails with "You cannot select more than 0 units"](../../../../changes/bcapps/13552.md) (code change): "Warehouse shipment item tracking on the Transfer and Purchase-Return branches"
+- [#14013 [29x]- Warehouse shipment item tracking inherits the source line's stale pick bin on the Transfer and Purchase-Return branches, so a second partial shipment fails with "You cannot select more than 0 units"](../../../../changes/bcapps/14013.md) (code change): "Warehouse shipment item tracking on Transfer and Purchase-Return branches no longer inherits stale pick bins"
+- [#14240 [Main]-"Cannot match item tracking" when partially posting an Inventory Pick for lot-tracked items with Strict Expiration Posting enabled](../../../../changes/bcapps/14240.md) (code change): "Partial posting of Inventory Picks split by lot now works correctly"
+- [#14506 [29.x]-"Cannot match item tracking" when partially posting an Inventory Pick for lot-tracked items with Strict Expiration Posting enabled](../../../../changes/bcapps/14506.md) (code change): "Cannot match item tracking when partially posting an Inventory Pick"
+- [#14886 Sales: Reopen only credited item tracking when a corrective credit memo restores the order](../../../../changes/bcapps/14886.md) (code change): "Corrective credit memos now selectively reopen item tracking based on what was actually credited"
+- [#14907 [Item Tracking] Address review feedback on tracking code change validation](../../../../changes/bcapps/14907.md) (code change): "Follow-up fixes to the item tracking code change validation: expiration checks now run only in advanced validation"
+- [#14981 [29.x][ALL-E] [BC 29.1 Regression] Item Tracking Lines on Consumption Journal fails with "Reservation Entry already exists (Entry No. 2147483646, Positive = No)" when an unregistered pick exists for the same item, variant, and location](../../../../changes/bcapps/14981.md) (code change): "Item tracking on consumption journal no longer fails with duplicate reservation entry errors"
+- [#14994 [Main]-Bug 662045-Item Tracking Lines on Consumption Journal fails with "Reservation Entry already exists](../../../../changes/bcapps/14994.md) (code change): "Item tracking lines now show correct availability on consumption journals"
 - [#15545 [Item Tracking] Audit tracking code changes on save with indirect insert permission](../../../../changes/bcapps/15545.md) (code change): "Item tracking code changes are now audited at save time"
 - [#8905 [Master] Different source reference on reservation entries created directly from Job Planning Line and via a warehouse pick.](../../../../changes/bcapps/8905.md) (code change): "source reference on reservation entries created from Job Planning Line"
-- [#9465 [Extensibility Request] issue 30350: add OnBeforeTestFirstApplyItemLedgerEntryTracking event](../../../../changes/bcapps/9465.md) (code change): "A new integration event OnBeforeTestFirstApplyItemLedgerEntryTracking was added to codeunit 22 so extensions can validate item tracking"
-- [#9466 [Extensibility Request] issue 30351: extend OnCheckExpirationDateOnBeforeAssignExpirationDate event](../../../../changes/bcapps/9466.md) (code change): "extend OnCheckExpirationDateOnBeforeAssignExpirationDate event"
+- [#9464 [Extensibility Request] issue 30349: add OnBeforeCheckTrackingIfRequired event to Item Journal Line](../../../../changes/bcapps/9464.md) (code change): "perform custom item tracking validation and raise more meaningful error"
+- [#9465 [Extensibility Request] issue 30350: add OnBeforeTestFirstApplyItemLedgerEntryTracking event](../../../../changes/bcapps/9465.md) (code change): "extensions can validate item tracking and optionally modify the Item Tracking"
+- [#9466 [Extensibility Request] issue 30351: extend OnCheckExpirationDateOnBeforeAssignExpirationDate event](../../../../changes/bcapps/9466.md) (code change): "expiration date assignment logic using the IsHandled pattern"
 - [#9651 [Extensibility Request] issue 30352: add SkipNewExpirationDateCheck to OnCheckExpirationDateOnAfterCalcSumLot](../../../../changes/bcapps/9651.md) (code change): "add SkipNewExpirationDateCheck to OnCheckExpirationDateOnAfterCalcSumLot"
 - [#9754 [Extensibility Request] issue 30380: add OnSplitPostedWhseReceiptLineOnNotFindWhseItemEntryRelation event](../../../../changes/bcapps/9754.md) (code change): "Item Tracking Management, allowing extensions to customize the handling of posted warehouse receipt lines"
 - [#9864 [Extensibility Request] issue 29078: Add OnBeforeTestTransferLine event](../../../../changes/bcapps/9864.md) (code change): "An OnBeforeTestTransferLine integration event was added to the TestTransferLine"

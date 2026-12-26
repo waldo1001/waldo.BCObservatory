@@ -8755,34 +8755,52 @@
       }
     },
     "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie": {
-      "post/aardvarklabs-blog/3348@8ff3d67fd29ae409": {
+      "post/aardvarklabs-blog/3348@39cd2d4d9b47b171": {
         "verdict": "keep",
-        "reason": "It shows how to write a custom permission set in AL that limits an agent to the least access it needs, which is what this section covers.",
-        "at": "2026-10-26T08:20:43.618Z",
+        "reason": "Shows defining and assigning a custom least-privilege permission set in AL for an agent.",
+        "at": "2026-12-26T00:39:02.875Z",
         "v": 2
       },
-      "post/bertverbeek-nl/1252@5813f9b3342cfb72": {
+      "post/yzhums-com/22035@d81559b47c644840": {
         "verdict": "keep",
-        "reason": "It explains how to set up granular permission sets and how an agent's effective permissions are the overlap of its own and the triggering user's, which applies the permission concepts in this section.",
-        "at": "2026-10-26T08:20:43.618Z",
+        "reason": "Explains table data versus table object permissions and how they apply to temporary tables.",
+        "at": "2026-12-26T00:39:02.875Z",
         "v": 2
       },
-      "post/yzhums-com/56521@88ce1ef86e4f82f4": {
+      "post/yzhums-com/64474@688c24eb33469eec": {
         "verdict": "keep",
-        "reason": "One of its two methods leaves Insert, Modify and Delete table data permissions out of a permission set, which belongs to this section.",
-        "at": "2026-10-26T08:20:43.618Z",
+        "reason": "Covers user license plans in AL, which is what entitlements are based on.",
+        "at": "2026-12-26T00:39:02.875Z",
         "v": 2
       },
-      "post/yzhums-com/65999@d5ff6e0becea7ca8": {
+      "post/yzhums-com/65999@dd3d68c39088704a": {
         "verdict": "keep",
-        "reason": "It covers keeping permission sets clean when objects become obsolete, including manual cleanup of permission sets in extensions, which relates to this section.",
-        "at": "2026-10-26T08:20:43.618Z",
+        "reason": "Discusses permission sets that reference obsolete objects and cleaning them up in extensions.",
+        "at": "2026-12-26T00:39:02.875Z",
         "v": 2
       },
-      "post/yzhums-com/69809@e2eb3d7a31d30fdf": {
+      "post/yzhums-com/69809@0d76bb914205a216": {
         "verdict": "keep",
-        "reason": "It explains generating permission set files for AL extensions so users who aren't Super users can reach the new objects, which this section documents directly.",
-        "at": "2026-10-26T08:20:43.618Z",
+        "reason": "Explains that extensions must include permission set objects so non-Super users can access new objects.",
+        "at": "2026-12-26T00:39:02.875Z",
+        "v": 2
+      },
+      "post/yzhums-com/72087@dd0d079df0c376c2": {
+        "verdict": "keep",
+        "reason": "Uses permission exclusions on a system table to control access, a permission set technique.",
+        "at": "2026-12-26T00:39:02.875Z",
+        "v": 2
+      },
+      "video/asSSBl8Cj34@8d2a25e9c8a04718": {
+        "verdict": "drop",
+        "reason": "Covers the admin Import Permission Sets page action, which this developer overview doesn't document.",
+        "at": "2026-12-26T00:39:02.875Z",
+        "v": 2
+      },
+      "video/W_gve2ty7VM@26af681fcc47f4a2": {
+        "verdict": "drop",
+        "reason": "Covers AL-Go for GitHub signing, authentication and secrets, not permission sets or entitlements.",
+        "at": "2026-12-26T00:39:02.875Z",
         "v": 2
       }
     },
@@ -9602,124 +9620,106 @@
       }
     },
     "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/defining-table-structures": {
-      "post/yzhums-com/57334@e3d343a1462640cd": {
-        "verdict": "keep",
-        "reason": "DropDown field groups are part of how a table is defined, and this post covers them through a table extension.",
-        "at": "2026-10-26T08:17:38.675Z",
-        "v": 2
-      },
-      "post/yzhums-com/63766@39046cc0b1861e11": {
-        "verdict": "keep",
-        "reason": "TableRelation is a property set on table fields, which is part of defining a table.",
-        "at": "2026-10-26T08:17:38.675Z",
-        "v": 2
-      },
       "post/yzhums-com/67560@ea9f4f00716604c6": {
         "verdict": "keep",
-        "reason": "AllowInCustomizations is a property set on tables, table extensions and fields.",
-        "at": "2026-10-26T08:17:38.675Z",
+        "reason": "Covers the AllowInCustomizations property, which is set on tables, table extensions and table fields.",
+        "at": "2026-12-26T00:38:58.254Z",
         "v": 2
       },
       "post/yzhums-com/68658@be9ea506107f2e97": {
         "verdict": "keep",
-        "reason": "MinValue, MaxValue and the OnValidate trigger are set on table fields when the table is defined.",
-        "at": "2026-10-26T08:17:38.675Z",
+        "reason": "Explains the MinValue and MaxValue table field properties and OnValidate triggers on table fields, which are part of defining table fields.",
+        "at": "2026-12-26T00:38:58.254Z",
         "v": 2
       },
       "post/yzhums-com/75873@51ca7ff1d664df2b": {
         "verdict": "drop",
-        "reason": "Its subject is index and key definitions, which the sibling section on indexing data for performance covers more exactly.",
-        "at": "2026-10-26T08:17:38.675Z",
+        "reason": "It is about defining indexes and keys across a base table and its extension, which the sibling section 'Indexing data for performance' documents more exactly.",
+        "at": "2026-12-26T00:38:58.254Z",
         "v": 2
       },
-      "post/yzhums-com/75896@7eca82ef305b0c08": {
+      "post/yzhums-com/76388@a4034e2292cc5ca5": {
         "verdict": "keep",
-        "reason": "New system fields are added to every table, which is part of table structure, even though they are FlowFields.",
-        "at": "2026-10-26T08:17:38.675Z",
-        "v": 2
-      },
-      "post/yzhums-com/76388@f9098350263782fe": {
-        "verdict": "keep",
-        "reason": "Changing a table field's data type from Integer to BigInteger is a table structure change.",
-        "at": "2026-10-26T08:17:38.675Z",
+        "reason": "Changing a table field's data type from Integer to BigInteger is a change to the table structure.",
+        "at": "2026-12-26T00:38:58.254Z",
         "v": 2
       },
       "video/KkOr-hX0frQ@21495fac0da30ba1": {
         "verdict": "keep",
-        "reason": "It demonstrates migrating a table field's data type from Integer to BigInteger, which is a table structure change.",
-        "at": "2026-10-26T08:17:38.675Z",
+        "reason": "Shows how to change a table field's type from Integer to BigInteger, including schema sync and the rules that apply.",
+        "at": "2026-12-26T00:38:58.254Z",
         "v": 2
       },
-      "video/PZVTTem-nZw@853be4f8ccf87147": {
+      "video/PZVTTem-nZw@2cca54d1578ce9f0": {
         "verdict": "keep",
-        "reason": "It covers the BC29 table extension storage model and how fields are stored, which relate to defining table structures.",
-        "at": "2026-10-26T08:17:38.675Z",
+        "reason": "Discusses how table extensions are stored and structured in BC29, which bears directly on defining table structures.",
+        "at": "2026-12-26T00:38:58.254Z",
         "v": 2
       },
-      "video/TH70oJI4Ae0@e637e4dc0d1e6db2": {
+      "video/qABlX4AL3GM@14e7260ad3130477": {
         "verdict": "keep",
-        "reason": "It covers how many fields a table can have and limits on record size, which constrain table definitions.",
-        "at": "2026-10-26T08:17:38.675Z",
+        "reason": "Covers the new unified storage model for table extensions and the warning for the table column limit, both relevant to table structure.",
+        "at": "2026-12-26T00:38:58.254Z",
         "v": 2
       },
-      "post/aardvarklabs-blog/2827@bd45d1134f50922e": {
+      "video/TH70oJI4Ae0@7151407082e627ea": {
         "verdict": "keep",
-        "reason": "Explains the MaskType property set on table field definitions in AL.",
-        "at": "2026-10-26T08:17:45.143Z",
+        "reason": "Discusses how many fields a table can have, limits on record size and how many bytes each data type uses when defining tables.",
+        "at": "2026-12-26T00:38:58.254Z",
         "v": 2
       },
-      "post/aardvarklabs-blog/3983@295ff12983e7e331": {
+      "post/duiliotacconi-com/2201@32b1c3d504e11728": {
         "verdict": "keep",
-        "reason": "Explains how table extension fields are now stored in the base table and the column limit this brings.",
-        "at": "2026-10-26T08:17:45.143Z",
+        "reason": "Covers table structure limits on fields, record size and keys, which are core to defining tables.",
+        "at": "2026-12-26T00:39:01.639Z",
         "v": 2
       },
-      "post/demiliani-com/12623@6773a23b91b53805": {
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3697577773817687094@d4ca6c7267852dfd": {
         "verdict": "keep",
-        "reason": "Covers the new Document ExtendedDataType property on Media and MediaSet table fields.",
-        "at": "2026-10-26T08:17:45.143Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/2201@779c4364fca4003f": {
-        "verdict": "keep",
-        "reason": "Directly discusses table structure limits: field count, record size, keys and table extension fields.",
-        "at": "2026-10-26T08:17:45.143Z",
-        "v": 2
-      },
-      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3697577773817687094@3568b599018657cc": {
-        "verdict": "keep",
-        "reason": "Covers changing a table field's data type from Integer to BigInteger and how schema sync handles it.",
-        "at": "2026-10-26T08:17:45.143Z",
-        "v": 2
-      },
-      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-6265805346314332006@bc99b4bc1bda9f5b": {
-        "verdict": "keep",
-        "reason": "Investigates how many fields a table can have and how table extension storage affects this.",
-        "at": "2026-10-26T08:17:45.143Z",
+        "reason": "Covers changing a table field's data type from Integer to BigInteger, part of table field definition.",
+        "at": "2026-12-26T00:39:01.639Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-55-captionclass/@d82eecdcd4797e55": {
         "verdict": "keep",
-        "reason": "Explains the CaptionClass property, used for dynamic captions on table fields.",
-        "at": "2026-10-26T08:17:45.143Z",
+        "reason": "CaptionClass is a field property set when defining table fields.",
+        "at": "2026-12-26T00:39:01.639Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-68-always-use-field-validation/@b6b6ec46d1b4c3ff": {
+        "verdict": "drop",
+        "reason": "About calling Validate in code rather than assigning values directly, which the Modifying data section covers, not table definition.",
+        "at": "2026-12-26T00:39:01.639Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-71-blankzero-property/@8afedece9f921dc3": {
         "verdict": "keep",
-        "reason": "Explains the BlankZero property on numeric fields.",
-        "at": "2026-10-26T08:17:45.143Z",
+        "reason": "BlankZero is a property set on numeric table fields.",
+        "at": "2026-12-26T00:39:01.639Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-78-initvalue-property/@684c77a4d6f8e706": {
         "verdict": "keep",
-        "reason": "Explains the InitValue property, which sets default values for table fields.",
-        "at": "2026-10-26T08:17:45.143Z",
+        "reason": "InitValue is a table field property that sets default values.",
+        "at": "2026-12-26T00:39:01.639Z",
         "v": 2
       },
-      "post/yzhums-com/53887@174bfc2dca961de3": {
-        "verdict": "drop",
-        "reason": "About a Config. Management helper that checks for system tables, not about defining table structures.",
-        "at": "2026-10-26T08:17:45.143Z",
+      "post/yzhums-com/22035@d81559b47c644840": {
+        "verdict": "keep",
+        "reason": "Explains how temporary tables behave, a table type covered in table definition, though the main focus is permissions.",
+        "at": "2026-12-26T00:39:01.639Z",
+        "v": 2
+      },
+      "post/yzhums-com/57334@e3d343a1462640cd": {
+        "verdict": "keep",
+        "reason": "DropDown field groups are defined in the table structure.",
+        "at": "2026-12-26T00:39:01.639Z",
+        "v": 2
+      },
+      "post/yzhums-com/63766@39046cc0b1861e11": {
+        "verdict": "keep",
+        "reason": "TableRelation is a field property defined in table structures.",
+        "at": "2026-12-26T00:39:01.639Z",
         "v": 2
       }
     },
@@ -9918,74 +9918,92 @@
     "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/modifying-data": {
       "post/aardvarklabs-blog/2838@aad787f075ea97b1": {
         "verdict": "drop",
-        "reason": "Excel multi-tab import belongs to the sibling Importing and exporting data section.",
-        "at": "2026-12-01T01:06:45.128Z",
+        "reason": "Excel import is documented more exactly by the sibling Importing and exporting data section.",
+        "at": "2026-12-26T00:39:15.798Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2875@859c3408b8420ca4": {
-        "verdict": "drop",
-        "reason": "Subject is managing optional extension dependencies, not how records are modified.",
-        "at": "2026-12-01T01:06:45.128Z",
+        "verdict": "keep",
+        "reason": "Shows setting fields and modifying records through RecordRef/FieldRef, a data modification technique.",
+        "at": "2026-12-26T00:39:15.798Z",
         "v": 2
       },
-      "post/demiliani-com/12267@642524c944ede625": {
+      "post/aardvarklabs-blog/4100@2cce2e8d125fee5b": {
         "verdict": "keep",
-        "reason": "Covers the Rec.Truncate method for bulk deleting table rows, a data-modification operation.",
-        "at": "2026-12-01T01:06:45.128Z",
+        "reason": "IsDirty detects record changes and helps avoid unnecessary Modify calls.",
+        "at": "2026-12-26T00:39:15.798Z",
+        "v": 2
+      },
+      "post/demiliani-com/12267@68cc879db0a6e40b": {
+        "verdict": "keep",
+        "reason": "Covers Rec.Truncate, a bulk delete method for modifying table data.",
+        "at": "2026-12-26T00:39:15.798Z",
+        "v": 2
+      },
+      "post/demiliani-com/14031@a865964ad3172f17": {
+        "verdict": "drop",
+        "reason": "ReadIsolation and the record cache belong to the Reading data section.",
+        "at": "2026-12-26T00:39:15.798Z",
         "v": 2
       },
       "post/duiliotacconi-com/1717@dcbaf29c9ad9d829": {
         "verdict": "keep",
-        "reason": "Lock timeout control applies to locking during data modification transactions.",
-        "at": "2026-12-01T01:06:45.128Z",
+        "reason": "Lock timeouts during writes are closely tied to modifying data in transactions.",
+        "at": "2026-12-26T00:39:15.798Z",
         "v": 2
       },
-      "post/duiliotacconi-com/1850@5319a3fbdedfa6f6": {
+      "post/duiliotacconi-com/1850@394d2722548b2886": {
         "verdict": "keep",
-        "reason": "Explains Rec.Truncate versus DeleteAll for deleting records.",
-        "at": "2026-12-01T01:06:45.128Z",
+        "reason": "Explains Rec.Truncate behaviour and how it compares with DeleteAll.",
+        "at": "2026-12-26T00:39:15.798Z",
         "v": 2
       },
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-7075429771899937250@55e16243375d0b0b": {
         "verdict": "drop",
-        "reason": "About No. Series validation after upgrade, not the AL data modification methods.",
-        "at": "2026-12-01T01:06:45.128Z",
+        "reason": "The subject is No. Series validation after an upgrade, not how AL modifies data.",
+        "at": "2026-12-26T00:39:15.798Z",
+        "v": 2
+      },
+      "post/yzhums-com/61561@94651a9c71bc096f": {
+        "verdict": "drop",
+        "reason": "Calculating sums is about reading and aggregating data, not modifying it.",
+        "at": "2026-12-26T00:39:15.798Z",
         "v": 2
       },
       "post/yzhums-com/63922@f82561c025c7f668": {
         "verdict": "drop",
-        "reason": "About page selection filters on temporary records, not modifying data.",
-        "at": "2026-12-01T01:06:45.128Z",
+        "reason": "The subject is a page selection method with temporary records, not data modification.",
+        "at": "2026-12-26T00:39:15.798Z",
         "v": 2
       },
-      "post/yzhums-com/64898@a29ea2f59d5be37a": {
+      "post/yzhums-com/64898@b4346fb1d4ecd509": {
         "verdict": "keep",
-        "reason": "Demonstrates the Insert method overload with a specified SystemId.",
-        "at": "2026-12-01T01:06:45.128Z",
+        "reason": "Covers the Insert method with the InsertWithSystemId parameter.",
+        "at": "2026-12-26T00:39:15.798Z",
         "v": 2
       },
       "post/yzhums-com/66277@05960bb88b9c0194": {
         "verdict": "drop",
-        "reason": "About TestField error message captions, not inserting, modifying or deleting records.",
-        "at": "2026-12-01T01:06:45.128Z",
+        "reason": "TestField error captions are about validation messages, not modifying data.",
+        "at": "2026-12-26T00:39:15.798Z",
         "v": 2
       },
-      "post/yzhums-com/67343@7027216cf77fe532": {
+      "post/yzhums-com/67343@e0b4c4c1548d835b": {
         "verdict": "keep",
-        "reason": "Covers the new Truncate method for deleting table data versus DeleteAll.",
-        "at": "2026-12-01T01:06:45.128Z",
+        "reason": "Covers the Rec.Truncate method for bulk deletion of table data.",
+        "at": "2026-12-26T00:39:15.798Z",
         "v": 2
       },
-      "post/yzhums-com/76252@efb8234dba094465": {
+      "post/yzhums-com/76252@f3c84424e75d49b9": {
         "verdict": "keep",
-        "reason": "IsDirty checks uncommitted record changes before saving, directly tied to modifying data.",
-        "at": "2026-12-01T01:06:45.128Z",
+        "reason": "IsDirty checks for uncommitted record changes before saving.",
+        "at": "2026-12-26T00:39:15.798Z",
         "v": 2
       },
       "video/Ug_uM59DRRE@646917f6e1d49b29": {
         "verdict": "drop",
-        "reason": "About demo data frameworks and tooling, not the AL data modification methods.",
-        "at": "2026-12-01T01:06:45.128Z",
+        "reason": "The subject is the demo data framework, not the AL data modification methods.",
+        "at": "2026-12-26T00:39:15.798Z",
         "v": 2
       }
     },
@@ -10226,76 +10244,220 @@
       }
     },
     "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance": {
+      "post/jeremyvyska-com/https://jeremyvyska.com/2025/09/09/testing-github-copilot-knowledge-engineering-what-actually-works-and-what-doesnt/@6f095ab3ae77c61f": {
+        "verdict": "drop",
+        "reason": "Its subject is how knowledge sources affect GitHub Copilot; AL performance optimization is just the test case.",
+        "at": "2026-12-26T00:39:03.763Z",
+        "v": 2
+      },
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3728891053687741480@87d578cae19067a1": {
+        "verdict": "keep",
+        "reason": "Discusses the read versus write performance trade-offs of SIFT indexes, which are part of table performance guidance.",
+        "at": "2026-12-26T00:39:03.763Z",
+        "v": 2
+      },
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-5876765753602227342@80d58bc08135462c": {
+        "verdict": "keep",
+        "reason": "Explains how the new table extension storage affects query performance and indexing, and says to keep using SetLoadFields.",
+        "at": "2026-12-26T00:39:03.763Z",
+        "v": 2
+      },
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-6265805346314332006@07c192a3cb51ca36": {
+        "verdict": "drop",
+        "reason": "About field-count and record-size schema limits, not performance best practices.",
+        "at": "2026-12-26T00:39:03.763Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-run-al-tests-without-bc/@33fed09204573b9a": {
+        "verdict": "drop",
+        "reason": "A unit-testing tool; its subject belongs to the Testing section, not to AL runtime performance.",
+        "at": "2026-12-26T00:39:03.763Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/bc-linux-boot-time-and-al-go-fast-lane/@4e873165245b1247": {
+        "verdict": "drop",
+        "reason": "About running BC containers on Linux and speeding up CI, not performance guidance for AL code.",
+        "at": "2026-12-26T00:39:03.763Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/modify-deserves-the-same-rule-as-validate/@43b3cd7bc17d64da": {
+        "verdict": "keep",
+        "reason": "Covers how RunTrigger, Modify calls and bulk operations affect AL code performance.",
+        "at": "2026-12-26T00:39:03.763Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/optimizing-bc-code-history-range-requests/@753e3ff0abee5cb3": {
+        "verdict": "drop",
+        "reason": "Optimizes a GitHub download pipeline, which has nothing to do with BC performance practices.",
+        "at": "2026-12-26T00:39:03.763Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/planning-table-indexes-bc-performance/@490d610814c5fb61": {
+        "verdict": "keep",
+        "reason": "Directly covers planning table indexes, SIFT and covering indexes for good performance.",
+        "at": "2026-12-26T00:39:03.763Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/unittestswithoutbaseapp/@e9c7bf37964f4cb3": {
+        "verdict": "drop",
+        "reason": "About unit-test architecture and pipeline speed, which is Testing, not runtime performance.",
+        "at": "2026-12-26T00:39:03.763Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-30-dataaccessintent/@8a1ff565ddaaf4f2": {
+        "verdict": "keep",
+        "reason": "DataAccessIntent ReadOnly is a performance best practice for pages and reports.",
+        "at": "2026-12-26T00:39:03.763Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/progress-dialog-making-business-central-responsive/@9cac88350174e835": {
+        "verdict": "drop",
+        "reason": "About user experience with progress dialogs, not making code run faster.",
+        "at": "2026-12-26T00:39:03.763Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7846@221c28f5f79407ab": {
+        "verdict": "keep",
+        "reason": "It gives performance guidance on CalcFields vs SetAutoCalcFields for FlowFields, which is core AL performance practice.",
+        "at": "2026-12-26T00:39:04.989Z",
+        "v": 2
+      },
+      "post/waldo-be/317845@2c9b9ba8099d4d18": {
+        "verdict": "keep",
+        "reason": "This telemetry app measures how fast custom methods run and flags missing indexes, so it is a tool for measuring performance.",
+        "at": "2026-12-26T00:39:04.989Z",
+        "v": 2
+      },
+      "post/yzhums-com/67343@e0b4c4c1548d835b": {
+        "verdict": "keep",
+        "reason": "It covers the Truncate method as a faster alternative to DeleteAll for bulk deletes, including its locking trade-offs.",
+        "at": "2026-12-26T00:39:04.989Z",
+        "v": 2
+      },
+      "post/yzhums-com/67858@912dd80d0149984f": {
+        "verdict": "keep",
+        "reason": "Lock timeout tuning is a locking setting that affects performance, and locking is part of AL performance practice.",
+        "at": "2026-12-26T00:39:04.989Z",
+        "v": 2
+      },
+      "post/yzhums-com/68433@f1fd62ef2d2b9973": {
+        "verdict": "keep",
+        "reason": "Sequential GUIDs make better-performing table keys, which is a performance practice for key design.",
+        "at": "2026-12-26T00:39:04.989Z",
+        "v": 2
+      },
+      "post/yzhums-com/76505@f8fe8641a3d323e3": {
+        "verdict": "keep",
+        "reason": "It explains how storing table extension fields in the base table removes SQL joins, which matters for performance.",
+        "at": "2026-12-26T00:39:04.989Z",
+        "v": 2
+      },
+      "post/yzhums-com/76518@3437253ccb182038": {
+        "verdict": "keep",
+        "reason": "Turning indexes on and off from AL code is index performance tuning that developers can ship with their apps.",
+        "at": "2026-12-26T00:39:04.989Z",
+        "v": 2
+      },
+      "video/-_TaZY2Clh0@6b525aa32a908ea5": {
+        "verdict": "keep",
+        "reason": "It covers concurrency, locking, deadlocks and coding patterns for parallel performance in AL.",
+        "at": "2026-12-26T00:39:04.989Z",
+        "v": 2
+      },
+      "video/1xdpUmeun-s@45bb85301e74c2d0": {
+        "verdict": "keep",
+        "reason": "It discusses AL performance features such as SetLoadFields, read isolation and set-based operations.",
+        "at": "2026-12-26T00:39:04.989Z",
+        "v": 2
+      },
+      "video/bVPFIhkvZEA@955939f0c64219e2": {
+        "verdict": "keep",
+        "reason": "Turning SIFT indexes on or off is database performance tuning that touches the SIFT and key guidance in this section; it is admin-facing, so this one is a doubt-keep.",
+        "at": "2026-12-26T00:39:04.989Z",
+        "v": 2
+      },
+      "video/lpwDSdEJrIQ@85a6737aa6287a45": {
+        "verdict": "keep",
+        "reason": "It is directly about making AL code fast: SetLoadFields, indexing, caching and telemetry.",
+        "at": "2026-12-26T00:39:04.989Z",
+        "v": 2
+      },
+      "video/M1S2_bgLd3Q@f03840388c935358": {
+        "verdict": "keep",
+        "reason": "Part of it covers performance features (Truncate, sequential GUIDs, lock timeout, FlowField optimization) that fall in this section.",
+        "at": "2026-12-26T00:39:04.989Z",
+        "v": 2
+      },
       "post/aardvarklabs-blog/3761@7733486ca7304468": {
         "verdict": "keep",
-        "reason": "Covers designing AL index keys and benchmarking them, weighing faster reads against slower writes, which is core developer performance practice.",
-        "at": "2026-12-25T00:45:37.128Z",
+        "reason": "Covers designing AL table indexes and the trade-off between faster reads and slower writes, which is core developer performance practice.",
+        "at": "2026-12-26T00:39:08.450Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3983@585d5428f4b157ad": {
         "verdict": "keep",
-        "reason": "Explains how table extensions are stored in SQL and what that means for performance and index design, including best practices for extension fields.",
-        "at": "2026-12-25T00:45:37.128Z",
+        "reason": "Explains how table extensions are stored in SQL and how that affects joins and indexing, a performance topic developers need to know.",
+        "at": "2026-12-26T00:39:08.450Z",
         "v": 2
       },
       "post/aardvarklabs-blog/4054@c30aa463cc138baf": {
         "verdict": "keep",
-        "reason": "Covers the query ReadState options and their locking and concurrency trade-offs, which is developer performance guidance.",
-        "at": "2026-12-25T00:45:37.128Z",
+        "reason": "Covers read isolation and locking choices for query objects, which the performance best practices discuss.",
+        "at": "2026-12-26T00:39:08.450Z",
         "v": 2
       },
       "post/aardvarklabs-blog/4100@2cce2e8d125fee5b": {
         "verdict": "drop",
-        "reason": "Its subject is a new method for detecting record changes; performance is a side benefit, and the AL code section fits it better.",
-        "at": "2026-12-25T00:45:37.128Z",
+        "reason": "The post is mainly about a new method for detecting record changes; avoiding extra Modify calls is only a side point.",
+        "at": "2026-12-26T00:39:08.450Z",
         "v": 2
       },
       "post/demiliani-com/11962@ef4961a0f7a7cbc0": {
         "verdict": "keep",
-        "reason": "Shows how to shrink API responses with compression, part of web service performance practice.",
-        "at": "2026-12-25T00:45:37.128Z",
+        "reason": "Covers compressing web service/API responses, which is part of web service performance guidance.",
+        "at": "2026-12-26T00:39:08.450Z",
         "v": 2
       },
       "post/demiliani-com/12836@2bd891adb769240b": {
         "verdict": "keep",
-        "reason": "Explains why sequential GUID keys reduce index fragmentation and speed up inserts, a developer performance best practice.",
-        "at": "2026-12-25T00:45:37.128Z",
+        "reason": "Covers how primary key and index choices affect insert and update performance in AL.",
+        "at": "2026-12-26T00:39:08.450Z",
         "v": 2
       },
       "post/demiliani-com/13961@b9d9efbda9c0db38": {
         "verdict": "keep",
-        "reason": "Discusses patterns for running work in parallel sessions and recommends async and Job Queue alternatives, which relates to background processing for performance.",
-        "at": "2026-12-25T00:45:37.128Z",
+        "reason": "Discusses running work in parallel background sessions and its costs, which relates to the asynchronous and background processing performance guidance.",
+        "at": "2026-12-26T00:39:08.450Z",
         "v": 2
       },
       "post/duiliotacconi-com/1894@7020a12de27e2234": {
         "verdict": "keep",
-        "reason": "Explains how FlowField SQL is generated and optimized, and how to check the effect in telemetry, which bears on FlowField performance practice.",
-        "at": "2026-12-25T00:45:37.128Z",
+        "reason": "Explains how SmartSQL batches FlowField calculations, which is part of FlowField performance.",
+        "at": "2026-12-26T00:39:08.450Z",
         "v": 2
       },
       "post/duiliotacconi-com/1983@83f0f4166bcd712c": {
         "verdict": "drop",
-        "reason": "Its subject is an admin feature for turning indexes on and off in the client, not developer coding practice.",
-        "at": "2026-12-25T00:45:37.128Z",
+        "reason": "Its subject is an admin feature for enabling or disabling indexes in the client, which developer performance practices don't document.",
+        "at": "2026-12-26T00:39:08.450Z",
         "v": 2
       },
       "post/duiliotacconi-com/2001@03f77c45ce380b75": {
         "verdict": "drop",
-        "reason": "Covers administrators managing indexes on the Index Management page, which the admin-side documentation covers more exactly.",
-        "at": "2026-12-25T00:45:37.128Z",
+        "reason": "Covers the admin Index Management page and its statistics, which are documented elsewhere rather than in developer best practices.",
+        "at": "2026-12-26T00:39:08.450Z",
         "v": 2
       },
       "post/duiliotacconi-com/2149@e92cc2ef5d873b2b": {
         "verdict": "keep",
-        "reason": "Shows when partial records (SetLoadFields) help or hurt performance because of server caching, which is directly about developer performance guidance.",
-        "at": "2026-12-25T00:45:37.128Z",
+        "reason": "Discusses partial records (SetLoadFields) and how they interact with server caching, which is directly about AL performance practice.",
+        "at": "2026-12-26T00:39:08.450Z",
         "v": 2
       },
       "post/duiliotacconi-com/2290@e8d26bfd71d27c26": {
         "verdict": "keep",
-        "reason": "Covers locking and concurrent posting performance and advises reviewing extension code that uses LockTable with FindLast.",
-        "at": "2026-12-25T00:45:37.128Z",
+        "reason": "Discusses locking, LockTable patterns in extensions, and concurrent posting, which are performance concerns for developers.",
+        "at": "2026-12-26T00:39:08.450Z",
         "v": 2
       }
     },

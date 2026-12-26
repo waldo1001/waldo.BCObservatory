@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:58.161Z"
   flags: []
 generated:
-  at: "2026-10-24T00:57:10.969Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -196,6 +196,6 @@ A good starting point is Inventory Movement Templates, since the physical invent
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#12846 [main] bug 652274 - [CZ] Add the Country/Region of Origin Code field to a document line](../../../../../changes/bcapps/12846.md) (code change): "Czech Intrastat reporting now supports a Country/Region of Origin Code field"
+- [#12846 [main] bug 652274 - [CZ] Add the Country/Region of Origin Code field to a document line](../../../../../changes/bcapps/12846.md) (code change): "Czech Intrastat reporting now supports a Country/Region of Origin Code"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

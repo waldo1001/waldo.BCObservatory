@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:16:53.515Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -211,18 +211,19 @@ links:
     - change/bcapps/11714
     - change/bcapps/12153
     - change/bcapps/12868
-    - change/bcapps/13206
     - change/bcapps/13220
     - change/bcapps/13725
     - change/bcapps/14080
-    - change/bcapps/14186
-    - change/bcapps/14332
-    - change/bcapps/14450
     - change/bcapps/14638
+    - change/bcapps/14677
+    - change/bcapps/15115
+    - change/bcapps/15320
+    - change/bcapps/15324
+    - change/bcapps/15705
+    - change/bcapps/9005
     - change/bcapps/9062
-    - change/bcapps/9212
     - change/bcapps/9398
-    - change/bcapps/9467
+    - change/bcapps/9531
 learn_toc_path:
   - Business functionality
   - Design details
@@ -316,19 +317,20 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10663 [Main]-Stock card report shows incorrect received quantity](../../../../changes/bcapps/10663.md) (code change): "Stock Card report now correctly shows received quantities and costs when purchase receipts are split"
 - [#11714 [Main]-Adjust Cost creates an additional unexpected variance amount due to rounding precision during cost adjustment.](../../../../changes/bcapps/11714.md) (code change): "Cost adjustment for assembly items now uses unit-amount rounding precision"
 - [#12153 [Main]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](../../../../changes/bcapps/12153.md) (code change): "reversing a finished production order and reposting output caused Adjust Cost"
-- [#12868 [29x]-Adjust Cost creates an additional unexpected variance amount due to rounding precision during cost adjustment](../../../../changes/bcapps/12868.md) (code change): "Adjust Cost creates an additional unexpected variance amount due to rounding precision"
-- [#13206 [29x]- "You must assign a serial number for item xxx" when trying to reverse Capacity Ledger Entry](../../../../changes/bcapps/13206.md) (code change): "reversing Capacity Ledger Entry for items requiring serial number assignment"
+- [#12868 [29x]-Adjust Cost creates an additional unexpected variance amount due to rounding precision during cost adjustment](../../../../changes/bcapps/12868.md) (code change): "Rounding precision issue in the Adjust Cost process that was creating"
 - [#13220 Fix average cost adjustment overflow on same-period transfers](../../../../changes/bcapps/13220.md) (code change): "Same-period transfers no longer cause average cost adjustments to overflow"
-- [#13725 Reduce repeated ILE reads and JIT loads in average cost adjustment](../../../../changes/bcapps/13725.md) (code change): "Codeunit 5895 Inventory Adjustment reduces repeated database reads and JIT loads during average cost calculation"
-- [#14080 [master] Reversed output entry stays uninvoiced (Invoiced Quantity = 0) after reopening a finished production order, causing quantity discrepancy in Inventory Valuation](../../../../changes/bcapps/14080.md) (code change): "inventory valuation discrepancies caused by uninvoiced reversed entries"
-- [#14186 [Master]-Production Order - WIP shows different WIP depending on Starting Date after revaluing reversed consumption](../../../../changes/bcapps/14186.md) (code change): "Fixed the WIP calculation in report 5802 Inventory Valuation - WIP"
-- [#14332 Bug 660000: [64bit] Overflow in item application entry](../../../../changes/bcapps/14332.md) (code change): "Some variables in the Item Application Entry table were declared as Integer instead of BigInteger"
-- [#14450 [29.x] Reversed output entry stays uninvoiced (Invoiced Quantity = 0) after reopening a finished production order, causing quantity discrepancy in Inventory Valuation](../../../../changes/bcapps/14450.md) (code change): "Reversed output entry stays uninvoiced causing quantity discrepancy in Inventory Valuation"
-- [#14638 [29.x]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](../../../../changes/bcapps/14638.md) (code change): "Adjust Cost incorrectly created variance value entries with Expected Cost"
-- [#9062 [Master]-Production Order - WIP shows incorrect consumption amount.](../../../../changes/bcapps/9062.md) (code change): "incorrect consumption amount shown for production orders in the Inventory Valuation - WIP report"
-- [#9212 Bug 629779: [Inventory] Show a single Export/Import item data action pair on Cost Adjustment and Item Card](../../../../changes/bcapps/9212.md) (code change): "Manufacturing-enabled installations route to production data XMLPorts"
-- [#9398 [Main]Incorrect Cost Amount (Actual) in Value Entries after posting Assembly Process and calulating the assembly standard costsInitial commit](../../../../changes/bcapps/9398.md) (code change): "Fixes wrong Cost Amount (Actual) in value entries for assembly orders after Calc. Assembly Std. Cost"
-- [#9467 [Extensibility Request] issue 30346: make InsertPostValueEntryToGL public in Item Jnl.-Post Line](../../../../changes/bcapps/9467.md) (code change): "InsertPostValueEntryToGL changed from local to public"
+- [#13725 Reduce repeated ILE reads and JIT loads in average cost adjustment](../../../../changes/bcapps/13725.md) (code change): "Reduce repeated ILE reads and JIT loads in average cost adjustment"
+- [#14080 [master] Reversed output entry stays uninvoiced (Invoiced Quantity = 0) after reopening a finished production order, causing quantity discrepancy in Inventory Valuation](../../../../changes/bcapps/14080.md) (code change): "Reversed output entries now correctly track invoiced quantity when production orders are reopened"
+- [#14638 [29.x]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.](../../../../changes/bcapps/14638.md) (code change): "Adjust Cost Creates an Output Value Entry with Entry Type = Variance"
+- [#14677 [Main]- Unexpected behavior when backdating standard cost revaluation after production and transfers](../../../../changes/bcapps/14677.md) (code change): "Calculate Inventory Value now includes the existing cost of transfer entries"
+- [#15115 [MAIN]-Bug 662978 Deleting an item with Cost is Adjusted No fails with some information on the page is not up-to-date](../../../../changes/bcapps/15115.md) (code change): "Items with unadjusted costs can now be deleted reliably"
+- [#15320 [29.x]- Unexpected behavior when backdating standard cost revaluation after production and transfers](../../../../changes/bcapps/15320.md) (code change): "Calculate Inventory Value report now uses consistent posting date filtering for transfer entries when revaluing standard costs"
+- [#15324 Bug 664868: [29.x][IcM] Race condition issue in concurrent inventory posting](../../../../changes/bcapps/15324.md) (code change): "Race condition issue in concurrent inventory posting"
+- [#15705 [main] Limit item application cost-flag updates to intended fields](../../../../changes/bcapps/15705.md) (code change): "Item Application Entry records now reload from the database"
+- [#9005 (Bug 641089) Guard Item Ledger/Value Entry No. allocation in Item Jnl.-Post Line with CommitBehavior::Ignore](../../../../changes/bcapps/9005.md) (code change): "Item journal posting now prevents duplicate-key errors in concurrent scenarios"
+- [#9062 [Master]-Production Order - WIP shows incorrect consumption amount.](../../../../changes/bcapps/9062.md) (code change): "Incorrect consumption amount shown for production orders in the WIP valuation report"
+- [#9398 [Main]Incorrect Cost Amount (Actual) in Value Entries after posting Assembly Process and calulating the assembly standard costsInitial commit](../../../../changes/bcapps/9398.md) (code change): "per-unit and per-output indirect costs match.. Root cause: per-unit and per-output indirect costs"
+- [#9531 [Master]- Report 152 "Calculate Low Level Code" terminates with error: "Cannot add instance as another with key %1 has already been added." after upgrade to v28.1](../../../../changes/bcapps/9531.md) (code change): "Report 152 crashed when an item and its SKUs referenced the same Production BOM"
 - [What's New: Concurrent Inventory Posting (2025 release wave 1)](../../../../videos/64_cQzp8BP4.md) (video): "Enable multiple users to post item ledger entries and value entries at the same time"
 
 ## Business Central pages and reports

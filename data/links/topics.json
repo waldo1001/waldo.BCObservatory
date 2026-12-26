@@ -3649,6 +3649,24 @@
       "at": "2026-10-08T06:24:49.584Z",
       "matches": []
     },
+    "change/bcapps/10540": {
+      "kind": "change",
+      "key": "change/bcapps/10540",
+      "hash": "d2fea7b983138afc5e9f34e06851a9320ed6adffdb603bb893ef73a67398837d",
+      "title": "#10540 [Extensibility Request] issue 29518: make document logo position extensible",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:25.561Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extensibility/extending-the-base-application",
+          "quote": "Extensions can now add their own logo placements"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-sales",
+          "quote": "Sales & Receivables Setup field changed from Option to the new enum"
+        }
+      ]
+    },
     "change/bcapps/10541": {
       "kind": "change",
       "key": "change/bcapps/10541",
@@ -8822,10 +8840,10 @@
     "change/bcapps/12160": {
       "kind": "change",
       "key": "change/bcapps/12160",
-      "hash": "e4516bf2801e4334a95a7f39d6f919a9b1bb183e0bea6394cdec7284b2cb7f84",
+      "hash": "502f48dec5ff0c2957ca5965dae13e3fd9103d5f2e273122f23d32e287f69774",
       "title": "#12160 Deliverable 617319: Move French accelerated depreciation to W1 base application",
       "source": "bcapps-prs",
-      "at": "2026-10-23T01:10:35.369Z",
+      "at": "2026-12-26T00:37:25.143Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/fixed-assets",
@@ -8834,6 +8852,10 @@
         {
           "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-fixed-assets",
           "quote": "New depreciation book setup fields, posting accounts, and calculation logic added"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/local-functionality/france/core-finance",
+          "quote": "Derogatory depreciation moved from French-specific localization to the core application"
         }
       ]
     },
@@ -8900,14 +8922,14 @@
     "change/bcapps/12188": {
       "kind": "change",
       "key": "change/bcapps/12188",
-      "hash": "6cf4bc39d5315c86f8676fbfcd857f7d8851271ef2d63271b3aa9c197831586c",
+      "hash": "a7cfa551d418c143331aea82992dd94aeaa64421fa1055144f2a7ff2180a9f3e",
       "title": "#12188 [Master]-Reserved quantities do not match the expected quantities after planning - regression due to correction",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:19.828Z",
+      "at": "2026-12-26T00:37:24.557Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "reserved quantities did not match the expected quantities after planning"
+          "quote": "Reserved quantities do not match the expected quantities after planning"
         }
       ]
     },
@@ -9187,13 +9209,13 @@
     "change/bcapps/12291": {
       "kind": "change",
       "key": "change/bcapps/12291",
-      "hash": "00abd75c01d2b3ba0123f24fbd5c0769d2c989e1bc5c1da00bf0e912142d7422",
+      "hash": "fd6357c6345db3ce5703acc85939181f3daf4c9b85da906d9bc8f1d9f7794e26",
       "title": "#12291 [Quality Management] Pass the single tracking record and clear the right filter in the purchase receipt subscriber",
       "source": "bcapps-prs",
-      "at": "2026-11-21T00:53:31.398Z",
+      "at": "2026-12-26T00:37:24.557Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/quality-management/set-up-quality-management",
+          "topic": "topic/business-central/business-functionality/quality-management",
           "quote": "Quality Management purchase receipt subscriber. Filter cleanup now clears Quantity Handled"
         }
       ]
@@ -9312,18 +9334,14 @@
     "change/bcapps/12322": {
       "kind": "change",
       "key": "change/bcapps/12322",
-      "hash": "b2c05eb155f78cc77bb2d594582469f2533b83e5d71b9214e21434b34376f0e4",
+      "hash": "4abc0a8f37eaf6379e566f62e6a74af1a57bfad7b49e208d6eea9cb5be183cca",
       "title": "#12322 [QM] Destination bin code is now visible and usable for the user",
       "source": "bcapps-prs",
-      "at": "2026-10-20T08:46:58.023Z",
+      "at": "2026-12-26T00:37:24.557Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/quality-management",
-          "quote": "destination bin code is now visible and usable for the user"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/quality-management/set-up-quality-management",
-          "quote": "destination bin code is now visible and usable for the user"
+          "quote": "Quality Management now allows users to select and use destination bin codes"
         }
       ]
     },
@@ -9612,18 +9630,14 @@
     "change/bcapps/12464": {
       "kind": "change",
       "key": "change/bcapps/12464",
-      "hash": "ae641cd1e9b84a4e846cd27c4fa12c221c262479f4e3a68435c7e0a418c48bdd",
+      "hash": "5de895b47456298cb9863b559eadfc20a0770a01d5964f4e4edfd98f2e043654",
       "title": "#12464 [Master]-Order Planning Calculate Plan Stops on Blocked Item and Does Not Process Remaining Valid Demand.",
       "source": "bcapps-prs",
-      "at": "2026-10-20T08:46:58.023Z",
+      "at": "2026-12-26T00:37:24.557Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "Order Planning feature now correctly processes remaining valid demand"
-        },
-        {
           "topic": "topic/business-central/business-functionality/planning",
-          "quote": "Order Planning feature now correctly processes remaining valid demand"
+          "quote": "Order Planning feature now correctly processes remaining valid demand items"
         }
       ]
     },
@@ -9658,14 +9672,14 @@
     "change/bcapps/12469": {
       "kind": "change",
       "key": "change/bcapps/12469",
-      "hash": "00725db1acb96820b89e0ff19ca8d065b87b14d2a491d9ea9a097368e854fa3b",
+      "hash": "d2cd0933772c8859d10508483b33e6f7bc4a2dd06c01fe7ce98caeb472809e78",
       "title": "#12469 [main] carry out overwrites changed req wksh direct unit cost",
       "source": "bcapps-prs",
-      "at": "2026-10-20T08:46:58.025Z",
+      "at": "2026-12-26T00:37:24.557Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/set-up-business-central/setup-best-practices-for-complex-applica/setup-best-practices-supply-planning",
-          "quote": "Preserve manually entered direct unit costs in requisition worksheets"
+          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
+          "quote": "Manual Direct Unit Cost values are now kept when requisition lines are converted"
         }
       ]
     },
@@ -9848,32 +9862,24 @@
     "change/bcapps/12541": {
       "kind": "change",
       "key": "change/bcapps/12541",
-      "hash": "c91dc1f6c21f1b6a0e603bde8561dd31f3dd6e0b5914e87336ad65b1d1614144",
+      "hash": "d37f22a7db311729b8837fd768bbf859efbf9075bfd2a96cba785dbe3f1b8bf8",
       "title": "#12541 Preserve transfer line UOM when toggling Direct Transfer",
       "source": "bcapps-prs",
-      "at": "2026-10-23T01:10:35.208Z",
+      "at": "2026-12-26T00:37:24.557Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/warehouse-management",
-          "quote": "Preserve transfer line UOM when toggling Direct Transfer"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/warehouse-management/internal-warehouse-processes/move-items",
-          "quote": "UOM and converted quantity are retained during Direct Transfer toggle"
-        },
-        {
           "topic": "topic/business-central/business-functionality/design-details/design-details-warehouse-management",
-          "quote": "Warehouse protection is made explicit: mode changes are rejected only when matching warehouse lines exist"
+          "quote": "Preserve transfer line UOM when toggling Direct Transfer. When toggling Direct Transfer"
         }
       ]
     },
     "change/bcapps/12542": {
       "kind": "change",
       "key": "change/bcapps/12542",
-      "hash": "f1c3280163df95e0fbae3c53e0ee2a361fc142eaf4495af2f3854189c9f0d933",
+      "hash": "45db7f6fdd4056a42401a6396f1dcb206aaae91470fb14e13e0b04b616a638a0",
       "title": "#12542 [Main]Incorrect Calculation of Remaining Prod. Order Comp.",
       "source": "bcapps-prs",
-      "at": "2026-10-20T08:46:58.025Z",
+      "at": "2026-12-26T00:37:24.528Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
@@ -10044,10 +10050,10 @@
     "change/bcapps/12579": {
       "kind": "change",
       "key": "change/bcapps/12579",
-      "hash": "c18134723b8b60b8571b3df072980bb974c992e4ceecdb00bde9bd33ea1cf6f0",
+      "hash": "9a58c2297c2c08fc58aec06c26043de0d46a5747ddc90070840514bc9620e9ea",
       "title": "#12579 [master] Item Age Composition by Quantity and Value report issue",
       "source": "bcapps-prs",
-      "at": "2026-10-20T08:46:58.025Z",
+      "at": "2026-12-26T00:37:24.528Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/inventory/inventory-analytics/built-in-inventory-and-warehouse-reports",
@@ -10350,18 +10356,14 @@
     "change/bcapps/12690": {
       "kind": "change",
       "key": "change/bcapps/12690",
-      "hash": "8668274b7c2f11666abe5e2de47eb104a588d0f409fd9fea06fb5858161824ba",
+      "hash": "da2120fdabe28d6422cf24183c81aded7508369c5c98b5c465cf4832e0413f72",
       "title": "#12690 [Master]-You must assign a serial number for item xxx\" when trying to reverse Capacity Ledger Entry",
       "source": "bcapps-prs",
-      "at": "2026-10-24T00:07:14.183Z",
+      "at": "2026-12-26T00:37:24.528Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "Disabled item tracking for reversing capacity ledger entries that have zero output quantity"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "reversing capacity entries without requiring serial number assignment"
+          "quote": "serial-tracked items. Disabled item tracking for reversing capacity"
         }
       ]
     },
@@ -10631,14 +10633,14 @@
     "change/bcapps/12760": {
       "kind": "change",
       "key": "change/bcapps/12760",
-      "hash": "a560cf60060ab0666d2d04d37cf8ee9d842ce9ceeb995f4685f3059e041ae4a1",
+      "hash": "e60d1ae9b76cd384e64ef44b55429f9ee26e0e68eae67df761877aaed43c4b02",
       "title": "#12760 [29.X]-Order Planning Calculate Plan Stops on Blocked Item and Does Not Process Remaining Valid Demand.",
       "source": "bcapps-prs",
-      "at": "2026-10-20T08:46:58.025Z",
+      "at": "2026-12-26T00:37:24.528Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "Order planning calculation no longer stops when it reaches a blocked item"
+          "quote": "Order Planning feature now correctly processes remaining valid demand"
         }
       ]
     },
@@ -10876,14 +10878,14 @@
     "change/bcapps/12846": {
       "kind": "change",
       "key": "change/bcapps/12846",
-      "hash": "0c19fbc979493fda3546acf4f21f6409c7721b33aacfbf7c09919fffdacd83f7",
+      "hash": "165c9dad772ab1948f5d8a95c50f198f78a9b5b308dc99ca1dd3ab6362e46f35",
       "title": "#12846 [main] bug 652274 - [CZ] Add the Country/Region of Origin Code field to a document line",
       "source": "bcapps-prs",
-      "at": "2026-10-20T08:46:58.025Z",
+      "at": "2026-12-26T00:37:24.528Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/local-functionality/czech-republic/inventory",
-          "quote": "Czech Intrastat reporting now supports a Country/Region of Origin Code field"
+          "quote": "Czech Intrastat reporting now supports a Country/Region of Origin Code"
         }
       ]
     },
@@ -10944,18 +10946,14 @@
     "change/bcapps/12868": {
       "kind": "change",
       "key": "change/bcapps/12868",
-      "hash": "650f8c32530c2c6f4e67838d2071acfdaca33dbdbe21cc66d70095efb29dd803",
+      "hash": "639dd8c15f239afdd8a024dee2902168cf2b274a22c92da31bf9c50d4a08b0fc",
       "title": "#12868 [29x]-Adjust Cost creates an additional unexpected variance amount due to rounding precision during cost adjustment",
       "source": "bcapps-prs",
-      "at": "2026-10-22T01:09:50.341Z",
+      "at": "2026-12-26T00:37:24.528Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
-          "quote": "Adjust Cost creates an additional unexpected variance amount due to rounding precision"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
-          "quote": "rounding precision issue in the Adjust Cost process that was creating unexpected variance"
+          "quote": "Rounding precision issue in the Adjust Cost process that was creating"
         }
       ]
     },
@@ -11254,14 +11252,22 @@
     "change/bcapps/13012": {
       "kind": "change",
       "key": "change/bcapps/13012",
-      "hash": "82349275565feeae4963944aa4cc5c4e013368ac5b96f2c3d4640e1eee245e2d",
+      "hash": "9e1546d6b5d45b86e630b429badce19a6114d67c3198fc7f565578677b4d575e",
       "title": "#13012 [Subcontracting] Assign worksheet suggestions to existing purchase orders",
       "source": "bcapps-prs",
-      "at": "2026-11-22T00:55:07.820Z",
+      "at": "2026-12-26T00:37:30.988Z",
       "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/local-functionality/india/subcontracting",
+          "quote": "Subcontracting worksheet users can now assign suggestions to existing open purchase orders"
+        },
         {
           "topic": "topic/business-central/business-functionality/manufacturing/subcontracting",
           "quote": "Subcontracting worksheet users can now assign suggestions to existing open purchase orders"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/planning",
+          "quote": "Assign worksheet suggestions to existing purchase orders with filtering and validation"
         }
       ]
     },
@@ -11319,18 +11325,18 @@
     "change/bcapps/13056": {
       "kind": "change",
       "key": "change/bcapps/13056",
-      "hash": "ddc16649375fe3d32a3c07fcc88e4716ef08b5b94d27e51bea950867dc6090bb",
+      "hash": "ecb2b3969db3dc5b221c9907ac08f6ba13d8b28517380458b669761de5735e6d",
       "title": "#13056 [QM] Tracking specification quantity now is used properly",
       "source": "bcapps-prs",
-      "at": "2026-10-24T00:07:14.183Z",
+      "at": "2026-12-26T00:37:30.988Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/quality-management",
-          "quote": "Quality Management now uses the tracking specification quantity properly in its receiving integration"
+          "quote": "Quality Management now uses the tracking specification quantity properly"
         },
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "tracking specification quantity now is used properly"
+          "quote": "Quality Management now uses the tracking specification quantity properly in its receiving integration"
         }
       ]
     },
@@ -11467,22 +11473,14 @@
     "change/bcapps/13104": {
       "kind": "change",
       "key": "change/bcapps/13104",
-      "hash": "f78e6a4d6f1b7f6a96d64618b0e193a88421374be66b9866cdf32e2ed4a6dfdc",
+      "hash": "1bb67d510757f1578caa3bc3ff7bcb7ec5fb2eae2921d3c72f182804c6b84b4a",
       "title": "#13104 update tests and enable them",
       "source": "bcapps-prs",
-      "at": "2026-11-01T00:41:53.112Z",
+      "at": "2026-12-26T00:37:30.988Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/quality-management",
-          "quote": "Disabled Quality Management result condition tests are re-enabled"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/quality-management/set-up-quality-management",
-          "quote": "Quality Result Condition Mgmt. and the Qlty. Inspection Result table is also revised"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-quality-management",
-          "quote": "Application logic in Qlty. Result Condition Mgmt. reworked"
+          "quote": "Quality Management result condition tests are re-enabled and updated"
         }
       ]
     },
@@ -11512,14 +11510,14 @@
     "change/bcapps/13111": {
       "kind": "change",
       "key": "change/bcapps/13111",
-      "hash": "36c8b63e59dc2d4ef5e1fbee37bb4aa681b1f8f6d91db581c3d238c67371c0e0",
+      "hash": "26433df7fdd8691b163a1ed8e0e346bd36efb3d5021965587d531b2ae753929b",
       "title": "#13111 [Backport 29.x] #11046: [Extensibility Request] issue 10889: expose large text modal helper",
       "source": "bcapps-prs",
-      "at": "2026-10-30T08:04:05.993Z",
+      "at": "2026-12-26T00:37:30.988Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/quality-management",
-          "quote": "large text modal helper on page 20441 Qlty. Edit Large Text in Quality Management"
+          "quote": "large text modal helper on page 20441 Qlty. Edit Large Text in Quality Management is exposed"
         }
       ]
     },
@@ -11784,17 +11782,13 @@
     "change/bcapps/13206": {
       "kind": "change",
       "key": "change/bcapps/13206",
-      "hash": "6df4eedd4d4fd781713181d71b4c28d788baf105e3e04c524b0a400bab6a48db",
+      "hash": "c36a3bf87f7f893cf6468f2b3f261cc244819f547bff44262af32ceef7c5385f",
       "title": "#13206 [29x]- \"You must assign a serial number for item xxx\" when trying to reverse Capacity Ledger Entry",
       "source": "bcapps-prs",
-      "at": "2026-11-28T01:04:53.964Z",
+      "at": "2026-12-26T00:37:30.988Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "serial number assignment, allowing these entries to be reversed"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
           "quote": "reversing Capacity Ledger Entry for items requiring serial number assignment"
         }
       ]
@@ -11894,18 +11888,18 @@
     "change/bcapps/13220": {
       "kind": "change",
       "key": "change/bcapps/13220",
-      "hash": "209b2a458ec146b0d55511d9b3b987df8f813243ec864acda5f68a9f7e18727d",
+      "hash": "2dc0a89c5c47d5ab17a0a3b9d60ae0db8ce4fa0ba5922a843bee1804a18515e5",
       "title": "#13220 Fix average cost adjustment overflow on same-period transfers",
       "source": "bcapps-prs",
-      "at": "2026-10-30T01:07:48.692Z",
+      "at": "2026-12-26T00:37:30.988Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
           "quote": "Same-period transfers no longer cause average cost adjustments to overflow"
         },
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing/design-details-posting-date-on-adjustmen",
-          "quote": "Prevents cost amplification from repeated transfer repricings when cumulative item quantity is zero"
+          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
+          "quote": "Skips transfer average-cost recalculation in Item-wide average costing"
         }
       ]
     },
@@ -12018,10 +12012,10 @@
     "change/bcapps/13256": {
       "kind": "change",
       "key": "change/bcapps/13256",
-      "hash": "4a9b4d6bd52c576234e298d2d59a5c6d7894a59dbf6eb6ae6b65215e4b1c5e03",
+      "hash": "f1b12c83544674f7fabe89400ffe8fddd595ffbe5aad0f8be6371cb9069842ba",
       "title": "#13256 [SOA] Expose Email 2 on Contact Card",
       "source": "bcapps-prs",
-      "at": "2026-11-13T00:57:12.994Z",
+      "at": "2026-12-26T00:37:25.561Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/sales-order-agent",
@@ -12041,10 +12035,10 @@
     "change/bcapps/13261": {
       "kind": "change",
       "key": "change/bcapps/13261",
-      "hash": "6c65e6a26e31c36ca7fa6e38b6882c6f1fcaa2b9419e131424457f9b82396af7",
+      "hash": "9c101abdd5fe6b306d947f4f92e82868df1260b8178b697aa8c6be390f5f5c4d",
       "title": "#13261 [Backport 29.x] [Extensibility Request] [SCM] 2026-10-26",
       "source": "bcapps-prs",
-      "at": "2026-10-30T08:04:05.993Z",
+      "at": "2026-12-26T00:37:31.146Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/quality-management",
@@ -12212,14 +12206,14 @@
     "change/bcapps/13325": {
       "kind": "change",
       "key": "change/bcapps/13325",
-      "hash": "4cddbb645447eb57d57b57b851019de3a7ad609cd4ae7906ee7b48e611587dd5",
+      "hash": "014a9030076d96564cae79eb3ad4ebaf23e26a336ab297407d24c00e0e0edc6e",
       "title": "#13325 [Quality Management] Certificate of analysis shows now full name instead of the ID.",
       "source": "bcapps-prs",
-      "at": "2026-11-06T00:57:04.006Z",
+      "at": "2026-12-26T00:37:31.146Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/quality-management",
-          "quote": "Certificate of Analysis, General Purpose Inspection and Non-Conformance reports now show a full name"
+          "quote": "Quality Management Certificate of Analysis, General Purpose Inspection and Non-Conformance reports"
         }
       ]
     },
@@ -12516,10 +12510,10 @@
     "change/bcapps/13427": {
       "kind": "change",
       "key": "change/bcapps/13427",
-      "hash": "4424fbac73791244dbac724cc6eef54523996e667b0ef77357f7fe222ea79b63",
+      "hash": "3e4a657cdcf71d29e2d9aed6e7c0b962484cbbf5af77674e5508015c0d594402",
       "title": "#13427 [Quality Management] Confirm before finishing on Create Re-inspection",
       "source": "bcapps-prs",
-      "at": "2026-11-06T00:57:04.006Z",
+      "at": "2026-12-26T00:37:31.146Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/quality-management",
@@ -12530,24 +12524,24 @@
     "change/bcapps/13428": {
       "kind": "change",
       "key": "change/bcapps/13428",
-      "hash": "bac5b1293e6b0944bbac5243d3c16f99830ca847502b0e6942167466b83c6c5f",
+      "hash": "89c669b3fdbb3337ad10325a39e0ac16473359c0278c74b820c5dbb0963b9abe",
       "title": "#13428 [Quality Management] Keep Sample Size and Pass/Fail Quantity within Quantity (Base)",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:12.235Z",
+      "at": "2026-12-26T00:37:31.146Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-quality-management",
-          "quote": "Quality Management inspections now enforce that Sample Size and Pass/Fail Quantity"
+          "topic": "topic/business-central/business-functionality/quality-management",
+          "quote": "Quality Management inspections now enforce that Sample Size and Pass/Fail Quantity cannot exceed Quantity"
         }
       ]
     },
     "change/bcapps/13429": {
       "kind": "change",
       "key": "change/bcapps/13429",
-      "hash": "c092c5fcf2ca9c14e15b57969b03694b1e7654eb3dc08bd3fff931614a5a8fee",
+      "hash": "2c436f989ec481eb11dc2f4db7cb1459ca247a296e25987d082505d3738ad2af",
       "title": "#13429 [Quality Management] Receiving setup guide: don't offer the warehouse receipt Create trigger",
       "source": "bcapps-prs",
-      "at": "2026-11-07T01:01:01.409Z",
+      "at": "2026-12-26T00:37:31.146Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/quality-management/set-up-quality-management",
@@ -12600,24 +12594,24 @@
     "change/bcapps/13439": {
       "kind": "change",
       "key": "change/bcapps/13439",
-      "hash": "4a3a8d06e63c1e4c5dacf9888081cfa3c7a9ee14cb45766bec368ca02faa13f8",
+      "hash": "06221ba15569b82fd091a03f98bb67d2bbbe0a54ce02ae3fd76abd0828fc0f52",
       "title": "#13439 Validate negative Reorder Quantity for Fixed Reorder Qty. planning",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:12.235Z",
+      "at": "2026-12-26T00:37:31.146Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/set-up-business-central/setup-best-practices-for-complex-applica/setup-best-practices-supply-planning",
-          "quote": "Validate negative Reorder Quantity for Fixed Reorder Qty. planning"
+          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
+          "quote": "Item, Item Template, and Stockkeeping Unit now reject negative Reorder Quantities"
         }
       ]
     },
     "change/bcapps/13442": {
       "kind": "change",
       "key": "change/bcapps/13442",
-      "hash": "100b0858d3162335160904e460558563ce4681866707830665d7ecfe4f809087",
+      "hash": "151780258604f4996223e8b35f9fc1c12fcd0191ac410ee5fa2b63feaa9ffebf",
       "title": "#13442 [SCM] Post Inventory Cost to G/L: stop using marks, add clean-up for Post Value Entry to G/L",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:12.235Z",
+      "at": "2026-12-26T00:37:30.570Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
@@ -12948,21 +12942,31 @@
         }
       ]
     },
+    "change/bcapps/13551": {
+      "kind": "change",
+      "key": "change/bcapps/13551",
+      "hash": "64a4ad1d7b1d045648e038341bfac93d55185100d32c54b36b4f3e84bc3fb140",
+      "title": "#13551 [29.X]-Reserved quantities do not match the expected quantities after planning ",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:30.570Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
+          "quote": "reserved quantities match the expected quantities after planning"
+        }
+      ]
+    },
     "change/bcapps/13552": {
       "kind": "change",
       "key": "change/bcapps/13552",
-      "hash": "756d2461c64c2d53ef1cad1a06c2a3dfc15dc4ce4b5782d632ffb43e2078cb60",
+      "hash": "c4ab4c3e8c694231efb4127be40ec7df712ff45196d8e7806eabdd1f2c80ddff",
       "title": "#13552 [Main]- Warehouse shipment item tracking inherits the source line's stale pick bin on the Transfer and Purchase-Return branches, so a second partial shipment fails with \"You cannot select more than 0 units\"",
       "source": "bcapps-prs",
-      "at": "2026-11-16T00:55:42.756Z",
+      "at": "2026-12-26T00:37:30.570Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "Warehouse shipment item tracking inherits the source line's stale pick bin"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "second partial shipment fails with You cannot select more than 0 units"
+          "quote": "Warehouse shipment item tracking on the Transfer and Purchase-Return branches"
         }
       ]
     },
@@ -13005,32 +13009,28 @@
     "change/bcapps/13560": {
       "kind": "change",
       "key": "change/bcapps/13560",
-      "hash": "fd107a1cb3a6ebbb222b69e347d7f1886fba4e25047719522e76bb5eeaa73ad1",
+      "hash": "636b518413aac16ef95bd334048be860055349bd5e63b741b5328dd3d79e57aa",
       "title": "#13560 [QM] Move Inventory: allow destination location for non-directed item",
       "source": "bcapps-prs",
-      "at": "2026-11-06T00:57:04.006Z",
+      "at": "2026-12-26T00:37:30.570Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/quality-management",
-          "quote": "Quality Management Move Inventory report now allows a destination location to be set"
+          "quote": "Quality Management Move Inventory report now allows a destination location"
         }
       ]
     },
     "change/bcapps/13562": {
       "kind": "change",
       "key": "change/bcapps/13562",
-      "hash": "b031d4d221cf99ab5817357783428048f420b9f82841f654687d9a05e952773d",
+      "hash": "f6c4159588393a15a6a15cb0d20ece38c63db11746de114def096f74bb82ae5d",
       "title": "#13562 [29.X]-Production Order Fails to Finish Due to Quantity Rounding Difference Between Component Consumption and Item Tracking Quantity - Copy",
       "source": "bcapps-prs",
-      "at": "2026-11-28T01:04:53.964Z",
+      "at": "2026-12-26T00:37:30.570Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "component consumption and the item tracking quantity differ only by rounding"
-        },
-        {
           "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "Production order can now be finished when the component consumption"
+          "quote": "production order can now be finished when the component consumption and the item tracking quantity differ only by rounding"
         }
       ]
     },
@@ -13167,10 +13167,10 @@
     "change/bcapps/13607": {
       "kind": "change",
       "key": "change/bcapps/13607",
-      "hash": "f2a8fdb6508a5a048fe145b2ddec104767b49e5c43aa24c7aec2cd6bcad15dc3",
+      "hash": "52de5211c45447830b25534668530edb6d243cfedec1a7cd59a8fd0328205cbf",
       "title": "#13607  [Main][ALL-E] Report 713 \"Inventory Custmer Sales\" – Excel (data only) export generates one row per Item Ledger Entry with NULL values instead of one aggregated row per Item/Customer combinationInitial commit",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:11.646Z",
+      "at": "2026-12-26T00:37:30.570Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/inventory/inventory-analytics/built-in-inventory-and-warehouse-reports",
@@ -13605,14 +13605,14 @@
     "change/bcapps/13725": {
       "kind": "change",
       "key": "change/bcapps/13725",
-      "hash": "d4b5bb93cc344257df5d1d4db9c1853fa63aead73a1cb635854257f2884ed2ae",
+      "hash": "0f02d1288835280ca55f723fd03bbe5213bcb318eb77d8b5d700314e41d0be02",
       "title": "#13725 Reduce repeated ILE reads and JIT loads in average cost adjustment",
       "source": "bcapps-prs",
-      "at": "2026-11-07T01:01:01.409Z",
+      "at": "2026-12-26T00:37:30.806Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
-          "quote": "Codeunit 5895 Inventory Adjustment reduces repeated database reads and JIT loads during average cost calculation"
+          "quote": "Reduce repeated ILE reads and JIT loads in average cost adjustment"
         }
       ]
     },
@@ -13688,14 +13688,14 @@
     "change/bcapps/13759": {
       "kind": "change",
       "key": "change/bcapps/13759",
-      "hash": "c922410b0b6cef200bd0c111d88a99770e4812336f51db26ab29299b172c385d",
+      "hash": "7b2bda7d830785d42be023b2634b79d9aa74b8987dcf4b4f0e41e7db5f98270b",
       "title": "#13759 [Layers, Apps] Remove CLEAN27 obsolete code",
       "source": "bcapps-prs",
-      "at": "2026-12-15T00:56:35.712Z",
+      "at": "2026-12-26T00:37:25.561Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development",
-          "quote": "Obsolete code guarded by CLEAN27 preprocessor tags is removed"
+          "quote": "Obsolete code guarded by CLEAN27 preprocessor tags is removed from W1 and regional/country apps"
         }
       ]
     },
@@ -13766,14 +13766,14 @@
     "change/bcapps/13778": {
       "kind": "change",
       "key": "change/bcapps/13778",
-      "hash": "93b1d4be5c70de36bd60484fb23d2e12955a9c6047ac7d6fa5bee3b1467ac40a",
+      "hash": "362c412ff005dddd8610de7ab00f7ac73887387633580a36242b0b12f058da73",
       "title": "#13778 []Main[ALL-E] Dimensions of components are incorrectly populated when creating Production Order through Order Planning",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:11.646Z",
+      "at": "2026-12-26T00:37:30.806Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/finance/working-with-dimensions",
-          "quote": "Component dimensions in Order Planning now follow Production Order source code and dimension-priority rules"
+          "topic": "topic/business-central/business-functionality/planning",
+          "quote": "ensuring consistent dimension assignment for production order components"
         }
       ]
     },
@@ -13831,18 +13831,14 @@
     "change/bcapps/13801": {
       "kind": "change",
       "key": "change/bcapps/13801",
-      "hash": "6f3a97ced7101927531725aeea18d004cf98635e56ec92c9f7c0dbfed3d32356",
+      "hash": "fef57ff44bc63b7181608840da4885728de104904b21e952a6459fedc50d0740",
       "title": "#13801 [29.x][ALL-E] Report 713 \"Inventory Custmer Sales\" – Excel (data only) export generates one row per Item Ledger Entry with NULL values instead of one aggregated row per Item/Customer combination - Copy",
       "source": "bcapps-prs",
-      "at": "2026-11-16T00:55:42.756Z",
+      "at": "2026-12-26T00:37:30.806Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/inventory/inventory-analytics/built-in-inventory-and-warehouse-reports",
           "quote": "Report 713 Inventory - Customer Sales no longer emits intermediate rows"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/inventory/inventory-analytics",
-          "quote": "Excel (data only) export now gives one aggregated row per Item/Customer combination"
         }
       ]
     },
@@ -13965,14 +13961,14 @@
     "change/bcapps/13855": {
       "kind": "change",
       "key": "change/bcapps/13855",
-      "hash": "3a8abb6e6efeb0e3061f642fcc1c9fd48de2db096b0ab313ec29a99a36f86f62",
+      "hash": "e97876c034cde79ed26f73d19e194f8e2d3017c14a21c1aa024ae492a55b2be7",
       "title": "#13855 [Main][ALL-E] Item Attributes (Decimal): Unable to Enter 0 After Clearing the Attribute Value to blank ",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:11.646Z",
+      "at": "2026-12-26T00:37:30.806Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "Fixed decimal item attribute lookup to correctly distinguish between blank and zero values"
+          "quote": "Fixed decimal item attribute lookup to correctly distinguish"
         }
       ]
     },
@@ -14072,14 +14068,14 @@
     "change/bcapps/13898": {
       "kind": "change",
       "key": "change/bcapps/13898",
-      "hash": "0d043ed141e78fc15c271594d6ea6f087414c2cf98f6c34bed98a574129aad87",
+      "hash": "550abc503bc67e77860fc4f55c4712d80dd1d9d5844c26dc84cb48929f156ead",
       "title": "#13898 [29.x][ALL-E] Item Attributes (Decimal): Unable to Enter 0 After Clearing the Attribute Value to blank",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:11.646Z",
+      "at": "2026-12-26T00:37:30.806Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "Decimal item attributes now correctly handle entering 0 after clearing a value to blank"
+          "quote": "Decimal item attributes now correctly handle entering 0 after clearing"
         }
       ]
     },
@@ -14193,10 +14189,10 @@
     "change/bcapps/13926": {
       "kind": "change",
       "key": "change/bcapps/13926",
-      "hash": "9a7a60be9b834e87f1af3d341df1392625d4a024465fc0b71febcdf5d9263267",
+      "hash": "46bea3ea48bf6804665681bf48cc23c760bbf946d5065d0d807c7cd351682837",
       "title": "#13926 Bug 648938: Transfer Routes matrix does not indicate configured direct routes",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:11.646Z",
+      "at": "2026-12-26T00:37:30.806Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/inventory",
@@ -14272,14 +14268,14 @@
     "change/bcapps/13964": {
       "kind": "change",
       "key": "change/bcapps/13964",
-      "hash": "55347de58b9dcab518c056173e0b9cbc9b6bf591946bd703928b4bd606e09b82",
+      "hash": "32302522812b33814cf11a08c2fc9eed23972d84e5bcf9bc026aa778ce64eddc",
       "title": "#13964 Adjust relevance score for new embedding model",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:11.940Z",
+      "at": "2026-12-26T00:37:33.184Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/sales-line-suggestion-preview",
-          "quote": "Relevance score thresholds for item search have been adjusted to work with a new embedding model"
+          "quote": "Minimum context-aware ranking score lowered from 0.70 to 0.25 in Sales Lines Suggestions"
         }
       ]
     },
@@ -14397,14 +14393,14 @@
     "change/bcapps/14007": {
       "kind": "change",
       "key": "change/bcapps/14007",
-      "hash": "f50f1e93ad3472c58514058a4b0e218e44b4bdcb2b25a889604076ed981f873e",
+      "hash": "de2fefcf3e4a2eaefc35fc24107e449eb9cc5f5f8cedb218e46bd6b27d003e71",
       "title": "#14007 Obsolete Create Product Information with Copilot",
       "source": "bcapps-prs",
-      "at": "2026-11-18T00:54:33.631Z",
+      "at": "2026-12-26T00:37:33.184Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/suggest-item-substitutions-preview",
-          "quote": "The Item Substitution Entry page shows a notification pointing users to modern search"
+          "topic": "topic/business-central/business-functionality/inventory",
+          "quote": "Create Product Information with Copilot app is discontinued"
         }
       ]
     },
@@ -14434,14 +14430,14 @@
     "change/bcapps/14013": {
       "kind": "change",
       "key": "change/bcapps/14013",
-      "hash": "9ceb1a24f9cf81f4f36b21e2baf6641f7e7a2f3449e8ad07dd2c81aaefb22b4d",
+      "hash": "05f27457a46d10fe1e1b1a3c78de1e4c2adc5fae07cc69e1d3e0483703c462ae",
       "title": "#14013 [29x]- Warehouse shipment item tracking inherits the source line's stale pick bin on the Transfer and Purchase-Return branches, so a second partial shipment fails with \"You cannot select more than 0 units\"",
       "source": "bcapps-prs",
-      "at": "2026-11-24T01:01:46.448Z",
+      "at": "2026-12-26T00:37:33.184Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "Warehouse shipment item tracking inherits the source line's stale pick bin"
+          "quote": "Warehouse shipment item tracking on Transfer and Purchase-Return branches no longer inherits stale pick bins"
         }
       ]
     },
@@ -14475,13 +14471,13 @@
     "change/bcapps/14020": {
       "kind": "change",
       "key": "change/bcapps/14020",
-      "hash": "06f4efc9b442f5d9d76bc3a97bd9355e77fdd180d501493175134861306ae8fd",
+      "hash": "e36839add6f199ceb4e5564d771bfa856cf97b0f8f6807d3f6158ee336ad555b",
       "title": "#14020 Bug 650215: Direct Transfer route does not populate configured In-Transit Code on transfer order",
       "source": "bcapps-prs",
-      "at": "2026-11-20T00:54:19.004Z",
+      "at": "2026-12-26T00:37:33.184Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/inventory",
+          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
           "quote": "Transfer orders using routes now correctly apply the configured In-Transit Code"
         }
       ]
@@ -14600,14 +14596,14 @@
     "change/bcapps/14080": {
       "kind": "change",
       "key": "change/bcapps/14080",
-      "hash": "a7c42ec0011f8e2b89310edd30acba50bb3461aaf5d43accf02fc6cc634d5076",
+      "hash": "7979de7b5a8196923a38a31e076cad1b0b806202adbd2848afc364c558c5afda",
       "title": "#14080 [master] Reversed output entry stays uninvoiced (Invoiced Quantity = 0) after reopening a finished production order, causing quantity discrepancy in Inventory Valuation",
       "source": "bcapps-prs",
-      "at": "2026-11-21T00:53:31.398Z",
+      "at": "2026-12-26T00:37:33.184Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
-          "quote": "inventory valuation discrepancies caused by uninvoiced reversed entries"
+          "quote": "Reversed output entries now correctly track invoiced quantity when production orders are reopened"
         }
       ]
     },
@@ -14780,14 +14776,14 @@
     "change/bcapps/14124": {
       "kind": "change",
       "key": "change/bcapps/14124",
-      "hash": "9dec26f426e56b4ef0aadc52829ad394b44ce73f112a5241aacf720ed499044f",
+      "hash": "b1931a98b426f0db51c1511bf98aa7e9ba480ec5dea582fad80103f630268013",
       "title": "#14124 [main] Bug 658242 IT Report 12135 \"Fiscal Inventory Valuation\" shows prior-year value for an item first posted in a later year",
       "source": "bcapps-prs",
-      "at": "2026-11-20T00:54:19.004Z",
+      "at": "2026-12-26T00:37:33.184Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/local-functionality/italy/inventory",
-          "quote": "In the Italian localization, report 12135 Fiscal Inventory Valuation no longer shows"
+          "quote": "Italian localization, report 12135 Fiscal Inventory Valuation no longer shows a prior-year value"
         }
       ]
     },
@@ -14817,14 +14813,14 @@
     "change/bcapps/14134": {
       "kind": "change",
       "key": "change/bcapps/14134",
-      "hash": "b3f6c01523ddb360b4e29d1bb5ec1c042477d8de947e8cbe57fc91585fceef9e",
+      "hash": "c2f60a34476f5458b3d937e110868ba8ffbfe21ce9bbf49660275ae5715a3134",
       "title": "#14134 [Master]-Cancel Posted Sales Credit Memo requires \"Sales Line Disc. Account\" in General Posting Setup even when Discount Posting = No Discounts and the document has no discounts-",
       "source": "bcapps-prs",
-      "at": "2026-12-15T00:56:35.712Z",
+      "at": "2026-12-26T00:37:25.561Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/finance/manage-receivables",
-          "quote": "Canceling posted sales credit memos no longer requires"
+          "topic": "topic/business-central/business-functionality/sales",
+          "quote": "Canceling posted sales credit memos no longer requires a sales line discount account"
         }
       ]
     },
@@ -14914,10 +14910,10 @@
     "change/bcapps/14147": {
       "kind": "change",
       "key": "change/bcapps/14147",
-      "hash": "3da0b491de12fe051935ab46bf757eb57354f15fc3db3adca6dfc87e6eb6b464",
+      "hash": "53ef0675ed8121e937ade3c140a1b8a06e142e9ce281ee7276d69aeb7114070c",
       "title": "#14147 Fix reactivated direct transfer and BEANS issues",
       "source": "bcapps-prs",
-      "at": "2026-11-21T00:53:31.398Z",
+      "at": "2026-12-26T00:37:32.137Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
@@ -14987,18 +14983,14 @@
     "change/bcapps/14186": {
       "kind": "change",
       "key": "change/bcapps/14186",
-      "hash": "71b7da531892e1c1bec255ae2e52b89c5ab3c923a5cff6679937118d3aad4931",
+      "hash": "5d25b566e4be440130589c396db8ef01d9462eb03a5687a57c2b0b06318efef6",
       "title": "#14186 [Master]-Production Order - WIP shows different WIP depending on Starting Date after revaluing reversed consumption",
       "source": "bcapps-prs",
-      "at": "2026-11-28T01:04:53.964Z",
+      "at": "2026-12-26T00:37:32.137Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
+          "topic": "topic/business-central/business-functionality/inventory/inventory-analytics/built-in-inventory-and-warehouse-reports",
           "quote": "Fixed the WIP calculation in report 5802 Inventory Valuation - WIP"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
-          "quote": "WIP value no longer depends on the Starting Date used"
         }
       ]
     },
@@ -15103,14 +15095,14 @@
     "change/bcapps/14219": {
       "kind": "change",
       "key": "change/bcapps/14219",
-      "hash": "28c38c5e61006895ac7ed9ba1ed6033ca75a21fa9a686d8307c9198d155eacd2",
+      "hash": "68810138e2efc9f987c91a57670ba0c6343112eb05f87ccb74f3d81a51e1e26c",
       "title": "#14219 [QM] Copy template doesn't ignore target description anymore ",
       "source": "bcapps-prs",
-      "at": "2026-11-20T00:54:19.004Z",
+      "at": "2026-12-26T00:37:32.137Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/quality-management",
-          "quote": "The Qlty. Inspection Copy Template report (20402) in Quality Management no longer ignores"
+          "topic": "topic/business-central/business-functionality/quality-management/set-up-quality-management",
+          "quote": "Report 20402 no longer ignores the target description when copying a template"
         }
       ]
     },
@@ -15159,17 +15151,13 @@
     "change/bcapps/14240": {
       "kind": "change",
       "key": "change/bcapps/14240",
-      "hash": "bc4869de11c44b9d91512381c4b08e4c18a66bb349c316244cfefa8d69125f75",
+      "hash": "ac2b0b98066f4c3ff45eb148ae0683a392f686cd5216e3203004afe798c9bebd",
       "title": "#14240 [Main]-\"Cannot match item tracking\" when partially posting an Inventory Pick for lot-tracked items with Strict Expiration Posting enabled",
       "source": "bcapps-prs",
-      "at": "2026-11-28T01:04:53.964Z",
+      "at": "2026-12-26T00:37:32.137Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "lot-tracked items with Strict Expiration Posting enabled"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/inventory",
           "quote": "Partial posting of Inventory Picks split by lot now works correctly"
         }
       ]
@@ -15191,36 +15179,28 @@
     "change/bcapps/14243": {
       "kind": "change",
       "key": "change/bcapps/14243",
-      "hash": "334574194c66e54bb44181ae4de4b48f829ca6a24c1830476f2c8f5b6c20c1a5",
+      "hash": "3c7b2df08738bda1d54f482ec99f101ba21e4c35f1248fa39c36554a94352540",
       "title": "#14243 [Main]- Lot-for-Lot accumulation splits supply into multiple requisition lines when Dampener Period and Safety Stock are enabled",
       "source": "bcapps-prs",
-      "at": "2026-11-30T00:44:31.169Z",
+      "at": "2026-12-26T00:37:32.137Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "Fixed Lot-for-Lot accumulation in inventory planning to consolidate multiple requisition lines"
-        },
-        {
           "topic": "topic/business-central/business-functionality/set-up-business-central/setup-best-practices-for-complex-applica/setup-best-practices-supply-planning",
-          "quote": "Lot-for-Lot items with both Dampener Period and Safety Stock set"
+          "quote": "Fixed Lot-for-Lot accumulation in inventory planning to consolidate multiple requisition lines"
         }
       ]
     },
     "change/bcapps/14281": {
       "kind": "change",
       "key": "change/bcapps/14281",
-      "hash": "18d6d465107b0bd943572752c7564cd73065201439b441a3b3980901dfd7b750",
+      "hash": "24d71b32b166dc9c22e6fa5128a6cd955070960508c1b8b9c412288dadb248b6",
       "title": "#14281 Fix manufacturing enum fallback in item journals",
       "source": "bcapps-prs",
-      "at": "2026-11-23T00:54:54.167Z",
+      "at": "2026-12-26T00:37:32.137Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "item tracking validation, recurring journal selection"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "manufacturing enum fallback in item journals"
+          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
+          "quote": "Item journal code no longer treats ordinary lines and templates as manufacturing records"
         }
       ]
     },
@@ -15359,6 +15339,20 @@
         }
       ]
     },
+    "change/bcapps/14330": {
+      "kind": "change",
+      "key": "change/bcapps/14330",
+      "hash": "76c3375d65197fab275e8edf6785f9ab47de58932975709252e907eb590a6361",
+      "title": "#14330 Bulk accept, clear and reset action messages in planning, requisition and subcontracting worksheets",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:36.212Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/planning",
+          "quote": "Planners can now bulk accept, clear, or reset action message acceptances on planning, requisition, and subcontracting worksheets"
+        }
+      ]
+    },
     "change/bcapps/14331": {
       "kind": "change",
       "key": "change/bcapps/14331",
@@ -15371,13 +15365,13 @@
     "change/bcapps/14332": {
       "kind": "change",
       "key": "change/bcapps/14332",
-      "hash": "4349be9e525e8fae5c2428c0af7c46c4bd34957523a90d72df30a1d0e1de3e53",
+      "hash": "513f58b627e97ece4548636af596d6d0b5be66af208f0f059cf331ba697031d7",
       "title": "#14332 Bug 660000: [64bit] Overflow in item application entry",
       "source": "bcapps-prs",
-      "at": "2026-11-22T00:55:07.820Z",
+      "at": "2026-12-26T00:37:36.212Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
+          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
           "quote": "Some variables in the Item Application Entry table were declared as Integer instead of BigInteger"
         }
       ]
@@ -15587,6 +15581,20 @@
         }
       ]
     },
+    "change/bcapps/14421": {
+      "kind": "change",
+      "key": "change/bcapps/14421",
+      "hash": "a1d4704eaf87032ba77eb54fbffbcd6448b123987054ab959b34dc347ff2fd7a",
+      "title": "#14421 [29x]- Lot-for-Lot accumulation splits supply into multiple requisition lines when Dampener Period and Safety Stock are enabled- #14243",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:36.212Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/planning",
+          "quote": "Lot-for-Lot planning no longer incorrectly splits accumulated supply across multiple requisition lines"
+        }
+      ]
+    },
     "change/bcapps/14423": {
       "kind": "change",
       "key": "change/bcapps/14423",
@@ -15604,18 +15612,14 @@
     "change/bcapps/14427": {
       "kind": "change",
       "key": "change/bcapps/14427",
-      "hash": "369ed5366778433e3f55bb74eaa053ef6a2a799974accdfb2422f39ac4467cbf",
+      "hash": "b9cceef29741e972e12662dbc61e670190c52e1da9854a14246c5c300a318865",
       "title": "#14427 [main] Bug 660065 Direct transfer with \"Shipment and Receipt\" posting can't be posted when an In-Transit Code is specified",
       "source": "bcapps-prs",
-      "at": "2026-11-30T14:55:33.240Z",
+      "at": "2026-12-26T00:37:36.212Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "Direct transfers with 'Shipment and Receipt' posting now succeed when an In-Transit Code is specified"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
-          "quote": "allowing the shipment leg to post to a real in-transit location instead of requiring a blank location"
+          "quote": "Direct transfers with Shipment and Receipt posting now succeed when an In-Transit Code is specified"
         }
       ]
     },
@@ -15636,14 +15640,14 @@
     "change/bcapps/14432": {
       "kind": "change",
       "key": "change/bcapps/14432",
-      "hash": "7ba424a79344d6fd9bdb52da2472ba9a8a799114cf14896b5f9e1689845ab9f3",
+      "hash": "5d8483d3cee8ba5a9233f7ea1ce8144ddd230a534495ce180d6baa512cdc441e",
       "title": "#14432 [Main]- Item Journal approval link fails after approver switches batches",
       "source": "bcapps-prs",
-      "at": "2026-11-28T01:04:51.263Z",
+      "at": "2026-12-26T00:37:36.212Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
-          "quote": "Item Journal approval link fails after approver switches batches"
+          "quote": "Item Journal approval links failing when approvers had previously accessed a different batch"
         }
       ]
     },
@@ -15710,18 +15714,14 @@
     "change/bcapps/14450": {
       "kind": "change",
       "key": "change/bcapps/14450",
-      "hash": "5a68b517b994a65b5d5e5058e10aca5ccd6df633fb23b3b925c3ecd5aa64e47f",
+      "hash": "04c59010fd2686c54fd785e03e1743e62a80ce6ffc0a8afe85bc69b2bee17933",
       "title": "#14450  [29.x] Reversed output entry stays uninvoiced (Invoiced Quantity = 0) after reopening a finished production order, causing quantity discrepancy in Inventory Valuation",
       "source": "bcapps-prs",
-      "at": "2026-11-28T01:04:51.263Z",
+      "at": "2026-12-26T00:37:36.212Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
-          "quote": "Reversed output entry stays uninvoiced causing quantity discrepancy in Inventory Valuation"
-        },
-        {
           "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
-          "quote": "removes the quantity discrepancy it caused in Inventory Valuation"
+          "quote": "Reversed output entry stays uninvoiced causing quantity discrepancy in Inventory Valuation"
         }
       ]
     },
@@ -15939,21 +15939,31 @@
         }
       ]
     },
+    "change/bcapps/14505": {
+      "kind": "change",
+      "key": "change/bcapps/14505",
+      "hash": "0972734c43815973b5bdf48676abc7bba398a8a38be530b9de8b6b207542626f",
+      "title": "#14505 [main] Bug 649010: Transfer Route bypasses Direct Transfer validation and creates orders that fail during posting",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:36.146Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
+          "quote": "Transfer Route bypasses Direct Transfer validation and creates orders"
+        }
+      ]
+    },
     "change/bcapps/14506": {
       "kind": "change",
       "key": "change/bcapps/14506",
-      "hash": "e1fae560d1ea52a56c560830677f00cca563ffd859f7f622ea36a782287d0da1",
+      "hash": "2555724efbbf374a115f90420e14f6a5f1328abedaa5575a6a6b13ef16d47e07",
       "title": "#14506 [29.x]-\"Cannot match item tracking\" when partially posting an Inventory Pick for lot-tracked items with Strict Expiration Posting enabled",
       "source": "bcapps-prs",
-      "at": "2026-11-28T01:04:51.263Z",
+      "at": "2026-12-26T00:37:36.146Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "inventory picks for lot-tracked items with Strict Expiration Posting enabled"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "Partial posting of inventory picks for lot-tracked items now works correctly"
+          "quote": "Cannot match item tracking when partially posting an Inventory Pick"
         }
       ]
     },
@@ -16305,35 +16315,27 @@
     "change/bcapps/14638": {
       "kind": "change",
       "key": "change/bcapps/14638",
-      "hash": "0c8c8a3e4a268d28feab7b278f380c145bad153345129e32a21c804834179a6e",
+      "hash": "6de87217757092c1d2ef65b8927e0d1d1eb776360bef383544323d591d1019a9",
       "title": "#14638 [29.x]-Adjust Cost Creates an Output Value Entry with Entry Type = Variance and Expected Cost = Yes After Reversing a Finished Production Order.",
       "source": "bcapps-prs",
-      "at": "2026-12-01T01:05:26.266Z",
+      "at": "2026-12-26T00:37:36.146Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
-          "quote": "Adjust Cost incorrectly created variance value entries with Expected Cost"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing/design-details-posting-date-on-adjustmen",
-          "quote": "variance value entries with Expected Cost set to Yes instead of No"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
-          "quote": "ensures these entries are posted as actual cost with Expected Cost = No"
+          "quote": "Adjust Cost Creates an Output Value Entry with Entry Type = Variance"
         }
       ]
     },
     "change/bcapps/14639": {
       "kind": "change",
       "key": "change/bcapps/14639",
-      "hash": "ce56fcba479a53cb2a7a36209b14d4cc5dcb3c88f9cc3c4bcaebf340f27b8574",
+      "hash": "d96358a45eb27046f3aa515dd2f48d97409275e05ff8ff19f9c09eb3a4e4d2c7",
       "title": "#14639 [29.x]- Item Journal approval link fails after approver switches batches",
       "source": "bcapps-prs",
-      "at": "2026-12-08T01:02:11.277Z",
+      "at": "2026-12-26T00:37:36.146Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
+          "topic": "topic/business-central/business-functionality/inventory",
           "quote": "Item Journal approval link fails after approver switches batches"
         }
       ]
@@ -16403,6 +16405,20 @@
         }
       ]
     },
+    "change/bcapps/14658": {
+      "kind": "change",
+      "key": "change/bcapps/14658",
+      "hash": "a6ba13a3a656bf889997910967c481f13a9ec57c053ba40893a3a5658b591e7f",
+      "title": "#14658 Preserve purchase order VAT group in Get Order Lines",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:36.146Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
+          "quote": "Purchase Invoice Get Order Lines now preserves the VAT product posting group"
+        }
+      ]
+    },
     "change/bcapps/14660": {
       "kind": "change",
       "key": "change/bcapps/14660",
@@ -16446,6 +16462,20 @@
         {
           "topic": "topic/business-central/business-functionality/finance/manage-receivables",
           "quote": "Fixed billing calculations for subscription invoices when customers have prices including VAT enabled"
+        }
+      ]
+    },
+    "change/bcapps/14677": {
+      "kind": "change",
+      "key": "change/bcapps/14677",
+      "hash": "54a675dff811d366bc80880538c076cd1862a0e47f328ebd55ef9efa40b88abe",
+      "title": "#14677 [Main]- Unexpected behavior when backdating standard cost revaluation after production and transfers",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:36.146Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
+          "quote": "Calculate Inventory Value now includes the existing cost of transfer entries"
         }
       ]
     },
@@ -16590,6 +16620,20 @@
         {
           "topic": "topic/business-central/business-functionality/finance/closing-years-and-periods",
           "quote": "Improves performance for end-of-year closing operations in IT tenants"
+        }
+      ]
+    },
+    "change/bcapps/14716": {
+      "kind": "change",
+      "key": "change/bcapps/14716",
+      "hash": "2fe064a4086d28833f13728ed9761e045aa6082ff5887eb6803aec919efc6719",
+      "title": "#14716 [29x] Bug 660065 Direct transfer with \"Shipment and Receipt\" posting can't be posted when an In-Transit Code is specified",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:39.979Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
+          "quote": "Direct transfers with \"Shipment and Receipt\" posting now work correctly when an In-Transit Code is specified"
         }
       ]
     },
@@ -16893,14 +16937,14 @@
     "change/bcapps/14803": {
       "kind": "change",
       "key": "change/bcapps/14803",
-      "hash": "4c191aec0dea4ec59b857cd02fbb7d995f1b210d234d0dcf3d4a5bb193c3a881",
+      "hash": "387243ab49c2b1f53df086400a7ad5a3c7a2acb0c5aafa8e20874477546ad5a1",
       "title": "#14803 [Master]-Adjust Cost - Item Entries fails with \"Production Blocked is Output\" error when creating a Rounding adjustment for existing output entries",
       "source": "bcapps-prs",
-      "at": "2026-12-08T01:02:11.277Z",
+      "at": "2026-12-26T00:37:39.979Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
-          "quote": "Adjust Cost - Item Entries fails with Production Blocked is Output error"
+          "quote": "Cost adjustment could fail while posting rounding adjustments for existing output entries"
         }
       ]
     },
@@ -17038,6 +17082,20 @@
         }
       ]
     },
+    "change/bcapps/14834": {
+      "kind": "change",
+      "key": "change/bcapps/14834",
+      "hash": "bf1b0d82911c169d48aaad29cc1dedc5d1b7fac9492a545b029c6ef610bb51d0",
+      "title": "#14834 Inventory: Run Checks logs every item with residual cost for zero inventory",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:39.979Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
+          "quote": "Cost Adjmt. Signals now correctly logs items with residual cost and zero inventory"
+        }
+      ]
+    },
     "change/bcapps/14835": {
       "kind": "change",
       "key": "change/bcapps/14835",
@@ -17097,18 +17155,14 @@
     "change/bcapps/14845": {
       "kind": "change",
       "key": "change/bcapps/14845",
-      "hash": "993f9bcbb075207563361f4cab6f01ec93350a6fa20bfb9f411ecbe5026df58c",
+      "hash": "5502d73a7ff444d6e1668b8fcdc90a38bc9eeef6e09cd132073c6b828aa46e5c",
       "title": "#14845 Inventory: Transfer Routes matrix shows a configured in-transit code for direct routes",
       "source": "bcapps-prs",
-      "at": "2026-12-05T01:00:44.848Z",
+      "at": "2026-12-26T00:37:39.979Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "Transfer Routes matrix shows a configured in-transit code for direct routes"
-        },
-        {
           "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
-          "quote": "Direct routes with an in-transit code now show the code value"
+          "quote": "The Transfer Routes Matrix now correctly displays a configured in-transit code for direct routes"
         }
       ]
     },
@@ -17312,6 +17366,20 @@
       "at": "2026-12-25T00:43:37.346Z",
       "matches": []
     },
+    "change/bcapps/14886": {
+      "kind": "change",
+      "key": "change/bcapps/14886",
+      "hash": "305fbef897f044d505f0468c560780917a900081b73c48ac8f0e45d4ce13a486",
+      "title": "#14886 Sales: Reopen only credited item tracking when a corrective credit memo restores the order",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:25.561Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
+          "quote": "Corrective credit memos now selectively reopen item tracking based on what was actually credited"
+        }
+      ]
+    },
     "change/bcapps/14890": {
       "kind": "change",
       "key": "change/bcapps/14890",
@@ -17403,11 +17471,25 @@
     "change/bcapps/14905": {
       "kind": "change",
       "key": "change/bcapps/14905",
-      "hash": "2858628722635b0912c42818dd77eb15a0c6a188f6a9aedc07179c8903cbe037",
+      "hash": "dd7f8d4b968d91846a3b12688b1e21181cc92897fa358ef0bfa6e4f282519935",
       "title": "#14905 [master] A modal dialog is open in another window error when creating a Production Order",
       "source": "bcapps-prs",
-      "at": "2026-12-15T00:56:35.777Z",
+      "at": "2026-12-26T00:37:25.561Z",
       "matches": []
+    },
+    "change/bcapps/14907": {
+      "kind": "change",
+      "key": "change/bcapps/14907",
+      "hash": "9e7f1747c5e65ebc3b244653b32f87935b25b8f59a8992456545b37cc5ff8ee5",
+      "title": "#14907 [Item Tracking] Address review feedback on tracking code change validation",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:39.979Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
+          "quote": "Follow-up fixes to the item tracking code change validation: expiration checks now run only in advanced validation"
+        }
+      ]
     },
     "change/bcapps/14915": {
       "kind": "change",
@@ -17420,6 +17502,20 @@
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
           "quote": "Deprecate unused Expense Agent setup settings. Unused prepayment, cash advance"
+        }
+      ]
+    },
+    "change/bcapps/14916": {
+      "kind": "change",
+      "key": "change/bcapps/14916",
+      "hash": "0bae39ae818c97af3d9571ae0f1e4a76fc96a3914181444e0c6404aba1284a9c",
+      "title": "#14916 [Main]- Final sales invoice uses item Gen. Prod. Posting Group on prepayment deduction line",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:25.612Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/sales",
+          "quote": "Final sales invoice uses item Gen. Prod. Posting Group on prepayment deduction line"
         }
       ]
     },
@@ -17497,6 +17593,20 @@
         }
       ]
     },
+    "change/bcapps/14981": {
+      "kind": "change",
+      "key": "change/bcapps/14981",
+      "hash": "961f390067de85ae59aaf48d044b0d92ddf5b88c597c62049704adb88b150511",
+      "title": "#14981 [29.x][ALL-E] [BC 29.1 Regression] Item Tracking Lines on Consumption Journal fails with \"Reservation Entry already exists (Entry No. 2147483646, Positive = No)\" when an unregistered pick exists for the same item, variant, and location",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:39.979Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
+          "quote": "Item tracking on consumption journal no longer fails with duplicate reservation entry errors"
+        }
+      ]
+    },
     "change/bcapps/14982": {
       "kind": "change",
       "key": "change/bcapps/14982",
@@ -17559,6 +17669,20 @@
         {
           "topic": "topic/business-central/business-functionality/manufacturing/subcontracting",
           "quote": "Create Return previously reported nothing to return if an open return order already existed"
+        }
+      ]
+    },
+    "change/bcapps/14994": {
+      "kind": "change",
+      "key": "change/bcapps/14994",
+      "hash": "33c7522c1538e49bd83c28ae14c52d33fd596cc75e0e0e467ef98a7dcfbf596f",
+      "title": "#14994 [Main]-Bug 662045-Item Tracking Lines on Consumption Journal fails with \"Reservation Entry already exists ",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:39.555Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
+          "quote": "Item tracking lines now show correct availability on consumption journals"
         }
       ]
     },
@@ -17725,6 +17849,20 @@
         }
       ]
     },
+    "change/bcapps/15092": {
+      "kind": "change",
+      "key": "change/bcapps/15092",
+      "hash": "2eba2f6a2c397e5fcc8b446060e809aa4e4e56df81476e23205ff4588af73379",
+      "title": "#15092 Inventory: Reject off-precision Qty. to Ship and Qty. to Receive on transfer lines",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:39.555Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/inventory",
+          "quote": "Transfer lines now validate Qty. to Ship and Qty. to Receive against the unit of measure's quantity rounding precision"
+        }
+      ]
+    },
     "change/bcapps/15098": {
       "kind": "change",
       "key": "change/bcapps/15098",
@@ -17837,6 +17975,20 @@
         {
           "topic": "topic/business-central/business-functionality/local-functionality/czech-republic/vat",
           "quote": "Limited scope affects only the Czech advance payments localization"
+        }
+      ]
+    },
+    "change/bcapps/15115": {
+      "kind": "change",
+      "key": "change/bcapps/15115",
+      "hash": "e7480b6bd019203e403f3adad8c9471210fb21bf23c1dc804d45df15fd548034",
+      "title": "#15115 [MAIN]-Bug 662978 Deleting an item with Cost is Adjusted  No fails with some information on the page is not up-to-date",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:39.555Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
+          "quote": "Items with unadjusted costs can now be deleted reliably"
         }
       ]
     },
@@ -18029,6 +18181,20 @@
         }
       ]
     },
+    "change/bcapps/15204": {
+      "kind": "change",
+      "key": "change/bcapps/15204",
+      "hash": "c68706aae48ec0980edd3e49fe695d8187798a8f954b318c3ac57770b2f8d3b7",
+      "title": "#15204 Raise routing cost events in both production order cost overloads",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:39.555Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
+          "quote": "Both production order cost calculation overloads now consistently raise routing cost events"
+        }
+      ]
+    },
     "change/bcapps/15206": {
       "kind": "change",
       "key": "change/bcapps/15206",
@@ -18071,6 +18237,20 @@
         }
       ]
     },
+    "change/bcapps/15231": {
+      "kind": "change",
+      "key": "change/bcapps/15231",
+      "hash": "702cc5e0dbafb6e386f54073d380e31874035b42f385e5d58ac1a856f0147aae",
+      "title": "#15231 Bug 663934: [IcM] Race condition issue in concurrent inventory posting",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:39.555Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/inventory",
+          "quote": "Item Jnl.-Post Line no longer uses a ReadUncommitted read that could pick up a dirty record"
+        }
+      ]
+    },
     "change/bcapps/15235": {
       "kind": "change",
       "key": "change/bcapps/15235",
@@ -18094,6 +18274,20 @@
         }
       ]
     },
+    "change/bcapps/15258": {
+      "kind": "change",
+      "key": "change/bcapps/15258",
+      "hash": "0d2549f4aa1d3664cfa5b3632d7b63b0f86bc7cb8d3e2e7be1d14c34360233b4",
+      "title": "#15258 [Master]-[BCMVP #86] Field not copied to Finance Charge Memo in Finnish Localization",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:25.612Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-receivables",
+          "quote": "Finnish localization now copies a field to finance charge memos"
+        }
+      ]
+    },
     "change/bcapps/15275": {
       "kind": "change",
       "key": "change/bcapps/15275",
@@ -18102,6 +18296,34 @@
       "source": "bcapps-prs",
       "at": "2026-12-20T00:37:58.634Z",
       "matches": []
+    },
+    "change/bcapps/15300": {
+      "kind": "change",
+      "key": "change/bcapps/15300",
+      "hash": "8f32328f6497a878efa1adf9f5f54217fe9325c89155d9cf3cd5c09346b2f5fe",
+      "title": "#15300 [Master]-Subscription Billing: Create Contract Invoice fails with \"document is linked to a contract\" when the vendor has IRS 1099 Vendor Setup (US)",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:25.612Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/sales/subscription-billing",
+          "quote": "Subscription Billing: Create Contract Invoice fails with vendor has IRS 1099 Vendor Setup"
+        }
+      ]
+    },
+    "change/bcapps/15320": {
+      "kind": "change",
+      "key": "change/bcapps/15320",
+      "hash": "4ca0b9f7af8bd0d520fb38880439261830850dab613cab5e8473b4de8e5416fd",
+      "title": "#15320 [29.x]- Unexpected behavior when backdating standard cost revaluation after production and transfers",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:39.555Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
+          "quote": "Calculate Inventory Value report now uses consistent posting date filtering for transfer entries when revaluing standard costs"
+        }
+      ]
     },
     "change/bcapps/15321": {
       "kind": "change",
@@ -18114,6 +18336,20 @@
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
           "quote": "Purchase Invoice and Purchase Credit Memo pages now display feedback actions for documents created by the Payables Agent"
+        }
+      ]
+    },
+    "change/bcapps/15324": {
+      "kind": "change",
+      "key": "change/bcapps/15324",
+      "hash": "9b943bbd94b5f5230a874141846fd9f56b5705b7e7df0f57f8770cd6542312a3",
+      "title": "#15324 Bug 664868: [29.x][IcM] Race condition issue in concurrent inventory posting",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:37.281Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
+          "quote": "Race condition issue in concurrent inventory posting"
         }
       ]
     },
@@ -18191,6 +18427,20 @@
         }
       ]
     },
+    "change/bcapps/15375": {
+      "kind": "change",
+      "key": "change/bcapps/15375",
+      "hash": "70c22ab3168303a913383008fc7b6d7799aa2e68a533d3f9bd6604de1b44f7e5",
+      "title": "#15375 [29.X]-[BCMVP #86]Field not copied to Finance Charge Memo in Finnish Localization",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:25.612Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-receivables",
+          "quote": "Field not copied to Finance Charge Memo in Finnish Localization"
+        }
+      ]
+    },
     "change/bcapps/15378": {
       "kind": "change",
       "key": "change/bcapps/15378",
@@ -18216,6 +18466,24 @@
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
           "quote": "Troubleshooting Session card now displays saved AI conversations as readable text with questions, answers"
+        }
+      ]
+    },
+    "change/bcapps/15382": {
+      "kind": "change",
+      "key": "change/bcapps/15382",
+      "hash": "f431d8b983a6438730411553d0e6b85955a5f1111085312183997da032fab5c7",
+      "title": "#15382 [Expense Agent] Trip time zones for travel requests and per diem",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:24.793Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Trip time zones for travel requests and per diem calculations"
+        },
+        {
+          "topic": "topic/business-central/responsible-ai",
+          "quote": "Per diem calculations now use local calendar days in the trip's time zone"
         }
       ]
     },
@@ -18300,6 +18568,20 @@
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
           "quote": "Expense Agent corporate card sample creation is now restricted to evaluation companies to prevent sample data"
+        }
+      ]
+    },
+    "change/bcapps/15408": {
+      "kind": "change",
+      "key": "change/bcapps/15408",
+      "hash": "535083de28d2ef923aca3ae0be7f0b9b4eb2d6321a337e12aeeb56b1a28f25aa",
+      "title": "#15408 Bug 659694: Prevent Order Planning batch collisions and line number overflow",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:37.281Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
+          "quote": "Order Planning now prevents batch collisions from sorting issues"
         }
       ]
     },
@@ -18502,6 +18784,20 @@
         }
       ]
     },
+    "change/bcapps/15531": {
+      "kind": "change",
+      "key": "change/bcapps/15531",
+      "hash": "800ef78ba38154d45732157512f37170e667a0a6d5e46de48761b0ea7ff1a5be",
+      "title": "#15531 [Subscription Billing] HTML-encode the text in Text Viewer",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:25.612Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/sales/subscription-billing",
+          "quote": "Text Viewer in Subscription Billing now HTML-encodes text content"
+        }
+      ]
+    },
     "change/bcapps/15545": {
       "kind": "change",
       "key": "change/bcapps/15545",
@@ -18690,6 +18986,34 @@
         {
           "topic": "topic/business-central/business-functionality/finance/working-with-currencies",
           "quote": "Currency factor updates for posted documents now persist only"
+        }
+      ]
+    },
+    "change/bcapps/15705": {
+      "kind": "change",
+      "key": "change/bcapps/15705",
+      "hash": "55dbc47eaf15e7df3ca1ddc80d67c3f4cda6308a0cb35854a880930292b58927",
+      "title": "#15705 [main] Limit item application cost-flag updates to intended fields",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:37.281Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
+          "quote": "Item Application Entry records now reload from the database"
+        }
+      ]
+    },
+    "change/bcapps/15788": {
+      "kind": "change",
+      "key": "change/bcapps/15788",
+      "hash": "5abc941c11855bc12d695942f0802b55256f7f9f89535281533e57ae7c59b589",
+      "title": "#15788 [main] Reset inherited operational fields when copying items",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:37.281Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
+          "quote": "Reset inherited operational fields when copying items"
         }
       ]
     },
@@ -19322,13 +19646,13 @@
     "change/bcapps/9005": {
       "kind": "change",
       "key": "change/bcapps/9005",
-      "hash": "f58a3381359b7ce7b9d7eadc9b0935508b56c8d59fbba63c997177d9a256eb99",
+      "hash": "e5657d44fb3d4be905ef3349f63e1bed47d608c000ffb6d9d0d9ff9d139c2864",
       "title": "#9005 (Bug 641089) Guard Item Ledger/Value Entry No. allocation in Item Jnl.-Post Line with CommitBehavior::Ignore",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:19.828Z",
+      "at": "2026-12-26T00:37:37.281Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
+          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
           "quote": "Item journal posting now prevents duplicate-key errors in concurrent scenarios"
         }
       ]
@@ -19442,14 +19766,14 @@
     "change/bcapps/9062": {
       "kind": "change",
       "key": "change/bcapps/9062",
-      "hash": "5a51bcfb1473e54bbd9db128f67ea5e7dc1e0170b70a457ce5871310aeb75fbf",
+      "hash": "4602a893ebd2d717363880612e57e1ea67118209c648acd9da9e875738799523",
       "title": "#9062 [Master]-Production Order - WIP shows incorrect consumption amount.",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:19.828Z",
+      "at": "2026-12-26T00:37:37.281Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
-          "quote": "incorrect consumption amount shown for production orders in the Inventory Valuation - WIP report"
+          "quote": "Incorrect consumption amount shown for production orders in the WIP valuation report"
         }
       ]
     },
@@ -19599,14 +19923,14 @@
     "change/bcapps/9081": {
       "kind": "change",
       "key": "change/bcapps/9081",
-      "hash": "cacd7ab904f0eb65651f83ab618ada5bb40c22c5a0b83cb4a4bcd8f2149f74c1",
+      "hash": "f97180f25fce69ff9dd19064834586d3a3a0fbc931bbaaaf345ad90c8b2c064e",
       "title": "#9081 Bug 637846: Item Age Composition '...before' quantity reflected only last entry",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:19.859Z",
+      "at": "2026-12-26T00:37:38.531Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/inventory/inventory-analytics/built-in-inventory-and-warehouse-reports",
-          "quote": "Report 5808 now correctly displays item age composition quantities"
+          "quote": "Report 5808 now correctly displays item age composition quantities across all ledger entries"
         }
       ]
     },
@@ -19742,6 +20066,15 @@
       "title": "#9098 Align the Vend. Entry-Edit post-modify event with its Cust. Entry-Edit counterpart",
       "source": "bcapps-prs",
       "at": "2026-10-07T13:34:24.363Z",
+      "matches": []
+    },
+    "change/bcapps/9103": {
+      "kind": "change",
+      "key": "change/bcapps/9103",
+      "hash": "e608898695a80be02442c9c793af705eed53de0d6c9e919258f52b9bfeb64727",
+      "title": "#9103 Add missing var modifier to OnCalculatePreciseCostAmountsOnAfterFilterOpenInboundItemLedgerEntry",
+      "source": "bcapps-prs",
+      "at": "2026-12-26T00:37:38.531Z",
       "matches": []
     },
     "change/bcapps/9104": {
@@ -20082,13 +20415,13 @@
     "change/bcapps/9180": {
       "kind": "change",
       "key": "change/bcapps/9180",
-      "hash": "338756f1cf3d616b32d8142c9ab0d0ac87e561dc3f882c972c7ac7fffe2c4301",
+      "hash": "1f4286eeb0681c322b7c69e4346b3928ff2a0317272937889ce3c0a26b9673a4",
       "title": "#9180 Copy record links to posted Phys. Invt. Order and Recording headers",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:19.828Z",
+      "at": "2026-12-26T00:37:38.531Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/inventory",
+          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
           "quote": "Record links attached to physical inventory order and recording headers are now copied"
         }
       ]
@@ -20198,14 +20531,18 @@
     "change/bcapps/9196": {
       "kind": "change",
       "key": "change/bcapps/9196",
-      "hash": "9dfe8fbeb3e5fc4d17796b5b5fc0fed6c3e5206b8b59875929c7f787703d02a0",
+      "hash": "f3d6a7312039d241fbd64a0079d3ad51e1091407adf014a5871f9db6ddc49e36",
       "title": "#9196 [Master] - What If Impact on Planning and Supply",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:19.828Z",
+      "at": "2026-12-26T00:37:38.531Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
+          "topic": "topic/business-central/business-functionality/planning",
           "quote": "supply what-if analysis to analyze the negative impact of supply changes on demand"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-manufacturing",
+          "quote": "New Supply What-If Planning Engine codeunit and a manufacturing-specific engine codeunit"
         }
       ]
     },
@@ -20299,18 +20636,14 @@
     "change/bcapps/9212": {
       "kind": "change",
       "key": "change/bcapps/9212",
-      "hash": "0b1187c42ba0c6f2dcb504f0c14028ce4e67a7197bce4700ee0aa44af17b82bf",
+      "hash": "0650397bcce4a75124c3d29a2ecd829f65fc2ece6267f2a3542291169aa88806",
       "title": "#9212 Bug 629779: [Inventory] Show a single Export/Import item data action pair on Cost Adjustment and Item Card",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:21.886Z",
+      "at": "2026-12-26T00:37:38.531Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
-          "quote": "Cost Adjustment and Item Card pages now show a single"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
-          "quote": "Manufacturing-enabled installations route to production data XMLPorts"
+          "quote": "Cost Adjustment and Item Card pages now show a single Export/Import action pair"
         }
       ]
     },
@@ -20827,22 +21160,18 @@
     "change/bcapps/9326": {
       "kind": "change",
       "key": "change/bcapps/9326",
-      "hash": "5e24a5c65ca6b2b6b70b42cdb43229d278cbda3d3996d36323d521ccace2003c",
+      "hash": "46557928ac793f1d3fdf5bcf6dee83729509fc1c9eb130fb337b201624bf05cd",
       "title": "#9326 [FI] Delocalize Depreciation Differences into a first-party extension",
       "source": "bcapps-prs",
-      "at": "2026-11-18T00:54:34.238Z",
+      "at": "2026-12-26T00:37:25.143Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/local-functionality/france/fixed-assets",
+          "topic": "topic/business-central/business-functionality/fixed-assets",
           "quote": "Finland's Depreciation Differences feature moves from the base application into a first-party extension"
         },
         {
-          "topic": "topic/business-central/business-functionality/fixed-assets",
-          "quote": "New extension app DepreciationDifferencesFI provides depreciation differences functionality"
-        },
-        {
           "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
-          "quote": "New extension app DepreciationDifferencesFI provides depreciation differences functionality with table extensions, page extensions"
+          "quote": "New extension app DepreciationDifferencesFI provides depreciation differences functionality with table extensions"
         }
       ]
     },
@@ -20960,14 +21289,14 @@
     "change/bcapps/9346": {
       "kind": "change",
       "key": "change/bcapps/9346",
-      "hash": "66544e6e9a4d007bbeacaa7cd840c7fa021a5e9e4778d705fbacc2091a684de5",
+      "hash": "c45ac67fd965b71f955fca38a7f42f96dca3bd8aa460364289767e8ff05bce05",
       "title": "#9346 [master]-Cannot delete Project Planning Line due to incorrect reservation entries",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:17.032Z",
+      "at": "2026-12-26T00:37:38.531Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "Fixes a bug where a Project Planning Line could not be deleted because incorrect reservation entries existed"
+          "topic": "topic/business-central/business-functionality/planning",
+          "quote": "Inventory Profile Offsetting codeunit, which is used for planning"
         }
       ]
     },
@@ -21235,14 +21564,18 @@
     "change/bcapps/9398": {
       "kind": "change",
       "key": "change/bcapps/9398",
-      "hash": "06798e865ef1ba09cc6c8e25cdc60dc679b00c90ea6f2f1e8b02b350e46781fe",
+      "hash": "31aa8ff213dc746af0ef94dfd9171c53466e0877b7ff9e7449871898db4ae28f",
       "title": "#9398 [Main]Incorrect Cost Amount (Actual) in Value Entries after posting Assembly Process and calulating the assembly standard costsInitial commit",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:17.032Z",
+      "at": "2026-12-26T00:37:45.128Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
-          "quote": "Fixes wrong Cost Amount (Actual) in value entries for assembly orders after Calc. Assembly Std. Cost"
+          "quote": "per-unit and per-output indirect costs match.. Root cause: per-unit and per-output indirect costs"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
+          "quote": "Incorrect Cost Amount (Actual) in Value Entries after posting Assembly"
         }
       ]
     },
@@ -21593,11 +21926,16 @@
     "change/bcapps/9447": {
       "kind": "change",
       "key": "change/bcapps/9447",
-      "hash": "b969645d98bba6cf6421d46494d4eece53f8cf08e59dd3d7742359dadece2819",
+      "hash": "8cda187262468764d2a0f086209adce2c4fb4a71c5a1921193b18f88ae0e02f1",
       "title": "#9447 [Extensibility Request] issue 30239: add OnBeforeOnRunOnCheckWarehouse event in Mfg. Item Jnl. Check Line",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:21.886Z",
-      "matches": []
+      "at": "2026-12-26T00:37:45.128Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/inventory",
+          "quote": "manufacturing warehouse validation for specific item journal transactions"
+        }
+      ]
     },
     "change/bcapps/9448": {
       "kind": "change",
@@ -21616,20 +21954,11 @@
     "change/bcapps/9449": {
       "kind": "change",
       "key": "change/bcapps/9449",
-      "hash": "92b4e41faac3d6e816d7b9014313b0f3c0e209ccf3899609840aaadb83b01f41",
+      "hash": "79a201a253a139350f094a1c286d5f44d0e54c5baba5402ff5f22b4cc41bb90a",
       "title": "#9449 [Extensibility Request] issue 30334: fix OnAfterCarryOutToReqWksh record order",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:21.886Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "OnAfterCarryOutToReqWksh integration event now passes the target requisition"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/set-up-business-central/setup-best-practices-for-complex-applica/setup-best-practices-supply-planning",
-          "quote": "Restores the parameter order from before version 28.1"
-        }
-      ]
+      "at": "2026-12-26T00:37:45.128Z",
+      "matches": []
     },
     "change/bcapps/9450": {
       "kind": "change",
@@ -21726,55 +22055,56 @@
     "change/bcapps/9464": {
       "kind": "change",
       "key": "change/bcapps/9464",
-      "hash": "06db1b632cbbe6a1c5e454f0bb27e7e59114034dafa6792babd7ea633ca5aca8",
+      "hash": "615f501ab844b5b9a04960f822993015fe1def6bb8450f27befb917ed6d93008",
       "title": "#9464 [Extensibility Request] issue 30349: add OnBeforeCheckTrackingIfRequired event to Item Journal Line",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:17.032Z",
-      "matches": []
+      "at": "2026-12-26T00:37:45.128Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
+          "quote": "perform custom item tracking validation and raise more meaningful error"
+        }
+      ]
     },
     "change/bcapps/9465": {
       "kind": "change",
       "key": "change/bcapps/9465",
-      "hash": "9ed7398453d1afb8975fde5ab52a38f55e94379ba9d839317595d60f460802a7",
+      "hash": "1d3a17b3ad6476010ede241cb10a1a91bedf415e4fb281d8b598cf79fd9d882e",
       "title": "#9465 [Extensibility Request] issue 30350: add OnBeforeTestFirstApplyItemLedgerEntryTracking event",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:17.032Z",
+      "at": "2026-12-26T00:37:45.128Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "A new integration event OnBeforeTestFirstApplyItemLedgerEntryTracking was added to codeunit 22 so extensions can validate item tracking"
+          "quote": "extensions can validate item tracking and optionally modify the Item Tracking"
         }
       ]
     },
     "change/bcapps/9466": {
       "kind": "change",
       "key": "change/bcapps/9466",
-      "hash": "bfa2425717a84cf19523484e0888a2d1769a1ab5dd50e911a7a06b62559ff614",
+      "hash": "149684c4a130c8730c4f0f1f3decad1566864d2c8940d5212069e35166e9a8c1",
       "title": "#9466 [Extensibility Request] issue 30351: extend OnCheckExpirationDateOnBeforeAssignExpirationDate event",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:26.155Z",
+      "at": "2026-12-26T00:37:45.128Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "extend OnCheckExpirationDateOnBeforeAssignExpirationDate event"
+          "quote": "expiration date assignment logic using the IsHandled pattern"
         }
       ]
     },
     "change/bcapps/9467": {
       "kind": "change",
       "key": "change/bcapps/9467",
-      "hash": "59680abba906261ef029555ee67070c984ca536af23bf0ad53b8e30d22c30455",
+      "hash": "2e892aec985928bb4172e8d1f7277a807df050a9960c68e53d0f360ffa6f2d34",
       "title": "#9467 [Extensibility Request] issue 30346: make InsertPostValueEntryToGL public in Item Jnl.-Post Line",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:26.155Z",
+      "at": "2026-12-26T00:37:42.695Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
-          "quote": "reuse the standard General Ledger posting logic for inventory variances"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
-          "quote": "InsertPostValueEntryToGL changed from local to public"
+          "quote": "Extensions can now call standard value-entry-to-G/L posting logic"
         }
       ]
     },
@@ -21883,28 +22213,28 @@
     "change/bcapps/9522": {
       "kind": "change",
       "key": "change/bcapps/9522",
-      "hash": "ad700847900f61ca911f06ab4ac594950817a33c18fac677d9bb78f3146a46d7",
+      "hash": "907c61fd0f87883110a2e74e0887be8428b0d9bdddf080407d52ae83ef3f2d8e",
       "title": "#9522 Issue #9473 OnAfterIncreaseQty",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:11.940Z",
+      "at": "2026-12-26T00:37:42.695Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "Adds a new OnAfterIncreaseQty integration event to the Inventory Profile Offsetting codeunit"
+          "quote": "Extensions can hook in after a quantity increase during planning"
         }
       ]
     },
     "change/bcapps/9523": {
       "kind": "change",
       "key": "change/bcapps/9523",
-      "hash": "54c6cc2872e1b082b8736d64615e1569fd2361fc23b1717e803eaecc3574aa8a",
+      "hash": "1b14a0c35d01f7ea4b1c2042e1df2e609286169aae6fde515377f6bf29cf2845",
       "title": "#9523 Issue #9474  OnBeforeDecreaseQtyForMaxQty",
       "source": "bcapps-prs",
-      "at": "2026-11-15T00:45:11.940Z",
+      "at": "2026-12-26T00:37:42.695Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "Adds an OnBeforeDecreaseQtyForMaxQty integration event to the Inventory Profile Offsetting codeunit"
+          "quote": "Raised before the quantity is decreased for the maximum quantity"
         }
       ]
     },
@@ -21948,18 +22278,14 @@
     "change/bcapps/9531": {
       "kind": "change",
       "key": "change/bcapps/9531",
-      "hash": "a22ad38b88791cbbe30587192c522ead4b5c29cb7c47d2f3404f77c41ef9c2e6",
+      "hash": "dfa0e1e9363e4fc90a0fcc725a0e7b9963573acc615898a733d5178a1e11efe7",
       "title": "#9531 [Master]- Report 152 \"Calculate Low Level Code\" terminates with error: \"Cannot add instance as another with key %1 has already been added.\" after upgrade to v28.1",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:26.155Z",
+      "at": "2026-12-26T00:37:42.695Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "items with multiple SKUs sharing the same Production BOM"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
-          "quote": "Report 152 \"Calculate Low Level Code\" terminates with error"
+          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
+          "quote": "Report 152 crashed when an item and its SKUs referenced the same Production BOM"
         }
       ]
     },
@@ -21994,18 +22320,14 @@
     "change/bcapps/9538": {
       "kind": "change",
       "key": "change/bcapps/9538",
-      "hash": "5e7cfdbd43f00ef63b02da754fbb69e334c8167991aa96d91836d92707de9feb",
+      "hash": "63f623e47c29aaf7178b90d031d45e5773fc90c0966da723c3ac29159b1276a3",
       "title": "#9538 [main]- Requests to Approve: Open Record shows wrong Requisition Worksheet batch after viewing a different batch",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:26.155Z",
+      "at": "2026-12-26T00:37:42.695Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/planning",
-          "quote": "Requisition Worksheet batch after viewing a different batch"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "Req. Worksheet page now correctly displays the intended requisition batch"
+          "quote": "Requisition batch when opened from an approval record"
         }
       ]
     },
@@ -22284,14 +22606,14 @@
     "change/bcapps/9582": {
       "kind": "change",
       "key": "change/bcapps/9582",
-      "hash": "7985c984f9bd224a7c78cea55bc442baaa447cca4607dfc40ea5c9dd0a0f2445",
+      "hash": "89ce4f6c8b5a50b65c6844886d4bdca1dc351df75a63ce6478ec0f3023e39f8d",
       "title": "#9582 636017 Move Inventory report action tooltips to report objects",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:17.032Z",
+      "at": "2026-12-26T00:37:42.695Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/inventory/inventory-analytics/built-in-inventory-and-warehouse-reports",
-          "quote": "Report action tooltips for 11 inventory reports are moved from page actions to the report objects themselves"
+          "topic": "topic/business-central/business-functionality/inventory",
+          "quote": "11 inventory reports now define their tooltip on the report object"
         }
       ]
     },
@@ -30375,22 +30697,22 @@
     "post/demiliani-com/17748": {
       "kind": "post",
       "key": "post/demiliani-com/17748",
-      "hash": "08f0fa61e9ccc6f0033385a80a09dc048cb80eb239f10ec2159a0452c7ab0955",
+      "hash": "c8f92b9fc700dc9d882ff0fdd76a489fe3ba7b0caf3a9eaf8b96d619457e44cc",
       "title": "Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.",
       "source": "demiliani-com",
-      "at": "2026-12-08T01:02:07.576Z",
+      "at": "2026-12-26T00:37:24.793Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
           "quote": "An always-on agent keeps working without user prompts by reacting to events"
         },
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-power-platfor/integrating-with-microsoft-power-automat",
-          "quote": "On Azure these become a Service Bus queue with one session per user"
+          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
+          "quote": "shows how to build them on Azure using Service Bus, Cosmos DB, Functions and Logic Apps"
         },
         {
-          "topic": "topic/business-central/responsible-ai",
-          "quote": "Permissions have three layers: a risk table for each tool"
+          "topic": "topic/business-central/business-functionality/general-business-functionality/workflows/use-approval-workflows",
+          "quote": "Date changes and line splits always need the buyer's approval"
         }
       ]
     },
@@ -30479,6 +30801,24 @@
         {
           "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
           "quote": "Sequential orchestration: a RAG agent writes the detailed answer, then a Summary Agent condenses it"
+        }
+      ]
+    },
+    "post/demiliani-com/17959": {
+      "kind": "post",
+      "key": "post/demiliani-com/17959",
+      "hash": "23b53d303a5b817630b4eb7f733e62011e3d357a059b5cda86b7e22764aea026",
+      "title": "Copilot in Dynamics 365 Business Central: no more an halfway experience.",
+      "source": "demiliani-com",
+      "at": "2026-12-26T00:37:24.793Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr",
+          "quote": "Microsoft Copilot replaces the old Chat with Copilot pane in Business Central v29"
+        },
+        {
+          "topic": "topic/business-central/responsible-ai",
+          "quote": "displays only data the user has permission to access, and respects existing permission sets"
         }
       ]
     },

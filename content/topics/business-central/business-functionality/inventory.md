@@ -12,7 +12,7 @@ review:
   at: "2026-12-02T01:08:55.426Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -445,18 +445,16 @@ links:
     - change/bcapps/10876
     - change/bcapps/10903
     - change/bcapps/10988
-    - change/bcapps/13552
     - change/bcapps/13855
     - change/bcapps/13898
     - change/bcapps/13926
-    - change/bcapps/14020
-    - change/bcapps/14240
-    - change/bcapps/14281
+    - change/bcapps/14007
     - change/bcapps/14427
-    - change/bcapps/14506
-    - change/bcapps/14845
-    - change/bcapps/9180
-    - change/bcapps/9531
+    - change/bcapps/14639
+    - change/bcapps/15092
+    - change/bcapps/15231
+    - change/bcapps/9447
+    - change/bcapps/9582
     - change/bcapps/9602
     - change/bcapps/9631
     - change/bcapps/9705
@@ -655,18 +653,16 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10876 [29.x]When Intrastat line is added manually the "Intrastat Country/Region Code" is not automatically populated after adding the "Country/Region Code"](../../../changes/bcapps/10876.md) (code change): "Intrastat Country/Region Code is not automatically populated after adding the Country/Region Code"
 - [#10903 [Extensibility Request] issue 30442: allow filtering item units during weight updates](../../../changes/bcapps/10903.md) (code change): "Extensions can now filter item units of measure during weight recalculation"
 - [#10988 [Event Request] Codeunit 730 "Copy Item": Add price-specific before event](../../../changes/bcapps/10988.md) (code change): "New event OnBeforeCopyItemPriceListLines2 fires before copying price list lines"
-- [#13552 [Main]- Warehouse shipment item tracking inherits the source line's stale pick bin on the Transfer and Purchase-Return branches, so a second partial shipment fails with "You cannot select more than 0 units"](../../../changes/bcapps/13552.md) (code change): "second partial shipment fails with You cannot select more than 0 units"
-- [#13855 [Main][ALL-E] Item Attributes (Decimal): Unable to Enter 0 After Clearing the Attribute Value to blank](../../../changes/bcapps/13855.md) (code change): "Fixed decimal item attribute lookup to correctly distinguish between blank and zero values"
-- [#13898 [29.x][ALL-E] Item Attributes (Decimal): Unable to Enter 0 After Clearing the Attribute Value to blank](../../../changes/bcapps/13898.md) (code change): "Decimal item attributes now correctly handle entering 0 after clearing a value to blank"
+- [#13855 [Main][ALL-E] Item Attributes (Decimal): Unable to Enter 0 After Clearing the Attribute Value to blank](../../../changes/bcapps/13855.md) (code change): "Fixed decimal item attribute lookup to correctly distinguish"
+- [#13898 [29.x][ALL-E] Item Attributes (Decimal): Unable to Enter 0 After Clearing the Attribute Value to blank](../../../changes/bcapps/13898.md) (code change): "Decimal item attributes now correctly handle entering 0 after clearing"
 - [#13926 Bug 648938: Transfer Routes matrix does not indicate configured direct routes](../../../changes/bcapps/13926.md) (code change): "Transfer Routes matrix does not indicate configured direct routes"
-- [#14020 Bug 650215: Direct Transfer route does not populate configured In-Transit Code on transfer order](../../../changes/bcapps/14020.md) (code change): "Transfer orders using routes now correctly apply the configured In-Transit Code"
-- [#14240 [Main]-"Cannot match item tracking" when partially posting an Inventory Pick for lot-tracked items with Strict Expiration Posting enabled](../../../changes/bcapps/14240.md) (code change): "Partial posting of Inventory Picks split by lot now works correctly"
-- [#14281 Fix manufacturing enum fallback in item journals](../../../changes/bcapps/14281.md) (code change): "manufacturing enum fallback in item journals"
-- [#14427 [main] Bug 660065 Direct transfer with "Shipment and Receipt" posting can't be posted when an In-Transit Code is specified](../../../changes/bcapps/14427.md) (code change): "Direct transfers with 'Shipment and Receipt' posting now succeed when an In-Transit Code is specified"
-- [#14506 [29.x]-"Cannot match item tracking" when partially posting an Inventory Pick for lot-tracked items with Strict Expiration Posting enabled](../../../changes/bcapps/14506.md) (code change): "Partial posting of inventory picks for lot-tracked items now works correctly"
-- [#14845 Inventory: Transfer Routes matrix shows a configured in-transit code for direct routes](../../../changes/bcapps/14845.md) (code change): "Transfer Routes matrix shows a configured in-transit code for direct routes"
-- [#9180 Copy record links to posted Phys. Invt. Order and Recording headers](../../../changes/bcapps/9180.md) (code change): "Record links attached to physical inventory order and recording headers are now copied"
-- [#9531 [Master]- Report 152 "Calculate Low Level Code" terminates with error: "Cannot add instance as another with key %1 has already been added." after upgrade to v28.1](../../../changes/bcapps/9531.md) (code change): "items with multiple SKUs sharing the same Production BOM"
+- [#14007 Obsolete Create Product Information with Copilot](../../../changes/bcapps/14007.md) (code change): "Create Product Information with Copilot app is discontinued"
+- [#14427 [main] Bug 660065 Direct transfer with "Shipment and Receipt" posting can't be posted when an In-Transit Code is specified](../../../changes/bcapps/14427.md) (code change): "Direct transfers with Shipment and Receipt posting now succeed when an In-Transit Code is specified"
+- [#14639 [29.x]- Item Journal approval link fails after approver switches batches](../../../changes/bcapps/14639.md) (code change): "Item Journal approval link fails after approver switches batches"
+- [#15092 Inventory: Reject off-precision Qty. to Ship and Qty. to Receive on transfer lines](../../../changes/bcapps/15092.md) (code change): "Transfer lines now validate Qty. to Ship and Qty. to Receive against the unit of measure's quantity rounding precision"
+- [#15231 Bug 663934: [IcM] Race condition issue in concurrent inventory posting](../../../changes/bcapps/15231.md) (code change): "Item Jnl.-Post Line no longer uses a ReadUncommitted read that could pick up a dirty record"
+- [#9447 [Extensibility Request] issue 30239: add OnBeforeOnRunOnCheckWarehouse event in Mfg. Item Jnl. Check Line](../../../changes/bcapps/9447.md) (code change): "manufacturing warehouse validation for specific item journal transactions"
+- [#9582 636017 Move Inventory report action tooltips to report objects](../../../changes/bcapps/9582.md) (code change): "11 inventory reports now define their tooltip on the report object"
 - [#9602 User experience for adding attribute in item categories is wrong](../../../changes/bcapps/9602.md) (code change): "The user experience for adding attributes to item categories was corrected by modifying the item category attributes page"
 - [#9631 [Main]- "Filter by Attribute" action does not apply the filter under specific circumstances](../../../changes/bcapps/9631.md) (code change): "The 'Filter by Attribute' action on the Item List page now preserves user-applied filters"
 - [#9705 [master] Transfer Order header deletion blocked by reserved quantity — inconsistent with line deletion and all other document types](../../../changes/bcapps/9705.md) (code change): "Transfer order headers can now be deleted despite having reserved quantities"

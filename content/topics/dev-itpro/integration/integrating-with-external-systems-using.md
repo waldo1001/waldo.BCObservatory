@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:23:51.650Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -44,6 +44,7 @@ links:
   videos: []
   posts:
     - post/aardvarklabs-blog/2907
+    - post/demiliani-com/17748
     - post/yzhums-com/65857
   guidelines: []
   changes:
@@ -69,7 +70,7 @@ coverage:
   learn: 2
   code: 0
   video: 0
-  blog: 2
+  blog: 3
   guideline: 0
 bc_forms: []
 member_hash: 7b01fcfd0114917bb1dd15f243b051ffc89de365454052135af57f304ef9685e
@@ -124,6 +125,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9124 [E-Document] [Payables Agent] Users can personalize-in the Name column on the draft page](../../../changes/bcapps/9124.md) (code change): "New OnAfterGetMatchedEntityName integration event for connector apps"
 - [#9603 fix: avoid webhook workflow to crash when processing user does not have required read permission on notifiable table](../../../changes/bcapps/9603.md) (code change): "Webhook notification processing now gracefully handles cases where the processing user lacks read permission"
 - [Debugging Business Event Subscriptions in Business Central](../../../posts/aardvarklabs-blog/2907.md) (community post): "Business Event Subscriptions page lists all subscriptions events and notification URLs"
+- [Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.](../../../posts/demiliani-com/17748.md) (community post): "shows how to build them on Azure using Service Bus, Cosmos DB, Functions and Logic Apps"
 - [Dynamics 365 Business Central: How to deprecate external business events (ExternalBusinessEvent)](../../../posts/yzhums-com/65857.md) (community post): "deprecate external business events predictably so that external integrations can transition"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

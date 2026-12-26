@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:21:00.486Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -100,17 +100,16 @@ links:
     - change/bcapps/11411
     - change/bcapps/11476
     - change/bcapps/12188
-    - change/bcapps/12464
-    - change/bcapps/12690
+    - change/bcapps/12469
     - change/bcapps/12760
+    - change/bcapps/13439
+    - change/bcapps/13551
     - change/bcapps/13562
-    - change/bcapps/14243
-    - change/bcapps/9196
-    - change/bcapps/9346
-    - change/bcapps/9449
+    - change/bcapps/14020
+    - change/bcapps/14505
+    - change/bcapps/15408
     - change/bcapps/9522
     - change/bcapps/9523
-    - change/bcapps/9538
     - change/bcapps/9788
     - change/bcapps/9963
     - change/bcquality/192
@@ -184,18 +183,17 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11222 Improve Low-Level Code Calculator performance](../../../../changes/bcapps/11222.md) (code change): "Low-Level Code Calculator performance improved by filtering out items without"
 - [#11411 [Master]-Item Availability by BOM Level Produces Inconsistent Able-to-Make Results When G-TOP-BOM-02 Replenishment Changes from Assembly to Purchase - 2606050050002529](../../../../changes/bcapps/11411.md) (code change): "Fixed inconsistent able-to-make calculations in BOM analysis when a component's"
 - [#11476 [29.X]-Item Availability by BOM Level Produces Inconsistent Able-to-Make Results When G-TOP-BOM-02 Replenishment Changes from Assembly to Purchase - 2606050050002529- #11411](../../../../changes/bcapps/11476.md) (code change): "Fixed inconsistent able-to-make results in Item Availability by BOM Level"
-- [#12188 [Master]-Reserved quantities do not match the expected quantities after planning - regression due to correction](../../../../changes/bcapps/12188.md) (code change): "reserved quantities did not match the expected quantities after planning"
-- [#12464 [Master]-Order Planning Calculate Plan Stops on Blocked Item and Does Not Process Remaining Valid Demand.](../../../../changes/bcapps/12464.md) (code change): "Order Planning feature now correctly processes remaining valid demand"
-- [#12690 [Master]-You must assign a serial number for item xxx" when trying to reverse Capacity Ledger Entry](../../../../changes/bcapps/12690.md) (code change): "reversing capacity entries without requiring serial number assignment"
-- [#12760 [29.X]-Order Planning Calculate Plan Stops on Blocked Item and Does Not Process Remaining Valid Demand.](../../../../changes/bcapps/12760.md) (code change): "Order planning calculation no longer stops when it reaches a blocked item"
-- [#13562 [29.X]-Production Order Fails to Finish Due to Quantity Rounding Difference Between Component Consumption and Item Tracking Quantity - Copy](../../../../changes/bcapps/13562.md) (code change): "Production order can now be finished when the component consumption"
-- [#14243 [Main]- Lot-for-Lot accumulation splits supply into multiple requisition lines when Dampener Period and Safety Stock are enabled](../../../../changes/bcapps/14243.md) (code change): "Fixed Lot-for-Lot accumulation in inventory planning to consolidate multiple requisition lines"
-- [#9196 [Master] - What If Impact on Planning and Supply](../../../../changes/bcapps/9196.md) (code change): "supply what-if analysis to analyze the negative impact of supply changes on demand"
-- [#9346 [master]-Cannot delete Project Planning Line due to incorrect reservation entries](../../../../changes/bcapps/9346.md) (code change): "Fixes a bug where a Project Planning Line could not be deleted because incorrect reservation entries existed"
-- [#9449 [Extensibility Request] issue 30334: fix OnAfterCarryOutToReqWksh record order](../../../../changes/bcapps/9449.md) (code change): "OnAfterCarryOutToReqWksh integration event now passes the target requisition"
-- [#9522 Issue #9473 OnAfterIncreaseQty](../../../../changes/bcapps/9522.md) (code change): "Adds a new OnAfterIncreaseQty integration event to the Inventory Profile Offsetting codeunit"
-- [#9523 Issue #9474 OnBeforeDecreaseQtyForMaxQty](../../../../changes/bcapps/9523.md) (code change): "Adds an OnBeforeDecreaseQtyForMaxQty integration event to the Inventory Profile Offsetting codeunit"
-- [#9538 [main]- Requests to Approve: Open Record shows wrong Requisition Worksheet batch after viewing a different batch](../../../../changes/bcapps/9538.md) (code change): "Req. Worksheet page now correctly displays the intended requisition batch"
+- [#12188 [Master]-Reserved quantities do not match the expected quantities after planning - regression due to correction](../../../../changes/bcapps/12188.md) (code change): "Reserved quantities do not match the expected quantities after planning"
+- [#12469 [main] carry out overwrites changed req wksh direct unit cost](../../../../changes/bcapps/12469.md) (code change): "Manual Direct Unit Cost values are now kept when requisition lines are converted"
+- [#12760 [29.X]-Order Planning Calculate Plan Stops on Blocked Item and Does Not Process Remaining Valid Demand.](../../../../changes/bcapps/12760.md) (code change): "Order Planning feature now correctly processes remaining valid demand"
+- [#13439 Validate negative Reorder Quantity for Fixed Reorder Qty. planning](../../../../changes/bcapps/13439.md) (code change): "Item, Item Template, and Stockkeeping Unit now reject negative Reorder Quantities"
+- [#13551 [29.X]-Reserved quantities do not match the expected quantities after planning](../../../../changes/bcapps/13551.md) (code change): "reserved quantities match the expected quantities after planning"
+- [#13562 [29.X]-Production Order Fails to Finish Due to Quantity Rounding Difference Between Component Consumption and Item Tracking Quantity - Copy](../../../../changes/bcapps/13562.md) (code change): "production order can now be finished when the component consumption and the item tracking quantity differ only by rounding"
+- [#14020 Bug 650215: Direct Transfer route does not populate configured In-Transit Code on transfer order](../../../../changes/bcapps/14020.md) (code change): "Transfer orders using routes now correctly apply the configured In-Transit Code"
+- [#14505 [main] Bug 649010: Transfer Route bypasses Direct Transfer validation and creates orders that fail during posting](../../../../changes/bcapps/14505.md) (code change): "Transfer Route bypasses Direct Transfer validation and creates orders"
+- [#15408 Bug 659694: Prevent Order Planning batch collisions and line number overflow](../../../../changes/bcapps/15408.md) (code change): "Order Planning now prevents batch collisions from sorting issues"
+- [#9522 Issue #9473 OnAfterIncreaseQty](../../../../changes/bcapps/9522.md) (code change): "Extensions can hook in after a quantity increase during planning"
+- [#9523 Issue #9474 OnBeforeDecreaseQtyForMaxQty](../../../../changes/bcapps/9523.md) (code change): "Raised before the quantity is decreased for the maximum quantity"
 - [#9788 [Master]-Incorrect Reservation Split Generated After Replanning a Replenishment Production Order Created by MRP Planning Run](../../../../changes/bcapps/9788.md) (code change): "replanning production orders with multiple component lines using the same item"
 - [#9963 [Extensibility Request] issue 30384: expose planning suggestions variable](../../../../changes/bcapps/9963.md) (code change): "Item Availability by Event page is now accessible"
 - [#192 Add SCM functional knowledge domain](../../../../changes/bcquality/192.md) (code change): "SCM functional knowledge domain added with nine scoped rules"

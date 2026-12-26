@@ -1,0 +1,65 @@
+{
+  "item_id": "blog/demiliani-com/17959",
+  "url": "https://demiliani.com/2026/12/25/copilot-in-dynamics-365-business-central-no-more-an-halfway-experience/",
+  "title": "Copilot in Dynamics 365 Business Central: no more an halfway experience.",
+  "source": "demiliani-com",
+  "published_at": "2026-12-25T18:46:24.000Z",
+  "words": 1785,
+  "summary": "Dynamics 365 Business Central version 29 replaces the proprietary Chat with Copilot with Microsoft Copilot, offering the same conversational experience available across Microsoft 365 but enriched with ERP data and respecting user permissions. The integration enables users to ask questions about business data and work context in a single familiar assistant without switching between applications.",
+  "key_points": [
+    "Microsoft Copilot replaces the old Chat with Copilot pane in Business Central v29, providing the same experience users know from Microsoft 365 with added ERP context",
+    "The experience is read-only, displays only data the user has permission to access, and respects existing permission sets without granting extra access",
+    "Currently a production-ready preview targeting general availability in January 2027, available only in online deployments",
+    "Custom fields, tables and extensions can be queried by Copilot if they have proper tooltips and meet inclusion criteria, though customization levels vary",
+    "Users can invoke custom agents built with Copilot Studio or hosted in Microsoft Foundry using @ mentions, extending functionality beyond standard Business Central capabilities"
+  ],
+  "systems": [
+    "copilot",
+    "platform",
+    "integration"
+  ],
+  "topics": [
+    "copilot",
+    "ai assistance",
+    "microsoft 365 integration",
+    "permissions",
+    "agents",
+    "conversational interface",
+    "data security",
+    "preview features"
+  ],
+  "objects": [],
+  "features": [
+    "Microsoft Copilot integration",
+    "Business context awareness",
+    "Permission-based data access",
+    "Work context integration (emails, meetings, files)",
+    "Custom agent invocation",
+    "Edit with Copilot",
+    "Business Central in Cowork",
+    "Business Skills"
+  ],
+  "versions": [
+    "version 29",
+    "2026 release wave 2"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Copilot reads Business Central data as the signed-in user, so it gives no extra access.",
+      "why_it_matters": "Clarifies that Copilot respects existing permission structures and does not create security risks through elevated access"
+    },
+    {
+      "text": "It is currently a production-ready preview. Microsoft's roadmap points to general availability in January 2027, although dates can move.",
+      "why_it_matters": "Sets expectations about maturity level and timeline, important for planning deployment and adoption strategies"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.012934,
+    "posts_in_call": 1
+  }
+}

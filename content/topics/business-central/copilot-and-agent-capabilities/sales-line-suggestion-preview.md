@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.255Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -108,7 +108,7 @@ Start with the main page to learn the capabilities and how to phrase prompts. Th
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#13506 Upgrade Marketing Text, Sales Lines Suggestions, and Item Substitution to GPT-5.6](../../../changes/bcapps/13506.md) (code change): "Sales Lines Suggestions AI calls updated to GPT-5.6 Ceres latest"
-- [#13964 Adjust relevance score for new embedding model](../../../changes/bcapps/13964.md) (code change): "Relevance score thresholds for item search have been adjusted to work with a new embedding model"
+- [#13964 Adjust relevance score for new embedding model](../../../changes/bcapps/13964.md) (code change): "Minimum context-aware ranking score lowered from 0.70 to 0.25 in Sales Lines Suggestions"
 - [#14143 Enable internal SLS hooks for harms evaluations](../../../changes/bcapps/14143.md) (code change): "Internal hooks are added to the Sales Lines Suggestions feature to support harms evaluations"
 - [#14198 [SLS] Update accuracy prompts for GPT-5.6 Ceres migration](../../../changes/bcapps/14198.md) (code change): "Sales Lines Suggestions prompts and accuracy evaluations are updated for GPT-5.6"
 - [#14307 [SLS][29.x] Backport production app updates for GPT-5.6 Ceres](../../../changes/bcapps/14307.md) (code change): "Sales Lines Suggestions production changes from main to 29.x"

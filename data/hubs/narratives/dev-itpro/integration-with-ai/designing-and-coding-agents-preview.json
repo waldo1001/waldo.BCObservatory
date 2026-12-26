@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.022995
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-26T00:41:06.049Z",
+    "verdict": "approve",
+    "issues": [
+      "Overview groups the 'Integrate with the Tasks AL API' page with the subtopic as covering defining/registering agents and creating tasks. Per its summary, that page is about retrieving agent information (Custom Agent codeunit, GetCustomAgents) and detecting agent sessions (Agent Session, IsAgentSession). The wording is loose but not wrong, because the subtopic covers the rest.",
+      "Key point 1 attaches 'version 27.2' to the toolkit. The page metadata lists 27.2, so this is supported, but it should be read as the version tag, not a confirmed release milestone.",
+      "Describing the Transparency Note as explaining 'intended use and limits' goes slightly beyond its summary, which describes the toolkit as a partner sandbox using Azure OpenAI models. This is a minor point."
+    ],
+    "input_hash": "50c494d3675307a4e416878371d335b193ef5776da970b8ea67cb5950249b742",
+    "cost_usd": 0.056724
   }
 }

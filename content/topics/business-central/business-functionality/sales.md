@@ -12,7 +12,7 @@ review:
   at: "2026-11-27T01:05:12.073Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -533,10 +533,12 @@ links:
     - change/bcapps/13917
     - change/bcapps/13987
     - change/bcapps/14070
+    - change/bcapps/14134
     - change/bcapps/14283
     - change/bcapps/14413
     - change/bcapps/14490
     - change/bcapps/14534
+    - change/bcapps/14916
     - change/bcapps/8914
     - change/bcapps/9096
     - change/bcapps/9143
@@ -834,10 +836,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13917 [Main][ALL-E] Posting a Sales Credit Memo with a different Unit of Measure does not convert the quantity before updating the originating Sales Order (Blanket Sales Order is updated correctly)](../../../changes/bcapps/13917.md) (code change): "posting a sales credit memo with a different unit of measure failed to convert"
 - [#13987 [Main][All-e]"Specify the VAT registration number that you want to verify" error when entering a VAT Registration No. in the Sales Order if the Customer Card has no VAT Registration No](../../../changes/bcapps/13987.md) (code change): "VAT registration number validation error in Sales Orders where the system incorrectly validated"
 - [#14070 [29.x][All-e]"Specify the VAT registration number that you want to verify" error when entering a VAT Registration No. in the Sales Order if the Customer Card has no VAT Registration No.](../../../changes/bcapps/14070.md) (code change): "Sales Header VAT Registration No. validation now checks the number entered on the document"
+- [#14134 [Master]-Cancel Posted Sales Credit Memo requires "Sales Line Disc. Account" in General Posting Setup even when Discount Posting = No Discounts and the document has no discounts-](../../../changes/bcapps/14134.md) (code change): "Canceling posted sales credit memos no longer requires a sales line discount account"
 - [#14283 [Master]-Sales or purchase order with 100% prepayment: Prepmt. Line Amount drifts below Prepmt. Amt. Inv. after partial invoices, so the order can't be released or posted](../../../changes/bcapps/14283.md) (code change): "Prepmt. Line Amount no longer drifts below Prepmt. Amt. Inv. after partial invoices"
 - [#14413 [29.x][ALL-E] Posting a Sales Credit Memo with a different Unit of Measure does not convert the quantity before updating the originating Sales Order (Blanket Sales Order is updated correctly)](../../../changes/bcapps/14413.md) (code change): "Posting a sales credit memo with a different unit of measure now correctly converts"
 - [#14490 [Master]-Repeated partial return posting reuses first credit memo and corrupts original order quantities](../../../changes/bcapps/14490.md) (code change): "Repeated partial returns reused the first credit memo instead of the latest posted one"
 - [#14534 Fix Sales FR feature activation data migration](../../../changes/bcapps/14534.md) (code change): "Sales FR feature activation now uses RecordRef-based copying instead of DataTransfer"
+- [#14916 [Main]- Final sales invoice uses item Gen. Prod. Posting Group on prepayment deduction line](../../../changes/bcapps/14916.md) (code change): "Final sales invoice uses item Gen. Prod. Posting Group on prepayment deduction line"
 - [#8914 [Master]- Changing Sales Order Line Description on a Sales Order unexpectedly changes the invoice total amounts.Changes](../../../changes/bcapps/8914.md) (code change): "Fixed an issue where editing a sales order line's description would unexpectedly change"
 - [#9096 Align Bill-to Name 2 editability with the other bill-to address fields on sales documents](../../../changes/bcapps/9096.md) (code change): "Bill-to Name 2 field on sales documents is now editable under the same conditions"
 - [#9143 Move French sales specifics to the new Sales FR first-party app](../../../changes/bcapps/9143.md) (code change): "French sales-specific functionality including SIREN No. fields and localized sales reports"

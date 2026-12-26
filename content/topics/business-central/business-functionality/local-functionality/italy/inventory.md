@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:04:00.152Z"
   flags: []
 generated:
-  at: "2026-11-20T01:01:32.224Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -99,6 +99,6 @@ Start with the fiscal inventory valuation page to set the methods and costing se
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#14124 [main] Bug 658242 IT Report 12135 "Fiscal Inventory Valuation" shows prior-year value for an item first posted in a later year](../../../../../changes/bcapps/14124.md) (code change): "In the Italian localization, report 12135 Fiscal Inventory Valuation no longer shows"
+- [#14124 [main] Bug 658242 IT Report 12135 "Fiscal Inventory Valuation" shows prior-year value for an item first posted in a later year](../../../../../changes/bcapps/14124.md) (code change): "Italian localization, report 12135 Fiscal Inventory Valuation no longer shows a prior-year value"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

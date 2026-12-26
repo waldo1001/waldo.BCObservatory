@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -216,6 +216,7 @@ links:
     - change/bcapps/15105
     - change/bcapps/15226
     - change/bcapps/15378
+    - change/bcapps/15382
     - change/bcapps/15389
     - change/bcapps/15405
     - change/bcapps/15516
@@ -358,6 +359,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15105 Bug 662975: [Expense Agent Bugbash] Use 'Lost Receipt' instead of 'No Receipt'](../../../changes/bcapps/15105.md) (code change): "Use 'Lost Receipt' instead of 'No Receipt'"
 - [#15226 [Expense Agent] Lost receipt under the no-receipt limit, and payment changes on manual-expense report lines](../../../changes/bcapps/15226.md) (code change): "Lost receipt declarations under the no-receipt limit are now preserved when users manually declare them"
 - [#15378 [Expense Agent] Explain missing corporate card setup before import](../../../changes/bcapps/15378.md) (code change): "Expense Agent now reports a provider-specific setup error when no corporate cards exist"
+- [#15382 [Expense Agent] Trip time zones for travel requests and per diem](../../../changes/bcapps/15382.md) (code change): "Trip time zones for travel requests and per diem calculations"
 - [#15389 [Expense Agent] Fix corporate card navigation, creation, and validity](../../../changes/bcapps/15389.md) (code change): "Corporate card setup and management in Expense Agent is improved with new navigation shortcuts, better card ID layout"
 - [#15405 [Expense Agent] Restrict corporate card samples to evaluation companies](../../../changes/bcapps/15405.md) (code change): "Expense Agent corporate card sample creation is now restricted to evaluation companies to prevent sample data"
 - [#15516 Add Expense Agent V2 consumption and billing overview support](../../../changes/bcapps/15516.md) (code change): "Expense Agent now supports V2 AI consumption and billing overview details"

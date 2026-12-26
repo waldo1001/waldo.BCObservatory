@@ -12,7 +12,7 @@ review:
   at: "2026-12-19T01:06:32.003Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -601,7 +601,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12187 Restore parent table relations for Comment Line configuration imports](../../changes/bcapps/12187.md) (code change): "table extension with twelve conditional table relations restores Comment Line"
 - [#12517 Suppress AS0099 for existing extension field IDs](../../changes/bcapps/12517.md) (code change): "Added AS0099 suppression pragmas for 70 existing extension fields"
 - [#12721 Remove duplicate SE layer files](../../changes/bcapps/12721.md) (code change): "Remove duplicate SE layer files. Redundant SE layer"
-- [#13759 [Layers, Apps] Remove CLEAN27 obsolete code](../../changes/bcapps/13759.md) (code change): "Obsolete code guarded by CLEAN27 preprocessor tags is removed"
+- [#13759 [Layers, Apps] Remove CLEAN27 obsolete code](../../changes/bcapps/13759.md) (code change): "Obsolete code guarded by CLEAN27 preprocessor tags is removed from W1 and regional/country apps"
 - [#8745 Bug 640098: Make Table Information Cache refresh resilient to duplicate table numbers](../../changes/bcapps/8745.md) (code change): "Table Information Cache refresh now aggregates metrics when duplicate table numbers are encountered"
 - [#9351 [master]Subscription Billing: O(N²) contract-renewal detection in Sales-Post subscribers slows posting (~28% of batch CPU)](../../changes/bcapps/9351.md) (code change): "Contract renewal detection in the Sales-Post subscribers was reworked"
 - [#9600 Uptake sift disable enable support](../../changes/bcapps/9600.md) (code change): "Index management pages now support viewing and disabling SIFT indexes on relevant tables"

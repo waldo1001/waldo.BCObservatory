@@ -1,0 +1,54 @@
+{
+  "item_id": "blog/demiliani-com/17959",
+  "page_id": "post/demiliani-com/17959",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "preview-disclaimer",
+      "quote": "It is currently a production-ready preview. Microsoft's roadmap points to general availability in January 2027.",
+      "objects": [],
+      "events": [],
+      "versions": [
+        "29",
+        "2026 release wave 2"
+      ]
+    },
+    {
+      "kind": "gotcha",
+      "quote": "Business Central AL agents cannot be invoked from it yet (just wait a bit more…).",
+      "objects": [],
+      "events": [],
+      "versions": [
+        "29",
+        "2026 release wave 2"
+      ]
+    },
+    {
+      "kind": "breaking",
+      "quote": "No way back: once your environment is on version 29, you cannot switch back to the old Chat with Copilot.",
+      "objects": [],
+      "events": [],
+      "versions": [
+        "29",
+        "2026 release wave 2"
+      ]
+    },
+    {
+      "kind": "warning",
+      "quote": "Tooltips matter: fields without a tooltip are not supported. Be aware of this…",
+      "objects": [],
+      "events": [],
+      "versions": [
+        "29",
+        "2026 release wave 2"
+      ]
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.006599,
+    "posts_in_call": 1
+  }
+}

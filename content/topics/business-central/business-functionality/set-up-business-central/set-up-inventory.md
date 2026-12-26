@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.962Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -144,10 +144,11 @@ links:
   changes:
     - change/bcapps/11155
     - change/bcapps/14147
-    - change/bcapps/14427
+    - change/bcapps/14281
     - change/bcapps/14432
-    - change/bcapps/14639
+    - change/bcapps/14716
     - change/bcapps/14845
+    - change/bcapps/9180
     - change/bcapps/9933
 learn_toc_path:
   - Business functionality
@@ -239,10 +240,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#11155 Fix missing default item journal batch in Contoso Inventory setup](../../../../changes/bcapps/11155.md) (code change): "Inventory's default item journal batch is now created with its template"
 - [#14147 Fix reactivated direct transfer and BEANS issues](../../../../changes/bcapps/14147.md) (code change): "direct transfer orders now use the posting mode from their transfer route"
-- [#14427 [main] Bug 660065 Direct transfer with "Shipment and Receipt" posting can't be posted when an In-Transit Code is specified](../../../../changes/bcapps/14427.md) (code change): "allowing the shipment leg to post to a real in-transit location instead of requiring a blank location"
-- [#14432 [Main]- Item Journal approval link fails after approver switches batches](../../../../changes/bcapps/14432.md) (code change): "Item Journal approval link fails after approver switches batches"
-- [#14639 [29.x]- Item Journal approval link fails after approver switches batches](../../../../changes/bcapps/14639.md) (code change): "Item Journal approval link fails after approver switches batches"
-- [#14845 Inventory: Transfer Routes matrix shows a configured in-transit code for direct routes](../../../../changes/bcapps/14845.md) (code change): "Direct routes with an in-transit code now show the code value"
+- [#14281 Fix manufacturing enum fallback in item journals](../../../../changes/bcapps/14281.md) (code change): "Item journal code no longer treats ordinary lines and templates as manufacturing records"
+- [#14432 [Main]- Item Journal approval link fails after approver switches batches](../../../../changes/bcapps/14432.md) (code change): "Item Journal approval links failing when approvers had previously accessed a different batch"
+- [#14716 [29x] Bug 660065 Direct transfer with "Shipment and Receipt" posting can't be posted when an In-Transit Code is specified](../../../../changes/bcapps/14716.md) (code change): "Direct transfers with "Shipment and Receipt" posting now work correctly when an In-Transit Code is specified"
+- [#14845 Inventory: Transfer Routes matrix shows a configured in-transit code for direct routes](../../../../changes/bcapps/14845.md) (code change): "The Transfer Routes Matrix now correctly displays a configured in-transit code for direct routes"
+- [#9180 Copy record links to posted Phys. Invt. Order and Recording headers](../../../../changes/bcapps/9180.md) (code change): "Record links attached to physical inventory order and recording headers are now copied"
 - [#9933 [MAIN]-Fix-Bug 644909 Cant modify Item Template after Item deletion](../../../../changes/bcapps/9933.md) (code change): "Item Template validation no longer fails with warehouse entry errors"
 - [How Business Central 2026 Improves Item Variant Management with Pictures and Attributes.](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2583765754742144129--9ec9e7f41f.md) (community post): "Item variants can now have their own pictures for visual identification"
 - [Dynamics 365 Business Central: Control over adjustment of one item (Adjust Inventory)](../../../../posts/yzhums-com/70273.md) (community post): "The Allow Inventory Adjustment toggle on Inventory Setup"

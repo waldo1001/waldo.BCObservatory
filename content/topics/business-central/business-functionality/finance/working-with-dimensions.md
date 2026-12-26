@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:27:20.637Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -114,7 +114,6 @@ links:
     - change/bcapps/10874
     - change/bcapps/13334
     - change/bcapps/13458
-    - change/bcapps/13778
     - change/bcapps/15334
 learn_toc_path:
   - Business functionality
@@ -225,7 +224,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10874 [29.x]User is unable to filter the Deferral Summary-GL Report Not Filtering Totals by Global Dimensions.](../../../../changes/bcapps/10874.md) (code change): "Deferral Summary - G/L report now applies global dimension filters to its totals"
 - [#13334 [Main] Fix #656831: Use location state for ISD purchase credit memo posting](../../../../changes/bcapps/13334.md) (code change): "location state for ISD purchase credit memo posting"
 - [#13458 [Master]-Applying entries across posting groups (Allow Multiple Posting Groups) posts the G/L entries that move the amount between receivables accounts with ACY = 0](../../../../changes/bcapps/13458.md) (code change): "When entries are applied across different posting groups Allow Multiple Posting Groups"
-- [#13778 []Main[ALL-E] Dimensions of components are incorrectly populated when creating Production Order through Order Planning](../../../../changes/bcapps/13778.md) (code change): "Component dimensions in Order Planning now follow Production Order source code and dimension-priority rules"
 - [#15334 [main] FinRep: Dimension Perspectives feature does not work with Statistical Account](../../../../changes/bcapps/15334.md) (code change): "Dimension Perspectives in financial reports now work for statistical account rows"
 - [Understanding Dimension Set Id in AL for Business Central](../../../../posts/aardvarklabs-blog/3120.md) (community post): "Dimension Set ID deduplicates dimension combinations; matching combinations return the same ID"
 - [Dynamics GP to Business Central – How to Control your General Ledger Code and Dimension Combinations using Allowed Values Filter](../../../../posts/thedynamicsexplorer-com/9227.md) (community post): "Allowed Values Filter on the GL Account card restricts which dimension values can be posted"

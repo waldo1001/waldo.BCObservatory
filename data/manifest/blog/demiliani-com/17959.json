@@ -1,0 +1,50 @@
+{
+  "id": "blog/demiliani-com/17959",
+  "pillar": "blog",
+  "source": "demiliani-com",
+  "tier": "community",
+  "title": "Copilot in Dynamics 365 Business Central: no more an halfway experience.",
+  "url": "https://demiliani.com/2026/12/25/copilot-in-dynamics-365-business-central-no-more-an-halfway-experience/",
+  "published_at": "2026-12-25T18:46:24.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-26T00:11:35.142Z"
+    },
+    "fetched": {
+      "at": "2026-12-26T00:11:59.511Z",
+      "path": "vault:posts/demiliani-com/17959.md",
+      "words": 1785
+    },
+    "extracted": {
+      "at": "2026-12-26T00:12:11.708Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.012934
+    },
+    "summarized": {
+      "at": "2026-12-26T00:12:11.710Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-26T00:12:11.711Z"
+    },
+    "published": {
+      "at": "2026-12-26T00:12:11.867Z",
+      "path": "content/posts/demiliani-com/17959.md"
+    }
+  },
+  "input_hash": "2026-12-25T18:51:36.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "bd44404cc03aa5dce24e7f12a305f945d5fd6e94e28846faa95b2e9b4e61cbb9",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-26T00:39:24.776Z"
+  }
+}

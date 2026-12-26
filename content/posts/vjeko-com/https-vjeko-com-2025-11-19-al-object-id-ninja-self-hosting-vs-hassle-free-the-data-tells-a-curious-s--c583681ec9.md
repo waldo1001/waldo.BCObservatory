@@ -18,7 +18,7 @@ review:
   at: "2026-10-25T17:03:56.343Z"
   flags: []
 generated:
-  at: "2026-11-25T00:13:20.045Z"
+  at: "2026-12-26T00:11:35.142Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -71,7 +71,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://vjeko.com/wp-content/uploads/2020/12/cropped-Brand-Element-v3-32x32.png
-  probed_at: "2026-11-25T01:01:06.679Z"
+  probed_at: "2026-12-26T00:35:45.974Z"
 ---
 
 # AL Object ID Ninja: Self-Hosting vs. Hassle-Free (the data tells a curious story)

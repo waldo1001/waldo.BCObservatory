@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.123Z"
   flags: []
 generated:
-  at: "2026-12-13T01:08:56.623Z"
+  at: "2026-12-26T00:41:10.079Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -75,8 +75,6 @@ links:
   posts: []
   guidelines: []
   changes:
-    - change/bcapps/13104
-    - change/bcapps/13428
     - change/bcapps/14147
 learn_toc_path:
   - Business functionality
@@ -136,8 +134,6 @@ This section explains how to deploy and configure the Quality Management extensi
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#13104 update tests and enable them](../../../../changes/bcapps/13104.md) (code change): "Application logic in Qlty. Result Condition Mgmt. reworked"
-- [#13428 [Quality Management] Keep Sample Size and Pass/Fail Quantity within Quantity (Base)](../../../../changes/bcapps/13428.md) (code change): "Quality Management inspections now enforce that Sample Size and Pass/Fail Quantity"
 - [#14147 Fix reactivated direct transfer and BEANS issues](../../../../changes/bcapps/14147.md) (code change): "Quality Management BEANS demo data now gives the Coffee Defect and Coffee Uniformity tests"
 - [Introducing: Quality Management (2026 release wave 1)](../../../../videos/m8-7-JKq4dc.md) (video): "Quality Management Extension; Automatic Quality Test Triggering; Scheduled Quality Inspections"
 

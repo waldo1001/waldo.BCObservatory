@@ -1,0 +1,22 @@
+{
+  "item_id": "blog/demiliani-com/17959",
+  "input_hash": "33cdface37ba81e3231705bc114bcfd938c2051b459f228761d4fe78563bb6b6",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-26T00:39:24.776Z",
+  "issues": [
+    "The summary, key points, features, systems, versions and both quotes match the post.",
+    "The two object entries are product and chat experiences, not AL objects. The post names no AL objects, so both are dropped."
+  ],
+  "applied": [
+    "dropped 2 object(s)"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.062228,
+    "posts_in_call": 1
+  }
+}

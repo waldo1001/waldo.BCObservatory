@@ -1,22 +1,29 @@
 {
   "week": "2026-W52",
-  "input_hash": "9570b96b0bf444ac01fcb91506ecc466b18a8a1cf45593f5af4ae612b0c7464b",
-  "text": "Most of the week's 29 merged pull requests in BCApps change behaviour, though none are marked as breaking. Several fixes narrow what gets saved or reopened: #15788 makes Copy Item reset operational fields, #14886 reopens only credited item tracking on corrective credit memos, and #15705 and #15704 stop unrelated pending field changes from being written to Item Application Entry and posted-document currency factors. #15545 moves item tracking code auditing to save time. German e-documents get the same payment means and mandate fixes in #15690 and #15692, covering XRECHNUNG and ZUGFeRD exports. Localization work includes GST e-invoicing for RCM self-invoices in #15582 and #15806, Czech VAT Control Report changes for 2027 in #15430, and Czech fixes in #15111 and #15110. #15117 makes VAT settlement update analysis views. Agent work is broad: #13055 pauses the Sales Order Agent in unattended companies, #15674 and #15649 fix its setup and permissions, #15516 and #15633 extend the Expense Agent, #14156 fixes its activity log paging, and #15321 adds Payables Agent feedback. AI consumption gets a tenant-wide page in #15472 and fixes in #15699. Subcontracting fixes are #14655 and #15510. Smaller items are #15498, #15429, #10540, #15695 and #15486.",
-  "changes": 29,
+  "input_hash": "553cddcd2e164adf2240fcb4f3fadd0b3d451a044fb8f64bb31f49395e15186c",
+  "text": "Most of the week's 30 BCApps pull requests change behaviour, and none are marked breaking. India GST e-invoicing now covers reverse-charge self-invoices (#15582, #15806), the Czech VAT Control Report gains four correction types for rules effective 1 January 2027 (#15430), and German XRECHNUNG and ZUGFeRD exports carry the payment means code and the mandate, debited account and creditor identifier fields (#15690, #15692). Czech fixes cover VAT date editing (#15110) and the Post Payment VAT and Send action (#15111). Core fixes include Copy Item resetting operational fields (#15788), corrective credit memos reopening only credited item tracking (#14886), narrower field writes for item application entries and currency factors (#15705, #15704), and VAT settlement updating analysis views (#15117). Item tracking code audits now run at save time (#15545). Agents were busiest. Expense Agent gained V2 billing (#15516), an interim approver (#15633), trip time zones (#15382) and a paging fix (#14156). Payables Agent documents gained feedback actions (#15321). Sales Order Agent got auto-pause (#13055) and two fixes (#15674, #15649). AI consumption has a tenant-wide overview (#15472) and navigation fixes (#15699). MCP configuration respects Agent Tools (#15498). Subcontracting fixes are #14655 and #15510, and #15429 makes Line No. available on manufacturing pages. Non-behavioural changes are an extensible logo position enum (#10540), a business skills callback refactor (#15695) and fewer repeated reads (#15486).",
+  "changes": 30,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.038608,
-  "at": "2026-12-25T00:11:47.195Z",
+  "cost_usd": 0.040515999999999996,
+  "at": "2026-12-26T00:11:35.142Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-25T00:46:28.352Z",
-    "verdict": "approve",
+    "at": "2026-12-26T00:40:15.761Z",
+    "verdict": "fix",
     "issues": [
-      "Minor: the 'smaller items' sentence groups two behaviour changes (#15498, the MCP Agent Tools availability fix, and #15429, the Line No. fields on manufacturing pages) with the three that change no behaviour (#10540, #15695, #15486). That isn't wrong, but a reader could take all five as non-behavioural."
+      "The draft says both 'Compliance work leads' and 'Agents saw the most activity'. Agent and AI pull requests (11) outnumber compliance ones (7), so the first claim is wrong and contradicts the second.",
+      "The draft is about 223 words, over the 220-word limit.",
+      "#15321 is better described as feedback actions on documents created by the Payables Agent than as vague 'review feedback'.",
+      "#15429 makes Line No. available through personalization without changing the default layout, so 'adds Line No.' overstates it slightly.",
+      "'Core posting fixes' was loose because Copy Item (#15788) is not a posting change; it now says 'core fixes'.",
+      "All 30 #numbers are valid and correctly described, and the behaviour and breaking claims match the flags."
     ],
-    "input_hash": "9570b96b0bf444ac01fcb91506ecc466b18a8a1cf45593f5af4ae612b0c7464b",
-    "cost_usd": 0.108708,
-    "applied": [],
+    "input_hash": "553cddcd2e164adf2240fcb4f3fadd0b3d451a044fb8f64bb31f49395e15186c",
+    "cost_usd": 0.16010399999999997,
+    "applied": [
+      "text"
+    ],
     "rejected_edits": []
   }
 }
