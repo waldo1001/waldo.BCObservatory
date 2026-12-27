@@ -12,7 +12,7 @@ review:
   at: "2026-12-02T01:08:55.426Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -455,11 +455,8 @@ links:
     - change/bcapps/15231
     - change/bcapps/9447
     - change/bcapps/9582
-    - change/bcapps/9602
     - change/bcapps/9631
-    - change/bcapps/9705
     - change/bcapps/9745
-    - change/bcapps/9810
     - change/bcapps/9961
 learn_toc_path:
   - Business functionality
@@ -663,12 +660,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15231 Bug 663934: [IcM] Race condition issue in concurrent inventory posting](../../../changes/bcapps/15231.md) (code change): "Item Jnl.-Post Line no longer uses a ReadUncommitted read that could pick up a dirty record"
 - [#9447 [Extensibility Request] issue 30239: add OnBeforeOnRunOnCheckWarehouse event in Mfg. Item Jnl. Check Line](../../../changes/bcapps/9447.md) (code change): "manufacturing warehouse validation for specific item journal transactions"
 - [#9582 636017 Move Inventory report action tooltips to report objects](../../../changes/bcapps/9582.md) (code change): "11 inventory reports now define their tooltip on the report object"
-- [#9602 User experience for adding attribute in item categories is wrong](../../../changes/bcapps/9602.md) (code change): "The user experience for adding attributes to item categories was corrected by modifying the item category attributes page"
-- [#9631 [Main]- "Filter by Attribute" action does not apply the filter under specific circumstances](../../../changes/bcapps/9631.md) (code change): "The 'Filter by Attribute' action on the Item List page now preserves user-applied filters"
-- [#9705 [master] Transfer Order header deletion blocked by reserved quantity — inconsistent with line deletion and all other document types](../../../changes/bcapps/9705.md) (code change): "Transfer order headers can now be deleted despite having reserved quantities"
-- [#9745 [main] Implement item variant caching in calculate inventory](../../../changes/bcapps/9745.md) (code change): "The Calculate Inventory report now caches item variant information to reduce redundant database lookups"
-- [#9810 [master]-Edit in Excel fails with false duplicate error when creating new Item Variants](../../../changes/bcapps/9810.md) (code change): "Item Variants page no longer fails with a false duplicate key error when creating new variants"
-- [#9961 [Extensibility Request] issue 30381: expose page sender to filter subscribers](../../../changes/bcapps/9961.md) (code change): "Item Availability by BOM Level page"
+- [#9631 [Main]- "Filter by Attribute" action does not apply the filter under specific circumstances](../../../changes/bcapps/9631.md) (code change): "Filter by Attribute action on the Item List page now preserves user-applied filters"
+- [#9745 [main] Implement item variant caching in calculate inventory](../../../changes/bcapps/9745.md) (code change): "Calculate Inventory report now caches item variant information"
+- [#9961 [Extensibility Request] issue 30381: expose page sender to filter subscribers](../../../changes/bcapps/9961.md) (code change): "Extensions can now receive the page sender parameter in the OnRefreshPageOnAfterSetItemFilters event"
 - [Dynamics 365 Business Central 2025 Wave 1 (26.x): real values to upgrade](../../../posts/duiliotacconi-com/1457.md) (community post): "introduces a less-locking inventory posting engine and optimizes FlowField calculations on pages"
 - [Define Item Attributes for Item Variants](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7926273720702299683--6e71f1cc73.md) (community post): "Define Item Attributes for Item Variants"
 - [Copilot Inventory Queries](../../../posts/olofsimren-com/3585.md) (community post): "answer natural language inventory questions in Business Central, such as reorder points"

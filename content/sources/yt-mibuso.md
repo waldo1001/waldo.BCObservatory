@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:12:12.002Z"
+  at: "2026-12-27T00:12:38.908Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: efac43569ff2ebea3592edcd4be549e5e64a65c2b00a0455580eec71f4ba783d
@@ -35,8 +35,9 @@ links:
     - feature/573332
     - feature/573333
     - feature/573338
-    - feature/573352
     - feature/573362
+    - feature/573363
+    - feature/573370
     - feature/578068
   topics: []
   localizations: []
@@ -136,9 +137,11 @@ footprint:
       weight: 1
     - id: feature/573338
       weight: 1
-    - id: feature/573352
-      weight: 1
     - id: feature/573362
+      weight: 1
+    - id: feature/573363
+      weight: 1
+    - id: feature/573370
       weight: 1
     - id: feature/578068
       weight: 1
@@ -182,9 +185,10 @@ Items per quarter, oldest first:
 - [Developers can define indexes that span fields from a base table and its table extensions](../features/573315.md): Development, generally available, GA 2026-10, 1 video
 - [Enable Microsoft Copilot chat experience](../features/573362.md): Copilot and agents, in preview, GA 2027-01, 1 video
 - [Envision and design AI agents in Business Central](../features/578068.md): Copilot and agents, in preview, GA 2027-04, 1 video
-- [Evolve AL interfaces with default implementations](../features/573352.md): Development, generally available, GA 2026-10, 1 video
 - [Expense Agent mobile app](../features/573265.md): generally available, GA 2026-10, 1 video
 - [Faster data loading with improved data model for table extensions](../features/573332.md): Service and platform, generally available, GA 2026-10, 1 video
+- [Manage agent permissions easier](../features/573370.md): Copilot and agents, generally available, GA 2026-10, 1 video
+- [Manage tasks from all agents in dedicated task pane](../features/573363.md): Copilot and agents, generally available, GA 2026-10, 1 video
 - [Use AL language intelligence from AI agents and other editors](../features/573338.md): Development, generally available, GA 2026-10, 1 video
 
 ## Most recent

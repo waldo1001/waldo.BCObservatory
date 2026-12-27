@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T21:13:11.962Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -82,7 +82,6 @@ links:
     - topic/dev-itpro/development/programming-in-the-al-language/tables-and-data
   localizations: []
   videos:
-    - video/KkOr-hX0frQ
     - video/PZVTTem-nZw
     - video/qABlX4AL3GM
     - video/TH70oJI4Ae0
@@ -121,7 +120,7 @@ children: []
 coverage:
   learn: 7
   code: 0
-  video: 4
+  video: 3
   blog: 11
   guideline: 0
 bc_forms: []
@@ -189,7 +188,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2025 wave 2 (BC27): New values (AsReadOnly & AsReadWrite) for the AllowInCustomizations property](../../../../../posts/yzhums-com/67560.md) (community post): "AllowInCustomizations property to give AL developers finer control"
 - [Dynamics 365 Business Central: How to set the minimum and maximum numeric values ​​for a field](../../../../../posts/yzhums-com/68658.md) (community post): "MinValue and MaxValue properties on table or page fields"
 - [Business Central 2026 release wave 2 (BC29): Migrate table fields from Integer to BigInteger (Support for BigInteger field migration)](../../../../../posts/yzhums-com/76388.md) (community post): "migrating table fields from Integer to BigInteger data types with compiler warnings"
-- [How to Migrate Business Central Table Fields from Integer to BigInteger \| Version 29 Preview](../../../../../videos/KkOr-hX0frQ.md) (video): "Migrate Business Central Table Fields from Integer to BigInteger"
 - [Creating TableExtensions in BC29 like we're back in NAV (But Business Central)](../../../../../videos/PZVTTem-nZw.md) (video): "table extensions; cross-app keys; sql performance; extension storage"
 - [Business Central 29.0: Major Change to Table Extensions & SQL.](../../../../../videos/qABlX4AL3GM.md) (video): "table extensions; sql storage model; database performance; unified table storage"
 - [Business Central 29: How Many Fields Can a Table Really Have?](../../../../../videos/TH70oJI4Ae0.md) (video): "table extensions; field limits; sql server columns; data types"

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.753Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -443,8 +443,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13801 [29.x][ALL-E] Report 713 "Inventory Custmer Sales" – Excel (data only) export generates one row per Item Ledger Entry with NULL values instead of one aggregated row per Item/Customer combination - Copy](../../../../../changes/bcapps/13801.md) (code change): "Report 713 Inventory - Customer Sales no longer emits intermediate rows"
 - [#14186 [Master]-Production Order - WIP shows different WIP depending on Starting Date after revaluing reversed consumption](../../../../../changes/bcapps/14186.md) (code change): "Fixed the WIP calculation in report 5802 Inventory Valuation - WIP"
 - [#9081 Bug 637846: Item Age Composition '...before' quantity reflected only last entry](../../../../../changes/bcapps/9081.md) (code change): "Report 5808 now correctly displays item age composition quantities across all ledger entries"
-- [#9774 [Extensibility Request] issue 30378: add OnItemVariantOnAfterGetRecordOnBeforePrintOnlyIfSalesCheck event in Item Sales Statistics report](../../../../../changes/bcapps/9774.md) (code change): "Item Sales Statistics report when "Only Items with Sales" and "Breakdown By Variant" are both enabled"
-- [#9777 [Extensibility Request] issue 30377: add OnBeforePrintOnlyIfSalesCheck event in Item Sales Statistics report](../../../../../changes/bcapps/9777.md) (code change): "Item Sales Statistics report now exposes an integration event that allows extensions to override the skip decision"
+- [#9774 [Extensibility Request] issue 30378: add OnItemVariantOnAfterGetRecordOnBeforePrintOnlyIfSalesCheck event in Item Sales Statistics report](../../../../../changes/bcapps/9774.md) (code change): "Item Sales Statistics report when "Only Items with Sales" and "Breakdown By Variant""
+- [#9777 [Extensibility Request] issue 30377: add OnBeforePrintOnlyIfSalesCheck event in Item Sales Statistics report](../../../../../changes/bcapps/9777.md) (code change): "Item Sales Statistics report now exposes an integration event that allows"
 - [Business Central 2026 release wave 1 (BC28): Modernizing analytical reports for inventory](../../../../../posts/yzhums-com/71775.md) (community post): "modernizing inventory reports by replacing RDL layouts with Excel and Word formats"
 - [Business Central 2026 release wave 1 (BC28): Item – ABC Analysis (Standard report)](../../../../../posts/yzhums-com/74176.md) (community post): "Item - ABC Analysis standard report classifies inventory items into A, B, and C categories"
 - [What's New: Enhanced Inventory Analytics (2026 release wave 1)](../../../../../videos/qCqe8uw8Od4.md) (video): "ABC Analysis in Power BI; ABC Analysis Excel Layout; Inventory Report Subtotals"

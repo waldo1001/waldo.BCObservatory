@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -47,6 +47,7 @@ links:
     - video/bVPFIhkvZEA
     - video/lpwDSdEJrIQ
     - video/M1S2_bgLd3Q
+    - video/npkC4wyucyY
   posts:
     - post/aardvarklabs-blog/3761
     - post/aardvarklabs-blog/3983
@@ -76,6 +77,7 @@ links:
     - change/bcapps/12186
     - change/bcapps/12609
     - change/bcapps/15109
+    - change/bcapps/15347
     - change/bcapps/15486
     - change/bcquality/134
     - change/bcquality/135
@@ -101,7 +103,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 5
+  video: 6
   blog: 21
   guideline: 0
 bc_forms: []
@@ -149,6 +151,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12186 Set several fields in one ModifyAll call](../../../../../changes/bcapps/12186.md) (code change): "Consecutive ModifyAll calls on the same filtered record merged"
 - [#12609 Confirm before deleting attachments from an unfiltered Doc. Attachment List Factbox](../../../../../changes/bcapps/12609.md) (code change): "A confirmation dialog now prevents accidental bulk deletion of attachments"
 - [#15109 [Performance] Disable Sales Tax and Project related indexes in companies that don't use them](../../../../../changes/bcapps/15109.md) (code change): "improving insert performance on large ledger tables by removing unnecessary key maintenance"
+- [#15347 Fix Root Folder lookup by loading external storage contents when the picker opens](../../../../../changes/bcapps/15347.md) (code change): "storage browser now loads external file contents during page opening"
 - [#15486 Avoid repeated reads in No. Series, GenerateGUID, Cost Accounting and Setup Storage](../../../../../changes/bcapps/15486.md) (code change): "Multiple codeunits optimized to avoid repeated database reads"
 - [#134 knowledge(performance): add community rules for performance](../../../../../changes/bcquality/134.md) (code change): "16 community performance rules added, each with markdown file and bad/good AL samples"
 - [#135 Correct severe misconception about SetCurrentKey in the knowledge base](../../../../../changes/bcquality/135.md) (code change): "SetCurrentKey generates ORDER BY clauses, not SQL index hints"
@@ -189,5 +192,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central: Turn SIFT Indexes on or Off](../../../../../videos/bVPFIhkvZEA.md) (video): "index management; database performance; aggregate calculations"
 - [Business Central Under the Hood episode 5: How To Make Your AL Code Super Fast](../../../../../videos/lpwDSdEJrIQ.md) (video): "al code performance; database optimization; sql queries; indexing"
 - [What's New: Server and Database (2025 release wave 2)](../../../../../videos/M1S2_bgLd3Q.md) (video): "sequential guids; lock timeout; flow field optimization"
+- [What's new in BC-Bench (2026 release wave 2)](../../../../../videos/npkC4wyucyY.md) (video): "What's new in BC-Bench (2026 release wave 2). Topics: benchmarking; ai coding agents"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

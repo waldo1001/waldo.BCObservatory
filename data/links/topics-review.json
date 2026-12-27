@@ -10490,32 +10490,68 @@
     "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/testing": {
       "post/dvlprlife-com/https://www.dvlprlife.com/2026/06/weekly-review-business-central-al-development-may-24-30-2026/@22285a8e8c4cce4e": {
         "verdict": "keep",
-        "reason": "One of the five items in this weekly review covers how to set up AL unit tests so they run without the base app, which is a testing practice.",
-        "at": "2026-10-30T08:06:42.472Z",
+        "reason": "One of the review's main items is a way to set up AL unit tests so they run without the base app.",
+        "at": "2026-12-27T00:44:20.429Z",
         "v": 2
       },
       "post/sshadows-dk/https://sshadows.dk/blog/your-tests-all-pass/@f03044501f502b0e": {
         "verdict": "keep",
-        "reason": "It presents mutation testing and the LethAL tool as ways to check the quality of AL test suites, which directly supports good testing practice.",
-        "at": "2026-10-30T08:06:42.472Z",
+        "reason": "It covers mutation testing for checking the quality of AL tests, with a tool that works on AL test suites.",
+        "at": "2026-12-27T00:44:20.429Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-autonomous-agent-weekend/@a8a79082076a865d": {
+        "verdict": "keep",
+        "reason": "AL Runner is a tool for running AL tests, and the post covers test codeunits and the TestPermissions property.",
+        "at": "2026-12-27T00:44:20.429Z",
+        "v": 2
+      },
+      "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-coverage-execute-and-a-guard-that-worked/@a99ac156f350d0c0": {
+        "verdict": "keep",
+        "reason": "It covers code coverage and unit test execution for AL tests in AL Runner.",
+        "at": "2026-12-27T00:44:20.429Z",
         "v": 2
       },
       "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-run-al-tests-without-bc/@33fed09204573b9a": {
         "verdict": "keep",
-        "reason": "AL Runner is a tool that runs AL unit tests faster without a service tier, so it works with the testing this section documents.",
-        "at": "2026-10-30T08:06:42.472Z",
+        "reason": "The tool runs AL unit tests quickly without a service tier, so it speeds up what the section documents.",
+        "at": "2026-12-27T00:44:20.429Z",
         "v": 2
       },
-      "post/wingate365-com/https://blog.wingate365.com/2025/10/south-coast-summit-2025-ai-driven-page.html@0d806c4d729387e2": {
+      "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-tests-against-cronus/@2addd658b4d4416c": {
         "verdict": "keep",
-        "reason": "Close call: it is about AI-generated page scripting for test automation, a testing practice in Business Central, though the section may focus on AL test code.",
-        "at": "2026-10-30T08:06:42.472Z",
+        "reason": "It covers AL test tooling: test data, coverage for mutation testing, and test-driven development (TDD) mode.",
+        "at": "2026-12-27T00:44:20.429Z",
         "v": 2
       },
-      "video/Q-oazDEucLE@54d66d11fb923d23": {
+      "video/MNwTt06ZxwY@8d5b4fe17cc2c9e9": {
+        "verdict": "drop",
+        "reason": "The video is mainly about building and shipping agents, and its testing content is agent and AI evaluation tooling, not general AL testing practice.",
+        "at": "2026-12-27T00:44:20.429Z",
+        "v": 2
+      },
+      "video/Q-oazDEucLE@08eba032cd5ff6f7": {
         "verdict": "keep",
-        "reason": "It covers test-driven development, characterization and approval tests, and mutation testing for AL code, all of which are testing best practices.",
-        "at": "2026-10-30T08:06:42.472Z",
+        "reason": "It covers test-driven development, characterization tests and test coverage for legacy AL code.",
+        "at": "2026-12-27T00:44:20.429Z",
+        "v": 2
+      },
+      "video/weDf53bJOL4@812e489ff98e9da7": {
+        "verdict": "drop",
+        "reason": "Its subject is AL-Go for GitHub features, and the performance tests it mentions are a CI/CD configuration, not AL test writing practice.",
+        "at": "2026-12-27T00:44:20.429Z",
+        "v": 2
+      },
+      "video/xWOddQt1GUM@c5863a91300a796e": {
+        "verdict": "keep",
+        "reason": "Part of the episode covers AI-assisted test creation, TDD and automated testing for AL extensions.",
+        "at": "2026-12-27T00:44:20.429Z",
+        "v": 2
+      },
+      "video/zQg48VT0crU@19de4747adada301": {
+        "verdict": "drop",
+        "reason": "The episode is about benchmarking AI models and AI workflows; its testing mentions are about model evaluation, not AL testing practice.",
+        "at": "2026-12-27T00:44:20.429Z",
         "v": 2
       }
     },
@@ -10864,40 +10900,82 @@
       }
     },
     "topic/dev-itpro/integration-with-ai": {
-      "post/demiliani-com/12705@920b83f418c5a0c4": {
+      "post/demiliani-com/13611@686b4f57a9dc5057": {
+        "verdict": "keep",
+        "reason": "Discusses Business Central's System.AI namespace wrapping Azure OpenAI Chat Completions, which is part of the Copilot developer tools documented here.",
+        "at": "2026-12-27T00:44:23.480Z",
+        "v": 2
+      },
+      "post/jeremyvyska-com/https://jeremyvyska.com/2026/02/10/building-at-scale-long-running-ai-agents-for-real-development/@af149846ae496a11": {
         "verdict": "drop",
-        "reason": "Covers context window limits of LLMs in general; nothing in the evidence ties it to the Business Central developer tools for Copilot, agents or the Model Context Protocol (MCP).",
-        "at": "2026-11-30T15:02:37.671Z",
+        "reason": "About using Claude Code to write AL apps, not about integrating AI capabilities into Business Central.",
+        "at": "2026-12-27T00:44:23.480Z",
+        "v": 2
+      },
+      "post/jeremyvyska-com/https://jeremyvyska.com/2026/03/01/agentic-development-training-spring-summer-2026/@213311286d1848f1": {
+        "verdict": "drop",
+        "reason": "Training announcement for AI-assisted AL development, not for building AI integrations in Business Central.",
+        "at": "2026-12-27T00:44:23.480Z",
+        "v": 2
+      },
+      "post/jeremyvyska-com/https://jeremyvyska.com/2026/03/30/agentic-development-training-beginner-recording-now-available-plus-whats-coming-next/@36b7dc08d727d570": {
+        "verdict": "drop",
+        "reason": "Training recording announcement on agentic coding workflows, not on AI integration features.",
+        "at": "2026-12-27T00:44:23.480Z",
+        "v": 2
+      },
+      "post/jeremyvyska-com/https://jeremyvyska.com/2026/10/25/fall-2026-agentic-development-classes/@5a0825abaf4e4198": {
+        "verdict": "drop",
+        "reason": "Class announcement about AI coding tools for AL developers; it is not about the Business Central AI integration or MCP features documented here.",
+        "at": "2026-12-27T00:44:23.480Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-tech-days-2026/@4c52bb0104ce1a8e": {
         "verdict": "drop",
-        "reason": "Reflects on the AI agent discussions at a conference and does not explain how to design or code agents.",
-        "at": "2026-11-30T15:02:37.671Z",
+        "reason": "Conference reflection on AI agent sentiment with no coverage of designing agents or the integration APIs.",
+        "at": "2026-12-27T00:44:23.480Z",
         "v": 2
       },
       "post/thinkaboutit-be/7175@97e114cd7c3ca0cb": {
         "verdict": "drop",
-        "reason": "Promotes a sponsor's sessions at Directions EMEA 2025; it does not cover developer integration with AI.",
-        "at": "2026-11-30T15:02:37.671Z",
+        "reason": "Sponsor promotion for an event that only names AI sessions.",
+        "at": "2026-12-27T00:44:23.480Z",
         "v": 2
       },
-      "video/7SSNcUMFtCw@3c48524ce85d7ab2": {
+      "video/Ir5BCNHgLm8@ee11d2d0882fd18c": {
+        "verdict": "drop",
+        "reason": "Course where Claude helps write AL code; the AI is a coding aid, not the integration subject.",
+        "at": "2026-12-27T00:44:23.480Z",
+        "v": 2
+      },
+      "video/K8nFVw5M-Po@25f6591d6978a8d4": {
         "verdict": "keep",
-        "reason": "Shows the Business Central AI Resources developer tools, including the Azure OpenAI codeunits, managed resources and bringing your own subscription, which the Copilot developer tools subtopic documents.",
-        "at": "2026-11-30T15:02:37.671Z",
+        "reason": "Covers MCP integration, including Business Central MCP servers and agent tools, which relates to the MCP subtopic.",
+        "at": "2026-12-27T00:44:23.480Z",
+        "v": 2
+      },
+      "video/q9Q1fOA0818@a24c913db54a68d0": {
+        "verdict": "drop",
+        "reason": "General product marketing video with no content on AI integration development.",
+        "at": "2026-12-27T00:44:23.480Z",
         "v": 2
       },
       "video/QK-Qsh_6YL4@ed6871416decfdc8": {
         "verdict": "drop",
-        "reason": "Demos a partner's Copilot feature for time sheets rather than how to build one; it fits better under Copilot and agent capabilities.",
-        "at": "2026-11-30T15:02:37.671Z",
+        "reason": "Demo of a Copilot time sheet feature from the user's side, which the Copilot capabilities section covers better than developer integration.",
+        "at": "2026-12-27T00:44:23.480Z",
+        "v": 2
+      },
+      "video/w2P3WskFaCA@6b82bf0344b145a3": {
+        "verdict": "drop",
+        "reason": "About running AL development from the terminal with AI coding agents, not about integrating AI into Business Central.",
+        "at": "2026-12-27T00:44:23.480Z",
         "v": 2
       },
       "video/YIeE63Kn8sI@163466e106c76575": {
         "verdict": "drop",
-        "reason": "A general podcast on AI business strategy and governance, with nothing on Business Central developer integration.",
-        "at": "2026-11-30T15:02:37.671Z",
+        "reason": "Business-level AI strategy and governance discussion, not about the developer integration tools documented here.",
+        "at": "2026-12-27T00:44:23.480Z",
         "v": 2
       }
     },
@@ -11110,278 +11188,80 @@
     "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al": {
       "post/aardvarklabs-blog/1609@b4585a6b729f5024": {
         "verdict": "drop",
-        "reason": "Builds a Copilot capability with Azure OpenAI, not an agent coded with the AL agent framework.",
-        "at": "2026-12-22T00:50:37.656Z",
+        "reason": "Builds a Copilot capability on Azure OpenAI chat completion, not an agent coded with the AL agent framework.",
+        "at": "2026-12-27T00:44:33.659Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3060@495bc3969b0bf6e5": {
         "verdict": "drop",
-        "reason": "About AI-assisted requirements gathering with Copilot Chat, not coding Business Central agents in AL.",
-        "at": "2026-12-22T00:50:37.656Z",
+        "reason": "About using Copilot Chat to write requirements and designs, not about coding BC agents in AL.",
+        "at": "2026-12-27T00:44:33.659Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/3388@73322174455ccfc8": {
+        "verdict": "drop",
+        "reason": "A conference schedule announcement with no content on coding agents in AL.",
+        "at": "2026-12-27T00:44:33.659Z",
+        "v": 2
+      },
+      "post/bccaptain-com-au/https://bccaptain.com.au/2026/04/27/im-back-and-its-going-to-be-a-busy-few-months/@874d15579476c416": {
+        "verdict": "drop",
+        "reason": "A return-to-blogging and conference announcement about Agent Playground prototyping, not AL agent coding.",
+        "at": "2026-12-27T00:44:33.659Z",
         "v": 2
       },
       "post/bertverbeek-nl/1290@85bd3afda92b77b6": {
         "verdict": "keep",
-        "reason": "Discusses agents built in Business Central with AL, including their capabilities, deployment and limitations.",
-        "at": "2026-12-22T00:50:37.656Z",
+        "reason": "Discusses BC agents built in AL, including their ALM, AppSource deployment and the need for AL code to trigger them.",
+        "at": "2026-12-27T00:44:33.659Z",
         "v": 2
       },
       "post/demiliani-com/12644@1c48f6adad0858c9": {
         "verdict": "keep",
-        "reason": "Covers debugging agent sessions from VS Code, which applies directly to developing agents in AL.",
-        "at": "2026-12-22T00:50:37.656Z",
-        "v": 2
-      },
-      "post/demiliani-com/13512@d4de53ff1d4f62bf": {
-        "verdict": "drop",
-        "reason": "About an MCP server for AI coding assistants, not about coding Business Central agents.",
-        "at": "2026-12-22T00:50:37.656Z",
+        "reason": "Covers debugging agent sessions from VS Code, which is directly part of developing agents in AL.",
+        "at": "2026-12-27T00:44:33.659Z",
         "v": 2
       },
       "post/demiliani-com/13814@b321b022dd9d092d": {
         "verdict": "keep",
-        "reason": "Covers new Agent codeunit AL methods for choosing the model used in agent definitions.",
-        "at": "2026-12-22T00:50:37.656Z",
+        "reason": "Covers the new Agent codeunit methods in AL for picking an agent's model.",
+        "at": "2026-12-27T00:44:33.659Z",
         "v": 2
       },
       "post/demiliani-com/13982@a0a946e5701b63bc": {
         "verdict": "drop",
-        "reason": "A general essay on AI-assisted coding costs, unrelated to building agents in AL.",
-        "at": "2026-12-22T00:50:37.656Z",
+        "reason": "About the costs of AI-assisted code generation, not about coding BC agents.",
+        "at": "2026-12-27T00:44:33.659Z",
         "v": 2
       },
       "post/demiliani-com/17529@02197b3ab0ee6596": {
         "verdict": "keep",
-        "reason": "Book chapters cover custom agent design in AL for Business Central.",
-        "at": "2026-12-22T00:50:37.656Z",
+        "reason": "A book whose chapters include designing custom agents in AL for Business Central.",
+        "at": "2026-12-27T00:44:33.659Z",
         "v": 2
       },
-      "post/demiliani-com/17741@422c7e84ad547451": {
-        "verdict": "keep",
-        "reason": "Discusses building custom agents with AL code and the AI Development Toolkit.",
-        "at": "2026-12-22T00:50:37.656Z",
+      "post/demiliani-com/17940@9641ef6ee5b66a4d": {
+        "verdict": "drop",
+        "reason": "The agent is built with the Microsoft Agent Framework in .NET and only embedded through a control add-in, not coded as an AL agent.",
+        "at": "2026-12-27T00:44:33.659Z",
         "v": 2
       },
       "post/dvlprlife-com/https://www.dvlprlife.com/2026/08/enhance-your-al-development-with-the-al-mcp-server/@9a731a62b40514dc": {
         "verdict": "drop",
-        "reason": "About the AL MCP server for GitHub Copilot coding help, not building Business Central agents.",
-        "at": "2026-12-22T00:50:37.656Z",
+        "reason": "About the AL MCP server for AI coding assistants, not about building BC agents in AL.",
+        "at": "2026-12-27T00:44:33.659Z",
         "v": 2
       },
       "post/freddysblog/https://freddysblog.com/2026/08/15/the-engineering-stairway-to-heaven@b352ad4f17b984cc": {
         "verdict": "drop",
-        "reason": "A general essay on engineering practice with AI agents, not about agents coded in AL.",
-        "at": "2026-12-22T00:50:37.656Z",
+        "reason": "General essay on AI engineering practice, not about the AL agent framework.",
+        "at": "2026-12-27T00:44:33.659Z",
         "v": 2
       },
       "post/jeremyvyska-com/https://jeremyvyska.com/2026/02/10/building-at-scale-long-running-ai-agents-for-real-development/@af149846ae496a11": {
         "verdict": "drop",
-        "reason": "About using Claude Code to generate AL apps, not about coding Business Central agents.",
-        "at": "2026-12-22T00:50:37.656Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/claude-code-dev-container-al/@9d6f8403875c1881": {
-        "verdict": "drop",
-        "reason": "About sandboxing Claude Code for AL development, not about building Business Central agents in AL.",
-        "at": "2026-12-22T00:50:39.082Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/claude-code-standalone-docker-sandbox/@d26fec2dbf7f1670": {
-        "verdict": "drop",
-        "reason": "Docker sandboxing of an AI coding assistant; the section documents creating BC agents in AL.",
-        "at": "2026-12-22T00:50:39.082Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8132@fc59f64f866479be": {
-        "verdict": "drop",
-        "reason": "Code-quality knowledge base for AI assistants reviewing AL code, not agent development in AL.",
-        "at": "2026-12-22T00:50:39.082Z",
-        "v": 2
-      },
-      "post/vjeko-com/https://vjeko.com/2026/06/07/from-beep-to-empty-seat-the-six-levels-of-self-driving-code/@6ae9e0614597ffbc": {
-        "verdict": "drop",
-        "reason": "General essay on agentic coding autonomy levels, not about coding BC agents in AL.",
-        "at": "2026-12-22T00:50:39.082Z",
-        "v": 2
-      },
-      "post/vjeko-com/https://vjeko.com/2026/07/22/what-youre-actually-saying-when-you-say-ai-doesnt-work/@17cb200d6d4e65cf": {
-        "verdict": "drop",
-        "reason": "Opinion piece on AI-assisted engineering practices; no part covers building BC agents.",
-        "at": "2026-12-22T00:50:39.082Z",
-        "v": 2
-      },
-      "post/vondervoort-be/147@de942227a212ff93": {
-        "verdict": "drop",
-        "reason": "AL code analyzers with an MCP server for coding assistants; not about the agent SDK in AL.",
-        "at": "2026-12-22T00:50:39.082Z",
-        "v": 2
-      },
-      "post/vondervoort-be/37@8af374c63aa631cd": {
-        "verdict": "drop",
-        "reason": "Conference recap focused on AI development workflows; the agent-implementation mention has no substance.",
-        "at": "2026-12-22T00:50:39.082Z",
-        "v": 2
-      },
-      "post/waldo-be/318755@67865059eef8f565": {
-        "verdict": "drop",
-        "reason": "AL test runner debugged by AI coding agents; not about building BC agents in AL.",
-        "at": "2026-12-22T00:50:39.082Z",
-        "v": 2
-      },
-      "post/wingate365-com/https://blog.wingate365.com/2026/10/directions-emea-2026-paris-the-consultant-zone-and-two-panels.html@b05d0c2fabe45625": {
-        "verdict": "drop",
-        "reason": "Conference announcement about AI prompts and consultant roles, not agent development in AL.",
-        "at": "2026-12-22T00:50:39.082Z",
-        "v": 2
-      },
-      "post/yzhums-com/71363@49fdd2195a46cc2d": {
-        "verdict": "keep",
-        "reason": "Covers the new Agent project template for starting BC agent development in AL.",
-        "at": "2026-12-22T00:50:39.082Z",
-        "v": 2
-      },
-      "video/aNRzlbxVPWE@18738b3f297fab0c": {
-        "verdict": "keep",
-        "reason": "Shows how to write evals for agents in AL using the agent test library, part of coding agents in AL.",
-        "at": "2026-12-22T00:50:39.082Z",
-        "v": 2
-      },
-      "video/Aqi8Uq2bQyI@b5974153f305ed28": {
-        "verdict": "drop",
-        "reason": "Page Scripting feature update; agent-generated scripts is not coding agents in AL.",
-        "at": "2026-12-22T00:50:39.082Z",
-        "v": 2
-      },
-      "post/jeremyvyska-com/https://jeremyvyska.com/2026/10/25/fall-2026-agentic-development-classes/@5a0825abaf4e4198": {
-        "verdict": "drop",
-        "reason": "Course announcement about AI coding assistants for AL development, not about implementing Business Central agents in AL.",
-        "at": "2026-12-22T00:50:41.834Z",
-        "v": 2
-      },
-      "post/katson-com/4756@fe746a1e7d77237d": {
-        "verdict": "drop",
-        "reason": "Methodology for building extensions with AI coding assistants, not about coding Business Central agents in AL.",
-        "at": "2026-12-22T00:50:41.834Z",
-        "v": 2
-      },
-      "post/katson-com/5614@b46a2d2a732c7328": {
-        "verdict": "keep",
-        "reason": "Covers custom Business Central agents and moving designer agents to an AL implementation for production.",
-        "at": "2026-12-22T00:50:41.834Z",
-        "v": 2
-      },
-      "post/kauffmann-nl/8436@79a4c3ee7a1ea311": {
-        "verdict": "keep",
-        "reason": "Explains exporting agent XML and building the production agent in AL from the Agent template.",
-        "at": "2026-12-22T00:50:41.834Z",
-        "v": 2
-      },
-      "post/kine-cz/https://blog.kine.cz/posts/bcdevelopmentserie-02/@6693f9aeca20750b": {
-        "verdict": "drop",
-        "reason": "General guidance on using AI tools for BC development, not about building agents in AL.",
-        "at": "2026-12-22T00:50:41.834Z",
-        "v": 2
-      },
-      "post/kine-cz/https://blog.kine.cz/posts/bcdevelopmentserie-02b/@a9590d7030e3dc3d": {
-        "verdict": "drop",
-        "reason": "About quality risks of AI-generated AL code, not about coding Business Central agents.",
-        "at": "2026-12-22T00:50:41.834Z",
-        "v": 2
-      },
-      "post/nataliekarolak-com/3653@6e3ba5ab399921b4": {
-        "verdict": "drop",
-        "reason": "BC 27 developer release summary with nothing about implementing agents in AL.",
-        "at": "2026-12-22T00:50:41.834Z",
-        "v": 2
-      },
-      "post/nataliekarolak-com/3995@86d3d7fd9a3178df": {
-        "verdict": "drop",
-        "reason": "Broad BC 28 release summary; its mention of coding agents with BC-Bench appears to be about AI coding assistants, not authoring agents in AL.",
-        "at": "2026-12-22T00:50:41.834Z",
-        "v": 2
-      },
-      "post/olofsimren-com/3653@e7fefac5ccde599a": {
-        "verdict": "drop",
-        "reason": "Vibe-coding a configuration audit extension is about AI-assisted coding, not Business Central agents in AL.",
-        "at": "2026-12-22T00:50:41.834Z",
-        "v": 2
-      },
-      "post/sshadows-dk/https://sshadows.dk/blog/al-lsp-for-agents/@a85ba20998c1c74a": {
-        "verdict": "drop",
-        "reason": "Language-server tooling for AI coding assistants, not about implementing Business Central agents.",
-        "at": "2026-12-22T00:50:41.834Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/al-development-claude-code-multi-agent-workflow/@b67dc43eb2f9705d": {
-        "verdict": "drop",
-        "reason": "Multi-agent Claude Code workflow for writing AL, not about building Business Central agents in AL.",
-        "at": "2026-12-22T00:50:41.834Z",
-        "v": 2
-      },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/bc-code-atlas-grounded-search-for-agents/@2a63431a53ddd0cd": {
-        "verdict": "drop",
-        "reason": "MCP server for coding assistants to search base app source, not about coding Business Central agents.",
-        "at": "2026-12-22T00:50:41.834Z",
-        "v": 2
-      },
-      "video/C5cmG3sNjUg@9142ad7cc89d8af1": {
-        "verdict": "drop",
-        "reason": "Covers MCP server configuration and API tools, not building agents in AL.",
-        "at": "2026-12-22T00:50:46.027Z",
-        "v": 2
-      },
-      "video/eA7CENx7se0@59a752fd1bf966eb": {
-        "verdict": "drop",
-        "reason": "Covers the Copilot Test Toolkit for Copilot features, not coding agents in AL.",
-        "at": "2026-12-22T00:50:46.027Z",
-        "v": 2
-      },
-      "video/EwN3xb2q7vE@6bafb8aa93b3ab68": {
-        "verdict": "keep",
-        "reason": "Directly covers coding agents in AL: agent factory, metadata and task interfaces, setup codeunit and tasks API.",
-        "at": "2026-12-22T00:50:46.027Z",
-        "v": 2
-      },
-      "video/LuAHCXiwYn4@9b82df1936e2c49c": {
-        "verdict": "drop",
-        "reason": "Covers setting up Claude AI coding assistants for AL developers, not Business Central agents built in AL.",
-        "at": "2026-12-22T00:50:46.027Z",
-        "v": 2
-      },
-      "video/MNwTt06ZxwY@8d5b4fe17cc2c9e9": {
-        "verdict": "keep",
-        "reason": "Covers shipping agents through extensions: the AL agent template, factory and metadata interfaces, and agent test libraries.",
-        "at": "2026-12-22T00:50:46.027Z",
-        "v": 2
-      },
-      "video/nbGw2g3KMXI@162751aeaa5bcaa6": {
-        "verdict": "keep",
-        "reason": "Covers AL agent development, including the agent factory and task builder codeunits and the AL agent project template.",
-        "at": "2026-12-22T00:50:46.027Z",
-        "v": 2
-      },
-      "video/WjFx9yYf1js@7a24bb789c86b0e4": {
-        "verdict": "drop",
-        "reason": "A podcast about the risks of vibe coding, not coding agents in AL.",
-        "at": "2026-12-22T00:50:46.027Z",
-        "v": 2
-      },
-      "video/xqwJTCPD9tA@30b12bb0b359b50c": {
-        "verdict": "drop",
-        "reason": "About integration design patterns, using AI coding agents only as a development aid.",
-        "at": "2026-12-22T00:50:46.027Z",
-        "v": 2
-      },
-      "video/Z0K38pXvjWk@ae4aedfa47a1a5d6": {
-        "verdict": "drop",
-        "reason": "About the page ToolTip property; agent support is only a side mention, not coding agents in AL.",
-        "at": "2026-12-22T00:50:46.027Z",
-        "v": 2
-      },
-      "video/zei-IszvYNU@59b00e0818711fc0": {
-        "verdict": "drop",
-        "reason": "About which Microsoft APIs the MCP server makes available, not coding agents in AL.",
-        "at": "2026-12-22T00:50:46.027Z",
+        "reason": "About using Claude Code to generate AL apps, which is AI-assisted coding rather than BC agent development.",
+        "at": "2026-12-27T00:44:33.659Z",
         "v": 2
       }
     },
@@ -11400,268 +11280,304 @@
       }
     },
     "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c": {
-      "post/olofsimren-com/3585@15ba5b5a0e881166": {
-        "verdict": "keep",
-        "reason": "Builds a Copilot extension with Microsoft's AL Copilot capability tools and Azure OpenAI, including setup and system prompt.",
-        "at": "2026-12-24T01:02:36.183Z",
-        "v": 2
-      },
-      "post/olofsimren-com/3630@6b0fd3846f4092a2": {
-        "verdict": "keep",
-        "reason": "Custom extension that calls Azure OpenAI through Copilot with predefined prompts and JSON output, which is what this section covers.",
-        "at": "2026-12-24T01:02:36.183Z",
-        "v": 2
-      },
-      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-7674654517960739875@6f73990c21cad57e": {
-        "verdict": "drop",
-        "reason": "About using GitHub Copilot to help write code, not building Copilot features in Business Central.",
-        "at": "2026-12-24T01:02:36.183Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/7299@a66c13e9f08239bf": {
-        "verdict": "drop",
-        "reason": "Covers GitHub Copilot modes in VS Code, not the Business Central Copilot developer tools.",
-        "at": "2026-12-24T01:02:36.183Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/7352@e3c58f6b35d5bd05": {
-        "verdict": "drop",
-        "reason": "About GitHub Copilot Agent mode for writing code, not building Copilot capabilities.",
-        "at": "2026-12-24T01:02:36.183Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8331@9aace12bc41bce82": {
-        "verdict": "drop",
-        "reason": "Benchmarks AI coding agents, a subject this section does not cover.",
-        "at": "2026-12-24T01:02:36.183Z",
-        "v": 2
-      },
-      "post/vondervoort-be/84@76d6c845b8b82118": {
-        "verdict": "drop",
-        "reason": "Covers building AI agents (a sibling section) and Copilot pair programming, not the Copilot developer tools.",
-        "at": "2026-12-24T01:02:36.183Z",
-        "v": 2
-      },
-      "video/06vgkq2EXmA@528ea01754622423": {
-        "verdict": "keep",
-        "reason": "Shows how Copilot Chat was built, including prompt engineering, Copilot developer tools and prompt storage in Key Vault.",
-        "at": "2026-12-24T01:02:36.183Z",
-        "v": 2
-      },
-      "video/7SSNcUMFtCw@d5490bdb669b3523": {
-        "verdict": "keep",
-        "reason": "Covers AI resources for developers: the Azure OpenAI codeunit, bringing your own subscription, system prompts and billing.",
-        "at": "2026-12-24T01:02:36.183Z",
-        "v": 2
-      },
-      "video/9zQZHfXK-PQ@b7f21fd4306dffe6": {
-        "verdict": "drop",
-        "reason": "Uses GitHub Copilot to automate documentation, not to build Copilot features in Business Central.",
-        "at": "2026-12-24T01:02:36.183Z",
-        "v": 2
-      },
-      "video/c91E6IykUnk@f6e298ea60c4a4dc": {
-        "verdict": "drop",
-        "reason": "About AI-assisted AL coding and report layouts with GitHub Copilot, not the Copilot developer tools.",
-        "at": "2026-12-24T01:02:36.183Z",
-        "v": 2
-      },
-      "video/D56EVy3JgHA@473f5b06e3eab033": {
-        "verdict": "drop",
-        "reason": "Shows a finished Copilot feature for end users, not developer tools for building Copilot.",
-        "at": "2026-12-24T01:02:36.183Z",
-        "v": 2
-      },
-      "video/e4S2LXKAARs@01444c363f837e78": {
-        "verdict": "drop",
-        "reason": "About AI-assisted test planning in VS Code, not building Copilot capabilities.",
-        "at": "2026-12-24T01:02:36.183Z",
-        "v": 2
-      },
-      "video/FUtePZVZLKs@0e26e74618fa30f5": {
-        "verdict": "drop",
-        "reason": "Short clip on AI-generated documentation with nothing on the Copilot developer tools.",
-        "at": "2026-12-24T01:02:36.183Z",
-        "v": 2
-      },
-      "video/gd2TycVywv4@c13d27e23ba440b2": {
-        "verdict": "drop",
-        "reason": "About an agentic coding mindset with GitHub Copilot, not building Copilot features in Business Central.",
-        "at": "2026-12-24T01:02:36.183Z",
-        "v": 2
-      },
-      "video/jdevJbGgB-k@3b95c296c2040e38": {
-        "verdict": "keep",
-        "reason": "Covers developing AI features in Business Central with the AI developer toolkit, prompting and function calling.",
-        "at": "2026-12-24T01:02:36.719Z",
-        "v": 2
-      },
-      "video/jfvUkNa4gyg@e5db3db2dfaaae41": {
-        "verdict": "drop",
-        "reason": "About using Claude Code agents to write AL code, not about building Copilot features in Business Central.",
-        "at": "2026-12-24T01:02:36.719Z",
-        "v": 2
-      },
-      "video/jWJc_D67Vfw@ded634f4df1fffa4": {
-        "verdict": "drop",
-        "reason": "About a personal approach to learning AI tools, not about the Copilot developer tools.",
-        "at": "2026-12-24T01:02:36.719Z",
-        "v": 2
-      },
-      "video/LDzOda1IOnE@68e5e51ca6c5bc66": {
-        "verdict": "drop",
-        "reason": "About opening VS Code from the web client; the Copilot mention is just coding help with symbol search.",
-        "at": "2026-12-24T01:02:36.719Z",
-        "v": 2
-      },
-      "video/lNASlydCidI@2788aa3736ab7ba6": {
-        "verdict": "keep",
-        "reason": "Directly demonstrates the generative AI developer toolkit, the PromptDialog page type and the AI module.",
-        "at": "2026-12-24T01:02:36.719Z",
-        "v": 2
-      },
-      "video/nMiLzdfidos@7de923170320d356": {
-        "verdict": "drop",
-        "reason": "AL language release notes whose AI parts are GitHub Copilot coding help and MCP servers, not building Copilot features.",
-        "at": "2026-12-24T01:02:36.719Z",
-        "v": 2
-      },
-      "video/OyXkgR5X4do@c0b8e7c9af27d400": {
-        "verdict": "drop",
-        "reason": "About using a local model to generate AL code, which is AI-assisted coding rather than extending Copilot.",
-        "at": "2026-12-24T01:02:36.719Z",
-        "v": 2
-      },
-      "video/Q-oazDEucLE@0be41d0d668352fe": {
-        "verdict": "drop",
-        "reason": "About using AI agents to refactor and test legacy AL code, not about Copilot developer tools.",
-        "at": "2026-12-24T01:02:36.719Z",
-        "v": 2
-      },
-      "video/qFGTq40UinE@d9a497a64fa23b3b": {
-        "verdict": "drop",
-        "reason": "About GitHub Copilot as a coding assistant in VS Code, not about building Copilot capabilities in Business Central.",
-        "at": "2026-12-24T01:02:36.719Z",
-        "v": 2
-      },
-      "video/RfHVHa_Qiqk@cc0c8bf13e8f1e08": {
-        "verdict": "keep",
-        "reason": "Discusses the AI test toolkit and how to measure the accuracy of AI features, which are part of the Copilot developer tooling.",
-        "at": "2026-12-24T01:02:36.719Z",
-        "v": 2
-      },
-      "video/sycmF3cJa_s@0055d7202fe4643d": {
-        "verdict": "drop",
-        "reason": "Demos a partner's Copilot scheduling feature with no discussion of how it was developed.",
-        "at": "2026-12-24T01:02:36.719Z",
-        "v": 2
-      },
-      "video/VRX0iXmzm2M@7cb781ae22519600": {
-        "verdict": "drop",
-        "reason": "About GitHub Copilot billing and choosing models for coding, not about Business Central Copilot development.",
-        "at": "2026-12-24T01:02:36.719Z",
-        "v": 2
-      },
-      "video/YL50nOTAPIY@5d246f0ff26b5690": {
-        "verdict": "drop",
-        "reason": "About the separate Copilot for Finance product, not about extending Copilot in Business Central with AL.",
-        "at": "2026-12-24T01:02:36.719Z",
-        "v": 2
-      },
-      "video/ytYKvn2MiGs@8d19f5b048dab7c9": {
-        "verdict": "keep",
-        "reason": "Directly covers extending Copilot with AL: the prompt dialog, function calling, token counting and the AI module.",
-        "at": "2026-12-24T01:02:36.719Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/1609@b4585a6b729f5024": {
-        "verdict": "keep",
-        "reason": "Walks through building a custom Copilot feature in AL with Azure OpenAI, including capability registration and prompts.",
-        "at": "2026-12-24T01:02:37.304Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/1816@2950bf61bf4cfaa2": {
-        "verdict": "keep",
-        "reason": "Builds a Copilot in AL that generates text from Business Central data through Azure OpenAI, which is what this section covers.",
-        "at": "2026-12-24T01:02:37.304Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/1891@acd02c808815148e": {
-        "verdict": "keep",
-        "reason": "Shows an AL feature that calls AI to extract keywords for item recommendations, which is extending Copilot in Business Central.",
-        "at": "2026-12-24T01:02:37.304Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/2467@848efaa7afe2cec5": {
-        "verdict": "keep",
-        "reason": "An AL address-matching feature built on Azure OpenAI chat completion, using the developer Copilot tooling.",
-        "at": "2026-12-24T01:02:37.304Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/2663@8922993c3a103e02": {
-        "verdict": "keep",
-        "reason": "Compares the SetAuthorization and SetManagedResourceAuthorization calls that AL code uses to reach Azure OpenAI from Business Central.",
-        "at": "2026-12-24T01:02:37.304Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/2759@5080d2061f00297c": {
-        "verdict": "keep",
-        "reason": "Builds a Copilot prompt dialog page with chat completion in AL, which is core material for this section.",
-        "at": "2026-12-24T01:02:37.304Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/3564@6e75b1d333dd4bae": {
-        "verdict": "drop",
-        "reason": "About VS Code skills for AI-assisted coding, not extending Copilot inside Business Central.",
-        "at": "2026-12-24T01:02:37.304Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/4198@8067f01978c6a5b9": {
-        "verdict": "drop",
-        "reason": "Topic tags show it is about managing GitHub Copilot coding agents for developer productivity, which this section doesn't document.",
-        "at": "2026-12-24T01:02:37.304Z",
-        "v": 2
-      },
-      "post/demiliani-com/13611@686b4f57a9dc5057": {
-        "verdict": "keep",
-        "reason": "Discusses how Business Central's System.AI module wraps Chat Completions and how it could change, which bears directly on the Copilot developer tooling.",
-        "at": "2026-12-24T01:02:37.304Z",
-        "v": 2
-      },
-      "post/demiliani-com/17508@9452654ce2671c30": {
-        "verdict": "drop",
-        "reason": "Conference announcement about fine-tuning local language models and monitoring agents; neither is documented in this section.",
-        "at": "2026-12-24T01:02:37.304Z",
-        "v": 2
-      },
-      "post/gerardorenteria-blog/14522@bad4b76377204575": {
-        "verdict": "drop",
-        "reason": "VS Code agent hooks for coding assistants, not Business Central Copilot development.",
-        "at": "2026-12-24T01:02:37.304Z",
-        "v": 2
-      },
-      "post/gerardorenteria-blog/14663@1b6ca2e438286ef2": {
-        "verdict": "drop",
-        "reason": "Memory settings for a VS Code coding agent, which are unrelated to extending Copilot in Business Central.",
-        "at": "2026-12-24T01:02:37.304Z",
-        "v": 2
-      },
       "post/gerardorenteria-blog/14730@291342724016cef4": {
         "verdict": "drop",
-        "reason": "About cutting GitHub Copilot credit spend, not the Business Central Copilot developer tools.",
-        "at": "2026-12-24T01:02:37.304Z",
+        "reason": "About cutting GitHub Copilot credit spend. It doesn't cover building Copilot features in Business Central.",
+        "at": "2026-12-27T00:44:18.354Z",
         "v": 2
       },
       "post/gerardorenteria-blog/15298@fd9dd06bc5970be6": {
         "verdict": "drop",
-        "reason": "A GitHub Copilot chat skill for labelling claims, not something this section documents.",
-        "at": "2026-12-24T01:02:37.304Z",
+        "reason": "Describes a GitHub Copilot chat skill, not the Business Central developer tools for Copilot.",
+        "at": "2026-12-27T00:44:18.354Z",
         "v": 2
       },
       "post/katson-com/5556@529e50336d29a05b": {
         "verdict": "keep",
-        "reason": "Builds copilots with the AI Development Toolkit using a prompt dialog page, the System.AI module, capability registration and tool calling.",
-        "at": "2026-12-24T01:02:37.304Z",
+        "reason": "Shows how to build copilots with the AI Development Toolkit, including PromptDialog, the System.AI module, capability registration and tool calling.",
+        "at": "2026-12-27T00:44:18.354Z",
+        "v": 2
+      },
+      "post/olofsimren-com/3585@15ba5b5a0e881166": {
+        "verdict": "keep",
+        "reason": "An extension built with Microsoft's Copilot capability tools for AL and Azure OpenAI, so it shows the section's toolkit in use.",
+        "at": "2026-12-27T00:44:18.354Z",
+        "v": 2
+      },
+      "post/olofsimren-com/3630@6b0fd3846f4092a2": {
+        "verdict": "keep",
+        "reason": "A custom Business Central Copilot feature that calls Azure OpenAI with structured prompts and JSON output, built with the developer tools this section covers.",
+        "at": "2026-12-27T00:44:18.354Z",
+        "v": 2
+      },
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-7674654517960739875@6f73990c21cad57e": {
+        "verdict": "drop",
+        "reason": "About writing AL code with GitHub Copilot, not about building Copilot features in Business Central.",
+        "at": "2026-12-27T00:44:18.354Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7299@a66c13e9f08239bf": {
+        "verdict": "drop",
+        "reason": "Explains GitHub Copilot's modes in VS Code for AL development, which this section doesn't document.",
+        "at": "2026-12-27T00:44:18.354Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7352@e3c58f6b35d5bd05": {
+        "verdict": "drop",
+        "reason": "Covers using GitHub Copilot Agent for AL coding, not extending Copilot in Business Central.",
+        "at": "2026-12-27T00:44:18.354Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8331@9aace12bc41bce82": {
+        "verdict": "drop",
+        "reason": "Benchmarks AI coding agents on AL tasks, which is unrelated to the Copilot developer toolkit.",
+        "at": "2026-12-27T00:44:18.354Z",
+        "v": 2
+      },
+      "post/vondervoort-be/84@76d6c845b8b82118": {
+        "verdict": "drop",
+        "reason": "Covers building agents, which the sibling agents section documents more exactly, and GitHub Copilot pair programming, which isn't in this section.",
+        "at": "2026-12-27T00:44:18.354Z",
+        "v": 2
+      },
+      "video/06vgkq2EXmA@528ea01754622423": {
+        "verdict": "keep",
+        "reason": "Explains how Microsoft built Copilot Chat, covering prompt engineering, security and the Copilot developer tools.",
+        "at": "2026-12-27T00:44:18.354Z",
+        "v": 2
+      },
+      "video/7SSNcUMFtCw@d5490bdb669b3523": {
+        "verdict": "keep",
+        "reason": "Covers Business Central AI Resources for developers: billing, bringing your own Azure OpenAI subscription, and the Azure OpenAI Deployments codeunit.",
+        "at": "2026-12-27T00:44:18.354Z",
+        "v": 2
+      },
+      "video/9zQZHfXK-PQ@cb8838f490722c3c": {
+        "verdict": "drop",
+        "reason": "About automating documentation with GitHub Copilot, not building Copilot features in Business Central.",
+        "at": "2026-12-27T00:44:18.354Z",
+        "v": 2
+      },
+      "video/c91E6IykUnk@f6e298ea60c4a4dc": {
+        "verdict": "drop",
+        "reason": "About using GitHub Copilot and agents to write AL code and reports, not about building Copilot features into Business Central.",
+        "at": "2026-12-27T00:44:20.421Z",
+        "v": 2
+      },
+      "video/D56EVy3JgHA@473f5b06e3eab033": {
+        "verdict": "drop",
+        "reason": "A user-facing e-document purchase order matching feature, not the developer tools for extending Copilot.",
+        "at": "2026-12-27T00:44:20.421Z",
+        "v": 2
+      },
+      "video/e4S2LXKAARs@e784f55627dba144": {
+        "verdict": "drop",
+        "reason": "About generating test plans with AI prompts, not about building Copilot capabilities in Business Central.",
+        "at": "2026-12-27T00:44:20.421Z",
+        "v": 2
+      },
+      "video/ecYXnXULijI@37f5942c3cf1d189": {
+        "verdict": "drop",
+        "reason": "About setting up a Claude Code dev container for AL coding, not about extending Copilot in Business Central.",
+        "at": "2026-12-27T00:44:20.421Z",
+        "v": 2
+      },
+      "video/FUtePZVZLKs@0e26e74618fa30f5": {
+        "verdict": "drop",
+        "reason": "A short clip on AI-driven documentation workflows, unrelated to the Copilot developer toolkit.",
+        "at": "2026-12-27T00:44:20.421Z",
+        "v": 2
+      },
+      "video/gd2TycVywv4@1638e67468f00ec6": {
+        "verdict": "drop",
+        "reason": "About the mindset for agentic AI-assisted AL development, not about building Copilot features.",
+        "at": "2026-12-27T00:44:20.421Z",
+        "v": 2
+      },
+      "video/jdevJbGgB-k@3b95c296c2040e38": {
+        "verdict": "keep",
+        "reason": "Covers developing AI in Business Central with the AI developer toolkit, prompt engineering, function calling and the Copilot architecture.",
+        "at": "2026-12-27T00:44:20.421Z",
+        "v": 2
+      },
+      "video/jfvUkNa4gyg@ee059fdf0a23745c": {
+        "verdict": "drop",
+        "reason": "About using Claude Code agents to write AL code, not about extending Copilot in Business Central.",
+        "at": "2026-12-27T00:44:20.421Z",
+        "v": 2
+      },
+      "video/jWJc_D67Vfw@ded634f4df1fffa4": {
+        "verdict": "drop",
+        "reason": "About personal ways of learning AI tools, not about the Copilot developer toolkit.",
+        "at": "2026-12-27T00:44:20.421Z",
+        "v": 2
+      },
+      "video/lNASlydCidI@2788aa3736ab7ba6": {
+        "verdict": "keep",
+        "reason": "Demonstrates the Generative AI Developer Toolkit: the PromptDialog page type, the AI module, capability registration and Azure OpenAI.",
+        "at": "2026-12-27T00:44:20.421Z",
+        "v": 2
+      },
+      "video/LuAHCXiwYn4@f0e92facc94629cd": {
+        "verdict": "drop",
+        "reason": "About Claude Code profile configuration via containers, unrelated to extending Copilot in Business Central.",
+        "at": "2026-12-27T00:44:20.421Z",
+        "v": 2
+      },
+      "video/mBU2Iu0urw8@e0fe5ed3c14eab04": {
+        "verdict": "drop",
+        "reason": "About AI-assisted AL development with GitHub Copilot agent tools and the AL MCP server, not about building Copilot features.",
+        "at": "2026-12-27T00:44:20.421Z",
+        "v": 2
+      },
+      "video/nMiLzdfidos@7de923170320d356": {
+        "verdict": "drop",
+        "reason": "Covers AL language updates and AL tools for GitHub Copilot coding, not the Copilot extensibility toolkit.",
+        "at": "2026-12-27T00:44:20.421Z",
+        "v": 2
+      },
+      "video/RfHVHa_Qiqk@cc0c8bf13e8f1e08": {
+        "verdict": "keep",
+        "reason": "Covers the AI test toolkit, test data generation and prompt engineering for Business Central AI features, which are part of the Copilot developer tools.",
+        "at": "2026-12-27T00:44:22.368Z",
+        "v": 2
+      },
+      "video/Rvgt_VXFr1I@16393ef18981559a": {
+        "verdict": "drop",
+        "reason": "About running AL tests in VS Code with a coding agent, not about building Copilot features with the AL toolkit.",
+        "at": "2026-12-27T00:44:22.368Z",
+        "v": 2
+      },
+      "video/sycmF3cJa_s@0055d7202fe4643d": {
+        "verdict": "drop",
+        "reason": "A partner's demo of a finished Copilot scheduling feature, with nothing on the developer tools used to build it.",
+        "at": "2026-12-27T00:44:22.368Z",
+        "v": 2
+      },
+      "video/Ty6ZvzJYAvI@1381a16c1f65be7c": {
+        "verdict": "drop",
+        "reason": "A leadership discussion about AI adoption and GitHub Copilot pricing, not about building Copilot features in AL.",
+        "at": "2026-12-27T00:44:22.368Z",
+        "v": 2
+      },
+      "video/UFLo2XGGS14@24ac972591e9c2b3": {
+        "verdict": "drop",
+        "reason": "About MCP-based debugging and profiling for coding agents, which the MCP sibling section and developer tooling cover, not the Copilot toolkit.",
+        "at": "2026-12-27T00:44:22.368Z",
+        "v": 2
+      },
+      "video/VRX0iXmzm2M@7cb781ae22519600": {
+        "verdict": "drop",
+        "reason": "About GitHub Copilot billing and choosing models for coding, not about building Copilot features in Business Central.",
+        "at": "2026-12-27T00:44:22.368Z",
+        "v": 2
+      },
+      "video/XGEDwzIZQj4@cdf3502dd232f37b": {
+        "verdict": "drop",
+        "reason": "About benchmarking AI coding agents on fixing AL bugs, not about building Copilot features.",
+        "at": "2026-12-27T00:44:22.368Z",
+        "v": 2
+      },
+      "video/xWOddQt1GUM@c5863a91300a796e": {
+        "verdict": "drop",
+        "reason": "About AI-assisted AL coding, agents and MCP, which sibling sections cover, not the Copilot developer toolkit.",
+        "at": "2026-12-27T00:44:22.368Z",
+        "v": 2
+      },
+      "video/yIYUCSK0Bh4@2c93a11e658d878c": {
+        "verdict": "drop",
+        "reason": "About benchmarking coding agents on AL tasks, not about building Copilot capabilities with the toolkit.",
+        "at": "2026-12-27T00:44:22.368Z",
+        "v": 2
+      },
+      "video/YL50nOTAPIY@5d246f0ff26b5690": {
+        "verdict": "drop",
+        "reason": "About the Microsoft 365 Copilot for Finance product, not about extending Copilot in Business Central with AL.",
+        "at": "2026-12-27T00:44:22.368Z",
+        "v": 2
+      },
+      "video/ytYKvn2MiGs@8d19f5b048dab7c9": {
+        "verdict": "keep",
+        "reason": "Directly demonstrates extending Copilot in AL: prompt dialog, function calling, token counting and the Copilot developer toolkit.",
+        "at": "2026-12-27T00:44:22.368Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/1609@b4585a6b729f5024": {
+        "verdict": "keep",
+        "reason": "Walks through building a Copilot capability in AL with Azure OpenAI, registering the capability, and writing prompts, all of which this section documents.",
+        "at": "2026-12-27T00:44:23.103Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/1816@2950bf61bf4cfaa2": {
+        "verdict": "keep",
+        "reason": "Builds a Copilot codeunit that sends prompts to Azure OpenAI and sets the temperature, which is a direct use of the Copilot developer tools.",
+        "at": "2026-12-27T00:44:23.103Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/1891@acd02c808815148e": {
+        "verdict": "keep",
+        "reason": "Shows how to use AI in AL code inside a multi-step process, which is a way of extending Copilot features in Business Central.",
+        "at": "2026-12-27T00:44:23.103Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/2467@848efaa7afe2cec5": {
+        "verdict": "keep",
+        "reason": "Uses Azure OpenAI chat completion with system prompts from AL code, which this section documents.",
+        "at": "2026-12-27T00:44:23.103Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/2663@8922993c3a103e02": {
+        "verdict": "keep",
+        "reason": "Compares SetAuthorization with SetManagedResourceAuthorization in the AL Azure OpenAI module, a core part of these developer tools.",
+        "at": "2026-12-27T00:44:23.103Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/2759@5080d2061f00297c": {
+        "verdict": "keep",
+        "reason": "Builds a PromptDialog page with Azure OpenAI chat completion, which is the documented Copilot development pattern.",
+        "at": "2026-12-27T00:44:23.103Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/3564@f900ad469ae547e1": {
+        "verdict": "drop",
+        "reason": "It is about VS Code skills for AI-assisted AL coding, not about building Copilot features into Business Central.",
+        "at": "2026-12-27T00:44:23.103Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/4198@6b4087b24bff0f75": {
+        "verdict": "drop",
+        "reason": "Its topics are managing GitHub Copilot agents to boost developer productivity, not the Business Central Copilot developer tools.",
+        "at": "2026-12-27T00:44:23.103Z",
+        "v": 2
+      },
+      "post/demiliani-com/13611@686b4f57a9dc5057": {
+        "verdict": "keep",
+        "reason": "Discusses the System.AI namespace that wraps Chat Completions and how it could evolve, which is the toolkit this section documents.",
+        "at": "2026-12-27T00:44:23.103Z",
+        "v": 2
+      },
+      "post/demiliani-com/17508@9452654ce2671c30": {
+        "verdict": "drop",
+        "reason": "It covers fine-tuning local LLMs and monitoring agents with telemetry, neither of which this section documents.",
+        "at": "2026-12-27T00:44:23.103Z",
+        "v": 2
+      },
+      "post/demiliani-com/17741@972408c184aad975": {
+        "verdict": "drop",
+        "reason": "This hub post centers on agent design, the AI Development Toolkit and MCP, which the neighboring agents and MCP sections cover more exactly.",
+        "at": "2026-12-27T00:44:23.103Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/14522@bad4b76377204575": {
+        "verdict": "drop",
+        "reason": "VS Code agent hooks are a feature of the coding assistant, not of the Business Central Copilot developer tools.",
+        "at": "2026-12-27T00:44:23.103Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/14663@1b6ca2e438286ef2": {
+        "verdict": "drop",
+        "reason": "The machine summary was withheld, and from the remaining text it covers VS Code agent memory settings, which have nothing to do with extending Copilot in Business Central.",
+        "at": "2026-12-27T00:44:23.103Z",
         "v": 2
       }
     },

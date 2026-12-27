@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 8c438475be31a82b5ecc70dd46ca9a719ca65424fa05e1169543a2730c6789d0
@@ -140,7 +140,8 @@ links:
     - topic/dev-itpro/development/extensibility
     - topic/dev-itpro/development/extensibility/extending-the-base-application/examples
   localizations: []
-  videos: []
+  videos:
+    - video/reUoIdQZaNM
   posts:
     - post/jeremyvyska-com/https-jeremyvyska-com-2025-10-22-introducing-nubimancy-where-fantasy-storytelling-meets-real-busines--aa3832556d
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-59-allocation-account-design--edfa12d35b
@@ -163,7 +164,7 @@ children:
 coverage:
   learn: 15
   code: 7
-  video: 0
+  video: 1
   blog: 6
   guideline: 0
 bc_forms:
@@ -208,6 +209,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [BC Friday Tips #75 Dynamics BC Excel Reports](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-75-dynamics-bc-excel-reports--cd3c716212.md) (community post): "developers to add it as a dependency when extending these objects"
 - [Dynamics 365 Business Central: How to add Filter by item attributes to the Item Ledger Entries page](../../../../posts/yzhums-com/74458.md) (community post): "page extension that adds the FilterByAttributes and ClearAttributes actions"
 - [Dynamics 365 Business Central: How to hide the header and footer on a worksheet page to display more lines](../../../../posts/yzhums-com/74858.md) (community post): "Worksheet pages can be extended to dynamically hide and show headers and footers"
+- [20260209 - Chaos to Clarity - Visualizing AL architecture for scalable Business Central solutions](../../../../videos/reUoIdQZaNM.md) (video): "AL interfaces; Bridge App Pattern for System Integration; architecture diagram documentation"
 
 ## Business Central pages and reports
 

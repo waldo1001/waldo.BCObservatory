@@ -20,5 +20,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011585
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-27T00:45:50.687Z",
+    "verdict": "approve",
+    "issues": [
+      "Overview says the external business events page 'builds on' the obsoleting guide. That is a small inference the source summaries don't state outright, but it is harmless.",
+      "The phrase 'Two pages on its own' in the overview is awkward. 'Two pages directly in this section' would read better.",
+      "Key point 1 says 'properties or the [Obsolete] attribute' where the source says 'and'. This is acceptable because they are alternative mechanisms."
+    ],
+    "input_hash": "16c90e5f9ef3a4ddcba8d0da430133a93c4b6bd076956abcaed4146a0df357d8",
+    "cost_usd": 0.034864
   }
 }

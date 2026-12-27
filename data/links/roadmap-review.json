@@ -1161,95 +1161,95 @@
     "573306": {
       "docs/learn-smb-docs/business-central/finance-register-excise-tax.md@49d1e50460eb64cd": {
         "verdict": "drop",
-        "reason": "General excise registration page; 'multiple tax type assignment' does not clearly describe assigning multiple excise duties to one item.",
-        "at": "2026-12-22T00:48:34.636Z"
+        "reason": "General excise tax registration page; 'multiple tax type assignment' is too vague to show multiple duties per item.",
+        "at": "2026-12-27T00:41:56.719Z"
       },
       "docs/learn-smb-docs/business-central/finance-set-up-excise-tax.md@646d85bd73591c06": {
         "verdict": "drop",
-        "reason": "Describes general excise setup and item assignment, not multiple duties per item.",
-        "at": "2026-12-22T00:48:34.636Z"
+        "reason": "Describes general excise tax setup and item assignment, not multiple duties per item.",
+        "at": "2026-12-27T00:41:56.719Z"
       },
       "video/Cj_n5x3gN_Y#0@06c606d201816d17": {
         "verdict": "drop",
-        "reason": "General excise framework overview listing tax types, not multiple duties per item.",
-        "at": "2026-12-22T00:48:34.636Z"
+        "reason": "Introduces the excise framework and its tax types, not multiple duties on one item.",
+        "at": "2026-12-27T00:41:56.719Z"
       },
       "video/Cj_n5x3gN_Y#4@06c606d201816d17": {
         "verdict": "drop",
-        "reason": "Covers fixed duty rates on items and fixed assets, a different capability.",
-        "at": "2026-12-22T00:48:34.636Z"
+        "reason": "Covers fixed duty rates on items and fixed assets, a separate capability.",
+        "at": "2026-12-27T00:41:56.719Z"
       },
       "video/Cj_n5x3gN_Y#5@06c606d201816d17": {
         "verdict": "drop",
-        "reason": "Covers excise quantity on item master data, not multiple duties per item.",
-        "at": "2026-12-22T00:48:34.636Z"
+        "reason": "Covers excise quantity on items, not multiple duties per item.",
+        "at": "2026-12-27T00:41:56.719Z"
       },
       "video/kD8kX14VVZE#5@21785ee5131e442b": {
         "verdict": "drop",
-        "reason": "About the CBAM/EPR sustainability framework, a different topic.",
-        "at": "2026-12-22T00:48:34.636Z"
+        "reason": "About the framework for CBAM and EPR, not multiple excise duties per item.",
+        "at": "2026-12-27T00:41:56.719Z"
       },
       "video/lcpk-gPfGQU#0@2bde59a33cd256b0": {
         "verdict": "drop",
-        "reason": "Older 2025 wave 2 framework foundation, too general.",
-        "at": "2026-12-22T00:48:34.636Z"
+        "reason": "Describes the older 2025 wave 2 framework foundation.",
+        "at": "2026-12-27T00:41:56.719Z"
       },
       "video/lcpk-gPfGQU#1@2bde59a33cd256b0": {
         "verdict": "drop",
-        "reason": "Describes the excise journal, not multiple duties per item.",
-        "at": "2026-12-22T00:48:34.636Z"
+        "reason": "Describes the excise journal, an older general capability.",
+        "at": "2026-12-27T00:41:56.719Z"
       },
       "video/lcpk-gPfGQU#4@2bde59a33cd256b0": {
         "verdict": "drop",
-        "reason": "Multiple tax type options (CBAM/EPR/excise) for the journal, not multiple duties on one item.",
-        "at": "2026-12-22T00:48:34.636Z"
+        "reason": "Covers journal tax type options (CBAM, EPR, excise), not multiple duties per item.",
+        "at": "2026-12-27T00:41:56.719Z"
       },
       "video/lcpk-gPfGQU#5@2bde59a33cd256b0": {
         "verdict": "drop",
-        "reason": "Document source integration from the older framework, not this feature.",
-        "at": "2026-12-22T00:48:34.636Z"
+        "reason": "Covers document sources for excise calculation, an older general capability.",
+        "at": "2026-12-27T00:41:56.719Z"
       },
       "video/lcpk-gPfGQU#6@2bde59a33cd256b0": {
         "verdict": "drop",
-        "reason": "Older item-based configuration, which doesn't mention multiple duties per item.",
-        "at": "2026-12-22T00:48:34.636Z"
+        "reason": "Describes item-based configuration in the older framework, not multiple duties per item.",
+        "at": "2026-12-27T00:41:56.719Z"
       },
       "video/lcpk-gPfGQU#7@2bde59a33cd256b0": {
         "verdict": "drop",
-        "reason": "Other configuration sources (resources, item charges, fixed assets), a different capability.",
-        "at": "2026-12-22T00:48:34.636Z"
+        "reason": "Covers other configuration sources, not multiple duties per item.",
+        "at": "2026-12-27T00:41:56.719Z"
       },
-      "video/N_J1HB_fUCM#0@f043d1f13254135e": {
+      "video/N_J1HB_fUCM#0@088c824b65ceaee5": {
         "verdict": "keep",
-        "reason": "Directly announces adding multiple excise taxes to a single item via a new excise taxes page.",
-        "at": "2026-12-22T00:48:34.636Z"
+        "reason": "Directly announces adding multiple excise taxes to a single item through a new excise taxes page.",
+        "at": "2026-12-27T00:41:56.719Z"
       }
     },
     "573307": {
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-22-5.md@6e64be6fe0caa055": {
         "verdict": "drop",
-        "reason": "Unique numbering for French invoices is a different, older localization feature, not vendor-specific self-billing number series.",
-        "at": "2026-12-24T01:00:06.454Z"
+        "reason": "This covers unique numbering for French invoices, which is a different feature from vendor-specific self-billing number series.",
+        "at": "2026-12-27T00:41:53.415Z"
       },
       "docs/learn-smb-docs/business-central/purchasing-how-register-new-vendors.md@7db8653dfe0e3fd7": {
         "verdict": "drop",
-        "reason": "This general vendor registration page mentions self-billing agreements but doesn't describe per-vendor number series.",
-        "at": "2026-12-24T01:00:06.454Z"
+        "reason": "It mentions self-billing agreements on the vendor card but says nothing about vendor-specific number series.",
+        "at": "2026-12-27T00:41:53.415Z"
       },
       "docs/learn-smb-docs/business-central/ui-create-number-series.md@02c05abedb0ede26": {
         "verdict": "drop",
-        "reason": "This is general documentation on number series and says nothing about self-billing or per-vendor assignment.",
-        "at": "2026-12-24T01:00:06.454Z"
+        "reason": "This is a general page on creating number series and doesn't describe per-vendor self-billing numbering.",
+        "at": "2026-12-27T00:41:53.415Z"
       },
       "video/8VRtBLNAOiI#2@cfaed4fe1777a4a5": {
         "verdict": "drop",
-        "reason": "It describes the original single number series in Purchases & Payables Setup, the older capability, not one per vendor.",
-        "at": "2026-12-24T01:00:06.454Z"
+        "reason": "It describes the older single self-billing number series in Purchases & Payables Setup, not series assigned per vendor.",
+        "at": "2026-12-27T00:41:53.415Z"
       },
-      "video/N_J1HB_fUCM#5@f043d1f13254135e": {
+      "video/N_J1HB_fUCM#5@088c824b65ceaee5": {
         "verdict": "keep",
-        "reason": "It directly announces choosing a specific number series for each self-billing vendor, falling back to the setup default.",
-        "at": "2026-12-24T01:00:06.454Z"
+        "reason": "It directly describes choosing a specific number series for each self-billing vendor, falling back to the setup default if none is chosen.",
+        "at": "2026-12-27T00:41:53.415Z"
       }
     },
     "573308": {
@@ -1357,298 +1357,308 @@
     "573312": {
       "docs/learn-devitpro/dev-itpro/ai/configure-mcp-server.md@e6c05ad0a718b65a": {
         "verdict": "keep",
-        "reason": "The Learn configuration page lists Data Query Tools among the MCP Server features.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Learn page lists Data Query Tools as an MCP Server feature, matching this capability.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/al-agent-tools/al-tool-auth.md@1a5bf72c6e90a185": {
         "verdict": "drop",
-        "reason": "Covers authentication for the AL MCP Server, not data queries.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "AL MCP Server authentication tools, unrelated to data queries.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/0WAOtNaKjws#5@2e9f1c299b6a572c": {
         "verdict": "drop",
-        "reason": "Covers MCP resources protocol support, a different capability.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "MCP resources protocol support is a different capability.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/4HE3BBCcV84#0@c5fe2a2a532e1563": {
         "verdict": "drop",
-        "reason": "Covers exposing existing API queries, not custom data queries without APIs.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Exposing existing API queries, not custom data queries without APIs.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/4HE3BBCcV84#2@c5fe2a2a532e1563": {
         "verdict": "drop",
-        "reason": "Covers choosing analytics API query objects in the configuration, a different capability.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Configuring API query objects is a different, earlier capability.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/AMVAiPTfSrU#1@8e56bd0b31620b69": {
         "verdict": "drop",
-        "reason": "General description of the MCP server.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "General MCP server mention.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/B9VbZzC2p7E#0@52a39dc6517d202c": {
         "verdict": "drop",
-        "reason": "Covers a spreadsheet app's SQL agent, not the MCP data query tools.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Spreadsheet app agent generating SQL, not the MCP data query tools.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/B9VbZzC2p7E#1@52a39dc6517d202c": {
         "verdict": "drop",
-        "reason": "Covers an advanced spreadsheet app, which is unrelated to this feature.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Third-party spreadsheet agent, unrelated.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/C5cmG3sNjUg#0@2241fd3f2d8975dd": {
         "verdict": "drop",
-        "reason": "Covers API exposure in general, not custom data queries.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "General MCP server API exposure.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/C5cmG3sNjUg#3@2241fd3f2d8975dd": {
         "verdict": "drop",
-        "reason": "Covers dynamic tool search over API pages, a different capability.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Dynamic tool mode, a different capability.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/C5OdiYfxozc#2@3c292b5aa9ff87db": {
         "verdict": "drop",
-        "reason": "Covers a third-party BC Observatory MCP server.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Third-party Observatory MCP server, not BC data queries.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/C5OdiYfxozc#5@3c292b5aa9ff87db": {
         "verdict": "drop",
-        "reason": "Covers schema queries through the BC Observatory MCP, not the Business Central MCP Server.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Observatory metadata queries, not BC MCP data query tools.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/EpDIrJE0HzA#1@8b29c8092e84c9aa": {
         "verdict": "drop",
         "reason": "General MCP server introduction.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/EpDIrJE0HzA#2@8b29c8092e84c9aa": {
         "verdict": "drop",
-        "reason": "Covers the MCP Configurations page for APIs, an older capability.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "MCP configurations page, older capability.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/GeT5E_f9A9Q#0@a747d22c9dc3d5ca": {
         "verdict": "drop",
-        "reason": "Covers the configuration of API pages, an older capability.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "MCP configurations, a different capability.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/GeT5E_f9A9Q#1@a747d22c9dc3d5ca": {
         "verdict": "drop",
-        "reason": "Covers dynamic tool mode, a different capability.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Dynamic tool mode, different capability.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/GeT5E_f9A9Q#2@a747d22c9dc3d5ca": {
         "verdict": "drop",
-        "reason": "Covers discovery of additional API pages, a different capability.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "API page discovery toggle, different capability.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/GeT5E_f9A9Q#3@a747d22c9dc3d5ca": {
         "verdict": "drop",
-        "reason": "Covers bound actions, a different capability.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Bound actions on API pages, different capability.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/GK6hM-nBYZk#1@ca876b86788774d3": {
         "verdict": "drop",
         "reason": "General MCP server mention.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/IDYhxt-8ImI#22@21b7dc6a34697f5b": {
         "verdict": "drop",
-        "reason": "General explanation of MCP.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "General MCP explanation.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/iViHfCgL2L8#0@8dffa841e82d8436": {
         "verdict": "drop",
         "reason": "General MCP server introduction.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/iViHfCgL2L8#2@8dffa841e82d8436": {
         "verdict": "drop",
-        "reason": "Covers the default read-only configuration, an older capability.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Default read-only configuration, older capability.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/iViHfCgL2L8#3@8dffa841e82d8436": {
         "verdict": "drop",
-        "reason": "Covers write scenarios through configurations, a different capability.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Write scenarios via configurations, different capability.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/jWJc_D67Vfw#5@5315d18e77bbcebf": {
         "verdict": "drop",
-        "reason": "Covers the MCP protocol in general with other tools.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "General MCP protocol, unrelated to BC.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/LerAo-GGl8U#0@cd6743f4d5a18ac1": {
         "verdict": "drop",
-        "reason": "Covers the Admin MCP server, a different product.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Admin MCP server, different product.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/LerAo-GGl8U#8@cd6743f4d5a18ac1": {
         "verdict": "drop",
-        "reason": "Covers Admin MCP tool invocation, a different product.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Admin MCP tool invocation, unrelated.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/LerAo-GGl8U#9@cd6743f4d5a18ac1": {
         "verdict": "drop",
-        "reason": "Covers connecting to the Admin MCP server, a different product.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Admin MCP connection, unrelated.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/mBU2Iu0urw8#18@1d8c718331f4329d": {
         "verdict": "drop",
-        "reason": "Covers the AL development MCP server, a different product.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "AL development MCP server, unrelated.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/mBU2Iu0urw8#34@1d8c718331f4329d": {
         "verdict": "drop",
-        "reason": "Covers AL development MCP tooling, a different product.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "AL dev tooling via MCP, unrelated.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
-      "video/NE7NIjpkX3c#12@a90c113e7663d347": {
+      "video/NE7NIjpkX3c#10@0429d25dba4505bd": {
         "verdict": "drop",
-        "reason": "Covers Copilot extension tools, not MCP data queries.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Marketing text validation, unrelated.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
-      "video/NE7NIjpkX3c#13@a90c113e7663d347": {
+      "video/NE7NIjpkX3c#11@0429d25dba4505bd": {
         "verdict": "drop",
-        "reason": "Covers function calling in the AI toolkit, a different capability.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Documentation chat, unrelated.",
+        "at": "2026-12-27T00:42:01.282Z"
+      },
+      "video/NE7NIjpkX3c#12@0429d25dba4505bd": {
+        "verdict": "drop",
+        "reason": "Copilot extension tools in AL, not MCP data queries.",
+        "at": "2026-12-27T00:42:01.282Z"
+      },
+      "video/NE7NIjpkX3c#13@0429d25dba4505bd": {
+        "verdict": "drop",
+        "reason": "Function calling in AI toolkit, unrelated.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/npkC4wyucyY#1@d28bc920058c04cc": {
         "verdict": "drop",
-        "reason": "Covers the AL MCP server for development, a different product.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "AL MCP server for development, unrelated.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/q3xnjJD32kk#0@422b3701d8d9ea2f": {
         "verdict": "keep",
-        "reason": "The find tables tool is part of the new data query tool set.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Find tables tool is part of the new MCP data query toolset.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/q3xnjJD32kk#1@422b3701d8d9ea2f": {
         "verdict": "keep",
-        "reason": "The table relations tool supports writing join queries and is part of the data query tools.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Table relations tool supports defining join queries in the MCP data tools.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/q3xnjJD32kk#2@422b3701d8d9ea2f": {
         "verdict": "keep",
-        "reason": "The table schema tool is part of the data query tool set.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Table schema tool supports defining queries in the MCP data tools.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/q3xnjJD32kk#3@422b3701d8d9ea2f": {
         "verdict": "keep",
-        "reason": "The data query tool lets agents write and run AL queries, which is the core of this feature.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Data query tool lets agents write and execute queries, the core of this feature.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/q3xnjJD32kk#4@422b3701d8d9ea2f": {
         "verdict": "keep",
-        "reason": "Shows agents building and running queries through MCP tools without APIs.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Shows running queries via MCP tools without APIs.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/qs1cg-GoDeQ#0@6cac5f515cf84960": {
         "verdict": "keep",
-        "reason": "The find tables tool is part of the data tool feature set.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Find tables tool described as part of the MCP data tool feature set.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/qs1cg-GoDeQ#1@6cac5f515cf84960": {
         "verdict": "keep",
-        "reason": "The table relations tool is part of the data query tools.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Table relations tool supporting query definition.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/qs1cg-GoDeQ#2@6cac5f515cf84960": {
         "verdict": "keep",
-        "reason": "The table schema tool is part of the data query tools.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Table schema tool supporting query definition.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/qs1cg-GoDeQ#3@6cac5f515cf84960": {
         "verdict": "keep",
-        "reason": "The data query tool runs AL queries without needing APIs.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Data query tool runs AL queries without needing APIs.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/qs1cg-GoDeQ#4@6cac5f515cf84960": {
         "verdict": "keep",
-        "reason": "Describes ad hoc analysis built on compiled AL queries, which is this feature.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Ad hoc analysis by constructing and compiling AL queries via MCP.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/rm-FstU_I80#0@05da79fce811fee5": {
         "verdict": "drop",
         "reason": "General MCP server description.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/rm-FstU_I80#12@05da79fce811fee5": {
         "verdict": "drop",
-        "reason": "Covers the Copilot Studio connection, not data queries.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Copilot Studio connection, different topic.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/rm-FstU_I80#14@05da79fce811fee5": {
         "verdict": "drop",
-        "reason": "Covers the search, describe and invoke tools, an older capability.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Search/describe/invoke tools, older capability.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/rm-FstU_I80#15@05da79fce811fee5": {
         "verdict": "drop",
-        "reason": "Covers natural language retrieval through existing tools, too general.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Natural language requests via standard MCP tools, too general.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/rm-FstU_I80#19@05da79fce811fee5": {
         "verdict": "drop",
-        "reason": "Covers a setting for exposing related API entities, not query validation.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "API exposure validate setting, not query validation.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/rm-FstU_I80#2@05da79fce811fee5": {
         "verdict": "drop",
-        "reason": "General description of the MCP tools component.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "General MCP tools component.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/rm-FstU_I80#21@05da79fce811fee5": {
         "verdict": "drop",
-        "reason": "Covers VS Code MCP setup, too general.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "VS Code MCP setup, too general.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/rm-FstU_I80#22@05da79fce811fee5": {
         "verdict": "drop",
-        "reason": "Covers exposing existing query objects through the configuration, not custom data query tools.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Exposing existing query objects via configuration, a different capability.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/rm-FstU_I80#23@05da79fce811fee5": {
         "verdict": "drop",
-        "reason": "Covers selecting APIs to expose, a different capability.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "API page selection, different capability.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/rm-FstU_I80#27@05da79fce811fee5": {
         "verdict": "drop",
-        "reason": "Covers custom APIs for custom fields, a different approach.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Custom APIs for fields, the opposite approach.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/rm-FstU_I80#6@05da79fce811fee5": {
         "verdict": "drop",
         "reason": "General MCP description.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/rm-FstU_I80#9@05da79fce811fee5": {
         "verdict": "drop",
-        "reason": "Covers dynamic tool configuration, a different capability.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Dynamic tool configuration, different capability.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/U1dAdtUjidc#0@65dd11bfb4b873e1": {
         "verdict": "drop",
-        "reason": "Covers the Admin Center MCP server, a different product.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Admin Center MCP server, unrelated.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/uMKLsKfKPc0#12@c699c51e2d0fb42c": {
         "verdict": "drop",
-        "reason": "General MCP connection for agents.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "General agent MCP connection.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/V7NgFOIcGgM#8@b3bb1623a2426321": {
         "verdict": "drop",
-        "reason": "Covers Copilot Chat using the MCP server in general, with no mention of data query tools.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Copilot Chat using MCP server, too general.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/x0XF0lBvgEE#2@0537a5d9872205f9": {
         "verdict": "keep",
-        "reason": "Names this roadmap feature, running data queries with the MCP Server.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "Explicitly announces Run Data Queries with MCP Server.",
+        "at": "2026-12-27T00:42:01.282Z"
       },
       "video/xWOddQt1GUM#21@12f0c98622ef769c": {
         "verdict": "drop",
-        "reason": "General explanation of the MCP protocol.",
-        "at": "2026-12-26T00:36:43.459Z"
+        "reason": "General MCP protocol mention.",
+        "at": "2026-12-27T00:42:01.282Z"
       }
     },
     "573313": {
@@ -2369,62 +2379,62 @@
       "docs/learn-devitpro/dev-itpro/administration/telemetry-financial-report-lifecycle-trace.md@74b8bd6f4ec41b9f": {
         "verdict": "drop",
         "reason": "Covers lifecycle telemetry events, not automatic change log recording.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-27T00:41:35.416Z"
       },
       "docs/learn-devitpro/dev-itpro/auditing/auditing-overview.md@1c2920831589d7d4": {
         "verdict": "drop",
         "reason": "General auditing overview with no mention of financial report change logging.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-27T00:41:35.416Z"
       },
       "docs/learn-smb-docs/business-central/across-setup-auditing.md@bc5f1a86f158195e": {
         "verdict": "keep",
         "reason": "Explicitly documents automatic tracking of financial report changes in the change log starting 2026 release wave 2.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-27T00:41:35.416Z"
       },
       "docs/learn-smb-docs/business-central/finance-financial-reporting-auditing.md@b26a5ba12e3522c3": {
         "verdict": "keep",
         "reason": "Documents monitoring changes to financial report definitions via the change log in 2026 release wave 2.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-27T00:41:35.416Z"
       },
       "video/b54ehH4AlFA#1@751cfaab67383ae0": {
         "verdict": "drop",
         "reason": "Row definition telemetry is a different capability than change log recording.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-27T00:41:35.416Z"
       },
       "video/b54ehH4AlFA#2@751cfaab67383ae0": {
         "verdict": "drop",
         "reason": "Column definition telemetry is a different capability than change log recording.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-27T00:41:35.416Z"
       },
       "video/b54ehH4AlFA#3@751cfaab67383ae0": {
         "verdict": "drop",
         "reason": "Modification telemetry, not the change log feature.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-27T00:41:35.416Z"
       },
       "video/hS8yWS3bxWE#1@4e7389883e69c59e": {
         "verdict": "drop",
         "reason": "Older telemetry feature from 2025 wave 1, not change log.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-27T00:41:35.416Z"
       },
-      "video/Oxfai-_UnTI#0@c66a903d7099098e": {
+      "video/Oxfai-_UnTI#0@0a467f65c7042426": {
         "verdict": "drop",
         "reason": "Telemetry on usage and lifecycle, not automatic change logging.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-27T00:41:35.416Z"
       },
-      "video/Oxfai-_UnTI#1@c66a903d7099098e": {
+      "video/Oxfai-_UnTI#1@0a467f65c7042426": {
         "verdict": "drop",
         "reason": "Describes the older manual change log setup, not the new always-on logging.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-27T00:41:35.416Z"
       },
       "video/qj0VHB2Pmvc#7@dcc68ef03a7abd5c": {
         "verdict": "keep",
         "reason": "Announces change log automatically set up on all financial report, row and column definitions.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-27T00:41:35.416Z"
       },
       "video/uxQRfChp96c#9@061212d3b3f262cc": {
         "verdict": "drop",
         "reason": "Report usage audit log is a different capability from definition change logging.",
-        "at": "2026-11-30T14:55:02.341Z"
+        "at": "2026-12-27T00:41:35.416Z"
       }
     },
     "573326": {
@@ -2814,183 +2824,158 @@
     "573333": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-httpclient-mock-outbound-calls.md@99838c799bf0b9a8": {
         "verdict": "drop",
-        "reason": "HttpClient mocking is a different testing capability, not data-driven tests or test handlers.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "HttpClient mocking is a different testing capability.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-testing-reports.md@9a02b3e8012a25b4": {
         "verdict": "drop",
-        "reason": "Report dataset testing is unrelated to data-driven tests or lifecycle test handlers.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Report dataset testing is unrelated to data-driven tests or test handlers.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-testrunner-codeunits.md@65278af81d435d78": {
         "verdict": "drop",
-        "reason": "Test runner codeunit triggers are an existing, older capability, not the new test handlers.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Test runner codeunit triggers are an older, existing capability, not the new test handlers.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/9CW5mydS9Vs#9@a0d4332f2584b146": {
         "verdict": "keep",
-        "reason": "Announces native data-driven tests in AL with test data source attributes, run once per data point.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Announces native data-driven AL tests with test data source attributes.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/aNRzlbxVPWE#11@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "Agent eval YAML setup keyword belongs to the agent test library, not native data-driven AL tests.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Agent eval YAML setup keyword belongs to the AI test toolkit, not native data-driven AL tests.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/aNRzlbxVPWE#12@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "Test library field defaulting is not part of this feature.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Test library field defaulting is unrelated to this feature.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/aNRzlbxVPWE#13@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "Agent eval suite setup caching handled in code is not the new test handler mechanism.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Agent eval suite setup caching is not the test handler capability.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/aNRzlbxVPWE#19@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "Library agent methods are about agent automation, not this feature.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Agent test library methods are a different capability.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/aNRzlbxVPWE#2@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "YAML-driven agent evals are a separate framework from native AL data-driven test sources.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "YAML-driven agent evals are part of the AI test toolkit, not the native data-driven test feature.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/aNRzlbxVPWE#3@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "Describes the agent eval framework in general terms, not this feature.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Describes the agent eval framework's building blocks in general terms.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/aNRzlbxVPWE#4@9731deb9400c27d6": {
         "verdict": "drop",
-        "reason": "YAML agent test definition syntax is not the native data-driven test feature.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Agent eval YAML syntax is a different capability.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/D_Lur52IrIg#12@fafcb9ea6b66ebff": {
         "verdict": "keep",
-        "reason": "Shows the new test source pattern, where one test method iterates over reusable data rows.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Shows the new test source pattern that runs one test method over reusable data rows.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/D_Lur52IrIg#13@fafcb9ea6b66ebff": {
         "verdict": "keep",
-        "reason": "Shows the test handler lifecycle hooks at codeunit, procedure and test case level.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Explains the test handler lifecycle hooks at codeunit, procedure and test case level.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/EurgqGU1jG0#0@4975ea2dd245d9c0": {
         "verdict": "drop",
-        "reason": "A code coverage design pattern, not a platform feature for data-driven tests or handlers.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Code coverage design pattern, not this feature.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/EurgqGU1jG0#11@4975ea2dd245d9c0": {
         "verdict": "drop",
-        "reason": "Advice on passing records as parameters is unrelated to this feature.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "General advice on writing testable code, not this feature.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/EurgqGU1jG0#16@4975ea2dd245d9c0": {
         "verdict": "drop",
-        "reason": "Pure functions guidance is a general testability topic.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Pure functions are a general design practice.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/EurgqGU1jG0#4@4975ea2dd245d9c0": {
         "verdict": "drop",
-        "reason": "The context interfaces design pattern is not this feature.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Context interfaces pattern is unrelated to test handlers.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/EurgqGU1jG0#7@4975ea2dd245d9c0": {
         "verdict": "drop",
-        "reason": "Stubs and spies are general testing techniques, not this feature.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Test doubles are a general technique, not this feature.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/hNom9ZZuca0#0@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Introduces data-driven testing in AL, where one test method runs with multiple data sets.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Introduces data-driven testing in AL.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/hNom9ZZuca0#2@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Shows data-driven tests working in the VS Code test explorer, which is part of the feature.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Shows data-driven tests in the VS Code Test Explorer.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/hNom9ZZuca0#4@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Explains test handlers for setup and teardown at multiple levels of granularity.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Explains test handlers for setup and teardown at several levels.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/hNom9ZZuca0#5@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Explains opt-in test handlers declared through the test handlers property.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Describes opt-in test handlers declared through the Test Handlers property.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/hNom9ZZuca0#6@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Explains default global test handlers used for telemetry and shared setup.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Describes default global test handlers.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/hNom9ZZuca0#7@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Documents the ITestHandler interface hooks, which have default implementations.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Documents the ITestHandler interface hooks.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/hNom9ZZuca0#8@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Documents the TestHandlers property used to register handlers on test codeunits.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Documents the Test Handlers property on test codeunits.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/hNom9ZZuca0#9@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Shows test handlers skipping test cases, which is one of their behaviors.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Shows skipping test cases from a test handler.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
-      "video/JI9OpaBx0nk#0@a857513fe5e00429": {
+      "video/MNwTt06ZxwY#30@f9138a7267a8e6ab": {
         "verdict": "drop",
-        "reason": "The HTTP client handler is an older mocking capability (2025 wave 1), not lifecycle test handlers.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "AI development toolkit eval extension is a different capability.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
-      "video/JI9OpaBx0nk#1@a857513fe5e00429": {
+      "video/MNwTt06ZxwY#31@f9138a7267a8e6ab": {
         "verdict": "drop",
-        "reason": "The HTTP client handler attribute is a different, older capability.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Agent test library is a different capability.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
-      "video/JI9OpaBx0nk#2@a857513fe5e00429": {
+      "video/MNwTt06ZxwY#32@f9138a7267a8e6ab": {
         "verdict": "drop",
-        "reason": "The HandlerFunctions attribute for HTTP mocking is a different, older capability.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Data-driven agent tests use the AI test toolkit datasets, not native AL data sources.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
-      "video/JI9OpaBx0nk#4@a857513fe5e00429": {
+      "video/MNwTt06ZxwY#39@f9138a7267a8e6ab": {
         "verdict": "drop",
-        "reason": "The HTTP mocking fall-through mechanism is unrelated to this feature.",
-        "at": "2026-12-23T00:58:57.455Z"
-      },
-      "video/MNwTt06ZxwY#32@479041a494d87db7": {
-        "verdict": "drop",
-        "reason": "Agent tests driven by YAML data sets belong to the agent test framework, not native AL test data sources.",
-        "at": "2026-12-23T00:58:57.455Z"
-      },
-      "video/MNwTt06ZxwY#34@479041a494d87db7": {
-        "verdict": "drop",
-        "reason": "The AI test type codeunit is about agent testing, not this feature.",
-        "at": "2026-12-23T00:58:57.455Z"
-      },
-      "video/MNwTt06ZxwY#35@479041a494d87db7": {
-        "verdict": "drop",
-        "reason": "The AI test type property is a different capability.",
-        "at": "2026-12-23T00:58:57.455Z"
-      },
-      "video/MNwTt06ZxwY#36@479041a494d87db7": {
-        "verdict": "drop",
-        "reason": "The agent test context codeunit belongs to the agent test framework.",
-        "at": "2026-12-23T00:58:57.455Z"
-      },
-      "video/MNwTt06ZxwY#39@479041a494d87db7": {
-        "verdict": "drop",
-        "reason": "The parameterized agent test framework is built on YAML data sets, separate from native AL data-driven tests.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "Agent test dataset framework is separate from native AL data-driven tests.",
+        "at": "2026-12-27T00:41:53.805Z"
       },
       "video/V4zCPAsYi_Y#3@ec76ded076c19424": {
         "verdict": "drop",
-        "reason": "YAML and XML agent test configuration is a separate agent testing framework.",
-        "at": "2026-12-23T00:58:57.455Z"
+        "reason": "YAML/XML agent test configuration is part of the AI test toolkit, not this feature.",
+        "at": "2026-12-27T00:41:53.805Z"
       }
     },
     "573334": {
@@ -3331,73 +3316,73 @@
     "573340": {
       "docs/learn-smb-docs/business-central/shopify/background.md@674f8aa219648a2b": {
         "verdict": "drop",
-        "reason": "This page covers background and recurring sync tasks, not order numbering, contact review or return document type.",
-        "at": "2026-12-24T00:59:59.776Z"
+        "reason": "Covers running syncs in the background, not settings for creating sales documents.",
+        "at": "2026-12-27T00:41:45.914Z"
       },
       "docs/learn-smb-docs/business-central/shopify/get-started.md@9f67e047769369ae": {
         "verdict": "drop",
-        "reason": "This general setup page mentions auto-creating sales documents but not this feature's new controls.",
-        "at": "2026-12-24T00:59:59.776Z"
+        "reason": "A general setup page; auto create sales documents is an existing setting, not this feature.",
+        "at": "2026-12-27T00:41:45.914Z"
       },
       "docs/learn-smb-docs/business-central/shopify/shopify-connector-overview.md@f2dcaad05577ca44": {
         "verdict": "drop",
-        "reason": "This is a general overview of the connector and doesn't describe this feature.",
-        "at": "2026-12-24T00:59:59.776Z"
+        "reason": "A general connector overview that doesn't describe this feature.",
+        "at": "2026-12-27T00:41:45.914Z"
       },
       "docs/learn-smb-docs/business-central/shopify/shopify-pos.md@2d728adf2f85c997": {
         "verdict": "drop",
-        "reason": "This page is about Shopify POS order handling, which is a different topic.",
-        "at": "2026-12-24T00:59:59.776Z"
+        "reason": "Covers Shopify POS handling, which is a different topic.",
+        "at": "2026-12-27T00:41:45.914Z"
       },
       "video/3tmaVpPTQLw#8@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "This segment covers choosing which D2C customers to export, a different capability.",
-        "at": "2026-12-24T00:59:59.776Z"
+        "reason": "Covers D2C customer sync control, which is a different capability.",
+        "at": "2026-12-27T00:41:45.914Z"
       },
       "video/5OZ0g5IgC8Q#6@943576a4e9994bf7": {
         "verdict": "keep",
-        "reason": "It announces the new setting that uses the Shopify order number as the Business Central sales document number.",
-        "at": "2026-12-24T00:59:59.776Z"
+        "reason": "Shows the new setting that uses the Shopify order number as the Business Central sales document number.",
+        "at": "2026-12-27T00:41:45.914Z"
       },
       "video/B-pxLlb-UN0#7@dc2812d0d76b6696": {
         "verdict": "drop",
-        "reason": "Presentment currency support is a different capability.",
-        "at": "2026-12-24T00:59:59.776Z"
+        "reason": "Covers presentment currency support, which is a different capability.",
+        "at": "2026-12-27T00:41:45.914Z"
       },
       "video/e5Dr3jzCLM8#0@2ef62e424c6214a4": {
         "verdict": "drop",
-        "reason": "This is a general introduction to the Shopify integration.",
-        "at": "2026-12-24T00:59:59.776Z"
+        "reason": "A general introduction to the Shopify integration.",
+        "at": "2026-12-27T00:41:45.914Z"
       },
       "video/lClKXB8xXIE#12@078fabdbff412d15": {
         "verdict": "drop",
-        "reason": "The orders-to-import buffer table is an older, different capability.",
-        "at": "2026-12-24T00:59:59.776Z"
+        "reason": "Covers the orders-to-import buffer table, an older capability.",
+        "at": "2026-12-27T00:41:45.914Z"
       },
       "video/lClKXB8xXIE#13@078fabdbff412d15": {
         "verdict": "drop",
-        "reason": "The Get Orders to Import action is an older, different capability.",
-        "at": "2026-12-24T00:59:59.776Z"
+        "reason": "Covers the Get Orders to Import action, an older capability.",
+        "at": "2026-12-27T00:41:45.914Z"
       },
-      "video/NMO822Jf_4E#0@15c5331ae954c0d6": {
+      "video/NMO822Jf_4E#0@e5b86f71212f9a9f": {
         "verdict": "drop",
-        "reason": "Presentment currency processing is a different capability.",
-        "at": "2026-12-24T00:59:59.776Z"
+        "reason": "Covers presentment currency processing, which is a different feature.",
+        "at": "2026-12-27T00:41:45.914Z"
       },
-      "video/NMO822Jf_4E#1@15c5331ae954c0d6": {
+      "video/NMO822Jf_4E#1@e5b86f71212f9a9f": {
         "verdict": "drop",
-        "reason": "The currency handling field is a different shop card setting.",
-        "at": "2026-12-24T00:59:59.776Z"
+        "reason": "Covers the currency handling field, not the order number or return settings.",
+        "at": "2026-12-27T00:41:45.914Z"
       },
-      "video/NMO822Jf_4E#2@15c5331ae954c0d6": {
+      "video/NMO822Jf_4E#2@e5b86f71212f9a9f": {
         "verdict": "drop",
-        "reason": "The processed currency field belongs to the presentment currency feature.",
-        "at": "2026-12-24T00:59:59.776Z"
+        "reason": "Covers the processed currency field, which is a different feature.",
+        "at": "2026-12-27T00:41:45.914Z"
       },
       "video/YSDfDjrMUb0#9@edf9401ef5096ab0": {
         "verdict": "keep",
-        "reason": "It describes the new Use Shopify Order No. setting that controls how the order number goes into sales documents.",
-        "at": "2026-12-24T00:59:59.776Z"
+        "reason": "Describes the new Use Shopify Order No. setting, part of this feature.",
+        "at": "2026-12-27T00:41:45.914Z"
       }
     },
     "573341": {
@@ -5094,47 +5079,47 @@
       "docs/learn-devitpro/dev-itpro/ai/transparency-note-semantic-metadata-search.md@d39fd49520907b29": {
         "verdict": "drop",
         "reason": "Covers semantic metadata search, not the list of recent searches in Tell Me.",
-        "at": "2026-12-26T00:36:19.793Z"
+        "at": "2026-12-27T00:41:42.742Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-page-discoverability.md@ad43817b7d80b886": {
         "verdict": "drop",
-        "reason": "General page discoverability guidance that doesn't mention recent searches.",
-        "at": "2026-12-26T00:36:19.793Z"
+        "reason": "General page discoverability guidance that says nothing about recent searches.",
+        "at": "2026-12-27T00:41:42.742Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-27-4.md@07748f35bdbf9d57": {
         "verdict": "drop",
-        "reason": "Release notes for Advanced Tell Me search, which is a different capability from recent searches.",
-        "at": "2026-12-26T00:36:19.793Z"
+        "reason": "Update 27.4 lists Advanced Tell Me search, which is a different capability.",
+        "at": "2026-12-27T00:41:42.742Z"
       },
       "docs/learn-smb-docs/business-central/ui-search.md@aaa471c5da7f43c7": {
         "verdict": "drop",
-        "reason": "General Tell Me documentation whose features don't include recent searches.",
-        "at": "2026-12-26T00:36:19.793Z"
+        "reason": "General Tell Me page that doesn't describe recently searched items.",
+        "at": "2026-12-27T00:41:42.742Z"
       },
       "video/eg3FRViYFNM#2@d05e01a59a7879b6": {
         "verdict": "drop",
-        "reason": "Covers company data search in Tell Me, which is an older and different capability.",
-        "at": "2026-12-26T00:36:19.793Z"
+        "reason": "Shows company data search through Tell Me, an older and different capability.",
+        "at": "2026-12-27T00:41:42.742Z"
       },
       "video/H5EuObmeF4o#2@9c72cc78eaf2706a": {
         "verdict": "drop",
-        "reason": "Covers AI-powered Advanced Tell Me search, not recently searched items.",
-        "at": "2026-12-26T00:36:19.793Z"
+        "reason": "Shows AI-powered Advanced Tell Me search, not recent searches.",
+        "at": "2026-12-27T00:41:42.742Z"
       },
-      "video/M1S2_bgLd3Q#5@4a2e204c7c0b67a3": {
+      "video/M1S2_bgLd3Q#5@1597c878ff5a0a53": {
         "verdict": "drop",
-        "reason": "Covers semantic similarity search on metadata, which is a different capability.",
-        "at": "2026-12-26T00:36:19.793Z"
+        "reason": "Covers semantic similarity search on metadata, a different capability.",
+        "at": "2026-12-27T00:41:42.742Z"
       },
-      "video/M1S2_bgLd3Q#6@4a2e204c7c0b67a3": {
+      "video/M1S2_bgLd3Q#6@1597c878ff5a0a53": {
         "verdict": "drop",
         "reason": "Covers the Advanced Tell Me feature toggle, not recent searches.",
-        "at": "2026-12-26T00:36:19.793Z"
+        "at": "2026-12-27T00:41:42.742Z"
       },
       "video/wS1wVBhNafk#0@ab8b73a00d34cbcb": {
         "verdict": "keep",
-        "reason": "Shows the list of recent Tell Me searches that appears without typing.",
-        "at": "2026-12-26T00:36:19.793Z"
+        "reason": "Shows the list of recent searches that Tell Me displays automatically, which is exactly this feature.",
+        "at": "2026-12-27T00:41:42.742Z"
       }
     },
     "573372": {
@@ -5914,135 +5899,135 @@
     "573613": {
       "docs/learn-smb-docs/business-central/admin-set-up-data-sync.md@c82eb0172591a395": {
         "verdict": "keep",
-        "reason": "The Learn setup page explicitly lists cross-environment synchronization of master data.",
-        "at": "2026-12-14T00:40:19.495Z"
+        "reason": "The Learn page explicitly covers the cross-environment synchronization setup and its certificate/secret authentication.",
+        "at": "2026-12-27T00:41:47.386Z"
       },
       "docs/learn-smb-docs/business-central/admin-sync-master-data.md@fc31f550b3d11ca3": {
         "verdict": "drop",
-        "reason": "It describes general master data sync management tools without mentioning the cross-environment capability.",
-        "at": "2026-12-14T00:40:19.495Z"
+        "reason": "It describes general management of master data synchronization with no mention of the cross-environment capability.",
+        "at": "2026-12-27T00:41:47.386Z"
       },
-      "video/BlkW7VC52c0#0@667e8262677848f3": {
+      "video/BlkW7VC52c0#0@5d61b8a2a2fc0c60": {
         "verdict": "drop",
-        "reason": "It shows the existing company-to-company master data pull, not the cross-environment capability.",
-        "at": "2026-12-14T00:40:19.495Z"
+        "reason": "It shows the existing company-to-company master data pull, not synchronization across environments.",
+        "at": "2026-12-27T00:41:47.386Z"
       },
       "video/mXvKs6X1DNk#0@4f4f7c59a07cacbf": {
         "verdict": "keep",
-        "reason": "It announces subsidiaries in different environments pulling master data from headquarters.",
-        "at": "2026-12-14T00:40:19.495Z"
+        "reason": "It announces cross-environment master data synchronization from headquarters to subsidiaries.",
+        "at": "2026-12-27T00:41:47.386Z"
       },
       "video/mXvKs6X1DNk#1@4f4f7c59a07cacbf": {
         "verdict": "keep",
-        "reason": "It shows the Entra ID authorization used for cross-environment access, which is part of the feature.",
-        "at": "2026-12-14T00:40:19.495Z"
+        "reason": "It shows Entra ID authorization securing cross-environment access, which is part of the feature.",
+        "at": "2026-12-27T00:41:47.386Z"
       },
       "video/mXvKs6X1DNk#2@4f4f7c59a07cacbf": {
         "verdict": "keep",
-        "reason": "It explains the HQ company's role as a read-only source in cross-environment sync.",
-        "at": "2026-12-14T00:40:19.495Z"
+        "reason": "It explains headquarters acting as the read-only source in the cross-environment setup.",
+        "at": "2026-12-27T00:41:47.386Z"
       },
       "video/mXvKs6X1DNk#3@4f4f7c59a07cacbf": {
         "verdict": "keep",
-        "reason": "It explains delta synchronization between environments over web services.",
-        "at": "2026-12-14T00:40:19.495Z"
+        "reason": "It explains delta synchronization between environments, which is a behavior of the feature.",
+        "at": "2026-12-27T00:41:47.386Z"
       },
       "video/mXvKs6X1DNk#4@4f4f7c59a07cacbf": {
         "verdict": "keep",
         "reason": "It shows secure credential storage for cross-environment access.",
-        "at": "2026-12-14T00:40:19.495Z"
+        "at": "2026-12-27T00:41:47.386Z"
       },
       "video/mXvKs6X1DNk#5@4f4f7c59a07cacbf": {
         "verdict": "keep",
-        "reason": "It explains the app registration options for the cross-environment setup.",
-        "at": "2026-12-14T00:40:19.495Z"
+        "reason": "It explains the app registration options for cross-environment sync.",
+        "at": "2026-12-27T00:41:47.386Z"
       },
       "video/mXvKs6X1DNk#6@4f4f7c59a07cacbf": {
         "verdict": "keep",
         "reason": "It demonstrates the cross-environment setup wizard.",
-        "at": "2026-12-14T00:40:19.495Z"
+        "at": "2026-12-27T00:41:47.386Z"
       },
       "video/mXvKs6X1DNk#7@4f4f7c59a07cacbf": {
         "verdict": "keep",
-        "reason": "It shows pictures and attachments being synchronized across environments.",
-        "at": "2026-12-14T00:40:19.495Z"
+        "reason": "It shows pictures and attachments being synced across environments.",
+        "at": "2026-12-27T00:41:47.386Z"
       },
       "video/mXvKs6X1DNk#8@4f4f7c59a07cacbf": {
         "verdict": "keep",
-        "reason": "It explains the default tables and the permission set configuration for cross-environment sync.",
-        "at": "2026-12-14T00:40:19.495Z"
+        "reason": "It explains the default tables and permission set configuration for cross-environment sync.",
+        "at": "2026-12-27T00:41:47.386Z"
       },
       "video/mXvKs6X1DNk#9@4f4f7c59a07cacbf": {
         "verdict": "keep",
-        "reason": "It shows sync status monitoring for cross-environment synchronization.",
-        "at": "2026-12-14T00:40:19.495Z"
+        "reason": "It shows synchronization monitoring for the cross-environment feature.",
+        "at": "2026-12-27T00:41:47.386Z"
       },
-      "video/N_J1HB_fUCM#7@f043d1f13254135e": {
+      "video/N_J1HB_fUCM#7@088c824b65ceaee5": {
         "verdict": "keep",
-        "reason": "The Finance overview announces cross-environment master data management by name.",
-        "at": "2026-12-14T00:40:19.495Z"
+        "reason": "It announces cross-environment master data management directly.",
+        "at": "2026-12-27T00:41:47.386Z"
       }
     },
     "573614": {
       "docs/learn-smb-docs/business-central/finance-register-excise-tax.md@49d1e50460eb64cd": {
         "verdict": "drop",
-        "reason": "General excise tax registration page; 'multiple tax type assignment' is not about the specific, ad valorem or hybrid calculation methods.",
-        "at": "2026-12-22T00:48:37.191Z"
+        "reason": "This page covers excise tax registration in general, not the new specific, ad valorem or hybrid calculation methods.",
+        "at": "2026-12-27T00:41:52.645Z"
       },
       "docs/learn-smb-docs/business-central/finance-set-up-excise-tax.md@646d85bd73591c06": {
         "verdict": "drop",
-        "reason": "Describes basic excise setup with tax bases and fixed duty rates but not the new ad valorem, hybrid or threshold calculation methods.",
-        "at": "2026-12-22T00:48:37.191Z"
+        "reason": "This page covers the basic setup of tax types, tax bases and duty rates, which came before ad valorem and hybrid methods.",
+        "at": "2026-12-27T00:41:52.645Z"
       },
       "video/Cj_n5x3gN_Y#0@06c606d201816d17": {
         "verdict": "drop",
-        "reason": "General overview of the excise framework across excise types, not the complex calculation methods.",
-        "at": "2026-12-22T00:48:37.191Z"
+        "reason": "This is a general overview of the excise framework and does not describe the new calculation methods.",
+        "at": "2026-12-27T00:41:52.645Z"
       },
       "video/Cj_n5x3gN_Y#1@06c606d201816d17": {
         "verdict": "drop",
-        "reason": "The 'calculation models' here are tax types (CBAM, EPR, excise), not specific, ad valorem or hybrid calculation methods.",
-        "at": "2026-12-22T00:48:37.191Z"
+        "reason": "Here 'multiple calculation models' means tax types such as CBAM and EPR, not specific, ad valorem or hybrid methods.",
+        "at": "2026-12-27T00:41:52.645Z"
       },
       "video/Cj_n5x3gN_Y#2@06c606d201816d17": {
         "verdict": "drop",
-        "reason": "Tax base models from the 2026 wave 1 framework are an earlier capability, not the new calculation methods.",
-        "at": "2026-12-22T00:48:37.191Z"
+        "reason": "These per-unit tax bases are part of the older framework, not the new ad valorem or hybrid calculation.",
+        "at": "2026-12-27T00:41:52.645Z"
       },
       "video/Cj_n5x3gN_Y#4@06c606d201816d17": {
         "verdict": "drop",
-        "reason": "Fixed duty rates on items and fixed assets are part of the earlier framework, not the ad valorem or hybrid methods.",
-        "at": "2026-12-22T00:48:37.191Z"
+        "reason": "Fixed duty rates on items and fixed assets are an older framework capability.",
+        "at": "2026-12-27T00:41:52.645Z"
       },
       "video/Cj_n5x3gN_Y#6@06c606d201816d17": {
         "verdict": "drop",
-        "reason": "Describes the general excise journal calculation workflow, not the new calculation methods.",
-        "at": "2026-12-22T00:48:37.191Z"
+        "reason": "This shows the general journal calculation workflow from the earlier release, not the new methods.",
+        "at": "2026-12-27T00:41:52.645Z"
       },
       "video/lcpk-gPfGQU#0@2bde59a33cd256b0": {
         "verdict": "drop",
-        "reason": "Describes the 2025 wave 2 foundational framework, an older capability.",
-        "at": "2026-12-22T00:48:37.191Z"
+        "reason": "This is the foundation framework delivered in 2025 release wave 2, an older capability.",
+        "at": "2026-12-27T00:41:52.645Z"
       },
       "video/lcpk-gPfGQU#1@2bde59a33cd256b0": {
         "verdict": "drop",
-        "reason": "Describes the general excise journal from the earlier framework.",
-        "at": "2026-12-22T00:48:37.191Z"
+        "reason": "The excise journal is part of the older framework, not the new calculation methods.",
+        "at": "2026-12-27T00:41:52.645Z"
       },
       "video/lcpk-gPfGQU#4@2bde59a33cd256b0": {
         "verdict": "drop",
-        "reason": "Describes tax type options (CBAM, EPR, excise), not calculation methods.",
-        "at": "2026-12-22T00:48:37.191Z"
+        "reason": "Tax type options (CBAM, EPR, excises) are a different capability from calculation methods.",
+        "at": "2026-12-27T00:41:52.645Z"
       },
-      "video/N_J1HB_fUCM#3@f043d1f13254135e": {
+      "video/N_J1HB_fUCM#3@088c824b65ceaee5": {
         "verdict": "keep",
-        "reason": "Shows the new ad valorem calculation model, where duty is a percentage of the taxable amount.",
-        "at": "2026-12-22T00:48:37.191Z"
+        "reason": "This shows the new ad valorem method, which calculates duty as a percentage of the taxable amount.",
+        "at": "2026-12-27T00:41:52.645Z"
       },
-      "video/N_J1HB_fUCM#4@f043d1f13254135e": {
+      "video/N_J1HB_fUCM#4@088c824b65ceaee5": {
         "verdict": "keep",
-        "reason": "Shows the hybrid calculation model, which combines specific and ad valorem components.",
-        "at": "2026-12-22T00:48:37.191Z"
+        "reason": "This shows the new hybrid method, which combines specific and ad valorem components.",
+        "at": "2026-12-27T00:41:52.645Z"
       }
     },
     "573615": {
@@ -7601,269 +7586,259 @@
     },
     "578068": {
       "docs/learn-devitpro/dev-itpro/ai/ai-agent-sdk-convert-agent.md@adaaf9e71196c4b6": {
-        "verdict": "drop",
-        "reason": "Covers converting prototypes to AL code, a separate coding capability rather than the in-product design experience.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "verdict": "keep",
+        "reason": "Documents exporting a prototyped agent's settings (profile, permissions, instructions), which covers the export part of the feature.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "docs/learn-devitpro/dev-itpro/ai/ai-agent-sdk-define-register.md@5f755ea109df630e": {
         "verdict": "drop",
-        "reason": "Programmatic AL agent registration is a coding capability, not the in-product design experience.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Covers registering agents in AL code, a separate developer capability from the in-product design experience.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "docs/learn-devitpro/dev-itpro/ai/ai-development-toolkit-instructions.md@1e29e421e61d2c98": {
         "verdict": "keep",
-        "reason": "Documents writing and refining agent instructions, a core part of designing agents.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Explains how to write and refine agent instructions, a core part of the design experience.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "docs/learn-devitpro/dev-itpro/ai/ai-development-toolkit-tasks-api.md@cfc107dec6d92d47": {
-        "verdict": "drop",
-        "reason": "AL API for agent info and session detection is developer coding, not the design experience.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "verdict": "keep",
+        "reason": "Documents the toolkit's AL APIs for custom agents, which the feature cites for developer integration.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "docs/learn-devitpro/dev-itpro/ai/create-agent-in-copilot-studio.md@ef98191509ce54c0": {
         "verdict": "drop",
-        "reason": "Copilot Studio agents connecting to BC are a different capability.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Covers Copilot Studio agents connecting to BC, not designing agents inside BC.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "docs/learn-devitpro/dev-itpro/ai/transparency-note-ai-development-toolkit.md@b81a4f4836be64cb": {
         "verdict": "keep",
-        "reason": "Transparency note for the AI development toolkit's sandbox prototyping of agents, covering instructions, permissions and troubleshooting.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Transparency note on the AI Development Toolkit sandbox for prototyping agents, covering instructions, permissions and troubleshooting.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-5.md@dfd44a2cf73d80ed": {
         "verdict": "drop",
-        "reason": "Release update about built-in agents and hotfixes, not custom agent design.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Release update page about built-in agents and hotfixes, not the agent design experience.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "docs/learn-smb-docs/business-central/faqs-sales-order-taker-agent.md@0e761eb3444f0b3e": {
         "verdict": "drop",
-        "reason": "About the built-in Sales Order Agent only.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About the built-in Sales Order Agent, not custom agent design.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "docs/learn-smb-docs/business-central/sales-order-agent-process.md@b3cb55097157dc7e": {
         "verdict": "drop",
-        "reason": "About the built-in Sales Order Agent only.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About the built-in Sales Order Agent, not custom agent design.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "docs/learn-smb-docs/business-central/sales-order-agent.md@2f340116af14f51d": {
         "verdict": "drop",
-        "reason": "About the built-in Sales Order Agent only.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About the built-in Sales Order Agent, not custom agent design.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/_JkZCp64jNw#0@c0755ded5fa23f3c": {
         "verdict": "drop",
-        "reason": "About the built-in Sales Order Agent only.",
-        "at": "2026-12-15T00:56:01.676Z"
-      },
-      "video/7QJeTXzZaEk#0@3e02642f608465f9": {
-        "verdict": "drop",
-        "reason": "About the built-in Sales Order Agent only.",
-        "at": "2026-12-15T00:56:01.676Z"
-      },
-      "video/7QJeTXzZaEk#1@3e02642f608465f9": {
-        "verdict": "drop",
-        "reason": "Email account setup for the Sales Order Agent, not agent design.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Demonstrates the Sales Order Agent, a different capability.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/9cOdjHU15rE#1@fee18aa89031d5f0": {
         "verdict": "drop",
-        "reason": "General mention of a sales agent, not agent design.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "General mention of the sales agent, too general and a different capability.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/AMVAiPTfSrU#5@8e56bd0b31620b69": {
         "verdict": "drop",
-        "reason": "Too general about partners building agents to identify this design experience.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Too vague about partner agent development to tie to the in-product design experience.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
-      "video/EwN3xb2q7vE#12@04adb10eb2ea124e": {
+      "video/H5EuObmeF4o#0@9c72cc78eaf2706a": {
         "verdict": "drop",
-        "reason": "Task/message model presented in the AL coding context, not the in-product designer.",
-        "at": "2026-12-15T00:56:01.676Z"
-      },
-      "video/EwN3xb2q7vE#14@04adb10eb2ea124e": {
-        "verdict": "drop",
-        "reason": "Multi-turn interactions in the coding toolkit context, not the design experience.",
-        "at": "2026-12-15T00:56:01.676Z"
-      },
-      "video/EwN3xb2q7vE#16@04adb10eb2ea124e": {
-        "verdict": "drop",
-        "reason": "Triggering tasks via AL code is a coding capability.",
-        "at": "2026-12-15T00:56:01.676Z"
-      },
-      "video/EwN3xb2q7vE#21@04adb10eb2ea124e": {
-        "verdict": "drop",
-        "reason": "Exposing agents via codeunit APIs is a coding capability.",
-        "at": "2026-12-15T00:56:01.676Z"
-      },
-      "video/EwN3xb2q7vE#6@04adb10eb2ea124e": {
-        "verdict": "drop",
-        "reason": "Agent setup page type in AL is a coding capability.",
-        "at": "2026-12-15T00:56:01.676Z"
-      },
-      "video/EwN3xb2q7vE#8@04adb10eb2ea124e": {
-        "verdict": "drop",
-        "reason": "Programmatic agent creation via codeunit is a coding capability.",
-        "at": "2026-12-15T00:56:01.676Z"
-      },
-      "video/EwN3xb2q7vE#9@04adb10eb2ea124e": {
-        "verdict": "drop",
-        "reason": "Loading instructions from resources in AL code is a coding capability.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About Sales Order Agent enhancements.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/juUBVPfIp8A#1@194c16f48e83d419": {
         "verdict": "keep",
-        "reason": "Announces the toolkit's agent design capability in public preview with community-built agents.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Describes the toolkit's support for designing agents in BC, in public preview.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
-      "video/MNwTt06ZxwY#3@479041a494d87db7": {
+      "video/MNwTt06ZxwY#0@f9138a7267a8e6ab": {
         "verdict": "keep",
-        "reason": "Shows defining and iteratively refining agent instructions with prompting best practices and Copilot help.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Shows creating and configuring an agent instance in the design experience.",
+        "at": "2026-12-27T00:42:07.338Z"
+      },
+      "video/MNwTt06ZxwY#11@f9138a7267a8e6ab": {
+        "verdict": "keep",
+        "reason": "Shows exporting agent definitions with profile, permissions and instructions.",
+        "at": "2026-12-27T00:42:07.338Z"
+      },
+      "video/MNwTt06ZxwY#12@f9138a7267a8e6ab": {
+        "verdict": "drop",
+        "reason": "About production deployment through extensions, a different capability.",
+        "at": "2026-12-27T00:42:07.338Z"
+      },
+      "video/MNwTt06ZxwY#20@f9138a7267a8e6ab": {
+        "verdict": "keep",
+        "reason": "Shows a designed agent running a multi-step workflow with user intervention and refinement.",
+        "at": "2026-12-27T00:42:07.338Z"
+      },
+      "video/MNwTt06ZxwY#3@f9138a7267a8e6ab": {
+        "verdict": "keep",
+        "reason": "Shows defining and refining agent instructions.",
+        "at": "2026-12-27T00:42:07.338Z"
+      },
+      "video/MNwTt06ZxwY#5@f9138a7267a8e6ab": {
+        "verdict": "keep",
+        "reason": "Shows invoking and testing an agent with simulated email tasks.",
+        "at": "2026-12-27T00:42:07.338Z"
+      },
+      "video/MNwTt06ZxwY#7@f9138a7267a8e6ab": {
+        "verdict": "keep",
+        "reason": "Shows the task log and detailed execution views used for troubleshooting.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/moPzf04Mwlc#0@ffc4acb3588a0b4e": {
         "verdict": "keep",
-        "reason": "Demonstrates the in-product wizard to create agents with name, profile, permissions and instructions.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Shows the wizard for creating custom agents with profile, permissions and instructions.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/nbGw2g3KMXI#0@4ba8547ff7d2f8f1": {
         "verdict": "drop",
-        "reason": "About the built-in Sales Order Agent only.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About the built-in Sales Order Agent.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/nbGw2g3KMXI#1@4ba8547ff7d2f8f1": {
         "verdict": "drop",
-        "reason": "About the built-in Payables Agent only.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About the built-in Payables Agent.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/nbGw2g3KMXI#2@4ba8547ff7d2f8f1": {
         "verdict": "drop",
-        "reason": "About a built-in Expense agent, not agent design.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About the Expense agent, a different capability.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/nbGw2g3KMXI#3@4ba8547ff7d2f8f1": {
         "verdict": "keep",
-        "reason": "Describes building custom agents inside BC in a sandbox environment.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Describes building custom agents inside BC in a sandbox.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/nbGw2g3KMXI#37@4ba8547ff7d2f8f1": {
         "verdict": "drop",
-        "reason": "AL agent development is a coding capability, not the in-product designer.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About developing agents in AL code, a different capability.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/nbGw2g3KMXI#5@4ba8547ff7d2f8f1": {
         "verdict": "keep",
-        "reason": "Shows configuring custom agents with natural-language instructions.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Explains configuring agents with instructions.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/nPF84Ufkn4k#0@3bac239b570ceb3b": {
-        "verdict": "drop",
-        "reason": "Agent runtime foundation predates and is not specific to the design experience.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "verdict": "keep",
+        "reason": "Explains the agent runtime that the feature describes as the foundation for agents.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/Qmd6_5vYKDg#0@6e64dcbbd8acced9": {
         "verdict": "drop",
-        "reason": "About the built-in Sales Order Agent only.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About the Sales Order Agent.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/UIL8ej7mSKQ#0@4f8446f09d13e0af": {
         "verdict": "drop",
-        "reason": "Sales Order Agent enhancement, a different capability.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About a Sales Order Agent enhancement.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/UIL8ej7mSKQ#1@4f8446f09d13e0af": {
         "verdict": "drop",
-        "reason": "Sales Order Agent enhancement, a different capability.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About a Sales Order Agent enhancement.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/UIL8ej7mSKQ#2@4f8446f09d13e0af": {
         "verdict": "drop",
-        "reason": "Sales Order Agent enhancement, a different capability.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About a Sales Order Agent enhancement.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/UIL8ej7mSKQ#3@4f8446f09d13e0af": {
         "verdict": "drop",
-        "reason": "Sales Order Agent enhancement, a different capability.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About a Sales Order Agent enhancement.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/Vq9Nk6_uxmQ#1@6e05dd614709307e": {
         "verdict": "drop",
-        "reason": "Mentions the built-in Sales Order Agent only as a reference.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Only mentions the built-in Sales Order Agent.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/Vq9Nk6_uxmQ#18@6e05dd614709307e": {
         "verdict": "keep",
-        "reason": "Demonstrates the sandbox wizard for creating custom agents with instructions, permissions and profile.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Shows the custom agent creation wizard in the sandbox.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/Vq9Nk6_uxmQ#2@6e05dd614709307e": {
         "verdict": "drop",
-        "reason": "About the built-in Payables Agent only.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Only mentions the built-in Payables Agent.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/Vq9Nk6_uxmQ#22@6e05dd614709307e": {
         "verdict": "drop",
-        "reason": "PDF/image analysis platform capability isn't part of this feature's description.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About PDF and image analysis, a different platform capability.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/Vq9Nk6_uxmQ#23@6e05dd614709307e": {
         "verdict": "drop",
-        "reason": "General LLM knowledge capability isn't specific to this feature.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "General point about language model knowledge, too general to tie to this feature.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/Vq9Nk6_uxmQ#24@6e05dd614709307e": {
         "verdict": "drop",
-        "reason": "Sales Order Agent multi-language behavior, a different capability.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About Sales Order Agent multi-language handling.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/Vq9Nk6_uxmQ#3@6e05dd614709307e": {
         "verdict": "keep",
-        "reason": "Explains natural-language instructions defining a custom agent's behavior.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Explains natural language instructions for custom agents.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/Vq9Nk6_uxmQ#4@6e05dd614709307e": {
         "verdict": "keep",
-        "reason": "Explains assigning profiles to custom agents, a design setting of this feature.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Explains agent profiles, which are configured when designing an agent.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/XhO4oFmoh1M#0@611199138be56fc8": {
         "verdict": "drop",
-        "reason": "About the built-in Sales Order Agent only.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About the Sales Order Agent.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/XhO4oFmoh1M#1@611199138be56fc8": {
         "verdict": "drop",
-        "reason": "Sales Order Agent activation, not custom agent design.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About Sales Order Agent activation.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/XhO4oFmoh1M#4@611199138be56fc8": {
         "verdict": "drop",
-        "reason": "Sales Order Agent item search, a different capability.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About Sales Order Agent item search.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/XhO4oFmoh1M#5@611199138be56fc8": {
         "verdict": "drop",
-        "reason": "Sales Order Agent quote creation, a different capability.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About Sales Order Agent quote creation.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/XhO4oFmoh1M#7@611199138be56fc8": {
         "verdict": "drop",
-        "reason": "Sales Order Agent contact registration, a different capability.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About Sales Order Agent contact registration.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/XhO4oFmoh1M#8@611199138be56fc8": {
         "verdict": "drop",
-        "reason": "Sales Order Agent email processing, a different capability.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About Sales Order Agent email processing.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/XhO4oFmoh1M#9@611199138be56fc8": {
         "verdict": "drop",
-        "reason": "Sales Order Agent conversations, a different capability.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "About Sales Order Agent conversations.",
+        "at": "2026-12-27T00:42:07.338Z"
       },
       "video/xJ8gYzvWnTI#2@9983b24cf8790b94": {
         "verdict": "drop",
-        "reason": "Mentions the built-in Sales Order Agent only.",
-        "at": "2026-12-15T00:56:01.676Z"
+        "reason": "Only mentions the built-in Sales Order Agent.",
+        "at": "2026-12-27T00:42:07.338Z"
       }
     },
     "579980": {

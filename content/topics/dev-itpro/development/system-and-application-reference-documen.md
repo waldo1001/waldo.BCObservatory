@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -147,7 +147,7 @@ Creating new modules has seven pages. They cover environment setup, module archi
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#2301 Provide package cache to aldoc when building reference documentation](../../../changes/al-go/2301.md) (code change): "aldoc command now receives a populated package cache to resolve cross-module references"
-- [Understanding AL Development: The Type Helper Code Unit](../../../posts/aardvarklabs-blog/2678.md) (community post): "Type Helper sits in the System.Reflection namespace and has 74 active procedures"
+- [Understanding AL Development: The Type Helper Code Unit](../../../posts/aardvarklabs-blog/2678.md) (community post): "Type Helper code unit is a utility in Business Central's System.Reflection namespace"
 - [BC Friday Tips #32 Unit of Measure Management Codeunit](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-32-unit-of-measure-management-codeunit--bcda67d854.md) (community post): "built-in functions for handling unit of measure conversions"
 - [BC Friday Tips #42 User Setup Management](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-42-user-setup-management--0c395048ea.md) (community post): "The User Setup Management codeunit provides built-in functions for checking posting dates"
 - [BC Friday Tips #43 Regex Codeunit](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-43-regex-codeunit--c80818b540.md) (community post): "Business Central includes a Regex codeunit that enables pattern matching in text"

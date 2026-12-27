@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.157Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -67,6 +67,7 @@ links:
   localizations: []
   videos:
     - video/2vUCR16b85o
+    - video/oN0XfuCe6Qg
   posts:
     - post/demiliani-com/11817
     - post/demiliani-com/12002
@@ -87,7 +88,7 @@ children: []
 coverage:
   learn: 5
   code: 0
-  video: 1
+  video: 2
   blog: 5
   guideline: 0
 bc_forms: []
@@ -162,5 +163,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Calling Business Central Directly from a Managed Identity](../../../posts/jpearson-blog/1535.md) (community post): "Managed identities can be granted Business Central API permissions directly"
 - [Integration with Azure Static Web Apps from Business Central](../../../posts/jpearson-blog/1601.md) (community post): "Integration with Azure Static Web Apps from Business Central"
 - [Store Files Outside Business Central Using External File Accounts (BC 2025 Wave 1)](../../../videos/2vUCR16b85o.md) (video): "Store files outside business central using external file accounts"
+- [What's Cooking in Business Central: External File Storage Module](../../../videos/oN0XfuCe6Qg.md) (video): "External File Storage Module. Topics: external file storage; api; azure blob storage"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

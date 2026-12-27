@@ -16405,6 +16405,24 @@
         }
       ]
     },
+    "change/bcapps/14655": {
+      "kind": "change",
+      "key": "change/bcapps/14655",
+      "hash": "0392aa9734845e0ecd535af2445d01b744407ebf4629f2b89a8c8e2271e599a4",
+      "title": "#14655 Bug 654802: [Subcontracting] Changing worksheet vendor replaces the production location and leaves the routing subcontractor unchanged",
+      "source": "bcapps-prs",
+      "at": "2026-12-27T00:42:44.658Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/manufacturing/subcontracting",
+          "quote": "Changing worksheet vendor replaces the production location and leaves the routing subcontractor unchanged"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/manufacturing",
+          "quote": "Preserves the production receiving location when changing the worksheet vendor"
+        }
+      ]
+    },
     "change/bcapps/14658": {
       "kind": "change",
       "key": "change/bcapps/14658",
@@ -18385,6 +18403,24 @@
         }
       ]
     },
+    "change/bcapps/15347": {
+      "kind": "change",
+      "key": "change/bcapps/15347",
+      "hash": "3b83555e174136234aa69acbbab386bcd56fb093ce6a3bc55eeef72f80a5df57",
+      "title": "#15347 Fix Root Folder lookup by loading external storage contents when the picker opens",
+      "source": "bcapps-prs",
+      "at": "2026-12-27T00:42:46.159Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
+          "quote": "storage browser now loads external file contents during page opening"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/error-handling/error-telemetry",
+          "quote": "preventing transaction errors when setting up document attachments"
+        }
+      ]
+    },
     "change/bcapps/15348": {
       "kind": "change",
       "key": "change/bcapps/15348",
@@ -18472,18 +18508,22 @@
     "change/bcapps/15382": {
       "kind": "change",
       "key": "change/bcapps/15382",
-      "hash": "f431d8b983a6438730411553d0e6b85955a5f1111085312183997da032fab5c7",
+      "hash": "9d9f7a8049f3ff8784037067be3b73d577ef1984f6a73838bb559d8ff9ceafa3",
       "title": "#15382 [Expense Agent] Trip time zones for travel requests and per diem",
       "source": "bcapps-prs",
-      "at": "2026-12-26T00:37:24.793Z",
+      "at": "2026-12-27T00:42:43.877Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Trip time zones for travel requests and per diem calculations"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
+          "quote": "Trip time zones for travel requests and per diem. Expense management now tracks trip time zones separately"
         },
         {
-          "topic": "topic/business-central/responsible-ai",
-          "quote": "Per diem calculations now use local calendar days in the trip's time zone"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "New Start Time Zone and End Time Zone fields on travel requests, expenses, expense report lines"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
+          "quote": "Per diem days, amounts and Expense Date now use the traveler's local calendar days"
         }
       ]
     },
@@ -19014,6 +19054,24 @@
         {
           "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
           "quote": "Reset inherited operational fields when copying items"
+        }
+      ]
+    },
+    "change/bcapps/15806": {
+      "kind": "change",
+      "key": "change/bcapps/15806",
+      "hash": "c85db6a6322b3534e4c75412fff55bb51950ba037784d52eb587242bc6fb9e2e",
+      "title": "#15806 [MAIN] GST e-invoicing (IRN) not supported for RCM self-invoices (RCMDOM/RCMIMP) Required by Notification 04/2026-CT from 1 Jan 2027",
+      "source": "bcapps-prs",
+      "at": "2026-12-27T00:42:44.716Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/set-up-and-use-e-documents",
+          "quote": "GST e-invoicing (IRN) now supports RCM self-invoices with response import, QR code display"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/working-with-value-added-tax-vat",
+          "quote": "GST e-invoicing (IRN) not supported for RCM self-invoices for Indian localization compliance"
         }
       ]
     },
@@ -22773,14 +22831,14 @@
     "change/bcapps/9602": {
       "kind": "change",
       "key": "change/bcapps/9602",
-      "hash": "d12eceb56ea553c3f6a7ce4a0480a88623878fba5b63ed430107fc7d013b32a5",
+      "hash": "504ce35828e5549c5f435d763984e06fd21bb89853a0eba45c1e474952a285e4",
       "title": "#9602 User experience for adding attribute in item categories is wrong",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:17.032Z",
+      "at": "2026-12-27T00:42:45.478Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "The user experience for adding attributes to item categories was corrected by modifying the item category attributes page"
+          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
+          "quote": "Item Category Attributes page reworked with code removed overall"
         }
       ]
     },
@@ -22879,14 +22937,14 @@
     "change/bcapps/9631": {
       "kind": "change",
       "key": "change/bcapps/9631",
-      "hash": "63edcd5004e32747ce6d9f86cd65d25facb6afe86b35340dc1a4c13247df3dfb",
+      "hash": "c060fea0b91a6d470d73012ba053cc3e8d6fb93f863b6d829d2ac74a1d6ced13",
       "title": "#9631  [Main]- \"Filter by Attribute\" action does not apply the filter under specific circumstances",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:21.026Z",
+      "at": "2026-12-27T00:42:45.478Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "The 'Filter by Attribute' action on the Item List page now preserves user-applied filters"
+          "quote": "Filter by Attribute action on the Item List page now preserves user-applied filters"
         }
       ]
     },
@@ -23018,16 +23076,11 @@
     "change/bcapps/9651": {
       "kind": "change",
       "key": "change/bcapps/9651",
-      "hash": "fdff9c710cbf879456b56c88b5d014b93cf68223954538d279e7498a8cd62e10",
+      "hash": "f35d9b6433141facac055bfda3bdd24c2ec0b22388eb3414ae9fb99746da0b75",
       "title": "#9651 [Extensibility Request] issue 30352: add SkipNewExpirationDateCheck to OnCheckExpirationDateOnAfterCalcSumLot",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:18.513Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "add SkipNewExpirationDateCheck to OnCheckExpirationDateOnAfterCalcSumLot"
-        }
-      ]
+      "at": "2026-12-27T00:42:45.478Z",
+      "matches": []
     },
     "change/bcapps/9652": {
       "kind": "change",
@@ -23292,14 +23345,14 @@
     "change/bcapps/9705": {
       "kind": "change",
       "key": "change/bcapps/9705",
-      "hash": "3973a3108e5c1d4db4dc3d916db1f95538b2bf508ecfcb0faaf221ad9fe7c26c",
+      "hash": "a2957c1f6e027f548c8490bac56c4514755f15edb4595b528a4c3a25e55c9ef5",
       "title": "#9705 [master] Transfer Order header deletion blocked by reserved quantity — inconsistent with line deletion and all other document types",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:21.026Z",
+      "at": "2026-12-27T00:42:45.478Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "Transfer order headers can now be deleted despite having reserved quantities"
+          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
+          "quote": "Transfer order header deletion is now allowed when reserved quantities exist"
         }
       ]
     },
@@ -23528,14 +23581,14 @@
     "change/bcapps/9745": {
       "kind": "change",
       "key": "change/bcapps/9745",
-      "hash": "a2c9f1c06a8878ec20086ff3570f88fc7b060dddad0c173036065d28c5c188cb",
+      "hash": "b35bd1ac5665b2e085effb6732f585c1947bbe7345f2401fe34ce7e51cccf1d2",
       "title": "#9745 [main] Implement item variant caching in calculate inventory",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:21.026Z",
+      "at": "2026-12-27T00:42:45.478Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "The Calculate Inventory report now caches item variant information to reduce redundant database lookups"
+          "quote": "Calculate Inventory report now caches item variant information"
         }
       ]
     },
@@ -23607,16 +23660,11 @@
     "change/bcapps/9754": {
       "kind": "change",
       "key": "change/bcapps/9754",
-      "hash": "222334801484e74de893c41d1b2d7c054a5108258c25f4ec776d08b0aa3e1f9c",
+      "hash": "e50b7eb8267a0b4f6dd6ff7514349a8e3fb0fde8836f626e465ad9c2e13ed654",
       "title": "#9754 [Extensibility Request] issue 30380: add OnSplitPostedWhseReceiptLineOnNotFindWhseItemEntryRelation event",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:23.662Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "Item Tracking Management, allowing extensions to customize the handling of posted warehouse receipt lines"
-        }
-      ]
+      "at": "2026-12-27T00:42:45.478Z",
+      "matches": []
     },
     "change/bcapps/9772": {
       "kind": "change",
@@ -23635,14 +23683,14 @@
     "change/bcapps/9774": {
       "kind": "change",
       "key": "change/bcapps/9774",
-      "hash": "94afc6eef604ca5b8202780a43ebfb8df9844296cf8bec21cc5be87360db566f",
+      "hash": "49a3589af8223849bad8fa5c92710a488fc6c2f683ba4266761920cd5230f95f",
       "title": "#9774 [Extensibility Request] issue 30378: add OnItemVariantOnAfterGetRecordOnBeforePrintOnlyIfSalesCheck event in Item Sales Statistics report",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:23.662Z",
+      "at": "2026-12-27T00:42:43.978Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/inventory/inventory-analytics/built-in-inventory-and-warehouse-reports",
-          "quote": "Item Sales Statistics report when \"Only Items with Sales\" and \"Breakdown By Variant\" are both enabled"
+          "quote": "Item Sales Statistics report when \"Only Items with Sales\" and \"Breakdown By Variant\""
         }
       ]
     },
@@ -23677,14 +23725,14 @@
     "change/bcapps/9777": {
       "kind": "change",
       "key": "change/bcapps/9777",
-      "hash": "82e652069388eab043b596dde93fc5b041e05ba26c1511c3b88f080c1b6277ce",
+      "hash": "2c23f5d8127fa6aa0574629e79ca1fcd88934caf3e4fd412fcbf22f43c32a5c2",
       "title": "#9777 [Extensibility Request] issue 30377: add OnBeforePrintOnlyIfSalesCheck event in Item Sales Statistics report",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:23.662Z",
+      "at": "2026-12-27T00:42:43.978Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/inventory/inventory-analytics/built-in-inventory-and-warehouse-reports",
-          "quote": "Item Sales Statistics report now exposes an integration event that allows extensions to override the skip decision"
+          "quote": "Item Sales Statistics report now exposes an integration event that allows"
         }
       ]
     },
@@ -23760,14 +23808,14 @@
     "change/bcapps/9788": {
       "kind": "change",
       "key": "change/bcapps/9788",
-      "hash": "eef8dbc2c7d550bf3cafd9df0180bdc24d2a797b1a475da9dd7f3d581bdda01c",
+      "hash": "7fd14ee552f8a07efb01fcdd4e3e049d00c23c0dfbd830238a9c83a6ea26ac0d",
       "title": "#9788 [Master]-Incorrect Reservation Split Generated After Replanning a Replenishment Production Order Created by MRP Planning Run",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:23.662Z",
+      "at": "2026-12-27T00:42:43.978Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "replanning production orders with multiple component lines using the same item"
+          "quote": "replanning production orders with multiple component lines using the same"
         }
       ]
     },
@@ -23870,14 +23918,14 @@
     "change/bcapps/9810": {
       "kind": "change",
       "key": "change/bcapps/9810",
-      "hash": "f1276efee05110a46b9ec8aa096c8f5f1328df6908b6f86b7364803dd8a5bb90",
+      "hash": "80d495985a73f96678c68ee4e700557a51c117b716f683538b1835b88d880f72",
       "title": "#9810 [master]-Edit in Excel fails with false duplicate error when creating new Item Variants",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:23.662Z",
+      "at": "2026-12-27T00:42:43.978Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "Item Variants page no longer fails with a false duplicate key error when creating new variants"
+          "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
+          "quote": "Item Variants page no longer fails with a false duplicate"
         }
       ]
     },
@@ -24032,14 +24080,14 @@
     "change/bcapps/9864": {
       "kind": "change",
       "key": "change/bcapps/9864",
-      "hash": "04689dab5099ef415f03807660d0653cfa2174a4d152973108c5b8477ea54497",
+      "hash": "e3a0cfdb2b48e33507661b9e87ce5e73b593935c31f3c3023e4ec9c13e1ba927",
       "title": "#9864 [Extensibility Request] issue 29078: Add OnBeforeTestTransferLine event",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:18.513Z",
+      "at": "2026-12-27T00:42:43.978Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "An OnBeforeTestTransferLine integration event was added to the TestTransferLine"
+          "quote": "OnBeforeTestTransferLine integration event was added to the TestTransferLine"
         }
       ]
     },
@@ -24213,14 +24261,14 @@
     "change/bcapps/9898": {
       "kind": "change",
       "key": "change/bcapps/9898",
-      "hash": "19d60cfbde50a78e678bea63004778c366a5a4b28c92b5b956bf926044e75789",
+      "hash": "e1e10be5b9e0493e62e5053daf4c72cbc2c50e71a306b835d1bcbb5695588afd",
       "title": "#9898 [Main]-The Reservation Entry does not exist error when creating a Purchase Order from a Sales Order",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:18.513Z",
+      "at": "2026-12-27T00:42:43.978Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "Reservation Entry does not exist error when creating a Purchase Order from a Sales Order"
+          "quote": "creating a Purchase Order from a Sales Order. The earlier change"
         }
       ]
     },
@@ -24320,10 +24368,10 @@
     "change/bcapps/9933": {
       "kind": "change",
       "key": "change/bcapps/9933",
-      "hash": "a498aaaf2f38da0749c9752ea7399ca1ec71847a2ea1288d33eccc8dc23f6443",
+      "hash": "44ec7e77df6f374d3ef3eae559139fc5f694f5181191276a5b546ad78f847c98",
       "title": "#9933 [MAIN]-Fix-Bug 644909 Cant modify Item Template after Item deletion",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:18.513Z",
+      "at": "2026-12-27T00:42:49.157Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
@@ -24541,14 +24589,14 @@
     "change/bcapps/9961": {
       "kind": "change",
       "key": "change/bcapps/9961",
-      "hash": "028cf17a6ea82c5ed728e2bb43cb837ec3fa81bcea8147227256d1499ddcac82",
+      "hash": "db902bec0aff13c9b54e48063913c45b16236f07da989fa0100dd301badb6cbf",
       "title": "#9961 [Extensibility Request] issue 30381: expose page sender to filter subscribers",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:25.352Z",
+      "at": "2026-12-27T00:42:49.157Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "Item Availability by BOM Level page"
+          "quote": "Extensions can now receive the page sender parameter in the OnRefreshPageOnAfterSetItemFilters event"
         }
       ]
     },
@@ -24569,16 +24617,11 @@
     "change/bcapps/9963": {
       "kind": "change",
       "key": "change/bcapps/9963",
-      "hash": "88bb0209c2947303e53411b295f877b4ce55a180bcea5251852671a3c21ecfae",
+      "hash": "d6c196bdca9e52dc52caf3315c20fd804cf1a56f98897fb4fea6048674ec5843",
       "title": "#9963 [Extensibility Request] issue 30384: expose planning suggestions variable",
       "source": "bcapps-prs",
-      "at": "2026-10-07T16:27:25.352Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "Item Availability by Event page is now accessible"
-        }
-      ]
+      "at": "2026-12-27T00:42:49.157Z",
+      "matches": []
     },
     "change/bcapps/9964": {
       "kind": "change",
@@ -24652,14 +24695,14 @@
     "change/bcapps/9982": {
       "kind": "change",
       "key": "change/bcapps/9982",
-      "hash": "c78a5d41392acd466700ce5979d1876cbc5c466e85313f0c7ed59c2db3463fc7",
+      "hash": "259a649a4639a51fa1c195ed9dedf90dbb9941d67314f3292d566d602973dcc0",
       "title": "#9982 [Main] Item tracking validation when lot numbers are assigned concerns the warehouse pick level rather than at the sales order levelInitial Commit",
       "source": "bcapps-prs",
-      "at": "2026-10-08T06:25:18.513Z",
+      "at": "2026-12-27T00:42:49.157Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "item tracking validation for assigned lot numbers was evaluated at the warehouse pick level"
+          "quote": "Item tracking validation for assigned lot numbers was evaluated at the warehouse pick level"
         }
       ]
     },
@@ -25581,14 +25624,22 @@
     "change/bcquality/192": {
       "kind": "change",
       "key": "change/bcquality/192",
-      "hash": "7539178a9a1a84b659a2481c0bc01868125fdfd4992423afd126d9ce5b3c017d",
+      "hash": "d05a42c66f3c6974fe2c87ddfccdb117368fe98c7fd578a80d481e48d7d5ee2f",
       "title": "#192 Add SCM functional knowledge domain",
       "source": "bcquality-prs",
-      "at": "2026-10-08T06:25:18.513Z",
+      "at": "2026-12-27T00:42:49.157Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-supply-planning",
-          "quote": "SCM functional knowledge domain added with nine scoped rules"
+          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
+          "quote": "SCM functional knowledge domain added with nine scoped rules and self-contained AL code"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-warehouse-management",
+          "quote": "covering item posting, reservations, warehouse adjustments, and requisition workflows"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/planning",
+          "quote": "available-to-promise and requisition action messages"
         }
       ]
     },
@@ -27298,14 +27349,18 @@
     "post/aardvarklabs-blog/2678": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/2678",
-      "hash": "d990a618c0344d048d1980a7570e749dc315b86b920135c6f350323170d11911",
+      "hash": "f306f3f93c3595209925e50579eb5007b9dccf2858d8ddf3f95b0ec537563a8c",
       "title": "Understanding AL Development: The Type Helper Code Unit",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-30T00:44:44.043Z",
+      "at": "2026-12-27T00:43:03.846Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/system-and-application-reference-documen",
-          "quote": "Type Helper sits in the System.Reflection namespace and has 74 active procedures"
+          "quote": "Type Helper code unit is a utility in Business Central's System.Reflection namespace"
+        },
+        {
+          "topic": "topic/dev-itpro/integration/web-services/apis",
+          "quote": "API handling and advanced AL development scenarios. Helper codeunits package reusable logic"
         }
       ],
       "second": {
@@ -27406,14 +27461,14 @@
     "post/aardvarklabs-blog/2812": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/2812",
-      "hash": "c39a2745266883aae39325a02cb843c7622d207d27d2fa7a9abc20c641c60fb5",
+      "hash": "53f4934322a71ac90f2a437abd53270f7e5c1ff9addb3d47ca3b22ec5818e6cf",
       "title": "Advanced JSON Management for Business Central Developers",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-30T00:44:44.043Z",
+      "at": "2026-12-27T00:43:00.777Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/calling-external-services",
-          "quote": "JSON Management provides a comprehensive toolset for reading, writing, and converting JSON"
+          "quote": "reading, writing, and converting JSON in Business Central AL code"
         }
       ],
       "second": {
@@ -27633,11 +27688,16 @@
     "post/aardvarklabs-blog/3032": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/3032",
-      "hash": "475e6f6a2c2d40fe5f8d3307a734151d23832e26108452da4f5dd374ba4ade68",
+      "hash": "a817669ce76e1f70071e0bb5502d49dc2ebcff8dacd2c361d36526233078a532",
       "title": "Using AI to Simplify Complex Documentation and Design Tasks",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-30T00:44:44.043Z",
-      "matches": [],
+      "at": "2026-12-27T00:43:00.777Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development",
+          "quote": "using Microsoft 365 Copilot with Notebooks to parse supplier requirements"
+        }
+      ],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
         "dropped": [
@@ -27778,14 +27838,14 @@
     "post/aardvarklabs-blog/3214": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/3214",
-      "hash": "fecc63e0187e92da51c38b4bde7de1e73634a5e7cb9c599d1174016db83bcebe",
+      "hash": "8b568001e32a7c66617eb7a77c543dffa3b8ae1195eed2a4737c8a4eae9a5b54",
       "title": "Streamline AL Development Using Copilot Code Review",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-17T00:55:52.111Z",
+      "at": "2026-12-27T00:43:00.777Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
-          "quote": "GitHub's Copilot Code Review feature can assist with AL code reviews by checking code"
+          "quote": "assist with AL code reviews by checking code against detailed standards"
         }
       ],
       "second": {
@@ -27893,14 +27953,14 @@
     "post/aardvarklabs-blog/3388": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/3388",
-      "hash": "e3f629c1c1435ebe683f13fd3b2430382ef84599d992836cb39dd0271ffbccc9",
+      "hash": "73322174455ccfc8117e32196ebd767cfd15ec4d5a239da0c6f5e13454d2d99c",
       "title": "My 2026 Tradeshow Schedule and Highlights",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-17T00:55:52.111Z",
+      "at": "2026-12-27T00:43:00.777Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "Multiple sessions cover building AI-powered extensions using Azure AI and LLMs integrated with Business Central"
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "building AI-powered extensions using Azure AI and LLMs integrated"
         }
       ],
       "second": {
@@ -27971,14 +28031,14 @@
     "post/aardvarklabs-blog/3564": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/3564",
-      "hash": "6e75b1d333dd4bae00b778020fcd09b70ea7462e0a528266017ac7b24b396f1e",
+      "hash": "f900ad469ae547e168a273f606d863fcf9d0fd459a85c121c14429481c1ff4a3",
       "title": "Boost Business Central Development with Skills in Visual Studio Code",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-17T00:55:52.354Z",
+      "at": "2026-12-27T00:43:00.777Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "Skills in Visual Studio Code enable developers to create advanced, repeatable prompts for Business Central AL development"
+          "quote": "Skills in Visual Studio Code enable developers to create advanced repeatable prompts"
         }
       ],
       "second": {
@@ -28062,16 +28122,11 @@
     "post/aardvarklabs-blog/3706": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/3706",
-      "hash": "2e7017d730779c6125cb0ce4b39b7ded174e446ef6ff66d46b818a7feec16cd1",
+      "hash": "9ca9ea3f17946b330506d3f7982f032b0d6e19f98286bf9d7dc45450ab38c0a6",
       "title": "Troubleshooting AL Extension in VS Code: Phantom Errors",
       "source": "aardvarklabs-blog",
-      "at": "2026-10-22T01:10:10.520Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client",
-          "quote": "Troubleshooting AL Extension in VS Code: Phantom Errors"
-        }
-      ],
+      "at": "2026-12-27T00:43:00.777Z",
+      "matches": [],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
         "dropped": [
@@ -28379,10 +28434,10 @@
     "post/aardvarklabs-blog/4198": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/4198",
-      "hash": "8067f01978c6a5b9b7808757f5c3f217ddde439cf5d10c17b1028068a0747cf7",
+      "hash": "6b4087b24bff0f754648cb67179eaf85c06b72c49ef1e0574b1a6e9b3d82565b",
       "title": "Boosting Software Development with AI: Manage Your Agents",
       "source": "aardvarklabs-blog",
-      "at": "2026-12-01T01:05:25.612Z",
+      "at": "2026-12-27T00:43:01.544Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
@@ -28425,11 +28480,16 @@
     "post/bccaptain-com-au/https://bccaptain.com.au/2026/04/27/im-back-and-its-going-to-be-a-busy-few-months/": {
       "kind": "post",
       "key": "post/bccaptain-com-au/https://bccaptain.com.au/2026/04/27/im-back-and-its-going-to-be-a-busy-few-months/",
-      "hash": "213d9dbce9fdc6a71bfd9a0969befe9a610f9b461e5e378e2be1feead73cc844",
+      "hash": "874d15579476c416bed014d7bc73988f727af23feb73c3739112e6909fedecab",
       "title": "I’m back – and it’s going to be a busy few months!",
       "source": "bccaptain-com-au",
-      "at": "2026-11-17T00:55:52.354Z",
-      "matches": [],
+      "at": "2026-12-27T00:43:01.544Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "Agent Playground capabilities for rapid prototyping using natural language"
+        }
+      ],
       "second": {
         "at": "2026-10-31T01:01:09.675Z",
         "dropped": [
@@ -29195,16 +29255,11 @@
     "post/demiliani-com/12368": {
       "kind": "post",
       "key": "post/demiliani-com/12368",
-      "hash": "75c503dcd36fb3137ed3461678ca43840b65ad8d5c857486bc66084adf7e9822",
+      "hash": "6b46d2a981ff4f4fecc2a3f4ff5bee5a2d49ba0a2ce3d2123776ecb11439acf1",
       "title": "Vibe coding: yes or no?",
       "source": "demiliani-com",
-      "at": "2026-11-17T00:55:52.354Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices",
-          "quote": "ai-assisted coding; developer skills; code quality; llm tools"
-        }
-      ],
+      "at": "2026-12-27T00:43:01.544Z",
+      "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -29218,10 +29273,10 @@
     "post/demiliani-com/12412": {
       "kind": "post",
       "key": "post/demiliani-com/12412",
-      "hash": "813d5d642a92a6ffc0db63d71ae9065f06b72c4802aaf5dd2719b693f1912af9",
+      "hash": "12548e9da03959fba524ebf4aeb5d79452957ef67a46e0b38f90e3cab73353f6",
       "title": "Visual Studio Code and autodiscovery of MCP servers: better to stay in control.",
       "source": "demiliani-com",
-      "at": "2026-11-30T00:44:44.043Z",
+      "at": "2026-12-27T00:43:01.544Z",
       "matches": [],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
@@ -29776,16 +29831,20 @@
     "post/demiliani-com/13512": {
       "kind": "post",
       "key": "post/demiliani-com/13512",
-      "hash": "d4de53ff1d4f62bf33668ed3075b0ff24d891f77b6c8832346eecb7c8de3417c",
+      "hash": "1b77251c2a4f144bc213824356181b03d7dee632bcc3d83f79a6a48d942cb5d5",
       "title": "Dynamics 365 Business Central: using the standalone MCP Server provided as part of the AL Development Tools.",
       "source": "demiliani-com",
-      "at": "2026-12-11T01:04:26.738Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
-          "quote": "AI agents can use to invoke AL development tools"
-        }
-      ]
+      "at": "2026-12-27T00:43:01.544Z",
+      "matches": [],
+      "second": {
+        "at": "2026-12-27T00:42:33.301Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+            "reason": "About an MCP server for AI coding assistants, not about coding Business Central agents."
+          }
+        ]
+      }
     },
     "post/demiliani-com/13541": {
       "kind": "post",
@@ -29830,14 +29889,18 @@
     "post/demiliani-com/13588": {
       "kind": "post",
       "key": "post/demiliani-com/13588",
-      "hash": "c3c2fe516326bd9c739803299f7e8df72facd5187245d53fa3815354896fccf3",
+      "hash": "5148e4abfc695617333021c11735ebb63659a110bbc12b8babe511b7ab77cfc1",
       "title": "Dynamics 365 Business Central: new strict URI validation in AL Http Client",
       "source": "demiliani-com",
-      "at": "2026-11-30T00:44:44.043Z",
+      "at": "2026-12-27T00:43:01.544Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/calling-external-services",
-          "quote": "stricter URI validation in AL HttpClient to prevent Server-Side Request Forgery attacks"
+          "quote": "stricter URI validation in AL HttpClient to prevent Server-Side Request Forgery"
+        },
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/security",
+          "quote": "SSRF protection is mandatory in cloud/SaaS environments with no bypass options"
         }
       ],
       "second": {
@@ -49073,10 +49136,10 @@
     "video/-vCiEloR61U": {
       "kind": "video",
       "key": "video/-vCiEloR61U",
-      "hash": "7cbf4b417c93bda38e77dae2737e6dbf2ba25d499093093c6fe9f524f69c11b5",
+      "hash": "0e1868ac04ed8f62a047688431cca39ca5dac0a7034d1be5f9e6e55b23b9c3c8",
       "title": "Business Central 29: New ModuleInfo Properties Explained",
       "source": "yt-saurav",
-      "at": "2026-10-21T00:47:40.249Z",
+      "at": "2026-12-27T00:42:49.567Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T00:47:08.245Z",
@@ -49598,16 +49661,11 @@
     "video/2Zz55J8rt8I": {
       "kind": "video",
       "key": "video/2Zz55J8rt8I",
-      "hash": "2b255acdd1c24684dabb39c92c909dddcb963742a4e8329ef0682b167cef2264",
+      "hash": "fcbb5d9bb8e23f3b2e59288d8d5129148e9d90678b5f817725dfd2f5fdd7ca95",
       "title": "Use Teaching Tips to Educate and Guide Users",
       "source": "yt-microsoft",
-      "at": "2026-10-25T17:01:02.391Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/development-and-administration/customize-business-central",
-          "quote": "Use Teaching Tips to Educate and Guide Users"
-        }
-      ],
+      "at": "2026-12-27T00:42:49.567Z",
+      "matches": [],
       "second": {
         "at": "2026-10-25T17:00:53.705Z",
         "dropped": [
@@ -50250,16 +50308,11 @@
     "video/6SyNNeHQDUo": {
       "kind": "video",
       "key": "video/6SyNNeHQDUo",
-      "hash": "f0b8fb96da94959fcf20856079e472253a0fd0b2d8b6cbacdf675a8210898035",
+      "hash": "e3482b425714d99c17bb52eb5549f488d1aeb1dbe556533c4327ef421b12bb5f",
       "title": "What's New: Co-Development Initiative (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-30T00:44:41.438Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/development-and-administration/customize-business-central",
-          "quote": "co-development; community contributions; github collaboration; copilot features; setup improvements"
-        }
-      ],
+      "at": "2026-12-27T00:42:49.567Z",
+      "matches": [],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
         "dropped": [
@@ -50488,11 +50541,16 @@
     "video/8037fdtrU1o": {
       "kind": "video",
       "key": "video/8037fdtrU1o",
-      "hash": "0f2c53566a1280cc32adf55a139900618dcd6ba5848254d9d3884b3ef732135a",
+      "hash": "bd68ca29f1e9b21ef56206b7671fda3b8dce255f6a65fb20f1bf3a2111ae0f93",
       "title": "What's New: Contoso Demo Tool (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-22T01:10:02.837Z",
-      "matches": [],
+      "at": "2026-12-27T00:42:49.567Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/implement-business-central-online/prepare-business-central/setup-with-configuration-packages",
+          "quote": "Code-based demo data definition Translation support in demo data"
+        }
+      ],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
         "dropped": [
@@ -50654,14 +50712,14 @@
     "video/8t3WaWh7K9Y": {
       "kind": "video",
       "key": "video/8t3WaWh7K9Y",
-      "hash": "394c2c33d671a56a694b8f4543ded0aa533ceeade80d54e3d9054cbc2bf37c23",
+      "hash": "574afc86b5c1ed3d684ad6a07eb09e8d33ee56bf53bac8a635b957f8060c01a4",
       "title": "What's New in AL: Easy Access to Source Code with Open In VS Code and GitHub Projects (2024)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T00:47:40.249Z",
+      "at": "2026-12-27T00:42:49.567Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/development-environment/other-tools",
-          "quote": "AL-Go for GitHub automatic population of source control details"
+          "topic": "topic/dev-itpro/development/development-environment/working-with-apps",
+          "quote": "Open In VS Code action on extension management page Source Control Details"
         }
       ],
       "second": {
@@ -50775,16 +50833,11 @@
     "video/9CW5mydS9Vs": {
       "kind": "video",
       "key": "video/9CW5mydS9Vs",
-      "hash": "690dc16b8ea38dd7034e14b9ce913e7bfbf9e131af5ab410b7a2660a5ab998e9",
+      "hash": "7dc7a695a8b054496a7711756a2f46f0e6c1247976e5768070f5ded7a200c17e",
       "title": "Microsoft presents: Tests, dependencies, runners and evals for BC applications",
       "source": "yt-mibuso",
-      "at": "2026-11-17T00:55:50.683Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
-          "quote": "deterministic testing; propagated dependencies; application test library"
-        }
-      ],
+      "at": "2026-12-27T00:42:49.567Z",
+      "matches": [],
       "second": {
         "at": "2026-11-17T00:55:17.171Z",
         "dropped": [
@@ -50907,18 +50960,14 @@
     "video/9zQZHfXK-PQ": {
       "kind": "video",
       "key": "video/9zQZHfXK-PQ",
-      "hash": "b7f21fd4306dffe611cf53647defc613214cba987f3e11497d83a9d91e18a08b",
+      "hash": "cb8838f490722c3c279daaf549300b41c31220e1d5d069e4d4eb34277716a77a",
       "title": "From Code to Docs: Using GitHub Copilot to Automate Business Central Documentation",
       "source": "yt-mibuso",
-      "at": "2026-11-30T00:44:41.438Z",
+      "at": "2026-12-27T00:42:50.268Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
           "quote": "Using GitHub Copilot to Automate Business Central Documentation"
-        },
-        {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "AI agents with specification context; Agent framework"
         }
       ],
       "second": {
@@ -50993,16 +51042,11 @@
     "video/a8W1x0xwkv4": {
       "kind": "video",
       "key": "video/a8W1x0xwkv4",
-      "hash": "6fc696eb5f59d4a605549b4509194d2191712ee5c6df18383e03fe07df142c68",
+      "hash": "4715045d5bac9f22b073c6385472f8120a7f1e145c5f90e7d2b91be151c31f90",
       "title": "... but can it play DOOM? (In Business Central)",
       "source": "yt-hougaard",
-      "at": "2026-10-22T01:10:02.837Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language",
-          "quote": "AL development; user control host; typescript; webgl rendering; javascript interop"
-        }
-      ],
+      "at": "2026-12-27T00:42:55.289Z",
+      "matches": [],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
         "dropped": [
@@ -51034,10 +51078,10 @@
     "video/ADXkUFI_VWI": {
       "kind": "video",
       "key": "video/ADXkUFI_VWI",
-      "hash": "58e2153968a86766075afb3de49d80a7114013106eacfe52d2ca6291777aa2c9",
+      "hash": "4ddc31dee4aa73f8fc73691f8bda4d329e56fa0681867732e506935aa0c69390",
       "title": "Business Central Under the Hood episode 2: The Inner Workings of The AL Compiler",
       "source": "yt-microsoft",
-      "at": "2026-11-30T00:44:41.438Z",
+      "at": "2026-12-27T00:42:50.268Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T00:47:08.245Z",
@@ -51522,14 +51566,18 @@
     "video/bvGdaxC3sq8": {
       "kind": "video",
       "key": "video/bvGdaxC3sq8",
-      "hash": "2307641861581f42f3ecf95692e0e6c0c9191b3d0a546b6c43b7cc094064d718",
+      "hash": "a8c04afd94477314777cd13f17c4ea2268fb94b10902f136bbd5867a61f0ae83",
       "title": "Introducing: Contoso Demo Tool (2023 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-22T01:10:03.402Z",
+      "at": "2026-12-27T00:42:55.289Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration",
-          "quote": "demo data; contoso; demo modules; rapid start package"
+          "topic": "topic/business-central/business-functionality/company-hub",
+          "quote": "On-demand demo data creation; Enhanced company creation wizard"
+        },
+        {
+          "topic": "topic/dev-itpro/implement-business-central-online/prepare-business-central/setup-with-configuration-packages",
+          "quote": "Demo modules; rapid start package; module dependencies; data layers"
         }
       ],
       "second": {
@@ -51762,10 +51810,10 @@
     "video/Ccmzcoqzox0": {
       "kind": "video",
       "key": "video/Ccmzcoqzox0",
-      "hash": "7456b2be69d1a1785e938cd73e27b7ccf1cc3a545f80bddc9f6221bf2b473631",
+      "hash": "6dc4b064edacd3029ff9dd8d8426c23a0ad56bfd5ed6fd6e8f409a406a9381c3",
       "title": "Mavericks of Business Central: Different career paths & opportunities",
       "source": "yt-microsoft",
-      "at": "2026-10-21T00:47:40.249Z",
+      "at": "2026-12-27T00:42:50.268Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T00:47:08.245Z",
@@ -51985,10 +52033,10 @@
     "video/D_Lur52IrIg": {
       "kind": "video",
       "key": "video/D_Lur52IrIg",
-      "hash": "e8f07308c22af420bc5fd49f03be51fad685a92e5e4bfa45c81972ca58ec83ca",
+      "hash": "6f330e639b5ed25d12e81e4fc74a74eebcad8e1007c6c9132da3bb33aacfec8a",
       "title": "What's new in AL and Tools (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-30T00:44:41.438Z",
+      "at": "2026-12-27T00:42:50.268Z",
       "matches": [],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
@@ -52102,10 +52150,10 @@
     "video/d8SZ81uxj_k": {
       "kind": "video",
       "key": "video/d8SZ81uxj_k",
-      "hash": "cd8f5af195e7ab980e003d922f73f6e22fa014bbb5c283335d7f9149c1cf6636",
+      "hash": "3058d1fb3e562851f529e8bc8c667c4633d17e87cbbe4835dfa0a8c157c5c5cd",
       "title": "290928  -  You Are the Art :  Notes from Six Years of Becoming a Speaker",
       "source": "yt-areopa",
-      "at": "2026-11-17T00:55:46.777Z",
+      "at": "2026-12-27T00:42:55.289Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -52274,16 +52322,11 @@
     "video/dUpixjiNaGY": {
       "kind": "video",
       "key": "video/dUpixjiNaGY",
-      "hash": "2680235ea4ab862903fbefadbcb0a8757b067776f959944861e59afe48729812",
+      "hash": "ac3e3ad2378bc89cd3fd131c80201ff42db4157b4e23123b1dd952090c3f7923",
       "title": "Preview Images Directly in Business Central Web Client",
       "source": "yt-saurav",
-      "at": "2026-10-21T09:19:14.677Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/language-elements/methods",
-          "quote": "File View From Stream Method"
-        }
-      ],
+      "at": "2026-12-27T00:42:55.289Z",
+      "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -52347,14 +52390,14 @@
     "video/e4S2LXKAARs": {
       "kind": "video",
       "key": "video/e4S2LXKAARs",
-      "hash": "01444c363f837e78530fa446e462595b154b27391c517c69ef82120df2b4692a",
+      "hash": "e784f55627dba144b8e3dff79bea195bdec71faf0ee7e053a5f7634f88332770",
       "title": "20251208 - You don't have to make Test Plans anymore...",
       "source": "yt-areopa",
-      "at": "2026-11-17T00:55:46.777Z",
+      "at": "2026-12-27T00:42:54.944Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "AI-assisted test plan generation; MCP integration for test planning in Visual Studio Code"
+          "quote": "AI-assisted test plan generation; Test plan methodology; User scenario classification"
         }
       ],
       "second": {
@@ -52402,11 +52445,16 @@
     "video/ecYXnXULijI": {
       "kind": "video",
       "key": "video/ecYXnXULijI",
-      "hash": "bc268b6e6e569cd551b73d006beb16b94831490d03937bb70d767485a30eb402",
+      "hash": "37f5942c3cf1d189cb5e31a8000434a4e5d06f05049031ebb108a7f86781d1d0",
       "title": "Let's Build a Plug & Play Claude Code Setup for AL Development - The Business Central Coding Stream",
       "source": "yt-stefanmaron",
-      "at": "2026-11-21T00:53:42.051Z",
-      "matches": [],
+      "at": "2026-12-27T00:42:54.944Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "Claude agent sub-agent task delegation; Interactive Claude prompting within sessions"
+        }
+      ],
       "second": {
         "at": "2026-11-21T00:53:10.328Z",
         "dropped": [
@@ -53050,14 +53098,14 @@
     "video/gd2TycVywv4": {
       "kind": "video",
       "key": "video/gd2TycVywv4",
-      "hash": "c13d27e23ba440b265c0e756cabde8f804d0c6df9610a3fa135c26faf8c3593a",
+      "hash": "1638e67468f00ec6a823799a65fe669dc65c45fd90274ebbe9ae47849976fde3",
       "title": "20260326 - From AI Novice to Agentic Thinking For the CAL Brained",
       "source": "yt-areopa",
-      "at": "2026-11-17T00:55:46.777Z",
+      "at": "2026-12-27T00:42:54.944Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "AI-assisted development with GitHub Copilot; Agentic development mindset shift"
+          "quote": "AI-assisted development with GitHub Copilot; Agentic code testing requirements"
         }
       ],
       "second": {
@@ -53109,16 +53157,11 @@
     "video/gGgIx5EOXTE": {
       "kind": "video",
       "key": "video/gGgIx5EOXTE",
-      "hash": "7c665b34e4e1dba51ad35b8088007ede8ef82067b9f7060cd553f7bb536dd2c9",
+      "hash": "3883f60f2f8ed574df6c39eb3b6a98890fcf7b56c8166272b82edff3cdf9294f",
       "title": "How I reduced my on-prem pipeline from 138 to 17 builds of Business Central",
       "source": "yt-hougaard",
-      "at": "2026-12-01T01:05:25.612Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
-          "quote": "on-prem; runtime apps; emit version; pipeline optimization"
-        }
-      ],
+      "at": "2026-12-27T00:42:54.944Z",
+      "matches": [],
       "second": {
         "at": "2026-12-01T01:05:11.077Z",
         "dropped": [
@@ -53472,16 +53515,11 @@
     "video/Hdp4KbbGpQA": {
       "kind": "video",
       "key": "video/Hdp4KbbGpQA",
-      "hash": "59483189c6971aa75eace606424372b059ef1eecb314cbe281c0e08c5c312940",
+      "hash": "15d05a4c1c02a65acaddb502b87fd6f031f6de38b3ab56010e78a70b32b82fb3",
       "title": "Business Central Under the Hood episode 15: BC-Bench: How we evaluate AI on AL tasks",
       "source": "yt-microsoft",
-      "at": "2026-11-17T00:55:50.683Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
-          "quote": "BC-Bench; AL2 MCP Server; Test Generation Category"
-        }
-      ],
+      "at": "2026-12-27T00:42:50.268Z",
+      "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -53603,14 +53641,14 @@
     "video/hNom9ZZuca0": {
       "kind": "video",
       "key": "video/hNom9ZZuca0",
-      "hash": "a0273f33cef1d52709f61a4a03d1f389a6b651bd69a95e4094ca8f06d2cf3e86",
+      "hash": "3dba0aacab8849ae51c4f9782144fb2eeef90bbf76ab73d631b8294b3010a18e",
       "title": "What's new: Testability Enhancements (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:19:31.866Z",
+      "at": "2026-12-27T00:42:54.944Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
-          "quote": "Data-driven Testing in AL"
+          "quote": "Data-driven Testing in AL; Test Handlers; Opt-in Test Handlers"
         }
       ],
       "second": {
@@ -53745,10 +53783,10 @@
     "video/HYqjpyHZ84Q": {
       "kind": "video",
       "key": "video/HYqjpyHZ84Q",
-      "hash": "6cbb88de62671fbbfdbc67341139889befeba964fc73ec2810cdeb7163f278d9",
+      "hash": "5eb9f55fecfa938b53c9c057ac67df6fd04f5713c0447981b56dac5abd3f3430",
       "title": "AL-Go for Github March Office Hour",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:19:12.920Z",
+      "at": "2026-12-27T00:42:50.268Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -53785,10 +53823,10 @@
     "video/i0gBrA1tx50": {
       "kind": "video",
       "key": "video/i0gBrA1tx50",
-      "hash": "977d6c2059ded4f2133dbf530f37500ce998e815338188ba91f930953c4cbfa8",
+      "hash": "5ca5ab96bb835caf42d31d0dc9df700aa5f51bfa739ad124eb52a04ffb3503b2",
       "title": "What’s new: ALGraph (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:19:31.866Z",
+      "at": "2026-12-27T00:42:54.944Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -53980,11 +54018,20 @@
     "video/Ir5BCNHgLm8": {
       "kind": "video",
       "key": "video/Ir5BCNHgLm8",
-      "hash": "2ef5790961fd9cb1ec8b6964821c8ef1d7abd44f92c82719d36c495c82269a49",
+      "hash": "ee11d2d0882fd18c82b3689db8a46eb5b1d6a167d413d17559fc58229de5fbc4",
       "title": "I Built an AI Course That Writes AL Code With You — Here's What It Looks Like",
       "source": "yt-bcmusings",
-      "at": "2026-11-17T00:55:50.502Z",
-      "matches": [],
+      "at": "2026-12-27T00:42:51.610Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai",
+          "quote": "Learn AL with Claude course; Claude AI pair programming assistant"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
+          "quote": "Claude integration; interactive course; reusable reference code library"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -54156,14 +54203,14 @@
     "video/jfvUkNa4gyg": {
       "kind": "video",
       "key": "video/jfvUkNa4gyg",
-      "hash": "e5db3db2dfaaae41022bfe4c35994bed336167a297fc17279c701fdc5013d8e0",
+      "hash": "ee059fdf0a23745cebffaec3976dc51d232746140afece3c5a648aeab724860c",
       "title": "AL Development using Claude Code - The Business Central Coding Stream",
       "source": "yt-stefanmaron",
-      "at": "2026-11-17T00:55:46.777Z",
+      "at": "2026-12-27T00:42:56.168Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "Agent-based development workflow; Agent-Driven Development Orchestration"
+          "quote": "AL Development using Claude Code - The Business Central Coding Stream. Topics: al development; cloud code; ai agents"
         }
       ],
       "second": {
@@ -54247,14 +54294,14 @@
     "video/JKsLjwSh0SQ": {
       "kind": "video",
       "key": "video/JKsLjwSh0SQ",
-      "hash": "dc4a5bde0f7fc02dc654327aacc1d5323ed83a8a54f26b89784e011cd3cec420",
+      "hash": "03855413325477d1585443f171d04b4872b945ec3ad002c755b0c6db5ddd8e77",
       "title": "What's New in AL: Dependency Publishing (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:19:12.920Z",
+      "at": "2026-12-27T00:42:51.610Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
-          "quote": "Dependency Publishing Options - Default"
+          "quote": "Dependency Publishing; Extension restore on failed deployment"
         }
       ],
       "second": {
@@ -54476,14 +54523,18 @@
     "video/K8nFVw5M-Po": {
       "kind": "video",
       "key": "video/K8nFVw5M-Po",
-      "hash": "643e82f9b7c66777f2e9786fd9b31974b5f48263bc3b7aad75966525d70bfa9f",
+      "hash": "25f6591d6978a8d4dbe984c0b697ee4720d756bfbac89d1119902dea610cff59",
       "title": "Business Central Under the Hood Special Edition: The Future of AL with Vibe Coding",
       "source": "yt-microsoft",
-      "at": "2026-11-17T00:55:50.502Z",
+      "at": "2026-12-27T00:42:51.610Z",
       "matches": [
         {
+          "topic": "topic/dev-itpro/integration-with-ai",
+          "quote": "ai-assisted development; agent mode; github copilot; specification-driven development"
+        },
+        {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "vibe coding; ai-assisted development; Model Context Protocol Integration"
+          "quote": "Model Context Protocol Integration; Business Central Documentation MCP Server; Custom MCP Servers"
         }
       ],
       "second": {
@@ -54708,16 +54759,11 @@
     "video/KkOr-hX0frQ": {
       "kind": "video",
       "key": "video/KkOr-hX0frQ",
-      "hash": "21495fac0da30ba1c92a54717b4323bc04d77b1ec8763cf2e4701be94760804f",
+      "hash": "1c9aa0535914f032194ac907c590584fd6eb703b2245d07e6c892ad3ddea5f36",
       "title": "How to Migrate Business Central Table Fields from Integer to BigInteger | Version 29 Preview",
       "source": "yt-saurav",
-      "at": "2026-10-21T09:19:12.920Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/defining-table-structures",
-          "quote": "Migrate Business Central Table Fields from Integer to BigInteger"
-        }
-      ],
+      "at": "2026-12-27T00:42:51.610Z",
+      "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -54749,14 +54795,14 @@
     "video/KN-X4gBu8nE": {
       "kind": "video",
       "key": "video/KN-X4gBu8nE",
-      "hash": "7cffcaaeca95e1db1fc856d1fbe143df6e424f1d66378da7272b92afeba50279",
+      "hash": "81a49c05fe7098d853bb378f304ef0102eb7682df3671b7d82f79350f4be3476",
       "title": "20261123  -  GitHub for Azure DevOps users",
       "source": "yt-areopa",
-      "at": "2026-11-30T00:44:41.438Z",
+      "at": "2026-12-27T00:42:51.610Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/get-started/altool",
-          "quote": "AL-Go for GitHub; GitHub workflows"
+          "topic": "topic/dev-itpro/development",
+          "quote": "GitHub Actions; AL-Go for GitHub; GitHub workflows"
         }
       ],
       "second": {
@@ -54910,10 +54956,10 @@
     "video/LaA6UNdkvso": {
       "kind": "video",
       "key": "video/LaA6UNdkvso",
-      "hash": "0ebaeae2b27ee9d148c876b16809df7a144585d113fe8f9027385f2482496d66",
+      "hash": "bd786a4e443b3e05e175f1e5c2766fa311071dabc203ddd6738dd4d8299249bd",
       "title": "Generate Mermaid.js Diagrams with AL Code (2026 Edition)",
       "source": "yt-hougaard",
-      "at": "2026-10-22T01:10:02.837Z",
+      "at": "2026-12-27T00:42:50.836Z",
       "matches": [],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
@@ -55006,14 +55052,14 @@
     "video/LDRziYUdlAg": {
       "kind": "video",
       "key": "video/LDRziYUdlAg",
-      "hash": "2fdc5b2c91655d527b4b28b5355dcd070bb994e51f77f0788ddf9e873ca42ca4",
+      "hash": "c600613215047abc8a713d1d2632d30930b4821c8be3064add34c917a00987e9",
       "title": "AL-Go for Github April Office Hour",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:19:11.898Z",
+      "at": "2026-12-27T00:42:51.610Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/development-environment/other-tools",
-          "quote": "AL-Go for Github April Office Hour"
+          "topic": "topic/dev-itpro/development",
+          "quote": "AL-Go for Github; page scripting visualizer; runtime package generation"
         }
       ],
       "second": {
@@ -55029,16 +55075,25 @@
     "video/LDzOda1IOnE": {
       "kind": "video",
       "key": "video/LDzOda1IOnE",
-      "hash": "68e5e51ca6c5bc6679ca48c524847a82d70a605282ffc4f293d8e8cb8577ea02",
+      "hash": "0dba1c6dc73af2b96fd36f81eb82a9eec95022a6bbf4ca610d56af506f61a920",
       "title": "What's New: Opening Visual Studio Code from the Web Client (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-12-21T00:44:33.747Z",
+      "at": "2026-12-27T00:42:50.836Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "Copilot integration with symbol search"
+          "topic": "topic/dev-itpro/development/get-started",
+          "quote": "Opening Visual Studio Code from the Web Client development workflow"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-27T00:42:33.301Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+            "reason": "About opening VS Code from the web client; the Copilot mention is just coding help with symbol search."
+          }
+        ]
+      }
     },
     "video/LerAo-GGl8U": {
       "kind": "video",
@@ -55199,20 +55254,29 @@
     "video/LuAHCXiwYn4": {
       "kind": "video",
       "key": "video/LuAHCXiwYn4",
-      "hash": "9b82df1936e2c49c101f970b791afe19022761829d50e4245328253bc77db331",
+      "hash": "f0e92facc94629cd25c7c954f04302c508e0679f4b12741439e6fb53cde900b7",
       "title": "Swappable Claude Profiles: Per-Project Configs via Container Mounting (Part 3)",
       "source": "yt-stefanmaron",
-      "at": "2026-12-21T00:44:33.747Z",
+      "at": "2026-12-27T00:42:50.836Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "Per-folder MCP server configuration"
-        },
-        {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
-          "quote": "AL repository summarizer agent"
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "Swappable Claude profiles per project via container mounting"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-27T00:42:33.301Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
+            "reason": "About a generic Claude profile and container setup; MCP config there is not Business Central MCP integration."
+          },
+          {
+            "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+            "reason": "Covers setting up Claude AI coding assistants for AL developers, not Business Central agents built in AL."
+          }
+        ]
+      }
     },
     "video/LW2JNV01sJo": {
       "kind": "video",
@@ -55312,11 +55376,16 @@
     "video/mBU2Iu0urw8": {
       "kind": "video",
       "key": "video/mBU2Iu0urw8",
-      "hash": "a23d5209e2ee2f8f8ea9434bc75f0e7347770ad1e85e9911c717253610b35140",
+      "hash": "e0fe5ed3c14eab04bae3b02bbef5dd702a03075a9a64bfd0d0d6e0fe02f88595",
       "title": "Microsoft presents: Agentic development with AL developer tools and ALMCP deep dive",
       "source": "yt-mibuso",
-      "at": "2026-11-17T00:55:46.777Z",
-      "matches": [],
+      "at": "2026-12-27T00:42:56.168Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "agentic development with AL developer tools and ALMCP deep dive"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -55851,14 +55920,14 @@
     "video/no1mmnPfyNY": {
       "kind": "video",
       "key": "video/no1mmnPfyNY",
-      "hash": "97a5d75f03737328b9dfcb7f579516ea0f5c08130a5e1da36fe2ff3959678aa9",
+      "hash": "cd8d3cd891f99738378412ff411e5986ddcc82e4e67e9bbb2a03ccf348e59cba",
       "title": "20260615 - Are We There Yet? The Journey from NAV to Business Central",
       "source": "yt-areopa",
-      "at": "2026-10-21T09:19:31.675Z",
+      "at": "2026-12-27T00:42:56.168Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/extensibility",
-          "quote": "Extensions concept; App Store model; SaaS version of Navision"
+          "topic": "topic/business-central/development-and-administration/migrate-to-business-central-online",
+          "quote": "The Journey from NAV to Business Central. Topics: navision to bc migration"
         }
       ],
       "second": {
@@ -55932,14 +56001,14 @@
     "video/npkC4wyucyY": {
       "kind": "video",
       "key": "video/npkC4wyucyY",
-      "hash": "fbc9a29b6134336df5044e0348667e8532a57dac10e4f08098a143fd985c9876",
+      "hash": "62f139b41629020e5a575c196bc5740100f392228349dc76a79b2aa525ad0e8d",
       "title": "What's new in BC-Bench (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-17T00:55:46.777Z",
+      "at": "2026-12-27T00:42:56.168Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/develop-ai-with-machine-learning-apis",
-          "quote": "AI coding agents; Bug fixing category; Pass@5 improvement with MCP"
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
+          "quote": "What's new in BC-Bench (2026 release wave 2). Topics: benchmarking; ai coding agents"
         }
       ],
       "second": {
@@ -56146,10 +56215,10 @@
     "video/OLN-2Ec2GMM": {
       "kind": "video",
       "key": "video/OLN-2Ec2GMM",
-      "hash": "e89c831b11273d2b06d40bb4a47ffee73bb01418a10945dae15b0ac4acc46e1e",
+      "hash": "52a2b06bf4a232b793e96101d5f43d0e4d84118102648854a685f230cd42f2cd",
       "title": "What’s New: AL Runtime and Database (2024 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-22T01:10:02.837Z",
+      "at": "2026-12-27T00:42:50.836Z",
       "matches": [],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
@@ -56164,14 +56233,14 @@
     "video/oN0XfuCe6Qg": {
       "kind": "video",
       "key": "video/oN0XfuCe6Qg",
-      "hash": "686a11cf41320fd023ac381ed8ed4f82ad06b3eeacb1b93db21c9d702c3f409c",
+      "hash": "4c75792a168208ea59689337700e89f947973105c3811f1e7c542eda8f3e02dc",
       "title": "What's Cooking in Business Central: External File Storage Module",
       "source": "yt-microsoft",
-      "at": "2026-11-30T00:44:43.964Z",
+      "at": "2026-12-27T00:42:56.168Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration",
-          "quote": "external file storage; api; azure blob storage; file accounts; file scenarios"
+          "topic": "topic/dev-itpro/integration/integrating-with-azure-services",
+          "quote": "External File Storage Module. Topics: external file storage; api; azure blob storage"
         }
       ],
       "second": {
@@ -56247,20 +56316,24 @@
     "video/OyXkgR5X4do": {
       "kind": "video",
       "key": "video/OyXkgR5X4do",
-      "hash": "c0b8e7c9af27d4004a737fd7a244616cfb74dc2ae0fdf9024e5fce0b24ba9b93",
+      "hash": "34161bb237b513c0070f4c059f0106ba5620527127c10cb111fc53c5e05c9c0e",
       "title": "Can you code AL with Mistral 5 Nano - Local AL AI Part 2 for Business Central",
       "source": "yt-hougaard",
-      "at": "2026-12-22T00:49:22.494Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "mistral 5 nano; local ai models; al coding; mcp servers; code generation"
-        },
-        {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "Mistral 5 Nano for AL code generation; MCP configuration for AL development"
-        }
-      ]
+      "at": "2026-12-27T00:42:50.836Z",
+      "matches": [],
+      "second": {
+        "at": "2026-12-27T00:42:33.301Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
+            "reason": "About AL code generation with a local model; MCP config for AL dev tooling is not this section's subject."
+          },
+          {
+            "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+            "reason": "About using a local model to generate AL code, which is AI-assisted coding rather than extending Copilot."
+          }
+        ]
+      }
     },
     "video/P-7dYVfB73E": {
       "kind": "video",
@@ -56561,14 +56634,14 @@
     "video/Q-oazDEucLE": {
       "kind": "video",
       "key": "video/Q-oazDEucLE",
-      "hash": "0be41d0d668352feb5bd4bd9dbcdbfcfa8874d1ce8518762c746971cf57d8e23",
+      "hash": "08eba032cd5ff6f7ad49afb3b4101593ebd37644afa0f0eb948e1373f1d485d3",
       "title": "20260601 - From No Tests to Safe Refactors Debug Logging + AI Agents for Legacy AL",
       "source": "yt-areopa",
-      "at": "2026-11-17T00:55:50.502Z",
+      "at": "2026-12-27T00:42:50.836Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "AI agents for legacy AL refactoring; Test-driven development with AI"
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/testing",
+          "quote": "AI agents for Legacy AL test-driven development refactoring"
         }
       ],
       "second": {
@@ -56765,16 +56838,11 @@
     "video/qFGTq40UinE": {
       "kind": "video",
       "key": "video/qFGTq40UinE",
-      "hash": "d9a497a64fa23b3b5ae0a95966af9d5735dfc1b101ecbd508dc45b936cc30b51",
+      "hash": "5f30e503b904255e9d2543b8b5bc5e7ec854a56160b661cd990f892e95b1a5b1",
       "title": "GitHub Copilot Can Generate Your Entire App Blueprint (Most Developers Miss This)",
       "source": "yt-bcmusings",
-      "at": "2026-11-17T00:55:48.903Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "GitHub Copilot inline suggestions; Copilot-generated AL object creation; App blueprint generation"
-        }
-      ],
+      "at": "2026-12-27T00:42:56.168Z",
+      "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -57318,11 +57386,16 @@
     "video/reUoIdQZaNM": {
       "kind": "video",
       "key": "video/reUoIdQZaNM",
-      "hash": "ccc8d3a2a7729317f19883e73a783a703a2e36bd7fbedc4e7781bbb02b0082d2",
+      "hash": "59cac282e0c691a2a39d83d2b5f774b8fb7b612b9134a96d12e00c3b3c6a6bba",
       "title": "20260209 - Chaos to Clarity - Visualizing AL architecture for scalable Business Central solutions",
       "source": "yt-areopa",
-      "at": "2026-11-30T00:44:43.964Z",
-      "matches": [],
+      "at": "2026-12-27T00:43:02.595Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extensibility/extending-the-base-application",
+          "quote": "AL interfaces; Bridge App Pattern for System Integration; architecture diagram documentation"
+        }
+      ],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
         "dropped": [
@@ -57495,11 +57568,16 @@
     "video/Rvgt_VXFr1I": {
       "kind": "video",
       "key": "video/Rvgt_VXFr1I",
-      "hash": "404f928e5f154b35a9ecd934ea8a101ad98209584ab0a3e54fc74efebc21eff5",
+      "hash": "16393ef18981559ad98e0cab3c9096e619fd4c52a267ad8e5e9de428947b40b2",
       "title": "What's New: Running Tests from Visual Studio Code (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-30T00:44:41.438Z",
-      "matches": [],
+      "at": "2026-12-27T00:42:54.699Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "Copilot agent for test fixing; AL MCP for agents outside VS Code"
+        }
+      ],
       "second": {
         "at": "2026-11-19T00:54:09.976Z",
         "dropped": [
@@ -57513,10 +57591,10 @@
     "video/rWZcmEwwVHg": {
       "kind": "video",
       "key": "video/rWZcmEwwVHg",
-      "hash": "d1b8edaa00e03671a260d325f6da4c282d07f25c8d00dfed8f7b1d9057a6805d",
+      "hash": "75faab24f8da355eaea40ac40efb4bbb15f63cc215510b522829b245165d0ddc",
       "title": "What's New: Business Central User Experience (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-22T01:10:03.402Z",
+      "at": "2026-12-27T00:43:02.595Z",
       "matches": [],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
@@ -57697,10 +57775,10 @@
     "video/sIWz2yPqLpo": {
       "kind": "video",
       "key": "video/sIWz2yPqLpo",
-      "hash": "54f3acb3e897d9f1d918603cdcb1f01447e22c4aa85b32f04e1fa12909c3f493",
+      "hash": "2c871669753e64a2b54efe580a6b3a7ce42b7c9c7411daeffd8862fb2b77dad8",
       "title": "Business Central BC29: Control Global Symbol Versions",
       "source": "yt-saurav",
-      "at": "2026-10-21T09:19:31.675Z",
+      "at": "2026-12-27T00:43:02.595Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -58005,10 +58083,10 @@
     "video/THBCd9Y9DfE": {
       "kind": "video",
       "key": "video/THBCd9Y9DfE",
-      "hash": "f308659254fbc465d7a0d6d7751704b4e2fa8170ea0eea2ecf1c6c4d80d69c1d",
+      "hash": "65bc35946a7985ef51ebdfa495e301d57f847bac02f274f73fd956862ae79b5d",
       "title": "Reskill: Partner testimonials",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:19:11.898Z",
+      "at": "2026-12-27T00:42:54.699Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -58037,10 +58115,10 @@
     "video/tjHDcjwsOIE": {
       "kind": "video",
       "key": "video/tjHDcjwsOIE",
-      "hash": "81a5fa7357118cd4236fa5f6116636680800876a7642997aef87c9e8f2794eb0",
+      "hash": "50b52ddc3932cdf79e85d56ba9f5e3d27d1d029002c00a964cca36490ea42480",
       "title": "What's New: Going Open Source with the New GitHub Repository for Business Central (2024 release w 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:19:31.675Z",
+      "at": "2026-12-27T00:43:02.595Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -58068,10 +58146,10 @@
     "video/tMqCSibSRug": {
       "kind": "video",
       "key": "video/tMqCSibSRug",
-      "hash": "1a34fdea3b12607ae2a9481d6e9375f7b7583b70db2940307de6cee326313a3b",
+      "hash": "8d6f2c8303b7c759e010da7c92eb44e4696ce293cf83228a4bdcc06cca45becb",
       "title": "ALCops: LinterCop's Successor for Business Central AL Code Analysis (feat Arthur van de Vondervoort)",
       "source": "yt-stefanmaron",
-      "at": "2026-11-17T00:55:48.903Z",
+      "at": "2026-12-27T00:43:02.595Z",
       "matches": [],
       "second": {
         "at": "2026-11-17T00:55:17.171Z",
@@ -58108,11 +58186,16 @@
     "video/tpAh4q3h8T8": {
       "kind": "video",
       "key": "video/tpAh4q3h8T8",
-      "hash": "d5cd129fe4838cac48376250deb9318bbacbb8ed3670ad8dbfd008d3f792650c",
+      "hash": "8782e58e9151600113923e4247e43ecebe278ed9038d743a419188213298b5a1",
       "title": "Directions EMEA 2023 Keynote: Business Central saves time for consultants and power users",
       "source": "yt-microsoft",
-      "at": "2026-11-17T00:55:48.903Z",
-      "matches": [],
+      "at": "2026-12-27T00:43:02.595Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/troubleshooting/troubleshooting-in-the-client",
+          "quote": "Debugger; Actionable errors; Page inspector; Copilot Chat"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -58176,11 +58259,24 @@
     "video/Ty6ZvzJYAvI": {
       "kind": "video",
       "key": "video/Ty6ZvzJYAvI",
-      "hash": "e7eb90f023451ed60a68b88a8f56858c81a0a8f370f5c8b608a9e995a60cfb86",
+      "hash": "1381a16c1f65be7c165a9a34c47ee0ee15b59dbd37a6d0cd42dc6b153c6afd99",
       "title": "Episode 521: 50 Developers, Zero Playbook: The Leadership Conversation Nobody's Having",
       "source": "yt-dynamicscorner",
-      "at": "2026-11-17T00:55:50.502Z",
-      "matches": [],
+      "at": "2026-12-27T00:42:54.699Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "AI agents for administration; Sales order agent; Custom agents for Business Central"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "GitHub Copilot credit-based pricing model; Responsible AI model usage by developer experience level"
+        },
+        {
+          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central",
+          "quote": "team governance; change management; developer adoption; technical education; leadership conversations"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -58220,14 +58316,14 @@
     "video/tzeO0mc8RJo": {
       "kind": "video",
       "key": "video/tzeO0mc8RJo",
-      "hash": "50bbe8a8e0754f2a81b710564489d7992c2a6ac5a009acf28288bb66b9caa0b0",
+      "hash": "81232678947976aa9957284e8c6dbcdfcb94706495d37a53124a667e093c8e34",
       "title": "What's New: Developer Tools (2024 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-30T00:44:43.964Z",
+      "at": "2026-12-27T00:42:57.321Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/development-environment/compile-publish-and-debug",
-          "quote": "object extensions; al language; al tool; pipelines; co-pilot; tooltips; secret text"
+          "quote": "Object extensions; al language; al tool; pipelines; co-pilot"
         }
       ],
       "second": {
@@ -58329,14 +58425,18 @@
     "video/UFLo2XGGS14": {
       "kind": "video",
       "key": "video/UFLo2XGGS14",
-      "hash": "672e6d5f3019befacd10f6a5a635488a5ae806ded9faf7bb25638c82dbb3ec31",
+      "hash": "24ac972591e9c2b3b70562b3bc677aa9f1a1570b264eae84ef245ec4510d3627",
       "title": "What's new: Agentic Developer Loop (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-17T00:55:50.502Z",
+      "at": "2026-12-27T00:42:54.699Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "Agentic developer loop; Snapshot debugging MCP; AL tool as MCP proxy"
+          "quote": "Snapshot debugging MCP; AL tool as MCP proxy; Sampling profiling MCP"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "AI language server protocol; Telemetry-driven agent investigation"
         }
       ],
       "second": {
@@ -58356,20 +58456,11 @@
     "video/Ug_uM59DRRE": {
       "kind": "video",
       "key": "video/Ug_uM59DRRE",
-      "hash": "646917f6e1d49b298c1ab33bec6deaaec6dc00445f716715a12a6aa89c3b4cb2",
+      "hash": "15e7c5a7e1c2cb3a14072fed77d4d60c75f712991fb02494f3b22994f0b17578",
       "title": "Demo or Disaster? How to build better Business Central demos?",
       "source": "yt-areopa",
-      "at": "2026-10-21T09:19:11.898Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/modifying-data",
-          "quote": "Helper codeunit pattern for safe data insertion"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/importing-and-exporting-data",
-          "quote": "Rapid start configuration packages"
-        }
-      ],
+      "at": "2026-12-27T00:42:54.699Z",
+      "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -58406,16 +58497,11 @@
     "video/ugHFHtSxTlw": {
       "kind": "video",
       "key": "video/ugHFHtSxTlw",
-      "hash": "84310796c37ca234d1c25f9fa92ad4e547e929fac70c4f9797adfa626e29931b",
+      "hash": "4bbc405135b9ecb9693478565a02d6979e53279a406d23234ce425ab4ca75c25",
       "title": "Business Central Under the Hood episode 7: Designing Business Central's UI, From Concept To Code",
       "source": "yt-microsoft",
-      "at": "2026-11-30T00:44:43.964Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface",
-          "quote": "ui design; user experience; ux; design process; fluent design language; figma"
-        }
-      ],
+      "at": "2026-12-27T00:42:57.321Z",
+      "matches": [],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
         "dropped": [
@@ -58747,16 +58833,11 @@
     "video/vDGrVHQHLA0": {
       "kind": "video",
       "key": "video/vDGrVHQHLA0",
-      "hash": "b92c972a823924469742fab68370f899701d48c808a5ea3c133be5170124b2d9",
+      "hash": "25c64728217df7e78293688e028dffbb0789294e0f9f5890f9a3715011fcf687",
       "title": "AL-Go for Github May Office Hour",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:19:33.850Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle",
-          "quote": "AL-Go for Github May Office Hour"
-        }
-      ],
+      "at": "2026-12-27T00:42:57.321Z",
+      "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -59044,10 +59125,10 @@
     "video/vxZqz2LPJsE": {
       "kind": "video",
       "key": "video/vxZqz2LPJsE",
-      "hash": "4749bc010486486bb1f52f57310f172482eaaf96375b1da77a7c4eff1dcdbd46",
+      "hash": "40918c86b327c19a40265247a04f248009230d87ec5ba358f74388738144ffcd",
       "title": "Introducing Magic Paste for Business Central",
       "source": "yt-hougaard",
-      "at": "2026-10-25T12:49:32.469Z",
+      "at": "2026-12-27T00:42:57.321Z",
       "matches": [],
       "second": {
         "at": "2026-10-25T12:49:08.917Z",
@@ -59126,11 +59207,16 @@
     "video/w2P3WskFaCA": {
       "kind": "video",
       "key": "video/w2P3WskFaCA",
-      "hash": "97f06fb573e5d45ee265add42d549e6bea4b7c8460d52ac7efc85f9142c3b9af",
+      "hash": "6b82bf0344b145a3070f72c8d9ae99d53c1b59ee5f7d11dd800bb71be434226b",
       "title": "Episode 513: No Windows, No IDE, No Problem: BC Development from the Terminal",
       "source": "yt-dynamicscorner",
-      "at": "2026-11-30T00:44:43.964Z",
-      "matches": [],
+      "at": "2026-12-27T00:42:57.321Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai",
+          "quote": "AI-assisted development; AI coding agents; Cloud Code AL development workflow"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -59189,11 +59275,16 @@
     "video/w9c-j29nAFM": {
       "kind": "video",
       "key": "video/w9c-j29nAFM",
-      "hash": "e469e648b2dd6a76041a7c7f180a679864c94cf1d1b5114a3a5121de61cb49a2",
+      "hash": "018db3b40087ac3651a1053ff69a4c127aa78f2eda91e9c2c960b102abe6f174",
       "title": "Reskill: Program explainer",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:19:33.850Z",
-      "matches": [],
+      "at": "2026-12-27T00:42:57.321Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development",
+          "quote": "Reskilling program; recruitment; training; career development"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -59270,14 +59361,18 @@
     "video/weDf53bJOL4": {
       "kind": "video",
       "key": "video/weDf53bJOL4",
-      "hash": "4f97b29435417649a35971f67aabf140fa3012f914c7774447669a03230f3157",
+      "hash": "812e489ff98e9da71ea9189099aef24fd484079df5af0289643f36325ba97440",
       "title": "What's New in AL: Go for GitHub (2024 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:19:33.850Z",
+      "at": "2026-12-27T00:43:03.846Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/extension-lifecycle",
-          "quote": "What's New in AL: Go for GitHub (2024 release wave 2)"
+          "topic": "topic/dev-itpro/development/get-started/altool",
+          "quote": "GitHub actions referenced by commit SHA; Pre-commit for file consistency; Federated credentials"
+        },
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/testing",
+          "quote": "Performance testing; github packages. Performance test threshold configuration"
         }
       ],
       "second": {
@@ -59696,11 +59791,16 @@
     "video/XGEDwzIZQj4": {
       "kind": "video",
       "key": "video/XGEDwzIZQj4",
-      "hash": "d39bb7ee6b7ef1a3786d0161f6d7e2db065413fa479346c87756b910b161f58f",
+      "hash": "cdf3502dd232f37b31c2006a249a1da45985646cd62fa7362fca10ad73a22bc3",
       "title": "What's New: BC-Bench (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-17T00:55:50.502Z",
-      "matches": [],
+      "at": "2026-12-27T00:42:54.699Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "AI coding agents; benchmarking; bug fixing; Model comparison across AI providers"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -59891,20 +59991,11 @@
     "video/xr8C3c6WhOI": {
       "kind": "video",
       "key": "video/xr8C3c6WhOI",
-      "hash": "e9e8ed3d1b5f4c076439ce2aec325eab60201d463190b649c4e0a90cc18897a7",
+      "hash": "621663fe4cc464d704ddbc33bc9d95ba1b36599b0c103cd392780f4d328708c6",
       "title": "What's New : AL-Go for GitHub on Quality and Testability (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:19:46.820Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
-          "quote": "Page Scripting Tests in AL-Go Workflow"
-        },
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/deploying-and-installing",
-          "quote": "Exclude Apps by ID During Deployment"
-        }
-      ],
+      "at": "2026-12-27T00:43:03.846Z",
+      "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -59918,11 +60009,24 @@
     "video/xWOddQt1GUM": {
       "kind": "video",
       "key": "video/xWOddQt1GUM",
-      "hash": "e8f557ec934cbf30c2a069e4f05f81e52397074d3f054cd18367ce69af693a46",
+      "hash": "c5863a91300a796e91bff6287a62257f576530b200c6d7fccced087c8d3ca012",
       "title": "Episode 515: Stop Coding, Start Architecting: How AI Is Reshaping the BC Developer Role",
       "source": "yt-dynamicscorner",
-      "at": "2026-11-17T00:55:51.672Z",
-      "matches": [],
+      "at": "2026-12-27T00:43:03.846Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "AI-assisted code generation for AL; Business Central MCP; AI-generated test creation"
+        },
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "Agent preview and agent playground; Unified interfaces for AI; Enable troubleshooting MCP server"
+        },
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/testing",
+          "quote": "AI-generated test suggestions and creation; Automated testing for production code safety"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -60024,10 +60128,10 @@
     "video/YBVqwzig8Qc": {
       "kind": "video",
       "key": "video/YBVqwzig8Qc",
-      "hash": "63e662bacad2a35ef26224b8eb71047730ca9b94e7cab0a8caa53946104a9fd5",
+      "hash": "44b9570fcdf3f76734df438fa8151fff67b0b48c09e851d115bd907340325e34",
       "title": "What probem? I can stop whenever I want! (More Games in AL and Business Central)",
       "source": "yt-hougaard",
-      "at": "2026-11-22T00:55:14.289Z",
+      "at": "2026-12-27T00:42:55.289Z",
       "matches": [],
       "second": {
         "at": "2026-11-22T00:54:45.750Z",
@@ -60101,14 +60205,14 @@
     "video/yIYUCSK0Bh4": {
       "kind": "video",
       "key": "video/yIYUCSK0Bh4",
-      "hash": "86b6c5254c903ff8a7a0bbfd9dc69924dbe6caa6608dcc035ceeaad1d41bc270",
+      "hash": "2c93a11e658d878cdfda9b132949b19c05fdd0b54f1f350f8229c80364bc8eb0",
       "title": "Microsoft presents: BC-Bench: Can coding agents solve real-world AL tasks?",
       "source": "yt-mibuso",
-      "at": "2026-11-17T00:55:51.672Z",
+      "at": "2026-12-27T00:43:03.846Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "AL-MCP for coding agents; Multi-run metrics for coding agents; Bug fixing agent evaluation"
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "coding agents; benchmarking; al development; bug fixing; test generation; agent evaluation"
         }
       ],
       "second": {
@@ -60306,11 +60410,16 @@
     "video/Yy5km7Ml0_0": {
       "kind": "video",
       "key": "video/Yy5km7Ml0_0",
-      "hash": "79c41ff3bc65f1330057efa3f4ee46be412b073172db8a371cff448f06fe7c21",
+      "hash": "27c402cca14e237bf1b65699415057a2554a88f56909a554dbcef3bc77175339",
       "title": "Business Central Under the Hood 9: The Engineering Systems Powering Business Central Development",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:19:14.677Z",
-      "matches": [],
+      "at": "2026-12-27T00:42:55.289Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/development-environment/testing",
+          "quote": "Automated testing; build branches; test coverage; pull request validation"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -60504,11 +60613,20 @@
     "video/zQg48VT0crU": {
       "kind": "video",
       "key": "video/zQg48VT0crU",
-      "hash": "bce9e474085fbc08effa8999b2a4703f5f4156f143ddf18f1e2161698785e208",
+      "hash": "19de4747adada301e17dac68a93be7ff5e663ccb8239ecbbafd6483faf4041c5",
       "title": "Episode 522: What Was Your Eureka Moment with AI? Smarter Workflows for BC Development",
       "source": "yt-dynamicscorner",
-      "at": "2026-11-17T00:55:51.672Z",
-      "matches": [],
+      "at": "2026-12-27T00:43:03.846Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
+          "quote": "AL MCP server integration with Claude; Custom MCP for BC performance and debugging"
+        },
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/testing",
+          "quote": "Automatic code compilation and testing in agentic workflows; Test-first code verification approach"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [

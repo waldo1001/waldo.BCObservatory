@@ -19632,27 +19632,23 @@
     },
     "change/bcapps/9906": {
       "kind": "change",
-      "hash": "1027d4f126a0814ff8124b197c4984c43c7dcf1ffa9864e4b762607ac6bd53d2",
-      "at": "2026-11-30T14:57:15.356Z",
+      "hash": "cc3353c3a4356803c31bc80ce7dcf9f1f5e224b22ca39c4227a40ae6540bbb62",
+      "at": "2026-12-27T00:44:01.085Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/about-export-data",
-          "reason": "Documents exporting Business Central data to Excel functionality"
+          "reason": "Exports accounting schedule data to Excel for analysis and reporting"
         }
       ]
     },
     "change/bcapps/9909": {
       "kind": "change",
-      "hash": "7cb3267391682c87a0d20381022d17811099ba23561029388ae977b40f1ba63a",
-      "at": "2026-11-30T14:57:15.609Z",
+      "hash": "e1083c6867a806612598ed63feafa56d4813acb7b1accdf23d49f6a841846dff",
+      "at": "2026-12-27T00:44:01.085Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/ui-extensions-paypal-payments-standard",
-          "reason": "Documents PayPal Payments Standard extension that the webhook management codeunit supports."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/cloudmigrationapi/cloud-migration-api-overview",
-          "reason": "Documents cloud migration process that is being blocked by PayPal webhook subscription searching."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/api-reference/v2.0/dynamics-subscriptions",
+          "reason": "Documents webhook management for PayPal payment subscription handling"
         }
       ]
     },
@@ -19723,12 +19719,12 @@
     },
     "change/bcapps/9946": {
       "kind": "change",
-      "hash": "3a53f3392bcfe4fff722131d3e5c3f8c20e73bbc36fea65cc9d0c0c7af121f3b",
-      "at": "2026-11-30T14:57:15.609Z",
+      "hash": "4c7771caf6df7f9a1382d3e82497b9e55f7c6bb81897852a4f55b0035f12704d",
+      "at": "2026-12-27T00:44:01.085Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-profile-ext-object",
-          "reason": "Documents custom role center profiles that should not be overwritten during user retrieval operations."
+          "reason": "Documents custom role center setup and permission management for users"
         }
       ]
     },
@@ -19764,25 +19760,20 @@
     },
     "change/bcapps/9950": {
       "kind": "change",
-      "hash": "5ce3e196102dbba0484e55e86a47c8981d1b40ef0cb82e2bc8fafca28af18c21",
-      "at": "2026-11-30T14:57:15.609Z",
+      "hash": "b477ab438dc926d37208bcc0661b13aa70465c8275a2a035dff6d9708b1d3a63",
+      "at": "2026-12-27T00:44:01.085Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-withholding-tax-entries",
-          "reason": "Documents withholding tax entries that should not appear on unrelated documents like expense reports."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-withholding-tax-employees",
+          "reason": "Documents withholding tax calculation and posting in employee transactions"
         }
       ]
     },
     "change/bcapps/9952": {
       "kind": "change",
-      "hash": "c3b11a1e2bfc3ad493e99338b6684982f218f21f93d95a65e8525e4c4a41744b",
-      "at": "2026-10-24T00:28:07.562Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-object-specifications-limitations",
-          "reason": "Object specifications cover database field properties and display text limitations"
-        }
-      ]
+      "hash": "9bcda346115656f1a2531e0ed8b35d2a23c729f68d98354c932599e70b48f88e",
+      "at": "2026-12-27T00:44:01.085Z",
+      "picks": []
     },
     "change/bcapps/9953": {
       "kind": "change",
@@ -19814,6 +19805,17 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Spain/how-to-export-vat-statements-in-xml-format",
           "reason": "Covers XRechnung XML export for German VAT declarations, the exact feature fixed for invoice discounts."
+        }
+      ]
+    },
+    "change/bcapps/9957": {
+      "kind": "change",
+      "hash": "9f16c9849ca7762474ef8ba60e78e6a0d6a0b248aecea52a114b6009aa351ad8",
+      "at": "2026-12-27T00:44:01.085Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/oioubl-electronic-invoicing-overview",
+          "reason": "Documents OIOUBL electronic reminders for Danish public sector invoicing"
         }
       ]
     },
@@ -19874,38 +19876,34 @@
     },
     "change/bcapps/9963": {
       "kind": "change",
-      "hash": "f1f9a30d64f99bd180060c57e3eb0e4074ccc8ad0168779a239d48b5b94ea72f",
-      "at": "2026-11-30T14:57:17.063Z",
+      "hash": "324ecb5cac9ff5794d207591cf021820ecb8d716f12cc46e8692b0e264c915a4",
+      "at": "2026-12-27T00:44:01.085Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-99001048",
-          "reason": "Documents planning availability report showing supply and demand from scheduled transactions."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/inventory-how-availability-overview",
+          "reason": "Documents item availability overview by event and planning analysis"
         }
       ]
     },
     "change/bcapps/9964": {
       "kind": "change",
-      "hash": "725ef494b7f45fe97e3d778497031029ad9c3f90d04b47f617bdd89d57085e04",
-      "at": "2026-11-30T14:57:20.664Z",
+      "hash": "372ff5223c505f1f6fa7eae8362bfc6d2bfef11074980cbe7936150594ecee88",
+      "at": "2026-12-27T00:44:01.085Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extensible-enums",
-          "reason": "Enum 1005 'Job Archive Option' is an extensible enum that other extensions can extend with new values."
+          "reason": "Documents extensible enums for creating extended enumeration types"
         }
       ]
     },
     "change/bcapps/9966": {
       "kind": "change",
-      "hash": "9790c32f40beb723543d8c5ba17b10850998dd393c46a1eed0344120a2e034a1",
-      "at": "2026-11-30T14:57:20.664Z",
+      "hash": "8e3e6ba8cb94f8569680bf01f8de7905ba653ecc449a562929020ab639cafb43",
+      "at": "2026-12-27T00:44:01.738Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/admin-contact-sync-setup-onprem",
-          "reason": "Contact Sync hardening relates to setting up Outlook contact synchronization security and authentication."
-        },
-        {
           "url": "https://learn.microsoft.com/dynamics365/business-central/admin-cds-company-concept",
-          "reason": "Contact Sync ownership checks relate to Dataverse data ownership models controlling synchronized record access."
+          "reason": "Documents Dataverse data ownership models for contact synchronization control"
         }
       ]
     },
@@ -19937,12 +19935,12 @@
     },
     "change/bcapps/9969": {
       "kind": "change",
-      "hash": "3c6ef2f198de130babe0257eb804eed59d58be608104c43398d793293c1952db",
-      "at": "2026-12-07T00:53:10.544Z",
+      "hash": "5b21862793e1274b0722adf7775f0d1ce58439d7c4039088ecd8489cbb5c0c0a",
+      "at": "2026-12-27T00:44:01.738Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/ai-dev-tools-resources",
-          "reason": "Documents Azure OpenAI resources and AI capabilities for Copilot development in Business Central."
+          "reason": "Documents AL interface for Azure OpenAI fast prompt implementation in Copilot"
         }
       ]
     },
@@ -20011,12 +20009,12 @@
     },
     "change/bcapps/9988": {
       "kind": "change",
-      "hash": "fb016d0e694946cfbe590205f188b4c67eccbcac4582f2ec83305de250df9d15",
-      "at": "2026-12-07T00:53:10.544Z",
+      "hash": "dd9fb277e7cb20c8ebcb91463928840eb624c1e5c45a448538e3815d6d647876",
+      "at": "2026-12-27T00:44:01.738Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-entitlement-object",
-          "reason": "Documents entitlement objects that control access to Business Central features based on permissions."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-entitlements-and-permissionsets-overview",
+          "reason": "Documents entitlements and permission sets for controlling object access"
         }
       ]
     },
@@ -20049,6 +20047,17 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/projects-how-monitor-progress-performance",
           "reason": "Documents WIP feature and monitoring that this codeunit calculates and posts"
+        }
+      ]
+    },
+    "object/codeunit/1001": {
+      "kind": "object",
+      "hash": "aed4256416b8e609ccd2bf5892f1bf7078ec05e721f9e9770be0f4d34fee5a60",
+      "at": "2026-12-27T00:44:01.738Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/projects-how-invoice-jobs",
+          "reason": "Documents project sales invoice creation and posting process"
         }
       ]
     },
@@ -20171,12 +20180,12 @@
     },
     "object/codeunit/1004": {
       "kind": "object",
-      "hash": "2a0c496a878378495ccadfaf76ec1f3d32cf3d4477e436aa8208ef1ff646568b",
-      "at": "2026-10-24T00:28:10.095Z",
+      "hash": "09aa4f4869ef5932f2f0186786e41171eea777cae5dfee29e006103b15efb316",
+      "at": "2026-12-27T00:44:01.738Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-1006",
-          "reason": "Documents project planning lines that this codeunit transfers between job and other module entities."
+          "reason": "Documents project planning lines used in job costing and invoicing"
         }
       ]
     },
@@ -20230,6 +20239,28 @@
       "hash": "5144c59c1753aef5582be2addd29319d750f25b2c87a81eb866e538d74894304",
       "at": "2026-12-07T00:53:09.413Z",
       "picks": []
+    },
+    "object/codeunit/10049-us": {
+      "kind": "object",
+      "hash": "f823cf2af61a96e900b01618a5b448e348527241eaf147d41b8e999a1d25069c",
+      "at": "2026-12-27T00:44:01.738Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/UnitedStates/how-to-1099-report",
+          "reason": "Documents IRS 1099 forms reporting and submission workflow"
+        }
+      ]
+    },
+    "object/codeunit/10051-us": {
+      "kind": "object",
+      "hash": "221ea71faf1f3f21a2b866988e5608f9ab78891a1e8d22d1628ef5242360df62",
+      "at": "2026-12-27T00:44:01.738Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/ui-how-send-documents-email",
+          "reason": "Documents sending documents and emails from Business Central"
+        }
+      ]
     },
     "object/codeunit/10052-us": {
       "kind": "object",
@@ -20287,25 +20318,20 @@
     },
     "object/codeunit/10059-ca": {
       "kind": "object",
-      "hash": "3cea3d046565ab9cf378b9de704a33ff730fbc3030c9e8f4ebf0cb6859ad20dd",
-      "at": "2026-11-30T14:57:19.479Z",
+      "hash": "baa95b3f134761bfacd6e465aac8c67a7c546bcd9a167377a44a50de7f3beb7c",
+      "at": "2026-12-27T00:44:01.738Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-5910",
-          "reason": "Service event subscriber for service orders and profit reporting in Canadian version"
+          "reason": "Documents service profit reporting on service orders"
         }
       ]
     },
     "object/codeunit/1006": {
       "kind": "object",
-      "hash": "8f48644622888d2f307789434ccc08c393e1e8e9deb6b3b5978d35e6675c276a",
-      "at": "2026-10-24T00:28:12.201Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/projects-how-create-jobs",
-          "reason": "Copy Job codeunit supports project card creation and task management for project organization."
-        }
-      ]
+      "hash": "55b3dba48a11a4e593f394251b4373a1626bb8ad1a8d3e020e2ba8a9899a5685",
+      "at": "2026-12-27T00:44:02.346Z",
+      "picks": []
     },
     "object/codeunit/1012": {
       "kind": "object",
@@ -20329,6 +20355,12 @@
         }
       ]
     },
+    "object/codeunit/1018": {
+      "kind": "object",
+      "hash": "618a1c5f41d8435cc112dafd3212a6b84cbd5fe0ae01307c67dd815efd24a3c8",
+      "at": "2026-12-27T00:44:02.346Z",
+      "picks": []
+    },
     "object/codeunit/10250-ca": {
       "kind": "object",
       "hash": "caef3b7e94eee9abb84f8d3391dd91ba6db5e39a439c9d3c14f054bc8af96072",
@@ -20344,14 +20376,25 @@
         }
       ]
     },
+    "object/codeunit/1026": {
+      "kind": "object",
+      "hash": "462bd996a4ab62e0e9c73707f2d48386912d7de80a32c5d71226ac8892dd79a9",
+      "at": "2026-12-27T00:44:02.346Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/projects-how-record-job-usage",
+          "reason": "Documents recording consumption and usage of project resources, core to Job Link Usage functionality."
+        }
+      ]
+    },
     "object/codeunit/103": {
       "kind": "object",
-      "hash": "27c0f9192f3c54490960320a0f66de273e69415294a4a5eb3ab0677ef80697a6",
-      "at": "2026-11-30T14:57:20.793Z",
+      "hash": "fab9f7cef90f2f7e39e9fd0d05f40e39bb231249b5a624ef8e14adc47d71af74",
+      "at": "2026-12-27T00:44:02.346Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/across-edit-posted-document",
-          "reason": "Codeunit handles customer ledger entry modification, enabling edit posted documents functionality for sales."
+          "reason": "Documents editing posted documents, which Cust. Entry-Edit codeunit enables for customer ledger entries."
         }
       ]
     },
@@ -20446,8 +20489,8 @@
     },
     "object/codeunit/10531-gb": {
       "kind": "object",
-      "hash": "af612b664b627b16b0baf2cd7f8249b10931c42b319152160bda3675c4853ced",
-      "at": "2026-11-30T14:57:20.793Z",
+      "hash": "5d8b4ba877794712159e1b2de2a510a5dc19606b2b56d4999a16b74eb5faf1e0",
+      "at": "2026-12-27T00:44:02.346Z",
       "picks": []
     },
     "object/codeunit/10532-gb": {
@@ -20639,6 +20682,17 @@
         }
       ]
     },
+    "object/codeunit/10680-no": {
+      "kind": "object",
+      "hash": "89a997dfde5da6eb4b3f7e6d9470899ec01fab167fc4617e5f895933e2278d4d",
+      "at": "2026-12-27T00:44:02.346Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-19",
+          "reason": "Norwegian VAT reporting OAuth management relates to electronic VAT reporting for VIES declarations."
+        }
+      ]
+    },
     "object/codeunit/10687-no": {
       "kind": "object",
       "hash": "b52cf15a427ff9ea4d35e69025f56b36dc4dec6f75b14446355509c235763217",
@@ -20649,6 +20703,12 @@
           "reason": "Manages electronic VAT connection for Norway, documented in Norwegian VAT reporting."
         }
       ]
+    },
+    "object/codeunit/10691-no": {
+      "kind": "object",
+      "hash": "c7d8d934fcf46fa6cd45c79690d10bad80c6cb0e512add0e8985808b7b30403b",
+      "at": "2026-12-27T00:44:02.346Z",
+      "picks": []
     },
     "object/codeunit/10692-no": {
       "kind": "object",
@@ -20696,12 +20756,12 @@
     },
     "object/codeunit/1073": {
       "kind": "object",
-      "hash": "d380ab5f154402efa1d82e1c244f09db40163ebaae8264af0f7c67096482299d",
-      "at": "2026-11-30T14:57:21.722Z",
+      "hash": "3063ac15a8eced22239dc18c3def50b044acafffc3c32f3a05848f1c515bc7e4",
+      "at": "2026-12-27T00:44:02.346Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/ui-extensions-paypal-payments-standard",
-          "reason": "Documents PayPal Payments Standard extension webhook management and payment processing."
+          "reason": "PayPal webhook management codeunit implements PayPal Payments Standard extension functionality."
         }
       ]
     },
@@ -20763,12 +20823,12 @@
     },
     "object/codeunit/10758-es": {
       "kind": "object",
-      "hash": "9a8b2871fba2e74368c3619353f5688e6fa4b4d73114f56ba9c217c16394b9e3",
-      "at": "2026-11-30T14:57:22.465Z",
+      "hash": "44084e77e2391f4be5f1e9fa3aa70ebb9afca1f7c46bdb4b172cb7d22c4a151a",
+      "at": "2026-12-27T00:44:01.446Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Spain/sii-setup",
-          "reason": "Documents setup and configuration of SII module in Spanish version"
+          "reason": "Codeunit manages SII scheme codes for Spanish VAT reporting, documented in SII setup page."
         }
       ]
     },
@@ -20813,8 +20873,8 @@
     },
     "object/codeunit/10804-fr": {
       "kind": "object",
-      "hash": "3706dfd62fa449e9b4014ee3dff6c68403ed47e2fbd8ab193407fa19ddc1d5b6",
-      "at": "2026-12-07T00:53:10.437Z",
+      "hash": "727a0ef1abb7e9f033fdb03bfcf3880ab46f3e54583f5c0a06ef8ba27f774e42",
+      "at": "2026-12-27T00:44:01.446Z",
       "picks": []
     },
     "object/codeunit/10805-fr": {
@@ -20830,19 +20890,14 @@
     },
     "object/codeunit/10806-fr": {
       "kind": "object",
-      "hash": "c9406e242090236ed11d2b89fd552db280ff12eb258eba44bf92a88152600587",
-      "at": "2026-12-07T00:53:09.167Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Germany/process-for-digital-audits",
-          "reason": "Codeunit processes XML data handling for French audit file export, core to audit file generation workflows."
-        }
-      ]
+      "hash": "57bae43d9edd3737a80c9553e662e90cd2957d4f0a10a5c734abcccca07bd2e9",
+      "at": "2026-12-27T00:44:01.446Z",
+      "picks": []
     },
     "object/codeunit/10807-fr": {
       "kind": "object",
-      "hash": "6a0c7ba829f995b1a4ceefaccd221e7325b2343a480e21aac0ca93b137459882",
-      "at": "2026-12-07T00:53:09.167Z",
+      "hash": "f884048378b325ab2861c4f890d73ded3c1d62327c283a7a10da62a8a94a8ec5",
+      "at": "2026-12-27T00:44:01.446Z",
       "picks": []
     },
     "object/codeunit/10810-fr": {
@@ -20858,14 +20913,9 @@
     },
     "object/codeunit/10811-fr": {
       "kind": "object",
-      "hash": "96340bdbf9079df8bced3abed0986829fe825689537886adcfc4ca0146e1d8e3",
-      "at": "2026-12-07T00:53:09.167Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Germany/process-for-digital-audits",
-          "reason": "Codeunit generates XML files for French audit export, directly implementing audit file export functionality."
-        }
-      ]
+      "hash": "4b85c466dab96b8bd0096d7339c4689fa290f42373c300c0e654916a942ee95b",
+      "at": "2026-12-27T00:44:01.446Z",
+      "picks": []
     },
     "object/codeunit/10812-fr": {
       "kind": "object",
@@ -20880,14 +20930,9 @@
     },
     "object/codeunit/10813-fr": {
       "kind": "object",
-      "hash": "5aa18773030eb1b5bfec22373fc415802eed5c5195b910485898cc0dfe7b1bdf",
-      "at": "2026-12-07T00:53:09.167Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Germany/process-for-digital-audits",
-          "reason": "Codeunit controls page visibility in French audit XML export, supporting audit file export configuration."
-        }
-      ]
+      "hash": "ed64465416c9f394a08033973c200ae23729c80d0c9945d32783366ec054fcf3",
+      "at": "2026-12-27T00:44:01.446Z",
+      "picks": []
     },
     "object/codeunit/10815-fr": {
       "kind": "object",
@@ -20908,16 +20953,12 @@
     },
     "object/codeunit/10826-fr": {
       "kind": "object",
-      "hash": "bcd4dda6684dbfa2ab6963459d6c50f66a9d4fa602da07bdf37fbc14b257fbdc",
-      "at": "2026-10-28T10:52:16.909Z",
+      "hash": "ee920379118e4b69762cb455f0be96bdeda6b5f33ced07281ccd85ee6f20eecb",
+      "at": "2026-12-27T00:44:01.446Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/France/export-french-audit-file",
-          "reason": "Generates FEC format files for French tax audit compliance with GL entries and source codes."
-        },
-        {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/France/how-to-export-general-ledger-entries-for-tax-audits",
-          "reason": "Implements FEC audit file format export for French corporate tax and VAT compliance requirements."
+          "reason": "Generates FEC format files for French tax audits, the primary format for GL entry exports."
         }
       ]
     },
@@ -20978,12 +21019,12 @@
     },
     "object/codeunit/10844-fr": {
       "kind": "object",
-      "hash": "f3b13638f4691e5f7e5d6e987062b336503ecee7859da7222edcf67fe534159d",
-      "at": "2026-10-24T00:28:16.875Z",
+      "hash": "de11594c9329f675a3785824c1c28d5a6fba1fd56238fa5d8a9f5c08be45afa6",
+      "at": "2026-12-27T00:44:01.446Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/across-field-mapping-when-exporting-payment-files-using-bank-data-conversion-service",
-          "reason": "Codeunit handles payment data migration using field mapping for bank payment files."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-create-data-migration-app",
+          "reason": "Payment data migration codeunit uses data migration framework for importing payment records."
         }
       ]
     },
@@ -21042,6 +21083,17 @@
         }
       ]
     },
+    "object/codeunit/1100": {
+      "kind": "object",
+      "hash": "cb1f86ae7a77c544a149c141da4db41ce9cda0e1500850e4068ae84f70ad1e22",
+      "at": "2026-12-27T00:44:01.851Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-set-up-cost-accounting",
+          "reason": "Codeunit handles cost accounting setup including cost types, cost centers, and cost objects linking to GL accounts."
+        }
+      ]
+    },
     "object/codeunit/11000007-nl": {
       "kind": "object",
       "hash": "82124ab6353c2d2846ec350a9d741bad42e513ae6186c69416cf534cbd830bff",
@@ -21078,12 +21130,12 @@
     },
     "object/codeunit/11035-de": {
       "kind": "object",
-      "hash": "d1c2a76a440f5f5f87c73e8f5520f5de33bae32f4996328b09a1d496f564084a",
-      "at": "2026-10-28T10:52:20.016Z",
+      "hash": "d2e531af50558ad685b99eacd5d2138eef680dae4f9c0f209ac71df6ee2427a5",
+      "at": "2026-12-27T00:44:01.851Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Germany/germany-einvoicing",
-          "reason": "Handles PEPPOL BIS 3.0 e-document format for electronic invoicing in Germany."
+          "reason": "Codeunit implements PEPPOL BIS 3.0 format for German electronic invoicing with the E-Document framework."
         }
       ]
     },
@@ -21111,12 +21163,12 @@
     },
     "object/codeunit/11040-de": {
       "kind": "object",
-      "hash": "21c259943afcb3d6f1468143322f19d0ab67d91c31422146676f9223dc1c4467",
-      "at": "2026-10-28T10:52:20.016Z",
+      "hash": "ffd1974ac0b2b25a9e9efd1974682c428bc25dc1b35767d2ac26b2fe83f72715",
+      "at": "2026-12-27T00:44:01.851Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Germany/germany-einvoicing",
-          "reason": "Processes PEPPOL BIS 3.0 e-document format handling for German electronic invoices."
+          "reason": "Handler codeunit for PEPPOL BIS 3.0 German e-document format processing in the E-Documents framework."
         }
       ]
     },
@@ -21137,14 +21189,9 @@
     },
     "object/codeunit/11042-de": {
       "kind": "object",
-      "hash": "775ebb45afba9a372325229e58f598502084c6fd4117ea0522a876b68759ad1b",
-      "at": "2026-11-09T00:43:06.801Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/France/electronic-reporting-france",
-          "reason": "E-Reporting FR e-document format enables e-document submission; relevant to ZUGFeRD e-document export context."
-        }
-      ]
+      "hash": "78c0993099ef2da9825c2886d85e020ff3bc05acde55b217140d73fea4c100ae",
+      "at": "2026-12-27T00:44:01.851Z",
+      "picks": []
     },
     "object/codeunit/11043-de": {
       "kind": "object",
@@ -21160,12 +21207,23 @@
     },
     "object/codeunit/113": {
       "kind": "object",
-      "hash": "719f1ee94519711de651bc3429c789547315ad18c8ed28e234e682c0f3ec750e",
-      "at": "2026-11-30T14:57:24.620Z",
+      "hash": "42e9ca8edc62fe3c281a4854be53fc015e150c4c8c53b343a2a5107f5230b6ae",
+      "at": "2026-12-27T00:44:01.851Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/across-edit-posted-document",
-          "reason": "Vendor entry edit codeunit handles posting modifications to purchase documents including invoices."
+          "reason": "Vendor entry edit codeunit enables modification of posted purchase documents after posting."
+        }
+      ]
+    },
+    "object/codeunit/11308-be": {
+      "kind": "object",
+      "hash": "ff1510bc3b20a61f752230d1591bd4d262fd63f4bcb086fe5432c2ebe54f6380",
+      "at": "2026-12-27T00:44:01.851Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Belgium/how-to-print-periodic-vat-reports",
+          "reason": "INTERVAT helper codeunit supports Belgian VAT reporting including periodic declarations."
         }
       ]
     },
@@ -21251,6 +21309,17 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/finance-how-setup-vat-statement",
           "reason": "VAT Statement setup and calculation for determining VAT settlement amounts and reconciliation."
+        }
+      ]
+    },
+    "object/codeunit/11724-cz": {
+      "kind": "object",
+      "hash": "0f179a12707ce915fec33e737b4972269cfee1ed4619f9db6eb85848dd2a28b6",
+      "at": "2026-12-27T00:44:01.851Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/cash-desk-management",
+          "reason": "Cash desk management codeunit implements Czech cash receipt and withdrawal management functionality."
         }
       ]
     },
@@ -21474,12 +21543,12 @@
     },
     "object/codeunit/1233": {
       "kind": "object",
-      "hash": "55b26fb92aab403847b54f3e61076ac2325005768066ea9a9408973e6c4d4079",
-      "at": "2026-10-28T10:52:21.864Z",
+      "hash": "006d70d105f07f35e16fe142f427012309f97ee0a3b974459e0bb8d14e3bea1a",
+      "at": "2026-12-27T00:44:01.851Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/finance-collect-payments-with-sepa-direct-debit",
-          "reason": "Validates collection entries and customer partner types for SEPA direct debit processing."
+          "reason": "SEPA Direct Debit check codeunit validates collection entries and customer mandates for SEPA payments."
         }
       ]
     },

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -77,6 +77,8 @@ links:
   localizations: []
   videos:
     - video/3uVf6BEXt1w
+    - video/8037fdtrU1o
+    - video/bvGdaxC3sq8
   posts:
     - post/yzhums-com/63762
     - post/yzhums-com/76760
@@ -92,7 +94,7 @@ children: []
 coverage:
   learn: 5
   code: 10
-  video: 1
+  video: 3
   blog: 3
   guideline: 0
 bc_forms:
@@ -190,6 +192,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to import Change Log Setup (Table/Field) using Configuration Packages](../../../../posts/yzhums-com/76760.md) (community post): "import Change Log Setup configuration using Configuration Packages"
 - [Dynamics 365 Business Central Blog Series: Configuration Packages](../../../../posts/yzhums-com/77109.md) (community post): "Configuration Packages. This is an index page that links to yzhums articles on Business Central Configuration Packages"
 - [Why Onboarding Experiences are Important](../../../../videos/3uVf6BEXt1w.md) (video): "Template-based setup approach; In-product learning and intuitive guidance"
+- [What's New: Contoso Demo Tool (2025 release wave 1)](../../../../videos/8037fdtrU1o.md) (video): "Code-based demo data definition Translation support in demo data"
+- [Introducing: Contoso Demo Tool (2023 release wave 2)](../../../../videos/bvGdaxC3sq8.md) (video): "Demo modules; rapid start package; module dependencies; data layers"
 
 ## Business Central pages and reports
 

@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.013309000000000001
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-27T00:45:52.956Z",
+    "verdict": "approve",
+    "issues": [
+      "Overview says the subtopics match the phases and lists 'Overview' among them. The Overview subtopic describes the roadmap but is not itself a phase. The phases are more plausibly Prepare, Set up, Replicate, Upgrade and Complete. The wording is slightly loose but not misleading.",
+      "Key point on API data upgrade: linking 'skip to avoid long-running upgrades' with 'run later during completion' is a reasonable inference from the Upgrade data subtopic and the completion page. It is not stated as one explicit sequence in the summaries.",
+      "The Replicate data subtopic also covers Dynamics GP/SL sources. Leaving this out is fine given the hub's on-premises scope."
+    ],
+    "input_hash": "89d6a9272c105beec9385ee38f4cfc69fb06fdb7eb7167e99832d46ffea73e2c",
+    "cost_usd": 0.042836
   }
 }

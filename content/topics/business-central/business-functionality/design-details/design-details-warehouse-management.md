@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:21:35.729Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -48,6 +48,7 @@ links:
   changes:
     - change/bcapps/12541
     - change/bcapps/13724
+    - change/bcquality/192
 learn_toc_path:
   - Business functionality
   - Design details
@@ -101,6 +102,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#12541 Preserve transfer line UOM when toggling Direct Transfer](../../../../changes/bcapps/12541.md) (code change): "Preserve transfer line UOM when toggling Direct Transfer. When toggling Direct Transfer"
 - [#13724 Bug 651757: Allow warehouse pick for MTO subassembly after registered put-away](../../../../changes/bcapps/13724.md) (code change): "warehouse pick for MTO subassembly after registered put-away"
+- [#192 Add SCM functional knowledge domain](../../../../changes/bcquality/192.md) (code change): "covering item posting, reservations, warehouse adjustments, and requisition workflows"
 - [What's New: Concurrency in Warehousing (2024 release wave 1)](../../../../videos/QfOgUCXg94o.md) (video): "Concurrent warehouse entry posting"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

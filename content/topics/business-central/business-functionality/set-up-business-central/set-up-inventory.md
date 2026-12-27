@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.962Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -149,6 +149,7 @@ links:
     - change/bcapps/14716
     - change/bcapps/14845
     - change/bcapps/9180
+    - change/bcapps/9602
     - change/bcapps/9933
 learn_toc_path:
   - Business functionality
@@ -245,6 +246,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14716 [29x] Bug 660065 Direct transfer with "Shipment and Receipt" posting can't be posted when an In-Transit Code is specified](../../../../changes/bcapps/14716.md) (code change): "Direct transfers with "Shipment and Receipt" posting now work correctly when an In-Transit Code is specified"
 - [#14845 Inventory: Transfer Routes matrix shows a configured in-transit code for direct routes](../../../../changes/bcapps/14845.md) (code change): "The Transfer Routes Matrix now correctly displays a configured in-transit code for direct routes"
 - [#9180 Copy record links to posted Phys. Invt. Order and Recording headers](../../../../changes/bcapps/9180.md) (code change): "Record links attached to physical inventory order and recording headers are now copied"
+- [#9602 User experience for adding attribute in item categories is wrong](../../../../changes/bcapps/9602.md) (code change): "Item Category Attributes page reworked with code removed overall"
 - [#9933 [MAIN]-Fix-Bug 644909 Cant modify Item Template after Item deletion](../../../../changes/bcapps/9933.md) (code change): "Item Template validation no longer fails with warehouse entry errors"
 - [How Business Central 2026 Improves Item Variant Management with Pictures and Attributes.](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2583765754742144129--9ec9e7f41f.md) (community post): "Item variants can now have their own pictures for visual identification"
 - [Dynamics 365 Business Central: Control over adjustment of one item (Adjust Inventory)](../../../../posts/yzhums-com/70273.md) (community post): "The Allow Inventory Adjustment toggle on Inventory Setup"

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -67,6 +67,7 @@ links:
     - topic/business-central/development-and-administration
   localizations: []
   videos:
+    - video/no1mmnPfyNY
     - video/Ry9QvV6D7lg
     - video/y8WfOiJYDPs
   posts:
@@ -83,7 +84,7 @@ children: []
 coverage:
   learn: 5
   code: 1
-  video: 2
+  video: 3
   blog: 1
   guideline: 0
 bc_forms:
@@ -175,6 +176,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#12429 Skip enabling incomplete existing retention policies on install/upgrade](../../../changes/bcapps/12429.md) (code change): "Skip enabling incomplete existing retention policies on install/upgrade"
 - [NAV to Business Central: What Actually Moves, and What Needs to Change?](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7706250162700204847--ff7a1d395b.md) (community post): "Moving from Dynamics NAV to Business Central requires two separate projects: a technical upgrade"
+- [20260615 - Are We There Yet? The Journey from NAV to Business Central](../../../videos/no1mmnPfyNY.md) (video): "The Journey from NAV to Business Central. Topics: navision to bc migration"
 - [Dynamics GP Cloud Migration - Moving to Business Central](../../../videos/Ry9QvV6D7lg.md) (video): "GP migration cloud migration data migration configuration pages"
 - [#BCTalent Stories: GraVoc](../../../videos/y8WfOiJYDPs.md) (video): "migration; gp to bc transition; cross-skill program; consultant training"
 

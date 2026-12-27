@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:21:00.486Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -110,9 +110,8 @@ links:
     - change/bcapps/15408
     - change/bcapps/9522
     - change/bcapps/9523
+    - change/bcapps/9705
     - change/bcapps/9788
-    - change/bcapps/9963
-    - change/bcquality/192
 learn_toc_path:
   - Business functionality
   - Design details
@@ -194,8 +193,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15408 Bug 659694: Prevent Order Planning batch collisions and line number overflow](../../../../changes/bcapps/15408.md) (code change): "Order Planning now prevents batch collisions from sorting issues"
 - [#9522 Issue #9473 OnAfterIncreaseQty](../../../../changes/bcapps/9522.md) (code change): "Extensions can hook in after a quantity increase during planning"
 - [#9523 Issue #9474 OnBeforeDecreaseQtyForMaxQty](../../../../changes/bcapps/9523.md) (code change): "Raised before the quantity is decreased for the maximum quantity"
-- [#9788 [Master]-Incorrect Reservation Split Generated After Replanning a Replenishment Production Order Created by MRP Planning Run](../../../../changes/bcapps/9788.md) (code change): "replanning production orders with multiple component lines using the same item"
-- [#9963 [Extensibility Request] issue 30384: expose planning suggestions variable](../../../../changes/bcapps/9963.md) (code change): "Item Availability by Event page is now accessible"
-- [#192 Add SCM functional knowledge domain](../../../../changes/bcquality/192.md) (code change): "SCM functional knowledge domain added with nine scoped rules"
+- [#9705 [master] Transfer Order header deletion blocked by reserved quantity — inconsistent with line deletion and all other document types](../../../../changes/bcapps/9705.md) (code change): "Transfer order header deletion is now allowed when reserved quantities exist"
+- [#9788 [Master]-Incorrect Reservation Split Generated After Replanning a Replenishment Production Order Created by MRP Planning Run](../../../../changes/bcapps/9788.md) (code change): "replanning production orders with multiple component lines using the same"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

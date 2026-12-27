@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-27T00:45:54.704Z"
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -206,7 +206,7 @@ narrative: generated
 
 > AL object types in Business Central: tables, pages, codeunits, reports, queries, XMLports, extension objects, permission sets, profiles, entitlements, control add-ins, and test codeunits. It answers questions about what each object is for, its key properties and triggers, and how to extend it.
 
-Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Language elements](../language-elements.md) > Objects · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Language elements](../language-elements.md) > Objects · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -219,8 +219,8 @@ Testing has two pages: one on test codeunits and test methods, and one on test r
 ## Key points
 
 - Codeunits hold reusable business logic as procedures, with an OnRun trigger.
-- Table objects define fields, keys, triggers and metadata. Table keys cover primary, secondary, unique, clustered and IncludedFields keys.
-- Page extensions use addfirst, addlast, addafter, addbefore, modify and the move keywords. Page customizations are more limited: no variables, procedures or triggers, and they apply only to specified profiles (runtime 16).
+- Table objects define fields, keys, triggers and metadata. Keys can be primary or secondary, unique or clustered, and can include extra fields through IncludedFields to speed up queries.
+- Page extensions use addfirst, addlast, addafter, addbefore, modify and the move keywords. Page customizations are more limited: no variables, procedures or triggers, and they apply only to specified profiles.
 - Reports support RDL, Word and Excel layouts and request pages. XMLports import and export XML data. Queries join tables through dataitems and columns.
 - Permission sets can be composed with IncludedPermissionSets and ExcludedPermissionSets. Permission set extensions add permissions automatically on install and remove them on uninstall.
 - Entitlements define which objects customers can use based on licenses or Microsoft Entra roles, and support Marketplace app transactability.

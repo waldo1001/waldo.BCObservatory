@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -115,6 +115,7 @@ links:
   localizations: []
   videos:
     - video/B8cWQGwajwQ
+    - video/Yy5km7Ml0_0
   posts:
     - post/yzhums-com/67705
   guidelines: []
@@ -128,7 +129,7 @@ children: []
 coverage:
   learn: 11
   code: 0
-  video: 1
+  video: 2
   blog: 1
   guideline: 0
 bc_forms:
@@ -191,6 +192,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Business Central 2025 wave 2 (BC27): Record and edit easier with enhanced page scripting tool](../../../../posts/yzhums-com/67705.md) (community post): "These features make user acceptance testing easier by allowing consultants and stakeholders"
 - [In Preview: User Acceptance Testing with the Page Scripting Tool (2024 release wave 1)](../../../../videos/B8cWQGwajwQ.md) (video): "user acceptance testing; page scripting tool; script recording and playback"
+- [Business Central Under the Hood 9: The Engineering Systems Powering Business Central Development](../../../../videos/Yy5km7Ml0_0.md) (video): "Automated testing; build branches; test coverage; pull request validation"
 
 ## Business Central pages and reports
 

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.204Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -54,7 +54,8 @@ links:
   topics:
     - topic/business-central/business-functionality
   localizations: []
-  videos: []
+  videos:
+    - video/bvGdaxC3sq8
   posts:
     - post/yzhums-com/72442
     - post/yzhums-com/77475
@@ -68,7 +69,7 @@ children: []
 coverage:
   learn: 3
   code: 5
-  video: 0
+  video: 1
   blog: 2
   guideline: 0
 bc_forms:
@@ -117,6 +118,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Dynamics 365 Business Central: Open the same list in a new tab when switching companies](../../../posts/yzhums-com/72442.md) (community post): "open the same list page in a new tab while keeping the original company context"
 - [Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365](../../../posts/yzhums-com/77475.md) (community post): "automatically populate the Company Information page by pulling organization details from Microsoft 365"
+- [Introducing: Contoso Demo Tool (2023 release wave 2)](../../../videos/bvGdaxC3sq8.md) (video): "On-demand demo data creation; Enhanced company creation wizard"
 
 ## Business Central pages and reports
 

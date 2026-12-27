@@ -12,7 +12,7 @@ review:
   at: "2026-12-18T01:07:15.824Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -360,7 +360,6 @@ links:
     - topic/dev-itpro/development/programming-in-the-al-language/using-net-on-premises-only
   localizations: []
   videos:
-    - video/a8W1x0xwkv4
     - video/eUkx_VCcyoU
     - video/QhHgkCe3kkk
     - video/TVQ9ydSq6F8
@@ -403,7 +402,7 @@ children:
 coverage:
   learn: 340
   code: 37
-  video: 4
+  video: 3
   blog: 7
   guideline: 0
 bc_forms:
@@ -511,7 +510,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to check if the time zone supports daylight saving time (DST) via AL](../../../posts/yzhums-com/70129.md) (community post): "how to check whether a time zone supports daylight saving time (DST) in Business Central using AL code"
 - [Dynamics 365 Business Central: How to split a string on a fixed character (delimiter or separator) via AL](../../../posts/yzhums-com/70325.md) (community post): "String splitting in AL using the Text.Split method to parse delimited data"
 - [Dynamics 365 Business Central: How to pad a string to a specified length with a character (GetPaddedString)](../../../posts/yzhums-com/77663.md) (community post): "GetPaddedString pads strings by adding a character to reach a target length"
-- [... but can it play DOOM? (In Business Central)](../../../videos/a8W1x0xwkv4.md) (video): "AL development; user control host; typescript; webgl rendering; javascript interop"
 - [What's New: AL Language (2025 release wave 1)](../../../videos/eUkx_VCcyoU.md) (video): "What's New: AL Language (2025 release wave 1). Topics: al language"
 - [What's New in AL: Embedding Resources in Applications (2024 release wave 2)](../../../videos/QhHgkCe3kkk.md) (video): "Embedding resources in applications; get resource function; al development"
 - [What's Cooking in Business Central: Adding Resources to AL Applications](../../../videos/TVQ9ydSq6F8.md) (video): "al resources; resource folders; blob data; json parsing; extension packaging"

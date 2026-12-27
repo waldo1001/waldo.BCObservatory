@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -125,6 +125,7 @@ links:
     - change/bcapps/14539
     - change/bcapps/14645
     - change/bcapps/14653
+    - change/bcapps/14655
     - change/bcapps/14787
     - change/bcapps/14844
     - change/bcapps/14847
@@ -274,6 +275,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14539 [Master]- Onward WIP shipment records the destination work center on the source operation's ledger entry](../../../../changes/bcapps/14539.md) (code change): "Fixes a subcontracting issue where posting an onward WIP shipment"
 - [#14645 [29.x][Subcontracting] Create Return includes components and WIP from unrelated purchase orders- #14502](../../../../changes/bcapps/14645.md) (code change): "Return transfer orders in subcontracting now correctly filter by purchase order number"
 - [#14653 [main] Bug 654803 [Subcontracting] Changing vendor unexpectedly resets the worksheet Due Date](../../../../changes/bcapps/14653.md) (code change): "Changing a vendor in a subcontracting worksheet no longer unexpectedly resets"
+- [#14655 Bug 654802: [Subcontracting] Changing worksheet vendor replaces the production location and leaves the routing subcontractor unchanged](../../../../changes/bcapps/14655.md) (code change): "Changing worksheet vendor replaces the production location and leaves the routing subcontractor unchanged"
 - [#14787 [Backport 29.x] [Extensibility Request] [SCM] 2026-12-01](../../../../changes/bcapps/14787.md) (code change): "Also changes Subcontracting and Quality Management codeunits"
 - [#14844 Subcontracting: Skip subcontracting price calculation for routing lines without a work center](../../../../changes/bcapps/14844.md) (code change): "Subcontracting price calculation now skips routing lines without a work center"
 - [#14847 Subcontracting: Don't offer WIP transfer receipt lines for item charges](../../../../changes/bcapps/14847.md) (code change): "Item Charge Assignment in subcontracting no longer offers WIP transfer receipt lines"

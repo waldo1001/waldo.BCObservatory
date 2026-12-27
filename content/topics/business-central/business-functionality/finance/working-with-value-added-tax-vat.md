@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.893Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -249,6 +249,7 @@ links:
     - change/bcapps/15116
     - change/bcapps/15117
     - change/bcapps/15176
+    - change/bcapps/15806
     - change/bcapps/9089
     - change/bcapps/9260
     - change/bcapps/9340
@@ -424,6 +425,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15116 [MAIN]-Bug 662786 Calculate and Post VAT Settlement does not update analysis views with Update on Posting](../../../../changes/bcapps/15116.md) (code change): "Calculate and Post VAT Settlement report now updates analysis views set to Update on Posting"
 - [#15117 [29.x]-Bug 662482 Calculate and Post VAT Settlement does not update analysis views with Update on Posting](../../../../changes/bcapps/15117.md) (code change): "Calculate and Post VAT Settlement now updates analysis views when analysis view update on posting is enabled"
 - [#15176 SAF-T: blank tax codes, VAT totals, line accounts, products, asset valuations, 2.1 checks of exported sections](../../../../changes/bcapps/15176.md) (code change): "VAT totals for documents without VAT entries, ensures G/L account lines export with their own accounts"
+- [#15806 [MAIN] GST e-invoicing (IRN) not supported for RCM self-invoices (RCMDOM/RCMIMP) Required by Notification 04/2026-CT from 1 Jan 2027](../../../../changes/bcapps/15806.md) (code change): "GST e-invoicing (IRN) not supported for RCM self-invoices for Indian localization compliance"
 - [#9089 Merge-ES-Excluded-from-Calculation-to-W1](../../../../changes/bcapps/9089.md) (code change): "ES Excluded from Calculation functionality is merged into W1"
 - [#9260 Bug 637507: [master] [Report 743 VAT Reconciliation Report] Incorrect VAT Base and Amount when using Non-Deductible VAT](../../../../changes/bcapps/9260.md) (code change): "VAT Reconciliation Report now includes a configurable option to report either the total VAT amount"
 - [#9340 [main][Gen. Jnl.-Post Line]` Add var NextVATEntryNo to OnAfterGLFinishPosting in Code](../../../../changes/bcapps/9340.md) (code change): "OnAfterGLFinishPosting now exposes NextVATEntryNo as a var parameter"

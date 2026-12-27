@@ -12,7 +12,7 @@ review:
   at: "2026-12-25T00:47:22.928Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -249,7 +249,8 @@ links:
     - topic/dev-itpro/development/get-started/ready-to-go
     - topic/dev-itpro/development/get-started/marketplace-validation
   localizations: []
-  videos: []
+  videos:
+    - video/LDzOda1IOnE
   posts:
     - post/demiliani-com/12874
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4656464818096012006--003bfcdd4e
@@ -270,7 +271,7 @@ children:
 coverage:
   learn: 29
   code: 0
-  video: 0
+  video: 1
   blog: 4
   guideline: 0
 bc_forms: []
@@ -339,5 +340,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [AI-Part2: Setup-Vscode-al-copilot-business-central](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4656464818096012006--003bfcdd4e.md) (community post): "Setting up Visual Studio Code, the AL Language extension, and GitHub Copilot"
 - [How to Set Up a New Business Central Development Project – The 100% Correct Way](../../../posts/stefanmaron-com/https-stefanmaron-com-posts-how-to-set-up-a-new-business-central-development-project--cc8dba8c26.md) (community post): "This guide covers the essential setup steps for creating a new Business Central AL development project"
 - [Business Central 2026 release wave 1 (BC28): Download Symbols from Global NuGet Sources (without any environment)](../../../posts/yzhums-com/70782.md) (community post): "new AL command to download symbol files directly from Microsoft's"
+- [What's New: Opening Visual Studio Code from the Web Client (2025 release wave 1)](../../../videos/LDzOda1IOnE.md) (video): "Opening Visual Studio Code from the Web Client development workflow"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

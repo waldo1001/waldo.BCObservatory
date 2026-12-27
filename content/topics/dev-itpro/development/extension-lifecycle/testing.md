@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -92,14 +92,13 @@ links:
   videos:
     - video/5GoAzII20L0
     - video/6B6F38AswE8
-    - video/9CW5mydS9Vs
     - video/Aqi8Uq2bQyI
     - video/EurgqGU1jG0
     - video/hNom9ZZuca0
     - video/JI9OpaBx0nk
     - video/KnyS6ZKI_2c
-    - video/xr8C3c6WhOI
   posts:
+    - post/aardvarklabs-blog/3214
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-07-al-eventlens-0-1-6-the-handler-lens-and-a-fix-that-needed-fixing--1510616044
     - post/gerardorenteria-blog/11565
     - post/katson-com/5562
@@ -144,8 +143,8 @@ children: []
 coverage:
   learn: 8
   code: 0
-  video: 9
-  blog: 11
+  video: 7
+  blog: 12
   guideline: 0
 bc_forms:
   - 149000
@@ -222,6 +221,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#159 3 AL/BC testing patterns from an external BC testing expert's blog (Luc van Vugt, fluxxus.nl)](../../../../changes/bcquality/159.md) (code change): "AL testing patterns from an external BC testing expert's blog"
 - [#280 knowledge(testing): ExpectedError must identify the intended error](../../../../changes/bcquality/280.md) (code change): "ExpectedError must identify the intended error. The testing knowledge article"
 - [#292 Refactor review fixtures into article-local registrations](../../../../changes/bcquality/292.md) (code change): "Review fixtures can now be registered in article-local JSON files"
+- [Streamline AL Development Using Copilot Code Review](../../../../posts/aardvarklabs-blog/3214.md) (community post): "assist with AL code reviews by checking code against detailed standards"
 - [AL EventLens 0.1.6: the handler lens, and a fix that needed fixing](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-07-al-eventlens-0-1-6-the-handler-lens-and-a-fix-that-needed-fixing--1510616044.md) (community post): "Handler lens shows test usage counts above handler functions such as MessageHandler, ConfirmHandler and PageHandler"
 - [AL Language extension for Microsoft Dynamics 365 Business Central version 16.2.1869542 (New version)](../../../../posts/gerardorenteria-blog/11565.md) (community post): "Testing enhancements enable HTTP request mocking with TestHttpRequestPolicy"
 - [Copilots & Agents for BC #4: Trust, but Test](../../../../posts/katson-com/5562.md) (community post): "Testing copilots in Business Central requires a different approach than traditional AL code testing"
@@ -235,13 +235,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [South Coast Summit 2025 - AI-Driven Page Scripting: Practical Use Cases for Dynamics 365](../../../../posts/wingate365-com/https-blog-wingate365-com-2025-10-south-coast-summit-2025-ai-driven-page-html--8f5384bed0.md) (community post): "structured approach to using AI for creating and scaling page scripting test automation"
 - [What's New: Run Page Scripts in CICD Pipelines (2024 release wave 2)](../../../../videos/5GoAzII20L0.md) (video): "Page scripting; automated testing; ci/cd pipelines"
 - [What's Next: AL-Go for GitHub (2025 release wave 1)](../../../../videos/6B6F38AswE8.md) (video): "AL-Go for GitHub security indirect templates nuget testing devops"
-- [Microsoft presents: Tests, dependencies, runners and evals for BC applications](../../../../videos/9CW5mydS9Vs.md) (video): "deterministic testing; propagated dependencies; application test library"
 - [What's new in Page Scripting (2026 release wave 2)](../../../../videos/Aqi8Uq2bQyI.md) (video): "user acceptance testing; test recording; localization"
 - [20260504 - Super fast tests covering 100% of your code](../../../../videos/EurgqGU1jG0.md) (video): "automated testing; code coverage; interfaces; al development"
-- [What's new: Testability Enhancements (2026 release wave 2)](../../../../videos/hNom9ZZuca0.md) (video): "Data-driven Testing in AL"
+- [What's new: Testability Enhancements (2026 release wave 2)](../../../../videos/hNom9ZZuca0.md) (video): "Data-driven Testing in AL; Test Handlers; Opt-in Test Handlers"
 - [Introducing: How to Mock Outbound Http Calls for Easier Testing (2025 release wave 1)](../../../../videos/JI9OpaBx0nk.md) (video): "outbound http testing; mocking; http client handler; al test"
 - [What's New: Page Scripting Enhancements (2025 release wave 2)](../../../../videos/KnyS6ZKI_2c.md) (video): "page scripting; user acceptance testing; recording enhancements"
-- [What's New : AL-Go for GitHub on Quality and Testability (2025 release wave 1)](../../../../videos/xr8C3c6WhOI.md) (video): "Page Scripting Tests in AL-Go Workflow"
 
 ## Business Central pages and reports
 

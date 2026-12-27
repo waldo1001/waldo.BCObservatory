@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:16:53.515Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -224,6 +224,7 @@ links:
     - change/bcapps/9062
     - change/bcapps/9398
     - change/bcapps/9531
+    - change/bcquality/192
 learn_toc_path:
   - Business functionality
   - Design details
@@ -331,6 +332,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9062 [Master]-Production Order - WIP shows incorrect consumption amount.](../../../../changes/bcapps/9062.md) (code change): "Incorrect consumption amount shown for production orders in the WIP valuation report"
 - [#9398 [Main]Incorrect Cost Amount (Actual) in Value Entries after posting Assembly Process and calulating the assembly standard costsInitial commit](../../../../changes/bcapps/9398.md) (code change): "per-unit and per-output indirect costs match.. Root cause: per-unit and per-output indirect costs"
 - [#9531 [Master]- Report 152 "Calculate Low Level Code" terminates with error: "Cannot add instance as another with key %1 has already been added." after upgrade to v28.1](../../../../changes/bcapps/9531.md) (code change): "Report 152 crashed when an item and its SKUs referenced the same Production BOM"
+- [#192 Add SCM functional knowledge domain](../../../../changes/bcquality/192.md) (code change): "SCM functional knowledge domain added with nine scoped rules and self-contained AL code"
 - [What's New: Concurrent Inventory Posting (2025 release wave 1)](../../../../videos/64_cQzp8BP4.md) (video): "Enable multiple users to post item ledger entries and value entries at the same time"
 
 ## Business Central pages and reports

@@ -12,7 +12,7 @@ review:
   at: "2026-12-24T01:04:45.658Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -283,8 +283,6 @@ links:
   videos:
     - video/dSPRY1_f1S0
     - video/Gjs00Wy0HlI
-    - video/vDGrVHQHLA0
-    - video/weDf53bJOL4
     - video/WU2fLjIQSuU
   posts:
     - post/demiliani-com/12116
@@ -316,7 +314,7 @@ children:
 coverage:
   learn: 35
   code: 0
-  video: 5
+  video: 3
   blog: 4
   guideline: 0
 bc_forms:
@@ -391,8 +389,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 2 (BC29): Retained DEV extensions (DEV extensions remain installed during environment update)](../../../posts/yzhums-com/76570.md) (community post): "DEV extensions published from VS Code are no longer uninstalled when an environment is updated"
 - [AL Go for GitHub February Office Hour](../../../videos/dSPRY1_f1S0.md) (video): "Private repository support in AL-Go"
 - [What's New: AL-Go for GitHub on Build and Performance (2025 release wave 1)](../../../videos/Gjs00Wy0HlI.md) (video): "What's New: AL-Go for GitHub on Build and Performance"
-- [AL-Go for Github May Office Hour](../../../videos/vDGrVHQHLA0.md) (video): "AL-Go for Github May Office Hour"
-- [What's New in AL: Go for GitHub (2024 release wave 2)](../../../videos/weDf53bJOL4.md) (video): "What's New in AL: Go for GitHub (2024 release wave 2)"
 - [What's New: AL Go for GitHub (2023 release wave 2)](../../../videos/WU2fLjIQSuU.md) (video): "Update AL Go system files workflow"
 
 ## Business Central pages and reports

@@ -12,7 +12,7 @@ review:
   at: "2026-12-06T00:54:52.153Z"
   flags: []
 generated:
-  at: "2026-12-23T01:03:45.974Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -312,13 +312,9 @@ links:
     - topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview
   localizations: []
   videos:
-    - video/q9Q1fOA0818
+    - video/K8nFVw5M-Po
   posts:
     - post/demiliani-com/13611
-    - post/jeremyvyska-com/https-jeremyvyska-com-2026-02-10-building-at-scale-long-running-ai-agents-for-real-development--5216a7f1e1
-    - post/jeremyvyska-com/https-jeremyvyska-com-2026-03-01-agentic-development-training-spring-summer-2026--c7a78a86a6
-    - post/jeremyvyska-com/https-jeremyvyska-com-2026-03-30-agentic-development-training-beginner-recording-now-available-plus--4942197c10
-    - post/jeremyvyska-com/https-jeremyvyska-com-2026-10-25-fall-2026-agentic-development-classes--bd5f244068
   guidelines: []
   changes:
     - change/bcapps/10205
@@ -335,7 +331,7 @@ coverage:
   learn: 56
   code: 3
   video: 1
-  blog: 5
+  blog: 1
   guideline: 0
 bc_forms:
   - 8350
@@ -382,11 +378,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10205 Deprecate Text Completion API in AI SDK (work item 621038)](../../changes/bcapps/10205.md) (code change): "The Text Completion API in the Azure OpenAI AI module is marked obsolete"
 - [From Chat Completions to Responses API: why Azure OpenAI’s new paradigm changes everything.](../../posts/demiliani-com/13611.md) (community post): "Business Central's System.AI namespace currently wraps Chat Completions and provides guardrails, telemetry, and managed resources"
-- [Building at Scale: Long-Running AI Agents for Real Development](../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-02-10-building-at-scale-long-running-ai-agents-for-real-development--5216a7f1e1.md) (community post): "long-running agentic mode to build a 38-app Business Central ecosystem"
-- [Agentic Development Training Spring/Summer 2026](../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-03-01-agentic-development-training-spring-summer-2026--c7a78a86a6.md) (community post): "agentic development training program in two phases: three online levels"
-- [Agentic Development Training: Beginner Recording Now Available — Plus What’s Coming Next](../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-03-30-agentic-development-training-beginner-recording-now-available-plus--4942197c10.md) (community post): "building first automated Business Central development workflows"
-- [Fall 2026 Agentic Development Classes: Copilot Refresh, Claude Code, and BCQuality](../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-10-25-fall-2026-agentic-development-classes--bd5f244068.md) (community post): "agentic development classes for Business Central developers: a VS Code GitHub Copilot"
-- [Microsoft Dynamics 365 Business Central](../../videos/q9Q1fOA0818.md) (video): "ai integration; Dynamics 365 Copilot; Automated workflows; Real-time insights"
+- [Business Central Under the Hood Special Edition: The Future of AL with Vibe Coding](../../videos/K8nFVw5M-Po.md) (video): "ai-assisted development; agent mode; github copilot; specification-driven development"
 
 ## Business Central pages and reports
 

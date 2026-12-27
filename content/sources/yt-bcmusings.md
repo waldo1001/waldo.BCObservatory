@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-26T00:11:35.142Z"
+  at: "2026-12-27T00:12:38.908Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 14e5459a56eee836f1f930537a7eeaac7dbdff76436964b77997538650c5bd23
@@ -29,11 +29,9 @@ links:
   learn: []
   objects: []
   features:
-    - feature/573613
     - feature/573624
     - feature/576872
     - feature/577820
-    - feature/578068
     - feature/579980
   topics: []
   localizations: []
@@ -121,15 +119,11 @@ footprint:
     - id: other set authorization
       weight: 1
   features:
-    - id: feature/573613
-      weight: 1
     - id: feature/573624
       weight: 1
     - id: feature/576872
       weight: 1
     - id: feature/577820
-      weight: 1
-    - id: feature/578068
       weight: 1
     - id: feature/579980
       weight: 1
@@ -170,8 +164,6 @@ Items per quarter, oldest first:
 
 ## Roadmap features it demonstrates
 
-- [Cross-environment Master Data Management](../features/573613.md): Finance, in preview, GA 2027-01, 1 video
-- [Envision and design AI agents in Business Central](../features/578068.md): Copilot and agents, in preview, GA 2027-04, 1 video
 - [Fill forms faster with Autofill - Auto paste](../features/579980.md): Copilot and agents, in preview, GA 2027-04, 1 video
 - [Manually upload 1099 forms to the IRIS](../features/573624.md): USA, in preview, GA 2027-01, 1 video
 - [Use AI resources for your Copilot extensions](../features/577820.md): Copilot and agents, in preview, GA 2027-04, 1 video

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:38.666Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -145,6 +145,7 @@ links:
     - change/bcapps/9224
     - change/bcapps/9346
     - change/bcapps/9538
+    - change/bcquality/192
 learn_toc_path:
   - Business functionality
   - Planning
@@ -254,6 +255,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9224 [main] GitHub event batch 1746](../../../changes/bcapps/9224.md) (code change): "Calculate Plan - Plan. Wksh. and Whse.-Source - Create Document reports"
 - [#9346 [master]-Cannot delete Project Planning Line due to incorrect reservation entries](../../../changes/bcapps/9346.md) (code change): "Inventory Profile Offsetting codeunit, which is used for planning"
 - [#9538 [main]- Requests to Approve: Open Record shows wrong Requisition Worksheet batch after viewing a different batch](../../../changes/bcapps/9538.md) (code change): "Requisition batch when opened from an approval record"
+- [#192 Add SCM functional knowledge domain](../../../changes/bcquality/192.md) (code change): "available-to-promise and requisition action messages"
 - [Approval Workflows for Item Journals and Requisition Worksheets](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-5164599344222477027--9edacb0c44.md) (community post): "requisition worksheets, and planning worksheets can require approval before converting lines"
 - [Create Purchase Orders from Drop Shipments](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7334878023159275001--89079995d0.md) (community post): "Create Purchase Orders action on sales orders; drop shipment lines in order planning calculations"
 - [Approval Workflows in Planning Worksheet](../../../posts/olofsimren-com/3779.md) (community post): "planners carry out planning suggestions and addresses compliance requirements"

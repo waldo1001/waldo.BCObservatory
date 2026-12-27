@@ -1,21 +1,23 @@
 {
   "week": "2026-W51",
-  "input_hash": "b1714a95e6d0b0dc760414fc026ace193537c983c06cc0841d82fc9449369da1",
-  "text": "Several fixes this week change behaviour around security and authorization. #15574 clears stored Document Exchange OAuth tokens when the service is disabled or its URLs change, and #15500 moves Yodlee session data to isolated storage and marks the session table for obsolescence. #14989 moves Norwegian Electronic VAT to Altinn 3 scopes, so existing setups are disabled and users must authorize again. IRS Forms permission errors are fixed in #15581 and backported in #15584. Posting and costing fixes include #14916 for the prepayment deduction line, #15352 for check voids, #15050 for Unit Cost (LCY), #15324 for a race in Item Jnl.-Post Line, and #15092, which now rejects off-precision transfer quantities. Number overflow is guarded in Order Planning (#15408) and project planning lines (#15416). German e-documents get several XRechnung and ZUGFeRD fixes (#15002, #15418, #14988, #14440, #14119), plus BT-70 export in #14880 and embedded XML reading in #15403. New features include a Manufacturing category in Manual Setup (#15473), password-protected certificates for Master Data Management (#15551), and an embedded video player for early access features (#15399). Expense Agent and Sales Order Agent also got fixes, for example #15405 and #14725. BCQuality added guidance articles such as #322 and #324.",
+  "input_hash": "e1bff2d675cfeecbb8d7331d226afa5833d9d6c3481601973a51a2c1ea965bec",
+  "text": "The most visible behaviour changes this week are in security and authorization. #15574 clears stored Document Exchange OAuth tokens when the service is disabled or its URLs change. #15500 moves Yodlee session data to isolated storage. #14989 switches Norwegian Electronic VAT to Altinn 3 scopes and disables existing setups, so users must authorize again. #15045 shares the Shopify offline token across companies on one store. IRS Forms permission errors are fixed in #15581 and backported in #15584. In e-documents, German XRechnung and ZUGFeRD exports got several corrections: order references in #14885, per-line shipment dates in #15002 and #15418, empty dates in #14440, and unit codes in #14988. #14880 adds the deliver-to name, and #14119 drops the Sell-to E-Mail requirement. #15403 reads embedded XML from ZUGFeRD PDFs. In manufacturing and inventory, #14112 adds a default production order location, #15092 rejects off-precision transfer quantities, #14505 validates direct transfers on routes, and #15408 and #15416 guard against number overflow. #15324 addresses a race in concurrent inventory posting. Expense Agent, Sales Order Agent and Copilot also changed, including #15389, #15417 and #15401. Shopify refunds were fixed in #15240 and #15175. #12926 marks Http Web Request Mgt. obsolete.",
   "changes": 80,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.083222,
-  "at": "2026-12-21T00:12:34.708Z",
+  "cost_usd": 0.084798,
+  "at": "2026-12-27T00:12:38.908Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-21T00:47:00.451Z",
+    "at": "2026-12-27T00:44:58.127Z",
     "verdict": "approve",
     "issues": [
-      "Minor: #15408 also prevents Order Planning batch collisions, not only line number overflow; the paragraph simplifies this but is not wrong."
+      "#15416 is about project (job) planning line numbers during journal posting, not manufacturing or inventory. Grouping it with #15408 under 'manufacturing and inventory' is a little loose, but 'guard against number overflow' is accurate.",
+      "#15551 (Master Data Management certificate setup now requires password-protected certificates) is a security-related behaviour change. It could have gone in the opening security sentence, though leaving it out is not an error.",
+      "The Expense Agent, Sales Order Agent and Copilot sentence gives no detail. A few words on what changed would help: #15389 corporate card handling, #15417 an Application Area Setup permission for the Sales Order Agent, #15401 GPT-6 as the default model for bank reconciliation with Copilot."
     ],
-    "input_hash": "b1714a95e6d0b0dc760414fc026ace193537c983c06cc0841d82fc9449369da1",
-    "cost_usd": 0.186076,
+    "input_hash": "e1bff2d675cfeecbb8d7331d226afa5833d9d6c3481601973a51a2c1ea965bec",
+    "cost_usd": 0.187704,
     "applied": [],
     "rejected_edits": []
   }

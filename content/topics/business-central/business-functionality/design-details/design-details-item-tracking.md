@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:34.661Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -130,8 +130,7 @@ links:
     - change/bcapps/9464
     - change/bcapps/9465
     - change/bcapps/9466
-    - change/bcapps/9651
-    - change/bcapps/9754
+    - change/bcapps/9810
     - change/bcapps/9864
     - change/bcapps/9898
     - change/bcapps/9982
@@ -225,11 +224,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9464 [Extensibility Request] issue 30349: add OnBeforeCheckTrackingIfRequired event to Item Journal Line](../../../../changes/bcapps/9464.md) (code change): "perform custom item tracking validation and raise more meaningful error"
 - [#9465 [Extensibility Request] issue 30350: add OnBeforeTestFirstApplyItemLedgerEntryTracking event](../../../../changes/bcapps/9465.md) (code change): "extensions can validate item tracking and optionally modify the Item Tracking"
 - [#9466 [Extensibility Request] issue 30351: extend OnCheckExpirationDateOnBeforeAssignExpirationDate event](../../../../changes/bcapps/9466.md) (code change): "expiration date assignment logic using the IsHandled pattern"
-- [#9651 [Extensibility Request] issue 30352: add SkipNewExpirationDateCheck to OnCheckExpirationDateOnAfterCalcSumLot](../../../../changes/bcapps/9651.md) (code change): "add SkipNewExpirationDateCheck to OnCheckExpirationDateOnAfterCalcSumLot"
-- [#9754 [Extensibility Request] issue 30380: add OnSplitPostedWhseReceiptLineOnNotFindWhseItemEntryRelation event](../../../../changes/bcapps/9754.md) (code change): "Item Tracking Management, allowing extensions to customize the handling of posted warehouse receipt lines"
-- [#9864 [Extensibility Request] issue 29078: Add OnBeforeTestTransferLine event](../../../../changes/bcapps/9864.md) (code change): "An OnBeforeTestTransferLine integration event was added to the TestTransferLine"
-- [#9898 [Main]-The Reservation Entry does not exist error when creating a Purchase Order from a Sales Order](../../../../changes/bcapps/9898.md) (code change): "Reservation Entry does not exist error when creating a Purchase Order from a Sales Order"
-- [#9982 [Main] Item tracking validation when lot numbers are assigned concerns the warehouse pick level rather than at the sales order levelInitial Commit](../../../../changes/bcapps/9982.md) (code change): "item tracking validation for assigned lot numbers was evaluated at the warehouse pick level"
+- [#9810 [master]-Edit in Excel fails with false duplicate error when creating new Item Variants](../../../../changes/bcapps/9810.md) (code change): "Item Variants page no longer fails with a false duplicate"
+- [#9864 [Extensibility Request] issue 29078: Add OnBeforeTestTransferLine event](../../../../changes/bcapps/9864.md) (code change): "OnBeforeTestTransferLine integration event was added to the TestTransferLine"
+- [#9898 [Main]-The Reservation Entry does not exist error when creating a Purchase Order from a Sales Order](../../../../changes/bcapps/9898.md) (code change): "creating a Purchase Order from a Sales Order. The earlier change"
+- [#9982 [Main] Item tracking validation when lot numbers are assigned concerns the warehouse pick level rather than at the sales order levelInitial Commit](../../../../changes/bcapps/9982.md) (code change): "Item tracking validation for assigned lot numbers was evaluated at the warehouse pick level"
 - [Dynamics 365 Business Central: Automatically create Lot/Serial No. Information card on posting (No customization)](../../../../posts/yzhums-com/67269.md) (community post): "automatically create Lot/Serial No. Information card on posting; item tracking; lot numbers; serial numbers"
 - [Dynamics 365 Business Central: How to record extra serial or lot number information (Item Tracking Comments)](../../../../posts/yzhums-com/68786.md) (community post): "Recording extra information for serial or lot numbers using the Item Tracking Comments feature"
 - [Business Central 2026 release wave 1 (BC28): Experience improved usability in manufacturing](../../../../posts/yzhums-com/72006.md) (community post): "serial-tracked items get one line with quantity 1 per serial number"

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -74,9 +74,7 @@ links:
     - topic/dev-itpro/development/extension-lifecycle
   localizations: []
   videos:
-    - video/gGgIx5EOXTE
     - video/JKsLjwSh0SQ
-    - video/xr8C3c6WhOI
   posts:
     - post/demiliani-com/12422
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2501623073598492643--ce507d65a8
@@ -100,7 +98,7 @@ children: []
 coverage:
   learn: 6
   code: 0
-  video: 3
+  video: 1
   blog: 4
   guideline: 0
 bc_forms: []
@@ -155,8 +153,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [How I Recreated the Extension Upload Experience in Business Central](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2501623073598492643--ce507d65a8.md) (community post): "The PTE Extension Management app provides an upload page with deployment scheduling"
 - [BC Friday Tips #85 Schedule PTE Extension Updates from the Admin Centre](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-85-schedule-pte-extension-updates--b3aee1ab46.md) (community post): "Business Central automatically deploys extensions during the scheduled window"
 - [Dynamics 365 Business Central: Cancelling a scheduled PTE update install (Next Major/Next Minor)](../../../../posts/yzhums-com/69918.md) (community post): "cancelling a scheduled app update when deploying to the next version"
-- [How I reduced my on-prem pipeline from 138 to 17 builds of Business Central](../../../../videos/gGgIx5EOXTE.md) (video): "on-prem; runtime apps; emit version; pipeline optimization"
-- [What's New in AL: Dependency Publishing (2024 release wave 2)](../../../../videos/JKsLjwSh0SQ.md) (video): "Dependency Publishing Options - Default"
-- [What's New : AL-Go for GitHub on Quality and Testability (2025 release wave 1)](../../../../videos/xr8C3c6WhOI.md) (video): "Exclude Apps by ID During Deployment"
+- [What's New in AL: Dependency Publishing (2024 release wave 2)](../../../../videos/JKsLjwSh0SQ.md) (video): "Dependency Publishing; Extension restore on failed deployment"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

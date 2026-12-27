@@ -12,7 +12,7 @@ review:
   at: "2026-12-21T00:47:53.245Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -479,7 +479,6 @@ links:
     - topic/business-central/development-and-administration/migrate-to-business-central-online
   localizations: []
   videos:
-    - video/bvGdaxC3sq8
     - video/Zm_qlPtUhNM
   posts: []
   guidelines: []
@@ -495,7 +494,7 @@ children:
 coverage:
   learn: 77
   code: 164
-  video: 2
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -785,7 +784,6 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Introducing: Contoso Demo Tool (2023 release wave 2)](../../videos/bvGdaxC3sq8.md) (video): "demo data; contoso; demo modules; rapid start package"
 - [BCTalent Stories: Sabre Limited](../../videos/Zm_qlPtUhNM.md) (video): "talent acquisition; workforce development; reskill program; training and coaching"
 
 ## Business Central pages and reports

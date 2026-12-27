@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:28:14.151Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -49,9 +49,7 @@ links:
   topics:
     - topic/dev-itpro/development/development-environment
   localizations: []
-  videos:
-    - video/8t3WaWh7K9Y
-    - video/LDRziYUdlAg
+  videos: []
   posts:
     - post/waldo-be/318581
   guidelines: []
@@ -68,7 +66,7 @@ children: []
 coverage:
   learn: 3
   code: 0
-  video: 2
+  video: 0
   blog: 1
   guideline: 0
 bc_forms: []
@@ -114,7 +112,5 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12947 [MCP] Provide environment and company descriptions to the platform](../../../../changes/bcapps/12947.md) (code change): "Provide environment and company descriptions to the platform"
 - [#9402 Fix RSA private key PEM import](../../../../changes/bcapps/9402.md) (code change): "RSA private key import from PEM format now works correctly"
 - [BC Telemetry Buddy .. now with (community) knowledge](../../../../posts/waldo-be/318581.md) (community post): "BC Telemetry Buddy now includes a two-layer knowledge base that shares telemetry troubleshooting patterns"
-- [What's New in AL: Easy Access to Source Code with Open In VS Code and GitHub Projects (2024)](../../../../videos/8t3WaWh7K9Y.md) (video): "AL-Go for GitHub automatic population of source control details"
-- [AL-Go for Github April Office Hour](../../../../videos/LDRziYUdlAg.md) (video): "AL-Go for Github April Office Hour"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

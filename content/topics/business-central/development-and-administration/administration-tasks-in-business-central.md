@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.749Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -376,6 +376,7 @@ links:
   localizations: []
   videos:
     - video/efoFM5uiCxg
+    - video/Ty6ZvzJYAvI
   posts:
     - post/thinkaboutit-be/8428
     - post/yzhums-com/63803
@@ -397,7 +398,7 @@ children:
 coverage:
   learn: 34
   code: 92
-  video: 1
+  video: 2
   blog: 3
   guideline: 0
 bc_forms:
@@ -565,6 +566,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to disable/hide OneDrive action group for all users](../../../posts/yzhums-com/63803.md) (community post): "Administrators can disable OneDrive features for all users through the OneDrive Setup assisted setup guide"
 - [Business Central 2026 release wave 1 (BC28.1): Control the lifecycle of report layouts (Layout Status)](../../../posts/yzhums-com/72933.md) (community post): "Layout statuses control approval stages: Draft, Pending Approval, Approved, and Retired"
 - [What's New: Get Notified of Issues with Job Queues (2024 release wave 2)](../../../videos/efoFM5uiCxg.md) (video): "Job queue notifications; background processing; in-product notifications; business events"
+- [Episode 521: 50 Developers, Zero Playbook: The Leadership Conversation Nobody's Having](../../../videos/Ty6ZvzJYAvI.md) (video): "team governance; change management; developer adoption; technical education; leadership conversations"
 
 ## Business Central pages and reports
 

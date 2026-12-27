@@ -12,7 +12,7 @@ review:
   at: "2026-12-22T00:52:55.119Z"
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -472,6 +472,7 @@ links:
     - change/bcapps/13724
     - change/bcapps/14014
     - change/bcapps/14111
+    - change/bcapps/14655
     - change/bcapps/14811
     - change/bcapps/15428
     - change/bcapps/15429
@@ -690,6 +691,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13724 Bug 651757: Allow warehouse pick for MTO subassembly after registered put-away](../../../changes/bcapps/13724.md) (code change): "Warehouse pick selection for make-to-order subassemblies now allows higher-level"
 - [#14014 Bug 648872: [UX][Manufacturing] Many actions are enabled on an empty "Released Produciton Orders" page resulting in errors when clicked](../../../changes/bcapps/14014.md) (code change): "Actions on the Released Production Orders page are now disabled when the page opens"
 - [#14111 Slice 636866: [Subcontracting] Subcontracting Summary Factbox on Released Production Order Card](../../../changes/bcapps/14111.md) (code change): "New FactBox displays nine order-level indicators for subcontracting orders"
+- [#14655 Bug 654802: [Subcontracting] Changing worksheet vendor replaces the production location and leaves the routing subcontractor unchanged](../../../changes/bcapps/14655.md) (code change): "Preserves the production receiving location when changing the worksheet vendor"
 - [#14811 [main] Manufacturing – Changing Starting Date-Time on a Prod. Order Routing line fails with "The sum of setup, move and wait time exceeds the available time in the period" when Queue Time is set and Schedule Manually is enabled](../../../changes/bcapps/14811.md) (code change): "Changing Starting Date-Time on a Prod. Order Routing line"
 - [#15428 [Manufacturing] Quantity field is now available in Production BOM lines](../../../changes/bcapps/15428.md) (code change): "Quantity field is now available in Production BOM lines"
 - [#15429 [Manufacturing] Line no. can be added to the page now.](../../../changes/bcapps/15429.md) (code change): "Line no. can be added to the page now"

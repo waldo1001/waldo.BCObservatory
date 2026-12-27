@@ -12,7 +12,7 @@ review:
   at: "2026-12-19T01:06:32.003Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -396,8 +396,12 @@ links:
     - topic/dev-itpro/development/troubleshooting
   localizations: []
   videos:
+    - video/KN-X4gBu8nE
+    - video/LDRziYUdlAg
     - video/nMiLzdfidos
+    - video/w9c-j29nAFM
   posts:
+    - post/aardvarklabs-blog/3032
     - post/aardvarklabs-blog/4177
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-07-weekly-review-business-central-al-development-june-28-july-4-2026--3ba0f69570
     - post/gerardorenteria-blog/13675
@@ -447,8 +451,8 @@ children:
 coverage:
   learn: 524
   code: 78
-  video: 1
-  blog: 12
+  video: 4
+  blog: 13
   guideline: 0
 bc_forms:
   - 16
@@ -609,6 +613,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9650 [Master] -Revert Changes- 'Greater Than' Withholding Tax Calculation Rule is not applied correctly in Withholding Tax Posting Setup.](../../changes/bcapps/9650.md) (code change): "Reverts the earlier change from PR 9515 to how the 'Greater Than' withholding tax calculation"
 - [#9876 [Subscription Billing] Rename progress tracker](../../changes/bcapps/9876.md) (code change): "Codeunit 8035 renamed from 'Progress Tracker' to 'Sub. Billing Progress Tracker'"
 - [#87 Fix knowledge corpus integrity issues](../../changes/bcquality/87.md) (code change): "Dead knowledge and sample references in skill documentation were replaced with canonical current articles"
+- [Using AI to Simplify Complex Documentation and Design Tasks](../../posts/aardvarklabs-blog/3032.md) (community post): "using Microsoft 365 Copilot with Notebooks to parse supplier requirements"
 - [Building the AL Exploration Tool I Always Wanted](../../posts/aardvarklabs-blog/4177.md) (community post): "A developer shares how they built a VS Code extension for exploring AL codebases visually"
 - [Weekly Review: Business Central AL Development – June 28–July 4, 2026](../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-07-weekly-review-business-central-al-development-june-28-july-4-2026--3ba0f69570.md) (community post): "This weekly review curates Business Central AL development posts"
 - [📝 Adding Notes to Financial Report Lines 📊](../../posts/gerardorenteria-blog/13675.md) (community post): "AL extension adds line-level notes to financial reports; new fields added"
@@ -621,7 +626,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Agentic Development Training: Beginner Recording Now Available — Plus What’s Coming Next](../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-03-30-agentic-development-training-beginner-recording-now-available-plus--4942197c10.md) (community post): "building first automated Business Central development workflows"
 - [BC Friday Tips #62 VS Code AL Themes](../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-62-vs-code-al-themes--b6e93a2c5d.md) (community post): "The AL Language extension in VS Code includes built-in themes called Business Central Light and Business Central Dark"
 - [AL Pocket Tools](../../posts/thatnavguy-com/https-thatnavguy-com-projects-al-pocket-tools--9c3084464c.md) (community post): "provides utilities for Dynamics 365 Business Central developers"
+- [20261123 - GitHub for Azure DevOps users](../../videos/KN-X4gBu8nE.md) (video): "GitHub Actions; AL-Go for GitHub; GitHub workflows"
+- [AL-Go for Github April Office Hour](../../videos/LDRziYUdlAg.md) (video): "AL-Go for Github; page scripting visualizer; runtime package generation"
 - [What's New: AL Language (2026 release wave 1)](../../videos/nMiLzdfidos.md) (video): "AL Language (2026 release wave 1). Topics: json support; data transfer; namespaces"
+- [Reskill: Program explainer](../../videos/w9c-j29nAFM.md) (video): "Reskilling program; recruitment; training; career development"
 
 ## Business Central pages and reports
 

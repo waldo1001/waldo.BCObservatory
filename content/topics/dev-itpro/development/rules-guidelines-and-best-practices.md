@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-27T00:45:50.687Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -191,7 +191,7 @@ narrative: generated
 
 > Rules, guidelines, and best practices for Business Central AL development. It covers deprecating objects, methods, symbols, and external business events, plus best practices for coding, testing, performance, security, telemetry, and Marketplace validation.
 
-Path: [Development](../development.md) > Rules, guidelines, and best practices · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../development.md) > Rules, guidelines, and best practices · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 

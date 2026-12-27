@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.108Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -83,13 +83,17 @@ links:
     - video/C5cmG3sNjUg
     - video/EpDIrJE0HzA
     - video/GeT5E_f9A9Q
+    - video/Ir5BCNHgLm8
     - video/iViHfCgL2L8
+    - video/K8nFVw5M-Po
     - video/LerAo-GGl8U
     - video/q3xnjJD32kk
     - video/qs1cg-GoDeQ
     - video/rm-FstU_I80
     - video/U1dAdtUjidc
+    - video/UFLo2XGGS14
     - video/zei-IszvYNU
+    - video/zQg48VT0crU
   posts:
     - post/aardvarklabs-blog/2724
     - post/aardvarklabs-blog/3775
@@ -115,7 +119,7 @@ children: []
 coverage:
   learn: 6
   code: 3
-  video: 13
+  video: 17
   blog: 14
   guideline: 0
 bc_forms:
@@ -183,13 +187,17 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [MCP Server for Business Central - Advanced Topics (Part 3)](../../../videos/C5cmG3sNjUg.md) (video): "MCP Server for Business Central; dynamic tools; API pages; Copilot Studio"
 - [Build an Agent in Microsoft Copilot Studio for Business Central (2025)](../../../videos/EpDIrJE0HzA.md) (video): "Copilot Studio agents for Business Central; Model Context Protocol (MCP) server for Business Central"
 - [Introducing MCP Server Configurations for Business Central (Part 2)](../../../videos/GeT5E_f9A9Q.md) (video): "mcp server; configurations; agent permissions; api pages; dynamic tool mode; bound actions; security"
+- [I Built an AI Course That Writes AL Code With You — Here's What It Looks Like](../../../videos/Ir5BCNHgLm8.md) (video): "Claude integration; interactive course; reusable reference code library"
 - [Introducing MCP Server for Business Central (Part 1)](../../../videos/iViHfCgL2L8.md) (video): "MCP Server for Business Central; Copilot Studio Integration"
+- [Business Central Under the Hood Special Edition: The Future of AL with Vibe Coding](../../../videos/K8nFVw5M-Po.md) (video): "Model Context Protocol Integration; Business Central Documentation MCP Server; Custom MCP Servers"
 - [Microsoft presents: Next level administration skills with the admin MCP server and agents](../../../videos/LerAo-GGl8U.md) (video): "Admin MCP Server for Business Central; Model Context Protocol"
 - [What's new: MCP Server (2026 release wave 2)](../../../videos/q3xnjJD32kk.md) (video): "MCP Server; query tools; data analysis; agent capabilities"
 - [What's new: MCP Server (2026 release wave 2)](../../../videos/qs1cg-GoDeQ.md) (video): "mcp server; data tools; query tool; agents"
 - [20260831 - Business Central MCP Server, standard and custom](../../../videos/rm-FstU_I80.md) (video): "model context protocol; mcp server; copilot studio"
 - [What's New: Admin Center MCP Server (2026 release wave 1)](../../../videos/U1dAdtUjidc.md) (video): "Admin Center MCP Server; Environment Management via Natural Language"
+- [What's new: Agentic Developer Loop (2026 release wave 2)](../../../videos/UFLo2XGGS14.md) (video): "Snapshot debugging MCP; AL tool as MCP proxy; Sampling profiling MCP"
 - [MCP Server and All Microsoft API's (2026 release wave 1)](../../../videos/zei-IszvYNU.md) (video): "MCP Server and All Microsoft API's; Add tools by API group in MCP configuration; MCP server support"
+- [Episode 522: What Was Your Eureka Moment with AI? Smarter Workflows for BC Development](../../../videos/zQg48VT0crU.md) (video): "AL MCP server integration with Claude; Custom MCP for BC performance and debugging"
 
 ## Business Central pages and reports
 

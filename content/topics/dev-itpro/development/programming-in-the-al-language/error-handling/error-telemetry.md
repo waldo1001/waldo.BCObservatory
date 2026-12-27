@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.193Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -60,6 +60,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15347
 learn_toc_path:
   - Development
   - Programming in the AL language
@@ -132,5 +134,11 @@ Start with error method trace telemetry for general error patterns and alerting.
   - In the observatory: [Codeunit 8703 "Feature Telemetry"](../../../../../objects/codeunit/8703.md), [Codeunit 8708 "Telemetry Loggers"](../../../../../objects/codeunit/8708.md)
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
+
+## Videos, posts and code changes
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [#15347 Fix Root Folder lookup by loading external storage contents when the picker opens](../../../../../changes/bcapps/15347.md) (code change): "preventing transaction errors when setting up document attachments"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T01:03:45.974Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 2f1dbba42e33f5c41569e78796ed7b9cff4ba8e48d3dd174c52b959817d225fb
@@ -333,6 +333,7 @@ links:
     - video/S5Xw-b8YF-c
   posts:
     - post/aardvarklabs-blog/2017
+    - post/aardvarklabs-blog/2678
     - post/aardvarklabs-blog/3631
     - post/aardvarklabs-blog/4082
     - post/demiliani-com/11654
@@ -373,7 +374,7 @@ coverage:
   learn: 261
   code: 1
   video: 2
-  blog: 15
+  blog: 16
   guideline: 0
 bc_forms:
   - 812
@@ -458,6 +459,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#233 knowledge(web-services): describe API objects intended for MCP tools](../../../../changes/bcquality/233.md) (code change): "API objects intended for MCP tools to describe entities"
 - [#253 knowledge(performance): add trigger-only fields to API pages with AddLoadFields](../../../../changes/bcquality/253.md) (code change): "unbound fields in OnAfterGetRecord on API pages cause per-row JIT"
 - [Step-by-Step Guide to Business Central API Queries](../../../../posts/aardvarklabs-blog/2017.md) (community post): "Query objects configured as APIs in Business Central to expose data"
+- [Understanding AL Development: The Type Helper Code Unit](../../../../posts/aardvarklabs-blog/2678.md) (community post): "API handling and advanced AL development scenarios. Helper codeunits package reusable logic"
 - [Using Power Automate for Business Central SFTP](../../../../posts/aardvarklabs-blog/3631.md) (community post): "Build an API page with System ID and ODataKeyFields to enable Power Automate"
 - [Business Central’s New API Overview: A Modern Replacement for Web Services](../../../../posts/aardvarklabs-blog/4082.md) (community post): "API Overview page provides a modern, unified interface to discover all API pages in your environment"
 - [Dynamics 365 Business Central 2025 Wave 1 release: the state of SOAP deprecation.](../../../../posts/demiliani-com/11654.md) (community post): "New RT0053 telemetry signal available in version 26 to identify tenants using deprecated SOAP endpoints"

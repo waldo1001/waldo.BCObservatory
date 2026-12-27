@@ -6,12 +6,12 @@ summary: "Migrating Business Central on-premises data to Business Central online
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-27T00:45:52.956Z"
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -200,7 +200,7 @@ narrative: generated
 
 > Migrating Business Central on-premises data to Business Central online: overview, preparation, cloud migration setup, data replication, data upgrade, and completion steps. It answers how to plan, run, monitor and finish a cloud migration.
 
-Path: [Implement Business Central online](../../implement-business-central-online.md) > [Migrate to Business Central online](../migrate-to-business-central-online.md) > Migrate from Business Central on-premises · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Implement Business Central online](../../implement-business-central-online.md) > [Migrate to Business Central online](../migrate-to-business-central-online.md) > Migrate from Business Central on-premises · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

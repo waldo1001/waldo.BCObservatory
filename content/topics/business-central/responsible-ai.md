@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -156,8 +156,6 @@ links:
     - post/demiliani-com/17959
     - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
   guidelines: []
-  changes:
-    - change/bcapps/15382
 learn_toc_path:
   - Responsible AI
 toc_file: business-central/TOC.md
@@ -217,11 +215,10 @@ Start with the overview page "Responsible AI FAQs for Dynamics 365 Business Cent
 - [Responsible AI FAQ for summarize (preview)](https://learn.microsoft.com/dynamics365/business-central/faqs-summarize): Learn about the AI technology of summarize in Business Central, considerations, details about how AI is used, tested, evaluated, and limitations.
 - [Responsible AI FAQs for Dynamics 365 Business Central](https://learn.microsoft.com/dynamics365/business-central/responsible-ai-overview): Responsible AI FAQs provide information about the AI technology used in Business Central, along with key considerations and details about how the AI is used, how it was tested and evaluated, and any specific limitations.
 
-## Videos, posts and code changes
+## Videos and posts
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [#15382 [Expense Agent] Trip time zones for travel requests and per diem](../../changes/bcapps/15382.md) (code change): "Per diem calculations now use local calendar days in the trip's time zone"
 - [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../posts/demiliani-com/17741.md) (community post): "AI agents need defined permissions: specify which data they read, what actions they take"
 - [Copilot in Dynamics 365 Business Central: no more an halfway experience.](../../posts/demiliani-com/17959.md) (community post): "displays only data the user has permission to access, and respects existing permission sets"
 - [Can an AI model be brainwashed?](../../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (community post): "AI models can be manipulated through training data or fine-tuning to exhibit hidden behaviors or biased outputs"

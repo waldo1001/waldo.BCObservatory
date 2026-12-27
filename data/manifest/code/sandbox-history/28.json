@@ -12,13 +12,13 @@
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-12-26T00:12:03.323Z",
-      "commit": "9fc5abeabfeb007862d1f0facf9d336def1db8de",
+      "at": "2026-12-27T00:13:12.235Z",
+      "commit": "5f01125fc5e8486968beb05d6e25b5f8492a546a",
       "branch": "w1-28"
     },
     "extracted": {
-      "at": "2026-12-26T00:15:37.214Z",
-      "commit": "9fc5abeabfeb007862d1f0facf9d336def1db8de",
+      "at": "2026-12-27T00:16:43.988Z",
+      "commit": "5f01125fc5e8486968beb05d6e25b5f8492a546a",
       "w1_objects": 9419,
       "app_objects": 0,
       "test_objects": 2069,
@@ -38,30 +38,30 @@
       }
     },
     "linked": {
-      "at": "2026-12-26T00:29:45.145Z",
+      "at": "2026-12-27T00:31:09.077Z",
       "graph": {
         "major": "28",
         "written": true,
         "edges": 10876,
         "unresolved": 1255,
         "key": "1:8ee3d6ba8dd0:apps:7ef7110d",
-        "ms": 847910
+        "ms": 865066
       },
       "graph_key": "1:8ee3d6ba8dd0:apps:7ef7110d"
     },
     "published": {
-      "at": "2026-12-26T00:29:45.147Z"
+      "at": "2026-12-27T00:31:09.079Z"
     }
   },
-  "input_hash": "9fc5abeabfeb007862d1f0facf9d336def1db8de:x5:c007a153a",
+  "input_hash": "5f01125fc5e8486968beb05d6e25b5f8492a546a:x5:c007a153a",
   "attempts": 0,
   "flags": [],
   "meta": {
     "major": "28",
     "branch": "w1-28",
-    "sha": "9fc5abeabfeb007862d1f0facf9d336def1db8de"
+    "sha": "5f01125fc5e8486968beb05d6e25b5f8492a546a"
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "74c44729f90854d91de8e768bb4cbfa214f167d13f3d5a9e03fe446f4691a06b"
+  "output_hash": "dd5acf0853adfe8228a88fd5160d70f77ab8b8ff571859eb0e7075dfe6e28b6b"
 }

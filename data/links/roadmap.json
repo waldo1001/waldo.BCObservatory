@@ -39171,10 +39171,10 @@
     "video/M1S2_bgLd3Q": {
       "kind": "video",
       "key": "video/M1S2_bgLd3Q",
-      "hash": "4a2e204c7c0b67a3c0ea09de2a95a31e4a41189fb561b3c5178e53de1125fe0a",
+      "hash": "1597c878ff5a0a53fdc9eb73707c71985c4d190e2ba61acdeaa05cc0c9d3ea08",
       "video_id": "M1S2_bgLd3Q",
       "title": "What's New: Server and Database (2025 release wave 2)",
-      "at": "2026-12-18T01:01:07.991Z",
+      "at": "2026-12-27T00:41:15.530Z",
       "matches": [
         {
           "feature": 9,
@@ -39195,7 +39195,7 @@
           "name": "Semantic similarity search on metadata",
           "t": 484,
           "roadmap_id": "573371",
-          "quote": "New capability to find pages, reports, and queries by semantic meaning"
+          "quote": "New capability to find pages, reports, and queries by semantic meaning rather than keyword"
         },
         {
           "feature": 6,
@@ -39203,6 +39203,13 @@
           "t": 534,
           "roadmap_id": "573371",
           "quote": "Feature management toggle that enables advanced tell me search with semantic similarity"
+        },
+        {
+          "feature": 13,
+          "name": "SQL call information in performance profiles",
+          "t": 1047,
+          "roadmap_id": "573335",
+          "quote": "Performance profiles now show SQL call information via sampling"
         }
       ]
     },
@@ -39820,103 +39827,110 @@
     "video/MKuOgMWXJ_8": {
       "kind": "video",
       "key": "video/MKuOgMWXJ_8",
-      "hash": "b9a8e17807f0ca6b5b4eeb2f9615923dc48078cef63ee95a2333bf8aa8ca0e73",
+      "hash": "fcf3093158b826f70680175cb2663203e8f9450a14ab4bd650af17a463761be6",
       "video_id": "MKuOgMWXJ_8",
       "title": "What's New: Sales Validation Sample Agent for Business Central",
-      "at": "2026-12-18T01:01:12.019Z",
+      "at": "2026-12-27T00:41:14.739Z",
       "matches": []
     },
     "video/MNwTt06ZxwY": {
       "kind": "video",
       "key": "video/MNwTt06ZxwY",
-      "hash": "479041a494d87db7f5a16667ed3006af9e1ca01c0682d3865cb0b7e319ceeea1",
+      "hash": "f9138a7267a8e6ab3c4deff0d2490c898fd5f727be9660680b5fb993587963e9",
       "video_id": "MNwTt06ZxwY",
       "title": "Microsoft presents: Building and shipping agents in Business Central",
-      "at": "2026-11-23T00:53:56.427Z",
+      "at": "2026-12-27T00:41:21.157Z",
       "matches": [
+        {
+          "feature": 0,
+          "name": "Agent creation and configuration",
+          "t": 111,
+          "roadmap_id": "578068",
+          "quote": "Agent creation and configuration. Users can create agent instances"
+        },
         {
           "feature": 1,
           "name": "Manage user access for agents",
           "t": 180,
           "roadmap_id": "573370",
-          "quote": "Manage user access for agents. Agents can be shared with other users with configurable permissions."
+          "quote": "Manage user access for agents. Agents can be shared with other users"
         },
         {
           "feature": 3,
           "name": "Agent instructions configuration",
           "t": 312,
           "roadmap_id": "578068",
-          "quote": "Agent instructions configuration. Users can define and iteratively refine agent instructions that specify guidelines and purpose."
+          "quote": "Agent instructions configuration. Users can define and iteratively refine agent instructions"
+        },
+        {
+          "feature": 5,
+          "name": "Agent task simulation and testing",
+          "t": 428,
+          "roadmap_id": "578068",
+          "quote": "Agent task simulation and testing. Users can test agents by creating task simulations"
+        },
+        {
+          "feature": 7,
+          "name": "Task log and execution tracking",
+          "t": 533,
+          "roadmap_id": "578068",
+          "quote": "Task log and execution tracking. The task log displays all iterations of test tasks"
         },
         {
           "feature": 9,
           "name": "User intervention in agent workflows",
           "t": 704,
           "roadmap_id": "573363",
-          "quote": "User intervention in agent workflows. Agents can request user intervention when they need feedback or approval."
+          "quote": "User intervention in agent workflows. Agents can request user intervention when they need"
         },
         {
-          "feature": 19,
-          "name": "Optional interface methods",
-          "t": 1430,
-          "roadmap_id": "573352",
-          "quote": "Optional interface methods. New AL language feature allowing default implementations and optional methods in interfaces."
+          "feature": 11,
+          "name": "Export agent definition",
+          "t": 803,
+          "roadmap_id": "578068",
+          "quote": "Export agent definition. Users can export complete agent definitions from the agents list"
         },
         {
-          "feature": 21,
-          "name": "AI evaluation tools for agents",
-          "t": 1614,
-          "roadmap_id": "573335",
-          "quote": "AI evaluation tools for agents. Testing framework that allows running tests using own data sets to measure accuracy."
+          "feature": 12,
+          "name": "Production agent deployment via extensions",
+          "t": 945,
+          "roadmap_id": "578068",
+          "quote": "Production agent deployment via extensions. From version 2008 onwards, agents can be run"
+        },
+        {
+          "feature": 20,
+          "name": "Complex agent scenarios with user intervention",
+          "t": 1473,
+          "roadmap_id": "578068",
+          "quote": "Complex agent scenarios with user intervention. Support for realistic agent workflows requiring"
         },
         {
           "feature": 30,
           "name": "AI development toolkit evaluation extension",
           "t": 2179,
-          "roadmap_id": "573335",
-          "quote": "AI development toolkit evaluation extension. Extension that bundles test code units, data sets, and config files."
+          "roadmap_id": "573333",
+          "quote": "AI development toolkit evaluation extension. Extension that bundles test code units, data sets"
         },
         {
           "feature": 31,
           "name": "Agent test library",
           "t": 2202,
-          "roadmap_id": "573335",
-          "quote": "Agent test library. New library app providing utilities for creating turns and executing them, handling intervention requests."
+          "roadmap_id": "573333",
+          "quote": "Agent test library. New library app providing utilities for creating turns and executing"
         },
         {
           "feature": 32,
           "name": "Data-driven agent test approach",
           "t": 2151,
           "roadmap_id": "573333",
-          "quote": "Data-driven agent test approach. Agent tests use data sets containing turn definitions for agent inputs."
-        },
-        {
-          "feature": 34,
-          "name": "AI test type code unit",
-          "t": 2398,
-          "roadmap_id": "573333",
-          "quote": "AI test type code unit. Test code unit using new test type property set to AI test."
-        },
-        {
-          "feature": 35,
-          "name": "AI test type property",
-          "t": 2356,
-          "roadmap_id": "573333",
-          "quote": "AI test type property. A new property for code units that defines the test type as AI test."
-        },
-        {
-          "feature": 36,
-          "name": "Agent test context code unit",
-          "t": 2442,
-          "roadmap_id": "573333",
-          "quote": "Agent test context code unit. A library code unit that provides context about the current test being executed."
+          "quote": "Data-driven agent test approach. Agent tests use data sets containing turn definitions"
         },
         {
           "feature": 39,
           "name": "Data-driven agent test framework",
           "t": 2641,
           "roadmap_id": "573333",
-          "quote": "Data-driven agent test framework. A complete framework for creating parameterized agent tests using data sets."
+          "quote": "Data-driven agent test framework. A complete framework for creating parameterized agent tests"
         }
       ]
     },
@@ -39977,10 +39991,10 @@
     "video/MpDKjl7zzdk": {
       "kind": "video",
       "key": "video/MpDKjl7zzdk",
-      "hash": "26cbc91308db543d6847f441b5553c01085a3ebcb207ba22ec5ad9a9194d96c7",
+      "hash": "9f901b85c6ba7df21126e7a08b84367e102999d98ae844b442ed3e61b2eeceab",
       "video_id": "MpDKjl7zzdk",
       "title": "What's New: Suggest Number Series with Copilot  (2024 release wave 2)",
-      "at": "2026-12-18T01:01:14.637Z",
+      "at": "2026-12-27T00:41:16.364Z",
       "matches": []
     },
     "video/mS6NDhj20yI": {
@@ -40017,10 +40031,10 @@
     "video/MsMGsYqHeI8": {
       "kind": "video",
       "key": "video/MsMGsYqHeI8",
-      "hash": "460a9e01b3ae29db6faa5ee7879b11154ee986939a860aeedb1c5d1b5d0c87e7",
+      "hash": "1a5dde16806cd0b54614bfd475d63917f1f30ae4204e02a88ce42b1062bb56ba",
       "video_id": "MsMGsYqHeI8",
       "title": "Episode 514: Do We Need AI to Fight AI? The Content Overload Nobody's Talking About",
-      "at": "2026-12-18T01:01:11.943Z",
+      "at": "2026-12-27T00:41:21.756Z",
       "matches": []
     },
     "video/mT_0VKqdEzA": {
@@ -40106,10 +40120,10 @@
     "video/MWXwtRr6-Wk": {
       "kind": "video",
       "key": "video/MWXwtRr6-Wk",
-      "hash": "745ee0b1f440973e67dbfee4dac8889212d79a47c36b4c186b6400cf702e37a3",
+      "hash": "141fa58065d53d8c2cdc7c1855a6a57034fb146302386a6697086f481c2439d1",
       "video_id": "MWXwtRr6-Wk",
       "title": "What's New: VAT Date in Business Central (2023 release wave 2)",
-      "at": "2026-11-23T00:53:44.410Z",
+      "at": "2026-12-27T00:41:17.382Z",
       "matches": []
     },
     "video/mXvKs6X1DNk": {
@@ -40195,10 +40209,10 @@
     "video/MYZOkoSmtZ0": {
       "kind": "video",
       "key": "video/MYZOkoSmtZ0",
-      "hash": "8438c1558bd8733dd88a939876a07e84d945a80b10b5fa9e0338eaa94e5dd784",
+      "hash": "5b14d43a7a22f68441e10e17f37972eb3ac528001ee5bf630a9cccd12ec6a368",
       "video_id": "MYZOkoSmtZ0",
       "title": "Store Business Central Telemetry in Azure Application Insights",
-      "at": "2026-12-18T01:01:10.234Z",
+      "at": "2026-12-27T00:41:15.463Z",
       "matches": []
     },
     "video/mZNfMPpxovE": {
@@ -40213,94 +40227,94 @@
     "video/N_J1HB_fUCM": {
       "kind": "video",
       "key": "video/N_J1HB_fUCM",
-      "hash": "f043d1f13254135e9d0d7ee6b5573ebcfbece42936e1d7d5505c5a800e1f0adb",
+      "hash": "088c824b65ceaee5cf3887165d0cc400ab025696068ca076c697fdff836ec0ac",
       "video_id": "N_J1HB_fUCM",
       "title": "What's new in Finance: Overview (2026 release wave 2)",
-      "at": "2026-11-24T01:00:38.317Z",
+      "at": "2026-12-27T00:41:23.587Z",
       "matches": [
         {
           "feature": 0,
           "name": "Multiple excise taxes per item",
           "t": 54,
           "roadmap_id": "573306",
-          "quote": "Multiple excise taxes per item. Users can now add multiple excise taxes to a single item"
+          "quote": "Users can now add multiple excise taxes to a single item"
         },
         {
           "feature": 1,
           "name": "Bonded location support for excise taxes",
           "t": 104,
           "roadmap_id": "573615",
-          "quote": "Bonded location support for excise taxes. New feature allowing locations to be marked as bonded locations"
+          "quote": "New feature allowing locations to be marked as bonded locations"
         },
         {
           "feature": 3,
           "name": "Ad valorem excise tax calculation",
           "t": 189,
           "roadmap_id": "573614",
-          "quote": "Ad valorem excise tax calculation. New ad valorem calculation model for excise taxes"
+          "quote": "New ad valorem calculation model for excise taxes where duties"
         },
         {
           "feature": 4,
           "name": "Hybrid excise tax calculation model",
           "t": 229,
           "roadmap_id": "573614",
-          "quote": "Hybrid excise tax calculation model. Combined calculation model for excise taxes"
+          "quote": "Combined calculation model for excise taxes that applies both specific and ad valorem"
         },
         {
           "feature": 5,
           "name": "Self-billing vendor-specific number series",
           "t": 258,
           "roadmap_id": "573307",
-          "quote": "Self-billing vendor-specific number series. Enhancement allowing selection of specific number series for each vendor"
+          "quote": "Enhancement allowing selection of specific number series for each vendor"
         },
         {
           "feature": 6,
           "name": "Self-billing PEPPOL format support",
           "t": 292,
           "roadmap_id": "573612",
-          "quote": "Self-billing PEPPOL format support. Self-billing invoices now support PEPPOL format"
+          "quote": "Self-billing invoices now support PEPPOL format and are integrated"
         },
         {
           "feature": 7,
           "name": "Cross environment master data management",
           "t": 315,
           "roadmap_id": "573613",
-          "quote": "Cross environment master data management. Functionality enabling management of master data across multiple environments"
+          "quote": "Functionality enabling management of master data across multiple environments"
         },
         {
           "feature": 8,
           "name": "Withholding tax for employees",
           "t": 375,
           "roadmap_id": "573308",
-          "quote": "Withholding tax for employees. New capability to calculate and apply withholding taxes for employees"
+          "quote": "New capability to calculate and apply withholding taxes for employees"
         },
         {
           "feature": 9,
           "name": "Invoicing for France GA",
           "t": 497,
           "roadmap_id": "576832",
-          "quote": "Invoicing for France GA. French e-invoicing functionality now generally available"
+          "quote": "French e-invoicing functionality now generally available"
         },
         {
           "feature": 13,
           "name": "EU BP audit file export for Germany",
           "t": 523,
           "roadmap_id": "573617",
-          "quote": "EU BP audit file export for Germany. Ability to export EU BP files using audit file export functionality"
+          "quote": "Ability to export EU BP files using audit file export functionality"
         },
         {
           "feature": 14,
           "name": "SFT enablement for Austria and Iceland",
           "t": 540,
           "roadmap_id": "573619",
-          "quote": "SFT enablement for Austria and Iceland. Standard SFT functionality now enabled for Austria and Iceland"
+          "quote": "Standard SFT functionality now enabled for Austria and Iceland"
         },
         {
           "feature": 14,
           "name": "SFT enablement for Austria and Iceland",
           "t": 540,
           "roadmap_id": "573620",
-          "quote": "SFT enablement for Austria and Iceland. Standard SFT functionality now enabled for Austria and Iceland"
+          "quote": "Standard SFT functionality now enabled for Austria and Iceland"
         }
       ]
     },
@@ -40325,10 +40339,10 @@
     "video/N7RE_UVeH1c": {
       "kind": "video",
       "key": "video/N7RE_UVeH1c",
-      "hash": "4285ed18bc5396d7bb4419a19f136f8c4bde6c6f131e1784c0ea230758c21c45",
+      "hash": "ae9e93409f2b58add333f991e5292fdb054b76e2cf4f9fb592c379c32e771cbc",
       "video_id": "N7RE_UVeH1c",
       "title": "What's Cooking in Business Central: Wanna Export Data to Excel in Analysis Mode?",
-      "at": "2026-11-24T01:00:28.471Z",
+      "at": "2026-12-27T00:41:22.800Z",
       "matches": []
     },
     "video/N8Unj6WLB6U": {
@@ -40435,10 +40449,10 @@
     "video/NE7NIjpkX3c": {
       "kind": "video",
       "key": "video/NE7NIjpkX3c",
-      "hash": "a90c113e7663d347bc50671b60724eba469770a335083e3ff2a696da536b1373",
+      "hash": "0429d25dba4505bdabee08ce78a9eca965c60a91570a0bc125e576b2e4e198f7",
       "video_id": "NE7NIjpkX3c",
       "title": "What's New: Prepare Your Copilot Extension - Practical Considerations (2025 release wave 1)",
-      "at": "2026-12-18T01:01:14.501Z",
+      "at": "2026-12-27T00:41:21.918Z",
       "matches": [
         {
           "feature": 0,
@@ -40448,18 +40462,25 @@
           "quote": "upload their Copilot extension to a Business Central sandbox environment and run it in Microsoft cloud using Microsoft AI resources"
         },
         {
-          "feature": 1,
-          "name": "Shared Infrastructure for Copilot",
-          "t": 86,
-          "roadmap_id": "577820",
-          "quote": "Partners now use the same framework and infrastructure as Microsoft to build Copilot experiences"
+          "feature": 10,
+          "name": "Marketing Text Generation with Validation",
+          "t": 1004,
+          "roadmap_id": "573312",
+          "quote": "generates marketing text for products while validating that dimensions, numbers, and other details come from the database"
+        },
+        {
+          "feature": 11,
+          "name": "Copilot Documentation Chat with Grounding",
+          "t": 1106,
+          "roadmap_id": "573312",
+          "quote": "answers user questions about Business Central documentation by retrieving trusted articles from Microsoft Learn"
         },
         {
           "feature": 12,
           "name": "Tools for Copilot Extensions",
           "t": 1219,
           "roadmap_id": "573312",
-          "quote": "Tools that can query Business Central data and inject real-time information into LLM responses"
+          "quote": "allows copilot extensions to define functions or tools that can query Business Central data"
         },
         {
           "feature": 13,
@@ -40500,31 +40521,38 @@
     "video/NMO822Jf_4E": {
       "kind": "video",
       "key": "video/NMO822Jf_4E",
-      "hash": "15c5331ae954c0d6499281987ff9f4af72d8fe10033566affd819f4a77853d83",
+      "hash": "e5b86f71212f9a9f1a703927007d59442771887a64a5b0c2321aeae23bb6ac3a",
       "video_id": "NMO822Jf_4E",
       "title": "What's New: Processing of Presentment Currencies in Shopify (2026 release wave 1)",
-      "at": "2026-11-24T01:00:32.779Z",
+      "at": "2026-12-27T00:41:24.106Z",
       "matches": [
         {
           "feature": 0,
           "name": "Presentment currency support in Shopify order processing",
           "t": 56,
           "roadmap_id": "573340",
-          "quote": "Presentment currency support in Shopify order processing"
+          "quote": "Allows sales documents to be created in the presentment currency"
         },
         {
           "feature": 1,
           "name": "Currency handling field on Shopify shop card",
           "t": 73,
           "roadmap_id": "573340",
-          "quote": "Currency handling field on Shopify shop card"
+          "quote": "New field in Shopify shop card order processing section"
         },
         {
           "feature": 2,
           "name": "Processed currency field in orders",
           "t": 152,
           "roadmap_id": "573340",
-          "quote": "Processed currency field in orders"
+          "quote": "New field populated after document processing that shows which currency was used"
+        },
+        {
+          "feature": 3,
+          "name": "Price synchronization for catalogs linked to markets",
+          "t": 7,
+          "roadmap_id": "573342",
+          "quote": "Price synchronization for catalogs associated with different markets"
         }
       ]
     },
@@ -40592,10 +40620,10 @@
     "video/NwMLT-k6J6Q": {
       "kind": "video",
       "key": "video/NwMLT-k6J6Q",
-      "hash": "98cdff3447f20e5620b7de3345db176dbfb215536f88e772e86ced2899056c23",
+      "hash": "bf1bc0f99039e6abfccbd2fae3aa1fc320799423d0146fc814d25bb0559fb4f5",
       "video_id": "NwMLT-k6J6Q",
       "title": "What's New: Creating Customer Centric Onboarding Experiences (2023 release wave 2)",
-      "at": "2026-12-18T01:01:14.538Z",
+      "at": "2026-12-27T00:41:28.052Z",
       "matches": []
     },
     "video/NYG4pOtW-Xw": {
@@ -40632,10 +40660,10 @@
     "video/O0UTg-e3t5k": {
       "kind": "video",
       "key": "video/O0UTg-e3t5k",
-      "hash": "9743d46208236e6dda505e0631ef4242711d26eda3226183f712b015bcadfb7a",
+      "hash": "ae6eabda30687f895650aa4013edcd5968a213a5912c0e60cf5a9d0dfe0313ec",
       "video_id": "O0UTg-e3t5k",
       "title": "Jump to a Master Entity Using a Keyboard Shortcut",
-      "at": "2026-11-24T01:00:39.944Z",
+      "at": "2026-12-27T00:41:27.122Z",
       "matches": []
     },
     "video/O2RPBlr_GiE": {
@@ -40650,10 +40678,10 @@
     "video/O921cRqXdiw": {
       "kind": "video",
       "key": "video/O921cRqXdiw",
-      "hash": "8f1dfef9882e9dab6f8e1a6975ad51fe40950993813c888997998966b7e59c84",
+      "hash": "c777a57af1814bdbb57671577fa178d16622e8743aa43f6afa023de73deca314",
       "video_id": "O921cRqXdiw",
       "title": "What's New: Cloud Migration and Upgrade (2023)",
-      "at": "2026-12-18T01:01:16.785Z",
+      "at": "2026-12-27T00:41:32.890Z",
       "matches": []
     },
     "video/o94V_lF8oNM": {
@@ -40773,19 +40801,11 @@
     "video/OLN-2Ec2GMM": {
       "kind": "video",
       "key": "video/OLN-2Ec2GMM",
-      "hash": "50bc73296c53570171562a34872fa16e1f4e72690a7cc1fa2756a9099276b3c1",
+      "hash": "144df6bd40e61e2dd7d90296e8a25b72d17275db87d03ffc618012b075e06083",
       "video_id": "OLN-2Ec2GMM",
       "title": "What’s New: AL Runtime and Database (2024 release wave 1)",
-      "at": "2026-12-18T01:01:17.863Z",
-      "matches": [
-        {
-          "feature": 6,
-          "name": "Field tooltips on table definition",
-          "t": 307,
-          "roadmap_id": "573313",
-          "quote": "Developers can now define field tooltips once at the table level and any page using those fields"
-        }
-      ]
+      "at": "2026-12-27T00:41:26.392Z",
+      "matches": []
     },
     "video/oN0XfuCe6Qg": {
       "kind": "video",
@@ -40799,19 +40819,19 @@
     "video/OnC0a5zy-oQ": {
       "kind": "video",
       "key": "video/OnC0a5zy-oQ",
-      "hash": "fc678c5b77ca789016b01f70a1dc0d9e21f05696f9dc202d3d46525e8c335b49",
+      "hash": "ad73971b996710378a4a3db5bc67cee254e6d6e53814c358abac9b3e9ef77677",
       "video_id": "OnC0a5zy-oQ",
       "title": "What's Cooking in Business Central: Managing Feature Management through an API",
-      "at": "2026-11-25T01:01:21.154Z",
+      "at": "2026-12-27T00:41:30.318Z",
       "matches": []
     },
     "video/OszitKuf8t0": {
       "kind": "video",
       "key": "video/OszitKuf8t0",
-      "hash": "04723084725e7088625937bff8b8bc804f9084f2c7fc1a847443efa5ba120c97",
+      "hash": "bb07fdecc23374b56876d53b6c7a994cb0ee18ad5f39d0c131998450cff9b83e",
       "video_id": "OszitKuf8t0",
       "title": "What's Cooking in Business Central: Limiting the Available Product Languages",
-      "at": "2026-11-25T01:01:20.108Z",
+      "at": "2026-12-27T00:41:29.904Z",
       "matches": []
     },
     "video/OvI9jaA1mJY": {
@@ -40855,10 +40875,10 @@
     "video/Oxfai-_UnTI": {
       "kind": "video",
       "key": "video/Oxfai-_UnTI",
-      "hash": "c66a903d7099098e7ec8a60f4a1ce978c2c547d2d70df747eec2e635ce761046",
+      "hash": "0a467f65c7042426fc15dee16310a7e486e89918875fa0c413e06b5b74f841bb",
       "video_id": "Oxfai-_UnTI",
       "title": "What’s New: Financial Reporting (for Administrators) (2025 release wave 1)",
-      "at": "2026-11-25T01:01:18.200Z",
+      "at": "2026-12-27T00:41:30.394Z",
       "matches": [
         {
           "feature": 0,
@@ -40876,13 +40896,22 @@
         }
       ]
     },
+    "video/OyXkgR5X4do": {
+      "kind": "video",
+      "key": "video/OyXkgR5X4do",
+      "hash": "5c87cd6a750c58fdf3dd86821676aac4b6e9253e2d2b3ac347a0d0027b607712",
+      "video_id": "OyXkgR5X4do",
+      "title": "Can you code AL with Mistral 5 Nano - Local AL AI Part 2 for Business Central",
+      "at": "2026-12-27T00:41:35.024Z",
+      "matches": []
+    },
     "video/P-7dYVfB73E": {
       "kind": "video",
       "key": "video/P-7dYVfB73E",
-      "hash": "771d2b919381b87964d30dd5bda3bf7413eaa356c00c4a5f5d6a0da19a6656db",
+      "hash": "b4a7000748f2bc0bd4c7b6a91d126b34ba67443ced587d3793f1de2e28345aaf",
       "video_id": "P-7dYVfB73E",
       "title": "Business Central Under the Hood episode 6: We Have Too Many Events!",
-      "at": "2026-11-25T01:01:20.629Z",
+      "at": "2026-12-27T00:41:35.029Z",
       "matches": []
     },
     "video/p-pwG6f5srY": {

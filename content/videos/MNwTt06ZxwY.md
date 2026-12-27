@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:17:44.510Z"
   flags: []
 generated:
-  at: "2026-11-23T00:54:20.709Z"
+  at: "2026-12-27T00:42:07.347Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -80,7 +80,8 @@ links:
     - object/codeunit/4321
     - object/page/4316
   features:
-    - feature/573352
+    - feature/573363
+    - feature/573370
     - feature/578068
   topics: []
   localizations: []
@@ -171,15 +172,19 @@ cautions:
     t: 1673
 features:
   - name: Agent creation and configuration
-    status: unclear
+    status: preview
     t: 111
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "578068"
   - name: Manage user access for agents
-    status: unclear
+    status: ga
     t: 180
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573370"
   - name: Profiles and permissions configuration
     status: unclear
     t: 242
@@ -198,40 +203,48 @@ features:
     verified: false
     status_source: video
   - name: Agent task simulation and testing
-    status: unclear
+    status: preview
     t: 428
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "578068"
   - name: Task templates
     status: unclear
     t: 487
     verified: false
     status_source: video
   - name: Task log and execution tracking
-    status: unclear
+    status: preview
     t: 533
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "578068"
   - name: Agent tools and capabilities
     status: unclear
     t: 626
     verified: false
     status_source: video
   - name: User intervention in agent workflows
-    status: unclear
+    status: ga
     t: 704
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573363"
   - name: Download agent instructions
     status: unclear
     t: 775
     verified: false
     status_source: video
   - name: Export agent definition
-    status: unclear
+    status: preview
     t: 803
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "578068"
   - name: Production agent deployment via extensions
     status: unclear
     t: 945
@@ -268,17 +281,17 @@ features:
     verified: false
     status_source: video
   - name: Optional interface methods
-    status: ga
+    status: announced
     t: 1430
     verified: true
-    status_source: roadmap
-    roadmap_ids:
-      - "573352"
+    status_source: video
   - name: Complex agent scenarios with user intervention
-    status: unclear
+    status: preview
     t: 1473
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "578068"
   - name: AI evaluation tools for agents
     status: unclear
     t: 1614
@@ -455,18 +468,18 @@ The second half covers shipping. Agents created with instructions in the client 
 
 | Feature | Status | At | Evidence |
 |---|---|---|---|
-| Agent creation and configuration | status not stated, demoed | [1:51](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=111s) |  |
-| Manage user access for agents | status not stated, demoed | [3:00](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=180s) |  |
+| Agent creation and configuration | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)), demoed | [1:51](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=111s) |  |
+| Manage user access for agents | generally available (roadmap [Manage agent permissions easier](../features/573370.md)), demoed | [3:00](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=180s) |  |
 | Profiles and permissions configuration | status not stated, demoed | [4:02](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=242s) |  |
 | Agent instructions configuration | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)), demoed | [5:12](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=312s) |  |
 | Agent model selection | status not stated, demoed | [6:09](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=369s) |  |
-| Agent task simulation and testing | status not stated, demoed | [7:08](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=428s) |  |
+| Agent task simulation and testing | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)), demoed | [7:08](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=428s) |  |
 | Task templates | status not stated, demoed | [8:07](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=487s) |  |
-| Task log and execution tracking | status not stated, demoed | [8:53](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=533s) |  |
+| Task log and execution tracking | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)), demoed | [8:53](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=533s) |  |
 | Agent tools and capabilities | status not stated, demoed | [10:26](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=626s) |  |
-| User intervention in agent workflows | status not stated, demoed | [11:44](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=704s) |  |
+| User intervention in agent workflows | generally available (roadmap [Manage tasks from all agents in dedicated task pane](../features/573363.md)), demoed | [11:44](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=704s) |  |
 | Download agent instructions | status not stated, demoed | [12:55](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=775s) |  |
-| Export agent definition | status not stated, demoed | [13:23](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=803s) |  |
+| Export agent definition | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)), demoed | [13:23](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=803s) |  |
 | Production agent deployment via extensions | status not stated | [15:45](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=945s) |  |
 | Agent template for AL projects | status not stated, demoed | [16:40](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1000s) |  |
 | Copilot capability feature gate | status not stated, demoed | [18:03](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1083s) |  |
@@ -474,8 +487,8 @@ The second half covers shipping. Agents created with instructions in the client 
 | Agent factory interface | status not stated | [20:17](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1217s) |  |
 | Agent metadata interface for runtime configuration | status not stated | [22:32](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1352s) |  |
 | Take agent task execution interface | status not stated | [23:18](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1398s) |  |
-| Optional interface methods | generally available (roadmap [Evolve AL interfaces with default implementations](../features/573352.md)) | [23:50](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1430s) | "This is a feature that's coming up. Actually, Quintin here worked on it, and he's a he's ready to release it almost" ([23:50](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1430s)) |
-| Complex agent scenarios with user intervention | status not stated | [24:33](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1473s) |  |
+| Optional interface methods | announced | [23:50](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1430s) | "This is a feature that's coming up. Actually, Quintin here worked on it, and he's a he's ready to release it almost" ([23:50](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1430s)) |
+| Complex agent scenarios with user intervention | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)) | [24:33](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1473s) |  |
 | AI evaluation tools for agents | status not stated, demoed | [26:54](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1614s) |  |
 | Copilot credit consumption visibility in tests | status not stated, demoed | [27:29](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1649s) |  |
 | Agent instance experimentation | status not stated, demoed | [27:42](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1662s) |  |

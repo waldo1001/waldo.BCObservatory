@@ -7,12 +7,12 @@ tier: official
 language: en
 system: integration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-27T00:45:51.925Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-27T00:45:54.706Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -285,7 +285,7 @@ narrative: generated
 
 > Shopify Connector for Business Central: setup, synchronization of items, inventory, prices, customers, orders, transactions and payouts, plus POS, background jobs, tax matching, troubleshooting, support and technical FAQ. It answers how to connect a shop, configure each sync and fix sync problems.
 
-Path: [Business functionality](../business-functionality.md) > Online store with Shopify · tier official · system integration · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../business-functionality.md) > Online store with Shopify · tier official · system integration · narrative reviewed (checked by Opus)
 
 ## Overview
 
