@@ -158,7 +158,8 @@ commit body names the spec, Dnn and Mnn. No force push, no history rewrite.
   evidence missing, a check failing that you cannot fix, or a spec that contradicts the tree beyond a deviation).
   Leave the worktree: the daily run removes it after the merge, on its cleanup test.
 - **Manual session:** show the owner the diff summary and ask before pushing, unless they said to ship. Either open a
-  pull request from the branch as above (the owner or `sdd-review` takes it from there), or push to `main`:
+  pull request from the branch as above (the owner or `sdd-review` takes it from there; the worktree goes after the
+  merge, on the checks of `AGENTS.md` "Worktrees are temporary"), or push to `main`:
   1. `gh run list --workflow nightly --limit 1`: a push touching `pipeline/render|link|lib` starts a derive, and a
      live nightly on the Mini loses a push race; a docs-only push is safe, still avoid the last minutes of a run.
   2. `if git rebase origin/main >/tmp/bcobs-issue-<issue>/rb.log 2>&1; then echo ok; else echo "rebase conflict: resolve, do not push"; fi`,

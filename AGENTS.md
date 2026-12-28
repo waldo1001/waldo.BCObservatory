@@ -71,6 +71,19 @@ cross-referenced, agent-first knowledge base. This file is the entry point for h
   solution and acceptance criteria, blast radius, then the rest), `bcobs-spec` (write), `sdd-build` (build),
   `sdd-review` (review a build's pull request); the last four work in a manual session and in unattended mode
   (`CLAUDE.md`).
+- **Worktrees are temporary.** Whoever creates one removes it, with its branch and its `/tmp` scratch, once its work is
+  merged. A session that ends before the merge names the worktree in its last message; the session that merges the pull
+  request, or finds it merged, removes it. Remove only when every check holds:
+  1. merged: `gh pr view <n> --json state,headRefOid` says `MERGED` and that head is the branch tip (a squash merge is no
+     ancestor of `main`); work pushed to `main` without a pull request: `git merge-base --is-ancestor <tip> origin/main`;
+  2. `git -C <worktree> status --porcelain --ignored` lists only `node_modules/`, `dist/` and `site/.astro/`. Look at
+     anything else (`.env`, `vault/`, `.cache/`, a database) first: `git worktree remove` deletes ignored files silently;
+  3. nothing uses it: no process works in it (`lsof -a -d cwd -Fn | grep -E '^n<worktree>(/|$)'`), no open session and
+     no schedule names it.
+
+  Then `git worktree remove <worktree>`, which takes the build output along, and `git branch -D <branch>`. Never
+  `--force`: a failed check or a refusal means leave it and tell the owner. Permanent, never removed: the main checkout
+  and the daily run's `../waldo.BCObservatory-daily`.
 - Commit messages: conventional prefixes (`feat:`, `fix:`, `pipeline:`, `content:`, `infra:`, `docs:`). Nightly
   commits are `content: nightly <date> (<n> items)`.
 

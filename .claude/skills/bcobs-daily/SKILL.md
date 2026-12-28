@@ -154,7 +154,8 @@ names that commit, carry the line and do not review again.
 For an item at `cleanup`, use the probe's `cleanup` entries of that issue. The cleanup test is the script's
 (`cleanupSafe`): the pull request is merged by the API, never by ancestry (a squash-merged branch is no ancestor of
 `main`); the branch tip is the pull request's head or the files it touched equal `origin/main`; nothing
-uncommitted; nothing unpushed.
+uncommitted; nothing unpushed. The script does not see ignored files or running processes: before each removal also do
+checks 2 and 3 of `AGENTS.md` "Worktrees are temporary"; one that fails is a "Problems" line.
 
 - `safe: true`: `git worktree remove <worktree>` (no `--force`; a refusal is a problem, not something to override),
   `git branch -D <branch>` (the test is what makes `-D` right here), `git push origin --delete <branch>` when the
