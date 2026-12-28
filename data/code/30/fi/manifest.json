@@ -6,7 +6,7 @@
   "country": "fi",
   "layer": "overlay",
   "branch": "main",
-  "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+  "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
   "build": "30.0.0.0",
   "apps": [
     "Base Application",
@@ -14,9 +14,9 @@
     "FICore",
     "IntrastatFI"
   ],
-  "files": 182,
+  "files": 196,
   "parse_errors": 1,
-  "added": 74,
+  "added": 88,
   "replaced": 49,
   "absent": [],
   "chain": [
@@ -25,18 +25,18 @@
   ],
   "extractor": "5",
   "grammar": "4.4.1",
-  "objects": 123,
+  "objects": 137,
   "by_type": {
-    "codeunit": 22,
-    "enumextension": 1,
+    "codeunit": 27,
+    "enumextension": 2,
     "page": 9,
-    "pageextension": 10,
+    "pageextension": 15,
     "permissionset": 2,
-    "permissionsetextension": 2,
-    "report": 18,
+    "permissionsetextension": 3,
+    "report": 19,
     "reportextension": 1,
     "table": 51,
-    "tableextension": 7
+    "tableextension": 8
   },
   "shards": [
     "objects-codeunit-1.jsonl",

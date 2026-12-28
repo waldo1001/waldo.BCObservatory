@@ -6,22 +6,23 @@
   "title": "microsoft/BCApps main (BC30)",
   "url": "https://github.com/microsoft/BCApps/tree/main",
   "published_at": null,
-  "state": "stale",
+  "state": "extracted",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-11-30T13:33:54.596Z",
-      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+      "at": "2026-12-28T00:14:00.851Z",
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
       "branch": "main"
     },
     "extracted": {
-      "at": "2026-11-30T13:42:01.585Z",
-      "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
-      "w1_objects": 9511,
-      "app_objects": 7174,
-      "files": 9611,
+      "at": "2026-12-28T00:18:43.257Z",
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
+      "w1_objects": 9528,
+      "app_objects": 7279,
+      "test_objects": 2299,
+      "files": 9628,
       "parse_errors": 1,
       "countries": {
         "at": {
@@ -50,7 +51,7 @@
           "absent": 0
         },
         "cz": {
-          "added": 1778,
+          "added": 1779,
           "replaced": 8,
           "absent": 0
         },
@@ -70,7 +71,7 @@
           "absent": 0
         },
         "fi": {
-          "added": 74,
+          "added": 88,
           "replaced": 49,
           "absent": 0
         },
@@ -85,7 +86,7 @@
           "absent": 0
         },
         "in": {
-          "added": 1260,
+          "added": 1262,
           "replaced": 0,
           "absent": 0
         },
@@ -106,7 +107,7 @@
         },
         "nl": {
           "added": 154,
-          "replaced": 50,
+          "replaced": 49,
           "absent": 0
         },
         "no": {
@@ -130,7 +131,7 @@
           "absent": 0
         },
         "us": {
-          "added": 825,
+          "added": 838,
           "replaced": 144,
           "absent": 0
         }
@@ -162,5 +163,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "cad4869115695b3629e3d7fa6457bf72797a4c63f571e2650847bba06d7cb101"
+  "output_hash": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
 }

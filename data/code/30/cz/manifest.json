@@ -6,7 +6,7 @@
   "country": "cz",
   "layer": "overlay",
   "branch": "main",
-  "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+  "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
   "build": "30.0.0.0",
   "apps": [
     "Base Application",
@@ -23,7 +23,7 @@
   ],
   "files": 1800,
   "parse_errors": 3,
-  "added": 1778,
+  "added": 1779,
   "replaced": 8,
   "absent": [],
   "chain": [
@@ -32,10 +32,10 @@
   ],
   "extractor": "5",
   "grammar": "4.4.1",
-  "objects": 1786,
+  "objects": 1787,
   "by_type": {
     "codeunit": 406,
-    "enum": 75,
+    "enum": 76,
     "enumextension": 35,
     "interface": 6,
     "page": 175,

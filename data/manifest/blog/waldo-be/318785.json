@@ -1,0 +1,45 @@
+{
+  "id": "blog/waldo-be/318785",
+  "pillar": "blog",
+  "source": "waldo-be",
+  "tier": "community",
+  "title": "Dozer: one window for all your AI Coding sessions (Codex, Claude, LocalAI, GhC)",
+  "url": "https://waldo.be/2026/12/27/dozer-one-window-for-all-your-claude-code-sessions/",
+  "published_at": "2026-12-27T15:03:24.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-28T00:13:18.599Z"
+    },
+    "fetched": {
+      "at": "2026-12-28T00:13:43.512Z",
+      "path": "vault:posts/waldo-be/318785.md",
+      "words": 2345
+    },
+    "extracted": {
+      "at": "2026-12-28T00:13:52.858Z",
+      "prompt": "extract-post@1",
+      "quotes": 3,
+      "trimmed": 0,
+      "cost_usd": 0.013322
+    },
+    "summarized": {
+      "at": "2026-12-28T00:13:52.861Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-28T00:13:52.863Z"
+    },
+    "published": {
+      "at": "2026-12-28T00:13:53.117Z",
+      "path": "content/posts/waldo-be/318785.md"
+    }
+  },
+  "input_hash": "2026-12-27T20:10:59.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "43b864d8c008db4f23a4f1cbcd560dab4802f3c338e236e2ddabfab77428445c"
+}

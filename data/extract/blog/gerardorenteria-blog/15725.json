@@ -1,0 +1,108 @@
+{
+  "item_id": "blog/gerardorenteria-blog/15725",
+  "url": "https://gerardorenteria.blog/2026/12/27/%f0%9f%91%80-watch-list-the-fields-you-check-every-day-one-click-away/",
+  "title": "👀 Watch List: the fields you check every day, one click away",
+  "source": "gerardorenteria-blog",
+  "published_at": "2026-12-27T12:41:44.000Z",
+  "words": 1451,
+  "summary": "A custom Watch List extension lets users pin specific fields from records they check frequently and view their current values in a list, Role Center part, or factbox, without storing history. The extension uses table number, SystemId, and field number to dynamically read field values across any table, working with 11 field types including FlowFields.",
+  "key_points": [
+    "Pin specific fields from records (customers, orders, items) to view their current values without manual navigation",
+    "Watch List displays real-time data each time it opens; it stores no history but marks value changes in bold while the page is open",
+    "Implementation uses RecRef and FieldRef to dynamically access any table and field by storing table ID, SystemId, and field number",
+    "Available as a list via Tell Me, Role Center overview part, and factbox on card pages with Refresh, Open Record, and Remove actions",
+    "Works with 11 field types and FlowFields; each user has a separate list that does not distinguish between companies"
+  ],
+  "systems": [
+    "development",
+    "platform"
+  ],
+  "topics": [
+    "extension",
+    "user interface",
+    "field monitoring",
+    "role center",
+    "factbox",
+    "al code patterns"
+  ],
+  "objects": [
+    {
+      "type": "table",
+      "name": "GDRGWatchItem"
+    },
+    {
+      "type": "table",
+      "name": "GDRGWatchValue"
+    },
+    {
+      "type": "codeunit",
+      "name": "GDRGWatchMgt"
+    },
+    {
+      "type": "page",
+      "name": "GDRGWatchList"
+    },
+    {
+      "type": "page",
+      "name": "GDRGWatchOverviewPart"
+    },
+    {
+      "type": "page",
+      "name": "GDRGWatchFactbox"
+    },
+    {
+      "type": "page",
+      "name": "GDRGWatchFieldPicker"
+    },
+    {
+      "type": "page",
+      "name": "GDRGCustCardWatchExt"
+    },
+    {
+      "type": "page",
+      "name": "GDRGCustListWatchExt"
+    },
+    {
+      "type": "page",
+      "name": "GDRGSalesOrderWatchExt"
+    },
+    {
+      "type": "page",
+      "name": "GDRGItemCardWatchExt"
+    },
+    {
+      "type": "page",
+      "name": "GDRGManagerRCWatchExt"
+    },
+    {
+      "type": "permissionset",
+      "name": "GDRGWatchList"
+    }
+  ],
+  "features": [
+    "field pinning",
+    "real-time value display",
+    "Watch List page",
+    "Role Center integration",
+    "factbox display",
+    "field picker",
+    "change highlighting",
+    "multi-field selection"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "It keeps no history. It shows the current value and marks a change while the page stays open.",
+      "why_it_matters": "Clarifies the design choice to always show real data rather than cached values, and how change tracking works"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.01404,
+    "posts_in_call": 1
+  }
+}

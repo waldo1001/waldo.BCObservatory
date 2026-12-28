@@ -6,7 +6,7 @@
   "country": "in",
   "layer": "overlay",
   "branch": "main",
-  "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+  "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
   "build": "30.0.0.0",
   "apps": [
     "Base Application",
@@ -21,9 +21,9 @@
     "INVoucherInterface",
     "QRGeneration"
   ],
-  "files": 1261,
-  "parse_errors": 1,
-  "added": 1260,
+  "files": 1263,
+  "parse_errors": 0,
+  "added": 1262,
   "replaced": 0,
   "absent": [],
   "chain": [
@@ -32,13 +32,13 @@
   ],
   "extractor": "5",
   "grammar": "4.4.1",
-  "objects": 1260,
+  "objects": 1262,
   "by_type": {
     "codeunit": 176,
     "dotnet": 1,
     "enum": 114,
     "enumextension": 2,
-    "page": 207,
+    "page": 209,
     "pageextension": 292,
     "permissionset": 6,
     "permissionsetextension": 57,

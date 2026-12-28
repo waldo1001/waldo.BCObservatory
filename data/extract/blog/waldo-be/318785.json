@@ -1,0 +1,66 @@
+{
+  "item_id": "blog/waldo-be/318785",
+  "url": "https://waldo.be/2026/12/27/dozer-one-window-for-all-your-claude-code-sessions/",
+  "title": "Dozer: one window for all your AI Coding sessions (Codex, Claude, LocalAI, GhC)",
+  "source": "waldo-be",
+  "published_at": "2026-12-27T15:03:24.000Z",
+  "words": 2345,
+  "summary": "Dozer is a free, open-source Mac and Windows desktop app that manages multiple Claude Code sessions across different accounts and AI providers in one unified interface, designed to help developers track and prioritize tasks waiting for their attention.",
+  "key_points": [
+    "A 'Needs me' queue displays sessions awaiting user permission or attention, ordered by urgency, with keyboard shortcuts to cycle through them quickly",
+    "Supports multiple Claude accounts plus OpenAI Codex, GitHub Copilot, and local models like Ollama, all accessible from the same window without repeated logins",
+    "Sessions can interact with each other through a toolset enabling reading, waiting, spawning nested tasks, sending messages, and scheduling recurring work",
+    "New 'Operator' feature provides custom AI assistants with memory, notes, and ability to manage project folders and schedules across multiple spaces",
+    "Built entirely using Claude-generated code from written specifications, with full decision logs and architecture documented in the repository"
+  ],
+  "systems": [
+    "development",
+    "platform"
+  ],
+  "topics": [
+    "ai coding",
+    "agent management",
+    "claude sessions",
+    "developer tools",
+    "open source",
+    "multi-account support"
+  ],
+  "objects": [],
+  "features": [
+    "Needs me queue",
+    "Multi-account support",
+    "Session tabbing and side-by-side viewing",
+    "Inter-session communication tools",
+    "Operator assistants",
+    "Schedule automation",
+    "Session archive and search",
+    "Built-in browser for web interaction"
+  ],
+  "versions": [
+    "1.0.0",
+    "1.2.0"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "If you only remember one thing from this post, let it be this one.",
+      "why_it_matters": "Emphasizes the core value proposition of the 'Needs me' feature as the tool's most important differentiator for managing attention"
+    },
+    {
+      "text": "Claude did, slice by slice: every feature starts as a small written spec, I make the decisions, and an agent builds it.",
+      "why_it_matters": "Demonstrates that Dozer itself was developed using Claude as a coding agent, validating the tool's AI-driven development workflow"
+    },
+    {
+      "text": "It's just a set of tools. But put them together, and one session becomes the conductor of a few others.",
+      "why_it_matters": "Explains how composing simple inter-session operations creates powerful multi-agent orchestration capabilities"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.013322,
+    "posts_in_call": 1
+  }
+}

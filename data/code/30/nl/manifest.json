@@ -6,17 +6,17 @@
   "country": "nl",
   "layer": "overlay",
   "branch": "main",
-  "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+  "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
   "build": "30.0.0.0",
   "apps": [
     "Base Application",
     "IntrastatNL",
     "NLDigitalTaxDeclaration"
   ],
-  "files": 274,
+  "files": 273,
   "parse_errors": 0,
   "added": 154,
-  "replaced": 50,
+  "replaced": 49,
   "absent": [],
   "chain": [
     "w1",
@@ -24,7 +24,7 @@
   ],
   "extractor": "5",
   "grammar": "4.4.1",
-  "objects": 204,
+  "objects": 203,
   "by_type": {
     "codeunit": 44,
     "enum": 4,
@@ -35,7 +35,7 @@
     "permissionsetextension": 1,
     "query": 2,
     "report": 32,
-    "table": 60,
+    "table": 59,
     "tableextension": 7,
     "xmlport": 2
   },

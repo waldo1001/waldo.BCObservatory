@@ -1,0 +1,45 @@
+{
+  "id": "blog/gerardorenteria-blog/15725",
+  "pillar": "blog",
+  "source": "gerardorenteria-blog",
+  "tier": "community",
+  "title": "👀 Watch List: the fields you check every day, one click away",
+  "url": "https://gerardorenteria.blog/2026/12/27/%f0%9f%91%80-watch-list-the-fields-you-check-every-day-one-click-away/",
+  "published_at": "2026-12-27T12:41:44.000Z",
+  "language": "es",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-28T00:13:18.599Z"
+    },
+    "fetched": {
+      "at": "2026-12-28T00:13:43.633Z",
+      "path": "vault:posts/gerardorenteria-blog/15725.md",
+      "words": 1451
+    },
+    "extracted": {
+      "at": "2026-12-28T00:13:53.341Z",
+      "prompt": "extract-post@1",
+      "quotes": 1,
+      "trimmed": 0,
+      "cost_usd": 0.01404
+    },
+    "summarized": {
+      "at": "2026-12-28T00:13:53.343Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-28T00:13:53.343Z"
+    },
+    "published": {
+      "at": "2026-12-28T00:13:53.359Z",
+      "path": "content/posts/gerardorenteria-blog/15725.md"
+    }
+  },
+  "input_hash": "2026-12-27T12:41:44.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "7c5af992cb558b904b6bf07192d61c37df0e2c34df8e05154c74f98128a1b6c6"
+}
