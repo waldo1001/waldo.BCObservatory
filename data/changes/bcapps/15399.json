@@ -102,7 +102,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/System Application/App/Guided Experience/src/Early Access Preview/EarlyAccessFeatureDetails.Page.al",
@@ -136,20 +136,31 @@
         "app": "System Application",
         "cc": "w1",
         "page": "codeunit/1965"
-      }
-    ],
-    "unjoined": [
+      },
       {
         "path": "src/System Application/App/Guided Experience/src/Early Access Preview/EarlyAccessVideo.Page.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "page/1471",
+        "type": "page",
+        "id": 1471,
+        "name": "Early Access Video",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/1471"
       },
       {
         "path": "src/System Application/App/Guided Experience/src/Early Access Preview/EarlyAccessVideoPlayer.ControlAddin.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "controladdin/earlyaccessvideoplayer",
+        "type": "controladdin",
+        "id": null,
+        "name": "EarlyAccessVideoPlayer",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "controladdin/earlyaccessvideoplayer"
       }
-    ]
+    ],
+    "unjoined": []
   },
   "systems": [
     "administration"

@@ -123,7 +123,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/TravelRequestsAPI.Page.al",
@@ -212,15 +212,20 @@
         "app": "ExpenseAgent",
         "cc": "w1",
         "page": "page/7129"
-      }
-    ],
-    "unjoined": [
+      },
       {
         "path": "src/Apps/W1/ExpenseAgent/app/src/Travel Request/Reports/DelegateTravelApprovalReq.Report.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "report/6901",
+        "type": "report",
+        "id": 6901,
+        "name": "Delegate Travel Approval Req",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "report/6901"
       }
-    ]
+    ],
+    "unjoined": []
   },
   "systems": [
     "copilot"

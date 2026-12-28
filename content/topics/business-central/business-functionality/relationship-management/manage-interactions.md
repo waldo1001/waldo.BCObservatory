@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:03:14.731Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -67,6 +67,7 @@ links:
   localizations: []
   videos:
     - video/eM4RyUT6DjE
+    - video/ygtO_oUPil4
   posts: []
   guidelines: []
 learn_toc_path:
@@ -79,7 +80,7 @@ children: []
 coverage:
   learn: 5
   code: 0
-  video: 1
+  video: 2
   blog: 0
   guideline: 0
 bc_forms: []
@@ -129,5 +130,6 @@ Start with "Manage Interactions with Your Contacts" for the overview of template
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Introducing Magic Notes for Business Central](../../../../videos/eM4RyUT6DjE.md) (video): "Magic Notes app; Note flow awareness; Rich text formatting"
+- [Copilot Managing Complaints by Trimit](../../../../videos/ygtO_oUPil4.md) (video): "complaint management; customer service"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -185,7 +185,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/Layers/IT/BaseApp/Manufacturing/Setup/ManufacturingSetup.Table.al",
@@ -230,6 +230,17 @@
         "app": "Base Application",
         "cc": "w1",
         "page": "table/5405"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Document/RefreshProdOrderWarning.Page.al",
+        "status": "added",
+        "key": "page/99001026",
+        "type": "page",
+        "id": 99001026,
+        "name": "Refresh Prod. Order Warning",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/99001026"
       },
       {
         "path": "src/Layers/W1/BaseApp/Manufacturing/Document/RefreshProductionOrder.Report.al",
@@ -318,11 +329,6 @@
       {
         "path": "src/Layers/IT/BaseApp/Manufacturing/Setup/ManufacturingSetup.Page.al",
         "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Layers/W1/BaseApp/Manufacturing/Document/RefreshProdOrderWarning.Page.al",
-        "status": "added",
         "reason": "not-in-snapshot"
       }
     ]

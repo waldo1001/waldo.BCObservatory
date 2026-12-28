@@ -186,7 +186,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/ExpenseReportLinesAPI.Page.al",
@@ -209,6 +209,28 @@
         "app": "ExpenseAgent",
         "cc": "w1",
         "page": "page/6918"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/ReceiptRequirementChecks/EAReceiptReqCheckBuffer.Table.al",
+        "status": "added",
+        "key": "table/7435",
+        "type": "table",
+        "id": 7435,
+        "name": "EA Receipt Req. Check Buffer",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "table/7435"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/ReceiptRequirementChecks/EAReceiptReqChecksAPI.Page.al",
+        "status": "added",
+        "key": "page/7426",
+        "type": "page",
+        "id": 7426,
+        "name": "EA Receipt Req. Checks API",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/7426"
       },
       {
         "path": "src/Apps/W1/ExpenseAgent/app/src/Capabilities/ExpenseCapabilitiesProvider.Codeunit.al",
@@ -253,6 +275,17 @@
         "app": "ExpenseAgent",
         "cc": "w1",
         "page": "codeunit/7438"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Expense/Codeunits/EAReceiptRequirement.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/7451",
+        "type": "codeunit",
+        "id": 7451,
+        "name": "EA Receipt Requirement",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/7451"
       },
       {
         "path": "src/Apps/W1/ExpenseAgent/app/src/Expense/Codeunits/NoReceiptDeclarationMgt.Codeunit.al",
@@ -332,23 +365,7 @@
         "page": "permissionset/6904"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/ReceiptRequirementChecks/EAReceiptReqCheckBuffer.Table.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/ReceiptRequirementChecks/EAReceiptReqChecksAPI.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/Expense/Codeunits/EAReceiptRequirement.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "copilot"

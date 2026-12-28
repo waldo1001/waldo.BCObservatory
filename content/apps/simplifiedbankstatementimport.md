@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: c3ef219d0fb2bd5dc9e0a94cce710c8dec0e5f244bff655df3745ab9cd2fd528
+  input_hash: 99b840e6ed49f093e11bdd2982c5cd170122feb02dbee453e169920b4c80323a
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/SimplifiedBankStatementImport/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/SimplifiedBankStatementImport/app
     title: src/Apps/W1/SimplifiedBankStatementImport/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -141,4 +141,4 @@ First-party app · folder `src/Apps/W1/SimplifiedBankStatementImport/app` · nam
 | 8861 | [D365 FINANCIAL REP - SBSI](../objects/permissionsetextension/8861.md) |  |
 | 8862 | [D365 SETUP - SBSI](../objects/permissionsetextension/8862.md) |  |
 
-Source: [src/Apps/W1/SimplifiedBankStatementImport/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/SimplifiedBankStatementImport/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/SimplifiedBankStatementImport/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/SimplifiedBankStatementImport/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

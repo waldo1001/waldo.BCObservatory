@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 45f654f4910c5de72b56de886a602541473aac61ecedb738684c20b6010ade61
+  input_hash: ea90a1f0eb87815809eb088d767d71612cbcdcaaed368f6be34183717ffb9b33
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/LatePaymentPredictor/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/LatePaymentPredictor/app
     title: src/Apps/W1/LatePaymentPredictor/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -180,4 +180,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 28676 | [D365 BUS FULL ACCESS - Late Payment Prediction](../objects/permissionsetextension/28676.md) |  |
 | 38237 | [D365 BASIC - Late Payment Prediction](../objects/permissionsetextension/38237.md) |  |
 
-Source: [src/Apps/W1/LatePaymentPredictor/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/LatePaymentPredictor/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/LatePaymentPredictor/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/LatePaymentPredictor/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

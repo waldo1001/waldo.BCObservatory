@@ -2,12 +2,12 @@
   "inputs": [
     7,
     [
-      "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+      "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
       "5",
-      9511,
-      "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+      9528,
+      "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
       "5",
-      7174
+      7279
     ]
   ],
   "schema": "al-relations@1",
@@ -1576,6 +1576,11 @@
     {
       "s": "codeunit/442",
       "t": "table/36",
+      "k": "runs_on"
+    },
+    {
+      "s": "codeunit/4422",
+      "t": "table/4325",
       "k": "runs_on"
     },
     {
@@ -5351,6 +5356,31 @@
     {
       "s": "page/133",
       "t": "table/113",
+      "k": "source_table"
+    },
+    {
+      "s": "page/133300",
+      "t": "table/133300",
+      "k": "source_table"
+    },
+    {
+      "s": "page/133301",
+      "t": "table/133300",
+      "k": "source_table"
+    },
+    {
+      "s": "page/133302",
+      "t": "table/133301",
+      "k": "source_table"
+    },
+    {
+      "s": "page/133304",
+      "t": "table/133300",
+      "k": "source_table"
+    },
+    {
+      "s": "page/133305",
+      "t": "table/133303",
       "k": "source_table"
     },
     {
@@ -18609,6 +18639,11 @@
       "k": "source_table"
     },
     {
+      "s": "page/7047",
+      "t": "table/7047",
+      "k": "source_table"
+    },
+    {
       "s": "page/705",
       "t": "table/348",
       "k": "source_table"
@@ -18981,6 +19016,16 @@
     {
       "s": "page/7141",
       "t": "table/6941",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7142",
+      "t": "table/6944",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7146",
+      "t": "table/6944",
       "k": "source_table"
     },
     {
@@ -19884,6 +19929,11 @@
       "k": "source_table"
     },
     {
+      "s": "page/7426",
+      "t": "table/7435",
+      "k": "source_table"
+    },
+    {
       "s": "page/7429",
       "t": "table/7422",
       "k": "source_table"
@@ -19902,6 +19952,11 @@
       "s": "page/7430",
       "t": "table/7430",
       "k": "source_table"
+    },
+    {
+      "s": "page/7431",
+      "t": "page/7453",
+      "k": "card_page"
     },
     {
       "s": "page/7431",
@@ -20015,6 +20070,11 @@
     },
     {
       "s": "page/7451",
+      "t": "table/7421",
+      "k": "source_table"
+    },
+    {
+      "s": "page/7453",
       "t": "table/7421",
       "k": "source_table"
     },
@@ -24049,6 +24109,11 @@
       "k": "source_table"
     },
     {
+      "s": "page/99001026",
+      "t": "table/5405",
+      "k": "source_table"
+    },
+    {
       "s": "page/99001029",
       "t": "table/99000772",
       "k": "source_table"
@@ -24151,6 +24216,11 @@
     {
       "s": "pageextension/13687",
       "t": "page/5266",
+      "k": "extends"
+    },
+    {
+      "s": "pageextension/13688",
+      "t": "page/5264",
       "k": "extends"
     },
     {
@@ -25526,6 +25596,16 @@
     {
       "s": "pageextension/324",
       "t": "page/456",
+      "k": "extends"
+    },
+    {
+      "s": "pageextension/3303",
+      "t": "page/51",
+      "k": "extends"
+    },
+    {
+      "s": "pageextension/3304",
+      "t": "page/52",
       "k": "extends"
     },
     {
@@ -27816,6 +27896,16 @@
     {
       "s": "pageextension/6906",
       "t": "page/9022",
+      "k": "extends"
+    },
+    {
+      "s": "pageextension/6907",
+      "t": "page/5200",
+      "k": "extends"
+    },
+    {
+      "s": "pageextension/6908",
+      "t": "page/5201",
       "k": "extends"
     },
     {
@@ -93949,6 +94039,12 @@
       "s": "table/6788",
       "t": "table/6785",
       "k": "table_relation",
+      "via": "Threshold Prod. Post. Group"
+    },
+    {
+      "s": "table/6788",
+      "t": "table/6785",
+      "k": "table_relation",
       "via": "Wthldg. Tax Prod. Post. Group"
     },
     {
@@ -95546,6 +95642,12 @@
     },
     {
       "s": "table/6923",
+      "t": "table/6923",
+      "k": "calc_formula",
+      "via": "Exp. Rep. Interim Appr. Name"
+    },
+    {
+      "s": "table/6923",
       "t": "table/6931",
       "k": "table_relation",
       "via": "Expense Team Code"
@@ -95555,6 +95657,12 @@
       "t": "table/6932",
       "k": "calc_formula",
       "via": "Approver No."
+    },
+    {
+      "s": "table/6923",
+      "t": "table/6932",
+      "k": "calc_formula",
+      "via": "Exp. Rep. Interim Approver No."
     },
     {
       "s": "table/6923",
@@ -95760,6 +95868,12 @@
       "s": "table/6932",
       "t": "table/6923",
       "k": "calc_formula",
+      "via": "Exp. Rep. Interim Appr. Name"
+    },
+    {
+      "s": "table/6932",
+      "t": "table/6923",
+      "k": "calc_formula",
       "via": "Expense User Name"
     },
     {
@@ -95767,6 +95881,12 @@
       "t": "table/6923",
       "k": "table_relation",
       "via": "Approver No."
+    },
+    {
+      "s": "table/6932",
+      "t": "table/6923",
+      "k": "table_relation",
+      "via": "Exp. Rep. Interim Approver No."
     },
     {
       "s": "table/6932",
@@ -95969,6 +96089,30 @@
       "t": "table/6930",
       "k": "table_relation",
       "via": "Setup System ID"
+    },
+    {
+      "s": "table/6944",
+      "t": "page/7146",
+      "k": "drilldown_page"
+    },
+    {
+      "s": "table/6944",
+      "t": "page/7146",
+      "k": "lookup_page"
+    },
+    {
+      "s": "table/6944",
+      "t": "table/6906",
+      "k": "table_relation",
+      "via": "Source Record System ID",
+      "cond": true
+    },
+    {
+      "s": "table/6944",
+      "t": "table/6915",
+      "k": "table_relation",
+      "via": "Source Record System ID",
+      "cond": true
     },
     {
       "s": "table/6951",
@@ -96720,6 +96864,28 @@
       "t": "table/5071",
       "k": "table_relation",
       "via": "Campaign No."
+    },
+    {
+      "s": "table/7047",
+      "t": "page/7047",
+      "k": "drilldown_page"
+    },
+    {
+      "s": "table/7047",
+      "t": "page/7047",
+      "k": "lookup_page"
+    },
+    {
+      "s": "table/7047",
+      "t": "table/6502",
+      "k": "table_relation",
+      "via": "New Item Tracking Code"
+    },
+    {
+      "s": "table/7047",
+      "t": "table/6502",
+      "k": "table_relation",
+      "via": "Previous Item Tracking Code"
     },
     {
       "s": "table/7059",
@@ -100158,6 +100324,12 @@
     {
       "s": "table/7421",
       "t": "table/6923",
+      "k": "calc_formula",
+      "via": "Expense User Full Name"
+    },
+    {
+      "s": "table/7421",
+      "t": "table/6923",
       "k": "table_relation",
       "via": "Expense User No."
     },
@@ -100495,6 +100667,18 @@
       "t": "table/7427",
       "k": "table_relation",
       "via": "Receipt Data Id"
+    },
+    {
+      "s": "table/7435",
+      "t": "table/4",
+      "k": "table_relation",
+      "via": "Currency Code"
+    },
+    {
+      "s": "table/7435",
+      "t": "table/6921",
+      "k": "table_relation",
+      "via": "Expense Category"
     },
     {
       "s": "table/744",
@@ -109829,6 +110013,12 @@
     },
     {
       "s": "table/99000765",
+      "t": "table/14",
+      "k": "table_relation",
+      "via": "Default Location Code"
+    },
+    {
+      "s": "table/99000765",
       "t": "table/250",
       "k": "table_relation",
       "via": "Default Gen. Bus. Post. Group"
@@ -110890,6 +111080,51 @@
       "via": "Code"
     },
     {
+      "s": "tableextension/133300",
+      "t": "table/23",
+      "k": "extends"
+    },
+    {
+      "s": "tableextension/133301",
+      "t": "table/27",
+      "k": "extends"
+    },
+    {
+      "s": "tableextension/133302",
+      "t": "table/15",
+      "k": "extends"
+    },
+    {
+      "s": "tableextension/133303",
+      "t": "table/38",
+      "k": "extends"
+    },
+    {
+      "s": "tableextension/133304",
+      "t": "table/120",
+      "k": "extends"
+    },
+    {
+      "s": "tableextension/133305",
+      "t": "table/122",
+      "k": "extends"
+    },
+    {
+      "s": "tableextension/133306",
+      "t": "table/124",
+      "k": "extends"
+    },
+    {
+      "s": "tableextension/133307",
+      "t": "table/6650",
+      "k": "extends"
+    },
+    {
+      "s": "tableextension/13687",
+      "t": "table/5264",
+      "k": "extends"
+    },
+    {
       "s": "tableextension/1680",
       "t": "table/5062",
       "k": "extends"
@@ -111272,6 +111507,12 @@
       "t": "table/20560",
       "k": "calc_formula",
       "via": "WIP Qty. (Base) in Transit"
+    },
+    {
+      "s": "tableextension/20506",
+      "t": "table/23",
+      "k": "table_relation",
+      "via": "Subc. Subcontractor No."
     },
     {
       "s": "tableextension/20506",
@@ -116564,13 +116805,31 @@
       "s": "tableextension/6908",
       "t": "table/6923",
       "k": "calc_formula",
+      "via": "Alternate Approver Name"
+    },
+    {
+      "s": "tableextension/6908",
+      "t": "table/6923",
+      "k": "calc_formula",
       "via": "Approval Expense User Name"
     },
     {
       "s": "tableextension/6908",
       "t": "table/6923",
       "k": "calc_formula",
+      "via": "Approver Expense User Name"
+    },
+    {
+      "s": "tableextension/6908",
+      "t": "table/6923",
+      "k": "calc_formula",
       "via": "Requested For Name"
+    },
+    {
+      "s": "tableextension/6908",
+      "t": "table/6923",
+      "k": "table_relation",
+      "via": "Alternate Approver No."
     },
     {
       "s": "tableextension/6908",
@@ -116588,7 +116847,19 @@
       "s": "tableextension/6908",
       "t": "table/6923",
       "k": "table_relation",
+      "via": "Approver Expense User No."
+    },
+    {
+      "s": "tableextension/6908",
+      "t": "table/6923",
+      "k": "table_relation",
       "via": "Approver User Id Filter"
+    },
+    {
+      "s": "tableextension/6908",
+      "t": "table/6923",
+      "k": "table_relation",
+      "via": "Primary Approver No."
     },
     {
       "s": "tableextension/6908",
@@ -118279,6 +118550,11 @@
         "subs": []
       },
       "OnAfterPostJobPurchaseLines": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnAfterSetJobPlanningLineNoIncrement": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -122385,6 +122661,11 @@
             "app": "INTaxEngine"
           },
           {
+            "s": "codeunit/6791",
+            "proc": "OnBeforePostGenJnlLine",
+            "app": "WithholdingTax"
+          },
+          {
             "s": "codeunit/8067",
             "proc": "SetContractNo",
             "app": "Subscription Billing"
@@ -125001,6 +125282,11 @@
         "kind": "integration",
         "obsolete": null,
         "subs": []
+      },
+      "OnInitializeRsoRequestOnBeforeSetRequestUri": {
+        "kind": "internal",
+        "obsolete": null,
+        "subs": []
       }
     },
     "codeunit/1295": {
@@ -125998,6 +126284,11 @@
         "subs": []
       },
       "OnBeforeUpdatePurchaseOrderLineInvoicedQuantity": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnBeforeUpdatePurchaseOrderLinesFromCancelledInvoice": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -127914,6 +128205,11 @@
             "s": "codeunit/4003",
             "proc": "OnBeforeShowRoleCenterNotifications",
             "app": "HybridBaseDeployment"
+          },
+          {
+            "s": "codeunit/8147",
+            "proc": "OnBeforeShowRoleCenterNotifications",
+            "app": "ReportFilenameManager"
           }
         ]
       },
@@ -131444,6 +131740,11 @@
             "app": "ExpenseAgent"
           },
           {
+            "s": "codeunit/7056",
+            "proc": "ClassifyExpenseWithholdingTax",
+            "app": "ExpenseWithholdingTax"
+          },
+          {
             "s": "codeunit/8126",
             "proc": "ClassifyDataSensitivity",
             "app": "ReportFilenameManager"
@@ -133582,6 +133883,16 @@
         "kind": "integration",
         "obsolete": null,
         "subs": []
+      },
+      "OnBeforeUpdateTaxComponent": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnFillComponentSummaryFromBufferOnBeforeInsert": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
       }
     },
     "codeunit/20334": {
@@ -133676,7 +133987,17 @@
         "obsolete": null,
         "subs": []
       },
+      "OnDivideComponentAmountOnBeforeRoundAmountLCY": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnFindTempGroupTaxPostingBuffer": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnUpdateFormulaComponentOnAfterRoundAmountLCY": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -134223,7 +134544,7 @@
     },
     "codeunit/20505": {
       "OnBeforeGetSubcontractor": {
-        "kind": "internal",
+        "kind": "integration",
         "obsolete": null,
         "subs": []
       },
@@ -134609,7 +134930,13 @@
       "OnAfterCheckItemAndVariant": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/99000822",
+            "proc": "OnAfterCheckItemAndVariant",
+            "app": "Base Application"
+          }
+        ]
       },
       "OnAfterCheckItemTracking": {
         "kind": "integration",
@@ -134860,13 +135187,7 @@
       "OnAfterPrepareItem": {
         "kind": "integration",
         "obsolete": null,
-        "subs": [
-          {
-            "s": "codeunit/99000822",
-            "proc": "OnAfterPrepareItem",
-            "app": "Base Application"
-          }
-        ]
+        "subs": []
       },
       "OnAfterSetTrackingSetupForTransfer": {
         "kind": "integration",
@@ -140199,7 +140520,13 @@
       "OnBeforeCheckRequisitionLine": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/20513",
+            "proc": "CheckNewSubcontractingSuggestion",
+            "app": "Subcontracting"
+          }
+        ]
       },
       "OnBeforeCheckRequisitionLines": {
         "kind": "integration",
@@ -140250,7 +140577,13 @@
       "OnBeforeInitPurchOrderLine": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/20513",
+            "proc": "CheckBeforeInitPurchase",
+            "app": "Subcontracting"
+          }
+        ]
       },
       "OnBeforeInitPurchOrderLineUpdateQuantity": {
         "kind": "integration",
@@ -140265,7 +140598,13 @@
       "OnBeforeInsertPurchOrderLine": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/20513",
+            "proc": "CheckBeforeInsertPurchase",
+            "app": "Subcontracting"
+          }
+        ]
       },
       "OnBeforeMakeRecurringTexts": {
         "kind": "integration",
@@ -140295,7 +140634,13 @@
       "OnBeforePurchOrderLineInsert": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/20513",
+            "proc": "CheckBeforePurchaseLineInsert",
+            "app": "Subcontracting"
+          }
+        ]
       },
       "OnBeforePurchOrderLineValidateNo": {
         "kind": "integration",
@@ -151607,6 +151952,17 @@
             "s": "codeunit/5281",
             "proc": "OnBeforeModifyAuditFileExportHeaderToStartExport",
             "app": "SAF-T"
+          }
+        ]
+      },
+      "OnBeforeRestartTaskOnExportLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/13697",
+            "proc": "CheckSAFTVersionOnBeforeRestartTaskOnExportLine",
+            "app": "SAFTModificationDK"
           }
         ]
       },
@@ -166094,6 +166450,11 @@
         "obsolete": null,
         "subs": []
       },
+      "OnCalcOutbndDocOldCostOnAfterSetValueEntryFilters": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnCalcTransEntryOldCostOnBeforeProcessTransValueEntry": {
         "kind": "integration",
         "obsolete": null,
@@ -171926,6 +172287,11 @@
         "subs": []
       },
       "OnAfterCreateJournalLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnAfterGetStructureDataImplementation": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -178330,7 +178696,13 @@
       "OnAfterReopen": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/6908",
+            "proc": "OnAfterReopenSpendRequest",
+            "app": "ExpenseAgent"
+          }
+        ]
       },
       "OnBeforeClose": {
         "kind": "integration",
@@ -185847,6 +186219,11 @@
         "obsolete": null,
         "subs": []
       },
+      "OnCreatePickOrMoveFromJobPlanningOnAfterCreatePickOrMoveLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnCreatePickOrMoveFromSalesOnAfterCreatePickOrMoveLine": {
         "kind": "integration",
         "obsolete": null,
@@ -187805,6 +188182,17 @@
         "kind": "integration",
         "obsolete": null,
         "subs": []
+      },
+      "OnBeforeGetActiveDimPerspective": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/8363",
+            "proc": "OnBeforeGetActiveDimPerspective",
+            "app": "Base Application"
+          }
+        ]
       },
       "OnBeforeGetCostAccSetup": {
         "kind": "integration",
@@ -196763,7 +197151,13 @@
       "OnPostItemChargePerTransferOnAfterInitPurchLine2": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/20536",
+            "proc": "BlockItemChargeOnWIPTransferRcptLine",
+            "app": "Subcontracting"
+          }
+        ]
       },
       "OnPostItemChargePerTransferOnBeforePostItemJnlLine": {
         "kind": "integration",
@@ -197715,6 +198109,16 @@
         "subs": []
       },
       "OnPostWhseJnlLineOnBeforeGetWhseItemTrkgSetup": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnRestoreItemTrackingOnAfterCreateEntry": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnRestoreItemTrackingOnBeforeCreateReservEntryFor": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -200143,6 +200547,11 @@
         "subs": []
       },
       "OnEnqueueJobEntryOnBeforeRunJobQueueEnqueue": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnRunOnAfterRunPurchPost": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -205218,6 +205627,11 @@
         "obsolete": null,
         "subs": []
       },
+      "OnReverseCapacityLedgerEntryOnAfterReverseOutputCapacityLedgerEntries": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnReverseCapacityLedgerEntryOnAfterReverseOutputCapacityLedgerEntry": {
         "kind": "integration",
         "obsolete": null,
@@ -209132,6 +209546,11 @@
             "app": "Base Application"
           },
           {
+            "s": "codeunit/104062",
+            "proc": "RegisterPerCompanyTags",
+            "app": "Base Application"
+          },
+          {
             "s": "codeunit/104066",
             "proc": "RegisterPerCompanyTags",
             "app": "Email - SMTP Connector"
@@ -210648,6 +211067,11 @@
             "app": "Subscription Billing"
           },
           {
+            "s": "codeunit/8146",
+            "proc": "RegisterNotification",
+            "app": "ReportFilenameManager"
+          },
+          {
             "s": "codeunit/9001",
             "proc": "OnInitializingNotificationWithDefaultState",
             "app": "Base Application"
@@ -211237,6 +211661,13 @@
             "app": "INTaxEngine"
           }
         ]
+      }
+    },
+    "page/20240": {
+      "OnAfterGetComponentAmount": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
       }
     },
     "page/20248": {
@@ -218616,7 +219047,13 @@
       "OnGetTransferReceiptLinesOnActionOnAfterItemChargeAssgntPurchSetFilters": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/20536",
+            "proc": "ExcludeWIPLinesOnGetTransferReceiptLines",
+            "app": "Subcontracting"
+          }
+        ]
       }
     },
     "page/5806": {
@@ -232372,6 +232809,11 @@
         "kind": "integration",
         "obsolete": null,
         "subs": []
+      },
+      "OnValidateBillToCustomerNoOnBeforeCheckBlockedCustOnDocs": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
       }
     },
     "table/1002": {
@@ -235524,6 +235966,17 @@
         "obsolete": null,
         "subs": []
       },
+      "OnBeforeDeleteEvent": {
+        "kind": "trigger_event",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/99000795",
+            "proc": "CheckDefaultLocationBeforeDelete",
+            "app": "Base Application"
+          }
+        ]
+      },
       "OnBeforeIsBinBWReceiveOrShip": {
         "kind": "integration",
         "obsolete": null,
@@ -236061,6 +236514,17 @@
           }
         ]
       },
+      "OnAfterInsertEvent": {
+        "kind": "trigger_event",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/446",
+            "proc": "EnableProjectIndexesOnAfterInsertJob",
+            "app": "Base Application"
+          }
+        ]
+      },
       "OnAfterJobLedgEntryExist": {
         "kind": "integration",
         "obsolete": null,
@@ -236378,6 +236842,11 @@
         "subs": []
       },
       "OnUpdateCustOnBeforeAssignIncoiceCurrencyCode": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnValidateBillToCustomerNoOnBeforeCheckBlockedCustOnDocs": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -240666,7 +241135,13 @@
       "OnBeforeValidateEndingTime": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/20513",
+            "proc": "OnBeforeValidateEndingTime",
+            "app": "Subcontracting"
+          }
+        ]
       },
       "OnBeforeValidateItemDescriptionAndQuantity": {
         "kind": "integration",
@@ -240701,7 +241176,13 @@
       "OnBeforeValidateStartingTime": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/20513",
+            "proc": "OnBeforeValidateStartingTime",
+            "app": "Subcontracting"
+          }
+        ]
       },
       "OnBeforeValidateUnitCost": {
         "kind": "integration",
@@ -240811,7 +241292,13 @@
       "OnGetLocationCodeOnBeforeUpdate": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/20513",
+            "proc": "PreserveProductionLocation",
+            "app": "Subcontracting"
+          }
+        ]
       },
       "OnIsProdDemand": {
         "kind": "integration",
@@ -242071,6 +242558,11 @@
           {
             "s": "codeunit/5152",
             "proc": "UpdateReferencedIdsItemOnModify",
+            "app": "Base Application"
+          },
+          {
+            "s": "codeunit/7047",
+            "proc": "LogItemTrackingCodeChange",
             "app": "Base Application"
           }
         ]
@@ -244233,6 +244725,19 @@
         "kind": "integration",
         "obsolete": null,
         "subs": []
+      }
+    },
+    "table/320": {
+      "OnAfterInsertEvent": {
+        "kind": "trigger_event",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/446",
+            "proc": "EnableSalesTaxIndexesOnAfterInsertTaxJurisdiction",
+            "app": "Base Application"
+          }
+        ]
       }
     },
     "table/325": {
@@ -257171,6 +257676,17 @@
       }
     },
     "table/413": {
+      "OnAfterInsertEvent": {
+        "kind": "trigger_event",
+        "obsolete": null,
+        "subs": [
+          {
+            "s": "codeunit/446",
+            "proc": "EnableICPartnerCodeIndexesOnAfterInsertICPartner",
+            "app": "Base Application"
+          }
+        ]
+      },
       "OnBeforeDeleteEvent": {
         "kind": "trigger_event",
         "obsolete": null,
@@ -261623,7 +262139,13 @@
       "OnBeforeGetUpdateFromSKU": {
         "kind": "integration",
         "obsolete": null,
-        "subs": []
+        "subs": [
+          {
+            "s": "codeunit/20582",
+            "proc": "OnBeforeGetUpdateFromSKU",
+            "app": "Subcontracting"
+          }
+        ]
       },
       "OnBeforeInsertEvent": {
         "kind": "trigger_event",
@@ -270916,6 +271438,11 @@
             "app": "Base Application"
           }
         ]
+      },
+      "OnBeforeSetSecurityFilterOnRespCenter": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
       }
     },
     "table/6011": {
@@ -273259,6 +273786,18 @@
             "app": "FieldServiceIntegration"
           }
         ]
+      }
+    },
+    "table/7230": {
+      "OnAfterShouldRecommendCertificate": {
+        "kind": "internal",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnBeforeDownloadPublicCertificate": {
+        "kind": "internal",
+        "obsolete": null,
+        "subs": []
       }
     },
     "table/730": {
@@ -276890,6 +277429,11 @@
         "obsolete": null,
         "subs": []
       },
+      "OnBeforeUpdateAllLineDim": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnBeforeValidateShortcutDimCode": {
         "kind": "integration",
         "obsolete": null,
@@ -276901,6 +277445,11 @@
         "subs": []
       },
       "OnInitFromContactOnBeforeInitRecord": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnUpdateAllLineDimOnBeforeConfirm": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -284446,7 +284995,7 @@
     }
   },
   "dead_events": {
-    "count": 22535
+    "count": 22544
   },
   "unresolved": [
     {
@@ -286124,6 +286673,12 @@
       "reason": "unknown"
     },
     {
+      "s": "page/4302",
+      "k": "source_table",
+      "raw": "Agent Task Consumption",
+      "reason": "unknown"
+    },
+    {
       "s": "page/4303",
       "k": "source_table",
       "raw": "Agent Task Log Entry",
@@ -286511,6 +287066,12 @@
       "s": "page/7609",
       "k": "source_table",
       "raw": "Date",
+      "reason": "unknown"
+    },
+    {
+      "s": "page/7776",
+      "k": "source_table",
+      "raw": "AI Consumption Summary",
       "reason": "unknown"
     },
     {
@@ -292286,6 +292847,12 @@
       "reason": "unknown"
     },
     {
+      "s": "table/6944",
+      "k": "calc_formula",
+      "raw": "lookup(Field.\"Field Caption\" where(TableNo = field(\"Table ID\"), \"No.\" = field(\"Field No.\")))",
+      "reason": "unknown"
+    },
+    {
       "s": "table/6968",
       "k": "table_relation",
       "raw": "\"User AI Consumption Data\".\"Unique Id\"",
@@ -292494,6 +293061,12 @@
       "k": "table_relation",
       "raw": "if (\"Source Type\" = const(Campaign)) Campaign else if (\"Source Type\" = const(Contact)) Contact else if (\"Source Type\" = const(Customer)) Customer else if (\"Source Type\" = const(\"Customer Disc. Group\")) \"Customer Discount Group\" else if (\"Source Type\" = const(\"Customer Price Group\")) \"Customer Price ...",
       "reason": "clipped"
+    },
+    {
+      "s": "table/7047",
+      "k": "table_relation",
+      "raw": "Item.\"No.\"",
+      "reason": "unknown"
     },
     {
       "s": "table/710",
@@ -292856,10 +293429,22 @@
       "reason": "unknown"
     },
     {
+      "s": "table/7421",
+      "k": "table_relation",
+      "raw": "No. Series",
+      "reason": "ambiguous"
+    },
+    {
       "s": "table/7422",
       "k": "table_relation",
       "raw": "Currency.Code",
       "reason": "unknown"
+    },
+    {
+      "s": "table/7426",
+      "k": "table_relation",
+      "raw": "No. Series",
+      "reason": "ambiguous"
     },
     {
       "s": "table/7428",
@@ -294855,20 +295440,20 @@
     }
   ],
   "stats": {
-    "runs_on": 742,
-    "unresolved_unknown": 1525,
-    "extends": 1858,
-    "source_table": 3668,
-    "card_page": 323,
-    "lookup_page": 831,
-    "table_relation": 10254,
-    "calc_formula": 2563,
-    "drilldown_page": 528,
+    "runs_on": 743,
+    "unresolved_unknown": 1529,
+    "extends": 1872,
+    "source_table": 3679,
+    "card_page": 324,
+    "lookup_page": 833,
+    "table_relation": 10267,
+    "calc_formula": 2569,
+    "drilldown_page": 530,
     "unresolved_clipped": 133,
-    "unresolved_ambiguous": 76,
-    "subscribes": 5266,
-    "edges": 20767,
-    "published_events": 26144,
-    "dead_events": 22535
+    "unresolved_ambiguous": 78,
+    "subscribes": 5289,
+    "edges": 20817,
+    "published_events": 26172,
+    "dead_events": 22544
   }
 }

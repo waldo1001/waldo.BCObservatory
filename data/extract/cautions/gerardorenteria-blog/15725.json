@@ -1,0 +1,21 @@
+{
+  "item_id": "blog/gerardorenteria-blog/15725",
+  "page_id": "post/gerardorenteria-blog/15725",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "gotcha",
+      "quote": "if you edit the field on that same card, it does not refresh by itself.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.008662,
+    "posts_in_call": 2
+  }
+}

@@ -2,7 +2,7 @@
 id: object/interface/expense-agent-quota
 type: object
 title: Interface "Expense Agent Quota"
-summary: Interface "Expense Agent Quota" in ExpenseAgent (Microsoft.ExpenseAgent). 7 public procedures. Introduced in BC29, still in BC30.
+summary: Interface "Expense Agent Quota" in ExpenseAgent (Microsoft.ExpenseAgent). 7 public procedures. Introduced in BC29, still in BC30, changed in BC30.
 tier: official
 language: en
 tags:
@@ -10,7 +10,7 @@ tags:
   - expenseagent
 versions:
   introduced: "29"
-  last_changed: null
+  last_changed: "30"
   deprecated: null
 review:
   state: derived
@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:55:31.519Z"
+  at: "2026-12-28T00:55:41.872Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 24229c6bbdcb67c67a8b1be765a4c9f2631488492562c90c87f0401715e982fc
+  input_hash: 35d370c2e28860de10a46322c5c92a2a4b7e571ff3ff7b09008bbb60acaf8478
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Apps/W1/ExpenseAgent/app/src/Consumption/ExpenseAgentQuota.Interface.al
@@ -59,7 +59,8 @@ last_version: "30"
 present_in:
   - "29"
   - "30"
-changed_in: []
+changed_in:
+  - "30"
 source_major: "29"
 obsolete: null
 countries: []
@@ -83,7 +84,7 @@ relations:
 
 # Interface "Expense Agent Quota"
 
-> Interface "Expense Agent Quota" in ExpenseAgent (Microsoft.ExpenseAgent). 7 public procedures. Introduced in BC29, still in BC30.
+> Interface "Expense Agent Quota" in ExpenseAgent (Microsoft.ExpenseAgent). 7 public procedures. Introduced in BC29, still in BC30, changed in BC30.
 
 ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Apps/W1/ExpenseAgent/app/src/Consumption/ExpenseAgentQuota.Interface.al) · facts from BC29
 
@@ -115,7 +116,7 @@ ExpenseAgent · Microsoft.ExpenseAgent · BC29-30 · [source at 0a758ff5](https:
 ## Across versions
 
 - Present in: BC29-30
-- Changed (declaration) in: none
+- Changed (declaration) in: BC30
 
 ## Possibly related
 

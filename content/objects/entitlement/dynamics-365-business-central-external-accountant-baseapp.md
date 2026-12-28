@@ -2,7 +2,7 @@
 id: object/entitlement/dynamics-365-business-central-external-accountant-baseapp
 type: object
 title: Entitlement "Dynamics 365 Business Central External Accountant BaseApp"
-summary: Entitlement "Dynamics 365 Business Central External Accountant BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
+summary: Entitlement "Dynamics 365 Business Central External Accountant BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30, changed in BC30.
 tier: official
 language: en
 tags:
@@ -10,7 +10,7 @@ tags:
   - base application
 versions:
   introduced: null
-  last_changed: null
+  last_changed: "30"
   deprecated: null
 review:
   state: derived
@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:55:31.519Z"
+  at: "2026-12-28T00:55:41.872Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 8517d05ac81f04924b0d5a5cf825d55ecd8c48aadf716ead75db2a67115408f7
+  input_hash: 2cbc6f90e59e83461fd0a815b3dec8a82738933b4faeda359c3ba3251cac879e
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralExternalAccountantBaseApp.Entitlement.al
@@ -58,7 +58,8 @@ present_in:
   - "28"
   - "29"
   - "30"
-changed_in: []
+changed_in:
+  - "30"
 source_major: "29"
 obsolete: null
 countries: []
@@ -81,7 +82,7 @@ relations:
 
 # Entitlement "Dynamics 365 Business Central External Accountant BaseApp"
 
-> Entitlement "Dynamics 365 Business Central External Accountant BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
+> Entitlement "Dynamics 365 Business Central External Accountant BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30, changed in BC30.
 
 Base Application · System.Security.AccessControl · BC23-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralExternalAccountantBaseApp.Entitlement.al) · facts from BC29
 
@@ -92,7 +93,7 @@ Base Application · System.Security.AccessControl · BC23-30 · [source at 0a758
 ## Across versions
 
 - Present in: BC23-30
-- Changed (declaration) in: none
+- Changed (declaration) in: BC30
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

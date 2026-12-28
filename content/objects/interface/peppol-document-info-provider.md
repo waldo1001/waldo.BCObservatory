@@ -2,7 +2,7 @@
 id: object/interface/peppol-document-info-provider
 type: object
 title: Interface "PEPPOL Document Info Provider"
-summary: Interface "PEPPOL Document Info Provider" in PEPPOL (Microsoft.Peppol). 9 public procedures. Introduced in BC29, still in BC30, changed in BC30.
+summary: Interface "PEPPOL Document Info Provider" in PEPPOL (Microsoft.Peppol). 9 public procedures. Introduced in BC29, still in BC30.
 tier: official
 language: en
 tags:
@@ -10,7 +10,7 @@ tags:
   - peppol
 versions:
   introduced: "29"
-  last_changed: "30"
+  last_changed: null
   deprecated: null
 review:
   state: derived
@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:55:31.519Z"
+  at: "2026-12-28T00:55:41.872Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 59d0933190fa0289d47fd54b49ccc0661c87d1b7baca887d73f2ead0f841fbff
+  input_hash: 7b01c293e7a96401fe79f163e9cc29b82797b82ae4e08da5ae7d4ec8da927cfa
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLDocumentInfoProvider.Interface.al
@@ -53,8 +53,7 @@ last_version: "30"
 present_in:
   - "29"
   - "30"
-changed_in:
-  - "30"
+changed_in: []
 source_major: "29"
 obsolete: null
 countries: []
@@ -78,7 +77,7 @@ relations:
 
 # Interface "PEPPOL Document Info Provider"
 
-> Interface "PEPPOL Document Info Provider" in PEPPOL (Microsoft.Peppol). 9 public procedures. Introduced in BC29, still in BC30, changed in BC30.
+> Interface "PEPPOL Document Info Provider" in PEPPOL (Microsoft.Peppol). 9 public procedures. Introduced in BC29, still in BC30.
 
 PEPPOL · Microsoft.Peppol · BC29-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Apps/W1/PEPPOL/app/src/Interfaces/PEPPOLDocumentInfoProvider.Interface.al) · facts from BC29
 
@@ -102,7 +101,7 @@ PEPPOL · Microsoft.Peppol · BC29-30 · [source at 0a758ff5](https://github.com
 ## Across versions
 
 - Present in: BC29-30
-- Changed (declaration) in: BC30
+- Changed (declaration) in: none
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

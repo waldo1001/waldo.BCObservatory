@@ -1,6 +1,6 @@
 # BC Observatory: Table objects
 
-2657 objects, by id.
+2664 objects, by id.
 
 - [Table 3 "Payment Terms"](3.md): Base Application
 - [Table 4 "Currency"](4.md): Base Application
@@ -941,6 +941,7 @@
 - [Table 4593 "SOA KPI"](4593.md): SalesOrderAgent, obsolete 29.0
 - [Table 4594 "SOA Task"](4594.md): SalesOrderAgent
 - [Table 4596 "SOA KPI Summary"](4596.md): SalesOrderAgent
+- [Table 4597 "SOA Agent Feature Setup"](4597.md): SalesOrderAgent
 - [Table 4621 "Ext. SFTP Account"](4621.md): External File Storage - SFTP Connector
 - [Table 4690 "Recurrence Schedule"](4690.md): System Application
 - [Table 4700 "VAT Group Approved Member"](4700.md): VATGroupManagement
@@ -1719,6 +1720,7 @@
 - [Table 7022 "Price Worksheet Line"](7022.md): Base Application
 - [Table 7023 "Sales Price Worksheet"](7023.md): Base Application
 - [Table 7030 "Campaign Target Group"](7030.md): Base Application
+- [Table 7047 "Item Tracking Code Change Log"](7047.md): Base Application
 - [Table 7059 "WHT Exp. Report Buffer"](7059.md): ExpenseWithholdingTax
 - [Table 7088 "Expense Project Buf"](7088.md): ExpenseAgent
 - [Table 7092 "Expense Policy"](7092.md): ExpenseAgent
@@ -2305,6 +2307,7 @@
 - [Table 30163 "Shpfy Product Collection"](30163.md): Shopify
 - [Table 30400 "Shpfy Market Catalog Relation"](30400.md): Shopify
 - [Table 30432 "User Permissions Buffer"](30432.md): Base Application
+- [Table 30450 "Shpfy Store Authentication"](30450.md): Shopify
 - [Table 36950 "Dimension Set Entry"](36950.md): PowerBIReports, obsolete 25.0
 - [Table 36951 "PowerBI Reports Setup"](36951.md): PowerBIReports
 - [Table 36952 "Working Day"](36952.md): PowerBIReports
@@ -2604,6 +2607,10 @@
 - [Table 130406 "CAL Test Coverage Map"](130406.md): Base Application
 - [Table 130415 "Semi-Manual Test Wizard"](130415.md): Base Application
 - [Table 130416 "Semi-Manual Execution Log"](130416.md): Base Application
+- [Table 133300 "PADev Scenario Variant"](133300.md): PayablesAgentDevelopmentTools
+- [Table 133301 "PADev Scenario Component"](133301.md): PayablesAgentDevelopmentTools
+- [Table 133302 "PADev Purch. Line Spec"](133302.md): PayablesAgentDevelopmentTools
+- [Table 133303 "PADev Scenario Run"](133303.md): PayablesAgentDevelopmentTools
 - [Table 99000750 "Work Shift"](99000750.md): Base Application
 - [Table 99000751 "Shop Calendar"](99000751.md): Base Application
 - [Table 99000752 "Shop Calendar Working Days"](99000752.md): Base Application

@@ -1,0 +1,22 @@
+{
+  "item_id": "blog/waldo-be/318785",
+  "input_hash": "6afbbb6239b578abdb18dcf4d29bf13afaa09b9ae501e57f3dd5f6825d4fb9d8",
+  "verdict": "reject",
+  "by": "opus",
+  "at": "2026-12-28T01:07:31.884Z",
+  "issues": [
+    "The post covers Dozer, a desktop client for running Claude Code, Codex, Copilot and local model sessions. It has no Business Central, AL or Dynamics 365 content, so it is out of scope.",
+    "The written page matches the post, but the post itself does not belong in a Business Central knowledge base."
+  ],
+  "applied": [
+    "summary and key points withheld"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.05508,
+    "posts_in_call": 2
+  }
+}

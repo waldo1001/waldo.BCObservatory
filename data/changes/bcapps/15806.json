@@ -66,7 +66,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/Apps/IN/INGST/app/GSTPurchase/src/Codeunit/GSTPurchaseSubscribers.codeunit.al",
@@ -78,6 +78,28 @@
         "app": "INGST",
         "cc": "in",
         "page": "codeunit/18080-in"
+      },
+      {
+        "path": "src/Apps/IN/INGST/app/GSTPurchase/src/Page/PurchInvoiceCancelDialog.Page.al",
+        "status": "added",
+        "key": "page/18011",
+        "type": "page",
+        "id": 18011,
+        "name": "Purch. Invoice Cancel Dialog",
+        "app": "INGST",
+        "cc": "in",
+        "page": "page/18011-in"
+      },
+      {
+        "path": "src/Apps/IN/INGST/app/GSTPurchase/src/Page/PurchInvoiceQRCode.Page.al",
+        "status": "added",
+        "key": "page/18006",
+        "type": "page",
+        "id": 18006,
+        "name": "Purch. Invoice QR Code",
+        "app": "INGST",
+        "cc": "in",
+        "page": "page/18006-in"
       },
       {
         "path": "src/Apps/IN/INGST/app/GSTPurchase/src/PageExtension/GSTPostedPurchInvoiceExt.PageExt.al",
@@ -102,22 +124,11 @@
         "page": "tableextension/18088-in"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/IN/INGST/app/GSTPurchase/src/Page/PurchInvoiceCancelDialog.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/IN/INGST/app/GSTPurchase/src/Page/PurchInvoiceQRCode.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
-    "purchasing",
-    "finance"
+    "finance",
+    "purchasing"
   ],
   "apps": [
     "INGST"

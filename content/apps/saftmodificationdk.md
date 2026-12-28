@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-12T01:00:57.473Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 9eecee56200b33e56ddf320764801c5730c894309d395df07fec39d6753eb7c3
+  input_hash: e9716261faedf96a4743836250368e1b9a4295a573e336d59dd669ff7c525cec
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/SAFTModificationDK/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/SAFTModificationDK/app
     title: src/Apps/W1/SAFTModificationDK/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -157,4 +157,4 @@ First-party app · folder `src/Apps/W1/SAFTModificationDK/app` · namespace `Mic
 | 13696 | [INTELLIGENT CLOUD - SAF-T DK](../objects/permissionsetextension/13696.md) |  |
 | 13697 | [LOCAL - SAF-T DK](../objects/permissionsetextension/13697.md) |  |
 
-Source: [src/Apps/W1/SAFTModificationDK/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/SAFTModificationDK/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/SAFTModificationDK/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/SAFTModificationDK/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

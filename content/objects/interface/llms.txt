@@ -1,6 +1,6 @@
 # BC Observatory: Interface objects
 
-202 objects, by id.
+212 objects, by id.
 
 - [Interface "AI Service Name"](ai-service-name.md): System Application
 - [Interface "Allocate Reservation"](allocate-reservation.md): Base Application
@@ -129,6 +129,16 @@
 - [Interface "MCP Server Features"](mcp-server-features.md): System Application
 - [Interface "No. Series - Single"](no-series-single.md): Business Foundation
 - [Interface "Onboarding Signal"](onboarding-signal.md): Base Application
+- [Interface "PADev Controlled Fixture"](padev-controlled-fixture.md): PayablesAgentDevelopmentTools
+- [Interface "PADev Credit Memo Variant"](padev-credit-memo-variant.md): PayablesAgentDevelopmentTools
+- [Interface "PADev Fixture Kind"](padev-fixture-kind.md): PayablesAgentDevelopmentTools
+- [Interface "PADev Invoice No Order Variant"](padev-invoice-no-order-variant.md): PayablesAgentDevelopmentTools
+- [Interface "PADev New Vendor Variant"](padev-new-vendor-variant.md): PayablesAgentDevelopmentTools
+- [Interface "PADev Order Match Variant"](padev-order-match-variant.md): PayablesAgentDevelopmentTools
+- [Interface "PADev Run Side Effect"](padev-run-side-effect.md): PayablesAgentDevelopmentTools
+- [Interface "PADev Scenario"](padev-scenario.md): PayablesAgentDevelopmentTools
+- [Interface "PADev Service History Variant"](padev-service-history-variant.md): PayablesAgentDevelopmentTools
+- [Interface "PADev Utility Bill Variant"](padev-utility-bill-variant.md): PayablesAgentDevelopmentTools
 - [Interface "PaymentPracticeDataGenerator"](paymentpracticedatagenerator.md): PaymentPractices
 - [Interface "PaymentPracticeLinesAggregator"](paymentpracticelinesaggregator.md): PaymentPractices
 - [Interface "PaymentPracticeSchemeHandler"](paymentpracticeschemehandler.md): PaymentPractices

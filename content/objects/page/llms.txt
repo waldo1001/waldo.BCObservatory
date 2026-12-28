@@ -1,6 +1,6 @@
 # BC Observatory: Page objects
 
-4367 objects, by id.
+4379 objects, by id.
 
 - [Page 1 "Company Information"](1.md): Base Application
 - [Page 3 "Sales Stats. Per Period"](3.md): Base Application
@@ -1042,6 +1042,7 @@
 - [Page 1457 "Headline RC Whse. Worker WMS"](1457.md): Base Application
 - [Page 1459 "Global Admin Message"](1459.md): Base Application
 - [Page 1470 "Product Videos"](1470.md): System Application
+- [Page 1471 "Early Access Video"](1471.md): System Application
 - [Page 1480 "Excel Centralized Depl. Wizard"](1480.md): System Application
 - [Page 1486 "Role Center Overview"](1486.md): Base Application
 - [Page 1500 "Workflows"](1500.md): Base Application
@@ -1371,8 +1372,10 @@
 - [Page 4161 "Business Skill Card"](4161.md): System Application
 - [Page 4162 "Bus Skill Content Versions"](4162.md): System Application
 - [Page 4163 "Business Skill Content Part"](4163.md): System Application
+- [Page 4164 "Business Skill Import Dialog"](4164.md): System Application
 - [Page 4300 "Agent Task List"](4300.md): System Application
 - [Page 4301 "Agent Task Message List"](4301.md): System Application
+- [Page 4302 "Agent AI Consumption"](4302.md): System Application
 - [Page 4303 "Agent Task Log Entry List"](4303.md): System Application
 - [Page 4308 "Agent Task Message Card"](4308.md): System Application
 - [Page 4309 "Agent Task Message Attachments"](4309.md): System Application
@@ -2584,6 +2587,7 @@
 - [Page 7030 "Folder Lookup"](7030.md): Base Application
 - [Page 7031 "Contact Sync Queue List"](7031.md): Base Application, obsolete 29.0
 - [Page 7032 "Contact Sync Queue Dialog"](7032.md): Base Application
+- [Page 7047 "Item Tracking Code Change Log"](7047.md): Base Application
 - [Page 7073 "Exp. No. Series Lines Preview"](7073.md): ExpenseAgent
 - [Page 7074 "EA KPI"](7074.md): ExpenseAgent
 - [Page 7075 "EA KPI Entries"](7075.md): ExpenseAgent
@@ -2878,6 +2882,7 @@
 - [Page 7773 "Copilot Capabilities Preview"](7773.md): System Application
 - [Page 7774 "Copilot Capabilities GA"](7774.md): System Application
 - [Page 7775 "Copilot AI Capabilities"](7775.md): System Application
+- [Page 7776 "AI Consumption"](7776.md): System Application
 - [Page 7785 "Troubleshooting Sessions"](7785.md): System Application
 - [Page 7786 "Troubleshooting Session Card"](7786.md): System Application
 - [Page 7900 "Error Messages Card Part"](7900.md): ErrorMessagesWithRecommendations
@@ -4245,6 +4250,12 @@
 - [Page 130409 "AL Test Objects To Select"](130409.md): Base Application
 - [Page 130415 "Semi-Manual Test Wizard"](130415.md): Base Application
 - [Page 130416 "Get Semi-Manual Test Codeunits"](130416.md): Base Application
+- [Page 133300 "PADev Scenarios"](133300.md): PayablesAgentDevelopmentTools
+- [Page 133301 "PADev Scenario Card"](133301.md): PayablesAgentDevelopmentTools
+- [Page 133302 "PADev Scenario Components"](133302.md): PayablesAgentDevelopmentTools
+- [Page 133303 "PADev Variant FactBox"](133303.md): PayablesAgentDevelopmentTools
+- [Page 133304 "PADev Scenario Worksheet"](133304.md): PayablesAgentDevelopmentTools
+- [Page 133305 "PADev Scenario Runs"](133305.md): PayablesAgentDevelopmentTools
 - [Page 99000750 "Work Shifts"](99000750.md): Base Application
 - [Page 99000751 "Shop Calendars"](99000751.md): Base Application
 - [Page 99000752 "Shop Calendar Working Days"](99000752.md): Base Application
@@ -4367,5 +4378,6 @@
 - [Page 99001019 "Temp Prod. Order Comp. List"](99001019.md): Base Application
 - [Page 99001020 "Temp Prod. Ord. Rtng List"](99001020.md): Base Application
 - [Page 99001021 "Production Definition Wizard"](99001021.md): Base Application
+- [Page 99001026 "Refresh Prod. Order Warning"](99001026.md): Base Application
 - [Page 99001029 "Temp BOM Lines"](99001029.md): Base Application
 - [Page 99001030 "Temp Routing Lines"](99001030.md): Base Application

@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: b82216550eda8e44ccc1581d1add3fe801c67bee941053fe4be66100bc841ee8
+  input_hash: 23c4b4495e5e65d4f4f70c8118a234aa744147d6019d65ffde36b0bc314e94fb
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/EnforcedDigitalVouchers/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/EnforcedDigitalVouchers/app
     title: src/Apps/W1/EnforcedDigitalVouchers/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -205,4 +205,4 @@ Videos and posts that name this app's objects by exact type and name.
 
 - [What's New: The Danish Bookkeeping Act (2024 release wave 1)](../videos/hcu7T3qLdDA.md) (video, 2024-04-04): names Page 5579 "Digital Voucher Entry Setup"
 
-Source: [src/Apps/W1/EnforcedDigitalVouchers/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/EnforcedDigitalVouchers/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/EnforcedDigitalVouchers/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/EnforcedDigitalVouchers/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

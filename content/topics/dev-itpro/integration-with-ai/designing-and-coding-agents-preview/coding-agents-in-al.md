@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -91,46 +91,16 @@ links:
   localizations: []
   videos:
     - video/aNRzlbxVPWE
-    - video/Aqi8Uq2bQyI
-    - video/C5cmG3sNjUg
-    - video/eA7CENx7se0
     - video/EwN3xb2q7vE
     - video/MNwTt06ZxwY
     - video/nbGw2g3KMXI
-    - video/Ty6ZvzJYAvI
-    - video/WjFx9yYf1js
-    - video/xqwJTCPD9tA
-    - video/xWOddQt1GUM
-    - video/Z0K38pXvjWk
-    - video/zei-IszvYNU
   posts:
     - post/bertverbeek-nl/1290
     - post/demiliani-com/12644
     - post/demiliani-com/13814
-    - post/demiliani-com/17529
-    - post/jeremyvyska-com/https-jeremyvyska-com-2026-10-25-fall-2026-agentic-development-classes--bd5f244068
-    - post/katson-com/4756
+    - post/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-may-31-june-6-2026--8c97173165
     - post/katson-com/5614
     - post/kauffmann-nl/8436
-    - post/kine-cz/https-blog-kine-cz-posts-bcdevelopmentserie-02--7a4a42e0cc
-    - post/kine-cz/https-blog-kine-cz-posts-bcdevelopmentserie-02b--0078d7faba
-    - post/nataliekarolak-com/3653
-    - post/nataliekarolak-com/3995
-    - post/olofsimren-com/3653
-    - post/sshadows-dk/https-sshadows-dk-blog-al-lsp-for-agents--c3010747a6
-    - post/stefanmaron-com/https-stefanmaron-com-posts-al-development-claude-code-multi-agent-workflow--a7e0cfef9c
-    - post/stefanmaron-com/https-stefanmaron-com-posts-bc-code-atlas-grounded-search-for-agents--bcbd495f28
-    - post/stefanmaron-com/https-stefanmaron-com-posts-claude-code-dev-container-al--96fc93c109
-    - post/stefanmaron-com/https-stefanmaron-com-posts-claude-code-standalone-docker-sandbox--cc7ff659fa
-    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-finding-mistakes-is-how-you-learn-ai--b9d0d3ec19
-    - post/thinkaboutit-be/8132
-    - post/thinkaboutit-be/8400
-    - post/vjeko-com/https-vjeko-com-2026-06-07-from-beep-to-empty-seat-the-six-levels-of-self-driving-code--216cd64368
-    - post/vjeko-com/https-vjeko-com-2026-07-22-what-youre-actually-saying-when-you-say-ai-doesnt-work--901ca94867
-    - post/vondervoort-be/147
-    - post/vondervoort-be/37
-    - post/waldo-be/318755
-    - post/wingate365-com/https-blog-wingate365-com-2026-10-directions-emea-2026-paris-the-consultant-zone-and-two-panels-html--9438fa651d
     - post/yzhums-com/71363
   guidelines: []
   changes:
@@ -235,8 +205,8 @@ children: []
 coverage:
   learn: 8
   code: 0
-  video: 13
-  blog: 28
+  video: 4
+  blog: 7
   guideline: 0
 bc_forms: []
 member_hash: 69eac98ac3509b30b15900079714f9d3546b4ea11aac6d5b7228ce8677ee298c
@@ -383,43 +353,13 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Agents in Business Central – part 6 – The conclusion](../../../../posts/bertverbeek-nl/1290.md) (community post): "BC agents offer familiar ALM, easy multi-customer deployment via AppSource"
 - [Dynamics 365 Business Central: debugging agent sessions.](../../../../posts/demiliani-com/12644.md) (community post): "AL Language extension runtime 17.0 introduces debugging support for agent sessions in Business Central"
 - [Dynamics 365 Business Central: new model choice in Agent definition.](../../../../posts/demiliani-com/13814.md) (community post): "new Agent codeunit methods: SetModelId, SetModelIdToAuto, GetModelId"
-- [Copilots and agents for Dynamics 365 Business Central: our new book is out!](../../../../posts/demiliani-com/17529.md) (community post): "covering copilots, agents, and various implementation approaches using AL"
-- [Fall 2026 Agentic Development Classes: Copilot Refresh, Claude Code, and BCQuality](../../../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-10-25-fall-2026-agentic-development-classes--bd5f244068.md) (community post): "Claude Code setup and plan-build-verify loop, and BCQuality structured layers"
-- [Spec-Driven Development — The Way to Build Apps with Agents](../../../../posts/katson-com/4756.md) (community post): "Spec-Driven Development is a methodology for building Business Central extensions"
+- [Weekly Review: Business Central AL Development – May 31–June 6, 2026](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-may-31-june-6-2026--8c97173165.md) (community post): "AL APIs (SetModelId, GetModelId, etc.) for code-defined agents"
 - [Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It](../../../../posts/katson-com/5614.md) (community post): "Production agents require AL implementation for versioning and upgrades"
 - [Designing Agents for Business Central](../../../../posts/kauffmann-nl/8436.md) (community post): "Production agents require manual conversion to AL code"
-- [Business Central Development Serie - Part 2: Using AI for BC development](../../../../posts/kine-cz/https-blog-kine-cz-posts-bcdevelopmentserie-02--7a4a42e0cc.md) (community post): "AI tools can accelerate Business Central development when used responsibly"
-- [Business Central Development Serie - Part 2b: AI for BC Development — The Knowledge Gap That Ships to Production](../../../../posts/kine-cz/https-blog-kine-cz-posts-bcdevelopmentserie-02b--0078d7faba.md) (community post): "AI-generated Business Central code can compile and appear functional while containing hidden bugs"
-- [Docs: What’s new in BC 27 for developers](../../../../posts/nataliekarolak-com/3653.md) (community post): "automation APIs for feature management, enhanced text/record operations"
-- [Docs: What’s new in BC 28 for developers](../../../../posts/nataliekarolak-com/3995.md) (community post): "AL coding agents with BC-Bench, improved database index management"
-- [Business Central Configuration Audit using Vibe Coding](../../../../posts/olofsimren-com/3653.md) (community post): "Vibe coding with an AI agent produced about 5400 lines of code"
-- [AL LSP for Agents: Now in VS Code, and a New Home](../../../../posts/sshadows-dk/https-sshadows-dk-blog-al-lsp-for-agents--c3010747a6.md) (community post): "AL LSP for Agents brings compiler-powered code intelligence to VS Code Copilot"
-- [AL Development with Claude Code: A Multi-Agent Workflow](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-development-claude-code-multi-agent-workflow--a7e0cfef9c.md) (community post): "AL development with Claude Code works best using a multi-agent workflow"
-- [Introducing bc-code-atlas: Real BC Source for Coding Agents, Not a Guess](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-bc-code-atlas-grounded-search-for-agents--bcbd495f28.md) (community post): "bc-code-atlas is an MCP server, with a hosted instance and a self-host option"
-- [Building a Plug & Play Claude Code Dev Container for AL Development](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-claude-code-dev-container-al--96fc93c109.md) (community post): "installs Claude Code for AL work"
-- [Claude Code in a Standalone Docker Container: Building a Real Sandbox (Part 2)](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-claude-code-standalone-docker-sandbox--cc7ff659fa.md) (community post): "the dev container left an IPC escape path open"
-- [Finding the Mistakes Is How You Learn AI](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-finding-mistakes-is-how-you-learn-ai--b9d0d3ec19.md) (community post): "Learning to use AI agents effectively requires actively looking for and analyzing their mistakes"
-- [BCQuality: A Shared Quality Bar for AL Code, Built for Agents](../../../../posts/thinkaboutit-be/8132.md) (community post): "BCQuality is Microsoft's open repository of quality knowledge for AL code"
-- [Business Central 29: What’s New in the MCP Server?](../../../../posts/thinkaboutit-be/8400.md) (community post): "AI agents dynamically construct and execute AL queries to analyze data across multiple tables"
-- [From beep to empty seat: the six levels of self-driving code](../../../../posts/vjeko-com/https-vjeko-com-2026-06-07-from-beep-to-empty-seat-the-six-levels-of-self-driving-code--216cd64368.md) (community post): "Agentic coding succeeds inside a geofence defined by you"
-- [What You’re Actually Saying When You Say “AI Doesn’t Work”](../../../../posts/vjeko-com/https-vjeko-com-2026-07-22-what-youre-actually-saying-when-you-say-ai-doesnt-work--901ca94867.md) (community post): "agentic engineering; ai failures; vibe coding; context engineering"
-- [ALCops: The Story So Far](../../../../posts/vondervoort-be/147.md) (community post): "AI assistants like Claude, Codex, and Cursor via an MCP server"
-- [Directions EMEA 2025](../../../../posts/vondervoort-be/37.md) (community post): "implementing AI agents in Business Central"
-- [Agent Maron & waldo: Mission AL Runner](../../../../posts/waldo-be/318755.md) (community post): "two AI agents coordinated continuously over one week"
-- [Directions EMEA 2026 - Paris, the Consultant Zone, and Two Panels](../../../../posts/wingate365-com/https-blog-wingate365-com-2026-10-directions-emea-2026-paris-the-consultant-zone-and-two-panels-html--9438fa651d.md) (community post): "practical AI prompts used in actual Business Central work"
 - [Business Central 2026 release wave 1 (BC28): New template for getting started with creating agents](../../../../posts/yzhums-com/71363.md) (community post): "Agent template to the AL: New Project command in VS Code"
 - [Getting Started With Agent Testing: How to Write Agent Evals in AL (Part 2)](../../../../videos/aNRzlbxVPWE.md) (video): "Agent evaluation; logging and validation"
-- [What's new in Page Scripting (2026 release wave 2)](../../../../videos/Aqi8Uq2bQyI.md) (video): "Agent-generated page scripts"
-- [MCP Server for Business Central - Advanced Topics (Part 3)](../../../../videos/C5cmG3sNjUg.md) (video): "agents; api pages; dynamic tools; MCP server configuration"
-- [What's New: Testing Copilot in Business Central (2024 release wave 2)](../../../../videos/eA7CENx7se0.md) (video): "Copilot Test Toolkit; Data-Driven Testing for Copilot"
 - [What's New: Coding Business Central Agents with AI Development Toolkit](../../../../videos/EwN3xb2q7vE.md) (video): "agent development; al coding; agent interfaces; task management"
 - [Microsoft presents: Building and shipping agents in Business Central](../../../../videos/MNwTt06ZxwY.md) (video): "Agent creation and configuration; Manage user access for agents; Profiles and permissions configuration"
 - [20260713 - From Zero to Agent Building agents in Business Central](../../../../videos/nbGw2g3KMXI.md) (video): "Building agents in Business Central; Custom agent creation; Agent instructions and prompting; AL Agent Development"
-- [Episode 521: 50 Developers, Zero Playbook: The Leadership Conversation Nobody's Having](../../../../videos/Ty6ZvzJYAvI.md) (video): "AI agents for administration; Sales order agent; Custom agents for Business Central"
-- [Vibe Coding Risks in Business Central. #businesscentral #bc #podcast](../../../../videos/WjFx9yYf1js.md) (video): "Vibe Coding Risks in Business Central"
-- [Designing Modern Integrations in Business Central](../../../../videos/xqwJTCPD9tA.md) (video): "AI agents for integration design; Agent skills documentation with architectural decisions"
-- [Episode 515: Stop Coding, Start Architecting: How AI Is Reshaping the BC Developer Role](../../../../videos/xWOddQt1GUM.md) (video): "Agent preview and agent playground; Unified interfaces for AI; Enable troubleshooting MCP server"
-- [Business Central: ToolTip Property Now Available on Pages](../../../../videos/Z0K38pXvjWk.md) (video): "AI agent tooltip support"
-- [MCP Server and All Microsoft API's (2026 release wave 1)](../../../../videos/zei-IszvYNU.md) (video): "agents; api configuration; MCP server support in 2026 wave one release"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

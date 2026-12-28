@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: a00fbe2090ee2a3c23f8df5c1d6075218f70e5238d8fafad03f5aad20b1b96d9
+  input_hash: 4222d11a065dfd94fbf9d2fd38eca0fe0c03d67cfb4dcd94317d458762214cea
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/StatisticalAccounts/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/StatisticalAccounts/app
     title: src/Apps/W1/StatisticalAccounts/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -202,4 +202,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 2632 | [D365 FULL ACCESS - Statistical Accounts](../objects/permissionsetextension/2632.md) |  |
 | 2633 | [D365 TEAM MEMBER - Statistical Accounts](../objects/permissionsetextension/2633.md) |  |
 
-Source: [src/Apps/W1/StatisticalAccounts/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/StatisticalAccounts/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/StatisticalAccounts/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/StatisticalAccounts/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

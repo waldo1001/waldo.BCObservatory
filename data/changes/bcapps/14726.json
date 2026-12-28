@@ -73,7 +73,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Codeunits/EETManagementCZL.Codeunit.al",
@@ -96,6 +96,17 @@
         "app": "CoreLocalizationPack",
         "cc": "cz",
         "page": "codeunit/31116-cz"
+      },
+      {
+        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Enums/EETServiceErrorCZL.Enum.al",
+        "status": "added",
+        "key": "enum/11749",
+        "type": "enum",
+        "id": 11749,
+        "name": "EET Service Error CZL",
+        "app": "CoreLocalizationPack",
+        "cc": "cz",
+        "page": "enum/11749-cz"
       },
       {
         "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Pages/EETEntryCardCZL.Page.al",
@@ -131,13 +142,7 @@
         "page": "table/31128-cz"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/Enums/EETServiceErrorCZL.Enum.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "finance"

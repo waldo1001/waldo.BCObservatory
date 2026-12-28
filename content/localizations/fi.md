@@ -14,7 +14,7 @@ review:
   at: "2026-10-17T01:02:52.180Z"
   flags: []
 generated:
-  at: "2026-12-24T00:55:31.519Z"
+  at: "2026-12-28T00:55:41.872Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
@@ -367,6 +367,6 @@ Objects: [report/394 "Suggest Employee Payments"](../objects/report/394.md).
 
 ## Other versions
 
-- BC30: 123 objects differ from W1 (79 fields, 0 events added)
+- BC30: 137 objects differ from W1 (79 fields, 0 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

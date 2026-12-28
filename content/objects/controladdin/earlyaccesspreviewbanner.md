@@ -2,7 +2,7 @@
 id: object/controladdin/earlyaccesspreviewbanner
 type: object
 title: Control add-in "EarlyAccessPreviewBanner"
-summary: Control add-in "EarlyAccessPreviewBanner" in System Application (System.Environment.Configuration). Introduced in BC28, still in BC30.
+summary: Control add-in "EarlyAccessPreviewBanner" in System Application (System.Environment.Configuration). Introduced in BC28, still in BC30, changed in BC30.
 tier: official
 language: en
 tags:
@@ -10,7 +10,7 @@ tags:
   - system application
 versions:
   introduced: "28"
-  last_changed: null
+  last_changed: "30"
   deprecated: null
 review:
   state: derived
@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:55:31.519Z"
+  at: "2026-12-28T00:55:41.872Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 9cfd57065a95b6b872253e97b027507b43a9eb8dfec1605250a256820a1ad631
+  input_hash: 13b4225febed6b5def02175a86164131d2bb2d85829e748a0bb350b5276971eb
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/System%20Application/App/Guided%20Experience/src/Early%20Access%20Preview/EarlyAccessPreviewBanner.ControlAddin.al
@@ -53,7 +53,8 @@ present_in:
   - "28"
   - "29"
   - "30"
-changed_in: []
+changed_in:
+  - "30"
 source_major: "29"
 obsolete: null
 countries: []
@@ -76,7 +77,7 @@ relations:
 
 # Control add-in "EarlyAccessPreviewBanner"
 
-> Control add-in "EarlyAccessPreviewBanner" in System Application (System.Environment.Configuration). Introduced in BC28, still in BC30.
+> Control add-in "EarlyAccessPreviewBanner" in System Application (System.Environment.Configuration). Introduced in BC28, still in BC30, changed in BC30.
 
 System Application · System.Environment.Configuration · BC28-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/System%20Application/App/Guided%20Experience/src/Early%20Access%20Preview/EarlyAccessPreviewBanner.ControlAddin.al) · facts from BC29
 
@@ -87,7 +88,7 @@ System Application · System.Environment.Configuration · BC28-30 · [source at 
 ## Across versions
 
 - Present in: BC28-30
-- Changed (declaration) in: none
+- Changed (declaration) in: BC30
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

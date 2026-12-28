@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -62,12 +62,9 @@ links:
   localizations: []
   videos:
     - video/Fz8NLByllRc
-    - video/Hct_HE0KzEc
     - video/M0IzeLSn7qU
     - video/vyQnSxRGJDA
-  posts:
-    - post/thinkaboutit-be/7920
-    - post/thinkaboutit-be/8022
+  posts: []
   guidelines: []
   changes:
     - change/bcapps/12817
@@ -91,8 +88,8 @@ children: []
 coverage:
   learn: 4
   code: 3
-  video: 4
-  blog: 2
+  video: 3
+  blog: 0
   guideline: 0
 bc_forms:
   - 4400
@@ -149,10 +146,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15417 [SOA] Allow the Sales Order Agent to update Application Area Setup](../../../../changes/bcapps/15417.md) (code change): "Sales Order Agent role now has direct Modify permission"
 - [#15674 Bug 659977: [SOA] Enable item search before setup writes](../../../../changes/bcapps/15674.md) (code change): "Item search initialization for Sales Order Agent now occurs before setup writes"
 - [#9910 [SOA] Move attachment processing to direct model reading](../../../../changes/bcapps/9910.md) (code change): "Sales Order Agent now processes PDF and image attachments directly with GPT-4.1 mini"
-- [Quick Tip: What’s in Business Central Update 28.1](../../../../posts/thinkaboutit-be/7920.md) (community post): "Expense Agent automates receipt extraction, categorization, per diem calculation"
-- [Quick Tip: What’s in Business Central Update 28.3](../../../../posts/thinkaboutit-be/8022.md) (community post): "Expense Agent adds support for Danish, French, Spanish languages with German coming soon"
 - [Expense Agent: Mileage Allowances (2026 release wave 1)](../../../../videos/Fz8NLByllRc.md) (video): "Mileage expense creation; Multi-route selection; Automatic mileage rate calculation"
-- [Episode 516: Business Central Is Transforming Business Management: Insights from Mike Morton](../../../../videos/Hct_HE0KzEc.md) (video): "Expense Agent; Natural Language Invoice Processing; AI-Enhanced Payables Processing"
 - [What's new in Expense Agent: Improved Approval Process (2026 release wave 2)](../../../../videos/M0IzeLSn7qU.md) (video): "What's new in Expense Agent: Improved Approval Process"
 - [Expense Agent: Per Diem Allowances (2026 release wave 1)](../../../../videos/vyQnSxRGJDA.md) (video): "Per Diem Allowance Calculation; Itinerary Detection and Classification; Per Diem Trip Period Detection"
 

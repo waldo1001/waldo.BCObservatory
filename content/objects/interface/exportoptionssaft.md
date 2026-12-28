@@ -2,7 +2,7 @@
 id: object/interface/exportoptionssaft
 type: object
 title: Interface "ExportOptionsSAFT"
-summary: Interface "ExportOptionsSAFT" in SAF-T (Microsoft.Finance.AuditFileExport). 1 public procedures. Introduced in BC29, gone after BC29.
+summary: Interface "ExportOptionsSAFT" in SAF-T (Microsoft.Finance.AuditFileExport). 1 public procedures. Introduced in BC29, still in BC30.
 tier: official
 language: en
 tags:
@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:55:31.519Z"
+  at: "2026-12-28T00:55:41.872Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 8a7f57634dc63a7186cc7415ca83ed0dff7def1fcf03ea1873d1991a5c44597d
+  input_hash: 8d8d629c6d0a9d3ec91ac3117b1d404b23ee9ce28637d5e540db5ceb955fb9ea
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/ExportOptionsSAFT.Interface.al
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/14860
 object_type: interface
 object_id: null
 name: ExportOptionsSAFT
@@ -46,9 +48,10 @@ namespace: Microsoft.Finance.AuditFileExport
 app: SAF-T
 extends: null
 first_version: "29"
-last_version: "29"
+last_version: "30"
 present_in:
   - "29"
+  - "30"
 changed_in: []
 source_major: "29"
 obsolete: null
@@ -73,9 +76,9 @@ relations:
 
 # Interface "ExportOptionsSAFT"
 
-> Interface "ExportOptionsSAFT" in SAF-T (Microsoft.Finance.AuditFileExport). 1 public procedures. Introduced in BC29, gone after BC29.
+> Interface "ExportOptionsSAFT" in SAF-T (Microsoft.Finance.AuditFileExport). 1 public procedures. Introduced in BC29, still in BC30.
 
-SAF-T · Microsoft.Finance.AuditFileExport · BC29 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/ExportOptionsSAFT.Interface.al) · facts from BC29
+SAF-T · Microsoft.Finance.AuditFileExport · BC29-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/ExportOptionsSAFT.Interface.al) · facts from BC29
 
 ## Procedures
 
@@ -87,9 +90,13 @@ SAF-T · Microsoft.Finance.AuditFileExport · BC29 · [source at 0a758ff5](https
 - [Codeunit 5282 "Xml Data Handling SAF-T"](../codeunit/5282.md)
 - [Enum 5280 "SAF-T Modification"](../enum/5280.md)
 
+## Recent changes
+
+- 2026-12-08 [#14860 [DK] Support SAF-T Financial format version 2.1](../../changes/bcapps/14860.md) (main, BC30, feature, added)
+
 ## Across versions
 
-- Present in: BC29
+- Present in: BC29-30
 - Changed (declaration) in: none
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).

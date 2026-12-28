@@ -1,6 +1,6 @@
 # BC Observatory: Enum objects
 
-1146 objects, by id.
+1158 objects, by id.
 
 - [Enum 5 "Interest Calculation Method"](5.md): Base Application
 - [Enum 6 "Gen. Journal Document Type"](6.md): Base Application
@@ -126,6 +126,7 @@
 - [Enum 301 "Reservation Demand Type"](301.md): Base Application
 - [Enum 302 "Reminder/Fin.ChargeEntry Type"](302.md): Base Application
 - [Enum 306 "Report Selection Usage Sales"](306.md): Base Application
+- [Enum 313 "Logo Position on Documents"](313.md): Base Application
 - [Enum 314 "Direct Transfer Posting Type"](314.md): Base Application
 - [Enum 330 "Fix Exch. Rate Amount Type"](330.md): Base Application
 - [Enum 331 "Column Layout Type"](331.md): Base Application
@@ -167,6 +168,7 @@
 - [Enum 437 "IC Inbox Purchase Document Type"](437.md): Base Application
 - [Enum 438 "IC Outb. Sales Item No. Type"](438.md): Base Application
 - [Enum 439 "IC Outb. Purch. Item No. Type"](439.md): Base Application
+- [Enum 446 "Feature With Specific Indexes"](446.md): Base Application
 - [Enum 454 "Approval Document Type"](454.md): Base Application
 - [Enum 455 "Approval Status"](455.md): Base Application
 - [Enum 457 "Workflow Approval Limit Type"](457.md): Base Application
@@ -1097,6 +1099,7 @@
 - [Enum 30169 "Shpfy Catalog Type"](30169.md): Shopify
 - [Enum 30170 "Shpfy Return Line Type"](30170.md): Shopify
 - [Enum 30171 "Shpfy Currency Handling"](30171.md): Shopify
+- [Enum 30172 "Shpfy Move Negative Lines To"](30172.md): Shopify
 - [Enum 30178 "Shpfy FF Request Status"](30178.md): Shopify
 - [Enum 30179 "Shpfy Incl. in Product Sync"](30179.md): Shopify
 - [Enum 36950 "Account Category Type"](36950.md): PowerBIReports
@@ -1125,6 +1128,15 @@
 - [Enum 46888 "BC14 Transaction Migrator"](46888.md): HybridBC14
 - [Enum 46889 "BC14 Historical Migrator"](46889.md): HybridBC14
 - [Enum 48534 "Fabric Table Claim Source"](48534.md): MicrosoftFabricMirroring
+- [Enum 133300 "PADev Scenario"](133300.md): PayablesAgentDevelopmentTools
+- [Enum 133301 "PADev Fixture Kind"](133301.md): PayablesAgentDevelopmentTools
+- [Enum 133302 "PADev Review Policy"](133302.md): PayablesAgentDevelopmentTools
+- [Enum 133330 "PADev Invoice No Order Variant"](133330.md): PayablesAgentDevelopmentTools
+- [Enum 133340 "PADev Service History Variant"](133340.md): PayablesAgentDevelopmentTools
+- [Enum 133350 "PADev New Vendor Variant"](133350.md): PayablesAgentDevelopmentTools
+- [Enum 133360 "PADev Order Match Variant"](133360.md): PayablesAgentDevelopmentTools
+- [Enum 133370 "PADev Utility Bill Variant"](133370.md): PayablesAgentDevelopmentTools
+- [Enum 133380 "PADev Credit Memo Variant"](133380.md): PayablesAgentDevelopmentTools
 - [Enum 99000700 "Prod. Consump. Whse. Handling"](99000700.md): Base Application
 - [Enum 99000701 "Prod. Output Whse. Handling"](99000701.md): Base Application
 - [Enum 99000763 "Routing Time Type"](99000763.md): Base Application

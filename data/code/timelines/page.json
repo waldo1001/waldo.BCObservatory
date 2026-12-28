@@ -4344,7 +4344,8 @@
       "introduced": "23",
       "changed": [
         "27",
-        "28"
+        "28",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -18292,6 +18293,16 @@
       "obsoleted": [],
       "removed": null
     },
+    "1471": {
+      "name": "Early Access Video",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
+      "changed": [],
+      "obsoleted": [],
+      "removed": null
+    },
     "1480": {
       "name": "Excel Centralized Depl. Wizard",
       "versions": [
@@ -24384,6 +24395,16 @@
       "obsoleted": [],
       "removed": null
     },
+    "4164": {
+      "name": "Business Skill Import Dialog",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
+      "changed": [],
+      "obsoleted": [],
+      "removed": null
+    },
     "4300": {
       "name": "Agent Task List",
       "versions": [
@@ -24418,6 +24439,16 @@
       "changed": [
         "27"
       ],
+      "obsoleted": [],
+      "removed": null
+    },
+    "4302": {
+      "name": "Agent AI Consumption",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
+      "changed": [],
       "obsoleted": [],
       "removed": null
     },
@@ -39299,6 +39330,16 @@
       "obsoleted": [],
       "removed": null
     },
+    "7047": {
+      "name": "Item Tracking Code Change Log",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
+      "changed": [],
+      "obsoleted": [],
+      "removed": null
+    },
     "7100": {
       "name": "Contact Sync",
       "versions": [
@@ -42564,6 +42605,16 @@
       "obsoleted": [],
       "removed": null
     },
+    "7776": {
+      "name": "AI Consumption",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
+      "changed": [],
+      "obsoleted": [],
+      "removed": null
+    },
     "7785": {
       "name": "Troubleshooting Sessions",
       "versions": [
@@ -42949,9 +43000,7 @@
         "30"
       ],
       "introduced": "29",
-      "changed": [
-        "30"
-      ],
+      "changed": [],
       "obsoleted": [
         {
           "version": "29",
@@ -48903,8 +48952,7 @@
       ],
       "introduced": "26",
       "changed": [
-        "29",
-        "30"
+        "29"
       ],
       "obsoleted": [],
       "removed": null
@@ -52845,7 +52893,8 @@
       ],
       "introduced": "23",
       "changed": [
-        "24"
+        "24",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -53030,7 +53079,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -53067,7 +53118,8 @@
       ],
       "introduced": "23",
       "changed": [
-        "24"
+        "24",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -53369,7 +53421,8 @@
         "24",
         "26",
         "27",
-        "28"
+        "28",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -53820,7 +53873,8 @@
       ],
       "introduced": "23",
       "changed": [
-        "24"
+        "24",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -54030,6 +54084,16 @@
     },
     "99001021": {
       "name": "Production Definition Wizard",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
+      "changed": [],
+      "obsoleted": [],
+      "removed": null
+    },
+    "99001026": {
+      "name": "Refresh Prod. Order Warning",
       "versions": [
         "30"
       ],

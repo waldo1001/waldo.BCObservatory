@@ -2,7 +2,7 @@
 id: app/reportfilenamemanager
 type: app
 title: ReportFilenameManager
-summary: "ReportFilenameManager (Microsoft.Foundation): 52 objects in BC30 (20 codeunits, 11 pages, 7 enums, 6 tables, 3 page extensions, ...); no Learn hub documents its objects yet."
+summary: "ReportFilenameManager (Microsoft.Foundation): 54 objects in BC30 (22 codeunits, 11 pages, 7 enums, 6 tables, 3 page extensions, ...); no Learn hub documents its objects yet."
 tier: official
 language: en
 tags:
@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: ac3d4023497e59c099aea02061146e31d9d61558466bc2070c4f12667b89b094
+  input_hash: f521740833071f72a8f7ddf334567e672e9bbf18f929eb5502657bae9f0a8b2b
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ReportFilenameManager/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/ReportFilenameManager/app
     title: src/Apps/W1/ReportFilenameManager/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -73,6 +73,8 @@ links:
     - object/codeunit/8143
     - object/codeunit/8144
     - object/codeunit/8145
+    - object/codeunit/8146
+    - object/codeunit/8147
     - object/enum/8125
     - object/enum/8126
     - object/enum/8127
@@ -93,9 +95,9 @@ namespace_root: Microsoft.Foundation
 present_in:
   - "30"
 counts:
-  objects: 52
+  objects: 54
   by_type:
-    codeunit: 20
+    codeunit: 22
     page: 11
     enum: 7
     table: 6
@@ -111,13 +113,13 @@ counts:
 
 # ReportFilenameManager
 
-> ReportFilenameManager (Microsoft.Foundation): 52 objects in BC30 (20 codeunits, 11 pages, 7 enums, 6 tables, 3 page extensions, ...); no Learn hub documents its objects yet.
+> ReportFilenameManager (Microsoft.Foundation): 54 objects in BC30 (22 codeunits, 11 pages, 7 enums, 6 tables, 3 page extensions, ...); no Learn hub documents its objects yet.
 
 First-party app · folder `src/Apps/W1/ReportFilenameManager/app` · namespace `Microsoft.Foundation` · BC30 · system platform · facts from the code pillar and the joins, nothing machine-written
 
 ## Objects
 
-52 objects, by type.
+54 objects, by type.
 
 ### Tables (6)
 
@@ -167,7 +169,7 @@ First-party app · folder `src/Apps/W1/ReportFilenameManager/app` · namespace `
 | 8125 | [Report Filename Acc. Schedule](../objects/reportextension/8125.md) |  |
 | 8126 | [Report Filename Exp. Excel](../objects/reportextension/8126.md) |  |
 
-### Codeunits (20)
+### Codeunits (22)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -191,6 +193,8 @@ First-party app · folder `src/Apps/W1/ReportFilenameManager/app` · namespace `
 | 8143 | [Report Filename Defaults](../objects/codeunit/8143.md) |  |
 | 8144 | [Report Filename Install](../objects/codeunit/8144.md) |  |
 | 8145 | [Report Filename Upgrade](../objects/codeunit/8145.md) |  |
+| 8146 | [Report Filename Notification](../objects/codeunit/8146.md) |  |
+| 8147 | [Report Filename Notif. Sub.](../objects/codeunit/8147.md) |  |
 
 ### Enums (7)
 
@@ -216,4 +220,4 @@ First-party app · folder `src/Apps/W1/ReportFilenameManager/app` · namespace `
 |---|---|---|
 | 8125 | [Report Filename Mgr.](../objects/permissionset/8125.md) | Report Filename Manager |
 
-Source: [src/Apps/W1/ReportFilenameManager/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ReportFilenameManager/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/ReportFilenameManager/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/ReportFilenameManager/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

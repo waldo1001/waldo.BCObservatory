@@ -362,7 +362,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/CardExpenseMatches/EACardExpenseMatchBuffer.Table.al",
@@ -464,6 +464,28 @@
         "page": "codeunit/7438"
       },
       {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Enums/EACorpCardIDLength.Enum.al",
+        "status": "added",
+        "key": "enum/7438",
+        "type": "enum",
+        "id": 7438,
+        "name": "EA Corp Card ID Length",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "enum/7438"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Pages/EACorpCardCard.Page.al",
+        "status": "added",
+        "key": "page/7453",
+        "type": "page",
+        "id": 7453,
+        "name": "EA Corp Card Card",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/7453"
+      },
+      {
         "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Pages/EACorpCardCards.Page.al",
         "status": "modified",
         "key": "page/7431",
@@ -550,6 +572,17 @@
         "app": "ExpenseAgent",
         "cc": "w1",
         "page": "permissionset/7422"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Queries/EAReceiptExpenseCards.Query.al",
+        "status": "added",
+        "key": "query/7443",
+        "type": "query",
+        "id": 7443,
+        "name": "EA Receipt Expense Cards",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "query/7443"
       },
       {
         "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Tables/EACorpCard.Table.al",
@@ -695,23 +728,7 @@
         "page": "page/6991"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Enums/EACorpCardIDLength.Enum.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Pages/EACorpCardCard.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/CorporateCard/Queries/EAReceiptExpenseCards.Query.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "copilot"

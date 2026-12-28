@@ -1,7 +1,7 @@
 {
   "hub_id": "topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions/business-central-2022-release-wave-2",
   "input_hash": "f22fe3b21ea77d23873810c53d44e2eb495c5a87ae86f3edbe7812fb5b67e05d",
-  "summary": "Upgrade guidance for on-premises Business Central 2022 release wave 2 (version 21). It covers technical upgrades from versions 14, 15-20, 18/19 and 20, C/AL to AL conversion, moving tables between extensions, permission sets, reports, cumulative update installation, and the upgrade compatibility matrix.",
+  "summary": "Upgrade guidance for on-premises Business Central 2022 release wave 2 (version 21). It covers technical upgrades from versions 14, 18/19 and 20, System and Base Application upgrades from versions 15-20, unmodified and customized C/AL paths from version 14, C/AL to AL conversion, moving tables between extensions, permission sets, reports, cumulative update installation, the India data migration toolkit, and the upgrade compatibility matrix.",
   "overview": "This section is the upgrade reference for moving an on-premises Business Central installation to 2022 release wave 2 (version 21). It starts with an overview page that describes the two routes, technical upgrade and application refactoring. A general considerations page lists deprecated functionality, deployment changes, the permissions model and report platform updates.\nThe step-by-step pages are split by starting version. Version 20 has its own technical upgrade page, and versions 18 or 19 have another. Version 14 has a technical upgrade page and two application paths: one for unmodified C/AL applications and one for customized C/AL applications moving to the Microsoft System and Base Applications. A separate page covers upgrading Microsoft System and Base Application from versions 15-20.\nSupporting pages cover code conversion with Txt2Al, migrating tables and fields between extensions (up or down the dependency graph), permission sets, and reports. Further pages cover installing a version 21 cumulative update, the India data migration toolkit, and the compatibility matrix. Begin with the overview and the compatibility matrix to find your path, then follow the page for your source version.",
   "key_points": [
     "Two upgrade options to version 21: technical upgrade or application refactoring, with separate pages for source versions 14, 15-20, 18/19 and 20.",
@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.029138
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-28T01:08:52.527Z",
+    "verdict": "fix",
+    "issues": [
+      "Summary listed versions 15-20 as a technical upgrade source. The versions 15-20 page is the Microsoft System and Base Application upgrade, not a technical upgrade. The technical upgrade pages cover versions 14, 18/19 and 20.",
+      "Minor: the India Data Migration Toolkit page targets Business Central 2021 release wave 2, not version 21. The key point states this correctly."
+    ],
+    "input_hash": "f22fe3b21ea77d23873810c53d44e2eb495c5a87ae86f3edbe7812fb5b67e05d",
+    "cost_usd": 0.077176
   }
 }

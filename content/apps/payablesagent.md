@@ -2,7 +2,7 @@
 id: app/payablesagent
 type: app
 title: PayablesAgent
-summary: "PayablesAgent (Microsoft.Agent): 121 objects in BC29-30 (49 codeunits, 20 pages, 15 page customizations, 11 tables, 8 enums, ...); documented by 1 Learn hub."
+summary: "PayablesAgent (Microsoft.Agent): 124 objects in BC29-30 (49 codeunits, 20 pages, 16 page customizations, 11 tables, 8 enums, ...); documented by 1 Learn hub."
 tier: official
 language: en
 tags:
@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 2c8ffbf65f2366a31dad40e4f8d041e6f548cb22f609ee9f64483f81a14f2ea3
+  input_hash: 9d727933b0fbea5d83530321756e808db468acfcb4a25518b77ae84d6e106220
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/PayablesAgent/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/PayablesAgent/app
     title: src/Apps/W1/PayablesAgent/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -62,6 +62,8 @@ links:
     - object/page/3334
     - object/page/3337
     - object/page/3338
+    - object/pageextension/3303
+    - object/pageextension/3304
     - object/pageextension/3305
     - object/pageextension/3309
     - object/pageextension/3311
@@ -144,6 +146,7 @@ links:
     - object/pagecustomization/pa-hist-purchase-lines
     - object/pagecustomization/pa-inbound-e-documents
     - object/pagecustomization/pa-item-reference-entries
+    - object/pagecustomization/pa-item-references
     - object/pagecustomization/pa-items
     - object/pagecustomization/pa-posted-purch-doc
     - object/pagecustomization/pa-purchase-credit-memo
@@ -164,15 +167,15 @@ present_in:
   - "29"
   - "30"
 counts:
-  objects: 121
+  objects: 124
   by_type:
     codeunit: 49
     page: 20
-    pagecustomization: 15
+    pagecustomization: 16
     table: 11
     enum: 8
+    pageextension: 6
     permissionset: 6
-    pageextension: 4
     query: 2
     enumextension: 2
     profile: 2
@@ -185,7 +188,7 @@ counts:
 
 # PayablesAgent
 
-> PayablesAgent (Microsoft.Agent): 121 objects in BC29-30 (49 codeunits, 20 pages, 15 page customizations, 11 tables, 8 enums, ...); documented by 1 Learn hub.
+> PayablesAgent (Microsoft.Agent): 124 objects in BC29-30 (49 codeunits, 20 pages, 16 page customizations, 11 tables, 8 enums, ...); documented by 1 Learn hub.
 
 First-party app · folder `src/Apps/W1/PayablesAgent/app` · namespace `Microsoft.Agent` · BC29-30 · system copilot · facts from the code pillar and the joins, nothing machine-written
 
@@ -197,7 +200,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 
 ## Objects
 
-121 objects, by type.
+124 objects, by type.
 
 ### Tables (11)
 
@@ -246,10 +249,12 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 3337 | [Payables Agent Role Center](../objects/page/3337.md) |  |
 | 3338 | [PA Email Review](../objects/page/3338.md) | Email Review |
 
-### Page extensions (4)
+### Page extensions (6)
 
 | Id | Name | Caption |
 |---|---|---|
+| 3303 | [PA Purchase Invoice Feedback](../objects/pageextension/3303.md) |  |
+| 3304 | [PA Purchase Cr. Memo Feedback](../objects/pageextension/3304.md) |  |
 | 3305 | [AgentTaskList](../objects/pageextension/3305.md) |  |
 | 3309 | [PA Purchase Invoice List](../objects/pageextension/3309.md) |  |
 | 3311 | [PAAccPayablesAdministratorRC](../objects/pageextension/3311.md) |  |
@@ -360,7 +365,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 |  | [Payables Agent](../objects/profile/payables-agent.md) |  |
 |  | [Payables Agent Profile](../objects/profile/payables-agent-profile.md) |  |
 
-### Page customizations (15)
+### Page customizations (16)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -372,6 +377,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 |  | [PA Hist. Purchase Lines](../objects/pagecustomization/pa-hist-purchase-lines.md) |  |
 |  | [PA Inbound E-Documents](../objects/pagecustomization/pa-inbound-e-documents.md) |  |
 |  | [PA Item Reference Entries](../objects/pagecustomization/pa-item-reference-entries.md) |  |
+|  | [PA Item References](../objects/pagecustomization/pa-item-references.md) |  |
 |  | [PA Items](../objects/pagecustomization/pa-items.md) |  |
 |  | [PA Posted Purch. Doc.](../objects/pagecustomization/pa-posted-purch-doc.md) |  |
 |  | [PA Purchase Credit Memo](../objects/pagecustomization/pa-purchase-credit-memo.md) |  |
@@ -380,4 +386,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 |  | [PA Vendor Card](../objects/pagecustomization/pa-vendor-card.md) |  |
 |  | [PA Vendors](../objects/pagecustomization/pa-vendors.md) |  |
 
-Source: [src/Apps/W1/PayablesAgent/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/PayablesAgent/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/PayablesAgent/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/PayablesAgent/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

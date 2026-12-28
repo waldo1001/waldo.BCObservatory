@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 391ebdad4b0a9d1466b4aa1bb9edf23800997cd0b0322635f6aff758828eb1c7
+  input_hash: d84a70e76c2b25aeae421719935034150a81fffb53aea6e488efd8ec1bfde28b
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ExcelReports/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/ExcelReports/app
     title: src/Apps/W1/ExcelReports/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -264,4 +264,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 4403 | [D365 FULL ACCESS - FE Reports](../objects/permissionsetextension/4403.md) |  |
 | 4404 | [D365 READ - FE Reports](../objects/permissionsetextension/4404.md) |  |
 
-Source: [src/Apps/W1/ExcelReports/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ExcelReports/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/ExcelReports/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/ExcelReports/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

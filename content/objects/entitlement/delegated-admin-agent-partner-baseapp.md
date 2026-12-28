@@ -2,7 +2,7 @@
 id: object/entitlement/delegated-admin-agent-partner-baseapp
 type: object
 title: Entitlement "Delegated Admin agent - Partner BaseApp"
-summary: Entitlement "Delegated Admin agent - Partner BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
+summary: Entitlement "Delegated Admin agent - Partner BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30, changed in BC30.
 tier: official
 language: en
 tags:
@@ -10,7 +10,7 @@ tags:
   - base application
 versions:
   introduced: null
-  last_changed: null
+  last_changed: "30"
   deprecated: null
 review:
   state: derived
@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:55:31.519Z"
+  at: "2026-12-28T00:55:41.872Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: c5e346366cf2989244acc6fe027d39509f77a85cb46db4b7722659358fe2aa20
+  input_hash: 937caf91dd69e47ca7fb6849cd08d307f199ad69c18660cc00eb286529308908
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Layers/W1/BaseApp/Entitlements/DelegatedAdminagentPartnerBaseApp.Entitlement.al
@@ -58,7 +58,8 @@ present_in:
   - "28"
   - "29"
   - "30"
-changed_in: []
+changed_in:
+  - "30"
 source_major: "29"
 obsolete: null
 countries: []
@@ -81,7 +82,7 @@ relations:
 
 # Entitlement "Delegated Admin agent - Partner BaseApp"
 
-> Entitlement "Delegated Admin agent - Partner BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
+> Entitlement "Delegated Admin agent - Partner BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30, changed in BC30.
 
 Base Application · System.Security.AccessControl · BC23-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Layers/W1/BaseApp/Entitlements/DelegatedAdminagentPartnerBaseApp.Entitlement.al) · facts from BC29
 
@@ -92,7 +93,7 @@ Base Application · System.Security.AccessControl · BC23-30 · [source at 0a758
 ## Across versions
 
 - Present in: BC23-30
-- Changed (declaration) in: none
+- Changed (declaration) in: BC30
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

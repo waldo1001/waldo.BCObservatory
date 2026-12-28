@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -51,6 +51,7 @@ links:
   localizations: []
   videos:
     - video/Q-oazDEucLE
+    - video/xB9kszf93hE
     - video/xWOddQt1GUM
   posts:
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-may-24-30-2026--fa7b3b0afa
@@ -80,7 +81,7 @@ children: []
 coverage:
   learn: 3
   code: 0
-  video: 2
+  video: 3
   blog: 6
   guideline: 0
 bc_forms: []
@@ -139,6 +140,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [AL Runner: Run AL Unit Tests Without a BC Service Tier](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-run-al-tests-without-bc--693c9fd16b.md) (community post): "Test execution runs in seconds compared to 15-30 minute container-based pipelines"
 - [AL Runner: Testing Against Real Cronus Data, Debugging Restored, and Mutation-Ready Coverage](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-tests-against-cronus--822317b971.md) (community post): "testing against real Cronus data, debugging restored, and mutation-ready coverage"
 - [20260601 - From No Tests to Safe Refactors Debug Logging + AI Agents for Legacy AL](../../../../../videos/Q-oazDEucLE.md) (video): "AI agents for Legacy AL test-driven development refactoring"
+- [Getting Started With Agent Testing: Why Are Evaluations Important? (Part 1)](../../../../../videos/xB9kszf93hE.md) (video): "agent testing; ai evaluations; test automation; data-driven testing"
 - [Episode 515: Stop Coding, Start Architecting: How AI Is Reshaping the BC Developer Role](../../../../../videos/xWOddQt1GUM.md) (video): "AI-generated test suggestions and creation; Automated testing for production code safety"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -278,7 +278,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/ExpenseReportLinesAPI.Page.al",
@@ -490,6 +490,17 @@
         "page": "codeunit/6911"
       },
       {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Codeunits/ExpenseTripTimeZone.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/7452",
+        "type": "codeunit",
+        "id": 7452,
+        "name": "Expense Trip Time Zone",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/7452"
+      },
+      {
         "path": "src/Apps/W1/ExpenseAgent/app/src/Travel Request/Pages/TravelRequestCard.Page.al",
         "status": "modified",
         "key": "page/7129",
@@ -501,13 +512,7 @@
         "page": "page/7129"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/Setup/Codeunits/ExpenseTripTimeZone.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "copilot"

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:22:53.100Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -84,6 +84,7 @@ links:
   localizations: []
   videos:
     - video/qZALauRY_So
+    - video/Wc8WlLZUCJc
   posts:
     - post/demiliani-com/17748
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-5164599344222477027--9edacb0c44
@@ -103,7 +104,7 @@ children: []
 coverage:
   learn: 6
   code: 9
-  video: 1
+  video: 2
   blog: 4
   guideline: 0
 bc_forms:
@@ -168,6 +169,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Approval Workflows in Planning Worksheet](../../../../../posts/olofsimren-com/3779.md) (community post): "approval workflow support to planning, requisition, and subcontracting worksheets"
 - [Business Central 2026 release wave 1 (BC28): Include approvals for requisition worksheets and item journals in your workflows (New standard workflows)](../../../../../posts/yzhums-com/71039.md) (community post): "extends approval workflows to item journals and requisition/planning worksheets"
 - [Introducing: Approvals for the Expense Agent (2026 release wave 1)](../../../../../videos/qZALauRY_So.md) (video): "Team-based Approval Setup; Approval Notifications"
+- [Infinity Group Internal AI Transformation](../../../../../videos/Wc8WlLZUCJc.md) (video): "workflow automation; Data consolidation for AI"
 
 ## Business Central pages and reports
 

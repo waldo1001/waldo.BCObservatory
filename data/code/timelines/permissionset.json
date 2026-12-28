@@ -3429,7 +3429,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -4436,8 +4438,19 @@
       ],
       "introduced": "27",
       "changed": [
-        "28"
+        "28",
+        "30"
       ],
+      "obsoleted": [],
+      "removed": null
+    },
+    "4307": {
+      "name": "AI Consumption View",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
+      "changed": [],
       "obsoleted": [],
       "removed": null
     },
@@ -5968,6 +5981,16 @@
         "30"
       ],
       "introduced": "23",
+      "changed": [],
+      "obsoleted": [],
+      "removed": null
+    },
+    "7047": {
+      "name": "ITEM TRACKING CHANGE",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
       "changed": [],
       "obsoleted": [],
       "removed": null

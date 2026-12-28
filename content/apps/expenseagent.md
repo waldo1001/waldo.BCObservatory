@@ -2,7 +2,7 @@
 id: app/expenseagent
 type: app
 title: ExpenseAgent
-summary: "ExpenseAgent (Microsoft.ExpenseAgent): 511 objects in BC29-30 (187 pages, 105 codeunits, 75 tables, 48 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos."
+summary: "ExpenseAgent (Microsoft.ExpenseAgent): 513 objects in BC29-30 (187 pages, 105 codeunits, 75 tables, 48 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos."
 tier: official
 language: en
 tags:
@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-23T00:56:53.648Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 3f22dc6149f63d3f150d3743ed19d81ba0b6bdf36e7cce9fdefd5f8108299481
+  input_hash: d7e4a19fbc7eef9b373bb17315271a6c3047289fa542e2a030ee3e18e0ea9b3c
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ExpenseAgent/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/ExpenseAgent/app
     title: src/Apps/W1/ExpenseAgent/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -254,7 +254,7 @@ present_in:
   - "29"
   - "30"
 counts:
-  objects: 511
+  objects: 513
   by_type:
     page: 187
     codeunit: 105
@@ -262,7 +262,7 @@ counts:
     enum: 48
     entitlement: 25
     tableextension: 17
-    pageextension: 13
+    pageextension: 15
     permissionset: 11
     query: 10
     report: 6
@@ -277,7 +277,7 @@ counts:
 
 # ExpenseAgent
 
-> ExpenseAgent (Microsoft.ExpenseAgent): 511 objects in BC29-30 (187 pages, 105 codeunits, 75 tables, 48 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos.
+> ExpenseAgent (Microsoft.ExpenseAgent): 513 objects in BC29-30 (187 pages, 105 codeunits, 75 tables, 48 enums, 25 entitlements, ...); documented by 6 Learn hubs; 6 videos.
 
 First-party app · folder `src/Apps/W1/ExpenseAgent/app` · namespace `Microsoft.ExpenseAgent` · BC29-30 · system copilot · facts from the code pillar and the joins, nothing machine-written
 
@@ -294,7 +294,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 
 ## Objects
 
-511 objects, by type.
+513 objects, by type.
 
 ### Tables (75)
 
@@ -590,7 +590,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 7452 | [EA Card Liability Transfer](../objects/page/7452.md) | Transfer Card Liability |
 | 7453 | [EA Corp Card Card](../objects/page/7453.md) | Corporate Card |
 
-### Page extensions (13)
+### Page extensions (15)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -601,6 +601,8 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 6904 | [Exp. Accountant RC Ext](../objects/pageextension/6904.md) |  |
 | 6905 | [Exp. Acc. Payable Admin RC Ext](../objects/pageextension/6905.md) |  |
 | 6906 | [Exp. Business Manager RC Ext](../objects/pageextension/6906.md) |  |
+| 6907 | [Expense Employee Card](../objects/pageextension/6907.md) |  |
+| 6908 | [Expense Employee List](../objects/pageextension/6908.md) |  |
 | 6976 | [Source Code Setup](../objects/pageextension/6976.md) |  |
 | 6977 | [Exp. Approval User Setup](../objects/pageextension/6977.md) |  |
 | 6995 | [EA Agent Card](../objects/pageextension/6995.md) |  |
@@ -888,4 +890,4 @@ Videos and posts that name this app's objects by exact type and name.
 - [Introducing: Expense Management (2026 release wave 1)](../videos/pjML7lXSsd0.md) (video, 2026-04-27): names Page 6996 "Expense Agent Setup"
 - [Introducing: Approvals for the Expense Agent (2026 release wave 1)](../videos/qZALauRY_So.md) (video, 2026-04-27): names Page 6951 "Expense Users"
 
-Source: [src/Apps/W1/ExpenseAgent/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ExpenseAgent/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/ExpenseAgent/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/ExpenseAgent/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

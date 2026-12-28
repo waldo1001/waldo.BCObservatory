@@ -111,7 +111,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/Apps/W1/Subcontracting/App/src/Install/SubcBusinessSetupExt.Codeunit.al",
@@ -123,6 +123,17 @@
         "app": "Subcontracting",
         "cc": "w1",
         "page": "codeunit/20502"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Install/SubcManualSetupUpgrade.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/20581",
+        "type": "codeunit",
+        "id": 20581,
+        "name": "Subc. Manual Setup Upgrade",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20581"
       },
       {
         "path": "src/Apps/W1/Subcontracting/App/src/Install/SubcUpgradeTagDefExt.Codeunit.al",
@@ -191,13 +202,7 @@
         "page": "codeunit/1991"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/Subcontracting/App/src/Install/SubcManualSetupUpgrade.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "administration",

@@ -1,26 +1,21 @@
 {
   "week": "2026-W52",
-  "input_hash": "553cddcd2e164adf2240fcb4f3fadd0b3d451a044fb8f64bb31f49395e15186c",
-  "text": "Most of the week's 30 BCApps pull requests change behaviour, and none are marked breaking. India GST e-invoicing now covers reverse-charge self-invoices (#15582, #15806), the Czech VAT Control Report gains four correction types for rules effective 1 January 2027 (#15430), and German XRECHNUNG and ZUGFeRD exports carry the payment means code and the mandate, debited account and creditor identifier fields (#15690, #15692). Czech fixes cover VAT date editing (#15110) and the Post Payment VAT and Send action (#15111). Core fixes include Copy Item resetting operational fields (#15788), corrective credit memos reopening only credited item tracking (#14886), narrower field writes for item application entries and currency factors (#15705, #15704), and VAT settlement updating analysis views (#15117). Item tracking code audits now run at save time (#15545). Agents were busiest. Expense Agent gained V2 billing (#15516), an interim approver (#15633), trip time zones (#15382) and a paging fix (#14156). Payables Agent documents gained feedback actions (#15321). Sales Order Agent got auto-pause (#13055) and two fixes (#15674, #15649). AI consumption has a tenant-wide overview (#15472) and navigation fixes (#15699). MCP configuration respects Agent Tools (#15498). Subcontracting fixes are #14655 and #15510, and #15429 makes Line No. available on manufacturing pages. Non-behavioural changes are an extensible logo position enum (#10540), a business skills callback refactor (#15695) and fewer repeated reads (#15486).",
+  "input_hash": "564dc67418d47bac85002bccaaf6c85dc6ec45d3b20a5d1b6395edac02f68913",
+  "text": "None of this week's 30 pull requests are marked as breaking, but 27 change behaviour. Localization work leads. India gets GST e-invoicing (IRN) for reverse-charge self-invoices in #15582 and #15806, covering JSON generation, response import, QR code display and cancellation. The Czech VAT Control Report is updated for January 2027 rules in #15430, and #15111 and #15110 fix Czech advance letter and VAT date handling. German XRECHNUNG and ZUGFeRD exports get payment means and mandate field fixes in #15690 and #15692. Core fixes include #15788 on Copy Item resets, #14886 on item tracking reopened by corrective credit memos, #15705 and #15704 on limiting saved fields, #15545 on item tracking audit, and #15117 on VAT settlement and analysis views. Agent work is broad: #15472 and #15699 add and correct the AI consumption pages, #15516, #15633, #15382 and #14156 cover Expense Agent, #15321 adds Payables Agent feedback, #13055, #15674 and #15649 cover Sales Order Agent, and #15498 touches MCP. Subcontracting gets #14655 and #15510, and #15429 adds Line No. to manufacturing pages. Without behaviour changes, #10540 makes logo position extensible, #15695 is a refactor and #15486 reduces repeated reads.",
   "changes": 30,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.040515999999999996,
-  "at": "2026-12-26T00:11:35.142Z",
+  "cost_usd": 0.040138,
+  "at": "2026-12-28T00:13:18.599Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-26T00:40:15.761Z",
+    "at": "2026-12-28T01:07:54.464Z",
     "verdict": "fix",
     "issues": [
-      "The draft says both 'Compliance work leads' and 'Agents saw the most activity'. Agent and AI pull requests (11) outnumber compliance ones (7), so the first claim is wrong and contradicts the second.",
-      "The draft is about 223 words, over the 220-word limit.",
-      "#15321 is better described as feedback actions on documents created by the Payables Agent than as vague 'review feedback'.",
-      "#15429 makes Line No. available through personalization without changing the default layout, so 'adds Line No.' overstates it slightly.",
-      "'Core posting fixes' was loose because Copy Item (#15788) is not a posting change; it now says 'core fixes'.",
-      "All 30 #numbers are valid and correctly described, and the behaviour and breaking claims match the flags."
+      "The behaviour count is wrong: 3 of the 30 pull requests (#10540, #15695, #15486) are not behaviour changes, so 27 change behaviour, not 28."
     ],
-    "input_hash": "553cddcd2e164adf2240fcb4f3fadd0b3d451a044fb8f64bb31f49395e15186c",
-    "cost_usd": 0.16010399999999997,
+    "input_hash": "564dc67418d47bac85002bccaaf6c85dc6ec45d3b20a5d1b6395edac02f68913",
+    "cost_usd": 0.10456,
     "applied": [
       "text"
     ],

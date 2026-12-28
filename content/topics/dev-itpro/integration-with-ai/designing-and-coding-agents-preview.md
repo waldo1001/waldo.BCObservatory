@@ -12,7 +12,7 @@ review:
   at: "2026-12-26T00:41:06.049Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -204,14 +204,16 @@ links:
   localizations: []
   videos:
     - video/1IIlArcHpOY
+    - video/4HE3BBCcV84
     - video/juUBVPfIp8A
-    - video/jWqjDTbqjeE
+    - video/K0i5rvqPC_o
     - video/MNwTt06ZxwY
     - video/moPzf04Mwlc
-    - video/nPF84Ufkn4k
     - video/V4zCPAsYi_Y
     - video/Vq9Nk6_uxmQ
     - video/WFAZLsUTk20
+    - video/WjF_sESaIPo
+    - video/YUgTqJsNLW0
   posts:
     - post/aardvarklabs-blog/3097
     - post/aardvarklabs-blog/3348
@@ -219,14 +221,17 @@ links:
     - post/bertverbeek-nl/1237
     - post/bertverbeek-nl/1272
     - post/bertverbeek-nl/1290
+    - post/demiliani-com/13755
     - post/demiliani-com/17741
-    - post/demiliani-com/17748
-    - post/demiliani-com/17867
     - post/demiliani-com/17894
+    - post/gerardorenteria-blog/11616
+    - post/gerardorenteria-blog/1968
+    - post/katson-com/5556
     - post/katson-com/5614
     - post/kauffmann-nl/8436
     - post/thinkaboutit-be/8359
     - post/tine-staric-net/https-tine-staric-net-blog-2026-copilot-to-claude-code--b9d049c181
+    - post/wingate365-com/https-blog-wingate365-com-2026-12-bc-community-2026-wrapped-blogs-videos-learn-and-commits-html--3b7085463c
     - post/yzhums-com/70502
     - post/yzhums-com/74431
   guidelines: []
@@ -254,8 +259,8 @@ children:
 coverage:
   learn: 23
   code: 0
-  video: 9
-  blog: 16
+  video: 11
+  blog: 19
   guideline: 0
 bc_forms: []
 member_hash: 2363f50364b2a6e5ec17552aa75d99987877fc7bce7ed791a7189963ccc729d0
@@ -334,24 +339,29 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Agents in Business Central – part 2 – the prompt](../../../posts/bertverbeek-nl/1237.md) (community post): "Building effective agents in Business Central requires well-structured prompts with clear responsibilities"
 - [Agents in Business Central – part 5 – Creating agent from code](../../../posts/bertverbeek-nl/1272.md) (community post): "explains how to create, configure, and register agents programmatically in Business Central using AL code"
 - [Agents in Business Central – part 6 – The conclusion](../../../posts/bertverbeek-nl/1290.md) (community post): "Agents built directly in Business Central with those created in Copilot Studio"
+- [Dynamics 365 Business Central agents: announcing new updates.](../../../posts/demiliani-com/13755.md) (community post): "custom Business Central agents can be deployed to production environments"
 - [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../../posts/demiliani-com/17741.md) (community post): "AI agents in BC should solve measurable bottlenecks with clear success metrics"
-- [Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.](../../../posts/demiliani-com/17748.md) (community post): "An always-on agent keeps working without user prompts by reacting to events"
-- [Skills over MCP: shipping agent know-how with your tools.](../../../posts/demiliani-com/17867.md) (community post): "Skills are YAML-frontmattered markdown files paired with references and assets that capture company-specific know-how"
 - [Copilots & Agents for BC #8: who’s in charge here?](../../../posts/demiliani-com/17894.md) (community post): "Azure Logic Apps Agent Loop manages handoffs between multiple specialized agents"
+- [What’s new and planned Business Central 2025 Wave 2 – v27🔔](../../../posts/gerardorenteria-blog/11616.md) (community post): "deeper generative AI through Copilot and autonomous agents"
+- [Visual Studio Code – versions](../../../posts/gerardorenteria-blog/1968.md) (community post): "agents; copilot; ai; chat; editor"
+- [Copilots & Agents for BC #3: The Agenda Won’t Build Itself](../../../posts/katson-com/5556.md) (community post): "build four copilots in Business Central using the AI Development Toolkit"
 - [Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It](../../../posts/katson-com/5614.md) (community post): "Custom agents in Business Central execute complex, reasoning-intensive tasks autonomously"
 - [Designing Agents for Business Central](../../../posts/kauffmann-nl/8436.md) (community post): "The Agent Design Experience in Business Central v27.4 is a sandbox tool"
 - [Directions EMEA 2026, Day 2: Cowork, Agentic Development and Fabric](../../../posts/thinkaboutit-be/8359.md) (community post): "agentic AL development with BCQuality for Business Central-specific knowledge"
 - [Copilot is agent-first, Claude Code is skill-first](../../../posts/tine-staric-net/https-tine-staric-net-blog-2026-copilot-to-claude-code--b9d049c181.md) (community post): "agent architecture; skill vs subagent; platform migration; claude code; copilot"
+- [BC Community 2026 Wrapped - Blogs, Videos, Learn and Commits](../../../posts/wingate365-com/https-blog-wingate365-com-2026-12-bc-community-2026-wrapped-blogs-videos-learn-and-commits-html--3b7085463c.md) (community post): "AI and agents were the top community topic in every quarter"
 - [Business Central 2025 wave 2 (BC27.4): Envision and design AI agents in Business Central (Custom Agent)](../../../posts/yzhums-com/70502.md) (community post): "build custom AI agents that turn natural language goals into actions"
 - [Business Central 2026 release wave 1 (BC28.2): Change AI models for agents in the UI](../../../posts/yzhums-com/74431.md) (community post): "agents use different AI models directly in the UI"
-- [What's New: Working with Instructions for Agents in Business Central](../../../videos/1IIlArcHpOY.md) (video): "Agent Instructions Framework; task execution; task chaining in agent workflows"
+- [What's New: Working with Instructions for Agents in Business Central](../../../videos/1IIlArcHpOY.md) (video): "Agent Instructions Framework; task chaining in agent workflows; Agent memory"
+- [MCP Server and API Queries (2026 release wave 1)](../../../videos/4HE3BBCcV84.md) (video): "external agents; analytics apis; agent development; MCP server"
 - [What's New: AI Development Toolkit (2026 release wave 1)](../../../videos/juUBVPfIp8A.md) (video): "Agent development and design; BC AI Resources authentication simplified"
-- [Introducing: Envision, Design and Code Business Central Agents](../../../videos/jWqjDTbqjeE.md) (video): "agents; agentic ai; agent framework; permissions; profiles; instructions; agent design"
+- [What's New: Troubleshooting Business Central Agents](../../../videos/K0i5rvqPC_o.md) (video): "Agent decision-making framework; Agent task logging and view log entries"
 - [Microsoft presents: Building and shipping agents in Business Central](../../../videos/MNwTt06ZxwY.md) (video): "Building and shipping agents in Business Central"
 - [What's New: How To Create Agents in Business Central](../../../videos/moPzf04Mwlc.md) (video): "Agent Creation Wizard; Agent Task Execution; Agent Permission Inheritance from User"
-- [Business Central Under the Hood episode 13: Inside the Agent Runtime](../../../videos/nPF84Ufkn4k.md) (video): "agent runtime; task execution engine; agent memory; grounding; hallucination prevention"
-- [Getting Started With Agent Testing: Test Setup and Structuring (part 3)](../../../videos/V4zCPAsYi_Y.md) (video): "agent testing; test setup; data-driven tests; yaml configuration"
+- [Getting Started With Agent Testing: Test Setup and Structuring (part 3)](../../../videos/V4zCPAsYi_Y.md) (video): "agent testing; test setup; data-driven tests; Agent-assisted agent implementation"
 - [Business Central Under the Hood episode 14: Building Agents in Business Central](../../../videos/Vq9Nk6_uxmQ.md) (video): "Building Agents in Business Central. Topics: custom agents; agent instructions"
-- [What's New: Business Central Agent Instruction History](../../../videos/WFAZLsUTk20.md) (video): "agent instruction history; autosave; version control; instruction playground; download instructions"
+- [What's New: Business Central Agent Instruction History](../../../videos/WFAZLsUTk20.md) (video): "Agent Instruction History Autosave; agent development"
+- [Interfrucht GmbH](../../../videos/WjF_sESaIPo.md) (video): "agent automation; purchase order creation; mailbox monitoring"
+- [Agents on the rise and with voice, do you think BC will have an agent you can speak to?](../../../videos/YUgTqJsNLW0.md) (video): "agents on the rise and with voice, do you think BC will have an agent you can speak to"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

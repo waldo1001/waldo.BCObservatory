@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.993Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -120,7 +120,9 @@ links:
     - post/miljan-rs/698
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-76-barcode-fonts-in-rdl--2785e5dd8e
+    - post/thinkaboutit-be/7175
     - post/thinkaboutit-be/7813
+    - post/thinkaboutit-be/7920
     - post/thinkaboutit-be/8096
     - post/thinkaboutit-be/8250
     - post/thinkaboutit-be/8442
@@ -143,7 +145,7 @@ coverage:
   learn: 9
   code: 7
   video: 9
-  blog: 16
+  blog: 18
   guideline: 0
 bc_forms:
   - 9650
@@ -203,7 +205,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Conditional Page Breaks in Word Layouts for Business Central Reports](../../../../posts/miljan-rs/698.md) (community post): "Conditional page breaks in Word layouts for Business Central Reports"
 - [Composite Layouts in Business Central 29.0: Brand One Report End to End](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5.md) (community post): "composite layouts where branding is split into three separate parts"
 - [BC Friday Tips #76 Barcode Fonts in RDL Reports](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-76-barcode-fonts-in-rdl--2785e5dd8e.md) (community post): "Set FontFamily directly in RDL text boxes to render barcodes"
+- [Quick Tip: Companial Brings the Heat to Directions EMEA 2025 – Are You In?](../../../../posts/thinkaboutit-be/7175.md) (community post): "deep dive on report objects and layouts"
 - [Quick Tip: BC28: What Is New in Document Reporting](../../../../posts/thinkaboutit-be/7813.md) (community post): "table builder for layouts; lifecycle status management for user-defined layouts"
+- [Quick Tip: What’s in Business Central Update 28.1](../../../../posts/thinkaboutit-be/7920.md) (community post): "Report layout administrators can assign statuses (Draft, Pending Approval, Approved, Retired)"
 - [Quick Tip: It’s Time to Move to the Word Add-in Data Picker](../../../../posts/thinkaboutit-be/8096.md) (community post): "New fields inserted via the XML Mapping pane stopped mapping correctly in August 2026"
 - [Business Central 29: Introducing Composite Document Layouts](../../../../posts/thinkaboutit-be/8250.md) (community post): "Composite Document Layouts, a modular approach to Word document layouts"
 - [Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)](../../../../posts/thinkaboutit-be/8442.md) (community post): "Edit Layout on a standard Word layout can fail with an UnsupportedExternalContentFields error"

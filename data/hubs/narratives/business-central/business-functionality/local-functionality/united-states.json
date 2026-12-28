@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.01479
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-28T01:08:46.899Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the '2027 release wave 1' mention is supported by the main page's versions field, but it is a future wave and adds little for agents. The key point naming it could be dropped or worded as 'is tagged with' so it does not suggest a release status.",
+      "Minor: the main page lists sales payment discounts as a feature, but no subtopic covers it. The narrative correctly attributes it only to the main page."
+    ],
+    "input_hash": "bd1050d3b31d723b0cbecf618fe985803207fe75e4738f900ead033462838ac5",
+    "cost_usd": 0.035564
   }
 }

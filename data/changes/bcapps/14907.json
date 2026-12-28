@@ -228,7 +228,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/Layers/APAC/BaseApp/Inventory/Item/Item.Table.al",
@@ -352,6 +352,50 @@
         "page": "codeunit/22"
       },
       {
+        "path": "src/Layers/W1/BaseApp/Inventory/Tracking/ItemTrackingChangeLogger.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/7050",
+        "type": "codeunit",
+        "id": 7050,
+        "name": "Item Tracking Change Logger",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/7050"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Tracking/ItemTrackingCodeChangeLog.Page.al",
+        "status": "modified",
+        "key": "page/7047",
+        "type": "page",
+        "id": 7047,
+        "name": "Item Tracking Code Change Log",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/7047"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Tracking/ItemTrackingCodeChangeLog.Table.al",
+        "status": "modified",
+        "key": "table/7047",
+        "type": "table",
+        "id": 7047,
+        "name": "Item Tracking Code Change Log",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "table/7047"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Tracking/ItemTrackingCodeChangeMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/7047",
+        "type": "codeunit",
+        "id": 7047,
+        "name": "Item Tracking Code Change Mgt.",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/7047"
+      },
+      {
         "path": "src/Layers/W1/BaseApp/Inventory/Tracking/PackageManagement.Codeunit.al",
         "status": "modified",
         "key": "codeunit/6516",
@@ -361,6 +405,18 @@
         "app": "Base Application",
         "cc": "w1",
         "page": "codeunit/6516"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Permissions/ItemTrackingChange.PermissionSet.al",
+        "status": "renamed",
+        "key": "permissionset/7047",
+        "type": "permissionset",
+        "id": 7047,
+        "name": "ITEM TRACKING CHANGE",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "permissionset/7047",
+        "previous_filename": "src/Layers/W1/BaseApp/Permissions/ITEMTRACKINGCHANGE.PermissionSet.al"
       },
       {
         "path": "src/Layers/W1/BaseApp/Service/Document/ServiceLine.Table.al",
@@ -394,37 +450,13 @@
         "path": "src/Layers/IT/BaseApp/Inventory/Posting/ItemJnlPostLine.Codeunit.al",
         "status": "modified",
         "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Layers/W1/BaseApp/Inventory/Tracking/ItemTrackingChangeLogger.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Layers/W1/BaseApp/Inventory/Tracking/ItemTrackingCodeChangeLog.Page.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Layers/W1/BaseApp/Inventory/Tracking/ItemTrackingCodeChangeLog.Table.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Layers/W1/BaseApp/Inventory/Tracking/ItemTrackingCodeChangeMgt.Codeunit.al",
-        "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Layers/W1/BaseApp/Permissions/ItemTrackingChange.PermissionSet.al",
-        "status": "renamed",
-        "reason": "not-in-snapshot"
       }
     ]
   },
   "systems": [
     "inventory",
-    "service"
+    "service",
+    "administration"
   ],
   "apps": [
     "Base Application"

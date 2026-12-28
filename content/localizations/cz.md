@@ -14,7 +14,7 @@ review:
   at: "2026-12-22T00:43:59.341Z"
   flags: []
 generated:
-  at: "2026-12-24T00:55:31.519Z"
+  at: "2026-12-28T00:55:41.872Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
@@ -2146,6 +2146,6 @@ Objects: [pageextension/31161 "Administrator Main RC CZL"](../objects/pageextens
 
 ## Other versions
 
-- BC30: 1786 objects differ from W1 (6 fields, 0 events added)
+- BC30: 1787 objects differ from W1 (6 fields, 0 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

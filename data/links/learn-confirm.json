@@ -8849,8 +8849,8 @@
     },
     "change/bcapps/13055": {
       "kind": "change",
-      "hash": "5be7db4ab009a328547fbb8f44406953f4074a2f5a5ec3a6d360507914b34d04",
-      "at": "2026-12-22T00:50:23.922Z",
+      "hash": "ac407f8a4db52e040b100103faf7eaa35ff0e5c19f22dac5d39b3191cd7019c7",
+      "at": "2026-12-28T01:06:49.905Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/sales-order-agent-setup",
@@ -8858,7 +8858,7 @@
         },
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/sales-order-agent",
-          "reason": "Describes Sales Order Agent automation of sales order capturing from customer emails."
+          "reason": "Describes Sales Order Agent automation of sales order processing from customer emails."
         }
       ]
     },
@@ -11707,12 +11707,16 @@
     },
     "change/bcapps/14128": {
       "kind": "change",
-      "hash": "b401259b72df9c31bba46bdc912b2d864602e1013829f80c8db817823f005dcc",
-      "at": "2026-12-21T00:45:48.024Z",
+      "hash": "5f3da28da2ab0cdbc91c3c337432392113beffd8e6f406235ef4025287f0f60a",
+      "at": "2026-12-28T01:06:49.905Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-post-reports",
-          "reason": "Documents expense report posting workflow and how post-approval edits affect processing."
+          "reason": "Documents expense report posting process and how approval changes affect posting workflow."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-edit-expenses",
+          "reason": "Covers reviewing and editing expense details before submission, including dimensions and accounts."
         }
       ]
     },
@@ -12285,31 +12289,31 @@
     },
     "change/bcapps/14388": {
       "kind": "change",
-      "hash": "8210f6768253cad0934ee838b8ab82ef5a4608d697af96df13873aaaf324fc5c",
-      "at": "2026-12-04T01:05:51.366Z",
+      "hash": "c672a1e388449fdc5a28e14eb28755321f5380dba098aa1f2e4379e34e188b34",
+      "at": "2026-12-28T01:06:49.905Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/UnitedStates/how-to-1099-report",
-          "reason": "Documents IRS 1099 forms reporting, submission, and IRIS integration workflows"
+          "reason": "Documents IRS 1099 forms reporting and submission, including IRIS integration for tax year updates."
         },
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/UnitedStates/set-up-use-irs1099-form-v24",
-          "reason": "Documents setup of IRS 1099 forms reporting and configuration in Business Central"
+          "reason": "Covers IRS 1099 forms setup and configuration for reportable vendor payments and tax reporting."
         }
       ]
     },
     "change/bcapps/14389": {
       "kind": "change",
-      "hash": "93caafd6e064df01a69bf8cbba36e227544cb8b893b1541e0bc492d5a6edeac5",
-      "at": "2026-12-21T00:45:47.956Z",
+      "hash": "553fec9c01c0731d9d36f53f4d05aadb51a46f2e12983fdd9b2fed166ffbb204",
+      "at": "2026-12-28T01:06:49.905Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-approve-reports",
-          "reason": "Covers approval workflow for travel requests and expense reports in Expense Agent."
+          "reason": "Documents travel request and expense report approval workflows for manager review."
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-travel-requisitions",
-          "reason": "Documents creating and approving travel requests linked to expense reports."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-travel-requests",
+          "reason": "Describes creating and submitting travel requests with approval workflow in Expense Agent."
         }
       ]
     },
@@ -13291,12 +13295,12 @@
     },
     "change/bcapps/14726": {
       "kind": "change",
-      "hash": "c09bc32ca5d7160e5ae735352a07a592516e18f2da15b3acc19c6807ac543126",
-      "at": "2026-12-22T00:50:23.524Z",
+      "hash": "f4986df8dcfe4fd78a56c14d3f79e8ff404be1ec7be635902b0afb7421314d6e",
+      "at": "2026-12-28T01:06:49.905Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/eet",
-          "reason": "Documents EET registration feature for Czech tax compliance that uses EET Entry card"
+          "reason": "Documents Czech Registration of Sales (EET) feature for tax authority transaction registration."
         }
       ]
     },
@@ -13541,12 +13545,16 @@
     },
     "change/bcapps/14817": {
       "kind": "change",
-      "hash": "65dcc95e300436b3a3fceaab8d95449de9324684eb486b38a58163e777dcdab0",
-      "at": "2026-12-22T00:50:23.924Z",
+      "hash": "4d06b840b8d3ff61c9e94b770860a32d8a529367e29e4c7e5b067aeafcf7ab25",
+      "at": "2026-12-28T01:06:49.905Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-corporate-cards",
-          "reason": "Corporate card provider identification and accounting in Business Central."
+          "reason": "Documents corporate card accounting, provider management, and transaction reconciliation in Expense Agent."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-upload-receipts",
+          "reason": "Covers uploading receipts and creating expenses in Expense Agent with provider-specific details."
         }
       ]
     },
@@ -13751,12 +13759,12 @@
     },
     "change/bcapps/14860": {
       "kind": "change",
-      "hash": "bbdba0c7ddef6b1e30320583d8352755725567609605a2a08932bf7f15520175",
-      "at": "2026-12-13T01:06:33.489Z",
+      "hash": "9e7283289bdce939c5d0b566e5326617146334cf1ba91d4e618d230db7c55c3b",
+      "at": "2026-12-28T01:06:49.905Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/how-to-use-saft-audit-files-export",
-          "reason": "Documents SAF-T audit file export format used in Denmark"
+          "reason": "Documents SAF-T audit file export format support including Danish version 2.1 compatibility."
         }
       ]
     },
@@ -14132,16 +14140,16 @@
     },
     "change/bcapps/15015": {
       "kind": "change",
-      "hash": "2022262511c0aee26f95f9459283c924ae463aa3539cd66729e4aba9a95a964e",
-      "at": "2026-12-23T01:01:01.896Z",
+      "hash": "e17f15467dbf0b02d772b58cfec28b83b6f0d054057ba8daa818a1b8881fca74",
+      "at": "2026-12-28T01:06:49.905Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-upload-receipts",
-          "reason": "Documents uploading receipts and lost-receipt declarations in Expense Agent functionality."
+          "reason": "Covers receipt uploads and expense creation including lost-receipt declarations in Expense Agent."
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-approve-reports",
-          "reason": "Documents approval workflow for expense reports including handling lost-receipt declarations."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-mobile-app",
+          "reason": "Documents Expense Agent mobile app capabilities including receipt capture and report submission."
         }
       ]
     },
@@ -14292,12 +14300,16 @@
     },
     "change/bcapps/15106": {
       "kind": "change",
-      "hash": "7cb6fa3e115ea82296c647e4dad57dc2d2aa8fc13d9f607a040d2f15a2b7a99e",
-      "at": "2026-12-14T00:42:06.591Z",
+      "hash": "083bd9bb88132584204bd4c51de2a215443f7201ee7cd52e0065c21560af4aa9",
+      "at": "2026-12-28T01:06:48.152Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/UnitedStates/how-to-1099-report",
-          "reason": "Documents IRS 1099 forms reporting, submission, and vendor overview for US businesses"
+          "reason": "Documents IRS 1099 form creation, submission, and correction workflows that this change fixes"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/UnitedStates/how-to-1099-use",
+          "reason": "Documents vendor data tracking and 1099 form document creation that this change addresses"
         }
       ]
     },
@@ -14614,16 +14626,16 @@
     },
     "change/bcapps/15321": {
       "kind": "change",
-      "hash": "947c5d1cf37ae900f41fb313171209d4a04a40f189bd79c487725696aeaf9c6e",
-      "at": "2026-12-23T01:01:01.207Z",
+      "hash": "d0943546d1c457faa6ad1f23788b0ae9033b59f3d1c9be774b235b07e275804a",
+      "at": "2026-12-28T01:06:48.152Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
-          "reason": "Payables Agent processes vendor invoices with supervisor review, directly documents the agent functionality"
+          "reason": "Documents Payables Agent processing of vendor invoices and presenting drafts for review"
         },
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
-          "reason": "Setup and configuration of Payables Agent workflow and user access permissions for review functionality"
+          "reason": "Documents Payables Agent setup and configuration that this change enhances with review parity"
         }
       ]
     },
@@ -14746,27 +14758,27 @@
     },
     "change/bcapps/15382": {
       "kind": "change",
-      "hash": "f206dfdc2a0f3b706804b0857ffd0880398d2ecb8a7bc653a99bd71514258775",
-      "at": "2026-12-26T00:38:47.059Z",
+      "hash": "d8a330c3421d72d56d2f02a658f171ff032e5b71674cc78113e8324694c29167",
+      "at": "2026-12-28T01:06:48.152Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-per-diem-mileage",
-          "reason": "Per diem calculation now considers trip time zones for travel requests and per diem allowances."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-travel-requests",
+          "reason": "Documents travel requests including time zones and per diem that this change implements"
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent-expense-reports",
-          "reason": "Change affects expense report creation and submission workflow through updated Expense Report APIs and pages."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-per-diem-mileage",
+          "reason": "Documents per diem and mileage allowances calculation that this change extends with trip time zones"
         }
       ]
     },
     "change/bcapps/15389": {
       "kind": "change",
-      "hash": "f85c780cd3f4517118971a18a2248ededdd31e3d2dc051a994e6e998f870bbf4",
-      "at": "2026-12-24T01:02:15.918Z",
+      "hash": "8afe1924c606ce235bdf67f1aa78e67e38e95f0f32327349295ccff3b5587ca3",
+      "at": "2026-12-28T01:06:48.152Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-corporate-cards",
-          "reason": "Covers corporate card navigation, creation, and management in Expense Agent"
+          "reason": "Documents corporate card accounting, statement processing, and transactions that this change fixes"
         }
       ]
     },
@@ -20163,6 +20175,12 @@
         }
       ]
     },
+    "object/codeunit/10038-us": {
+      "kind": "object",
+      "hash": "d213f5dc62c58c1ddfdf12845dac9f2f9fd78715574622b371402abac1cd9c08",
+      "at": "2026-12-28T01:06:48.152Z",
+      "picks": []
+    },
     "object/codeunit/10039-us": {
       "kind": "object",
       "hash": "54e758b9072076849dc819aab081bf179555fd9e5e6dd90a81e6c0191b5405f8",
@@ -20186,6 +20204,17 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-1006",
           "reason": "Documents project planning lines used in job costing and invoicing"
+        }
+      ]
+    },
+    "object/codeunit/10040-us": {
+      "kind": "object",
+      "hash": "941472df4892153c7ad8fd5bb39b1656aa940e231ecbb73aa1d6b6f011a0b4be",
+      "at": "2026-12-28T01:06:48.152Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/UnitedStates/how-to-1099-report",
+          "reason": "IRS 1099 Supplemental codeunit handles supplemental form creation for IRS 1099 reporting"
         }
       ]
     },
@@ -20273,6 +20302,12 @@
         }
       ]
     },
+    "object/codeunit/10053-us": {
+      "kind": "object",
+      "hash": "6618a5427937e51115f8e7102c34e37143d53df6f8876ea4c3fb8b80fee2130f",
+      "at": "2026-12-28T01:06:48.152Z",
+      "picks": []
+    },
     "object/codeunit/10055-us": {
       "kind": "object",
       "hash": "8b8569bc17fbc024ea51e94b91ba2e6a5b4f3b6dc5e56046df02200e9c3db946",
@@ -20331,6 +20366,12 @@
       "kind": "object",
       "hash": "55b3dba48a11a4e593f394251b4373a1626bb8ad1a8d3e020e2ba8a9899a5685",
       "at": "2026-12-27T00:44:02.346Z",
+      "picks": []
+    },
+    "object/codeunit/10062-us": {
+      "kind": "object",
+      "hash": "0bd281a8da78fc437190fb4b3df6b85ece4779ff25b717abb4510dc712d5f269",
+      "at": "2026-12-28T01:06:48.152Z",
       "picks": []
     },
     "object/codeunit/1012": {
@@ -21575,12 +21616,12 @@
     },
     "object/codeunit/1266": {
       "kind": "object",
-      "hash": "813f2044e5430adfaef8c0d05562a000c0a0c1c428035efe11fe8db21c569edb",
-      "at": "2026-11-30T14:57:26.584Z",
+      "hash": "ae0a0c0fc4eadf6f4b5324f1c3544d372998b1a177305c9b94bfa6017cd5b6c3",
+      "at": "2026-12-28T01:06:47.579Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/admin-manage-data-encryption",
-          "reason": "Documents encryption key management and data encryption control in Business Central."
+          "reason": "Documents encryption key management and enabling/disabling encryption on-premises."
         }
       ]
     },
@@ -21592,9 +21633,14 @@
     },
     "object/codeunit/1279": {
       "kind": "object",
-      "hash": "d71dbf8747ea1fa4c55c912e40853d57933bccdaaf91957f59bed7c96340dec1",
-      "at": "2026-11-30T14:57:26.584Z",
-      "picks": []
+      "hash": "7b46f768ec36fae78267b6e99d6cd3816a76e1784cfd8cfd8da837b26e81d1f9",
+      "at": "2026-12-28T01:06:47.579Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/admin-manage-data-encryption",
+          "reason": "Implementation of data encryption management functionality for Business Central."
+        }
+      ]
     },
     "object/codeunit/1280": {
       "kind": "object",
@@ -21751,6 +21797,17 @@
         }
       ]
     },
+    "object/codeunit/1314": {
+      "kind": "object",
+      "hash": "d1100ec4b406f922552884025c1dbb9d6938f35c7a45ef346bf71a6d3d3941f2",
+      "at": "2026-12-28T01:06:47.579Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/release-reopen-documents",
+          "reason": "Documents releasing and reopening purchase documents created from sales documents."
+        }
+      ]
+    },
     "object/codeunit/1322": {
       "kind": "object",
       "hash": "84697e6f1a1aa88daf4f8161f680d020e54c5e413d43e82f96c90170b2f55acc",
@@ -21781,6 +21838,28 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/purchasing-how-correct-cancel-unpaid-purchase-invoices",
           "reason": "Documents canceling posted purchase invoices with automatic corrective credit memo creation."
+        }
+      ]
+    },
+    "object/codeunit/1330": {
+      "kind": "object",
+      "hash": "61dccffb3f2b5205f8bc3abedf9b289de00a25341fab13da1580e16608e9cac4",
+      "at": "2026-12-28T01:06:47.579Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-onafterdocumentdownload-event",
+          "reason": "Manages document post-processing with OnAfterDocumentDownload event handling."
+        }
+      ]
+    },
+    "object/codeunit/1339": {
+      "kind": "object",
+      "hash": "2be59464325eb5a6857fe6a35a9cc01b2b19abc86d599caeb36b68758191ad60",
+      "at": "2026-12-28T01:06:47.579Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/sales-how-correct-cancel-sales-invoice",
+          "reason": "Documents correcting and canceling posted sales invoices with corrective credit memos."
         }
       ]
     },
@@ -21966,27 +22045,23 @@
     },
     "object/codeunit/13638-dk": {
       "kind": "object",
-      "hash": "9173ff32b30766eb3292bdb893099c1fe47b6da42243a8685d03ac5b41355a83",
-      "at": "2026-10-28T10:52:22.659Z",
+      "hash": "74bcd89743af32de89dc98dd6c03b9a544e0c4759233e36e882ac4e8e772dc50",
+      "at": "2026-12-28T01:06:47.579Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/ui-extensions-oioubl",
-          "reason": "Generates XML-formatted electronic invoices compliant with OIOUBL format for Danish public sector."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/oioubl-electronic-invoicing-overview",
+          "reason": "Exports issued finance charge memos in OIOUBL format for Danish public sector."
         }
       ]
     },
     "object/codeunit/13639-dk": {
       "kind": "object",
-      "hash": "4c6970890e46c31f120a663f5252322536952d3330d32165413629163ee96750",
-      "at": "2026-10-24T00:28:24.833Z",
+      "hash": "0456ff54c9c6fca2a3a92054c484e6672aad3a7c9142f868e6a13683326fa195",
+      "at": "2026-12-28T01:06:47.579Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/oioubl-electronic-invoicing-overview",
-          "reason": "Describes OIOUBL reminders exported to Danish public sector"
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/ui-extensions-oioubl",
-          "reason": "Documents automatic XML generation of reminders in OIOUBL UBL format"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-117",
+          "reason": "Exports issued reminders in OIOUBL format using reminder report data."
         }
       ]
     },
@@ -22022,12 +22097,12 @@
     },
     "object/codeunit/13648-dk": {
       "kind": "object",
-      "hash": "82bf18c0045b9994bf6e7872da7b6203c2d956499a18b17ffa73bfed6c1c9ee4",
-      "at": "2026-11-30T14:57:29.222Z",
+      "hash": "2b33e2435300208167e3b87b3a7b041b369e1f5bb98e379ef113563edb7fa2ad",
+      "at": "2026-12-28T01:06:47.579Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/oioubl-electronic-invoicing-overview",
-          "reason": "OIOUBL common logic handles electronic invoicing and credit memos for Danish public sector."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/ui-extensions-oioubl",
+          "reason": "Common logic for OIOUBL electronic document generation in XML format."
         }
       ]
     },
@@ -22085,12 +22160,12 @@
     },
     "object/codeunit/13689": {
       "kind": "object",
-      "hash": "5d897e5e8a8ad60e5be58cfaf47f11d0997beea408cd015edf4f7e54882de82c",
-      "at": "2026-11-30T14:57:30.110Z",
+      "hash": "d27d82dc84b796845641f9a86247a2b2b81e7a22ab8efd785e778b6190eaccc7",
+      "at": "2026-12-28T01:06:47.193Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/how-to-use-saft-audit-files-export",
-          "reason": "XML data handling for Danish SAF-T, core to the SAF-T export file structure and format."
+          "reason": "Codeunit handles XML data for Danish SAF-T audit file export implementation."
         }
       ]
     },
@@ -22140,12 +22215,12 @@
     },
     "object/codeunit/13698": {
       "kind": "object",
-      "hash": "66695b64d375cae33b666298f0412cdd7df143fa13af5f6f809683a07724d4aa",
-      "at": "2026-11-30T14:57:30.110Z",
+      "hash": "fb5b3af5af44a72c83ff6e77f56e7ab9ef729110f8502b4b3474846b759cdb88",
+      "at": "2026-12-28T01:06:47.193Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Denmark/how-to-use-regnskabbasis-export",
-          "reason": "Regnskab Basis CSV export for Danish accounting data bookkeeping requirements."
+          "reason": "Codeunit exports accounting data to Regnskab Basis CSV format for Danish requirements."
         }
       ]
     },
@@ -22173,40 +22248,40 @@
     },
     "object/codeunit/13915-de": {
       "kind": "object",
-      "hash": "47ec370d7c589f613a35cb19895b04ea37bf1ee1784abea3f788b0f9903930e6",
-      "at": "2026-10-28T10:52:22.659Z",
+      "hash": "733042313b5565f675642f6405bc93da785268fc5b00e9f5311016ea05a88e7e",
+      "at": "2026-12-28T01:06:47.193Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Germany/germany-einvoicing",
-          "reason": "Imports XRechnung electronic invoices in Germany's e-document framework."
+          "reason": "Codeunit imports XRechnung document format, part of German electronic invoicing framework."
         }
       ]
     },
     "object/codeunit/13916-de": {
       "kind": "object",
-      "hash": "67d471331487a7a40f013d90cc79091dc623b74d01116ace1e8a16b13816959a",
-      "at": "2026-10-28T10:52:22.659Z",
+      "hash": "5ea4378ff40821becf259b80a82d9899d30a170815c89c32f775632429c781a0",
+      "at": "2026-12-28T01:06:47.193Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Germany/germany-einvoicing",
-          "reason": "Exports XRechnung electronic invoices in Germany's e-document framework."
+          "reason": "Codeunit exports XRechnung document format for German electronic invoicing."
         }
       ]
     },
     "object/codeunit/13917-de": {
       "kind": "object",
-      "hash": "a0f2679553490a772dd8acac12e8169e5d5a98c1590e553c893195e2f9181de2",
-      "at": "2026-10-28T10:52:22.659Z",
+      "hash": "9665297334194afa7f3707eb41c4e5878caca542b68887d8db22886f9a81d450",
+      "at": "2026-12-28T01:06:47.193Z",
       "picks": []
     },
     "object/codeunit/13919-de": {
       "kind": "object",
-      "hash": "e6974208d02e7dbdc922ed8dd41d314ee510845ad519d4029448100efdcdee82",
-      "at": "2026-10-28T10:52:22.659Z",
+      "hash": "6d25d4f2d436b3f9871085837530608fe02c7b6583f6de774312846f2facd011",
+      "at": "2026-12-28T01:06:47.193Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Germany/germany-einvoicing",
-          "reason": "Imports ZUGFeRD electronic invoices in Germany's e-document framework."
+          "reason": "Codeunit imports ZUGFeRD document format for German electronic invoicing."
         }
       ]
     },
@@ -22240,18 +22315,23 @@
     },
     "object/codeunit/1405": {
       "kind": "object",
-      "hash": "a13156db49b464c4731a383b1b6e3077914a5410233586de82d876101bde4043",
-      "at": "2026-10-28T10:52:22.659Z",
-      "picks": []
+      "hash": "b0611ca5bf119500323a4471b130e2f1e7f4ea04d4af16633313a59ca65482df",
+      "at": "2026-12-28T01:06:47.193Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/Resolve-OnBeforeTestRun-OnAfterTestRun-Compile-Errors",
+          "reason": "Purchase invoice header edit codeunit with event triggers related to test runner compatibility."
+        }
+      ]
     },
     "object/codeunit/1410": {
       "kind": "object",
-      "hash": "ce55690fb537c9815b24606a55d400d675cadc6b71137ed55e31f09f254b9264",
-      "at": "2026-11-30T14:57:32.649Z",
+      "hash": "5e2c2b5a0724109d4ff74fea74508a2f7a00e26b71b8bc0b1681f2636750827e",
+      "at": "2026-12-28T01:06:47.193Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/telemetry-webservices-trace",
-          "reason": "Incoming web service telemetry covers API requests and integration, matching document exchange service management."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-onafterdocumentdownload-event",
+          "reason": "Document exchange service management with document download and report output handling events."
         }
       ]
     },
@@ -22274,6 +22354,28 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/bank-how-setup-bank-statement-service",
           "reason": "Yodlee bank feeds service setup and implementation for payment reconciliation."
+        }
+      ]
+    },
+    "object/codeunit/1452-ca": {
+      "kind": "object",
+      "hash": "647614094fa6f45606590f30243cf6601d35d5ae92d56b2036c08965b173f3ff",
+      "at": "2026-12-28T01:06:47.939Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/bank-how-setup-bank-statement-service",
+          "reason": "Codeunit handles Yodlee service upgrade setup for automatic bank statement import."
+        }
+      ]
+    },
+    "object/codeunit/1454-ca": {
+      "kind": "object",
+      "hash": "9b5832be65905f5bfd7150c2122d5af2fc0df4b7fc7949776c448671dc20b5a4",
+      "at": "2026-12-28T01:06:47.939Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/bank-how-setup-bank-statement-service",
+          "reason": "Installation codeunit for Yodlee bank feeds service and payment reconciliation setup."
         }
       ]
     },
@@ -22349,12 +22451,12 @@
     },
     "object/codeunit/1509": {
       "kind": "object",
-      "hash": "22368357e9ad56b748d43b68873a41e60296937bb0d914a40332ee7b5c72ea84",
-      "at": "2026-11-30T14:57:32.480Z",
+      "hash": "f85b3d7a81eebc10f855220290753a3ca7f30c375f9bcdcec81166bd44230d38",
+      "at": "2026-12-28T01:06:47.939Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-1320",
-          "reason": "Notification Entry Dispatcher builds notification emails using Notification Entry table"
+          "reason": "Dispatcher codeunit builds notification emails and manages notification entry routing to users."
         }
       ]
     },
@@ -22389,23 +22491,22 @@
     },
     "object/codeunit/1542": {
       "kind": "object",
-      "hash": "4cfb013ebdca97140d5f83aafac78b45e0493d66ff707838f81010cffd388b7f",
-      "at": "2026-11-30T14:57:32.480Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-walkthrough-workflow-events-responses",
-          "reason": "Workflow Webhook Responses implements workflow response handlers"
-        }
-      ]
+      "hash": "1e89f919dde693078a1a54c4fa26da5146e07119ade9c01d6b8ee056eb527853",
+      "at": "2026-12-28T01:06:47.939Z",
+      "picks": []
     },
     "object/codeunit/1543": {
       "kind": "object",
-      "hash": "8e2c387a04c858ed5e1042f1fc0f3fdd51bb2762d2df069cad3636447df3cbe0",
-      "at": "2026-11-30T14:57:32.480Z",
+      "hash": "867114b1ec30205c09634f827c852cb573bfbc6aad65423c4e1ca1bc0f448af4",
+      "at": "2026-12-28T01:06:47.939Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/across-how-use-approval-workflows",
-          "reason": "Workflow Webhook Management handles workflow approval request processing and delegation"
+          "reason": "Workflow webhook management enables approval requests and task approvals through workflows."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-task-scheduler",
+          "reason": "Codeunit includes task scheduler event for checking allowed background scheduling."
         }
       ]
     },
@@ -22428,12 +22529,12 @@
     },
     "object/codeunit/1563": {
       "kind": "object",
-      "hash": "5eaddc8cbe5b3ff5bc3c6b6b4832eff6baf8355768b8882ca780c20d78af2897",
-      "at": "2026-11-30T14:57:33.870Z",
+      "hash": "81ec1efc887eca69b1e94ebb87ec69d884fa2c5ad21f68f62e66c28981a9eeb4",
+      "at": "2026-12-28T01:06:47.939Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/powerplatform/power-automate-setup",
-          "reason": "Controls access to Power Automate features through privacy notice permissions and agreements."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-event-types",
+          "reason": "Privacy notice codeunit publishes events for registration and display of privacy notifications."
         }
       ]
     },
@@ -22585,6 +22686,17 @@
         }
       ]
     },
+    "object/codeunit/1764": {
+      "kind": "object",
+      "hash": "250cf65fc18adfd3858d0bf28ed1b42dfaf513628100f43f9b77adf9ee331522",
+      "at": "2026-12-28T01:06:47.939Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/deleted-objects-25w1",
+          "reason": "Data classification codeunit relates to inventory objects affected by version 26 deletions."
+        }
+      ]
+    },
     "object/codeunit/1765": {
       "kind": "object",
       "hash": "7ece62a03745c03aa9ac89656359e75716b0f5f82bf0796848406c15b742c4fc",
@@ -22683,12 +22795,12 @@
     },
     "object/codeunit/1802": {
       "kind": "object",
-      "hash": "0e79b6d2d4f7f41eeb2b43c918415315f5540969fb3fd86c98fcb9c082e2f406",
-      "at": "2026-11-30T14:57:34.582Z",
+      "hash": "6c0d46430ffbc755e5c3a7b5000cc893b9de22986b0f73ff97976f35450d28e3",
+      "at": "2026-12-28T01:06:47.939Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-skip-api-data-upgrade",
-          "reason": "Documents skipping data upgrade notifications during cloud migration"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-to-microsoft-base-app-v18",
+          "reason": "Data migration notifier manages notifications during application upgrades and data migration."
         }
       ]
     },

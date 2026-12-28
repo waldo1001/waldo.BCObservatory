@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -83,7 +83,6 @@ links:
   localizations: []
   videos:
     - video/q-udoJPGUKE
-    - video/s3d9vW6tuT8
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241
   guidelines: []
@@ -113,7 +112,7 @@ children: []
 coverage:
   learn: 7
   code: 0
-  video: 2
+  video: 1
   blog: 1
   guideline: 0
 bc_forms: []
@@ -178,6 +177,5 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15633 [Main]-Slice 638116: [Expense Agent][VENDOR] Adding interim approver to the workflow (January '27)](../../../../changes/bcapps/15633.md) (code change): "Adding interim approver to the workflow"
 - [Expense Agent just got half as expensive, and you can now try it for free](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241.md) (community post): "Free trial of 50 expenses allows full workflow evaluation"
 - [Introducing: Web App for Expense Agent (2026 release wave 1)](../../../../videos/q-udoJPGUKE.md) (video): "Web App for Expense Agent; AI Receipt Extraction"
-- [What's new in Expense Agent: Use Travel Request (2026 release wave 2)](../../../../videos/s3d9vW6tuT8.md) (video): "Travel Request; Travel Request Line Items; Expense Ledger Entries"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

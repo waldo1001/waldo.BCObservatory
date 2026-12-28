@@ -2,17 +2,17 @@
 id: topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions/business-central-2022-release-wave-2
 type: topic
 title: Business Central 2022 release wave 2
-summary: Upgrade guidance for on-premises Business Central 2022 release wave 2 (version 21). It covers technical upgrades from versions 14, 15-20, 18/19 and 20, C/AL to AL conversion, moving tables between extensions, permission sets, reports, cumulative update installation, and the upgrade compatibility matrix.
+summary: Upgrade guidance for on-premises Business Central 2022 release wave 2 (version 21). It covers technical upgrades from versions 14, 18/19 and 20, System and Base Application upgrades from versions 15-20, unmodified and customized C/AL paths from version 14, C/AL to AL conversion, moving tables between extensions, permission sets, reports, cumulative update installation, the India data migration toolkit, and the upgrade compatibility matrix.
 tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-28T01:08:52.527Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -186,9 +186,9 @@ narrative: generated
 
 # Business Central 2022 release wave 2
 
-> Upgrade guidance for on-premises Business Central 2022 release wave 2 (version 21). It covers technical upgrades from versions 14, 15-20, 18/19 and 20, C/AL to AL conversion, moving tables between extensions, permission sets, reports, cumulative update installation, and the upgrade compatibility matrix.
+> Upgrade guidance for on-premises Business Central 2022 release wave 2 (version 21). It covers technical upgrades from versions 14, 18/19 and 20, System and Base Application upgrades from versions 15-20, unmodified and customized C/AL paths from version 14, C/AL to AL conversion, moving tables between extensions, permission sets, reports, cumulative update installation, the India data migration toolkit, and the upgrade compatibility matrix.
 
-Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2022 release wave 2 · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2022 release wave 2 · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 

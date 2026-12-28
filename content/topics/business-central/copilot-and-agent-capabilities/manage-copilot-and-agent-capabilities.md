@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -69,13 +69,20 @@ links:
     - topic/business-central/copilot-and-agent-capabilities
   localizations: []
   videos:
+    - video/0h8QBNmeORQ
+    - video/1IIlArcHpOY
+    - video/2uXVammbab0
+    - video/9cOdjHU15rE
     - video/DRUr4byy8xQ
-    - video/jWqjDTbqjeE
-    - video/K0i5rvqPC_o
+    - video/j5ULVClJaKU
     - video/UQmuMPRlHek
+    - video/xJ8gYzvWnTI
+    - video/ygtO_oUPil4
   posts:
-    - post/bertverbeek-nl/1263
+    - post/demiliani-com/13755
+    - post/demiliani-com/15935
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-45-hide-agents-icon--83847372e0
+    - post/thinkaboutit-be/8062
     - post/yzhums-com/67462
     - post/yzhums-com/68482
     - post/yzhums-com/72431
@@ -105,8 +112,8 @@ children: []
 coverage:
   learn: 5
   code: 3
-  video: 4
-  blog: 7
+  video: 9
+  blog: 9
   guideline: 0
 bc_forms:
   - 7771
@@ -166,17 +173,24 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15380 Show readable troubleshooting report conversations](../../../changes/bcapps/15380.md) (code change): "Troubleshooting Session card now displays saved AI conversations as readable text with questions, answers"
 - [#15699 Fix AI consumption navigation, totals and permission coverage](../../../changes/bcapps/15699.md) (code change): "AI Consumption page and both agent-consumption pages"
 - [#8967 Ability to archive agents](../../../changes/bcapps/8967.md) (code change): "Agents can now be archived by admins from the Agent List"
-- [Agents in Business Central – part 4 – troubleshooting](../../../posts/bertverbeek-nl/1263.md) (community post): "troubleshoot Business Central agents when they don't behave as expected"
+- [Dynamics 365 Business Central agents: announcing new updates.](../../../posts/demiliani-com/13755.md) (community post): "GPT-5.3-chat becomes the default Copilot model, rolling out gradually"
+- [Dynamics 365 Business Central (and friends): where does your Copilot prompt go?](../../../posts/demiliani-com/15935.md) (community post): "The Allow data movement toggle appears only when Business Central environment location differs"
 - [BC Friday Tips #45 Hide Agents Icon](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-45-hide-agents-icon--83847372e0.md) (community post): "You can hide the Agents icon by going to Copilot & agent capabilities and deactivating Agents"
+- [Quick Tip: What’s in Business Central Update 28.4](../../../posts/thinkaboutit-be/8062.md) (community post): "Payables Agent known senders to skip redundant email classification"
 - [Business Central 2025 wave 2 (BC27): Understand how each Copilot and agent capability is billed (Billing Type)](../../../posts/yzhums-com/67462.md) (community post): "Billing Type column on the Copilot and Agent Capabilities page"
 - [Dynamics 365 Business Central: How to hide the Sales Order Agent and Payables Agent icons in the upper right corner](../../../posts/yzhums-com/68482.md) (community post): "Deactivate agents through the Copilot & agent capabilities page"
 - [Dynamics 365 Business Central: How to monitor User AI Consumption Data within BC (Agent consumption overview)](../../../posts/yzhums-com/72431.md) (community post): "track Copilot Credit consumption directly within the application"
 - [Business Central 2026 release wave 1 (BC28): Copilot and agent data movement across geographies](../../../posts/yzhums-com/74703.md) (community post): "controls for managing Copilot and agent data movement across Azure geographies"
 - [Dynamics 365 Business Central: How to turn off feedback on AI-generated content](../../../posts/yzhums-com/76396.md) (community post): "Administrators can disable Copilot feedback controls in Business Central"
-- [Getting Started With Agents: Agent Access Control - Permissions and Profiles (2025)](../../../videos/DRUr4byy8xQ.md) (video): "Agent access control; permissions; profiles; Sales Order Agent"
-- [Introducing: Envision, Design and Code Business Central Agents](../../../videos/jWqjDTbqjeE.md) (video): "Agent Security and Access Control; Agent App Distribution; Agent Designer in Web Client"
-- [What's New: Troubleshooting Business Central Agents](../../../videos/K0i5rvqPC_o.md) (video): "agent troubleshooting; agent decision-making; agent logging; instructions; tools"
+- [Microsoft Sizzle: Business Central Agents In Action](../../../videos/0h8QBNmeORQ.md) (video): "workflow automation; agentic ai; order processing; invoice classification"
+- [What's New: Working with Instructions for Agents in Business Central](../../../videos/1IIlArcHpOY.md) (video): "Agent Instructions Framework; Accounts Receivable Agent; task execution"
+- [What's New: Chat with Copilot (2025 release wave 1)](../../../videos/2uXVammbab0.md) (video): "citations; permissions; Copilot and Agent Capabilities page"
+- [#BCTalent and AI: A Learner’s Guide](../../../videos/9cOdjHU15rE.md) (video): "prompt engineering; Copilot Studio integration; multiple AI copilot features"
+- [Getting Started With Agents: Agent Access Control - Permissions and Profiles (2025)](../../../videos/DRUr4byy8xQ.md) (video): "Sales Order Agent; Agent Permission Sets; Agent User Management"
+- [Introducing: Chat with Copilot ( 2024 release wave 1)](../../../videos/j5ULVClJaKU.md) (video): "Chat with Copilot; Record finding capability; Conversational query refinement"
 - [What's New: Setting Up Copilot in Business Central - Tips for Admins (2024 release wave 2)](../../../videos/UQmuMPRlHek.md) (video): "copilot setup; ai capabilities; data governance; azure openai"
+- [What's New: Business Central User Experience and Productivity (2026 release wave 1)](../../../videos/xJ8gYzvWnTI.md) (video): "agent tasks management; custom agents capability"
+- [Copilot Managing Complaints by Trimit](../../../videos/ygtO_oUPil4.md) (video): "Copilot Managing Complaints; complaint management; email processing"
 
 ## Business Central pages and reports
 

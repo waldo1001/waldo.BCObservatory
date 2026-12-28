@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-05T00:55:56.315Z"
+  at: "2026-12-28T00:55:41.872Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: d4fd841831f47a321d744742a13e4c25ee8c73c03052544727c770bbbfc17b53
+  input_hash: c43fe84da0124f30a09a9f460c27bfaab6c37cd28dbf6f2e381f9a8788ff3444
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/PayablesAgent/app/Flows/Execution/AgentWorkspace/PayablesAgentProfile.Profile.al
+    url: https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/PayablesAgent/app/Flows/Execution/AgentWorkspace/PayablesAgentProfile.Profile.al
     title: src/Apps/W1/PayablesAgent/app/Flows/Execution/AgentWorkspace/PayablesAgentProfile.Profile.al (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -83,7 +83,7 @@ relations:
 
 > Profile "Payables Agent Profile" in PayablesAgent (Microsoft.Agent.PayablesAgent). Introduced in BC30.
 
-PayablesAgent · Microsoft.Agent.PayablesAgent · BC30 · [source at f53bb0f1](https://github.com/microsoft/BCApps/blob/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/PayablesAgent/app/Flows/Execution/AgentWorkspace/PayablesAgentProfile.Profile.al) · facts from BC30
+PayablesAgent · Microsoft.Agent.PayablesAgent · BC30 · [source at 37d70ff7](https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/PayablesAgent/app/Flows/Execution/AgentWorkspace/PayablesAgentProfile.Profile.al) · facts from BC30
 
 ## Properties
 

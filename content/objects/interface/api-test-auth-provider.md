@@ -19,16 +19,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T17:15:05.090Z"
+  at: "2026-12-28T00:55:41.872Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 53109123de293b271a2c6dfc6ca475b45ebfc947f30b5d7bf6d9568c211f09c4
+  input_hash: 586e7011aacd0ea17016072c5c9213e952e94c2a67702c2d19ac641f3a26312a
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Layers/W1/Tests/TestLibraries/APITestAuthProvider.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Layers/W1/Tests/TestLibraries/APITestAuthProvider.Interface.al
     title: src/Layers/W1/Tests/TestLibraries/APITestAuthProvider.Interface.al (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -67,13 +67,13 @@ counts:
 
 > Interface "API Test Auth Provider" in Tests-TestLibraries: Microsoft test code, test support. Introduced in BC30.
 
-Tests-TestLibraries · BC30 · [source at f53bb0f1](https://github.com/microsoft/BCApps/blob/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Layers/W1/Tests/TestLibraries/APITestAuthProvider.Interface.al) · facts from BC30
+Tests-TestLibraries · BC30 · [source at 37d70ff7](https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Layers/W1/Tests/TestLibraries/APITestAuthProvider.Interface.al) · facts from BC30
 
 Test code, not product code: part of Microsoft's own test apps, listed here so a question about a test or a library helper finds it. Procedure bodies are not stored here (D10); the line links open the source on GitHub.
 
 ## Procedures
 
-- `ConfigureAuthentication(var Authentication: Codeunit "API Test Auth Context")` ([line 17](https://github.com/microsoft/BCApps/blob/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Layers/W1/Tests/TestLibraries/APITestAuthProvider.Interface.al#L17))
+- `ConfigureAuthentication(var Authentication: Codeunit "API Test Auth Context")` ([line 17](https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Layers/W1/Tests/TestLibraries/APITestAuthProvider.Interface.al#L17))
 
 ## Across versions
 

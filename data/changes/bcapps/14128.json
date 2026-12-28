@@ -193,8 +193,19 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/ExpReportChangeLogAPI.Page.al",
+        "status": "added",
+        "key": "page/7142",
+        "type": "page",
+        "id": 7142,
+        "name": "Exp. Report Change Log API",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/7142"
+      },
       {
         "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/ExpenseReportsAPI.Page.al",
         "status": "modified",
@@ -229,6 +240,17 @@
         "page": "page/6980"
       },
       {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/ExpenseReport/Codeunits/ExpReportChangeLogMgt.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/6927",
+        "type": "codeunit",
+        "id": 6927,
+        "name": "Exp. Report Change Log Mgt.",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "codeunit/6927"
+      },
+      {
         "path": "src/Apps/W1/ExpenseAgent/app/src/ExpenseReport/Codeunits/ExpenseReportPost.Codeunit.al",
         "status": "modified",
         "key": "codeunit/6987",
@@ -238,6 +260,17 @@
         "app": "ExpenseAgent",
         "cc": "w1",
         "page": "codeunit/6987"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/ExpenseReport/Pages/ExpReportChangeLogEntries.Page.al",
+        "status": "added",
+        "key": "page/7146",
+        "type": "page",
+        "id": 7146,
+        "name": "Exp. Report Change Log Entries",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "page/7146"
       },
       {
         "path": "src/Apps/W1/ExpenseAgent/app/src/ExpenseReport/Pages/ExpenseReport.Page.al",
@@ -282,6 +315,17 @@
         "app": "ExpenseAgent",
         "cc": "w1",
         "page": "page/6993"
+      },
+      {
+        "path": "src/Apps/W1/ExpenseAgent/app/src/ExpenseReport/Tables/ExpReportChangeLogEntry.Table.al",
+        "status": "added",
+        "key": "table/6944",
+        "type": "table",
+        "id": 6944,
+        "name": "Exp. Report Change Log Entry",
+        "app": "ExpenseAgent",
+        "cc": "w1",
+        "page": "table/6944"
       },
       {
         "path": "src/Apps/W1/ExpenseAgent/app/src/ExpenseReport/Tables/ExpenseReportHeader.Table.al",
@@ -383,28 +427,7 @@
         "page": "codeunit/6950"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/APIs/ExpReportChangeLogAPI.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/ExpenseReport/Codeunits/ExpReportChangeLogMgt.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/ExpenseReport/Pages/ExpReportChangeLogEntries.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ExpenseAgent/app/src/ExpenseReport/Tables/ExpReportChangeLogEntry.Table.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "copilot"

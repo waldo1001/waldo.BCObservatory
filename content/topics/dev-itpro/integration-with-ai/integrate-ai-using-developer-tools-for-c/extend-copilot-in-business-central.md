@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:18:27.474Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -135,10 +135,8 @@ links:
     - topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central/test-copilot-capability-in-al
   localizations: []
   videos:
-    - video/jdevJbGgB-k
     - video/NE7NIjpkX3c
     - video/qP0id91bIlA
-    - video/UgagVZVKCso
   posts:
     - post/thinkaboutit-be/8204
     - post/thinkaboutit-be/8348
@@ -157,7 +155,7 @@ children:
 coverage:
   learn: 15
   code: 0
-  video: 4
+  video: 2
   blog: 2
   guideline: 0
 bc_forms: []
@@ -206,9 +204,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#229 Knowledge: Community Copilot domain (System.AI features) and review skill](../../../../changes/bcquality/229.md) (code change): "Community Copilot domain covering System.AI module best practices like capability registration"
 - [Quick Tip: What’s in Business Central Update 28.5?](../../../../posts/thinkaboutit-be/8204.md) (community post): "Microsoft-managed Azure OpenAI resources for Copilot extensions"
 - [Directions EMEA 2026, Day 1: Copilot Moves from Answers to Actions](../../../../posts/thinkaboutit-be/8348.md) (community post): "Edit with Copilot, which lets users create, update and delete Business Central records"
-- [Business Central Under the Hood episode 1: Developing AI in Business Central](../../../../videos/jdevJbGgB-k.md) (video): "Few-shot learning prompting technique; Chain of Thought prompting; Function calling"
 - [What's New: Prepare Your Copilot Extension - Practical Considerations (2025 release wave 1)](../../../../videos/NE7NIjpkX3c.md) (video): "Copilot Extension Cloud Deployment; Prompt Engineering Guidelines; Model Version Variations"
 - [What's New: Designing Generative AI Experiences (2024 Release Wave 1)](../../../../videos/qP0id91bIlA.md) (video): "Designing Generative AI Experiences; prompt dialogue"
-- [Business Central Partner Learnings from the Red Carpet Copilot Program](../../../../videos/UgagVZVKCso.md) (video): "copilot development; prompt engineering; testing and validation"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

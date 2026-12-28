@@ -214,7 +214,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/Apps/W1/AuditFileExport/app/src/ExportEngine/AuditFileExportMgt.Codeunit.al",
@@ -237,6 +237,28 @@
         "app": "SAF-T",
         "cc": "w1",
         "page": "codeunit/5285"
+      },
+      {
+        "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/ExportOptionsSAFT.Interface.al",
+        "status": "added",
+        "key": "interface/exportoptionssaft",
+        "type": "interface",
+        "id": null,
+        "name": "ExportOptionsSAFT",
+        "app": "SAF-T",
+        "cc": "w1",
+        "page": "interface/exportoptionssaft"
+      },
+      {
+        "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/GLEntryAccountSAFT.Query.al",
+        "status": "added",
+        "key": "query/5287",
+        "type": "query",
+        "id": 5287,
+        "name": "G/L Entry Account SAF-T",
+        "app": "SAF-T",
+        "cc": "w1",
+        "page": "query/5287"
       },
       {
         "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/GenerateFileSAFT.Codeunit.al",
@@ -327,6 +349,28 @@
         "page": "enum/5280"
       },
       {
+        "path": "src/Apps/W1/SAFTModificationDK/app/src/AuditFileExportSetupDK.PageExt.al",
+        "status": "added",
+        "key": "pageextension/13688",
+        "type": "pageextension",
+        "id": 13688,
+        "name": "Audit File Export Setup DK",
+        "app": "SAFTModificationDK",
+        "cc": "w1",
+        "page": "pageextension/13688"
+      },
+      {
+        "path": "src/Apps/W1/SAFTModificationDK/app/src/AuditFileExportSetupDK.TableExt.al",
+        "status": "added",
+        "key": "tableextension/13687",
+        "type": "tableextension",
+        "id": 13687,
+        "name": "Audit File Export Setup DK",
+        "app": "SAFTModificationDK",
+        "cc": "w1",
+        "page": "tableextension/13687"
+      },
+      {
         "path": "src/Apps/W1/SAFTModificationDK/app/src/DataCheckSAFTDK.Codeunit.al",
         "status": "modified",
         "key": "codeunit/13697",
@@ -371,28 +415,7 @@
         "page": "codeunit/13689"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/ExportOptionsSAFT.Interface.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/SAF-T/app/src/ExportEngineSAFT/GLEntryAccountSAFT.Query.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/SAFTModificationDK/app/src/AuditFileExportSetupDK.PageExt.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/SAFTModificationDK/app/src/AuditFileExportSetupDK.TableExt.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "finance",

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.203Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -58,7 +58,8 @@ links:
   localizations: []
   videos:
     - video/7SSNcUMFtCw
-  posts: []
+  posts:
+    - post/jeremyvyska-com/1289
   guidelines: []
 learn_toc_path:
   - Responsible AI
@@ -69,7 +70,7 @@ coverage:
   learn: 4
   code: 0
   video: 1
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: f00a53dec064a6cf7d94c56f8e42b2ead38b97d66a09f079b7acc323527b9ceb
@@ -111,6 +112,7 @@ Start with the note that matches the feature you build or use.
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [Before I begin… Ethics Moment](../../posts/jeremyvyska-com/1289.md) (community post): "ai ethics; responsible ai; data consent; environmental impact; creative workers"
 - [What's New: Business Central AI Resources (2025 release wave 1)](../../videos/7SSNcUMFtCw.md) (video): "data privacy; billing; responsible ai; data residency control"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

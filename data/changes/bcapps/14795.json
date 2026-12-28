@@ -125,7 +125,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/Apps/W1/AgentDesignExperience/app/InstructionEditor/AgentInstructionEditor.Page.al",
@@ -205,6 +205,17 @@
         "page": "page/4300"
       },
       {
+        "path": "src/System Application/App/Agent/Monetization/AgentAIConsumption.Page.al",
+        "status": "added",
+        "key": "page/4302",
+        "type": "page",
+        "id": 4302,
+        "name": "Agent AI Consumption",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/4302"
+      },
+      {
         "path": "src/System Application/App/Agent/Monetization/AgentConsumptionOverview.Codeunit.al",
         "status": "modified",
         "key": "codeunit/4333",
@@ -228,11 +239,6 @@
       }
     ],
     "unjoined": [
-      {
-        "path": "src/System Application/App/Agent/Monetization/AgentAIConsumption.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
       {
         "path": "src/System Application/App/DotNet Aliases/src/dotnet.al",
         "status": "modified",

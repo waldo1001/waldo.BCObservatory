@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -90,7 +90,8 @@ links:
     - video/StIVhsnOHWY
     - video/VjYMhjjc3uw
     - video/YSDfDjrMUb0
-  posts: []
+  posts:
+    - post/gerardorenteria-blog/11616
   guidelines: []
   changes:
     - change/bcapps/10034
@@ -174,7 +175,7 @@ coverage:
   learn: 4
   code: 16
   video: 16
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 30100
@@ -307,6 +308,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9772 [PA][Pioneer]: Numeric line fields mis-extracted (discount, quantity, unit of measure)](../../../changes/bcapps/9772.md) (code change): "E-Document importer now preserves zero quantities instead of forcing them to 1"
 - [#9860 [Bug]: [DE] XRechnung/ZUGFeRD - Item Charge lines exported without a valid unit of measure code (BR-CL-23 / BR-23 on BT-130)](../../../changes/bcapps/9860.md) (code change): "Item charge lines are now correctly exported as allowances or charges in XRechnung and ZUGFeRD"
 - [#9952 Show address lines 1-3 in address lookup display text](../../../changes/bcapps/9952.md) (code change): "address lookup modal for Ideal Postcodes now displays address lines"
+- [What’s new and planned Business Central 2025 Wave 2 – v27🔔](../../../posts/gerardorenteria-blog/11616.md) (community post): "Shopify and Dynamics 365 Field Service integrations are strengthened"
 - [What's New in Shopify Connector: Troubleshoot export issues -skipped records page (2025)](../../../videos/5Qfc7r618OM.md) (video): "Shopify skipped records page; Logging mode field for Shopify connector; Show record functionality in skipped records page"
 - [What's New: Product Information Management in Shopify Connector (2026 release wave 1)](../../../videos/6vHJQggN4F4.md) (video): "Item Variant Image Export to Shopify; Item Attributes for Shopify Options; Custom Product Collections"
 - [What's New: Shopify Connector (2024 release wave 2) in 2 minutes](../../../videos/AR2FiD64wbw.md) (video): "Meta Fields Import/Export; Language Translation Synchronization; Company Catalogs Pricing Sync"

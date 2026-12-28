@@ -21,7 +21,7 @@ review:
   at: "2026-10-07T22:59:01.473Z"
   flags: []
 generated:
-  at: "2026-12-03T01:04:45.865Z"
+  at: "2026-12-28T01:04:47.603Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -89,7 +89,8 @@ links:
   objects:
     - object/table/18
     - object/page/9305
-  features: []
+  features:
+    - feature/573362
   topics: []
   localizations: []
   videos: []
@@ -182,10 +183,12 @@ features:
     verified: false
     status_source: video
   - name: Copilot analysis assist
-    status: unclear
+    status: preview
     t: 45
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573362"
 objects_mentioned:
   - page Sales line
   - table Customer
@@ -254,7 +257,9 @@ The video also shows opening an analysis mode view in Excel, including related c
 | Add columns from related tables in analysis mode | announced, demoed | [1:21](https://www.youtube.com/watch?v=Rh1AFX9A1x4&t=81s) | "this is coming this release but it's also coming in a minor so you will have to wait a bit more" ([1:41](https://www.youtube.com/watch?v=Rh1AFX9A1x4&t=101s)) |
 | Open analysis mode data in Excel | status not stated, demoed | [8:51](https://www.youtube.com/watch?v=Rh1AFX9A1x4&t=531s) |  |
 | AL get URL method parameter for analysis layout | status not stated, demoed | [10:33](https://www.youtube.com/watch?v=Rh1AFX9A1x4&t=633s) |  |
-| Copilot analysis assist | status not stated | [0:45](https://www.youtube.com/watch?v=Rh1AFX9A1x4&t=45s) |  |
+| Copilot analysis assist | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)) | [0:45](https://www.youtube.com/watch?v=Rh1AFX9A1x4&t=45s) |  |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

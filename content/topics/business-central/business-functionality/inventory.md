@@ -12,7 +12,7 @@ review:
   at: "2026-12-02T01:08:55.426Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -665,7 +665,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9961 [Extensibility Request] issue 30381: expose page sender to filter subscribers](../../../changes/bcapps/9961.md) (code change): "Extensions can now receive the page sender parameter in the OnRefreshPageOnAfterSetItemFilters event"
 - [Dynamics 365 Business Central 2025 Wave 1 (26.x): real values to upgrade](../../../posts/duiliotacconi-com/1457.md) (community post): "introduces a less-locking inventory posting engine and optimizes FlowField calculations on pages"
 - [Define Item Attributes for Item Variants](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7926273720702299683--6e71f1cc73.md) (community post): "Define Item Attributes for Item Variants"
-- [Copilot Inventory Queries](../../../posts/olofsimren-com/3585.md) (community post): "answer natural language inventory questions in Business Central, such as reorder points"
+- [Copilot Inventory Queries](../../../posts/olofsimren-com/3585.md) (community post): "answer natural language inventory questions in Business Central"
 - [Dynamics 365 Business Central: How to merge multiple lots (Lot No.) into one](../../../posts/yzhums-com/73895.md) (community post): "Item Reclassification Journal to merge lot numbers by updating"
 - [Dynamics 365 Business Central: How to create a new item from a picture/image (Out-of-the-Box)](../../../posts/yzhums-com/74106.md) (community post): "New from picture action, found under the arrow next to New on the Items page"
 - [Dynamics 365 Business Central: How to add Item Attributes Factbox (9110, ListPart) to Item Ledger Entries page](../../../posts/yzhums-com/74476.md) (community post): "Item attributes allow businesses to assign and search items"

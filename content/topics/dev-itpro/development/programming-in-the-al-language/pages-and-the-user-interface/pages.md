@@ -12,7 +12,7 @@ review:
   at: "2026-12-25T00:47:21.260Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -299,6 +299,7 @@ links:
     - post/demiliani-com/12439
     - post/demiliani-com/12623
     - post/gerardorenteria-blog/14993
+    - post/gerardorenteria-blog/15725
     - post/yzhums-com/25134
     - post/yzhums-com/63922
     - post/yzhums-com/65156
@@ -332,7 +333,7 @@ coverage:
   learn: 33
   code: 0
   video: 1
-  blog: 17
+  blog: 18
   guideline: 0
 bc_forms: []
 member_hash: 181f7afb514c5280b30dcfe6b295f39a7433117d6ea6eddd11fd76cbbb17916a
@@ -439,6 +440,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: controlling the Summary system part.](../../../../../posts/demiliani-com/12439.md) (community post): "Developers can control the Summary part using the DefaultSummaryPart identifier on Card, Document, and ListPlus pages"
 - [Dynamics 365 Business Central: previewing PDF files in web client using the new ExtendedDataType = Document.](../../../../../posts/demiliani-com/12623.md) (community post): "New Document ExtendedDataType available in v27 for Media and MediaSet fields"
 - [🧭 Page Explorer for Business Central: everything a page hides, in plain sight](../../../../../posts/gerardorenteria-blog/14993.md) (community post): "It uses the native Page Summary Provider codeunit to parse page metadata"
+- [👀 Watch List: the fields you check every day, one click away](../../../../../posts/gerardorenteria-blog/15725.md) (community post): "view their current values in a list, Role Center part, or factbox"
 - [Dynamics 365 Business Central: How to note the records that the user has selected on the Subpage/Lines (Page.SetSelectionFilter in part)](../../../../../posts/yzhums-com/25134.md) (community post): "Page.SetSelectionFilter gets user-selected records and applies a 'marked only' filter"
 - [Dynamics 365 Business Central: How to use Page.SetSelectionFilter Method in temporary records](../../../../../posts/yzhums-com/63922.md) (community post): "Page.SetSelectionFilter marks user-selected records but doesn't work directly with temporary records"
 - [Dynamics 365 Business Central: How to change Zero (0) of Flowfield field to Dash (-) on the page](../../../../../posts/yzhums-com/65156.md) (community post): "BlankZero property set to true hides zero values and displays them as blank or dash"

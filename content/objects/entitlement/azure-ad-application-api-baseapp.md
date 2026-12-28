@@ -2,7 +2,7 @@
 id: object/entitlement/azure-ad-application-api-baseapp
 type: object
 title: Entitlement "Azure AD Application Api BaseApp"
-summary: Entitlement "Azure AD Application Api BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
+summary: Entitlement "Azure AD Application Api BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30, changed in BC30.
 tier: official
 language: en
 tags:
@@ -10,7 +10,7 @@ tags:
   - base application
 versions:
   introduced: null
-  last_changed: null
+  last_changed: "30"
   deprecated: null
 review:
   state: derived
@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:55:31.519Z"
+  at: "2026-12-28T00:55:41.872Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 0610d4c8e7863ee2c505b0094c95df67f13be911d23988e9cdc6a6d41cdcb972
+  input_hash: ce01e7a299a1a41790f0aa35b18f462bd787d43012fc6de3b4a7dcf889293e0c
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Layers/W1/BaseApp/Entitlements/AzureADApplicationApiBaseApp.Entitlement.al
@@ -58,7 +58,8 @@ present_in:
   - "28"
   - "29"
   - "30"
-changed_in: []
+changed_in:
+  - "30"
 source_major: "29"
 obsolete: null
 countries: []
@@ -81,7 +82,7 @@ relations:
 
 # Entitlement "Azure AD Application Api BaseApp"
 
-> Entitlement "Azure AD Application Api BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
+> Entitlement "Azure AD Application Api BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30, changed in BC30.
 
 Base Application · System.Security.AccessControl · BC23-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Layers/W1/BaseApp/Entitlements/AzureADApplicationApiBaseApp.Entitlement.al) · facts from BC29
 
@@ -92,7 +93,7 @@ Base Application · System.Security.AccessControl · BC23-30 · [source at 0a758
 ## Across versions
 
 - Present in: BC23-30
-- Changed (declaration) in: none
+- Changed (declaration) in: BC30
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

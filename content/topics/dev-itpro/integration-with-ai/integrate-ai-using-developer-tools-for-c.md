@@ -12,7 +12,7 @@ review:
   at: "2026-12-26T00:41:09.092Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -206,9 +206,12 @@ links:
   videos:
     - video/06vgkq2EXmA
     - video/7SSNcUMFtCw
-    - video/jdevJbGgB-k
+    - video/c91E6IykUnk
+    - video/FUtePZVZLKs
+    - video/GlY_e-jH0V0
     - video/lNASlydCidI
-    - video/RfHVHa_Qiqk
+    - video/sv1utmneaXA
+    - video/UgagVZVKCso
     - video/ytYKvn2MiGs
   posts:
     - post/aardvarklabs-blog/1609
@@ -217,10 +220,10 @@ links:
     - post/aardvarklabs-blog/2467
     - post/aardvarklabs-blog/2663
     - post/aardvarklabs-blog/2759
+    - post/aardvarklabs-blog/2965
     - post/demiliani-com/13611
     - post/katson-com/5556
-    - post/olofsimren-com/3585
-    - post/olofsimren-com/3630
+    - post/thinkaboutit-be/8170
   guidelines: []
   changes:
     - change/al-go/2402
@@ -242,7 +245,7 @@ children:
 coverage:
   learn: 24
   code: 0
-  video: 6
+  video: 9
   blog: 10
   guideline: 0
 bc_forms: []
@@ -311,15 +314,18 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Enhancing Business Central with Address Validation AI](../../../posts/aardvarklabs-blog/2467.md) (community post): "Address validation using Azure OpenAI compares user-entered addresses against existing Business Central address records"
 - [Azure OpenAI in Business Central AL: Managed vs Unmanaged](../../../posts/aardvarklabs-blog/2663.md) (community post): "SetAuthorization uses your own Azure OpenAI deployment, which gives you control"
 - [Using CoPilot to Upgrade Service Notes for Invoices in Business Central AL](../../../posts/aardvarklabs-blog/2759.md) (community post): "automatically upgrade raw service technician notes into professional customer-facing text for invoices"
+- [Step-by-Step Guide to AI Campaigns in Business Central](../../../posts/aardvarklabs-blog/2965.md) (community post): "Uses two sequential AI agents: one for grounded search to find postal codes"
 - [From Chat Completions to Responses API: why Azure OpenAI’s new paradigm changes everything.](../../../posts/demiliani-com/13611.md) (community post): "Azure OpenAI's Responses API replaces Chat Completions as the recommended approach for new AI projects"
 - [Copilots & Agents for BC #3: The Agenda Won’t Build Itself](../../../posts/katson-com/5556.md) (community post): "AI Development Toolkit provides direct access to tables and code"
-- [Copilot Inventory Queries](../../../posts/olofsimren-com/3585.md) (community post): "Built with the Copilot capability tools Microsoft provides for AL"
-- [Copilot in Planning Parameter Worksheet](../../../posts/olofsimren-com/3630.md) (community post): "uses Copilot powered by Azure OpenAI to suggest inventory planning parameters"
+- [Plan, Custom Agents, and Session Target: What Actually Changed in Copilot Chat](../../../posts/thinkaboutit-be/8170.md) (community post): "For AL work, Copilot or Local harnesses are recommended as they understand Business Central workspace context"
 - [Business Central Under the Hood episode 4: How we built Copilot Chat in Business Central](../../../videos/06vgkq2EXmA.md) (video): "prompt engineering; ai architecture; intent detection; data grounding"
 - [What's New: Business Central AI Resources (2025 release wave 1)](../../../videos/7SSNcUMFtCw.md) (video): "ai resources; copilot; azure openai; content safety; developer tools"
-- [Business Central Under the Hood episode 1: Developing AI in Business Central](../../../videos/jdevJbGgB-k.md) (video): "Marketing text generation; Chat Copilot for Business Central; AI developer toolkit"
+- [Episode 519: The Last Frontier: Can AI Finally Conquer BC Report Layouts?](../../../videos/c91E6IykUnk.md) (video): "AI-assisted development; workflow consistency; al development; multi-agent workflows"
+- [AI consuming AI output. #businesscentral #bc #msdyn365bc](../../../videos/FUtePZVZLKs.md) (video): "AI consuming AI output; documentation generation; extension development"
+- [Urgency without Direction is a problem with AI. Use it with purpose.](../../../videos/GlY_e-jH0V0.md) (video): "Copilot adoption; ai usage; Copilot instructions; Copilot skills"
 - [What's New: Designing and Developing Generative AI Experiences for Your Apps (2023 Release Wave 2)](../../../videos/lNASlydCidI.md) (video): "Generative AI Developer Toolkit; Prompt Dialogue Page Type; System Actions for Generate"
-- [Business Central Under the Hood episode 8: AI Small Language Models and Fine-tuning](../../../videos/RfHVHa_Qiqk.md) (video): "small language models; fine-tuning; model distillation; phi models"
+- [Introducing: Extending Copilot Chat with Your App's Documentation (2025 release wave 2)](../../../videos/sv1utmneaXA.md) (video): "Extending Copilot Chat with Your App's Documentation; app.json configuration"
+- [Business Central Partner Learnings from the Red Carpet Copilot Program](../../../videos/UgagVZVKCso.md) (video): "copilot development; prompt engineering; testing and validation"
 - [What's New: Extending Copilot Using AL Code (2024 Release Wave 1)](../../../videos/ytYKvn2MiGs.md) (video): "extending copilot using al code; function calling"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

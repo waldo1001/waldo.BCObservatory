@@ -12,7 +12,7 @@ review:
   at: "2026-10-06T15:20:37.921Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -73,7 +73,9 @@ links:
   topics:
     - topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c/extend-copilot-in-business-central
   localizations: []
-  videos: []
+  videos:
+    - video/UgagVZVKCso
+    - video/V4zCPAsYi_Y
   posts: []
   guidelines: []
   changes:
@@ -89,7 +91,7 @@ children: []
 coverage:
   learn: 6
   code: 0
-  video: 0
+  video: 2
   blog: 0
   guideline: 0
 bc_forms: []
@@ -137,5 +139,7 @@ Start with the overview, then read Evaluation and Datasets for the framework and
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#13172 Export structured AI eval run data](../../../../../changes/bcapps/13172.md) (code change): "Export structured AI eval run data. AI Eval run data can now be exported"
+- [Business Central Partner Learnings from the Red Carpet Copilot Program](../../../../../videos/UgagVZVKCso.md) (video): "testing and validation; Automated Testing for Copilot"
+- [Getting Started With Agent Testing: Test Setup and Structuring (part 3)](../../../../../videos/V4zCPAsYi_Y.md) (video): "AI Test Toolkits; LLM as judge for test validation"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

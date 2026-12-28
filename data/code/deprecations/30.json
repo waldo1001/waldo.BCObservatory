@@ -2,15 +2,15 @@
   "inputs": [
     7,
     [
-      "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+      "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
       "5",
-      9511
+      9528
     ]
   ],
   "major": "30",
-  "count": 675,
+  "count": 697,
   "by_tag": {
-    "untagged": 110,
+    "untagged": 114,
     "23.0": 1,
     "24.0": 8,
     "25.0": 162,
@@ -19,9 +19,9 @@
     "27.0": 38,
     "27.2": 1,
     "28.0": 146,
-    "29.0": 81,
+    "29.0": 82,
     "29.1": 2,
-    "30.0": 78
+    "30.0": 95
   },
   "items": [
     {
@@ -673,6 +673,58 @@
         "CLEAN28"
       ],
       "clean_version": "28"
+    },
+    {
+      "key": "codeunit/7700",
+      "object": "ADCS Management",
+      "member": "ConvertToXmlDocument",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/7701",
+      "object": "ADCS Communication",
+      "member": "ConvertToDotNetXmlDocument",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/7701",
+      "object": "ADCS Communication",
+      "member": "ConvertToXmlDocument",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/7702",
+      "object": "Miniform Management",
+      "member": "Initialize",
+      "kind": "procedure",
+      "state": null,
+      "tag": null,
+      "reason": null,
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
     },
     {
       "key": "codeunit/7767",
@@ -4288,9 +4340,9 @@
       "tag": "27.0",
       "reason": "This table will be replaced by table Invoice Posting Buffer in new Invoice Posting implementation.",
       "clean": [
-        "CLEANSCHEMA26"
+        "CLEANSCHEMA27"
       ],
-      "clean_version": "26"
+      "clean_version": "27"
     },
     {
       "key": "table/272",
@@ -7162,6 +7214,19 @@
       "clean_version": "29"
     },
     {
+      "key": "table/88",
+      "object": "Financial Report",
+      "member": "Last Run by User",
+      "kind": "field",
+      "state": "Pending",
+      "tag": "29.0",
+      "reason": "This field could not be calculated because the user filter was not resolvable. Use \"Last Run by Current User\" together with the \"User Security ID Filter\" flow filter instead.",
+      "clean": [
+        "CLEAN29"
+      ],
+      "clean_version": "29"
+    },
+    {
       "key": "table/171",
       "object": "Standard Sales Line",
       "member": "FormatType",
@@ -7526,6 +7591,19 @@
       "clean_version": "29"
     },
     {
+      "key": "codeunit/1297",
+      "object": "Http Web Request Mgt.",
+      "member": null,
+      "kind": "object",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Http Web Request Mgt. relies on the .NET HttpWebRequest type and is being phased out. Use the native HttpClient, HttpRequestMessage and HttpResponseMessage data types instead.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
       "key": "codeunit/1299",
       "object": "Web Request Helper",
       "member": "GetHostNameFromUrl",
@@ -7760,6 +7838,162 @@
       "clean_version": "30"
     },
     {
+      "key": "codeunit/7700",
+      "object": "ADCS Management",
+      "member": "GetOutboundDocument",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by GetOutboundDocument with a parameter of the native XmlDocument type.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/7700",
+      "object": "ADCS Management",
+      "member": "ProcessDocument",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by ProcessDocument with a parameter of the native XmlDocument type.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/7700",
+      "object": "ADCS Management",
+      "member": "SendXMLReply",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by SendXMLReply with a parameter of the native XmlDocument type.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/7701",
+      "object": "ADCS Communication",
+      "member": "DecreaseStack",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by DecreaseStack with a parameter of the native XmlDocument type.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/7701",
+      "object": "ADCS Communication",
+      "member": "EncodeMiniForm",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by EncodeMiniForm with a parameter of the native XmlDocument type.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/7701",
+      "object": "ADCS Communication",
+      "member": "GetNodeAttribute",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by GetNodeAttribute with a parameter of the native XmlNode type.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/7701",
+      "object": "ADCS Communication",
+      "member": "GetReturnXML",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by GetReturnXML with a parameter of the native XmlDocument type.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/7701",
+      "object": "ADCS Communication",
+      "member": "IncreaseStack",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by IncreaseStack with a parameter of the native XmlDocument type.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/7701",
+      "object": "ADCS Communication",
+      "member": "RunPreviousMiniform",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by RunPreviousMiniform with a parameter of the native XmlDocument type.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/7701",
+      "object": "ADCS Communication",
+      "member": "SetNodeAttribute",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by SetNodeAttribute with a parameter of the native XmlNode type.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/7701",
+      "object": "ADCS Communication",
+      "member": "SetXMLDOMS",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by SetXMLDOMS with a parameter of the native XmlDocument type.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/7702",
+      "object": "Miniform Management",
+      "member": "ReceiveXML",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by ReceiveXML with a parameter of the native XmlDocument type.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
       "key": "codeunit/8350",
       "object": "MCP Config",
       "member": "DeleteTool",
@@ -7767,6 +8001,32 @@
       "state": "Pending",
       "tag": "30.0",
       "reason": "Renamed to DeleteAPITool.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/8610",
+      "object": "Questionnaire Management",
+      "member": "GenerateQuestionnaireXMLDocument",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the GenerateQuestionnaireXMLDocument overload with a native XmlDocument parameter instead.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "codeunit/8610",
+      "object": "Questionnaire Management",
+      "member": "ImportQuestionnaireXMLDocument",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Use the ImportQuestionnaireXMLDocument overload with a native XmlDocument parameter instead.",
       "clean": [
         "CLEAN30"
       ],
@@ -8319,6 +8579,19 @@
       "clean_version": "30"
     },
     {
+      "key": "page/8377",
+      "object": "MCP Billing Confirmation",
+      "member": null,
+      "kind": "object",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by the billing notice on the MCP configuration card.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
       "key": "table/18",
       "object": "Customer",
       "member": "Invoice Copies",
@@ -8339,19 +8612,6 @@
       "state": "Pending",
       "tag": "30.0",
       "reason": "Replaced by OnBeforeCheckBlockedCust2",
-      "clean": [
-        "CLEAN30"
-      ],
-      "clean_version": "30"
-    },
-    {
-      "key": "table/88",
-      "object": "Financial Report",
-      "member": "Last Run by User",
-      "kind": "field",
-      "state": "Pending",
-      "tag": "30.0",
-      "reason": "This field could not be calculated because the user filter was not resolvable. Use \"Last Run by Current User\" together with the \"User Security ID Filter\" flow filter instead.",
       "clean": [
         "CLEAN30"
       ],
@@ -8419,6 +8679,32 @@
       "reason": "Use the Business Central admin center API to upload per-tenant extensions.",
       "clean": [
         "CLEANSCHEMA30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "table/7700",
+      "object": "Miniform Header",
+      "member": "LoadXMLin",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by LoadXMLin with a parameter of the native XmlDocument type.",
+      "clean": [
+        "CLEAN30"
+      ],
+      "clean_version": "30"
+    },
+    {
+      "key": "table/7700",
+      "object": "Miniform Header",
+      "member": "SaveXMLin",
+      "kind": "procedure",
+      "state": "Pending",
+      "tag": "30.0",
+      "reason": "Replaced by SaveXMLin with a parameter of the native XmlDocument type.",
+      "clean": [
+        "CLEAN30"
       ],
       "clean_version": "30"
     },

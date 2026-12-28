@@ -74,8 +74,30 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
+      {
+        "path": "src/Apps/W1/ReportFilenameManager/App/src/codeunit/ReportFilenameNotifSub.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/8147",
+        "type": "codeunit",
+        "id": 8147,
+        "name": "Report Filename Notif. Sub.",
+        "app": "ReportFilenameManager",
+        "cc": "w1",
+        "page": "codeunit/8147"
+      },
+      {
+        "path": "src/Apps/W1/ReportFilenameManager/App/src/codeunit/ReportFilenameNotification.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/8146",
+        "type": "codeunit",
+        "id": 8146,
+        "name": "Report Filename Notification",
+        "app": "ReportFilenameManager",
+        "cc": "w1",
+        "page": "codeunit/8146"
+      },
       {
         "path": "src/Apps/W1/ReportFilenameManager/App/src/permissionset/ReportFilenameMgr.PermissionSet.al",
         "status": "modified",
@@ -88,18 +110,7 @@
         "page": "permissionset/8125"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/ReportFilenameManager/App/src/codeunit/ReportFilenameNotifSub.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/W1/ReportFilenameManager/App/src/codeunit/ReportFilenameNotification.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "platform"

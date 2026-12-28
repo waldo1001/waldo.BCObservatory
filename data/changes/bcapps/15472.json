@@ -74,8 +74,19 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Permissions/AIConsumptionView.PermissionSet.al",
+        "status": "added",
+        "key": "permissionset/4307",
+        "type": "permissionset",
+        "id": 4307,
+        "name": "AI Consumption View",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "permissionset/4307"
+      },
       {
         "path": "src/Layers/W1/BaseApp/Permissions/AgentDiagnostics.PermissionSet.al",
         "status": "modified",
@@ -86,25 +97,27 @@
         "app": "Base Application",
         "cc": "w1",
         "page": "permissionset/4306"
-      }
-    ],
-    "unjoined": [
-      {
-        "path": "src/Layers/W1/BaseApp/Permissions/AIConsumptionView.PermissionSet.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
       },
       {
         "path": "src/System Application/App/AI/src/Copilot/Consumption and Billing/AIConsumption.Page.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "page/7776",
+        "type": "page",
+        "id": 7776,
+        "name": "AI Consumption",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "page/7776"
       }
-    ]
+    ],
+    "unjoined": []
   },
   "systems": [
-    "administration"
+    "administration",
+    "copilot"
   ],
   "apps": [
-    "Base Application"
+    "Base Application",
+    "System Application"
   ]
 }

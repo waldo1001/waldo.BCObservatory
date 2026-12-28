@@ -81,8 +81,19 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
+      {
+        "path": "src/System Application/App/AI/src/Troubleshooting/TroubleshootingFormatter.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/7790",
+        "type": "codeunit",
+        "id": 7790,
+        "name": "Troubleshooting Formatter",
+        "app": "System Application",
+        "cc": "w1",
+        "page": "codeunit/7790"
+      },
       {
         "path": "src/System Application/App/AI/src/Troubleshooting/TroubleshootingSessionCard.Page.al",
         "status": "modified",
@@ -95,13 +106,7 @@
         "page": "page/7786"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/System Application/App/AI/src/Troubleshooting/TroubleshootingFormatter.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "copilot"

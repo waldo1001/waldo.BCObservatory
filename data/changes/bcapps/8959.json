@@ -2573,7 +2573,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/Layers/APAC/BaseApp/Finance/GeneralLedger/Account/GLAccount.Table.al",
@@ -3938,17 +3938,6 @@
         "app": "Base Application",
         "cc": "ca",
         "page": "codeunit/816"
-      },
-      {
-        "path": "src/Layers/NL/BaseApp/Finance/GeneralLedger/Account/GLAccount.Table.al",
-        "status": "modified",
-        "key": "table/15",
-        "type": "table",
-        "id": 15,
-        "name": "G/L Account",
-        "app": "Base Application",
-        "cc": "nl",
-        "page": "table/15"
       },
       {
         "path": "src/Layers/NL/BaseApp/Finance/GeneralLedger/Journal/GenJnlManagement.Codeunit.al",
@@ -5608,6 +5597,11 @@
       },
       {
         "path": "src/Layers/NA/BaseApp/Purchases/History/PostedPurchaseInvoice.Page.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/NL/BaseApp/Finance/GeneralLedger/Account/GLAccount.Table.al",
         "status": "modified",
         "reason": "not-in-snapshot"
       },

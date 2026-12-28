@@ -1,6 +1,6 @@
 # BC Observatory: Codeunit objects
 
-4164 objects, by id.
+4210 objects, by id.
 
 - [Codeunit 2 "Company-Initialize"](2.md): Base Application
 - [Codeunit 3 "G/L Account-Indent"](3.md): Base Application
@@ -302,6 +302,7 @@
 - [Codeunit 443 "Sales-Post Prepayment (Yes/No)"](443.md): Base Application
 - [Codeunit 444 "Purchase-Post Prepayments"](444.md): Base Application
 - [Codeunit 445 "Purch.-Post Prepmt. (Yes/No)"](445.md): Base Application
+- [Codeunit 446 "Feature-Specific Indexes"](446.md): Base Application
 - [Codeunit 447 "Record Link Management"](447.md): System Application
 - [Codeunit 448 "Job Queue Dispatcher"](448.md): Base Application
 - [Codeunit 449 "Job Queue Start Codeunit"](449.md): Base Application
@@ -1263,6 +1264,7 @@
 - [Codeunit 4165 "Business Skill Test Impl."](4165.md): System Application
 - [Codeunit 4166 "Business Skill Content History"](4166.md): System Application
 - [Codeunit 4167 "Business Skill Port"](4167.md): System Application
+- [Codeunit 4168 "Business Skill Markdown Import"](4168.md): System Application
 - [Codeunit 4300 "Agent Task Impl."](4300.md): System Application
 - [Codeunit 4301 "Agent Impl."](4301.md): System Application
 - [Codeunit 4302 "SOA Validation Function"](4302.md): SalesOrderAgent
@@ -1320,6 +1322,7 @@
 - [Codeunit 4406 "EXT Aged Acc. Caption Handler"](4406.md): ExcelReports
 - [Codeunit 4407 "SOA Email Template Validation"](4407.md): SalesOrderAgent
 - [Codeunit 4408 "SOA Set Reply Failed"](4408.md): SalesOrderAgent
+- [Codeunit 4409 "SOA Agent Feature Mgt."](4409.md): SalesOrderAgent
 - [Codeunit 4410 "Trial Balance"](4410.md): ExcelReports
 - [Codeunit 4411 "SOA Contact Search Impl"](4411.md): SalesOrderAgent
 - [Codeunit 4412 "Excel Reports Telemetry"](4412.md): ExcelReports
@@ -2677,8 +2680,10 @@
 - [Codeunit 7044 "Price Asset - Resource Group"](7044.md): Base Application
 - [Codeunit 7045 "Price Asset - Service Cost"](7045.md): Base Application
 - [Codeunit 7046 "Price Asset - G/L Account"](7046.md): Base Application
+- [Codeunit 7047 "Item Tracking Code Change Mgt."](7047.md): Base Application
 - [Codeunit 7048 "Set Price Line Source Group"](7048.md): Base Application
 - [Codeunit 7049 "Feature - Price Calculation"](7049.md): Base Application
+- [Codeunit 7050 "Item Tracking Change Logger"](7050.md): Base Application
 - [Codeunit 7056 "WHT Expense Category Mgt."](7056.md): ExpenseWithholdingTax
 - [Codeunit 7057 "WHT Exp. Report Post Handler"](7057.md): ExpenseWithholdingTax
 - [Codeunit 7090 "Expense Projects Builder"](7090.md): ExpenseAgent
@@ -2895,6 +2900,7 @@
 - [Codeunit 7787 "AOAI Policy Params"](7787.md): System Application
 - [Codeunit 7788 "AOAI Policy Params Impl"](7788.md): System Application
 - [Codeunit 7789 "AOAI Fast Prompt Response"](7789.md): System Application
+- [Codeunit 7790 "Troubleshooting Formatter"](7790.md): System Application
 - [Codeunit 7800 "Azure Functions Authentication"](7800.md): System Application
 - [Codeunit 7801 "Azure Functions Code Auth"](7801.md): System Application
 - [Codeunit 7802 "Azure Functions OAuth2"](7802.md): System Application
@@ -2989,6 +2995,8 @@
 - [Codeunit 8143 "Report Filename Defaults"](8143.md): ReportFilenameManager
 - [Codeunit 8144 "Report Filename Install"](8144.md): ReportFilenameManager
 - [Codeunit 8145 "Report Filename Upgrade"](8145.md): ReportFilenameManager
+- [Codeunit 8146 "Report Filename Notification"](8146.md): ReportFilenameManager
+- [Codeunit 8147 "Report Filename Notif. Sub."](8147.md): ReportFilenameManager
 - [Codeunit 8333 "VS Code Integration Impl."](8333.md): System Application
 - [Codeunit 8334 "VS Code Integration"](8334.md): System Application
 - [Codeunit 8347 "Feature Configuration"](8347.md): System Application
@@ -3596,6 +3604,8 @@
 - [Codeunit 20578 "Subc. Attachment Details Ext."](20578.md): Subcontracting
 - [Codeunit 20579 "Subc. Feature Telemetry"](20579.md): Subcontracting
 - [Codeunit 20580 "Subc. Order Summary Mgmt."](20580.md): Subcontracting
+- [Codeunit 20581 "Subc. Manual Setup Upgrade"](20581.md): Subcontracting
+- [Codeunit 20582 "Subc. Comp. Flush Preservation"](20582.md): Subcontracting
 - [Codeunit 20599 "Qlty. Misc Helpers"](20599.md): Quality Management
 - [Codeunit 20600 "App Area Mgmt BF"](20600.md): BasicExperience
 - [Codeunit 20601 "Basic Mgmt BF"](20601.md): BasicExperience
@@ -4040,6 +4050,42 @@
 - [Codeunit 130403 "CAL Test Runner Publisher"](130403.md): Base Application
 - [Codeunit 130404 "CAL Test Project Mgt."](130404.md): Base Application
 - [Codeunit 130630 "No Transactions Subscriber"](130630.md): LibraryNoTransactions
+- [Codeunit 133300 "PADev Scenario Runner"](133300.md): PayablesAgentDevelopmentTools
+- [Codeunit 133301 "PADev Scenario Preparation"](133301.md): PayablesAgentDevelopmentTools
+- [Codeunit 133302 "PADev Scenario Declarations"](133302.md): PayablesAgentDevelopmentTools
+- [Codeunit 133303 "PADev Fixture Key"](133303.md): PayablesAgentDevelopmentTools
+- [Codeunit 133306 "PADev Vendor Fixture"](133306.md): PayablesAgentDevelopmentTools
+- [Codeunit 133307 "PADev Item Fixture"](133307.md): PayablesAgentDevelopmentTools
+- [Codeunit 133309 "PADev Purch. Doc. Side Effect"](133309.md): PayablesAgentDevelopmentTools
+- [Codeunit 133310 "PADev Fixture Library"](133310.md): PayablesAgentDevelopmentTools
+- [Codeunit 133311 "PADev Scenario Composition"](133311.md): PayablesAgentDevelopmentTools
+- [Codeunit 133312 "PADev Scenario Actions"](133312.md): PayablesAgentDevelopmentTools
+- [Codeunit 133313 "PADev G/L Account Fixture"](133313.md): PayablesAgentDevelopmentTools
+- [Codeunit 133314 "PADev Purch. Order Fixture"](133314.md): PayablesAgentDevelopmentTools
+- [Codeunit 133315 "PADev Posted Invoice Fixture"](133315.md): PayablesAgentDevelopmentTools
+- [Codeunit 133316 "PADev Purchase Documents"](133316.md): PayablesAgentDevelopmentTools
+- [Codeunit 133317 "PADev New Vendor Side Effect"](133317.md): PayablesAgentDevelopmentTools
+- [Codeunit 133318 "PADev Agent Version"](133318.md): PayablesAgentDevelopmentTools
+- [Codeunit 133319 "PADev Agent Viewer"](133319.md): PayablesAgentDevelopmentTools
+- [Codeunit 133320 "PADev Batch Submission"](133320.md): PayablesAgentDevelopmentTools
+- [Codeunit 133330 "PADev Invoice No Order"](133330.md): PayablesAgentDevelopmentTools
+- [Codeunit 133331 "PADev InvNoOrder Base"](133331.md): PayablesAgentDevelopmentTools
+- [Codeunit 133332 "PADev InvNoOrder Other Vendor"](133332.md): PayablesAgentDevelopmentTools
+- [Codeunit 133340 "PADev Invoice Service History"](133340.md): PayablesAgentDevelopmentTools
+- [Codeunit 133341 "PADev SvcHistory Base"](133341.md): PayablesAgentDevelopmentTools
+- [Codeunit 133342 "PADev SvcHistory Reworded"](133342.md): PayablesAgentDevelopmentTools
+- [Codeunit 133350 "PADev Invoice New Vendor"](133350.md): PayablesAgentDevelopmentTools
+- [Codeunit 133351 "PADev NewVendor Base"](133351.md): PayablesAgentDevelopmentTools
+- [Codeunit 133352 "PADev NewVendor Other Vendor"](133352.md): PayablesAgentDevelopmentTools
+- [Codeunit 133360 "PADev Invoice Order Match"](133360.md): PayablesAgentDevelopmentTools
+- [Codeunit 133361 "PADev OrderMatch Base"](133361.md): PayablesAgentDevelopmentTools
+- [Codeunit 133362 "PADev OrderMatch No Reference"](133362.md): PayablesAgentDevelopmentTools
+- [Codeunit 133370 "PADev Invoice Utility Bill"](133370.md): PayablesAgentDevelopmentTools
+- [Codeunit 133371 "PADev UtilityBill Base"](133371.md): PayablesAgentDevelopmentTools
+- [Codeunit 133372 "PADev UtilityBill Telecom"](133372.md): PayablesAgentDevelopmentTools
+- [Codeunit 133380 "PADev Credit Memo Applied"](133380.md): PayablesAgentDevelopmentTools
+- [Codeunit 133381 "PADev CreditMemo Base"](133381.md): PayablesAgentDevelopmentTools
+- [Codeunit 133382 "PADev CreditMemo Price Adj."](133382.md): PayablesAgentDevelopmentTools
 - [Codeunit 99000750 "ProdOrderChangeStatusBulk"](99000750.md): Base Application
 - [Codeunit 99000752 "Check Routing Lines"](99000752.md): Base Application
 - [Codeunit 99000753 "Routing Line-Copy Lines"](99000753.md): Base Application

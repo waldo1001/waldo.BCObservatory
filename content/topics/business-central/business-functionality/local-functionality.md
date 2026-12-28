@@ -12,7 +12,7 @@ review:
   at: "2026-12-19T01:06:39.735Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -390,7 +390,8 @@ links:
   videos:
     - video/Ax8yXCf7BY4
     - video/N_J1HB_fUCM
-  posts: []
+  posts:
+    - post/thinkaboutit-be/7052
   guidelines: []
 learn_toc_path:
   - Business functionality
@@ -424,7 +425,7 @@ coverage:
   learn: 603
   code: 57
   video: 2
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 1
@@ -932,6 +933,7 @@ Start with the strategy page to check whether your market is supported. Then ope
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [Quick Tip: What’s Coming in Business Central – 2025 Release Wave 2](../../../posts/thinkaboutit-be/7052.md) (community post): "global localization updates for multiple countries"
 - [What's New: Legislation and Localization (2023 release wave 2)](../../../videos/Ax8yXCf7BY4.md) (video): "Topics: legislation compliance; delocalization; eu three-party trade"
 - [What's new in Finance: Overview (2026 release wave 2)](../../../videos/N_J1HB_fUCM.md) (video): "Invoicing for France GA; Payment terms expansion for Australia and Great Britain"
 

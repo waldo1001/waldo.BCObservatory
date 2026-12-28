@@ -14,7 +14,7 @@ review:
   at: "2026-11-30T14:48:44.560Z"
   flags: []
 generated:
-  at: "2026-12-24T00:55:31.519Z"
+  at: "2026-12-28T00:55:41.872Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
@@ -1459,6 +1459,6 @@ Objects: [table/5600 "Fixed Asset"](../objects/table/5600.md).
 
 ## Other versions
 
-- BC30: 969 objects differ from W1 (526 fields, 102 events added)
+- BC30: 982 objects differ from W1 (526 fields, 102 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

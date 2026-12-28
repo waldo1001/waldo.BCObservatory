@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:09:07.163Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -45,11 +45,13 @@ links:
     - topic/dev-itpro/integration/integrating-with-microsoft-fabric
   localizations: []
   videos:
+    - video/GK6hM-nBYZk
     - video/S5Xw-b8YF-c
     - video/uMKLsKfKPc0
     - video/YX9UfUF0EsA
   posts:
     - post/aardvarklabs-blog/1818
+    - post/bertverbeek-nl/1196
   guidelines: []
 learn_toc_path:
   - Integration
@@ -61,8 +63,8 @@ children: []
 coverage:
   learn: 2
   code: 3
-  video: 3
-  blog: 1
+  video: 4
+  blog: 2
   guideline: 0
 bc_forms:
   - 8350
@@ -105,9 +107,11 @@ Start with the MCP server configuration page so the allowed APIs and operations 
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Creating Low-Code AI Agents with Copilot Studio and Business Central](../../../../posts/aardvarklabs-blog/1818.md) (community post): "creating AI agents that connect to Business Central through Copilot Studio"
+- [Creating Low-Code AI Agents with Copilot Studio and Business Central](../../../../posts/aardvarklabs-blog/1818.md) (community post): "Copilot Studio enables low-code creation of AI agents that connect to Business Central"
+- [Data agent inside Fabric ask question on your Business Central Data](../../../../posts/bertverbeek-nl/1196.md) (community post): "agent can be added to Copilot Studio"
+- [What's New: Business Central Integration with Microsoft Copilot Studio (2026 release wave 1)](../../../../videos/GK6hM-nBYZk.md) (video): "Integration with Microsoft Copilot Studio; agent building; mcp server"
 - [What's New: APIs in E-Documents (2025 release wave 2)](../../../../videos/S5Xw-b8YF-c.md) (video): "Custom Agents with Copilot Studio Integration"
-- [Microsoft presents: Build Agents with Microsoft Copilot Studio and surface them in M365 Copilot Chat](../../../../videos/uMKLsKfKPc0.md) (video): "Build Agents with Microsoft Copilot Studio and surface them in M365 Copilot"
+- [Microsoft presents: Build Agents with Microsoft Copilot Studio and surface them in M365 Copilot Chat](../../../../videos/uMKLsKfKPc0.md) (video): "Business Central agents; microsoft 365 copilot"
 - [Microsoft presents: Introducing M365 Copilot Chat in Business Central](../../../../videos/YX9UfUF0EsA.md) (video): "Copilot Studio agents integration; Partner extension guidance for Copilot"
 
 ## Business Central pages and reports

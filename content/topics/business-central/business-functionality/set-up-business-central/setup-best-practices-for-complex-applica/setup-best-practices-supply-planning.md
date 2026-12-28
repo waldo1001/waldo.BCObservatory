@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:02.904Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -58,8 +58,7 @@ links:
     - topic/business-central/business-functionality/set-up-business-central/setup-best-practices-for-complex-applica
   localizations: []
   videos: []
-  posts:
-    - post/olofsimren-com/3630
+  posts: []
   guidelines: []
   changes:
     - change/bcapps/12098
@@ -76,7 +75,7 @@ coverage:
   learn: 4
   code: 0
   video: 0
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms: []
 member_hash: 5aae02ffbda02229208dd2eefe3bd75c71f026f6b5c82e4597a0789366c388f6
@@ -121,6 +120,5 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#12098 [29.X]-[Planning Worksheet] Production Copy to Req. Wksh fails because destination fields are missing](../../../../../changes/bcapps/12098.md) (code change): "planning worksheet action messages for production with the Copy to Req. Wksh"
 - [#14243 [Main]- Lot-for-Lot accumulation splits supply into multiple requisition lines when Dampener Period and Safety Stock are enabled](../../../../../changes/bcapps/14243.md) (code change): "Fixed Lot-for-Lot accumulation in inventory planning to consolidate multiple requisition lines"
-- [Copilot in Planning Parameter Worksheet](../../../../../posts/olofsimren-com/3630.md) (community post): "suggest inventory planning parameters for items based on ABC classification"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

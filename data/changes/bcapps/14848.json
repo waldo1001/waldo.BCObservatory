@@ -46,8 +46,19 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
+      {
+        "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/AgentWorkspace/PAItemReferences.PageCust.al",
+        "status": "added",
+        "key": "pagecustomization/pa item references",
+        "type": "pagecustomization",
+        "id": null,
+        "name": "PA Item References",
+        "app": "PayablesAgent",
+        "cc": "w1",
+        "page": "pagecustomization/pa-item-references"
+      },
       {
         "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/AgentWorkspace/PayablesAgentProfile.Profile.al",
         "status": "modified",
@@ -60,13 +71,7 @@
         "page": "profile/payables-agent-profile"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/PayablesAgent/app/Flows/Execution/AgentWorkspace/PAItemReferences.PageCust.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "copilot"

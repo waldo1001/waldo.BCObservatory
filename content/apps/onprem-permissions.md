@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 4da2cee0a3752948fcf3bd7f46c655c1bac7c84af5c163a8d80e3107cb99bfec
+  input_hash: 5547fc3fe7f0401deb8db6dd6da4c007ea9b9df281bfd4f2e7a5860997deb923
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/OnPrem%20Permissions/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/OnPrem%20Permissions/app
     title: src/Apps/W1/OnPrem Permissions/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -389,4 +389,4 @@ First-party app · folder `src/Apps/W1/OnPrem Permissions/app` · BC29-30 · sys
 | 9715 | [INVT-TRANSFER](../objects/permissionset/9715.md) | Create transfer orders |
 | 9919 | [FA-REGISTER](../objects/permissionset/9919.md) | Read FA registers |
 
-Source: [src/Apps/W1/OnPrem Permissions/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/OnPrem%20Permissions/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/OnPrem Permissions/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/OnPrem%20Permissions/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

@@ -6,7 +6,7 @@
   "title": "microsoft/BCApps main (BC30)",
   "url": "https://github.com/microsoft/BCApps/tree/main",
   "published_at": null,
-  "state": "extracted",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
@@ -138,19 +138,19 @@
       }
     },
     "linked": {
-      "at": "2026-11-30T14:47:53.973Z",
+      "at": "2026-12-28T00:52:04.117Z",
       "graph": {
         "major": "30",
         "written": true,
-        "edges": 16128,
-        "unresolved": 1184,
+        "edges": 16327,
+        "unresolved": 1219,
         "key": "1:8ee3d6ba8dd0:apps:7ef7110d",
-        "ms": 2083671
+        "ms": 2000833
       },
       "graph_key": "1:8ee3d6ba8dd0:apps:7ef7110d"
     },
     "published": {
-      "at": "2026-11-30T14:47:53.976Z"
+      "at": "2026-12-28T00:52:04.121Z"
     }
   },
   "input_hash": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf:x5:c5682621f",
@@ -163,5 +163,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+  "output_hash": "e3de15fa5817b41d2baa6e3861293afbe47bdf7bfe0e336b408d43fb75b16a9d"
 }

@@ -144,7 +144,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/Layers/AT/BaseApp/OtherCapabilities/Upgrade/UpgradeBaseApp.Codeunit.al",
@@ -299,20 +299,31 @@
         "app": "Base Application",
         "cc": "w1",
         "page": "codeunit/9998"
-      }
-    ],
-    "unjoined": [
+      },
       {
         "path": "src/Layers/W1/BaseApp/Utilities/FeatureSpecificIndexes.Codeunit.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "codeunit/446",
+        "type": "codeunit",
+        "id": 446,
+        "name": "Feature-Specific Indexes",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/446"
       },
       {
         "path": "src/Layers/W1/BaseApp/Utilities/FeatureWithSpecificIndexes.Enum.al",
         "status": "added",
-        "reason": "not-in-snapshot"
+        "key": "enum/446",
+        "type": "enum",
+        "id": 446,
+        "name": "Feature With Specific Indexes",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "enum/446"
       }
-    ]
+    ],
+    "unjoined": []
   },
   "systems": [
     "platform",

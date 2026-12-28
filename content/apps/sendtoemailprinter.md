@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: fa91c3a40710b5673db1c102669b574e41f14bcb53506fa9bf11d13106210e3f
+  input_hash: 3ca36155be6f13094dd30b02e648407ddb9a238c22e2a0e1631418893a2eb922
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/SendToEmailPrinter/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/SendToEmailPrinter/app
     title: src/Apps/W1/SendToEmailPrinter/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -158,4 +158,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 5656 | [D365 TEAM MEMBER - Send To Email Printer](../objects/permissionsetextension/5656.md) |  |
 | 5657 | [INTELLIGENT CLOUD - Send To Email Printer](../objects/permissionsetextension/5657.md) |  |
 
-Source: [src/Apps/W1/SendToEmailPrinter/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/SendToEmailPrinter/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/SendToEmailPrinter/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/SendToEmailPrinter/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

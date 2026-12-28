@@ -2,7 +2,7 @@
 id: source/waldo-be
 type: source
 title: waldo's blog
-summary: "waldo's blog (waldo (Eric Wauters), MVP): 19 posts in the knowledge base, 2025-04-30 to 2026-11-11, mostly about development, platform, administration."
+summary: "waldo's blog (waldo (Eric Wauters), MVP): 20 posts in the knowledge base, 2025-04-30 to 2026-12-27, mostly about development, platform, administration."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-12T00:14:43.393Z"
+  at: "2026-12-28T00:13:18.599Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 9ec3e59a2a98b5d36cb2b4fc67328fcdcb9bd94416a8a18738828cdbdee700d1
+  input_hash: 9291fd57eb1af69ed1d9864c792149334a259f7b8e482d0fd138b836f52674f4
 evidence:
   - kind: blog
     url: https://www.waldo.be
@@ -52,6 +52,7 @@ links:
     - post/waldo-be/318712
     - post/waldo-be/318731
     - post/waldo-be/318755
+    - post/waldo-be/318785
   guidelines: []
 source_id: waldo-be
 kind: blog
@@ -59,13 +60,13 @@ url: https://www.waldo.be
 author: waldo (Eric Wauters)
 mvp: true
 full_text: true
-item_count: 19
+item_count: 20
 footprint:
   systems:
     - id: development
-      weight: 22
+      weight: 24
     - id: platform
-      weight: 14
+      weight: 15
     - id: administration
       weight: 13
     - id: reporting
@@ -122,12 +123,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2025-04-30"
-last_item: "2026-11-11"
+last_item: "2026-12-27"
 ---
 
 # waldo's blog
 
-> waldo's blog (waldo (Eric Wauters), MVP): 19 posts in the knowledge base, 2025-04-30 to 2026-11-11, mostly about development, platform, administration.
+> waldo's blog (waldo (Eric Wauters), MVP): 20 posts in the knowledge base, 2025-04-30 to 2026-12-27, mostly about development, platform, administration.
 
 [https://www.waldo.be](https://www.waldo.be) · blog · tier community · full text opted in
 
@@ -135,8 +136,8 @@ last_item: "2026-11-11"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (22) | telemetry (9) | codeunit 1350 (1) |
-| platform (14) | performance (6) | codeunit 1886 (1) |
+| development (24) | telemetry (9) | codeunit 1350 (1) |
+| platform (15) | performance (6) | codeunit 1886 (1) |
 | administration (13) | troubleshooting (6) | codeunit 80 (1) |
 | reporting (8) | ai agents (3) | codeunit ISC Process Update Queue Meth (1) |
 | copilot (4) | kql (3) | interface Invoice Posting Interface (1) |
@@ -157,10 +158,11 @@ Items per quarter, oldest first:
 - 2025-Q4: *** 3
 - 2026-Q1: *** 3
 - 2026-Q2: *** 3
-- 2026-Q4: **** 4
+- 2026-Q4: ***** 5
 
 ## Most recent
 
+- [Dozer: one window for all your AI Coding sessions (Codex, Claude, LocalAI, GhC)](../posts/waldo-be/318785.md) (2026-12-27)
 - [Agent Maron & waldo: Mission AL Runner](../posts/waldo-be/318755.md) (2026-11-11)
 - [BCObservatory: explore all Business Central knowledge with an agent .. and more](../posts/waldo-be/318731.md) (2026-10-24)
 - [The Business Central 2026 release wave 2 docs nobody asked for ..](../posts/waldo-be/318712.md) (2026-10-02)

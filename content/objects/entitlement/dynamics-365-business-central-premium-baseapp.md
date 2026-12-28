@@ -2,7 +2,7 @@
 id: object/entitlement/dynamics-365-business-central-premium-baseapp
 type: object
 title: Entitlement "Dynamics 365 Business Central Premium BaseApp"
-summary: Entitlement "Dynamics 365 Business Central Premium BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30, changed in BC28.
+summary: Entitlement "Dynamics 365 Business Central Premium BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30, changed in BC28, BC30.
 tier: official
 language: en
 tags:
@@ -10,7 +10,7 @@ tags:
   - base application
 versions:
   introduced: null
-  last_changed: "28"
+  last_changed: "30"
   deprecated: null
 review:
   state: derived
@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:55:31.519Z"
+  at: "2026-12-28T00:55:41.872Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 47e924f81940db082fe864cd864b494661b986671d7c8c95e491a192c9e73086
+  input_hash: ce53a952fff9d3644daedd1f9b4c453c975f0b60e3b7da7ed20fee7cafffd594
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralPremiumBaseApp.Entitlement.al
@@ -60,6 +60,7 @@ present_in:
   - "30"
 changed_in:
   - "28"
+  - "30"
 source_major: "29"
 obsolete: null
 countries: []
@@ -82,7 +83,7 @@ relations:
 
 # Entitlement "Dynamics 365 Business Central Premium BaseApp"
 
-> Entitlement "Dynamics 365 Business Central Premium BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30, changed in BC28.
+> Entitlement "Dynamics 365 Business Central Premium BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30, changed in BC28, BC30.
 
 Base Application · System.Security.AccessControl · BC23-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Layers/W1/BaseApp/Entitlements/Dynamics365BusinessCentralPremiumBaseApp.Entitlement.al) · facts from BC29
 
@@ -93,7 +94,7 @@ Base Application · System.Security.AccessControl · BC23-30 · [source at 0a758
 ## Across versions
 
 - Present in: BC23-30
-- Changed (declaration) in: BC28
+- Changed (declaration) in: BC28, BC30
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

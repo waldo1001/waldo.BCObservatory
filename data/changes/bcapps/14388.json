@@ -570,7 +570,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/Apps/US/IRSForms/app/Permissions/IRSFormsEdit.PermissionSet.al",
@@ -606,6 +606,17 @@
         "page": "permissionset/10030-us"
       },
       {
+        "path": "src/Apps/US/IRSForms/app/src/APIs/IRS1099DocSupplAPI.Page.al",
+        "status": "added",
+        "key": "page/10075",
+        "type": "page",
+        "id": 10075,
+        "name": "IRS 1099 Doc. Suppl. API",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "page/10075-us"
+      },
+      {
         "path": "src/Apps/US/IRSForms/app/src/APIs/IRS1099DocumentsAPI.Page.al",
         "status": "modified",
         "key": "page/10062",
@@ -615,6 +626,28 @@
         "app": "IRSForms",
         "cc": "us",
         "page": "page/10062-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099DocSupplLine.Table.al",
+        "status": "added",
+        "key": "table/10055",
+        "type": "table",
+        "id": 10055,
+        "name": "IRS 1099 Doc. Suppl. Line",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "table/10055-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099DocSupplLines.Page.al",
+        "status": "added",
+        "key": "page/10074",
+        "type": "page",
+        "id": 10074,
+        "name": "IRS 1099 Doc. Suppl. Lines",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "page/10074-us"
       },
       {
         "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099FormDocHeader.Table.al",
@@ -683,6 +716,28 @@
         "page": "page/10036-us"
       },
       {
+        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099Supplemental.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/10040",
+        "type": "codeunit",
+        "id": 10040,
+        "name": "IRS 1099 Supplemental",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10040-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099SupplementalType.Enum.al",
+        "status": "added",
+        "key": "enum/10046",
+        "type": "enum",
+        "id": 10046,
+        "name": "IRS 1099 Supplemental Type",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "enum/10046-us"
+      },
+      {
         "path": "src/Apps/US/IRSForms/app/src/Emailing/IRS1099ProcessEmailQueue.Codeunit.al",
         "status": "modified",
         "key": "codeunit/10052",
@@ -736,6 +791,28 @@
         "app": "IRSForms",
         "cc": "us",
         "page": "codeunit/10035-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/IRISSchema203.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/10038",
+        "type": "codeunit",
+        "id": 10038,
+        "name": "IRIS Schema 2.0.3",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10038-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/IRISSchema507.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/10053",
+        "type": "codeunit",
+        "id": 10053,
+        "name": "IRIS Schema 5.0.7",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10053-us"
       },
       {
         "path": "src/Apps/US/IRSForms/app/src/IRIS/IRS1099FormDocUpdate.Page.al",
@@ -870,6 +947,39 @@
         "page": "page/10065-us"
       },
       {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/UnsupportedIRISSchema.Codeunit.al",
+        "status": "added",
+        "key": "codeunit/10062",
+        "type": "codeunit",
+        "id": 10062,
+        "name": "Unsupported IRIS Schema",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "codeunit/10062-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/IRIS/XmlSchemaVersionIRIS.Enum.al",
+        "status": "added",
+        "key": "enum/10045",
+        "type": "enum",
+        "id": 10045,
+        "name": "XML Schema Version IRIS",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "enum/10045-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Interface/IRISXmlSchema.Interface.al",
+        "status": "added",
+        "key": "interface/iris xml schema",
+        "type": "interface",
+        "id": null,
+        "name": "IRIS XML Schema",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "interface/iris-xml-schema-us"
+      },
+      {
         "path": "src/Apps/US/IRSForms/app/src/Printing/IRS1099Dataset.Codeunit.al",
         "status": "modified",
         "key": "codeunit/10055",
@@ -901,6 +1011,17 @@
         "app": "IRSForms",
         "cc": "us",
         "page": "table/10041-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Printing/IRS1099StatementSource.Enum.al",
+        "status": "added",
+        "key": "enum/10047",
+        "type": "enum",
+        "id": 10047,
+        "name": "IRS 1099 Statement Source",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "enum/10047-us"
       },
       {
         "path": "src/Apps/US/IRSForms/app/src/Reporting/IRS1099VendorOverview.Page.al",
@@ -945,6 +1066,28 @@
         "app": "IRSForms",
         "cc": "us",
         "page": "page/10033-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099SupplBox.Table.al",
+        "status": "added",
+        "key": "table/10054",
+        "type": "table",
+        "id": 10054,
+        "name": "IRS 1099 Suppl. Box",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "table/10054-us"
+      },
+      {
+        "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099SupplBoxes.Page.al",
+        "status": "added",
+        "key": "page/10073",
+        "type": "page",
+        "id": 10073,
+        "name": "IRS 1099 Suppl. Boxes",
+        "app": "IRSForms",
+        "cc": "us",
+        "page": "page/10073-us"
       },
       {
         "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099Upgrade.Codeunit.al",
@@ -1024,73 +1167,7 @@
         "page": "codeunit/10041-us"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/US/IRSForms/app/src/APIs/IRS1099DocSupplAPI.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099DocSupplLine.Table.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099DocSupplLines.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099Supplemental.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/US/IRSForms/app/src/Document/IRS1099SupplementalType.Enum.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/US/IRSForms/app/src/IRIS/IRISSchema203.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/US/IRSForms/app/src/IRIS/IRISSchema507.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/US/IRSForms/app/src/IRIS/UnsupportedIRISSchema.Codeunit.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/US/IRSForms/app/src/IRIS/XmlSchemaVersionIRIS.Enum.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/US/IRSForms/app/src/Interface/IRISXmlSchema.Interface.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/US/IRSForms/app/src/Printing/IRS1099StatementSource.Enum.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099SupplBox.Table.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Apps/US/IRSForms/app/src/Setup/IRS1099SupplBoxes.Page.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "finance"

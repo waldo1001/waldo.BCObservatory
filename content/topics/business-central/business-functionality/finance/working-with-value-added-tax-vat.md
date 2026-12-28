@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.893Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -208,6 +208,7 @@ links:
     - post/gerardorenteria-blog/15686
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-prices-incl-vat-prod-posting-group--3b717ab825
     - post/thedynamicsexplorer-com/9815
+    - post/thinkaboutit-be/7284
     - post/thinkaboutit-be/8456
   guidelines: []
   changes:
@@ -268,7 +269,7 @@ coverage:
   learn: 15
   code: 60
   video: 2
-  blog: 4
+  blog: 5
   guideline: 0
 bc_forms:
   - 7
@@ -435,6 +436,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [New Application Ideas of Dynamics 365 Business Central (2026 NOV)](../../../../posts/gerardorenteria-blog/15686.md) (community post): "Financial management improvements needed for payment reconciliation, VAT handling"
 - [Change Behaviour on VAT Prod. Posting Group - Prices Incl. VAT in v28.2](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-prices-incl-vat-prod-posting-group--3b717ab825.md) (community post): "VAT Product Posting Group changes; Prices Incl. VAT; vat; pricing"
 - [Dynamics 365 Business Central – How to change the VAT amount on a Purchase Invoice or Purchase Order](../../../../posts/thedynamicsexplorer-com/9815.md) (community post): "Adjusting VAT amounts on purchase invoices and orders when Business Central's calculations differ"
+- [Quick Tip: Business Central Updates 27.1 & 27.2: A Quick Look at What’s New](../../../../posts/thinkaboutit-be/7284.md) (community post): "Regional improvements include VAT drill-downs for Czechia, 1099 enhancements"
 - [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.2?](../../../../posts/thinkaboutit-be/8456.md) (community post): "VAT reporting and improved duplicate detection"
 - [Introducing: Multiple VAT Numbers for Customers (2024 release wave 2)](../../../../videos/fdzTWZyT6mI.md) (video): "Multiple VAT Numbers for Customers (2024 release wave 2). Topics: multiple vat numbers; customers; vat registration"
 - [What's New: VAT Date in Business Central (2023 release wave 2)](../../../../videos/MWXwtRr6-Wk.md) (video): "VAT Date in Business Central; VAT Date field; VAT setup"

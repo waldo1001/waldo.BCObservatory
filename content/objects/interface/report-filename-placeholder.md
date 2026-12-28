@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:51:23.155Z"
+  at: "2026-12-28T00:55:41.872Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 2e8c7934753fc06680ce1b3caa9a95e161194b3229117753e396b5e9a558c33b
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ReportFilenameManager/app/src/interface/ReportFilenamePlaceholder.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/ReportFilenameManager/app/src/interface/ReportFilenamePlaceholder.Interface.al
     title: src/Apps/W1/ReportFilenameManager/app/src/interface/ReportFilenamePlaceholder.Interface.al (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -83,7 +83,7 @@ relations:
 
 > Interface "Report Filename Placeholder" in ReportFilenameManager (Microsoft.Foundation.Reporting.FileNaming). 7 public procedures. Introduced in BC30.
 
-ReportFilenameManager · Microsoft.Foundation.Reporting.FileNaming · BC30 · [source at f53bb0f1](https://github.com/microsoft/BCApps/blob/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/ReportFilenameManager/app/src/interface/ReportFilenamePlaceholder.Interface.al) · facts from BC30
+ReportFilenameManager · Microsoft.Foundation.Reporting.FileNaming · BC30 · [source at 37d70ff7](https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/ReportFilenameManager/app/src/interface/ReportFilenamePlaceholder.Interface.al) · facts from BC30
 
 ## Procedures
 

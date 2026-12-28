@@ -1,4 +1,4 @@
-{"inputs":[7,["f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671","f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671","5",[],9511,1260]],"schema":"al-diff@1","kind":"country","from":{"version":"30","country":"w1","commit":"f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"},"to":{"version":"30","country":"in","commit":"f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671"},"summary":{"objects":1260,"by_change":{"added":{"codeunit":176,"dotnet":1,"enum":114,"enumextension":2,"page":207,"pageextension":292,"permissionset":6,"permissionsetextension":57,"query":70,"report":59,"reportextension":1,"table":124,"tableextension":150,"xmlport":1}},"fields_added":0,"events_added":0,"procedures_added":0,"objects_obsoleted":0},"objects":[
+{"inputs":[7,["37d70ff7fcd5cb420af4847fde981b3b84c10fcf","37d70ff7fcd5cb420af4847fde981b3b84c10fcf","5",[],9528,1262]],"schema":"al-diff@1","kind":"country","from":{"version":"30","country":"w1","commit":"37d70ff7fcd5cb420af4847fde981b3b84c10fcf"},"to":{"version":"30","country":"in","commit":"37d70ff7fcd5cb420af4847fde981b3b84c10fcf"},"summary":{"objects":1262,"by_change":{"added":{"codeunit":176,"dotnet":1,"enum":114,"enumextension":2,"page":209,"pageextension":292,"permissionset":6,"permissionsetextension":57,"query":70,"report":59,"reportextension":1,"table":124,"tableextension":150,"xmlport":1}},"fields_added":0,"events_added":0,"procedures_added":0,"objects_obsoleted":0},"objects":[
 {"key":"codeunit/18001","name":"GST Base Validation","change":"added","ns":"Microsoft.Finance.GST.Base"},
 {"key":"codeunit/18002","name":"GST Navigate","change":"added","ns":"Microsoft.Finance.GST.Base"},
 {"key":"codeunit/18003","name":"GST Preview Handler","change":"added","ns":"Microsoft.Finance.GST.Base"},
@@ -298,10 +298,12 @@
 {"key":"page/18003","name":"GST Posting Setup","change":"added","ns":"Microsoft.Finance.GST.Base"},
 {"key":"page/18004","name":"GST Registration Nos.","change":"added","ns":"Microsoft.Finance.GST.Base"},
 {"key":"page/18005","name":"HSN/SAC","change":"added","ns":"Microsoft.Finance.GST.Base"},
+{"key":"page/18006","name":"Purch. Invoice QR Code","change":"added","ns":"Microsoft.Finance.GST.Purchase"},
 {"key":"page/18007","name":"Return & Reco Components","change":"added","ns":"Microsoft.Finance.GST.Base"},
 {"key":"page/18008","name":"Tax Type Setup","change":"added","ns":"Microsoft.Finance.GST.Base"},
 {"key":"page/18009","name":"Detailed GST Ledger Entry Info","change":"added","ns":"Microsoft.Finance.GST.Base"},
 {"key":"page/18010","name":"GST Claim Setoff","change":"added","ns":"Microsoft.Finance.GST.Base"},
+{"key":"page/18011","name":"Purch. Invoice Cancel Dialog","change":"added","ns":"Microsoft.Finance.GST.Purchase"},
 {"key":"page/18012","name":"Transfer Shipment Dialog","change":"added","ns":"Microsoft.Finance.GST.StockTransfer"},
 {"key":"page/18013","name":"Transfer Shipment QR Code","change":"added","ns":"Microsoft.Finance.GST.StockTransfer"},
 {"key":"page/18142","name":"Sales Invoice QR Code","change":"added","ns":"Microsoft.Finance.GST.Sales"},

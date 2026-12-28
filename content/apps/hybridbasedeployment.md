@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-09T00:59:24.198Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: d7d566b1c7be80df10ae507e0d421f916b9f7c123cd8e8a941112dcb7e8007a6
+  input_hash: e041eef2a349af095e3ec70006832118fa0df48aaf1c193517495d84a711042d
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/HybridBaseDeployment/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/HybridBaseDeployment/app
     title: src/Apps/W1/HybridBaseDeployment/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -357,4 +357,4 @@ Videos and posts that name this app's objects by exact type and name.
 - [Microsoft presents: Cloud Migration from any SQL](../videos/f_i4_BRz-oA.md) (video, 2026-10-01): names Page 40063 "Cloud Migration Management", Interface "Custom Migration Provider", Enum 4010 "Custom Migration Provider"
 - [Introduction to Business Central Cloud Migration (2023)](../videos/Gwgpj1U1wxI.md) (video, 2023-11-10): names Page 40063 "Cloud Migration Management"
 
-Source: [src/Apps/W1/HybridBaseDeployment/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/HybridBaseDeployment/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/HybridBaseDeployment/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/HybridBaseDeployment/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

@@ -2,7 +2,7 @@
 id: source/gerardorenteria-blog
 type: source
 title: Gerardo Renteria
-summary: "Gerardo Renteria: 83 posts in the knowledge base, 2025-04-11 to 2026-12-23, mostly about development, administration, finance."
+summary: "Gerardo Renteria: 84 posts in the knowledge base, 2025-04-11 to 2026-12-27, mostly about development, administration, finance."
 tier: community
 language: es
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:12:12.002Z"
+  at: "2026-12-28T00:13:18.599Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 9cf8dddcfc9524eae087cf7ba49df9018796edfe210358aed7754eae7b1a0143
+  input_hash: 5d0650bb45be7c2ef8721a714e06a965873a19fc377ea1b9fb7e5099f0f2bff9
 evidence:
   - kind: blog
     url: https://gerardorenteria.blog
@@ -116,6 +116,7 @@ links:
     - post/gerardorenteria-blog/15515
     - post/gerardorenteria-blog/15686
     - post/gerardorenteria-blog/15691
+    - post/gerardorenteria-blog/15725
   guidelines: []
 source_id: gerardorenteria-blog
 kind: blog
@@ -123,11 +124,11 @@ url: https://gerardorenteria.blog
 author: Gerardo Renteria
 mvp: false
 full_text: false
-item_count: 83
+item_count: 84
 footprint:
   systems:
     - id: development
-      weight: 90
+      weight: 92
     - id: administration
       weight: 33
     - id: finance
@@ -135,7 +136,7 @@ footprint:
     - id: copilot
       weight: 27
     - id: platform
-      weight: 25
+      weight: 26
     - id: sales
       weight: 24
   topics:
@@ -186,12 +187,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2025-04-11"
-last_item: "2026-12-23"
+last_item: "2026-12-27"
 ---
 
 # Gerardo Renteria
 
-> Gerardo Renteria: 83 posts in the knowledge base, 2025-04-11 to 2026-12-23, mostly about development, administration, finance.
+> Gerardo Renteria: 84 posts in the knowledge base, 2025-04-11 to 2026-12-27, mostly about development, administration, finance.
 
 [https://gerardorenteria.blog](https://gerardorenteria.blog) · blog · tier community
 
@@ -199,11 +200,11 @@ last_item: "2026-12-23"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (90) | feature requests (16) | codeunit MyCodeunit (2) |
+| development (92) | feature requests (16) | codeunit MyCodeunit (2) |
 | administration (33) | al development (13) | codeunit MyCodeunitTests (2) |
 | finance (32) | localization (13) | other Item Ledger Entry (2) |
 | copilot (27) | copilot (10) | other Value Entry (2) |
-| platform (25) | user experience (10) | page Customer Card (2) |
+| platform (26) | user experience (10) | page Customer Card (2) |
 | sales (24) | cumulative updates (9) | table Vendor Ledger Entries (2) |
 |  | hotfixes (9) | api salesOrders (1) |
 |  | financial management (8) | codeunit 1255 (1) |
@@ -222,10 +223,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ************* 13
 - 2026-Q2: *********** 11
 - 2026-Q3: ********** 10
-- 2026-Q4: ******** 8
+- 2026-Q4: ********* 9
 
 ## Most recent
 
+- [👀 Watch List: the fields you check every day, one click away](../posts/gerardorenteria-blog/15725.md) (2026-12-27)
 - [📝 Why Changed? Capturing the reason behind a setup change in Business Central](../posts/gerardorenteria-blog/15691.md) (2026-12-23)
 - [New Application Ideas of Dynamics 365 Business Central (2026 NOV)](../posts/gerardorenteria-blog/15686.md) (2026-12-01)
 - [🌍 Amount Conversion to Favorite Currencies in Business Central](../posts/gerardorenteria-blog/15515.md) (2026-11-15)
@@ -245,6 +247,5 @@ Items per quarter, oldest first:
 - [🧭 Page Explorer for Business Central: everything a page hides, in plain sight](../posts/gerardorenteria-blog/14993.md) (2026-07-10)
 - [New Application Ideas of Dynamics 365 Business Central (2026 JUN)](../posts/gerardorenteria-blog/14979.md) (2026-07-07)
 - [💸The answer is the expensive part: controlling output tokens](../posts/gerardorenteria-blog/14894.md) (2026-06-21)
-- [World Cup in Business Central: predictions and results ⚽🥅](../posts/gerardorenteria-blog/14816.md) (2026-06-11)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

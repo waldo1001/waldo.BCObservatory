@@ -3,21 +3,21 @@
     7,
     [
       1,
-      "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+      "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
       "5",
-      "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+      "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
       "5"
     ]
   ],
   "schema": "bcobs-field-docs@1",
   "major": "30",
   "stats": {
-    "tooltips": 19177,
-    "bound": 13037,
-    "unparsed": 2998,
-    "unmatched": 3142,
-    "tables": 1099,
-    "fields": 9191
+    "tooltips": 19237,
+    "bound": 13060,
+    "unparsed": 3014,
+    "unmatched": 3163,
+    "tables": 1103,
+    "fields": 9207
   },
   "tables": {
     "table/4": {
@@ -20277,6 +20277,11 @@
         "page": "page/5264",
         "control": "DefaultPostCode"
       },
+      "SAF-T Modification": {
+        "tooltip": "Specifies the version of the Danish SAF-T Financial format that is used when you export audit files. The version cannot be changed while an export is in progress. To get the audit files of a completed export in another version, change the version and restart the export.",
+        "page": "pageextension/13688",
+        "control": "SAFTVersionDK"
+      },
       "Standard Account Type": {
         "tooltip": "Specifies the default type of the standard general ledger accounts.",
         "page": "page/5264",
@@ -20974,6 +20979,11 @@
         "tooltip": "Specifies an additional part of the production order description.",
         "page": "page/99000813",
         "control": "Description 2"
+      },
+      "No.": {
+        "tooltip": "Specifies the production order that has no location.",
+        "page": "page/99001026",
+        "control": "No."
       },
       "Source No.": {
         "tooltip": "Specifies the item number or number of the source document that the entry originates from.",
@@ -29110,6 +29120,11 @@
         "page": "page/6786",
         "control": "Sequence"
       },
+      "Tax Amount Above Threshold": {
+        "tooltip": "Specifies whether withholding tax is calculated only on the amount that exceeds the configured threshold.",
+        "page": "page/6786",
+        "control": "Tax Only Amount Above Threshold"
+      },
       "WHT Threshold Base": {
         "tooltip": "Specifies level at which the threshold is evaluated: per record/line, per document, per category in a period, or total across all categories in a period.",
         "page": "page/6786",
@@ -29838,12 +29853,12 @@
         "control": "Amount without VAT (LCY)"
       },
       "Anti-Corruption Attestation": {
-        "tooltip": "Specifies whether you accepted the anti-corruption attestation.",
+        "tooltip": "Specifies whether users can attest that expenses comply with anti-corruption rules. A statement is required when they attest.",
         "page": "page/6910",
         "control": "Anti-Corruption Attestation"
       },
       "Anti-Corruption Description": {
-        "tooltip": "Specifies details that explain the anti-corruption attestation when required.",
+        "tooltip": "Specifies the statement explaining the anti-corruption attestation.",
         "page": "page/6910",
         "control": "Anti-Corruption Description"
       },
@@ -30459,7 +30474,7 @@
         "control": "Anti-Corruption Attestation"
       },
       "Anti-Corruption Description": {
-        "tooltip": "Specifies additional details for the anti-corruption attestation.",
+        "tooltip": "Specifies the statement explaining the anti-corruption attestation.",
         "page": "page/6998",
         "control": "Anti-Corruption Description"
       },
@@ -31054,6 +31069,11 @@
         "page": "page/6949",
         "control": "Employee No."
       },
+      "Exp. Rep. Interim Appr. Name": {
+        "tooltip": "Specifies the name of the interim approver who must approve this expense user's expense reports before the final approver.",
+        "page": "page/6949",
+        "control": "ExpRepInterimApproverName"
+      },
       "Expense Team Code": {
         "tooltip": "Specifies the expense team code the expense user belongs to.",
         "page": "page/6949",
@@ -31279,7 +31299,7 @@
         "control": "Enable Agent"
       },
       "Enable Anti-Corp. Statement": {
-        "tooltip": "Specifies whether users must confirm an anti-corruption attestation before submitting expenses.",
+        "tooltip": "Specifies whether users can attest that expenses comply with anti-corruption rules. A statement is required when they attest.",
         "page": "page/6991",
         "control": "Enable Anti-Corp. Statement"
       },
@@ -31426,6 +31446,11 @@
         "tooltip": "Specifies the Entra Id for expense approval setup.",
         "page": "page/6939",
         "control": "Entra Id"
+      },
+      "Exp. Rep. Interim Approver No.": {
+        "tooltip": "Specifies the expense user who must approve the expense user's expense reports before they are routed to the final approver. The interim approver is automatically assigned to the expense report. Cannot be changed when Allow Interim Approvers is turned off in Expense Agent Setup.",
+        "page": "page/6939",
+        "control": "Exp. Rep. Interim Approver No."
       },
       "Expense User Name": {
         "tooltip": "Specifies the name of the expense user.",
@@ -31638,20 +31663,10 @@
       }
     },
     "table/6969": {
-      "Actions": {
-        "tooltip": "Specifies the actions performed during this consumption entry.",
-        "page": "page/7079",
-        "control": "ActionsField"
-      },
-      "Company Name": {
+      "Consumption Company Name": {
         "tooltip": "Specifies the company in which this consumption entry was recorded.",
         "page": "page/7079",
         "control": "CompanyName"
-      },
-      "Consumption DateTime": {
-        "tooltip": "Specifies the date and time when the consumption occurred.",
-        "page": "page/7079",
-        "control": "ConsumptionDateTime"
       },
       "Consumption Source Operation": {
         "tooltip": "Specifies the operation that triggered the consumption, such as creating, updating, or processing an expense.",
@@ -31663,21 +31678,6 @@
         "page": "page/7079",
         "control": "SourceType"
       },
-      "Copilot Credits": {
-        "tooltip": "Specifies the number of Copilot credits consumed by this entry.",
-        "page": "page/7079",
-        "control": "Credits"
-      },
-      "CS Feature Display Name": {
-        "tooltip": "Specifies the display name of the Copilot Studio feature used.",
-        "page": "page/7079",
-        "control": "CSFeatureDisplayName"
-      },
-      "CS Feature Quantity": {
-        "tooltip": "Specifies the quantity of Copilot Studio feature units consumed.",
-        "page": "page/7079",
-        "control": "CSFeatureQuantity"
-      },
       "Expense User No.": {
         "tooltip": "Specifies the expense user associated with this consumption entry.",
         "page": "page/7079",
@@ -31687,11 +31687,6 @@
         "tooltip": "Specifies whether this consumption entry was part of a feature trial.",
         "page": "page/7079",
         "control": "FeatureTrial"
-      },
-      "Processed For Billing": {
-        "tooltip": "Specifies whether this consumption entry has been processed for billing.",
-        "page": "page/7079",
-        "control": "ProcessedForBilling"
       }
     },
     "table/6984": {
@@ -32002,6 +31997,28 @@
         "tooltip": "Specifies the code for the VAT business posting group of customers for whom the sales prices will apply.",
         "page": "page/7023",
         "control": "VAT Bus. Posting Gr. (Price)"
+      }
+    },
+    "table/7047": {
+      "Change DateTime": {
+        "tooltip": "Specifies the actual date and time when the item tracking code was changed.",
+        "page": "page/7047",
+        "control": "Change DateTime"
+      },
+      "Item No.": {
+        "tooltip": "Specifies the item whose item tracking code was changed.",
+        "page": "page/7047",
+        "control": "Item No."
+      },
+      "New Item Tracking Code": {
+        "tooltip": "Specifies the item tracking code after the change.",
+        "page": "page/7047",
+        "control": "New Item Tracking Code"
+      },
+      "Previous Item Tracking Code": {
+        "tooltip": "Specifies the item tracking code before the change.",
+        "page": "page/7047",
+        "control": "Previous Item Tracking Code"
       }
     },
     "table/7092": {
@@ -32430,7 +32447,7 @@
         "control": "Is Enabled"
       },
       "Source Cert. Expiration Date": {
-        "tooltip": "Specifies when the certificate that authenticates to the source environment expires. Use the Cross-Environment Setup action to upload a new certificate before this date.",
+        "tooltip": "Specifies when the certificate that authenticates to the source environment expires. Use the Cross-Environment Setup action to upload or create a new certificate before this date.",
         "page": "page/7230",
         "control": "Source Cert. Expiration Date"
       },
@@ -33124,11 +33141,6 @@
         "page": "page/7431",
         "control": "Blocked"
       },
-      "Card Id": {
-        "tooltip": "Specifies the internal card identifier.",
-        "page": "page/7431",
-        "control": "Card Id"
-      },
       "Expense User No.": {
         "tooltip": "Specifies the expense user linked to this card.",
         "page": "page/7431",
@@ -33422,7 +33434,7 @@
         "control": "Amount (LCY)"
       },
       "Card Id": {
-        "tooltip": "Specifies the internal corporate card identifier resolved in Business Central, not a card number supplied by the provider.",
+        "tooltip": "Specifies the internal corporate card identifier resolved in Business Central, not the card identification digits supplied by the provider.",
         "page": "page/7433",
         "control": "Card Id"
       },
@@ -33499,7 +33511,7 @@
     },
     "table/7429": {
       "Description": {
-        "tooltip": "Specifies the merchant-provided Level 3 line description.",
+        "tooltip": "Specifies the merchant-provided transaction line description.",
         "page": "page/7436",
         "control": "Description"
       },
@@ -33509,17 +33521,17 @@
         "control": "Line No."
       },
       "Quantity": {
-        "tooltip": "Specifies the quantity from the Level 3 detail line.",
+        "tooltip": "Specifies the quantity from the transaction detail line.",
         "page": "page/7436",
         "control": "Quantity"
       },
       "Tax Amount": {
-        "tooltip": "Specifies the tax amount from the Level 3 detail line.",
+        "tooltip": "Specifies the tax amount from the transaction detail line.",
         "page": "page/7436",
         "control": "Tax Amount"
       },
       "Tax Code": {
-        "tooltip": "Specifies the tax code from the Level 3 detail line.",
+        "tooltip": "Specifies the tax code from the transaction detail line.",
         "page": "page/7436",
         "control": "Tax Code"
       },
@@ -33529,12 +33541,12 @@
         "control": "Trans Entry No."
       },
       "Unit Cost": {
-        "tooltip": "Specifies the unit cost from the Level 3 detail line.",
+        "tooltip": "Specifies the unit cost from the transaction detail line.",
         "page": "page/7436",
         "control": "Unit Cost"
       },
       "VAT Amount": {
-        "tooltip": "Specifies the VAT amount from the Level 3 detail line.",
+        "tooltip": "Specifies the VAT amount from the transaction detail line.",
         "page": "page/7436",
         "control": "VAT Amount"
       }
@@ -33837,11 +33849,6 @@
         "tooltip": "Specifies the billing type of this Copilot.",
         "page": "page/7770",
         "control": "Billing Type"
-      },
-      "Capability": {
-        "tooltip": "Specifies the Copilot capability's name.",
-        "page": "page/7770",
-        "control": "Capability"
       }
     },
     "table/8000": {
@@ -47700,6 +47707,87 @@
         "tooltip": "Specifies the ID of the user who posted the entry, to be used, for example, in the change log.",
         "page": "page/130405",
         "control": "User ID"
+      }
+    },
+    "table/133300": {
+      "Caption": {
+        "tooltip": "Specifies the variant.",
+        "page": "page/133301",
+        "control": "Caption"
+      },
+      "Code": {
+        "tooltip": "Specifies the variant code.",
+        "page": "page/133301",
+        "control": "VariantCode"
+      },
+      "Description": {
+        "tooltip": "Specifies what this variant of the scenario is about.",
+        "page": "page/133301",
+        "control": "Description"
+      },
+      "PDF File Name": {
+        "tooltip": "Specifies the document that is sent to the Payables Agent. Select it to view it.",
+        "page": "page/133301",
+        "control": "PdfFileName"
+      },
+      "Scenario": {
+        "tooltip": "Specifies the scenario.",
+        "page": "page/133301",
+        "control": "Scenario"
+      },
+      "Scenario Description": {
+        "tooltip": "Specifies the situation of the scenario.",
+        "page": "page/133301",
+        "control": "ScenarioDescription"
+      }
+    },
+    "table/133301": {
+      "Component Type": {
+        "tooltip": "Specifies whether the line is a controlled fixture (data the variant relies on: Prepare makes it exist exactly like this) or a run side effect (what a run leaves behind: Prepare cleans it up).",
+        "page": "page/133302",
+        "control": "Component Type"
+      },
+      "Description": {
+        "tooltip": "Specifies the fixture or side effect. Select it to open the record, if there is one.",
+        "page": "page/133302",
+        "control": "Description"
+      },
+      "Details": {
+        "tooltip": "Specifies the definition of the fixture: what Prepare makes the record look like.",
+        "page": "page/133302",
+        "control": "Details"
+      },
+      "Fixture Key": {
+        "tooltip": "Specifies the fixture key, the value of the Development Fixture Key field on the record.",
+        "page": "page/133302",
+        "control": "Fixture Key"
+      },
+      "Status": {
+        "tooltip": "Specifies the state of the company now: whether the fixture exists, or how many leftovers of the side effect Prepare would clean up.",
+        "page": "page/133302",
+        "control": "Status"
+      }
+    },
+    "table/133303": {
+      "Agent Task ID": {
+        "tooltip": "Specifies the ID of the launched agent task.",
+        "page": "page/133305",
+        "control": "AgentTaskId"
+      },
+      "Launched At": {
+        "tooltip": "Specifies when the task was launched.",
+        "page": "page/133305",
+        "control": "LaunchedAt"
+      },
+      "Scenario": {
+        "tooltip": "Specifies the scenario that was run.",
+        "page": "page/133305",
+        "control": "Scenario"
+      },
+      "Variant Code": {
+        "tooltip": "Specifies the variant sent to the agent.",
+        "page": "page/133305",
+        "control": "VariantCode"
       }
     },
     "table/99000754": {

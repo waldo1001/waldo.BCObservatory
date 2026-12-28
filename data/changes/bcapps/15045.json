@@ -130,7 +130,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/Apps/W1/Shopify/App/src/Base/Codeunits/ShpfyCommunicationMgt.Codeunit.al",
@@ -166,6 +166,17 @@
         "page": "codeunit/30199"
       },
       {
+        "path": "src/Apps/W1/Shopify/App/src/Integration/Tables/ShpfyStoreAuthentication.Table.al",
+        "status": "added",
+        "key": "table/30450",
+        "type": "table",
+        "id": 30450,
+        "name": "Shpfy Store Authentication",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "table/30450"
+      },
+      {
         "path": "src/Apps/W1/Shopify/App/src/PermissionSets/ShpfyEdit.PermissionSet.al",
         "status": "modified",
         "key": "permissionset/30102",
@@ -199,13 +210,7 @@
         "page": "permissionset/30100"
       }
     ],
-    "unjoined": [
-      {
-        "path": "src/Apps/W1/Shopify/App/src/Integration/Tables/ShpfyStoreAuthentication.Table.al",
-        "status": "added",
-        "reason": "not-in-snapshot"
-      }
-    ]
+    "unjoined": []
   },
   "systems": [
     "integration"

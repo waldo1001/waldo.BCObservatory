@@ -101,7 +101,8 @@
         "25",
         "26",
         "27",
-        "28"
+        "28",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -602,7 +603,8 @@
       "introduced": "23",
       "changed": [
         "24",
-        "27"
+        "27",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -1579,7 +1581,8 @@
       ],
       "introduced": "23",
       "changed": [
-        "24"
+        "24",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -3704,7 +3707,9 @@
         "30"
       ],
       "introduced": "25",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -3812,7 +3817,8 @@
       ],
       "introduced": "23",
       "changed": [
-        "28"
+        "28",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -4398,7 +4404,8 @@
       "introduced": "23",
       "changed": [
         "25",
-        "28"
+        "28",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -5683,16 +5690,19 @@
       "removed": null
     },
     "446": {
-      "name": "IC Mapping Dimensions",
+      "name": "Feature-Specific Indexes",
       "versions": [
         "23",
         "24",
-        "25"
+        "25",
+        "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
-      "removed": "26"
+      "removed": null
     },
     "447": {
       "name": "Record Link Management",
@@ -7097,7 +7107,8 @@
         "26",
         "27",
         "28",
-        "29"
+        "29",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -11042,7 +11053,8 @@
       ],
       "introduced": "23",
       "changed": [
-        "25"
+        "25",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -11099,7 +11111,13 @@
         "28",
         "30"
       ],
-      "obsoleted": [],
+      "obsoleted": [
+        {
+          "version": "30",
+          "state": "Pending",
+          "tag": "30.0"
+        }
+      ],
       "removed": null
     },
     "1299": {
@@ -11593,7 +11611,8 @@
       "introduced": "23",
       "changed": [
         "24",
-        "27"
+        "27",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -16189,7 +16208,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -16209,7 +16230,8 @@
       "changed": [
         "24",
         "25",
-        "26"
+        "26",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -20383,6 +20405,16 @@
       "obsoleted": [],
       "removed": null
     },
+    "4168": {
+      "name": "Business Skill Markdown Import",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
+      "changed": [],
+      "obsoleted": [],
+      "removed": null
+    },
     "4300": {
       "name": "Agent Task Impl.",
       "versions": [
@@ -20419,7 +20451,8 @@
         "26",
         "27",
         "28",
-        "29"
+        "29",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -20645,7 +20678,8 @@
       "changed": [
         "27",
         "28",
-        "29"
+        "29",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -20727,7 +20761,9 @@
         "30"
       ],
       "introduced": "28",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -25869,7 +25905,8 @@
       "changed": [
         "24",
         "25",
-        "26"
+        "26",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -26293,8 +26330,7 @@
       ],
       "introduced": "28",
       "changed": [
-        "29",
-        "30"
+        "29"
       ],
       "obsoleted": [],
       "removed": null
@@ -26448,7 +26484,9 @@
         "30"
       ],
       "introduced": "26",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -31705,6 +31743,16 @@
       "obsoleted": [],
       "removed": null
     },
+    "7047": {
+      "name": "Item Tracking Code Change Mgt.",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
+      "changed": [],
+      "obsoleted": [],
+      "removed": null
+    },
     "7048": {
       "name": "Set Price Line Source Group",
       "versions": [
@@ -31747,6 +31795,16 @@
           "tag": "19.0"
         }
       ],
+      "removed": null
+    },
+    "7050": {
+      "name": "Item Tracking Change Logger",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
+      "changed": [],
+      "obsoleted": [],
       "removed": null
     },
     "7100": {
@@ -32994,7 +33052,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -33011,7 +33071,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -33028,7 +33090,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -33215,7 +33279,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -33501,7 +33567,8 @@
         "26",
         "27",
         "28",
-        "29"
+        "29",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -33811,7 +33878,8 @@
       "introduced": "26",
       "changed": [
         "27",
-        "28"
+        "28",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -33828,7 +33896,8 @@
       "introduced": "26",
       "changed": [
         "27",
-        "28"
+        "28",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -33866,6 +33935,16 @@
         "30"
       ],
       "introduced": "29",
+      "changed": [],
+      "obsoleted": [],
+      "removed": null
+    },
+    "7790": {
+      "name": "Troubleshooting Formatter",
+      "versions": [
+        "30"
+      ],
+      "introduced": "30",
       "changed": [],
       "obsoleted": [],
       "removed": null
@@ -34148,7 +34227,8 @@
       ],
       "introduced": "28",
       "changed": [
-        "29"
+        "29",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -34221,7 +34301,9 @@
         "30"
       ],
       "introduced": "28",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -34391,7 +34473,9 @@
         "30"
       ],
       "introduced": "23",
-      "changed": [],
+      "changed": [
+        "30"
+      ],
       "obsoleted": [],
       "removed": null
     },
@@ -35025,7 +35109,8 @@
       "introduced": "23",
       "changed": [
         "25",
-        "27"
+        "27",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -40949,8 +41034,7 @@
       ],
       "introduced": "23",
       "changed": [
-        "29",
-        "30"
+        "29"
       ],
       "obsoleted": [],
       "removed": null
@@ -41323,7 +41407,8 @@
       "introduced": "26",
       "changed": [
         "27",
-        "29"
+        "29",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -41891,7 +41976,8 @@
       "introduced": "26",
       "changed": [
         "27",
-        "28"
+        "28",
+        "30"
       ],
       "obsoleted": [],
       "removed": null
@@ -42052,7 +42138,8 @@
       ],
       "introduced": "23",
       "changed": [
-        "27"
+        "27",
+        "30"
       ],
       "obsoleted": [],
       "removed": null

@@ -2,7 +2,7 @@
 id: app/subcontracting
 type: app
 title: Subcontracting
-summary: "Subcontracting (Microsoft.Manufacturing): 195 objects in BC29-30 (67 codeunits, 54 page extensions, 37 table extensions, 14 pages, 6 enums, ...); no Learn hub documents its objects yet."
+summary: "Subcontracting (Microsoft.Manufacturing): 197 objects in BC29-30 (69 codeunits, 54 page extensions, 37 table extensions, 14 pages, 6 enums, ...); no Learn hub documents its objects yet."
 tier: official
 language: en
 tags:
@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: e8cf487969b9f8a02bd5b715f34374cd78b6531e66811d69cde2bad0dda372ac
+  input_hash: a62d8bce26f2949d792993901ff9b83fb92f556f085d55afa234a5385e463673
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/Subcontracting/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/Subcontracting/app
     title: src/Apps/W1/Subcontracting/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -212,6 +212,8 @@ links:
     - object/codeunit/20578
     - object/codeunit/20579
     - object/codeunit/20580
+    - object/codeunit/20581
+    - object/codeunit/20582
     - object/enum/20500
     - object/enum/20501
     - object/enum/20503
@@ -241,9 +243,9 @@ present_in:
   - "29"
   - "30"
 counts:
-  objects: 195
+  objects: 197
   by_type:
-    codeunit: 67
+    codeunit: 69
     pageextension: 54
     tableextension: 37
     page: 14
@@ -261,13 +263,13 @@ counts:
 
 # Subcontracting
 
-> Subcontracting (Microsoft.Manufacturing): 195 objects in BC29-30 (67 codeunits, 54 page extensions, 37 table extensions, 14 pages, 6 enums, ...); no Learn hub documents its objects yet.
+> Subcontracting (Microsoft.Manufacturing): 197 objects in BC29-30 (69 codeunits, 54 page extensions, 37 table extensions, 14 pages, 6 enums, ...); no Learn hub documents its objects yet.
 
 First-party app · folder `src/Apps/W1/Subcontracting/app` · namespace `Microsoft.Manufacturing` · BC29-30 · system manufacturing · facts from the code pillar and the joins, nothing machine-written
 
 ## Objects
 
-195 objects, by type.
+197 objects, by type.
 
 ### Tables (5)
 
@@ -414,7 +416,7 @@ First-party app · folder `src/Apps/W1/Subcontracting/app` · namespace `Microso
 |---|---|---|
 | 20500 | [Subc. Transfer Shipment](../objects/reportextension/20500.md) |  |
 
-### Codeunits (67)
+### Codeunits (69)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -485,6 +487,8 @@ First-party app · folder `src/Apps/W1/Subcontracting/app` · namespace `Microso
 | 20578 | [Subc. Attachment Details Ext.](../objects/codeunit/20578.md) |  |
 | 20579 | [Subc. Feature Telemetry](../objects/codeunit/20579.md) |  |
 | 20580 | [Subc. Order Summary Mgmt.](../objects/codeunit/20580.md) |  |
+| 20581 | [Subc. Manual Setup Upgrade](../objects/codeunit/20581.md) |  |
+| 20582 | [Subc. Comp. Flush Preservation](../objects/codeunit/20582.md) |  |
 
 ### Enums (6)
 
@@ -528,4 +532,4 @@ Possibly related: these roadmap features have "Subcontracting" in their title. A
 - [Use inventory put-aways and picks for subcontracting](../features/573355.md) (ga, GA 2026-10)
 - [Use subcontracting capabilities in production processes](../features/576872.md) (ga, GA 2026-07)
 
-Source: [src/Apps/W1/Subcontracting/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/Subcontracting/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/Subcontracting/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/Subcontracting/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

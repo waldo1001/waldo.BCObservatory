@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:55:53.587Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -73,7 +73,8 @@ links:
   topics:
     - topic/dev-itpro/integration
   localizations: []
-  videos: []
+  videos:
+    - video/sv1utmneaXA
   posts: []
   guidelines: []
   changes:
@@ -87,7 +88,7 @@ children: []
 coverage:
   learn: 6
   code: 0
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms: []
@@ -144,5 +145,6 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#15574 Bug 665960: [Document Exchange Service] Harden setup token handling](../../../changes/bcapps/15574.md) (code change): "Document Exchange Service setup now clears stored OAuth tokens"
+- [Introducing: Extending Copilot Chat with Your App's Documentation (2025 release wave 2)](../../../videos/sv1utmneaXA.md) (video): "help links; partner support; customer self-service"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-28T01:08:52.584Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -189,7 +189,7 @@ narrative: generated
 
 > Upgrade documentation for on-premises Business Central 2023 release wave 2 (version 23). It covers upgrade paths from versions 14 to 22, technical upgrade steps, C/AL to AL conversion, moving tables between extensions, and permission and report changes.
 
-Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2023 release wave 2 · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2023 release wave 2 · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -202,11 +202,11 @@ Supporting pages cover C/AL to AL conversion with Txt2Al, migrating tables and f
 ## Key points
 
 - The compatibility matrix covers upgrade paths between versions 14 and 29. Version 24 or earlier cannot upgrade directly to version 26 or later.
-- Technical upgrade pages exist for three source ranges: version 14, version 19, and versions 20 to 22. Each covers database conversion, extension recompilation, tenant synchronization and permission set upgrade.
+- Technical upgrade pages exist for three source ranges: version 14, version 19, and versions 20 to 22. The version 19 and version 20 to 22 pages cover database conversion, extension recompilation, tenant synchronization and permission set upgrade. The version 14 page covers database conversion, extension publishing, permission upgrades and post-upgrade configuration.
 - A separate page covers upgrading the Microsoft System and Base Application from versions 15 to 22 to version 23. It includes license import and Czech language-specific synchronization guidance.
 - Customized version 14 C/AL applications are upgraded by converting code to AL extensions with Txt2Al. Tables are moved through a table migration extension, and the DestinationAppsForMigration server setting is used. The data upgrade runs in two phases.
-- Moving tables and fields between extensions uses migration.json. Moving down the dependency graph is a direct transfer. Moving up needs a transition extension and a two-stage deployment.
-- Permission sets move from legacy data-based permissions to AL object-based permissions, using Permission Set and Permission Set Extension objects (versions 18 and 19).
+- Moving tables and fields between extensions uses migration.json. To move ownership down the dependency graph, you declare the move in migration.json. Moving up needs a transition extension and a two-stage deployment.
+- Permission sets move from legacy data-based permissions to AL object-based permissions, using Permission Set and Permission Set Extension objects. The guidance is tagged for versions 18 and 19.
 - Report upgrade guidance for version 20 and later covers the new platform rendering model, report event changes, and handling of Word and custom report layouts.
 - Installing a version 23 update on-premises uses PowerShell cmdlets for platform conversion, extension recompilation, and application update.
 

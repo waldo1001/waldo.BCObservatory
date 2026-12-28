@@ -2,7 +2,7 @@
 id: app/salesorderagent
 type: app
 title: SalesOrderAgent
-summary: "SalesOrderAgent (Microsoft.Agent): 107 objects in BC29-30 (49 codeunits, 15 page customizations, 14 pages, 11 tables, 5 page extensions, ...); documented by 4 Learn hubs."
+summary: "SalesOrderAgent (Microsoft.Agent): 109 objects in BC29-30 (50 codeunits, 15 page customizations, 14 pages, 12 tables, 5 page extensions, ...); documented by 4 Learn hubs."
 tier: official
 language: en
 tags:
@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:47:09.817Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: b734c55fded10d7f700fa9960ddd9e79dd64cd17916bc3004687812a3f3cf53f
+  input_hash: f23d8285d6a0b569daa91f676b43cb59731bab00a143c18bb989c7ee109d1525
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/SalesOrderAgent/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/SalesOrderAgent/app
     title: src/Apps/W1/SalesOrderAgent/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -41,6 +41,7 @@ links:
     - object/table/4593
     - object/table/4594
     - object/table/4596
+    - object/table/4597
     - object/tableextension/4412
     - object/page/4400
     - object/page/4401
@@ -80,6 +81,7 @@ links:
     - object/codeunit/4403
     - object/codeunit/4407
     - object/codeunit/4408
+    - object/codeunit/4409
     - object/codeunit/4411
     - object/codeunit/4413
     - object/codeunit/4414
@@ -153,12 +155,12 @@ present_in:
   - "29"
   - "30"
 counts:
-  objects: 107
+  objects: 109
   by_type:
-    codeunit: 49
+    codeunit: 50
     pagecustomization: 15
     page: 14
-    table: 11
+    table: 12
     pageextension: 5
     enum: 4
     permissionset: 3
@@ -174,7 +176,7 @@ counts:
 
 # SalesOrderAgent
 
-> SalesOrderAgent (Microsoft.Agent): 107 objects in BC29-30 (49 codeunits, 15 page customizations, 14 pages, 11 tables, 5 page extensions, ...); documented by 4 Learn hubs.
+> SalesOrderAgent (Microsoft.Agent): 109 objects in BC29-30 (50 codeunits, 15 page customizations, 14 pages, 12 tables, 5 page extensions, ...); documented by 4 Learn hubs.
 
 First-party app · folder `src/Apps/W1/SalesOrderAgent/app` · namespace `Microsoft.Agent` · BC29-30 · system copilot · facts from the code pillar and the joins, nothing machine-written
 
@@ -189,9 +191,9 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 
 ## Objects
 
-107 objects, by type.
+109 objects, by type.
 
-### Tables (11)
+### Tables (12)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -206,6 +208,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 4593 | [SOA KPI](../objects/table/4593.md) | Sales Order Agent |
 | 4594 | [SOA Task](../objects/table/4594.md) |  |
 | 4596 | [SOA KPI Summary](../objects/table/4596.md) | Sales Order Agent |
+| 4597 | [SOA Agent Feature Setup](../objects/table/4597.md) | Sales Order Agent Feature Setup |
 
 ### Table extensions (1)
 
@@ -248,7 +251,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 |---|---|---|
 | 4414 | [SOA Sample Order](../objects/report/4414.md) | Sample Order |
 
-### Codeunits (49)
+### Codeunits (50)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -270,6 +273,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 4403 | [SOA Output Message Validation](../objects/codeunit/4403.md) |  |
 | 4407 | [SOA Email Template Validation](../objects/codeunit/4407.md) |  |
 | 4408 | [SOA Set Reply Failed](../objects/codeunit/4408.md) |  |
+| 4409 | [SOA Agent Feature Mgt.](../objects/codeunit/4409.md) |  |
 | 4411 | [SOA Contact Search Impl](../objects/codeunit/4411.md) |  |
 | 4413 | [SOA Shipment Date Mgt.](../objects/codeunit/4413.md) |  |
 | 4414 | [SOA Price Calc. Notification](../objects/codeunit/4414.md) |  |
@@ -358,4 +362,4 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 |  | [SOA Sales Quotes](../objects/pagecustomization/soa-sales-quotes.md) |  |
 |  | [SOA Ship-to Address List](../objects/pagecustomization/soa-ship-to-address-list.md) |  |
 
-Source: [src/Apps/W1/SalesOrderAgent/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/SalesOrderAgent/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/SalesOrderAgent/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/SalesOrderAgent/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

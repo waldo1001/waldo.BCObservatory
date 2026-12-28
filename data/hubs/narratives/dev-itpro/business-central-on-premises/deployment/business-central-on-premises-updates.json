@@ -20,5 +20,19 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.011869
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-28T01:08:52.462Z",
+    "verdict": "approve",
+    "issues": [
+      "'With build numbers' in the summary is explicitly supported only for the 2025 release wave 1 page. The wave 2 summary mentions 'multiple build versions' and the 2026 wave 1 summary mentions no builds. Acceptable but slightly generous.",
+      "Key point 5 refers to 'the summaries', which only the authoring process sees. Better as a direct caution, e.g. 'The 2025 release wave 2 page shows both version 24 and version 27; check the page itself.' The caution itself is justified.",
+      "Version 28 for 2026 release wave 1 is supported by the page summary, but the page's version list also includes version 24. Key point 5 already covers this.",
+      "'Current release waves' is inferred from the archive subtopic being titled 'Versions no longer updated'. Reasonable, but not stated in the sources."
+    ],
+    "input_hash": "e2c1f74d2cd8f168b647f261dabbfad2312bdfee7c9a4c4d8d6ec347bf7ab247",
+    "cost_usd": 0.04970000000000001
   }
 }

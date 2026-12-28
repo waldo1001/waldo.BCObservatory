@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 287aabfa8b9d0cb23d1401d0a84e3e1b73d10c7122224ecc2b402bf62c77f8f9
+  input_hash: a8c56a65db532a5ae918710df353f693fae36d49e588adb2f4851e2e77ac8f12
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/DynamicsGPHistorySmartLists/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/DynamicsGPHistorySmartLists/app
     title: src/Apps/W1/DynamicsGPHistorySmartLists/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -89,4 +89,4 @@ First-party app · folder `src/Apps/W1/DynamicsGPHistorySmartLists/app` · names
 | 3010 | [GPHistReceivingsLineItems](../objects/query/3010.md) | Dynamics GP Receivings Line Items |
 | 3011 | [GPHistInventoryTrx](../objects/query/3011.md) | Dynamics GP Inventory Transactions |
 
-Source: [src/Apps/W1/DynamicsGPHistorySmartLists/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/DynamicsGPHistorySmartLists/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/DynamicsGPHistorySmartLists/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/DynamicsGPHistorySmartLists/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

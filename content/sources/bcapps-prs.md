@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-26T00:11:35.142Z"
+  at: "2026-12-28T00:13:18.599Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 1f8aae03eb50369bbcd2f5bd73aee682f74b962e2d06481b33a36038842d027a
@@ -1805,15 +1805,15 @@ item_count: 1760
 footprint:
   systems:
     - id: development
-      weight: 689
+      weight: 690
     - id: finance
-      weight: 687
+      weight: 688
     - id: integration
       weight: 526
     - id: inventory
       weight: 349
     - id: copilot
-      weight: 328
+      weight: 329
     - id: sales
       weight: 312
   topics:
@@ -1877,11 +1877,11 @@ last_item: "2026-12-24"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (689) | bc30 (1587) | codeunit Gen. Jnl.-Post Line (38) |
-| finance (687) | main (1587) | page Expense Agent Setup Wizard (32) |
+| development (690) | bc30 (1587) | codeunit Gen. Jnl.-Post Line (38) |
+| finance (688) | main (1587) | page Expense Agent Setup Wizard (32) |
 | integration (526) | fix (1108) | table Expense Report Header (28) |
 | inventory (349) | feature (474) | codeunit Export XRechnung Document (27) |
-| copilot (328) | bc29 (173) | table Expense Agent Setup (27) |
+| copilot (329) | bc29 (173) | table Expense Agent Setup (27) |
 | sales (312) | releases/29.x (173) | table Expense Report Line (27) |
 |  | refactor (83) | codeunit Export ZUGFeRD Document (25) |
 |  | performance (46) | page Expense Agent Setup (25) |

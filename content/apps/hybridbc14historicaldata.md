@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 18ce3efa12bda6a3e2cc07de646b3b411eb36395072eb0dc57744e5098747579
+  input_hash: aa3e90f2cbf5e0d7f981b26bba31b00f27f08146740374f1ccd8020b68b383bb
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/HybridBC14HistoricalData/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/HybridBC14HistoricalData/app
     title: src/Apps/W1/HybridBC14HistoricalData/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -105,4 +105,4 @@ First-party app · folder `src/Apps/W1/HybridBC14HistoricalData/app` · namespac
 |---|---|---|
 | 46882 | [BC14 Historical Data](../objects/permissionset/46882.md) |  |
 
-Source: [src/Apps/W1/HybridBC14HistoricalData/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/HybridBC14HistoricalData/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/HybridBC14HistoricalData/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/HybridBC14HistoricalData/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

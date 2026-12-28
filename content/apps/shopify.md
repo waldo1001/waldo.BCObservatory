@@ -2,7 +2,7 @@
 id: app/shopify
 type: app
 title: Shopify
-summary: "Shopify (Microsoft.Integration): 514 objects in BC29-30 (204 codeunits, 77 pages, 74 enums, 65 tables, 26 page extensions, ...); documented by 4 Learn hubs."
+summary: "Shopify (Microsoft.Integration): 516 objects in BC29-30 (204 codeunits, 77 pages, 75 enums, 66 tables, 26 page extensions, ...); documented by 4 Learn hubs."
 tier: official
 language: en
 tags:
@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 38b05b76f901f131a981b611934613e75d19e0b4f92002c2ce3a026ed58fc2bf
+  input_hash: 9b5dcf04245451d71010e71d9a8e213d691dafec18883346bea70d1930022470
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/Shopify/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/Shopify/app
     title: src/Apps/W1/Shopify/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -95,6 +95,7 @@ links:
     - object/table/30162
     - object/table/30163
     - object/table/30400
+    - object/table/30450
     - object/tableextension/30101
     - object/tableextension/30102
     - object/tableextension/30103
@@ -229,7 +230,6 @@ links:
     - object/report/30110
     - object/report/30111
     - object/report/30112
-    - object/report/30113
   features:
     - feature/574128
     - feature/573340
@@ -253,12 +253,12 @@ present_in:
   - "29"
   - "30"
 counts:
-  objects: 514
+  objects: 516
   by_type:
     codeunit: 204
     page: 77
-    enum: 74
-    table: 65
+    enum: 75
+    table: 66
     pageextension: 26
     report: 22
     interface: 21
@@ -273,7 +273,7 @@ counts:
 
 # Shopify
 
-> Shopify (Microsoft.Integration): 514 objects in BC29-30 (204 codeunits, 77 pages, 74 enums, 65 tables, 26 page extensions, ...); documented by 4 Learn hubs.
+> Shopify (Microsoft.Integration): 516 objects in BC29-30 (204 codeunits, 77 pages, 75 enums, 66 tables, 26 page extensions, ...); documented by 4 Learn hubs.
 
 First-party app · folder `src/Apps/W1/Shopify/app` · namespace `Microsoft.Integration` · BC29-30 · system integration · facts from the code pillar and the joins, nothing machine-written
 
@@ -288,9 +288,9 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 
 ## Objects
 
-514 objects, by type.
+516 objects, by type.
 
-### Tables (65)
+### Tables (66)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -359,6 +359,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 30162 | [Shpfy Refund Shipping Line](../objects/table/30162.md) | Refund Shipping Line |
 | 30163 | [Shpfy Product Collection](../objects/table/30163.md) | Shopify Product Collection |
 | 30400 | [Shpfy Market Catalog Relation](../objects/table/30400.md) | Shopify Market Catalog Relation |
+| 30450 | [Shpfy Store Authentication](../objects/table/30450.md) | Shopify Store Authentication |
 
 ### Table extensions (18)
 
@@ -732,7 +733,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 30457 | [Shpfy Mtfld Type Article Ref](../objects/codeunit/30457.md) |  |
 | 30458 | [Shpfy Delete Webhook Subs.](../objects/codeunit/30458.md) |  |
 
-### Enums (74)
+### Enums (75)
 
 | Id | Name | Caption |
 |---|---|---|
@@ -808,6 +809,7 @@ The topic hubs whose Learn pages name this app's pages and reports (a table coun
 | 30169 | [Shpfy Catalog Type](../objects/enum/30169.md) |  |
 | 30170 | [Shpfy Return Line Type](../objects/enum/30170.md) |  |
 | 30171 | [Shpfy Currency Handling](../objects/enum/30171.md) | Shopify Currency Handling |
+| 30172 | [Shpfy Move Negative Lines To](../objects/enum/30172.md) |  |
 | 30178 | [Shpfy FF Request Status](../objects/enum/30178.md) | Shopify Fulfillment Request Status |
 | 30179 | [Shpfy Incl. in Product Sync](../objects/enum/30179.md) | Include in Product Sync |
 
@@ -871,4 +873,4 @@ Possibly related: these roadmap features have "Shopify" in their title. A name m
 - [Synchronize tariff numbers and origin values with Shopify](../features/573344.md) (ga, GA 2026-10)
 - [Sell to business customers on more Shopify plans with B2B company sync](../features/576836.md) (ga, GA 2026-07)
 
-Source: [src/Apps/W1/Shopify/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/Shopify/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/Shopify/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/Shopify/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

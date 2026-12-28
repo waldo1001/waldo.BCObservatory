@@ -14,7 +14,7 @@ review:
   at: "2026-11-20T00:45:33.279Z"
   flags: []
 generated:
-  at: "2026-12-24T00:55:31.519Z"
+  at: "2026-12-28T00:55:41.872Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
@@ -1514,6 +1514,6 @@ Objects: [permissionsetextension/18661 "D365 BASIC - India TDS"](../objects/perm
 
 ## Other versions
 
-- BC30: 1260 objects differ from W1 (0 fields, 0 events added)
+- BC30: 1262 objects differ from W1 (0 fields, 0 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

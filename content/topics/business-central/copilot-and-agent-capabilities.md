@@ -12,7 +12,7 @@ review:
   at: "2026-12-23T01:03:40.847Z"
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -355,12 +355,12 @@ links:
     - topic/business-central/copilot-and-agent-capabilities/suggest-number-series-preview
     - topic/business-central/copilot-and-agent-capabilities/summarize-preview
   localizations: []
-  videos:
-    - video/WFAZLsUTk20
-    - video/xJ8gYzvWnTI
+  videos: []
   posts:
-    - post/thinkaboutit-be/7169
+    - post/gerardorenteria-blog/15390
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-tech-days-2026--908b4ceb5d
     - post/thinkaboutit-be/7797
+    - post/thinkaboutit-be/7977
     - post/yzhums-com/69476
   guidelines: []
   changes:
@@ -394,8 +394,8 @@ children:
 coverage:
   learn: 53
   code: 33
-  video: 2
-  blog: 3
+  video: 0
+  blog: 5
   guideline: 0
 bc_forms:
   - 16
@@ -496,11 +496,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14894 [SOA] Rename Contextual intelligence setup heading to Business Skills](../../changes/bcapps/14894.md) (code change): "Sales Order Agent setup page, the section heading 'Contextual intelligence"
 - [#15101 removing PA-adhoc assigning of permissionsets](../../changes/bcapps/15101.md) (code change): "Removed custom permission set assignment code from Payables Agent"
 - [#15145 PA V2 fixes to some failure modes](../../changes/bcapps/15145.md) (code change): "Payables Agent V2 fixes agent confusion about external document numbers"
-- [Quick Tip: Business Central Launch Event 2025 Wave 2: 47 Must-Watch Videos](../../posts/thinkaboutit-be/7169.md) (community post): "Major focus on Copilot and AI integration for automation and decision-making"
+- [New Application Ideas of Dynamics 365 Business Central (2026 AUG)](../../posts/gerardorenteria-blog/15390.md) (community post): "Multiple feature requests across copilot/agents, data migrations, and development tools."
+- [BC Tech Days 2026](../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-tech-days-2026--908b4ceb5d.md) (community post): "AI agents were the dominant topic across all sessions and conversations"
 - [Quick Tip: Business Central Launch Edition 2026 Wave 1: 37 Sessions](../../posts/thinkaboutit-be/7797.md) (community post): "New Payables Agent and Business Central integration with Microsoft Copilot Studio"
+- [Quick Tip: What’s in Business Central Update 28.2](../../posts/thinkaboutit-be/7977.md) (community post): "Sales Order Agent now supports Belgium and Switzerland with optimized text search language settings"
 - [Dynamics 365 Business Central: All Copilot and agent capabilities](../../posts/yzhums-com/69476.md) (community post): "Business Central offers multiple AI-powered Copilot features for productivity"
-- [What's New: Business Central Agent Instruction History](../../videos/WFAZLsUTk20.md) (video): "Business Central Agent Instruction History"
-- [What's New: Business Central User Experience and Productivity (2026 release wave 1)](../../videos/xJ8gYzvWnTI.md) (video): "agent task pane; sales order agent; payables agent; review bar"
 
 ## Business Central pages and reports
 

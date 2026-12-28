@@ -15,16 +15,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-11-30T14:53:51.939Z"
+  at: "2026-12-28T00:57:57.109Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: c96c46b60a8d21435928508e7ee786d9703a1c6fc587df921a5b1ab33d833749
+  input_hash: 71c873cd39739823d0da698b234c5e032f7e6421aaa920bfb362dac1e7be57eb
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/OnboardingSignals/app
+    url: https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/OnboardingSignals/app
     title: src/Apps/W1/OnboardingSignals/app (main)
     date: null
-    commit: f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671
+    commit: 37d70ff7fcd5cb420af4847fde981b3b84c10fcf
     t: null
     quote: null
 links:
@@ -83,4 +83,4 @@ First-party app · folder `src/Apps/W1/OnboardingSignals/app` · BC29-30 · syst
 |---|---|---|
 | 20370 | [First Party Signals](../objects/enumextension/20370.md) |  |
 
-Source: [src/Apps/W1/OnboardingSignals/app](https://github.com/microsoft/BCApps/tree/f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671/src/Apps/W1/OnboardingSignals/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.
+Source: [src/Apps/W1/OnboardingSignals/app](https://github.com/microsoft/BCApps/tree/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/OnboardingSignals/app); objects from data/code/, hubs from data/index/docs-objects.json through the object pages.

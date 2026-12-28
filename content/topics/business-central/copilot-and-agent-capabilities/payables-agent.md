@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -75,7 +75,6 @@ links:
     - video/OvI9jaA1mJY
     - video/uh5S1i7uDlo
     - video/Xc3ISQ7NAaQ
-    - video/xJ8gYzvWnTI
     - video/YsmwHqxL1Zc
   posts:
     - post/demiliani-com/12076
@@ -100,7 +99,7 @@ children: []
 coverage:
   learn: 5
   code: 4
-  video: 7
+  video: 6
   blog: 7
   guideline: 0
 bc_forms:
@@ -165,7 +164,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Payables Agent (2026 release wave 1)](../../../videos/OvI9jaA1mJY.md) (video): "One-to-one invoice and purchase order line matching; Payables Agent free trial and credit-based pricing"
 - [Transform Vendor Invoice Processing With the Payables Agent in Dynamics 365 Business Central (2025)](../../../videos/uh5S1i7uDlo.md) (video): "payables agent; vendor invoice processing; ai automation"
 - [What's New: Payables Agent Update (2025 release wave 2)](../../../videos/Xc3ISQ7NAaQ.md) (video): "AI-powered invoice processing; Email-based invoice ingestion; Draft invoice review"
-- [What's New: Business Central User Experience and Productivity (2026 release wave 1)](../../../videos/xJ8gYzvWnTI.md) (video): "Payables agent; agent tasks management; feedback experience"
 - [Introducing: Payables Agent (2025 release wave 1)](../../../videos/YsmwHqxL1Zc.md) (video): "Payables Agent; E-document connector for Microsoft 365; Intelligent accounting"
 
 ## Business Central pages and reports

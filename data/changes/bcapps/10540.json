@@ -327,7 +327,7 @@
   },
   "join": {
     "major": "30",
-    "commit": "f53bb0f1ecd89fde9f133f9dcaf5bf43cf5f2671",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
     "objects": [
       {
         "path": "src/Apps/CZ/CoreLocalizationPack/app/Src/ReportExtensions/StdSalesProFormaInvCZL.ReportExt.al",
@@ -660,6 +660,17 @@
         "page": "report/1308"
       },
       {
+        "path": "src/Layers/W1/BaseApp/Sales/Setup/LogoPositionOnDocuments.Enum.al",
+        "status": "added",
+        "key": "enum/313",
+        "type": "enum",
+        "id": 313,
+        "name": "Logo Position on Documents",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "enum/313"
+      },
+      {
         "path": "src/Layers/W1/BaseApp/Sales/Setup/SalesReceivablesSetup.Table.al",
         "status": "modified",
         "key": "table/311",
@@ -727,11 +738,6 @@
       {
         "path": "src/Layers/NO/BaseApp/Sales/History/StandardSalesInvoice.Report.al",
         "status": "modified",
-        "reason": "not-in-snapshot"
-      },
-      {
-        "path": "src/Layers/W1/BaseApp/Sales/Setup/LogoPositionOnDocuments.Enum.al",
-        "status": "added",
         "reason": "not-in-snapshot"
       }
     ]

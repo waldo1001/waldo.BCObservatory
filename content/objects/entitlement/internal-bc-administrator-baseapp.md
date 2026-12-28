@@ -2,7 +2,7 @@
 id: object/entitlement/internal-bc-administrator-baseapp
 type: object
 title: Entitlement "Internal BC Administrator BaseApp"
-summary: Entitlement "Internal BC Administrator BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
+summary: Entitlement "Internal BC Administrator BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30, changed in BC30.
 tier: official
 language: en
 tags:
@@ -10,7 +10,7 @@ tags:
   - base application
 versions:
   introduced: null
-  last_changed: null
+  last_changed: "30"
   deprecated: null
 review:
   state: derived
@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:55:31.519Z"
+  at: "2026-12-28T00:55:41.872Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 13b78b60d1c60b32a50cc24204a7ace7742df77b6b80049e93f972392d86ba7b
+  input_hash: 03c8f14028b2740cae2d7ab98e23d72c2c12e1cb218d6c35279ebaf26d866a77
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Layers/W1/BaseApp/Entitlements/InternalBCAdministratorBaseApp.Entitlement.al
@@ -58,7 +58,8 @@ present_in:
   - "28"
   - "29"
   - "30"
-changed_in: []
+changed_in:
+  - "30"
 source_major: "29"
 obsolete: null
 countries: []
@@ -81,7 +82,7 @@ relations:
 
 # Entitlement "Internal BC Administrator BaseApp"
 
-> Entitlement "Internal BC Administrator BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
+> Entitlement "Internal BC Administrator BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30, changed in BC30.
 
 Base Application · System.Security.AccessControl · BC23-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/Layers/W1/BaseApp/Entitlements/InternalBCAdministratorBaseApp.Entitlement.al) · facts from BC29
 
@@ -92,7 +93,7 @@ Base Application · System.Security.AccessControl · BC23-30 · [source at 0a758
 ## Across versions
 
 - Present in: BC23-30
-- Changed (declaration) in: none
+- Changed (declaration) in: BC30
 
 Source: AL metadata extracted from the code (names, ids, signatures, properties); no code bodies (D10).
 

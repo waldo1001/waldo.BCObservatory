@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:38.666Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -127,6 +127,7 @@ links:
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-5164599344222477027--9edacb0c44
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7334878023159275001--89079995d0
+    - post/olofsimren-com/3630
     - post/olofsimren-com/3779
     - post/thedynamicsexplorer-com/7097
   guidelines: []
@@ -156,7 +157,7 @@ coverage:
   learn: 9
   code: 26
   video: 0
-  blog: 4
+  blog: 5
   guideline: 0
 bc_forms:
   - 291
@@ -258,6 +259,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#192 Add SCM functional knowledge domain](../../../changes/bcquality/192.md) (code change): "available-to-promise and requisition action messages"
 - [Approval Workflows for Item Journals and Requisition Worksheets](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-5164599344222477027--9edacb0c44.md) (community post): "requisition worksheets, and planning worksheets can require approval before converting lines"
 - [Create Purchase Orders from Drop Shipments](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7334878023159275001--89079995d0.md) (community post): "Create Purchase Orders action on sales orders; drop shipment lines in order planning calculations"
+- [Copilot in Planning Parameter Worksheet](../../../posts/olofsimren-com/3630.md) (community post): "suggest inventory planning parameters for items based on ABC classification"
 - [Approval Workflows in Planning Worksheet](../../../posts/olofsimren-com/3779.md) (community post): "planners carry out planning suggestions and addresses compliance requirements"
 - [Dynamics 365 Business Central – How to use the “Recurring Requisition Worksheet” for Recurring Purchase Orders](../../../posts/thedynamicsexplorer-com/7097.md) (community post): "Recurring Requisition Worksheet automates repeated purchases of the same items"
 

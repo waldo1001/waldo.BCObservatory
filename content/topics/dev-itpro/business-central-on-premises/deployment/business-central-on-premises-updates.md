@@ -6,12 +6,12 @@ summary: "Business Central on-premises update pages for current release waves: 2
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-28T01:08:52.462Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -166,7 +166,7 @@ narrative: generated
 
 > Business Central on-premises update pages for current release waves: 2025 release wave 1, 2025 release wave 2 and 2026 release wave 1. They answer which cumulative updates, hotfixes and regulatory features were released, with build numbers. An archive covers versions 13 to 25.
 
-Path: [Business Central on-premises](../../business-central-on-premises.md) > [Deployment](../deployment.md) > Business Central on-premises updates · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../../business-central-on-premises.md) > [Deployment](../deployment.md) > Business Central on-premises updates · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

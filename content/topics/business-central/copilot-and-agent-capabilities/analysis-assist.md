@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:09.958Z"
   flags: []
 generated:
-  at: "2026-12-23T01:03:45.974Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -66,7 +66,6 @@ links:
     - topic/business-central/copilot-and-agent-capabilities
   localizations: []
   videos:
-    - video/58yOwN3GY2Q
     - video/BofJJPqgrTI
     - video/H5EuObmeF4o
     - video/mHrY_OI0qNo
@@ -83,7 +82,7 @@ children: []
 coverage:
   learn: 2
   code: 24
-  video: 5
+  video: 4
   blog: 1
   guideline: 0
 bc_forms:
@@ -149,7 +148,6 @@ Start with the analyze data in lists page to understand what you can ask for, th
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Business Central 2025 wave 2 (BC27): Use enhanced analysis assist with Copilot](../../../posts/yzhums-com/68492.md) (community post): "Copilot analysis assist enables users to request data analysis views using natural language descriptions"
-- [Microsoft Copilot in Business Central](../../../videos/58yOwN3GY2Q.md) (video): "Copilot; ai assistant; analysis views for data-driven decisions"
 - [What's New: Excel Layouts For Developers (2024 release wave 1)](../../../videos/BofJJPqgrTI.md) (video): "Excel Copilot for Data Analysis; Open in Excel from List Pages"
 - [Everything Coming to Business Central 2025 Wave 2 (You Need to Know This)](../../../videos/H5EuObmeF4o.md) (video): "analysis assist with Copilot; Enhanced analysis assist with Copilot"
 - [Introducing: AI-Powered Analysis with Copilot (2024 release wave 1)](../../../videos/mHrY_OI0qNo.md) (video): "AI-Powered Analysis with Copilot; Analysis Assist; Analyze List Action; Semantic Understanding"

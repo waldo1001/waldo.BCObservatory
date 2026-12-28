@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.157Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -71,6 +71,7 @@ links:
   posts:
     - post/demiliani-com/11817
     - post/demiliani-com/12002
+    - post/demiliani-com/17940
     - post/jpearson-blog/1485
     - post/jpearson-blog/1535
     - post/jpearson-blog/1601
@@ -89,7 +90,7 @@ coverage:
   learn: 5
   code: 0
   video: 2
-  blog: 5
+  blog: 6
   guideline: 0
 bc_forms: []
 member_hash: 5f81750627e96a1b61a6b2522a5843d9ff2fca65b2e2e1fb45389ef056851762
@@ -159,6 +160,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9430 Fix untrappable JSON error in E-Document ADI import (Bug 640122)](../../../changes/bcapps/9430.md) (code change): "E-Document matching assistance import now handles malformed Azure Document Intelligence responses gracefully"
 - [Azure Function SQL Trigger: how to use it (and why it can be useful in your Business Central projects)](../../../posts/demiliani-com/11817.md) (community post): "Azure SQL Triggers for Azure Functions enable real-time event-driven integrations with Business Central"
 - [Azure Logic Apps: are you handling large blobs? Keep memory usage under control.](../../../posts/demiliani-com/12002.md) (community post): "Azure Logic Apps: are you handling large blobs? Keep memory usage under control"
+- [Copilots & Agents for BC #9: The conference is over. The learning isn’t.](../../../posts/demiliani-com/17940.md) (community post): "ASP.NET Core backend indexes speaker PDFs in Azure AI Search"
 - [Calling Business Central APIs Without a Client Secret](../../../posts/jpearson-blog/1485.md) (community post): "Azure Function or Static Web App backend can call Business Central APIs"
 - [Calling Business Central Directly from a Managed Identity](../../../posts/jpearson-blog/1535.md) (community post): "Managed identities can be granted Business Central API permissions directly"
 - [Integration with Azure Static Web Apps from Business Central](../../../posts/jpearson-blog/1601.md) (community post): "Integration with Azure Static Web Apps from Business Central"

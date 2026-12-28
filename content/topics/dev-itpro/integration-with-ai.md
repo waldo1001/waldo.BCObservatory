@@ -12,7 +12,7 @@ review:
   at: "2026-12-06T00:54:52.153Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-28T01:08:52.586Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -313,8 +313,13 @@ links:
   localizations: []
   videos:
     - video/K8nFVw5M-Po
+    - video/xB9kszf93hE
   posts:
     - post/demiliani-com/13611
+    - post/demiliani-com/13695
+    - post/demiliani-com/17940
+    - post/olofsimren-com/3585
+    - post/olofsimren-com/3630
   guidelines: []
   changes:
     - change/bcapps/10205
@@ -330,8 +335,8 @@ children:
 coverage:
   learn: 56
   code: 3
-  video: 1
-  blog: 1
+  video: 2
+  blog: 5
   guideline: 0
 bc_forms:
   - 8350
@@ -378,7 +383,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10205 Deprecate Text Completion API in AI SDK (work item 621038)](../../changes/bcapps/10205.md) (code change): "The Text Completion API in the Azure OpenAI AI module is marked obsolete"
 - [From Chat Completions to Responses API: why Azure OpenAI’s new paradigm changes everything.](../../posts/demiliani-com/13611.md) (community post): "Business Central's System.AI namespace currently wraps Chat Completions and provides guardrails, telemetry, and managed resources"
+- [Why Customer’s AI project fail? The gap between hype and reality.](../../posts/demiliani-com/13695.md) (community post): "Successful AI agents need orchestration layers handling multiple integrations"
+- [Copilots & Agents for BC #9: The conference is over. The learning isn’t.](../../posts/demiliani-com/17940.md) (community post): "retrieval-augmented generation and Microsoft Agent Framework"
+- [Copilot Inventory Queries](../../posts/olofsimren-com/3585.md) (community post): "sends the user question plus JSON inventory data to an Azure OpenAI model"
+- [Copilot in Planning Parameter Worksheet](../../posts/olofsimren-com/3630.md) (community post): "uses Copilot powered by Azure OpenAI to suggest inventory planning parameters"
 - [Business Central Under the Hood Special Edition: The Future of AL with Vibe Coding](../../videos/K8nFVw5M-Po.md) (video): "ai-assisted development; agent mode; github copilot; specification-driven development"
+- [Getting Started With Agent Testing: Why Are Evaluations Important? (Part 1)](../../videos/xB9kszf93hE.md) (video): "ai evaluations framework; programmatic evaluation"
 
 ## Business Central pages and reports
 
