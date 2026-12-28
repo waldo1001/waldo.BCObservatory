@@ -76,8 +76,9 @@ cross-referenced, agent-first knowledge base. This file is the entry point for h
   request, or finds it merged, removes it. Remove only when every check holds:
   1. merged: `gh pr view <n> --json state,headRefOid` says `MERGED` and that head is the branch tip (a squash merge is no
      ancestor of `main`); work pushed to `main` without a pull request: `git merge-base --is-ancestor <tip> origin/main`;
-  2. `git -C <worktree> status --porcelain --ignored` lists only `node_modules/`, `dist/` and `site/.astro/`. Look at
-     anything else (`.env`, `vault/`, `.cache/`, a database) first: `git worktree remove` deletes ignored files silently;
+  2. `git -C <worktree> status --porcelain --ignored` lists only `node_modules/`, `dist/`, `site/.astro/` and
+     `packages/mcp/mcpb-out/` (`npm test` builds it). Look at anything else (`.env`, `vault/`, `.cache/`, a database)
+     first: `git worktree remove` deletes ignored files silently;
   3. nothing uses it: no process works in it (`lsof -a -d cwd -Fn | grep -E '^n<worktree>(/|$)'`), no open session and
      no schedule names it.
 
