@@ -16,13 +16,17 @@ else
 fi
 dseditgroup -o checkmember -m "$BCOBS_USER" admin >/dev/null 2>&1 && die "$BCOBS_USER must not be an admin"
 chmod 700 "$BCOBS_HOME"
+admin_home="$(dscl . -read "/Users/${SUDO_USER:-root}" NFSHomeDirectory | awk '{print $2}')"
+if as_bcobs /bin/ls "$admin_home" >/dev/null 2>&1; then die "$BCOBS_USER can list $admin_home (make it mode 700)"; fi
+if as_bcobs /usr/bin/sudo -n /usr/bin/true >/dev/null 2>&1; then die "$BCOBS_USER can use sudo"; fi
+ok "$BCOBS_USER cannot read $admin_home and has no sudo"
 for d in "$OBS_DIR" "$OBS_DIR/repo" "$OBS_DIR/vault" "$OBS_DIR/cache" "$OBS_DIR/logs" "$BCOBS_HOME/.config" "$ENV_DIR" "$BCOBS_HOME/.ssh"; do
   install -d -o "$BCOBS_USER" -g staff -m 700 "$d"
 done
 ok "directories under $OBS_DIR"
 
 key="$BCOBS_HOME/.ssh/bcobs_vault"
-[[ -f "$key" ]] || as_bcobs ssh-keygen -q -t ed25519 -N "" -C "bcobs@mini vault deploy key" -f "$key"
+[[ -f "$key" ]] || as_bcobs ssh-keygen -q -t ed25519 -N "" -C "bcobs@$(scutil --get LocalHostName) vault deploy key" -f "$key"
 cat > "$BCOBS_HOME/.ssh/config" <<CFG
 Host github-vault
   HostName github.com

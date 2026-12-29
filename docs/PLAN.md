@@ -270,7 +270,7 @@ Backfill math at default quotas: 528 Microsoft videos ≈ 3 weeks at 25/night; L
 Repo settings via `scripts/setup-github.sh` (prev, extended): Pages source = Actions, fork PR workflows require
 approval, default token read-only unless declared, squash merges, topics, **no repository secrets at all**.
 
-### 4.5 Mac Mini provisioning (`infra/mini/`, idempotent, driven from the laptop over `ssh mac-mini`)
+### 4.5 Mac Mini provisioning (`infra/mini/`, idempotent, driven from the laptop over ssh)
 
 Everything runs as a dedicated standard user `bcobs` (hidden, no GUI login) so the pipeline cannot read Jarvis's
 env files, waldo's SSH keys or the lake. Because `bcobs` never logs in, the runner is a **system LaunchDaemon**
@@ -282,7 +282,7 @@ with `UserName bcobs` (LaunchAgents and `pm2 startup` only start after that user
 | 1 | `10-brew.sh` | auto (brew is machine-wide) | `brew install yt-dlp ffmpeg deno uv gh jq`; check `brew list` first |
 | 2 | `20-worker-user.sh` | **sudo approval** | `sysadminctl -addUser bcobs -fullName "BC Observatory" -password <random, discarded> -home /Users/bcobs`; `/Users/bcobs/observatory/{repo,vault,cache}`; ed25519 key for the vault deploy key (public key printed) |
 | 3 | `30-claude.sh` | install auto; **auth approval** | native installer as `bcobs` → `~/.local/bin/claude` (pinned version from `config/tooling.json`); owner runs `claude setup-token` in a browser session and pastes the token; `/Users/bcobs/.config/bcobservatory/env` (0600) gets `CLAUDE_CODE_OAUTH_TOKEN`, `BCOBS_USAGE_OAUTH_TOKEN` (login-scoped; same source as Jarvis's `JARVIS_USAGE_OAUTH_TOKEN`), `BCOBS_VAULT_DIR`, `TZ=Europe/Brussels`, `PATH`; asserts `ANTHROPIC_API_KEY` unset |
-| 4 | `40-runner.sh <registration-token>` | **runner approval** | laptop: `gh api -X POST repos/waldo1001/waldo.BCObservatory/actions/runners/registration-token` (short-lived); Mini as `bcobs`: download osx-arm64 runner, sha256 check, `./config.sh --unattended --replace --name macmini-bcobs --labels bcobs`; runner `.path` file = full PATH |
+| 4 | `40-runner.sh --name <runner> --label <label>` | **runner approval** | laptop: `gh api -X POST repos/waldo1001/waldo.BCObservatory/actions/runners/registration-token` (short-lived); Mini as `bcobs`: download osx-arm64 runner, sha256 check, `./config.sh --unattended --name <runner> --labels <label>` (never `--replace`, D137); runner `.path` file = full PATH |
 | 5 | `50-daemon.sh` | **sudo approval** | installs `/Library/LaunchDaemons/com.bcobservatory.runner.plist` (UserName bcobs, KeepAlive, WorkingDirectory `/Users/bcobs/actions-runner`, EnvironmentVariables PATH/HOME/TZ, logs to `/Users/bcobs/observatory/logs`); `launchctl bootstrap system …` |
 | 6 | `60-vault.sh` | **owner adds deploy key (write) to the vault repo** | clone vault, test push |
 | 7 | `70-power.sh` | **sudo approval** | `pmset -a autorestart 1` |

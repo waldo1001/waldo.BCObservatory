@@ -13,7 +13,7 @@ if [[ -f "$DAEMON_PLIST" ]]; then
 else warn "daemon not installed yet (50-daemon.sh)"; fi
 say "bcobs checkout of $REPO_URL"
 repo="$OBS_DIR/repo"
-if [[ -d "$repo/.git" ]]; then as_bcobs git -C "$repo" pull -q --ff-only; else rmdir "$repo" 2>/dev/null || true; as_bcobs git clone -q "$REPO_URL" "$repo"; fi
+if [[ -d "$repo/.git" ]]; then as_bcobs git -C "$repo" pull -q --ff-only; else rmdir "$repo" 2>/dev/null || true; as_bcobs git clone -q --depth 1 "$REPO_URL" "$repo"; fi
 ok "$(as_bcobs git -C "$repo" log -1 --format='%h %s')"
 say "self-check as $BCOBS_USER"
 as_bcobs bash "$repo/infra/mini/selfcheck.sh"

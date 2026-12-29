@@ -6,7 +6,9 @@ need_root
 gate "clone $VAULT_SSH into $OBS_DIR/vault and push a test commit" "$@"
 vault="$OBS_DIR/vault"
 if [[ -d "$vault/.git" ]]; then
-  as_bcobs git -C "$vault" pull -q --ff-only && ok "vault up to date"
+  # not `pull && ok`: set -e ignores a failure there, and a stale vault makes the next nightly's push fail
+  as_bcobs git -C "$vault" pull -q --ff-only
+  ok "vault up to date at $(as_bcobs git -C "$vault" log -1 --format='%h %cI')"
 else
   rmdir "$vault" 2>/dev/null || true
   as_bcobs git clone -q "$VAULT_SSH" "$vault"
