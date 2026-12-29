@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:21:35.324Z"
   flags: []
 generated:
-  at: "2026-11-30T11:13:07.399Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -101,7 +101,8 @@ links:
   topics:
     - topic/business-central/business-functionality/warehouse-management
   localizations: []
-  videos: []
+  videos:
+    - video/198d9piIoE0
   posts: []
   guidelines: []
   changes:
@@ -117,7 +118,7 @@ children: []
 coverage:
   learn: 8
   code: 12
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -185,6 +186,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10125 [Extensibility Request] issue 30395: expose production pick grouping number](../../../../changes/bcapps/10125.md) (code change): "New event enables extensions to modify the warehouse pick grouping number"
 - [#13102 Create putaway template bin validation](../../../../changes/bcapps/13102.md) (code change): "Put-away template bin validation now excludes receipt, shipment, and posted receipt-line bins"
+- [What's New: Reservation Worksheet and Fulfillment Suggestions (2023 release wave 2)](../../../../videos/198d9piIoE0.md) (video): "warehouse shipments; inventory picks; Automated Create Warehouse Shipments"
 
 ## Business Central pages and reports
 

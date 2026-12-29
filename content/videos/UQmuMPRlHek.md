@@ -22,7 +22,7 @@ review:
   at: "2026-10-07T23:04:48.929Z"
   flags: []
 generated:
-  at: "2026-10-24T00:06:36.600Z"
+  at: "2026-12-29T01:05:29.982Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -109,7 +109,8 @@ evidence:
 links:
   learn: []
   objects: []
-  features: []
+  features:
+    - feature/573370
   topics: []
   localizations: []
   videos: []
@@ -197,10 +198,12 @@ features:
     verified: false
     status_source: video
   - name: Copilot feature permissions
-    status: unclear
+    status: ga
     t: 539
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573370"
   - name: Data privacy - no AI model training
     status: unclear
     t: 560
@@ -286,8 +289,10 @@ It then walks through the Copilot and AI capabilities page, where admins see eac
 | Azure OpenAI Service integration | status not stated | [5:58](https://www.youtube.com/watch?v=UQmuMPRlHek&t=358s) |  |
 | Data movement control | status not stated, demoed | [6:39](https://www.youtube.com/watch?v=UQmuMPRlHek&t=399s) |  |
 | Copilot security and user context | status not stated | [8:39](https://www.youtube.com/watch?v=UQmuMPRlHek&t=519s) |  |
-| Copilot feature permissions | status not stated | [8:59](https://www.youtube.com/watch?v=UQmuMPRlHek&t=539s) |  |
+| Copilot feature permissions | generally available (roadmap [Manage agent permissions easier](../features/573370.md)) | [8:59](https://www.youtube.com/watch?v=UQmuMPRlHek&t=539s) |  |
 | Data privacy - no AI model training | status not stated | [9:20](https://www.youtube.com/watch?v=UQmuMPRlHek&t=560s) |  |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## Quotes
 

@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-28T00:55:41.872Z"
+  at: "2026-12-29T00:56:16.646Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 04a5de5851a9311f8582857fa173384851a7432c67a2c5814329bb73949e045d
+  input_hash: 1fc069ca81ad22a7294f5f31a42645dc185c84a863ca285e861c062a97770e90
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNoOrder/PADevInvoiceNoOrderVariant.Interface.al
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15235
 object_type: interface
 object_id: null
 name: PADev Invoice No Order Variant
@@ -99,6 +101,10 @@ From the extracted call graph of BC30 (graphify-al on the snapshot checkout): ca
 
 - [Codeunit 133310 "PADev Fixture Library"](../codeunit/133310.md) (3 calls: `DeclareItems → ItemA4Paper`, `DeclareItems → ItemDeskLamp`, `GetVendor → SunshineVendor`)
 - [Codeunit 133302 "PADev Scenario Declarations"](../codeunit/133302.md) (1 call: `DeclareItems → AddFixture`)
+
+## Recent changes
+
+- 2026-12-17 [#15235 Developer tools for the PA](../../changes/bcapps/15235.md) (main, BC30, feature, added)
 
 ## Across versions
 

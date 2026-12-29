@@ -12,7 +12,7 @@ review:
   at: "2026-12-28T01:08:52.584Z"
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -161,8 +161,7 @@ links:
   topics:
     - topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions
   localizations: []
-  videos:
-    - video/a1LQ3-SCtPE
+  videos: []
   posts: []
   guidelines: []
 learn_toc_path:
@@ -176,7 +175,7 @@ children: []
 coverage:
   learn: 17
   code: 0
-  video: 1
+  video: 0
   blog: 0
   guideline: 0
 bc_forms:
@@ -232,12 +231,6 @@ Supporting pages cover C/AL to AL conversion with Txt2Al, migrating tables and f
 - [Upgrading Reports](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-reports): Describes how to upgrade reports
   - In the observatory: [Codeunit 44 "ReportManagement"](../../../../../objects/codeunit/44.md)
 - [Upgrading Unmodified C/AL Application to version 23](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-unmodified-application-v14-v23): Describes how to upgrade an unmodified Business Central 14 application to version 23
-
-## Videos and posts
-
-Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
-
-- [What's New: Server and Database - A Faster Data Stack (2023 release wave 2)](../../../../../videos/a1LQ3-SCtPE.md) (video): "A Faster Data Stack (2023 release wave 2)"
 
 ## Business Central pages and reports
 

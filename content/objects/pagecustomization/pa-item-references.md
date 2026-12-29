@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-28T00:55:41.872Z"
+  at: "2026-12-29T00:56:16.646Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: afc1d0f46e82afa7be5b3a168289dfc6b4f4a46fb5ccc565163a5ca60024286a
+  input_hash: 88b24189513c794c50118766c2f446daba6ec35f2f5b1f6f71ba3899ea111195
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/PayablesAgent/app/Flows/Execution/AgentWorkspace/PAItemReferences.PageCust.al
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/14848
 object_type: pagecustomization
 object_id: null
 name: PA Item References
@@ -75,6 +77,10 @@ relations:
 > Page customization "PA Item References" in PayablesAgent (Microsoft.Agent.PayablesAgent). Introduced in BC30.
 
 PayablesAgent · Microsoft.Agent.PayablesAgent · BC30 · [source at 37d70ff7](https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/PayablesAgent/app/Flows/Execution/AgentWorkspace/PAItemReferences.PageCust.al) · facts from BC30
+
+## Recent changes
+
+- 2026-12-04 [#14848 Payables Agent V2: make Item References read-only for the agent](../../changes/bcapps/14848.md) (main, BC30, fix, added)
 
 ## Across versions
 

@@ -12,7 +12,7 @@ review:
   at: "2026-12-24T01:04:45.658Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -280,10 +280,7 @@ links:
     - topic/dev-itpro/development/extension-lifecycle/updating-and-hotfixing
     - topic/dev-itpro/development/extension-lifecycle/deprecating-code
   localizations: []
-  videos:
-    - video/dSPRY1_f1S0
-    - video/Gjs00Wy0HlI
-    - video/WU2fLjIQSuU
+  videos: []
   posts:
     - post/demiliani-com/12116
     - post/demiliani-com/12123
@@ -314,7 +311,7 @@ children:
 coverage:
   learn: 35
   code: 0
-  video: 3
+  video: 0
   blog: 4
   guideline: 0
 bc_forms:
@@ -387,9 +384,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central on-prem: be careful when referencing .NET assemblies across versions.](../../../posts/demiliani-com/12123.md) (community post): "Extensions must be compiled with .NET Standard assemblies when published to service tiers"
 - [Dynamics 365 Business Central: sharing packaged resources between apps in AL.](../../../posts/demiliani-com/17843.md) (community post): "apps can now share packaged resource files with other apps through publicResourceFolders"
 - [Business Central 2026 release wave 2 (BC29): Retained DEV extensions (DEV extensions remain installed during environment update)](../../../posts/yzhums-com/76570.md) (community post): "DEV extensions published from VS Code are no longer uninstalled when an environment is updated"
-- [AL Go for GitHub February Office Hour](../../../videos/dSPRY1_f1S0.md) (video): "Private repository support in AL-Go"
-- [What's New: AL-Go for GitHub on Build and Performance (2025 release wave 1)](../../../videos/Gjs00Wy0HlI.md) (video): "What's New: AL-Go for GitHub on Build and Performance"
-- [What's New: AL Go for GitHub (2023 release wave 2)](../../../videos/WU2fLjIQSuU.md) (video): "Update AL Go system files workflow"
 
 ## Business Central pages and reports
 

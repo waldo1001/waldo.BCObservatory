@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:28:18.791Z"
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -50,6 +50,7 @@ links:
     - topic/dev-itpro/development/development-environment
   localizations: []
   videos:
+    - video/px1MOyXfmnQ
     - video/qYW5wo0fKgA
   posts:
     - post/aardvarklabs-blog/4257
@@ -82,7 +83,7 @@ children: []
 coverage:
   learn: 3
   code: 0
-  video: 1
+  video: 2
   blog: 15
   guideline: 0
 bc_forms: []
@@ -142,6 +143,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2025 wave 2 (BC27): Get early access preview versions as a partner – Early Access Preview (Next Major) environment in Cloud/SaaS](../../../../posts/yzhums-com/68438.md) (community post): "early testing of new features with an additional sandbox environment quota"
 - [Dynamics 365 Business Central Cloud: Production vs. Sandbox Environments – Key Differences](../../../../posts/yzhums-com/74594.md) (community post): "Production environments are deployed on dedicated Azure performance tiers ensuring high availability"
 - [Business Central 2026 release wave 2 (BC29): Match Production Database Configuration](../../../../posts/yzhums-com/77070.md) (community post): "Match Production Database Configuration, a feature that temporarily aligns a sandbox environment's database settings"
-- [What's Cooking in Business Central: Early Access Preview](../../../../videos/qYW5wo0fKgA.md) (video): "Early Access Preview Sandbox Environments"
+- [What's New: AL-Go for GitHub on Delivery and Deployment (2025 release wave 1)](../../../../videos/px1MOyXfmnQ.md) (video): "Incremental Builds with PR Artifacts; Automatic Test App Exclusion"
+- [What's Cooking in Business Central: Early Access Preview](../../../../videos/qYW5wo0fKgA.md) (video): "Early Access Preview Sandbox Environments; EAP Environment Notification"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

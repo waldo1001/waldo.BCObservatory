@@ -2,7 +2,7 @@
 id: source/demiliani-com
 type: source
 title: Stefano Demiliani
-summary: "Stefano Demiliani (MVP): 109 posts in the knowledge base, 2025-04-07 to 2026-12-25, mostly about development, platform, integration."
+summary: "Stefano Demiliani (MVP): 110 posts in the knowledge base, 2025-04-07 to 2026-12-28, mostly about development, platform, integration."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-26T00:11:35.142Z"
+  at: "2026-12-29T00:12:47.156Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: a07efccd37b00a9187a945e3fffd9b5eab31d36183b84cc84611a100ad5ddad9
+  input_hash: 4663dbf14ddd4aa6dca9fb7de15cdddc960f6830aba4cccd66017b3fad8e3f5b
 evidence:
   - kind: blog
     url: https://demiliani.com
@@ -142,6 +142,7 @@ links:
     - post/demiliani-com/17894
     - post/demiliani-com/17940
     - post/demiliani-com/17959
+    - post/demiliani-com/17979
   guidelines: []
 source_id: demiliani-com
 kind: blog
@@ -149,17 +150,17 @@ url: https://demiliani.com
 author: Stefano Demiliani
 mvp: true
 full_text: false
-item_count: 109
+item_count: 110
 footprint:
   systems:
     - id: development
       weight: 85
     - id: platform
-      weight: 82
+      weight: 83
     - id: integration
-      weight: 79
+      weight: 81
     - id: copilot
-      weight: 57
+      weight: 58
     - id: administration
       weight: 53
     - id: purchasing
@@ -181,9 +182,9 @@ footprint:
       weight: 7
     - id: automation
       weight: 6
-    - id: copilot
+    - id: azure openai
       weight: 6
-    - id: governance
+    - id: copilot
       weight: 6
   objects:
     - id: api API v2.0
@@ -212,12 +213,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2025-04-07"
-last_item: "2026-12-25"
+last_item: "2026-12-28"
 ---
 
 # Stefano Demiliani
 
-> Stefano Demiliani (MVP): 109 posts in the knowledge base, 2025-04-07 to 2026-12-25, mostly about development, platform, integration.
+> Stefano Demiliani (MVP): 110 posts in the knowledge base, 2025-04-07 to 2026-12-28, mostly about development, platform, integration.
 
 [https://demiliani.com](https://demiliani.com) · blog · tier community
 
@@ -226,15 +227,15 @@ last_item: "2026-12-25"
 | Systems | Topics | AL objects named |
 |---|---|---|
 | development (85) | security (15) | api API v2.0 (1) |
-| platform (82) | performance (13) | api Dynamics 365 Business Central connector (1) |
-| integration (79) | al development (11) | codeunit Agent (1) |
-| copilot (57) | ai agents (9) | codeunit AOAI Chat Completion Params (1) |
+| platform (83) | performance (13) | api Dynamics 365 Business Central connector (1) |
+| integration (81) | al development (11) | codeunit Agent (1) |
+| copilot (58) | ai agents (9) | codeunit AOAI Chat Completion Params (1) |
 | administration (53) | agents (8) | codeunit AOAI Chat Messages (1) |
 | purchasing (3) | azure logic apps (7) | codeunit AOAI Operation Response (1) |
 |  | on-premises (7) | codeunit AOAI Token (1) |
 |  | automation (6) | codeunit AzureOpenAI (1) |
-|  | copilot (6) | codeunit Copilot Notifications (1) |
-|  | governance (6) | codeunit Copilot Quota (1) |
+|  | azure openai (6) | codeunit Copilot Notifications (1) |
+|  | copilot (6) | codeunit Copilot Quota (1) |
 |  |  | codeunit Copilot Quota Impl. (1) |
 |  |  | codeunit File Management (1) |
 
@@ -248,10 +249,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ************* 13
 - 2026-Q2: ************* 13
 - 2026-Q3: ***************** 17
-- 2026-Q4: ********************** 22
+- 2026-Q4: *********************** 23
 
 ## Most recent
 
+- [Model routing for LLMs with Azure OpenAI.](../posts/demiliani-com/17979.md) (2026-12-28)
 - [Copilot in Dynamics 365 Business Central: no more an halfway experience.](../posts/demiliani-com/17959.md) (2026-12-25)
 - [Copilots & Agents for BC #9: The conference is over. The learning isn’t.](../posts/demiliani-com/17940.md) (2026-12-23)
 - [Copilots & Agents for BC #8: who’s in charge here?](../posts/demiliani-com/17894.md) (2026-12-22)
@@ -271,6 +273,5 @@ Items per quarter, oldest first:
 - [Dynamics 365 Business Central: introducing the new “Recent Record” virtual table](../posts/demiliani-com/17538.md) (2026-10-23)
 - [Copilots and agents for Dynamics 365 Business Central: our new book is out!](../posts/demiliani-com/17529.md) (2026-10-23)
 - [Me @ Directions EMEA 2026](../posts/demiliani-com/17508.md) (2026-10-21)
-- [Securing your Azure Storage Account: a guide to enabling Business Central-only access using Network Security Perimeter (part2) – now with Service Tags.](../posts/demiliani-com/17492.md) (2026-10-13)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

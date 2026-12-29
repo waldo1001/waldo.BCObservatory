@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:12.958Z"
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -61,6 +61,7 @@ links:
     - video/06vgkq2EXmA
     - video/2isrH3RcSK8
     - video/mhfjycxWTyY
+    - video/rTI5doKYr1M
     - video/TSLXzbeyE7Y
     - video/V7NgFOIcGgM
     - video/wBx8TkIHJ04
@@ -90,7 +91,7 @@ children: []
 coverage:
   learn: 4
   code: 0
-  video: 8
+  video: 9
   blog: 9
   guideline: 0
 bc_forms: []
@@ -149,6 +150,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central Under the Hood episode 4: How we built Copilot Chat in Business Central](../../../videos/06vgkq2EXmA.md) (video): "How we built Copilot Chat in Business Central"
 - [Business Central Launch Event 2024 Release Wave 2 - Recording of Live Opening](../../../videos/2isrH3RcSK8.md) (video): "Copilot Chat for data inquiries; Copilot Chat multilingual support"
 - [Business Central Gets a New Microsoft Copilot Chat Experience](../../../videos/mhfjycxWTyY.md) (video): "Microsoft Copilot Chat Experience; Business Central Data Integration in Chat; Conversational Interaction"
+- [Dear Microsoft, all I want for Business Central is this :)](../../../videos/rTI5doKYr1M.md) (video): "Copilot event hooks for security filtering"
 - [What's new: Explore the new Microsoft Copilot Chat in Business Central (2026 release wave 2)](../../../videos/TSLXzbeyE7Y.md) (video): "Microsoft Copilot Chat in Business Central"
 - [What's new: Demystifying the New Microsoft Copilot Chat in Business Central (2026 release wave 2)](../../../videos/V7NgFOIcGgM.md) (video): "Microsoft Copilot Chat in Business Central; Agentic Loop; Intent Detection"
 - [Introducing: Copilot Chat in Business Central (2026)](../../../videos/wBx8TkIHJ04.md) (video): "copilot chat; business data queries; multi-turn conversation"

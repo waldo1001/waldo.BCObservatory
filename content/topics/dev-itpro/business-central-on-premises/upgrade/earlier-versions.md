@@ -2,21 +2,21 @@
 id: topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions
 type: topic
 title: Earlier versions
-summary: Earlier versions covers on-premises upgrade documentation for Business Central from spring 2019 (v.14) through 2024 release wave 1 (version 24). It answers questions on upgrade paths, technical upgrades, C/AL to AL conversion, moving tables between extensions, permission and report changes, and compatibility matrices.
+summary: Earlier-version upgrade documentation for Business Central on-premises, from spring 2019 (v.14) to 2024 release wave 1 (version 24). It answers questions on upgrade paths, technical and C/AL to AL upgrades, moving tables between extensions, permission and report changes, and installing updates for a given version.
 tier: official
 language: en
 system: platform
 review:
   state: reviewed
   by: opus
-  at: "2026-12-15T01:01:36.854Z"
+  at: "2026-12-29T01:10:25.925Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: eb8e58bc07c39ddc21c0a44ede8cd990b7db60fdf30437ac1893036d7fec6a4f
+  input_hash: a1b85d9cca70b497777a2ec0b7a39797f23e82e8e26c7ee242cde19d69c04d33
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-v14-v15-compatibility
@@ -351,28 +351,28 @@ narrative: generated
 
 # Earlier versions
 
-> Earlier versions covers on-premises upgrade documentation for Business Central from spring 2019 (v.14) through 2024 release wave 1 (version 24). It answers questions on upgrade paths, technical upgrades, C/AL to AL conversion, moving tables between extensions, permission and report changes, and compatibility matrices.
+> Earlier-version upgrade documentation for Business Central on-premises, from spring 2019 (v.14) to 2024 release wave 1 (version 24). It answers questions on upgrade paths, technical and C/AL to AL upgrades, moving tables between extensions, permission and report changes, and installing updates for a given version.
 
 Path: [Business Central on-premises](../../business-central-on-premises.md) > [Upgrade](../upgrade.md) > Earlier versions · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section holds one subtopic per Business Central on-premises release, from spring 2019 (v.14) up to 2024 release wave 1 (version 24). Each subtopic has the upgrade guidance written for that specific version, so the first step is to pick the subtopic that matches the version you are upgrading to.
+This section holds one subtopic per earlier release, each with the upgrade guidance that applied to that version. The releases run from spring 2019 (v.14) through 2019 wave 2 (15), 2020 waves 1 and 2 (16, 17), 2021 waves 1 and 2 (18, 19), 2022 waves 1 and 2 (20, 21), 2023 waves 1 and 2 (22, 23) and 2024 wave 1 (24). The section has no pages of its own.
 
-Most subtopics follow the same pattern: which versions you can upgrade from, technical upgrade steps, C/AL to AL conversion, moving tables or fields between extensions, and changes to permission sets and reports. Several also cover installing a cumulative update for that version and the upgrade compatibility matrix. Some versions add items of their own, such as the India data migration toolkit in versions 19 and 20.
+The subtopics follow a similar pattern. Most cover upgrade paths from older versions, C/AL to AL conversion, moving tables between extensions, and a compatibility matrix. Several also cover permission set and report changes, installing cumulative updates, and the India data migration toolkit. Spring 2019 is different. It covers planning, application code merge, technical upgrade, data upgrade for single-tenant and multitenant deployments, and the codeunit 1 transition. It is the starting point for upgrades from Dynamics NAV.
 
-Spring 2019 (v.14) is the oldest entry and differs from the rest. It covers planning, application code merge, technical and data upgrade for single-tenant and multitenant deployments, and the codeunit 1 transition. It is the starting point for upgrades from Dynamics NAV or earlier versions. Version 15 is a short set of pages with unmodified and technical upgrades from version 14.
+To start, find the subtopic for your target version and read its upgrade paths and compatibility pages. Then follow the steps that match your starting point: unmodified, customized C/AL, or AL.
 
 ## Key points
 
-- Each subtopic covers one release: v.14 (spring 2019), 15, 16, 17, 18, 19, 20, 21, 22, 23 and 24.
-- Version 24 (2024 release wave 1) covers upgrade paths and compatibility, upgrades from C/AL and AL versions, C/AL to AL conversion, moving tables between extensions, permission sets and report changes.
-- Version 23 covers upgrade paths from versions 14 to 22. Version 22 covers paths from versions 14 to 21. Version 20 covers paths from versions 14 to 19.
-- Versions 16 to 24 include guidance on moving tables or fields between extensions. Version 16 mentions migration.json for this.
-- Versions 14 to 17 and 19 to 22 cover installing an update or cumulative update for the target version, and several also give a compatibility matrix.
-- Versions 19 and 20 include the India data migration toolkit.
-- Version 15 has only 5 pages: unmodified and technical (C/AL to AL) upgrades from version 14, installing updates, and the compatibility matrix.
-- Spring 2019 (v.14) covers planning, application code merge, technical and data upgrade for single-tenant and multitenant, cumulative update installation and the codeunit 1 transition.
+- Eleven subtopics, one per release: spring 2019 (v.14), 2019 wave 2 (15), 2020 waves 1 and 2 (16, 17), 2021 waves 1 and 2 (18, 19), 2022 waves 1 and 2 (20, 21), 2023 waves 1 and 2 (22, 23), 2024 wave 1 (24).
+- Spring 2019 (v.14) covers upgrade from Dynamics NAV or earlier: planning, application code merge, technical upgrade, data upgrade for single-tenant and multitenant, and the codeunit 1 transition.
+- Version 15 upgrades come from version 14. Version 16 comes from 14 and 15. Version 17 comes from 14, 15 and 16. Version 18 comes from 14 to 17.
+- Later releases accept older starting points: version 19 from 14 to 18, version 20 from 14 to 19, version 22 from 14 to 21, and version 23 from 14 to 22.
+- Version 21 has separate paths: technical upgrades from 14, 18/19 and 20, System and Base Application upgrades from 15-20, and unmodified and customized C/AL paths from 14.
+- Most releases cover C/AL to AL conversion and moving tables between extensions. Version 16 mentions migration.json for this.
+- Permission set upgrades are covered in versions 18 to 24, and report changes in versions 20 to 24. Update installation is covered for several releases, for example v.14, 15, 16, 17, 19, 20, 21 and 22.
+- The India data migration toolkit is covered for versions 19, 20 and 21. A compatibility matrix is covered for versions 15 to 18 and 20 to 21.
 
 ## Subtopics
 

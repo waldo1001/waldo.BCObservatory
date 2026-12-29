@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -101,9 +101,8 @@ links:
     - video/1x3QyBX3swg
     - video/bVPFIhkvZEA
     - video/lH2Z4xfdhmY
-    - video/Sh3ySQSTw-o
   posts:
-    - post/aardvarklabs-blog/4056
+    - post/aardvarklabs-blog/3761
     - post/demiliani-com/12836
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-483274250682537951--01a78739b7
     - post/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97
@@ -125,7 +124,7 @@ children: []
 coverage:
   learn: 9
   code: 0
-  video: 4
+  video: 3
   blog: 4
   guideline: 0
 bc_forms: []
@@ -179,13 +178,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14818 [InterCompany] Disable feature-specific indexes for tenants who don't use it](../../../../../changes/bcapps/14818.md) (code change): "IC Partner Code indexes when the IC Partner table is empty"
 - [#15109 [Performance] Disable Sales Tax and Project related indexes in companies that don't use them](../../../../../changes/bcapps/15109.md) (code change): "Database indexes for sales tax and project features are disabled in companies that do not use them"
 - [#198 Add BC performance knowledge from OptimAL learnings](../../../../../changes/bcquality/198.md) (code change): "workload-based and overlapping indexes, buffered inserts, aggregate-before-write"
-- [Smarter Keys, Better Performance: Exploring Business Central v29 Index Updates](../../../../../posts/aardvarklabs-blog/4056.md) (community post): "administrators to manage indexes and SIFT keys directly through the Index Management page"
+- [Optimizing Business Central Indexes for Performance with Copilot](../../../../../posts/aardvarklabs-blog/3761.md) (community post): "Export the Database Missing Indexes table and use Copilot to generate AL code recommendations"
 - [Dynamics 365 Business Central: use sequential GUIDs when possible.](../../../../../posts/demiliani-com/12836.md) (community post): "Sequential GUIDs provide significant performance advantages over random GUIDs"
 - [BC 29 lets a single index span base table and table extension fields](../../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-483274250682537951--01a78739b7.md) (community post): "table extension keys to span both base table and extension fields in a single index"
 - [Planning Table Indexes for the Best Performance](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97.md) (community post): "table indexes in Business Central: clustered and non-clustered indexes, covering indexes"
 - [Microsoft presents: Index management](../../../../../videos/1x3QyBX3swg.md) (video): "index management; sql server indexes; storage optimization; index usage statistics"
 - [Business Central: Turn SIFT Indexes on or Off](../../../../../videos/bVPFIhkvZEA.md) (video): "Turn SIFT Indexes on or off from Business Central client"
 - [What’s New: Data Search Improvements (For Developers) (2024 release wave 2)](../../../../../videos/lH2Z4xfdhmY.md) (video): "Modern search; full-text search; optimized for text search property"
-- [What's new: Server and Database (2026 release wave 2)](../../../../../videos/Sh3ySQSTw-o.md) (video): "Runtime-controlled index enablement; Cross-table indexes"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

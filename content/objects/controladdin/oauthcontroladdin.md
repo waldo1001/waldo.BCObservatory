@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:55:31.519Z"
+  at: "2026-12-29T00:56:16.646Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 1c8a10b0383fe6599f753d16a62d701356010ca50ed72bc376880b9d9bedfb09
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/System%20Application/App/ControlAddIns/src/OAuthControlAddIn.ControlAddIn.al
+    url: https://github.com/microsoft/BCApps/blob/bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a/src/System%20Application/App/ControlAddIns/src/OAuthControlAddIn.ControlAddIn.al
     title: src/System Application/App/ControlAddIns/src/OAuthControlAddIn.ControlAddIn.al (releases/29.x)
     date: null
-    commit: 0a758ff58aab22c0f4c145f1e7877a56dd11adb7
+    commit: bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Control add-in "OAuthControlAddIn" in System Application (System.Security.Authentication). 1 public procedures. Present since at least BC23, still in BC30, changed in BC24.
 
-System Application · System.Security.Authentication · BC23-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/System%20Application/App/ControlAddIns/src/OAuthControlAddIn.ControlAddIn.al) · facts from BC29
+System Application · System.Security.Authentication · BC23-30 · [source at bdd9ce44](https://github.com/microsoft/BCApps/blob/bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a/src/System%20Application/App/ControlAddIns/src/OAuthControlAddIn.ControlAddIn.al) · facts from BC29
 
 ## Procedures
 

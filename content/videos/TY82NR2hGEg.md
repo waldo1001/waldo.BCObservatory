@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:12:44.798Z"
   flags: []
 generated:
-  at: "2026-12-03T01:04:45.865Z"
+  at: "2026-12-29T01:05:29.982Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -249,7 +249,8 @@ links:
     - object/table/18
     - object/page/21
     - object/page/22
-  features: []
+  features:
+    - feature/573339
   topics: []
   localizations: []
   videos: []
@@ -455,10 +456,12 @@ features:
     verified: false
     status_source: video
   - name: Explore page in Visual Studio Code
-    status: unclear
+    status: ga
     t: 1902
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573339"
   - name: AL Explorer
     status: unclear
     t: 2025
@@ -826,7 +829,7 @@ It then covers AL Doc, which turns XML documentation comments and app structure 
 | AL Doc build command | status not stated, demoed | [22:41](https://www.youtube.com/watch?v=TY82NR2hGEg&t=1361s) |  |
 | DocFX integration for HTML generation | status not stated, demoed | [23:10](https://www.youtube.com/watch?v=TY82NR2hGEg&t=1390s) |  |
 | GitHub Pages integration for documentation hosting | status not stated, demoed | [24:32](https://www.youtube.com/watch?v=TY82NR2hGEg&t=1472s) |  |
-| Explore page in Visual Studio Code | status not stated, demoed | [31:42](https://www.youtube.com/watch?v=TY82NR2hGEg&t=1902s) |  |
+| Explore page in Visual Studio Code | generally available (roadmap [Discover objects in connected Business Central environments](../features/573339.md)), demoed | [31:42](https://www.youtube.com/watch?v=TY82NR2hGEg&t=1902s) |  |
 | AL Explorer | status not stated, demoed | [33:45](https://www.youtube.com/watch?v=TY82NR2hGEg&t=2025s) |  |
 | Explore field in Visual Studio Code | status not stated, demoed | [37:38](https://www.youtube.com/watch?v=TY82NR2hGEg&t=2258s) |  |
 | Attach debugger from help and support | status not stated, demoed | [38:17](https://www.youtube.com/watch?v=TY82NR2hGEg&t=2297s) |  |
@@ -864,6 +867,8 @@ It then covers AL Doc, which turns XML documentation comments and app structure 
 | Enhanced developer resources and documentation | status not stated | [1:06:55](https://www.youtube.com/watch?v=TY82NR2hGEg&t=4015s) |  |
 | Performance tool kit | status not stated | [1:07:06](https://www.youtube.com/watch?v=TY82NR2hGEg&t=4026s) |  |
 | BC Icons overview | status not stated | [1:07:17](https://www.youtube.com/watch?v=TY82NR2hGEg&t=4037s) |  |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

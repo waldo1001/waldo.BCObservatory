@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-28T00:55:41.872Z"
+  at: "2026-12-29T00:56:16.646Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 71b3f472f41a251342c2431fc07b9727d95f1b87bfa7a1296246fb0356ea1085
+  input_hash: 686294067a186fd2192d6864b9e338e9d320a7b2cadc0e98c65bc128f6c19adf
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/System%20Application/App/Guided%20Experience/src/Early%20Access%20Preview/EarlyAccessVideoPlayer.ControlAddin.al
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15399
 object_type: controladdin
 object_id: null
 name: EarlyAccessVideoPlayer
@@ -79,6 +81,10 @@ System Application · System.Environment.Configuration · BC30 · [source at 37d
 ## Procedures
 
 - `SetVideoUrl(Url: Text)`
+
+## Recent changes
+
+- 2026-12-18 [#15399 Play direct EAP MP4 videos inside Business Central](../../changes/bcapps/15399.md) (main, BC30, feature, added)
 
 ## Across versions
 

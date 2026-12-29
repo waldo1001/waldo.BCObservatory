@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:27:47.235Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -56,6 +56,8 @@ links:
   posts:
     - post/yzhums-com/72069
   guidelines: []
+  changes:
+    - change/bcapps/15268
 learn_toc_path:
   - Copilot and agent capabilities
   - Marketing text suggestions
@@ -103,10 +105,11 @@ The section has three pages and no subtopics. Start with the overview page to se
 - [FAQ for marketing text suggestions](https://learn.microsoft.com/dynamics365/business-central/faqs-marketing-text): This FAQ provides information about the AI technology used in marketing text suggestions in Business Central, along with key considerations and details about how AI is used, how it was tested and evaluated, and any specific limitations.
 - [Marketing text suggestions with Copilot overview](https://learn.microsoft.com/dynamics365/business-central/ai-overview): Get an overview of the AI content-generating capabilities in Business Central.
 
-## Videos and posts
+## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#15268 SOA + SLS + Marketing Text model migration to GPT-6](../../../changes/bcapps/15268.md) (code change): "Sales Order Agent, Sales Lines Suggestions, and Entity Text features migrate"
 - [Dynamics 365 Business Central: How to add Marketing Text Factbox to Item List page](../../../posts/yzhums-com/72069.md) (community post): "AI-generated marketing text suggestions are available through Copilot"
 - [Drive Sales with AI-Generated Product Descriptions in Business Central (2024 release wave 1)](../../../videos/ayXdXFyFEjY.md) (video): "AI-generated content; image analysis; product attributes; tone of voice"
 - [What's New: Marketing Text Suggestions (2023 release wave 2)](../../../videos/KpQS7c6YGRo.md) (video): "Marketing Text Suggestions; Copilot; ai-powered features; product descriptions"

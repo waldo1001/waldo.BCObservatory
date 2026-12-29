@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.768Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -307,6 +307,7 @@ links:
   localizations: []
   videos:
     - video/iHgaNJucyvI
+    - video/RNR4wsFeedI
     - video/uxYuoJP-uH8
   posts:
     - post/aardvarklabs-blog/2523
@@ -326,7 +327,7 @@ children:
 coverage:
   learn: 30
   code: 65
-  video: 2
+  video: 3
   blog: 6
   guideline: 0
 bc_forms:
@@ -502,6 +503,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to simply back up and transfer your workflows to another environment](../../../posts/yzhums-com/74599.md) (community post): "Export workflows as XML files from the Workflows page using the Export to File action"
 - [Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)](../../../posts/yzhums-com/75960.md) (community post): "clear all customized pages for a Business Central profile"
 - [What's new: Add existing table fields to pages (2023 release wave 2)](../../../videos/iHgaNJucyvI.md) (video): "Add existing table fields to pages; role customization; personalization; page design"
+- [What's New: Boost Your Productivity with Business Central (2024 release wave 1)](../../../videos/RNR4wsFeedI.md) (video): "Modern action bar made mandatory; New date picker control; Multiple file uploads"
 - [Let's pass MB-820: Episode 19 - Extend ApplicationArea with custom areas](../../../videos/uxYuoJP-uH8.md) (video): "Application Area extension; Enable custom area function; Application area validation"
 
 ## Business Central pages and reports

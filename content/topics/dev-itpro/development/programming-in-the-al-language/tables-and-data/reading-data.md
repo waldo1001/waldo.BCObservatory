@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:23:27.211Z"
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -78,7 +78,6 @@ links:
     - post/aardvarklabs-blog/3118
     - post/demiliani-com/13931
     - post/demiliani-com/15968
-    - post/duiliotacconi-com/1425
     - post/gerardorenteria-blog/15725
     - post/yzhums-com/67623
     - post/yzhums-com/71365
@@ -99,7 +98,7 @@ coverage:
   learn: 6
   code: 0
   video: 0
-  blog: 8
+  blog: 7
   guideline: 0
 bc_forms: []
 member_hash: 3379cd754f86203aa303a146696436a67af354ae6edb858e850701c69ce460a8
@@ -166,7 +165,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Leveraging RecordRef and FieldRef for Dynamic Coding](../../../../../posts/aardvarklabs-blog/3118.md) (community post): "RecordRef and FieldRef are reference objects that provide the minimal common properties"
 - [Dynamics 365 Business Central: Using Semantic Search from AL](../../../../../posts/demiliani-com/13931.md) (community post): "semantic search converts text into numerical embeddings that capture meaning"
 - [Dynamics 365 Business Central: AL Query objects and the new ReadState property.](../../../../../posts/demiliani-com/15968.md) (community post): "AL query objects now support the ReadState property to control transaction isolation levels"
-- [Optimized Locking feature vs Dynamics 365 Business Central](../../../../../posts/duiliotacconi-com/1425.md) (community post): "Tri-state locking and ReadIsolation in BC apply only to in-transaction single reads"
 - [👀 Watch List: the fields you check every day, one click away](../../../../../posts/gerardorenteria-blog/15725.md) (community post): "Implementation uses RecRef and FieldRef to dynamically access any table and field"
 - [Business Central 2025 wave 2 (BC27): RecordRef – Get/Search field by name (New overloads)](../../../../../posts/yzhums-com/67623.md) (community post): "new overloads to RecordRef Field and FieldExist methods that enable searching"
 - [Business Central 2026 release wave 1 (BC28): AL developers can use semantic search on data and metadata](../../../../../posts/yzhums-com/71365.md) (community post): "AL developers can use semantic search on data and metadata"

@@ -18185,6 +18185,20 @@
         }
       ]
     },
+    "change/bcapps/15194": {
+      "kind": "change",
+      "key": "change/bcapps/15194",
+      "hash": "b4d26002fe5dc2e66365866793a329d525bd8a69c26420e2bb61e473eb6a6d98",
+      "title": "#15194 [Shopify] Use GPT-6 Chat for tax matching",
+      "source": "bcapps-prs",
+      "at": "2026-12-29T01:06:05.929Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/shopify-tax-matching-preview",
+          "quote": "Shopify tax-jurisdiction matching agent now uses GPT-6 Chat instead of GPT-5.6 Ceres"
+        }
+      ]
+    },
     "change/bcapps/15197": {
       "kind": "change",
       "key": "change/bcapps/15197",
@@ -18224,6 +18238,24 @@
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
           "quote": "Agent consumption tracking adopts the platform's V2 APIs for summaries and quotas"
+        }
+      ]
+    },
+    "change/bcapps/15207": {
+      "kind": "change",
+      "key": "change/bcapps/15207",
+      "hash": "bb00b7310874571d23a6d01388311a68a640b84cf7af7f2bffa0b95da282e675",
+      "title": "#15207 [Master]-Date Formula (-CM..CM) in General Ledger Setup not honored for back-dated inventory adjustment postings",
+      "source": "bcapps-prs",
+      "at": "2026-12-29T01:06:04.399Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing/design-details-posting-date-on-adjustmen",
+          "quote": "Inventory Adjustment now honors date formulas from G/L Setup for back-dated entries"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
+          "quote": "back-dated inventory adjustment postings calculating the allowed posting date from the formula"
         }
       ]
     },
@@ -18303,6 +18335,28 @@
         {
           "topic": "topic/business-central/business-functionality/finance/manage-receivables",
           "quote": "Finnish localization now copies a field to finance charge memos"
+        }
+      ]
+    },
+    "change/bcapps/15268": {
+      "kind": "change",
+      "key": "change/bcapps/15268",
+      "hash": "de52aa056c1025a6d880ca9ee015bd49eda4c6cd55a536b098b4930696423af0",
+      "title": "#15268 SOA + SLS + Marketing Text model migration to GPT-6",
+      "source": "bcapps-prs",
+      "at": "2026-12-29T01:06:05.224Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/sales-order-agent",
+          "quote": "Sales Order Agent, Sales Lines Suggestions, and Entity Text features migrate"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/sales-line-suggestion-preview",
+          "quote": "Sales Lines Suggestions, and Entity Text features migrate from GPT-5.6"
+        },
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/marketing-text-suggestions",
+          "quote": "Sales Order Agent, Sales Lines Suggestions, and Entity Text features migrate"
         }
       ]
     },
@@ -18718,6 +18772,20 @@
         }
       ]
     },
+    "change/bcapps/15438": {
+      "kind": "change",
+      "key": "change/bcapps/15438",
+      "hash": "29f7d13a1ac74e265c9e0a1eb89f0af6a13a6a130c17e0fa648e2705a059db5e",
+      "title": "#15438 [main] bug 661264 - Refactor EET Management and Reporting: Round amounts and update business premises ID retrieval",
+      "source": "bcapps-prs",
+      "at": "2026-12-29T01:06:09.365Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/local-functionality/czech-republic/core-finance",
+          "quote": "Czech localization EET entry preparation now rounds subsequent drawing/settlement amounts"
+        }
+      ]
+    },
     "change/bcapps/15472": {
       "kind": "change",
       "key": "change/bcapps/15472",
@@ -18861,6 +18929,20 @@
       "at": "2026-12-25T00:43:36.378Z",
       "matches": []
     },
+    "change/bcapps/15568": {
+      "kind": "change",
+      "key": "change/bcapps/15568",
+      "hash": "ca3dc97e7c843f58dd282748af071d208994bc36acd860d08724f24c43b4e308",
+      "title": "#15568 [main] Reversing a G/L entry with the same document number as an unrelated Deferral deletes the Deferral header/lines.",
+      "source": "bcapps-prs",
+      "at": "2026-12-29T01:06:09.365Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/finance/work-with-the-chart-of-accounts-and-gene",
+          "quote": "reversing a general ledger entry incorrectly deleted unrelated posted deferral records"
+        }
+      ]
+    },
     "change/bcapps/15574": {
       "kind": "change",
       "key": "change/bcapps/15574",
@@ -18914,6 +18996,62 @@
         {
           "topic": "topic/business-central/business-functionality/finance/financial-analytics/built-in-finance-reports",
           "quote": "IRIS transmission validation fails with a User Params IRIS read-permission error"
+        }
+      ]
+    },
+    "change/bcapps/15590": {
+      "kind": "change",
+      "key": "change/bcapps/15590",
+      "hash": "37eddf9dbf47b211a5746088b3f7f7ac08687d4c627f4f0ea741bbe4a15afe66",
+      "title": "#15590 [Shopify] Fix payment terms for company and invoice exports",
+      "source": "bcapps-prs",
+      "at": "2026-12-29T01:06:05.929Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify",
+          "quote": "Fixed Shopify payment terms handling for company and invoice exports"
+        }
+      ]
+    },
+    "change/bcapps/15591": {
+      "kind": "change",
+      "key": "change/bcapps/15591",
+      "hash": "05e5b5a247d586012f3617ae1369ddb2cdea341eaa9abd99eca415b51d7a7763",
+      "title": "#15591 [Shopify] Default shop URL from sign-up context",
+      "source": "bcapps-prs",
+      "at": "2026-12-29T01:06:05.929Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify",
+          "quote": "Shop Card now defaults the Shopify Admin URL from the sign-up context"
+        }
+      ]
+    },
+    "change/bcapps/15593": {
+      "kind": "change",
+      "key": "change/bcapps/15593",
+      "hash": "ae55fff130ff483c32c97bd047290088b8766a457ea5ba224b348872444dcab8",
+      "title": "#15593 [Shopify] Preserve full product types and order names",
+      "source": "bcapps-prs",
+      "at": "2026-12-29T01:06:05.929Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify",
+          "quote": "Shopify connector now preserves complete product types and order names"
+        }
+      ]
+    },
+    "change/bcapps/15600": {
+      "kind": "change",
+      "key": "change/bcapps/15600",
+      "hash": "cee2252270b978d7a84e3e1fb772d4e51fdb647e3d1f0a6b07755f66dbfa1b0c",
+      "title": "#15600 [Shopify] Put failing refunds on hold after five attempts",
+      "source": "bcapps-prs",
+      "at": "2026-12-29T01:06:05.929Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify",
+          "quote": "Shopify refunds are automatically placed on hold after five consecutive failed creation attempts"
         }
       ]
     },
@@ -19040,6 +19178,37 @@
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
           "quote": "Item Application Entry records now reload from the database"
+        }
+      ]
+    },
+    "change/bcapps/15731": {
+      "kind": "change",
+      "key": "change/bcapps/15731",
+      "hash": "d177b6782eea8dfbb7010c1185873a53167acfb404e9a33d9590e3eb3c8a1e74",
+      "title": "#15731 [SOA] Revert item search setup reordering after platform fix (#15674)",
+      "source": "bcapps-prs",
+      "at": "2026-12-29T01:06:05.224Z",
+      "matches": []
+    },
+    "change/bcapps/15733": {
+      "kind": "change",
+      "key": "change/bcapps/15733",
+      "hash": "28e38cec6cd8cab4723eef7e85244f6321215c5e22f43bfe7fd5440e4046c324",
+      "title": "#15733 [Shopify] Prevent Role Center delays from shipment cues",
+      "source": "bcapps-prs",
+      "at": "2026-12-29T01:06:03.420Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify/get-started-with-the-shopify-connector",
+          "quote": "Shopify Activities page no longer delays Role Center loading when no shop is configured"
+        },
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-shopify",
+          "quote": "Secondary key on Sales Shipment Header with Shopify fulfillment and order IDs enables efficient shipment counting"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/online-store-with-shopify",
+          "quote": "Role Center loading performance improved when Shopify is not set up"
         }
       ]
     },
@@ -26962,11 +27131,16 @@
     "post/aardvarklabs-blog/1782": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/1782",
-      "hash": "d838c284871815bf1da134f988f54c8a035171e804088a9cff3db365a742cdfa",
+      "hash": "26a0e186b413383588283cf45501298ad267649d9820b9a2f2fac20855bfbc79",
       "title": "Exploring Dynamics User Groups at DynamicsCon 2025",
       "source": "aardvarklabs-blog",
-      "at": "2026-10-21T09:17:40.606Z",
-      "matches": [],
+      "at": "2026-12-29T01:06:18.056Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
+          "quote": "Business Central performance management; networking; professional development"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -26980,10 +27154,10 @@
     "post/aardvarklabs-blog/1800": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/1800",
-      "hash": "ccd63d6db3e7db7f688539a7f8971902e13534347e9e7f90ffadbf406b12ea5a",
+      "hash": "8fb67cca7216678c42da4d8290222e7a7c855121c33812be64ec39eac0fd7757",
       "title": "Experience at DynamicsCon 2025: Friends, Fun, and Learning",
       "source": "aardvarklabs-blog",
-      "at": "2026-10-21T09:17:42.617Z",
+      "at": "2026-12-29T01:06:19.626Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -28121,14 +28295,14 @@
     "post/aardvarklabs-blog/3761": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/3761",
-      "hash": "7733486ca7304468c6cd0b5370e9479a35053863a63de4c79ded3e8effe96bc5",
+      "hash": "6e5aa480e6b6c3fee6d0b6b0b0503a035a3b5a5cb5bdbcb661254a3eae475bba",
       "title": "Optimizing Business Central Indexes for Performance with Copilot",
       "source": "aardvarklabs-blog",
-      "at": "2026-11-17T00:55:42.787Z",
+      "at": "2026-12-29T01:06:19.626Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "Balance query performance gains against write performance costs"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/indexing-data-for-performance",
+          "quote": "Export the Database Missing Indexes table and use Copilot to generate AL code recommendations"
         }
       ],
       "second": {
@@ -28189,10 +28363,10 @@
     "post/aardvarklabs-blog/3928": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/3928",
-      "hash": "c0838e9f2f143cebcbc02061b81c595df58ed43dbf8dbe7673f26d27b37ced3f",
+      "hash": "0bd59bc8bee8a6adbc22d2d3855c2eab3f50f6bcbabbf8fc965b97d1c46587a7",
       "title": "Understanding Business Central’s Format Address Codeunit",
       "source": "aardvarklabs-blog",
-      "at": "2026-10-21T09:17:42.617Z",
+      "at": "2026-12-29T01:06:19.626Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -28297,14 +28471,14 @@
     "post/aardvarklabs-blog/4056": {
       "kind": "post",
       "key": "post/aardvarklabs-blog/4056",
-      "hash": "52cd953b44bb556a5d5eb48002c7632e9e98761df0a95550bdc8b7432a98356e",
+      "hash": "846ef7fd0123d200e2e92bdae684edece189a577cd7f5f26d090cf729877ebf4",
       "title": "Smarter Keys, Better Performance: Exploring Business Central v29 Index Updates",
       "source": "aardvarklabs-blog",
-      "at": "2026-10-22T01:09:59.238Z",
+      "at": "2026-12-29T01:06:19.626Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/indexing-data-for-performance",
-          "quote": "administrators to manage indexes and SIFT keys directly through the Index Management page"
+          "topic": "topic/dev-itpro/administration/administer-business-central",
+          "quote": "Administrators can now activate, deactivate, or modify indexes and SIFT keys from the Index Management page"
         }
       ],
       "second": {
@@ -29426,10 +29600,10 @@
     "post/demiliani-com/12659": {
       "kind": "post",
       "key": "post/demiliani-com/12659",
-      "hash": "7481ae956a8f2bc5c844c31f972a22be8c79333b4efd3b2b086e1e196ee65d9d",
+      "hash": "5a6febfa7ff5d63c1ec7a78b15abc7e50cff77607c86d3542863fee26d9d2bf4",
       "title": "Dynamics 365 Business Central and Azure Front Door issue.",
       "source": "demiliani-com",
-      "at": "2026-10-21T09:17:42.617Z",
+      "at": "2026-12-29T01:06:19.626Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -29471,14 +29645,14 @@
     "post/demiliani-com/12734": {
       "kind": "post",
       "key": "post/demiliani-com/12734",
-      "hash": "b0ce66e4a0d97221ed17c685e1c94acde591025376a4aeaa18248340f06ac1b9",
+      "hash": "c5297959ab14e5aefcac4213d77c320e25b1de717b8229ec199ded2be7c1678e",
       "title": "Dynamics 365 Business Central: announcing Italy North availability.",
       "source": "demiliani-com",
-      "at": "2026-10-21T09:17:42.617Z",
+      "at": "2026-12-29T01:06:19.626Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/understand-business-central-online",
-          "quote": "Italy North (Milan) hosting for Italian Business Central tenants starts with version 27.3"
+          "quote": "From version 27.3, Business Central tenants for Italian customers are deployed to the new Italy North datacenter"
         }
       ],
       "second": {
@@ -29693,14 +29867,22 @@
     "post/demiliani-com/13215": {
       "kind": "post",
       "key": "post/demiliani-com/13215",
-      "hash": "5b88d2b04e82099c2b75a908827202b3e0ae7a346cfb8e36db857548955e2038",
+      "hash": "5fea9fbc741239b9397cab86cc95e6266fe034e25c0181084ad0dce3a112f4c2",
       "title": "SaaS ERP misconceptions: the “on-premises thinking trap”",
       "source": "demiliani-com",
-      "at": "2026-11-30T00:44:38.709Z",
+      "at": "2026-12-29T01:06:20.845Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration",
-          "quote": "SaaS ERP deployments often fail when organizations apply on-premises thinking"
+          "topic": "topic/dev-itpro/integration/connect-apps",
+          "quote": "redesign integrations using APIs and events instead of database connections"
+        },
+        {
+          "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
+          "quote": "Upgrade-safe layering in Business Central means extensions survive updates"
+        },
+        {
+          "topic": "topic/dev-itpro/administration/understand-business-central-online",
+          "quote": "treating Business Central as a managed service with proper integration patterns"
         }
       ],
       "second": {
@@ -29932,10 +30114,10 @@
     "post/demiliani-com/13657": {
       "kind": "post",
       "key": "post/demiliani-com/13657",
-      "hash": "de6b1f4be1a3749d361942319a3a4db2a03db349c6414a509576a58720484cfa",
+      "hash": "5950de2433628073a6a7d693b6e5f66aea8ffdcdc7f48a8c373fdb2cbaa4fb66",
       "title": "Azure Blob Storage: optimize costs and performance with the new Smart Tier option.",
       "source": "demiliani-com",
-      "at": "2026-11-30T00:44:38.732Z",
+      "at": "2026-12-29T01:06:20.845Z",
       "matches": [],
       "second": {
         "at": "2026-11-17T00:55:17.171Z",
@@ -30577,18 +30759,18 @@
     "post/demiliani-com/17538": {
       "kind": "post",
       "key": "post/demiliani-com/17538",
-      "hash": "77b882f5c71a4ed920b3e94866424aecf24e06d57a36f84403221b581b496b94",
+      "hash": "7bba8ede3ac52bf7c9d52bdf28f90541baf0b5a5424edc844c6ab6924956f03a",
       "title": "Dynamics 365 Business Central: introducing the new “Recent Record” virtual table",
       "source": "demiliani-com",
-      "at": "2026-10-25T12:49:27.321Z",
+      "at": "2026-12-29T01:06:20.845Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data",
           "quote": "new Recent Record virtual table that tracks records recently accessed"
         },
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/reading-data",
-          "quote": "read-only table logs only UI interactions and stores references"
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2025-release-wave-2-v27",
+          "quote": "Business Central 2026 Wave 2 introduces a new Recent Record virtual table"
         }
       ],
       "second": {
@@ -30636,16 +30818,11 @@
     "post/demiliani-com/17586": {
       "kind": "post",
       "key": "post/demiliani-com/17586",
-      "hash": "74fcece8695a9dc97a342212730e78978a6ec1ab2a61cbe5a38a90ca6ad26677",
+      "hash": "5cd654d23122a7f5436d57d03f9498196ed2aafea20b2a04d04365b329e2aed9",
       "title": "Dynamics 365 Business Central: service update to .NET 10 and upgrade window.",
       "source": "demiliani-com",
-      "at": "2026-11-06T00:57:06.454Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade",
-          "quote": "Microsoft is transitioning Business Central online and on-premises environments from .NET 8 to .NET 10"
-        }
-      ],
+      "at": "2026-12-29T01:06:20.845Z",
+      "matches": [],
       "second": {
         "at": "2026-11-06T00:56:42.380Z",
         "dropped": [
@@ -30882,17 +31059,31 @@
         }
       ]
     },
+    "post/demiliani-com/17979": {
+      "kind": "post",
+      "key": "post/demiliani-com/17979",
+      "hash": "afcffd9a54660629ddb51a3c8d7b8ddbc8f3fc0f5310253fb146c27901dfeb35",
+      "title": "Model routing for LLMs with Azure OpenAI.",
+      "source": "demiliani-com",
+      "at": "2026-12-29T01:06:05.929Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai",
+          "quote": "Model routing directs requests to appropriately sized AI models based on complexity"
+        }
+      ]
+    },
     "post/duiliotacconi-com/1425": {
       "kind": "post",
       "key": "post/duiliotacconi-com/1425",
-      "hash": "9c8b2cf6b5f069b2d83bbc3130c595340f9fd9b359d7be2a44ae2c4344aa8492",
+      "hash": "2644755fa60bea04977fa95b001560b0c44643f2fb51d4d16151fd5b665e2ec7",
       "title": "Optimized Locking feature vs Dynamics 365 Business Central",
       "source": "duiliotacconi-com",
-      "at": "2026-10-21T09:17:42.617Z",
+      "at": "2026-12-29T01:06:20.845Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/reading-data",
-          "quote": "Tri-state locking and ReadIsolation in BC apply only to in-transaction single reads"
+          "topic": "topic/dev-itpro/business-central-on-premises/administration/analyzing-database-performance",
+          "quote": "transaction isolation levels in both online and on-premises deployments"
         }
       ],
       "second": {
@@ -30908,18 +31099,14 @@
     "post/duiliotacconi-com/1457": {
       "kind": "post",
       "key": "post/duiliotacconi-com/1457",
-      "hash": "4876ff8966589696d57c962d62ae708863bb15a2d2e9b54463d3cc749c59aed2",
+      "hash": "82155e7e9a5d57145dec46b31d798649c9c3a46b354362faf702a083ef52ce32",
       "title": "Dynamics 365 Business Central 2025 Wave 1 (26.x): real values to upgrade",
       "source": "duiliotacconi-com",
-      "at": "2026-10-21T09:16:54.364Z",
+      "at": "2026-12-29T01:06:10.591Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/performance",
-          "quote": "introduces a less-locking inventory posting engine and optimizes FlowField calculations on pages"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "introduces a less-locking inventory posting engine and optimizes FlowField calculations on pages"
+          "quote": "less-locking inventory posting engine and optimizes FlowField calculations; Number Sequence"
         }
       ],
       "second": {
@@ -30993,18 +31180,14 @@
     "post/duiliotacconi-com/1624": {
       "kind": "post",
       "key": "post/duiliotacconi-com/1624",
-      "hash": "a371d282bf3e464386e854736504601287726b5d51a74e607f242fede93f947e",
+      "hash": "fff22007b6c6371ea018175301a469a94a8484c2e455c05934dfcb3d124ad17d",
       "title": "Dynamics 365 Business Central 2025 Wave 2. What’s New in Performance.",
       "source": "duiliotacconi-com",
-      "at": "2026-10-21T09:17:57.771Z",
+      "at": "2026-12-29T01:06:20.845Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2025-release-wave-2-v27",
-          "quote": "Version 27 of Dynamics 365 Business Central introduces six performance enhancements"
-        },
-        {
           "topic": "topic/dev-itpro/performance",
-          "quote": "performance gains are cumulative across versions"
+          "quote": "six performance enhancements across application, development, and SQL optimization"
         }
       ],
       "second": {
@@ -31069,14 +31252,18 @@
     "post/duiliotacconi-com/1717": {
       "kind": "post",
       "key": "post/duiliotacconi-com/1717",
-      "hash": "dcbaf29c9ad9d829cfcc3da425a971deeea5bb3c643287bfb7d20018658720c5",
+      "hash": "cf0f7fd2f39d9d1a3fd1240f49588b55106bf774d6caa74e706f404d0a826b43",
       "title": "LockTimeoutDuration in AL",
       "source": "duiliotacconi-com",
-      "at": "2026-10-22T01:10:05.240Z",
+      "at": "2026-12-29T01:06:20.592Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/modifying-data",
-          "quote": "AL code can call Database.LockTimeoutDuration to raise or lower the lock timeout"
+          "quote": "Database.LockTimeoutDuration was introduced in BC 2025 Wave 2"
+        },
+        {
+          "topic": "topic/dev-itpro/performance",
+          "quote": "lock timeout for a specific statement, overriding the global value"
         }
       ],
       "second": {
@@ -31183,16 +31370,29 @@
     "post/duiliotacconi-com/1983": {
       "kind": "post",
       "key": "post/duiliotacconi-com/1983",
-      "hash": "83f0f4166bcd712cbcc243920dc973166a138d4e682d185ed0ae4a2ad8477f9c",
+      "hash": "7c85bd78287285811e273c351be303c8f6ab7ea734be24f9f8a945e5da930f15",
       "title": "Dynamics 365 Business Central 2026 Wave 1. What’s New in Performance.",
       "source": "duiliotacconi-com",
-      "at": "2026-12-20T00:37:47.401Z",
+      "at": "2026-12-29T01:06:20.592Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
-          "quote": "ability to enable or disable database indexes directly in the UI"
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-1-v28",
+          "quote": "Dynamics 365 Business Central 2026 Wave 1 introduces the ability to enable or disable database indexes"
+        },
+        {
+          "topic": "topic/dev-itpro/performance",
+          "quote": "enable or disable database indexes directly in the UI"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-29T01:05:54.822Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
+            "reason": "Its subject is an admin feature for enabling or disabling indexes in the client, which developer performance practices don't document."
+          }
+        ]
+      }
     },
     "post/duiliotacconi-com/2001": {
       "kind": "post",
@@ -31233,14 +31433,18 @@
     "post/duiliotacconi-com/2117": {
       "kind": "post",
       "key": "post/duiliotacconi-com/2117",
-      "hash": "1f81ba25b60baf8a886709b05bbbe21d956f9c1646f9231b2f7f8a205b9aa119",
+      "hash": "ba52b3204fed9d4692187d6bf757eb34db1aaf32e67df91bf515c6aab3f77a32",
       "title": "Optimized Base64 file handling in Dynamics 365 Business Central 2026 Wave 1",
       "source": "duiliotacconi-com",
-      "at": "2026-10-21T09:17:57.771Z",
+      "at": "2026-12-29T01:06:20.592Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-1-v28",
-          "quote": "New System.Runtime.Base64Convert codeunit (2000000024) provides optimized native Base64 methods"
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices",
+          "quote": "New System.Runtime.Base64Convert codeunit provides optimized native Base64 methods"
+        },
+        {
+          "topic": "topic/dev-itpro/performance",
+          "quote": "automatically improves performance and reduces memory usage"
         }
       ],
       "second": {
@@ -31355,14 +31559,14 @@
     "post/dvlprlife-com/https://www.dvlprlife.com/2026/06/june-2026-cumulative-updates-for-dynamics-365-business-central/": {
       "kind": "post",
       "key": "post/dvlprlife-com/https://www.dvlprlife.com/2026/06/june-2026-cumulative-updates-for-dynamics-365-business-central/",
-      "hash": "f0f71ae6a2928a00ac1555c360d2e705f3154020803da6c424f50b93f6f57e91",
+      "hash": "266ce37ada6fef3e686a477f7466fd3756ea253bc8b574d70c3c67a37d5f3fc4",
       "title": "June 2026 Cumulative Updates for Dynamics 365 Business Central",
       "source": "dvlprlife-com",
-      "at": "2026-10-22T01:10:05.240Z",
+      "at": "2026-12-29T01:06:20.592Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2025-release-wave-2-v27",
-          "quote": "2026 Wave 1 (28.2), 2025 Wave 2 (27.8) and 2025 Wave 1 (26.14), all dated June 2026"
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-2-v29",
+          "quote": "June 2026 cumulative update links for Business Central on-premises"
         }
       ],
       "second": {
@@ -31530,14 +31734,14 @@
     "post/dvlprlife-com/https://www.dvlprlife.com/2026/07/july-2026-cumulative-updates-for-dynamics-365-business-central/": {
       "kind": "post",
       "key": "post/dvlprlife-com/https://www.dvlprlife.com/2026/07/july-2026-cumulative-updates-for-dynamics-365-business-central/",
-      "hash": "759f3b94d9061a6e56fd85c5fb42cee245072b6378bf12835de1aef0d71b33cb",
+      "hash": "43af5a06aa1a97d573f2b0916bbd6c843bb48cf84622f5a55ec1272b0c94e86e",
       "title": "July 2026 Cumulative Updates for Dynamics 365 Business Central",
       "source": "dvlprlife-com",
-      "at": "2026-10-22T01:10:05.240Z",
+      "at": "2026-12-29T01:06:20.592Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-1-v28",
-          "quote": "cumulative updates released for different release waves and versions"
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-2-v29",
+          "quote": "July 2026 cumulative updates are available for Dynamics 365 Business Central"
         }
       ],
       "second": {
@@ -31721,18 +31925,14 @@
     "post/dvlprlife-com/https://www.dvlprlife.com/2026/10/october-2026-cumulative-updates-for-dynamics-365-business-central/": {
       "kind": "post",
       "key": "post/dvlprlife-com/https://www.dvlprlife.com/2026/10/october-2026-cumulative-updates-for-dynamics-365-business-central/",
-      "hash": "2ed787663cdc95fce212ab620b8f118a8f927375ee9024fa879dac396761b6ca",
+      "hash": "52909858b2baee6c2aa5b58f1d12e2595d04952cdac5c0b350d127d4d50173d2",
       "title": "October 2026 Cumulative Updates for Dynamics 365 Business Central",
       "source": "dvlprlife-com",
-      "at": "2026-10-21T09:17:57.771Z",
+      "at": "2026-12-29T01:06:20.592Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-2-v29",
-          "quote": "Business Central 2026 Wave 2 release with version 29.0 for online customers"
-        },
-        {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade",
-          "quote": "Organizations should verify implementation readiness and compatibility with customizations before upgrading"
+          "quote": "October 2026 cumulative updates for Dynamics 365 Business Central are available"
         }
       ],
       "second": {
@@ -31789,11 +31989,16 @@
     "post/freddysblog/https://freddysblog.com/2026/08/04/file-storage-in-fkh": {
       "kind": "post",
       "key": "post/freddysblog/https://freddysblog.com/2026/08/04/file-storage-in-fkh",
-      "hash": "1598e7f32aa4ccfd6f1117552bb0adce92ef8a9b411d10a7980671b113b367f9",
+      "hash": "3f07f131ca497d0f66a401f65cf9b8665e829668a0843932b666b482b585e5fe",
       "title": "File storage in Fkh (Freddy’s Kubernetes Helper)",
       "source": "freddysblog",
-      "at": "2026-10-21T09:17:57.771Z",
-      "matches": [],
+      "at": "2026-12-29T01:06:20.950Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/development-environment/other-tools",
+          "quote": "File storage replaces ad-hoc file handling with versioned, secure storage"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -31816,11 +32021,16 @@
     "post/freddysblog/https://freddysblog.com/2026/08/06/accessing-fkh-containers-using-a-terminal": {
       "kind": "post",
       "key": "post/freddysblog/https://freddysblog.com/2026/08/06/accessing-fkh-containers-using-a-terminal",
-      "hash": "8be08e5920eca72695dbbe15f2c230c2484451d206994576e72cd56656246c4e",
+      "hash": "acb1f61b0b56d41f15a31d4f0adb240fe6cf083ea95c02dfc49455e1b8768737",
       "title": "Accessing Fkh containers using a terminal",
       "source": "freddysblog",
-      "at": "2026-10-21T09:17:57.771Z",
-      "matches": [],
+      "at": "2026-12-29T01:06:20.950Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/development-environment/other-tools",
+          "quote": "Fkh provides secure, just-in-time terminal access to Business Central containers"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -32240,16 +32450,11 @@
     "post/gerardorenteria-blog/11452": {
       "kind": "post",
       "key": "post/gerardorenteria-blog/11452",
-      "hash": "58663473f2fcfc403bd23c4d15bdd967b7dbcf85195666b360caf4df5b6d2b15",
+      "hash": "259ccc5c83690b895dc3f61fe114922d3b0bb9866f4be60cbdc971b0d6a6b802",
       "title": "(2025 JUL) Cumulative Updates for Business Central",
       "source": "gerardorenteria-blog",
-      "at": "2026-10-22T01:10:05.240Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2025-release-wave-1-v26",
-          "quote": "Cumulative updates for Business Central replace previous updates and fix vulnerabilities"
-        }
-      ],
+      "at": "2026-12-29T01:06:20.950Z",
+      "matches": [],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
         "dropped": [
@@ -32374,16 +32579,11 @@
     "post/gerardorenteria-blog/11766": {
       "kind": "post",
       "key": "post/gerardorenteria-blog/11766",
-      "hash": "dc4d42427d954c74f144652594eb44be27632a4c7aec6570e49f02fe6909cab0",
+      "hash": "e5c790bb68fe2977217fba992f646957f9d5c5e0154b3c98585066a1ab774b66",
       "title": "(2025 AUG) Cumulative Updates for Business Central",
       "source": "gerardorenteria-blog",
-      "at": "2026-10-22T01:10:05.240Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2025-release-wave-2-v27",
-          "quote": "Three actively maintained versions have cumulative updates: v26 (2025 Wave 1)"
-        }
-      ],
+      "at": "2026-12-29T01:06:20.950Z",
+      "matches": [],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
         "dropped": [
@@ -32522,16 +32722,11 @@
     "post/gerardorenteria-blog/12231": {
       "kind": "post",
       "key": "post/gerardorenteria-blog/12231",
-      "hash": "577deb36b9c0fd1a3c5b644b4e004b137c3a3328020c56437d353e2a9cdc6f27",
+      "hash": "409481c0ef7b3665b061656a39564437e29b8efb65509a85321dca9251af3020",
       "title": "(2025 SEP) Cumulative Updates for Business Central",
       "source": "gerardorenteria-blog",
-      "at": "2026-10-22T01:10:05.240Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-1-v28",
-          "quote": "Cumulative updates replace previously released updates for each version"
-        }
-      ],
+      "at": "2026-12-29T01:06:20.950Z",
+      "matches": [],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
         "dropped": [
@@ -32593,14 +32788,14 @@
     "post/gerardorenteria-blog/12412": {
       "kind": "post",
       "key": "post/gerardorenteria-blog/12412",
-      "hash": "36cc1269157ae7d66de6e837f1babfbeaf77a3445b3d450d7b77b1f8edee4ba5",
+      "hash": "7f85bae7b89844caec3cf052e228eb43262ee8aab11459163a3d734199bae991",
       "title": "📍 Navigation History: Quick Access to Recently Visited Pages in BC 🧭",
       "source": "gerardorenteria-blog",
-      "at": "2026-10-21T09:17:57.771Z",
+      "at": "2026-12-29T01:06:20.950Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
-          "quote": "automatically tracks every page and record you visit in Business Central"
+          "topic": "topic/dev-itpro/development/extensibility/using-events",
+          "quote": "Implemented using event subscribers on page events"
         }
       ],
       "second": {
@@ -35153,14 +35348,14 @@
     "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-7926273720702299683": {
       "kind": "post",
       "key": "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-7926273720702299683",
-      "hash": "cac1b276acebbeaf345107ad020989986863cebe83844fe554546b9745c96dca",
+      "hash": "ec9431f24c8f1840f4347776fea8690dd755d2513ad615f7a1ddba61384d2ada",
       "title": "Define Item Attributes for Item Variants",
       "source": "mohana-blog",
-      "at": "2026-10-21T09:16:54.364Z",
+      "at": "2026-12-29T01:06:10.591Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "Define Item Attributes for Item Variants"
+          "quote": "item attributes; item variants; Variants can now have their own attribute values"
         }
       ],
       "second": {
@@ -36021,13 +36216,13 @@
     "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-2583765754742144129": {
       "kind": "post",
       "key": "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-2583765754742144129",
-      "hash": "18efa8c65e302b92f7c15433d10307ba669d3f401e249aaa9f632bb7046102d1",
+      "hash": "e79890835f6e1f3bde0748df6c6614207466fcb02824c59b2b9205b5b0990e62",
       "title": "How Business Central 2026 Improves Item Variant Management with Pictures and Attributes.",
       "source": "sauravdhyani-com",
-      "at": "2026-10-21T09:16:55.256Z",
+      "at": "2026-12-29T01:06:10.190Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
+          "topic": "topic/business-central/business-functionality/inventory",
           "quote": "Item variants can now have their own pictures for visual identification"
         }
       ],
@@ -38192,10 +38387,10 @@
     "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-69-item-blocked-fields/": {
       "kind": "post",
       "key": "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-69-item-blocked-fields/",
-      "hash": "168b51db33c5ce6f917e6504b030fc7f83d803ba922c0a7e57c07ad4182af894",
+      "hash": "1d405588df88158d2cdf564f4117cb3dc4fd8c32105c23c317b2ef22f77e88bf",
       "title": "BC Friday Tips #69 Item Blocked Fields",
       "source": "thatnavguy-com",
-      "at": "2026-10-24T00:07:20.286Z",
+      "at": "2026-12-29T01:06:10.190Z",
       "matches": [],
       "second": {
         "at": "2026-10-24T00:07:00.898Z",
@@ -39211,13 +39406,13 @@
     "post/thinkaboutit-be/7197": {
       "kind": "post",
       "key": "post/thinkaboutit-be/7197",
-      "hash": "5565876caedcc2f918b7c1015df57bb6f5b55756b01902c8ffbb47a34503335b",
+      "hash": "f7d0ffeb3d72f7e01c2d6ac51a090dc717056f59eeea2e8c04599b8cb6901f04",
       "title": "Introducing Power BI Monitor: Unified Power BI Management in Business Central",
       "source": "thinkaboutit-be",
-      "at": "2026-11-30T00:44:35.414Z",
+      "at": "2026-12-29T01:06:14.414Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-power-platfor/integrating-with-microsoft-power-bi/report-creator",
+          "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
           "quote": "Power BI Monitor is a Business Central extension that centralizes Power BI management"
         }
       ],
@@ -39677,11 +39872,16 @@
     "post/thinkaboutit-be/7730": {
       "kind": "post",
       "key": "post/thinkaboutit-be/7730",
-      "hash": "256d64aa7568e393e2ffec83cc49f31d51111f92f815e9063c8f6430407b79a1",
+      "hash": "5201b602024933191f17935c644df86e8f08ef766daefd95e2711c0b09d56075",
       "title": "Business Central 2026 Release Wave 1: A Mix of Platform Evolution and Practical Improvements",
       "source": "thinkaboutit-be",
-      "at": "2026-10-21T09:16:55.256Z",
-      "matches": [],
+      "at": "2026-12-29T01:06:10.190Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/purchasing",
+          "quote": "Supply chain gets dozens of practical improvements: variant-level images and attributes, independent drop shipment invoice posting"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -41493,14 +41693,14 @@
     "post/waldo-be/318571": {
       "kind": "post",
       "key": "post/waldo-be/318571",
-      "hash": "112fb578614156202d3c348f76d1cd25a67e47dcae1a4a754a9e04f3f3753f02",
+      "hash": "6bd4b2c88575fb1744fb790980e53e04dd1e037bbd6866f54d95259a7070f818",
       "title": "I built the tool .. but forgot the skill..",
       "source": "waldo-be",
-      "at": "2026-10-21T09:18:14.244Z",
+      "at": "2026-12-29T01:06:14.414Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
-          "quote": "BC Telemetry Buddy amplifies the quality of the input, so vague questions get vague but confident answers"
+          "quote": "Building effective AI tools for telemetry analysis requires more than access to data"
         }
       ],
       "second": {
@@ -41669,10 +41869,10 @@
     "post/waldo-be/318785": {
       "kind": "post",
       "key": "post/waldo-be/318785",
-      "hash": "ebce657c4bff18b81ff905eefbd21fb7d4d4b37a1e14e1be3ecf4a4c3fda44cf",
+      "hash": "c7c360e09ecd6804cc779abce5090a245919b68fda05917ef88a869aff90a751",
       "title": "Dozer: one window for all your AI Coding sessions (Codex, Claude, LocalAI, GhC)",
       "source": "waldo-be",
-      "at": "2026-12-28T01:05:26.536Z",
+      "at": "2026-12-29T01:06:04.927Z",
       "matches": []
     },
     "post/wingate365-com/https://blog.wingate365.com/2025/05/business-central-power-pages-true.html": {
@@ -41951,18 +42151,14 @@
     "post/wingate365-com/https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html": {
       "kind": "post",
       "key": "post/wingate365-com/https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html",
-      "hash": "415bb1a56e98273427ff69712ea4d749fbb59033aeb6cd594c44583a017ecbf1",
+      "hash": "55c94bf732cea27f63286eca376acfc44b2bf1e36287d3021170b76127bc03dc",
       "title": "BC Community 2026 Wrapped - Blogs, Videos, Learn and Commits",
       "source": "wingate365-com",
-      "at": "2026-12-08T01:02:07.576Z",
+      "at": "2026-12-29T01:06:05.224Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
+          "topic": "topic/business-central/copilot-and-agent-capabilities",
           "quote": "AI and agents were the top community topic in every quarter"
-        },
-        {
-          "topic": "topic/business-central/responsible-ai",
-          "quote": "AI and agents led community topics every quarter"
         }
       ]
     },
@@ -45821,30 +46017,48 @@
     "post/yzhums-com/70952": {
       "kind": "post",
       "key": "post/yzhums-com/70952",
-      "hash": "3c2af3af864353393fbe50ca7d909ed3f4ecba7671ba7b68553dae5e78af28a2",
+      "hash": "6e221c3e6c79b6fe2352c221b068103e57d15492f4fc3ce981c63d1149f49f36",
       "title": "Business Central 2026 release wave 1 (BC28): Add pictures to item variants to differentiate product options",
       "source": "yzhums-com",
-      "at": "2026-12-13T01:05:20.392Z",
+      "at": "2026-12-29T01:06:10.190Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
-          "quote": "Users can store images for item variants directly in the Item Variant Card"
+          "topic": "topic/business-central/business-functionality/warehouse-management",
+          "quote": "Variant pictures help quickly recognize differences and improve accuracy in warehouse picking"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-29T01:05:54.822Z",
+        "dropped": [
+          {
+            "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
+            "reason": "About pictures on item variants, which has nothing to do with item tracking."
+          }
+        ]
+      }
     },
     "post/yzhums-com/70986": {
       "kind": "post",
       "key": "post/yzhums-com/70986",
-      "hash": "125813a14ec64d7b918151584286b5ca150a512dc9f0a8ff6bb9516f76aa5c0b",
+      "hash": "b624f81ff1c0644c3491f96134aa8057f7a0f626b69283eb03b1c314c5b19ea6",
       "title": "Business Central 2026 release wave 1 (BC28): Define item attributes for item variants",
       "source": "yzhums-com",
-      "at": "2026-12-13T01:05:20.392Z",
+      "at": "2026-12-29T01:06:10.190Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
+          "topic": "topic/business-central/business-functionality/inventory",
           "quote": "Item variants can now have attribute values assigned at the variant level"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-29T01:05:54.822Z",
+        "dropped": [
+          {
+            "topic": "topic/business-central/business-functionality/design-details/design-details-item-tracking",
+            "reason": "About item attributes on variants, which the item tracking section doesn't document."
+          }
+        ]
+      }
     },
     "post/yzhums-com/71008": {
       "kind": "post",
@@ -48910,16 +49124,25 @@
     "post/yzhums-com/77838": {
       "kind": "post",
       "key": "post/yzhums-com/77838",
-      "hash": "60bb2109aae42257be8630e09747c0f11b013f6daeb7b0ce1e3aa723b4253c26",
+      "hash": "62261a6ec0577b1edf7f6152f0d3d9c0248b2ae4c6b347ac1e5a7c0c5948b219",
       "title": "Dynamics 365 Business Central: Item substitution suggestions with Copilot are no longer available (Starting December 2, 2026)",
       "source": "yzhums-com",
-      "at": "2026-12-13T01:05:24.540Z",
+      "at": "2026-12-29T01:06:10.190Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
+          "topic": "topic/business-central/business-functionality/inventory",
           "quote": "Item substitution suggestions with Copilot are no longer available"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-29T01:05:54.822Z",
+        "dropped": [
+          {
+            "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
+            "reason": "Announces that one Copilot feature was retired; nothing about managing capabilities."
+          }
+        ]
+      }
     },
     "post/yzhums-com/77877": {
       "kind": "post",
@@ -49338,14 +49561,18 @@
     "video/198d9piIoE0": {
       "kind": "video",
       "key": "video/198d9piIoE0",
-      "hash": "e59f87526703757f4efdc58fb5f63179b515fdeee6a5585179e7b214c5db5ff5",
+      "hash": "8d7830eaecfc9e71941de812305c59ec31fe7f86f056a29362ce7a18f486642c",
       "title": "What's New: Reservation Worksheet and Fulfillment Suggestions (2023 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:16:54.364Z",
+      "at": "2026-12-29T01:06:10.591Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "Reservation Worksheet and Fulfillment Suggestions"
+          "topic": "topic/business-central/business-functionality/design-details/design-details-warehouse-management",
+          "quote": "Reservation Worksheet and Fulfillment Suggestions; Reserved from Stock Indicator; Allocation Policies"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/warehouse-management/inbound-warehouse-processes",
+          "quote": "warehouse shipments; inventory picks; Automated Create Warehouse Shipments"
         }
       ],
       "second": {
@@ -49442,16 +49669,11 @@
     "video/1QuV_vkbNVU": {
       "kind": "video",
       "key": "video/1QuV_vkbNVU",
-      "hash": "ce1e13fa9f797eda06b224e52c0d5a61fbaab70d1b5d28ff8c886671561fefe5",
+      "hash": "ccd2a3895604f1f64a655fee65a6cb847dc448302432a941558ecf5cd9a61557",
       "title": "Introducing Spreadsheets for Business Central",
       "source": "yt-hougaard",
-      "at": "2026-11-30T00:44:35.414Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/use-reports-in-daily-work",
-          "quote": "Spreadsheets for Business Central; Regions; Virtual Fields; Page Regions; Permissions and Sharing"
-        }
-      ],
+      "at": "2026-12-29T01:06:10.721Z",
+      "matches": [],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
         "dropped": [
@@ -49655,16 +49877,11 @@
     "video/2u5_F9Ztt7U": {
       "kind": "video",
       "key": "video/2u5_F9Ztt7U",
-      "hash": "0842f8159c7f6988ed1cd66879d9c33210a17e30069d519b60107747e34ed69b",
+      "hash": "854c514d1e1984ef7c84807e91e14bdd41c901aaca2f40dd288cefb09334a130",
       "title": "What's New: Server and Database (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-30T00:44:38.709Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports/report-layouts",
-          "quote": "Word Add-in for Document Reports Enhancement; Layout Lifecycle Control"
-        }
-      ],
+      "at": "2026-12-29T01:06:13.392Z",
+      "matches": [],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
         "dropped": [
@@ -49759,11 +49976,16 @@
     "video/3jr6gUuGem4": {
       "kind": "video",
       "key": "video/3jr6gUuGem4",
-      "hash": "cfe8344cc89c7b4a3b86a9c97d66727c9218111989b515dddd4fe4d15964bcc0",
+      "hash": "49cd19ea3989c9b2d8497a9b073f79afebe7e729a7498733c70996a39035d68d",
       "title": "Modern Action Bar",
       "source": "yt-microsoft",
-      "at": "2026-11-17T00:55:47.553Z",
-      "matches": [],
+      "at": "2026-12-29T01:06:13.392Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities",
+          "quote": "copilot integration; Copilot on action bar; Split buttons for fast access"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -50189,18 +50411,14 @@
     "video/64_cQzp8BP4": {
       "kind": "video",
       "key": "video/64_cQzp8BP4",
-      "hash": "ae858eae69dd01f8ce5852db025e8f2b324009af03db3880017010da1c4e5258",
+      "hash": "46ca6af5cb638935f59b6f210ac97f2d7d025d10446e78693d401ffb5eb9d4a3",
       "title": "What's New: Concurrent Inventory Posting (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:16:54.364Z",
+      "at": "2026-12-29T01:06:10.591Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/design-details/design-details-inventory-costing",
-          "quote": "Enable multiple users to post item ledger entries and value entries at the same time"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/inventory",
-          "quote": "Enable multiple users to post item ledger entries and value entries at the same time"
+          "quote": "concurrent posting; item ledger; automatic cost posting"
         }
       ],
       "second": {
@@ -50707,10 +50925,10 @@
     "video/8D8IFkqeTLU": {
       "kind": "video",
       "key": "video/8D8IFkqeTLU",
-      "hash": "d8eb92f861f8c4f119b44ef0871d14559eef584d19693ff2b9e43e43b887bbdc",
+      "hash": "ccad424fedd0cc54f49273013038306b64e76bd5df5bc0b1e65839f060ef18e8",
       "title": "Use FlowFields directly inside your Spreadsheet inside Business Central  (Advanced Spreadsheets)",
       "source": "yt-hougaard",
-      "at": "2026-10-21T09:18:11.029Z",
+      "at": "2026-12-29T01:06:10.721Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -50990,14 +51208,14 @@
     "video/9PWBpwv4LhQ": {
       "kind": "video",
       "key": "video/9PWBpwv4LhQ",
-      "hash": "3ad1bb25659bcdd4d632eee66a40f0f6146059ad26d6fdfee06e6b7675e0de0c",
+      "hash": "a93c7d90634469e8264a937a8a7e0e6a3c043c05b21644571ee7e60b20e9bd70",
       "title": "What's New: Resource Governance for Business Central Online (2023 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:17:26.692Z",
+      "at": "2026-12-29T01:06:13.392Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/administration/understand-business-central-online",
-          "quote": "What's New: Resource Governance for Business Central Online"
+          "topic": "topic/dev-itpro/performance",
+          "quote": "resource governance; operational limits; quotas; concurrency limits"
         }
       ],
       "second": {
@@ -51068,18 +51286,14 @@
     "video/a1LQ3-SCtPE": {
       "kind": "video",
       "key": "video/a1LQ3-SCtPE",
-      "hash": "84b234e5991f2de512f4714f5cb1a05853abb88da6bfc97e935237bf355735f2",
+      "hash": "878a8de6fdf8a7a5ca8cf4ad00a04740cf106d1e8c20f902900c4b94f0014b46",
       "title": "What's New: Server and Database - A Faster Data Stack (2023 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:17:47.479Z",
+      "at": "2026-12-29T01:06:16.024Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions/business-central-2023-release-wave-2",
-          "quote": "A Faster Data Stack (2023 release wave 2)"
-        },
-        {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data",
-          "quote": "New companion table schema for table extensions"
+          "quote": "table extensions; companion tables; database joins; schema redesign"
         }
       ],
       "second": {
@@ -51457,14 +51671,14 @@
     "video/B9VbZzC2p7E": {
       "kind": "video",
       "key": "video/B9VbZzC2p7E",
-      "hash": "5c81ce9c93a5ff34f3996f0be6dbd0e7aee5d2f6274018a3e9fa15673f503122",
+      "hash": "77b4c3640b2a4b4b8129e26379f05e122c57fb16f274dbea7af523bf74027778",
       "title": "Use an Agent to SQL Query data inside your Spreadsheet with Business Central (Advanced Spreadsheets)",
       "source": "yt-hougaard",
-      "at": "2026-11-30T00:44:35.414Z",
+      "at": "2026-12-29T01:06:10.721Z",
       "matches": [
         {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/analyze-data-in-business-intelligence-to",
-          "quote": "ai agent; sql queries; spreadsheet; advanced spreadsheets; data retrieval"
+          "topic": "topic/dev-itpro/integration-with-ai",
+          "quote": "AI Agent SQL Query Generation; Advanced Spreadsheets with Agent Integration"
         }
       ],
       "second": {
@@ -52384,16 +52598,11 @@
     "video/dSPRY1_f1S0": {
       "kind": "video",
       "key": "video/dSPRY1_f1S0",
-      "hash": "496b2d17cf89d21fde29f64559afd97783245b4b94009e9a615939ccc61cadef",
+      "hash": "e9883801a4fa8666f7d7179fb1d877181ffa53ea27ec2c389c4cd03c38cb3914",
       "title": "AL Go for GitHub February Office Hour",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:17:47.479Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle",
-          "quote": "Private repository support in AL-Go"
-        }
-      ],
+      "at": "2026-12-29T01:06:17.287Z",
+      "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -52557,14 +52766,14 @@
     "video/eDi32pS8eMo": {
       "kind": "video",
       "key": "video/eDi32pS8eMo",
-      "hash": "451f18cd62246e737eb7db69595b5df9769fe35e7e945e8578852bda7573ae8b",
+      "hash": "ae5a10f23142a1da167be95def13915993fc1447ed02eda420f7b5169a570e91",
       "title": "Use a reporting skill to create complex Spreadsheets in Business Central (Advanced Spreadsheets)",
       "source": "yt-hougaard",
-      "at": "2026-11-17T00:55:41.787Z",
+      "at": "2026-12-29T01:06:10.721Z",
       "matches": [
         {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo",
-          "quote": "AI-powered Reporting Skills; Built-in Skill Templates; Agent-driven Spreadsheet Building"
+          "topic": "topic/dev-itpro/integration-with-ai",
+          "quote": "AI-powered Reporting Skills; Agent-driven Spreadsheet Building"
         }
       ],
       "second": {
@@ -52611,11 +52820,16 @@
     "video/eg3FRViYFNM": {
       "kind": "video",
       "key": "video/eg3FRViYFNM",
-      "hash": "fe602d76b7a084af84dfe32f41f3e3cb7f8b677ea1f5a4515b65e90ecb5bfb28",
+      "hash": "61a9cb24ef0b87b00f4722441682af15add24f0fe96550ba68d68ea7d422e3fb",
       "title": "What's new: Productivity features in the web client (2023 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:18:20.763Z",
-      "matches": [],
+      "at": "2026-12-29T01:06:10.721Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/pages",
+          "quote": "keyboard shortcuts; company data search; link sharing; inline validation"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -53133,10 +53347,10 @@
     "video/G0avZpiDFtI": {
       "kind": "video",
       "key": "video/G0avZpiDFtI",
-      "hash": "3a43fe93da21d39ee9f92cea54948ce26f862b0f5dbd9da46cc02ba1ff4fd82b",
+      "hash": "1d79b4acfccbb01487aca44c971fae4b1d640bbea0a93395d936438205a6b187",
       "title": "What's New: Server and Database (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-30T00:44:38.709Z",
+      "at": "2026-12-29T01:06:13.392Z",
       "matches": [],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
@@ -53305,16 +53519,11 @@
     "video/Gjs00Wy0HlI": {
       "kind": "video",
       "key": "video/Gjs00Wy0HlI",
-      "hash": "f900c4786b1f7b4aca470a7f880577c99f838029f7dee257b882ff4f317d4fbb",
+      "hash": "7c4382867f6fc5e01e171bd0e3fadb7b20d590c7cef138f7fbfab88852372d18",
       "title": "What's New: AL-Go for GitHub on Build and Performance (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:17:26.692Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle",
-          "quote": "What's New: AL-Go for GitHub on Build and Performance"
-        }
-      ],
+      "at": "2026-12-29T01:06:13.392Z",
+      "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -53834,18 +54043,14 @@
     "video/hSJW3LiOBxg": {
       "kind": "video",
       "key": "video/hSJW3LiOBxg",
-      "hash": "f09aed84ce5a6177657d5856babe91255ce6b6fa171992c4a2041778b3709eba",
+      "hash": "472a27bf6274f1a788d8c7c35242fd0102a124d754ecf7e1ffbe8c6b9521fd8f",
       "title": "What's New: Power BI and Reporting for Developers (2023 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:18:20.763Z",
+      "at": "2026-12-29T01:06:10.721Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/extensibility/embedding-power-bi",
-          "quote": "Power BI Scorecards embedding"
-        },
-        {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central",
-          "quote": "power bi integration; analytical reports"
+          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-power-platfor/integrating-with-microsoft-power-bi",
+          "quote": "Power BI integration; analytical reports; al development; report embedding"
         }
       ],
       "second": {
@@ -53982,18 +54187,14 @@
     "video/IAacWsvav1E": {
       "kind": "video",
       "key": "video/IAacWsvav1E",
-      "hash": "b23d11c0809cc74c015e7b195162c8eb299834bfd97e10186f46bc5e334dc9a3",
+      "hash": "baa348866731857ce23b273b663565b9c0a233f4f0cc4d8a68bc4dfa26b7c87a",
       "title": "What's New: Enhanced Index Management (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-25T12:49:27.321Z",
+      "at": "2026-12-29T01:06:13.392Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/administration/analyzing-database-performance",
-          "quote": "index management; database performance; storage optimization"
-        },
-        {
-          "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry/telemetry-by-area",
-          "quote": "Index Lifecycle Telemetry Events"
+          "topic": "topic/dev-itpro/performance",
+          "quote": "index management; database performance; storage optimization; runtime index toggle"
         }
       ],
       "second": {
@@ -54729,18 +54930,14 @@
     "video/kbRTIWH-nio": {
       "kind": "video",
       "key": "video/kbRTIWH-nio",
-      "hash": "e9555a9ba8e7f648f0af9ebd7393f425f1320ccaa3061980f80b5b8fdc78825e",
+      "hash": "7e400706d979151601c1163f1224aa4ea08d08745e1368a37a6f3bac4de219d5",
       "title": "What's New: Introducing the Business Foundation and the No. Series Module (2024 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-30T00:44:38.709Z",
+      "at": "2026-12-29T01:06:17.287Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/suggest-number-series-preview",
-          "quote": "Copilot Support for Number Series Module"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-apis",
-          "quote": "New Number Series API (Codeunit-based); Number Series Implementation"
+          "topic": "topic/dev-itpro/development/extensibility/extending-the-base-application",
+          "quote": "Business Foundation; Number Series Module; Non-breaking Table Movement Between Apps"
         }
       ],
       "second": {
@@ -54774,16 +54971,20 @@
     "video/kCTYPb5t5XQ": {
       "kind": "video",
       "key": "video/kCTYPb5t5XQ",
-      "hash": "9c21ecb372cb332ce8a7b7be36b270b68507892513e507e5c80d48aa469d06b9",
+      "hash": "c37477882adf73d05faafb90ca6546aa5560880ce473173a3d6cc3c009510bcf",
       "title": "What's New in AL-Go for GitHub: Productivity Enhancements (2025 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-12-09T01:01:21.884Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
-          "quote": "Page scripting test visualizer; Workflow input validation"
-        }
-      ]
+      "at": "2026-12-29T01:06:17.287Z",
+      "matches": [],
+      "second": {
+        "at": "2026-12-29T01:05:54.822Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/development/extension-lifecycle/testing",
+            "reason": "It is mostly about AL-Go productivity features (deployment, warnings, settings); the test visualizer is only a small part."
+          }
+        ]
+      }
     },
     "video/kD8kX14VVZE": {
       "kind": "video",
@@ -55031,14 +55232,14 @@
     "video/KYsrBoHVA70": {
       "kind": "video",
       "key": "video/KYsrBoHVA70",
-      "hash": "f4340ba640fd1266b381308ee319626c6c92768e0a8f1b9e95c74ab4edec4ed7",
+      "hash": "c2772b3efab9b4a923f7301f4bde940f0022901dfed1f43368d6aa62c0da67d5",
       "title": "What's New: Business Central Mobile Apps Featuring Brand New Barcode Scanning Capabilities (2023)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:16:54.364Z",
+      "at": "2026-12-29T01:06:10.591Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface/developing-for-the-business-central-mobi",
-          "quote": "Business Central Mobile Apps Featuring Brand New Barcode Scanning Capabilities"
+          "quote": "barcode scanning; mobile app; Native barcode scanning via camera; AL barcode scanning API"
         }
       ],
       "second": {
@@ -55383,14 +55584,14 @@
     "video/LW2JNV01sJo": {
       "kind": "video",
       "key": "video/LW2JNV01sJo",
-      "hash": "f498c3ed6e27ea827f4024db96bebaa388d78c1d161bd6c2d8f36d694ffa10bc",
+      "hash": "8fca04d223ce2b4e137b3c938699538604eaff540f49bdf0d541206145afcf04",
       "title": "Meet the OptimAL Performance Initiative",
       "source": "yt-microsoft",
-      "at": "2026-11-17T00:55:47.553Z",
+      "at": "2026-12-29T01:06:14.563Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/performance",
-          "quote": "performance optimization; continuous improvement; proactive management; code modernization"
+          "quote": "performance optimization; continuous improvement; engineering discipline; agent capabilities"
         }
       ],
       "second": {
@@ -55703,10 +55904,10 @@
     "video/MYZOkoSmtZ0": {
       "kind": "video",
       "key": "video/MYZOkoSmtZ0",
-      "hash": "c7672740d4fcd1590dd888eea4d71955b2abdcbac60217e95894d6936f10641f",
+      "hash": "9326abd243720213f0d8ea9b1e4756317bbff120e92601abc254071dd36d946f",
       "title": "Store Business Central Telemetry in Azure Application Insights",
       "source": "yt-microsoft",
-      "at": "2026-10-25T18:22:33.521Z",
+      "at": "2026-12-29T01:06:14.563Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
@@ -56676,11 +56877,16 @@
     "video/px1MOyXfmnQ": {
       "kind": "video",
       "key": "video/px1MOyXfmnQ",
-      "hash": "ba4751ed8794f5ed5f6a739cf80b32ed4b95223ddc59aa6ff832b13402a52181",
+      "hash": "62341edfd0c4a3fa8ec153a73f134dc56f33be49bfd978fe235a8a4cf85138ed",
       "title": "What's New: AL-Go for GitHub on Delivery and Deployment (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-22T01:09:59.238Z",
-      "matches": [],
+      "at": "2026-12-29T01:06:17.287Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/development-environment/work-in-sandboxes",
+          "quote": "Incremental Builds with PR Artifacts; Automatic Test App Exclusion"
+        }
+      ],
       "second": {
         "at": "2026-10-22T01:09:42.909Z",
         "dropped": [
@@ -57193,11 +57399,16 @@
     "video/qqWj_2uM0ek": {
       "kind": "video",
       "key": "video/qqWj_2uM0ek",
-      "hash": "291a477e3e7aff88a79dc1eabe0850a32d1ea183ba997279c9f721a512a200ad",
+      "hash": "8585172fa64641eef11ae365a2f3c48462b559f9c7ee83144dc9080e6f96fd7a",
       "title": "20260420 - What is GitOps and why should you care",
       "source": "yt-areopa",
-      "at": "2026-11-30T14:55:33.246Z",
-      "matches": [],
+      "at": "2026-12-29T01:06:17.287Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development",
+          "quote": "GitOps declarative approach; Infrastructure as Code with versioning"
+        }
+      ],
       "second": {
         "at": "2026-11-30T14:55:25.970Z",
         "dropped": [
@@ -57225,14 +57436,14 @@
     "video/QT3RKx9rGJA": {
       "kind": "video",
       "key": "video/QT3RKx9rGJA",
-      "hash": "1c08bcfbbdd6b734fa17cf7ae141a7ae1678f532ba2a192630590e2bb46eeb6a",
+      "hash": "2c14d07bb8d0fbb98b0cce98a7d507158cbe17e8c39230a0c6eb89e93c4480ce",
       "title": "AL Go for GitHub January Office Hour",
       "source": "yt-microsoft",
-      "at": "2026-11-30T00:44:38.709Z",
+      "at": "2026-12-29T01:06:14.563Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/get-started/altool",
-          "quote": "AL-Go for GitHub; Conditional Settings; preprocessor symbols"
+          "topic": "topic/dev-itpro/development/development-environment/compile-publish-and-debug",
+          "quote": "AL Go for GitHub January Office Hour. Topics: al-go; conditional settings; build modes"
         }
       ],
       "second": {
@@ -57284,18 +57495,18 @@
     "video/qYW5wo0fKgA": {
       "kind": "video",
       "key": "video/qYW5wo0fKgA",
-      "hash": "6f9dd36dc1dd07ca36d203dd54c006cd463bf0dcf95c67116467446918d5e703",
+      "hash": "34f10b9f9fbcd7e8fd734dcae52b7bdf2dcfc704126c27f0c4b514c0f1f5a64c",
       "title": "What's Cooking in Business Central: Early Access Preview",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:17:40.606Z",
+      "at": "2026-12-29T01:06:17.287Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/development-environment/work-in-sandboxes",
-          "quote": "Early Access Preview Sandbox Environments"
+          "quote": "Early Access Preview Sandbox Environments; EAP Environment Notification"
         },
         {
           "topic": "topic/dev-itpro/administration/admin-center",
-          "quote": "sandbox environments; admin center; version 28.0"
+          "quote": "sandbox environments; admin center; version 28.0; environment creation"
         }
       ],
       "second": {
@@ -57428,10 +57639,10 @@
     "video/rdnYN7czJs4": {
       "kind": "video",
       "key": "video/rdnYN7czJs4",
-      "hash": "d490c79b66b19c1ad7c8aad160c25b970e5ac642cc93a5c703dab160d1eb504c",
+      "hash": "98758382767b5597e6429c248d451ad0d870270b98188e4f0ec546dc4793419d",
       "title": "What's New in AL-Go for GitHub: Telemetry and Dashboards (2025 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:17:40.606Z",
+      "at": "2026-12-29T01:06:18.056Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -57577,14 +57788,14 @@
     "video/RNR4wsFeedI": {
       "kind": "video",
       "key": "video/RNR4wsFeedI",
-      "hash": "9ea9cfcda0c85f29c0282c9f67447bcb7f55769406e300e88613fb854961a46c",
+      "hash": "64dba08b25c26ec84042693706fbc68c5b601929c9399e102a0b1a17c61e794b",
       "title": "What's New: Boost Your Productivity with Business Central (2024 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:17:26.692Z",
+      "at": "2026-12-29T01:06:14.563Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/error-handling",
-          "quote": "Actions for platform-generated errors; Error sharing via Teams and email"
+          "topic": "topic/business-central/development-and-administration/customize-business-central",
+          "quote": "Modern action bar made mandatory; New date picker control; Multiple file uploads"
         }
       ],
       "second": {
@@ -57637,6 +57848,28 @@
           }
         ]
       }
+    },
+    "video/rTI5doKYr1M": {
+      "kind": "video",
+      "key": "video/rTI5doKYr1M",
+      "hash": "5a3f6a55b80ad07f1081aa04278066a664cad792931d4f569a0ce73f776921e3",
+      "title": "Dear Microsoft, all I want for Business Central is this :)",
+      "source": "yt-hougaard",
+      "at": "2026-12-29T01:06:06.442Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/microsoft-copilot-in-business-central-pr",
+          "quote": "Copilot event hooks for security filtering"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/multi-site-and-international-organizatio/manage-intercompany-transactions",
+          "quote": "Intercompany functionality; Object naming length limitations"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/reconcile-bank-accounts",
+          "quote": "Bank integration; Config packages"
+        }
+      ]
     },
     "video/RU3D3RMAvVI": {
       "kind": "video",
@@ -57813,20 +58046,11 @@
     "video/Sh3ySQSTw-o": {
       "kind": "video",
       "key": "video/Sh3ySQSTw-o",
-      "hash": "7e91f23c0d0b729af7ed593c4540fdb1e2f5f284fd33d75546683002f95502bf",
+      "hash": "fdd59f8789f8b24ec0887753849df6426ac46790bad79472e560fc4ff6c1fcea",
       "title": "What's new: Server and Database (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:17:26.692Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-2-v29",
-          "quote": "What's new: Server and Database (2026 release wave 2)"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/indexing-data-for-performance",
-          "quote": "Runtime-controlled index enablement; Cross-table indexes"
-        }
-      ],
+      "at": "2026-12-29T01:06:14.563Z",
+      "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -57898,18 +58122,14 @@
     "video/snVsG69X-kw": {
       "kind": "video",
       "key": "video/snVsG69X-kw",
-      "hash": "96bf3633cbaa6ef7f477b559b56b888b67e59ef51909bc56a275f7522db6f8bd",
+      "hash": "e123a6f0d79f93eb951b77f6d21744d2b50913b8adcea66119595a2863d6d4b2",
       "title": "Business Central Under the Hood episode 3: How Many Users Can Business Central Handle in the Cloud?",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:17:40.606Z",
+      "at": "2026-12-29T01:06:18.056Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/performance",
-          "quote": "User scalability in Business Central cloud"
-        },
-        {
-          "topic": "topic/dev-itpro/business-central-on-premises/administration/analyzing-database-performance",
-          "quote": "Database locks page; Database missing indexes page"
+          "quote": "How Many Users Can Business Central Handle in the Cloud; Database scaling; capacity management"
         }
       ],
       "second": {
@@ -58068,14 +58288,18 @@
     "video/sZ7wMU1Uxio": {
       "kind": "video",
       "key": "video/sZ7wMU1Uxio",
-      "hash": "6149b0c7f60346f6e7f74f3aa3b36a1e05eccc3159af6f268c003dced63e24ee",
+      "hash": "b34e1094f8b165c357ec8a4bf0c824a49ac09cf475cdbfb354548b701037c1c9",
       "title": "Change Dataset Properties for a Power BI Telemetry App in Power BI",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:18:20.763Z",
+      "at": "2026-12-29T01:06:14.414Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
-          "quote": "Power BI Telemetry app dataset properties"
+          "quote": "Power BI Telemetry app dataset properties; Data source credentials management; Report refresh rate"
+        },
+        {
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central",
+          "quote": "Change Dataset Properties for a Power BI Telemetry App in Power BI"
         }
       ],
       "second": {
@@ -58610,16 +58834,11 @@
     "video/UGmL665HtzE": {
       "kind": "video",
       "key": "video/UGmL665HtzE",
-      "hash": "fce8e4a1b5adb9481e98e31302d8c3972bb48004887a71c73f22b0314e2ae559",
+      "hash": "faa3a426965e40b60203a450004596866b4f6d37c530aa68db70ff8a0452ba69",
       "title": "AL-Go for Github June Office Hour",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:17:47.479Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle",
-          "quote": "Custom Jobs in AL-Go Workflows"
-        }
-      ],
+      "at": "2026-12-29T01:06:14.563Z",
+      "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -58909,16 +59128,11 @@
     "video/vcKHOR4p1MQ": {
       "kind": "video",
       "key": "video/vcKHOR4p1MQ",
-      "hash": "b0809944e7dcd30e42901eb8b55a611f974c2ab40bdec1e4aacdc6b4046cf92a",
+      "hash": "db95762f36d730e75e3712278243b9336e56b0c161816cd0c775d55f235ff767",
       "title": "Microsoft presents: Looking ahead: the future of AL-Go and BCContainerHelper",
       "source": "yt-mibuso",
-      "at": "2026-11-30T00:44:38.709Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/development/get-started/altool",
-          "quote": "AL-Go for GitHub; Workspace compilation; build hooks"
-        }
-      ],
+      "at": "2026-12-29T01:06:18.056Z",
+      "matches": [],
       "second": {
         "at": "2026-11-30T00:44:11.955Z",
         "dropped": [
@@ -59014,10 +59228,10 @@
     "video/vm3sTuXdUho": {
       "kind": "video",
       "key": "video/vm3sTuXdUho",
-      "hash": "5736569460db61a7d75a57d415573b9e8855237bf74cec778caaa93558aff26b",
+      "hash": "ae1049a5570c5ee09f760d75229b4a4566e6cf91ff03e916343837fe50e454ae",
       "title": "What's New in AL-Go for GitHub: Introducing Custom Templates (2025 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:17:40.606Z",
+      "at": "2026-12-29T01:06:18.056Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -59050,13 +59264,13 @@
     "video/Vo5DgXnKiPo": {
       "kind": "video",
       "key": "video/Vo5DgXnKiPo",
-      "hash": "ce7f2184a8013dd31d1671c228cbcfb2594f1497b6ccb8efc55cbc25a92c556c",
+      "hash": "21edcad03722931c4140e619065dcfea4d7f941a190a6c15eceecc3cc4ec9bab",
       "title": "Microsoft presents: Large scale development with AL-Go",
       "source": "yt-mibuso",
-      "at": "2026-10-21T09:17:47.479Z",
+      "at": "2026-12-29T01:06:16.024Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/extension-lifecycle",
+          "topic": "topic/dev-itpro/development",
           "quote": "Large scale development with AL-Go"
         }
       ],
@@ -59205,10 +59419,10 @@
     "video/VX_aPhcsIOc": {
       "kind": "video",
       "key": "video/VX_aPhcsIOc",
-      "hash": "2053b8d2a073f9262ac58a98f77cc3de0dd22b2f905d88f4cbac0f9f5ea17872",
+      "hash": "01e3b11b787a103c4b41ab154c160433b34fcfca731e18f43e99c9a1920243ac",
       "title": "Enable Cost Control Strategies for Business Central Telemetry",
       "source": "yt-microsoft",
-      "at": "2026-10-25T18:22:33.521Z",
+      "at": "2026-12-29T01:06:16.024Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/monitor-and-analyze-telemetry",
@@ -59264,16 +59478,25 @@
     "video/W_gve2ty7VM": {
       "kind": "video",
       "key": "video/W_gve2ty7VM",
-      "hash": "26af681fcc47f4a27b5fe127ce22718dfe8b9b0b99c2a6babdc21c227ea419d7",
+      "hash": "4ff9d934319c25020666024b1c6212d51037cc01c362e084d89881ea32a8a378",
       "title": "What's New: AL-Go for GitHub on Security (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-12-20T00:37:45.893Z",
+      "at": "2026-12-29T01:06:16.024Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
-          "quote": "al-go; github; azure trusted signing; github app authentication; security"
+          "topic": "topic/dev-itpro/development",
+          "quote": "AL-Go for GitHub on Security"
         }
-      ]
+      ],
+      "second": {
+        "at": "2026-12-29T01:05:54.822Z",
+        "dropped": [
+          {
+            "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+            "reason": "Covers AL-Go for GitHub signing, authentication and secrets, not permission sets or entitlements."
+          }
+        ]
+      }
     },
     "video/W003w36Isto": {
       "kind": "video",
@@ -59651,18 +59874,14 @@
     "video/WU2fLjIQSuU": {
       "kind": "video",
       "key": "video/WU2fLjIQSuU",
-      "hash": "f3f2a5de06f0b2efd5f7c922dfdb4594cb9b941b08b6b63f997423cfc28b3758",
+      "hash": "82a68692e643152324027e4945104df0678980fcc1b696d1b9892229720a8351",
       "title": "What's New: AL Go for GitHub (2023 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:17:47.479Z",
+      "at": "2026-12-29T01:06:16.024Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions/business-central-2023-release-wave-2",
-          "quote": "What's New: AL Go for GitHub (2023 release wave 2)"
-        },
-        {
-          "topic": "topic/dev-itpro/development/extension-lifecycle",
-          "quote": "Update AL Go system files workflow"
+          "topic": "topic/dev-itpro/development",
+          "quote": "AL Go for GitHub DevOps solution"
         }
       ],
       "second": {
@@ -59737,11 +59956,16 @@
     "video/x0XF0lBvgEE": {
       "kind": "video",
       "key": "video/x0XF0lBvgEE",
-      "hash": "ae540d18e5ebcfbf5eef281d446b8bed1c2c78f9185e0fa2634769186d714954",
+      "hash": "97c4dd0b3b99f363bc7a04309e52176ef1054721277307eb16c6b3c1f81a4098",
       "title": "Microsoft Ends Business Central Release Plans: What Changes?",
       "source": "yt-saurav",
-      "at": "2026-11-17T00:55:47.553Z",
-      "matches": [],
+      "at": "2026-12-29T01:06:18.056Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
+          "quote": "Dynamics 365 Business Central Expense Agent - Withholding Taxes"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -59759,14 +59983,14 @@
     "video/X3xygXmgRqU": {
       "kind": "video",
       "key": "video/X3xygXmgRqU",
-      "hash": "cce9f8e9a5135cdbfce5bdf99b582a3001668535c6c94eeb788f0f4b8b8ef364",
+      "hash": "7a83f0cc087fa82d024df2955b8b5a6fc7143c21a85d19269bf855ee53506a8a",
       "title": "How to Set Up Locations in Business Central (2025)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:16:54.364Z",
+      "at": "2026-12-29T01:06:10.591Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-inventory",
-          "quote": "How to Set Up Locations in Business Central"
+          "topic": "topic/business-central/business-functionality/inventory",
+          "quote": "locations; transfer orders; inventory setup; Transfer Orders; Direct Transfer"
         }
       ],
       "second": {
@@ -59841,18 +60065,14 @@
     "video/XcQFvNnKpxk": {
       "kind": "video",
       "key": "video/XcQFvNnKpxk",
-      "hash": "41bd29e0fe59a06887532416e49b8e40756b0bcee90915bfcf4988900a78604b",
+      "hash": "475749aecf0a37f359c5d892043b1901c41de1d05c80f0c9e2378a07c052960e",
       "title": "What's New: Performance Testing before Go-Live with Performance Toolkit (2023 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:17:47.479Z",
+      "at": "2026-12-29T01:06:16.024Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/performance",
-          "quote": "Performance Testing before Go-Live with Performance Toolkit"
-        },
-        {
-          "topic": "topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions/business-central-2023-release-wave-2",
-          "quote": "What's New: Performance Testing before Go-Live"
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/performance",
+          "quote": "concurrency testing; deadlock detection; regression detection"
         }
       ],
       "second": {

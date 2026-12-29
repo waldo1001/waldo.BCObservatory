@@ -12,7 +12,7 @@ review:
   at: "2026-12-02T01:08:55.426Z"
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -427,19 +427,20 @@ links:
     - topic/business-central/business-functionality/inventory/inventory-analytics
   localizations: []
   videos:
-    - video/198d9piIoE0
-    - video/64_cQzp8BP4
     - video/gBB0elWQWM8
     - video/sqjb_gsXqM8
+    - video/X3xygXmgRqU
   posts:
-    - post/duiliotacconi-com/1457
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7926273720702299683--6e71f1cc73
     - post/olofsimren-com/3585
+    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2583765754742144129--9ec9e7f41f
+    - post/yzhums-com/70986
     - post/yzhums-com/73895
     - post/yzhums-com/74106
     - post/yzhums-com/74476
     - post/yzhums-com/74523
     - post/yzhums-com/75131
+    - post/yzhums-com/77838
   guidelines: []
   changes:
     - change/bcapps/10876
@@ -468,8 +469,8 @@ children:
 coverage:
   learn: 75
   code: 101
-  video: 4
-  blog: 8
+  video: 3
+  blog: 10
   guideline: 0
 bc_forms:
   - 30
@@ -663,18 +664,19 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9631 [Main]- "Filter by Attribute" action does not apply the filter under specific circumstances](../../../changes/bcapps/9631.md) (code change): "Filter by Attribute action on the Item List page now preserves user-applied filters"
 - [#9745 [main] Implement item variant caching in calculate inventory](../../../changes/bcapps/9745.md) (code change): "Calculate Inventory report now caches item variant information"
 - [#9961 [Extensibility Request] issue 30381: expose page sender to filter subscribers](../../../changes/bcapps/9961.md) (code change): "Extensions can now receive the page sender parameter in the OnRefreshPageOnAfterSetItemFilters event"
-- [Dynamics 365 Business Central 2025 Wave 1 (26.x): real values to upgrade](../../../posts/duiliotacconi-com/1457.md) (community post): "introduces a less-locking inventory posting engine and optimizes FlowField calculations on pages"
-- [Define Item Attributes for Item Variants](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7926273720702299683--6e71f1cc73.md) (community post): "Define Item Attributes for Item Variants"
+- [Define Item Attributes for Item Variants](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7926273720702299683--6e71f1cc73.md) (community post): "item attributes; item variants; Variants can now have their own attribute values"
 - [Copilot Inventory Queries](../../../posts/olofsimren-com/3585.md) (community post): "answer natural language inventory questions in Business Central"
+- [How Business Central 2026 Improves Item Variant Management with Pictures and Attributes.](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2583765754742144129--9ec9e7f41f.md) (community post): "Item variants can now have their own pictures for visual identification"
+- [Business Central 2026 release wave 1 (BC28): Define item attributes for item variants](../../../posts/yzhums-com/70986.md) (community post): "Item variants can now have attribute values assigned at the variant level"
 - [Dynamics 365 Business Central: How to merge multiple lots (Lot No.) into one](../../../posts/yzhums-com/73895.md) (community post): "Item Reclassification Journal to merge lot numbers by updating"
 - [Dynamics 365 Business Central: How to create a new item from a picture/image (Out-of-the-Box)](../../../posts/yzhums-com/74106.md) (community post): "New from picture action, found under the arrow next to New on the Items page"
 - [Dynamics 365 Business Central: How to add Item Attributes Factbox (9110, ListPart) to Item Ledger Entries page](../../../posts/yzhums-com/74476.md) (community post): "Item attributes allow businesses to assign and search items"
 - [Dynamics 365 Business Central Blog Series: Item Attributes](../../../posts/yzhums-com/74523.md) (community post): "item attributes in Business Central, including how to display them"
 - [Dynamics 365 Business Central: Displaying Sales/Purchase Order No. in Item Ledger Entries (Source Order No. and Source Description)](../../../posts/yzhums-com/75131.md) (community post): "Source Order No. and Source Description fields that allow users to display"
-- [What's New: Reservation Worksheet and Fulfillment Suggestions (2023 release wave 2)](../../../videos/198d9piIoE0.md) (video): "Reservation Worksheet and Fulfillment Suggestions"
-- [What's New: Concurrent Inventory Posting (2025 release wave 1)](../../../videos/64_cQzp8BP4.md) (video): "Enable multiple users to post item ledger entries and value entries at the same time"
+- [Dynamics 365 Business Central: Item substitution suggestions with Copilot are no longer available (Starting December 2, 2026)](../../../posts/yzhums-com/77838.md) (community post): "Item substitution suggestions with Copilot are no longer available"
 - [Warn Salespeople That a Product Will Soon be Out of Stock](../../../videos/gBB0elWQWM8.md) (video): "stock out warning; inventory management; sales order entry"
 - [What's New: Supply Chain Management - overview (2026 release wave 1)](../../../videos/sqjb_gsXqM8.md) (video): "Item Variants with Pictures and Attributes"
+- [How to Set Up Locations in Business Central (2025)](../../../videos/X3xygXmgRqU.md) (video): "locations; transfer orders; inventory setup; Transfer Orders; Direct Transfer"
 
 ## Business Central pages and reports
 

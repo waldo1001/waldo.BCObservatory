@@ -22,7 +22,7 @@ review:
   at: "2026-10-07T22:45:10.550Z"
   flags: []
 generated:
-  at: "2026-11-27T01:00:57.817Z"
+  at: "2026-12-29T01:05:29.982Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -83,7 +83,6 @@ links:
   objects: []
   features:
     - feature/573335
-    - feature/573338
     - feature/573361
   topics: []
   localizations: []
@@ -137,24 +136,20 @@ features:
     verified: false
     status_source: video
   - name: AL tool as MCP proxy
-    status: ga
+    status: unclear
     t: 208
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573335"
+    status_source: video
   - name: Visual Studio Code MCP integration
     status: unclear
     t: 208
     verified: false
     status_source: video
   - name: AI language server protocol
-    status: ga
+    status: unclear
     t: 616
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573338"
+    status_source: video
   - name: Sampling profiling MCP
     status: unclear
     t: 671
@@ -171,7 +166,7 @@ features:
     verified: false
     status_source: roadmap
     roadmap_ids:
-      - "573361"
+      - "573335"
 objects_mentioned:
   - other Agentic developer loop
   - other ALSP
@@ -240,12 +235,12 @@ Demos cover capturing snapshots with call stacks and variables, profiling a sess
 |---|---|---|
 | Agentic developer loop | generally available (roadmap [Profile slow Business Central sessions with AI agents](../features/573335.md), [Debug recorded Business Central failures with an AI agent](../features/573361.md)), demoed | [0:45](https://www.youtube.com/watch?v=UFLo2XGGS14&t=45s) |
 | Snapshot debugging MCP | status not stated, demoed | [2:00](https://www.youtube.com/watch?v=UFLo2XGGS14&t=120s) |
-| AL tool as MCP proxy | generally available (roadmap [Profile slow Business Central sessions with AI agents](../features/573335.md)), demoed | [3:28](https://www.youtube.com/watch?v=UFLo2XGGS14&t=208s) |
+| AL tool as MCP proxy | status not stated, demoed | [3:28](https://www.youtube.com/watch?v=UFLo2XGGS14&t=208s) |
 | Visual Studio Code MCP integration | status not stated | [3:28](https://www.youtube.com/watch?v=UFLo2XGGS14&t=208s) |
-| AI language server protocol | generally available (roadmap [Use AL language intelligence from AI agents and other editors](../features/573338.md)), demoed | [10:16](https://www.youtube.com/watch?v=UFLo2XGGS14&t=616s) |
+| AI language server protocol | status not stated, demoed | [10:16](https://www.youtube.com/watch?v=UFLo2XGGS14&t=616s) |
 | Sampling profiling MCP | status not stated, demoed | [11:11](https://www.youtube.com/watch?v=UFLo2XGGS14&t=671s) |
 | Session-based profiling workflow | status not stated, demoed | [11:11](https://www.youtube.com/watch?v=UFLo2XGGS14&t=671s) |
-| Telemetry-driven agent investigation | generally available (roadmap [Debug recorded Business Central failures with an AI agent](../features/573361.md)), demoed | [4:23](https://www.youtube.com/watch?v=UFLo2XGGS14&t=263s) |
+| Telemetry-driven agent investigation | generally available (roadmap [Profile slow Business Central sessions with AI agents](../features/573335.md)), demoed | [4:23](https://www.youtube.com/watch?v=UFLo2XGGS14&t=263s) |
 
 A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 

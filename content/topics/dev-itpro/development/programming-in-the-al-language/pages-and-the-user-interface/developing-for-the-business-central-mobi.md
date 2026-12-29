@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -153,6 +153,6 @@ Start with the overview and strategy pages to decide on an approach. Then read t
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [What's New: Business Central Mobile Apps Featuring Brand New Barcode Scanning Capabilities (2023)](../../../../../videos/KYsrBoHVA70.md) (video): "Business Central Mobile Apps Featuring Brand New Barcode Scanning Capabilities"
+- [What's New: Business Central Mobile Apps Featuring Brand New Barcode Scanning Capabilities (2023)](../../../../../videos/KYsrBoHVA70.md) (video): "barcode scanning; mobile app; Native barcode scanning via camera; AL barcode scanning API"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

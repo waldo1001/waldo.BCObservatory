@@ -12,7 +12,7 @@ review:
   at: "2026-12-06T00:54:52.153Z"
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -312,12 +312,15 @@ links:
     - topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview
   localizations: []
   videos:
+    - video/B9VbZzC2p7E
+    - video/eDi32pS8eMo
     - video/K8nFVw5M-Po
     - video/xB9kszf93hE
   posts:
     - post/demiliani-com/13611
     - post/demiliani-com/13695
     - post/demiliani-com/17940
+    - post/demiliani-com/17979
     - post/olofsimren-com/3585
     - post/olofsimren-com/3630
   guidelines: []
@@ -335,8 +338,8 @@ children:
 coverage:
   learn: 56
   code: 3
-  video: 2
-  blog: 5
+  video: 4
+  blog: 6
   guideline: 0
 bc_forms:
   - 8350
@@ -385,8 +388,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [From Chat Completions to Responses API: why Azure OpenAI’s new paradigm changes everything.](../../posts/demiliani-com/13611.md) (community post): "Business Central's System.AI namespace currently wraps Chat Completions and provides guardrails, telemetry, and managed resources"
 - [Why Customer’s AI project fail? The gap between hype and reality.](../../posts/demiliani-com/13695.md) (community post): "Successful AI agents need orchestration layers handling multiple integrations"
 - [Copilots & Agents for BC #9: The conference is over. The learning isn’t.](../../posts/demiliani-com/17940.md) (community post): "retrieval-augmented generation and Microsoft Agent Framework"
+- [Model routing for LLMs with Azure OpenAI.](../../posts/demiliani-com/17979.md) (community post): "Model routing directs requests to appropriately sized AI models based on complexity"
 - [Copilot Inventory Queries](../../posts/olofsimren-com/3585.md) (community post): "sends the user question plus JSON inventory data to an Azure OpenAI model"
 - [Copilot in Planning Parameter Worksheet](../../posts/olofsimren-com/3630.md) (community post): "uses Copilot powered by Azure OpenAI to suggest inventory planning parameters"
+- [Use an Agent to SQL Query data inside your Spreadsheet with Business Central (Advanced Spreadsheets)](../../videos/B9VbZzC2p7E.md) (video): "AI Agent SQL Query Generation; Advanced Spreadsheets with Agent Integration"
+- [Use a reporting skill to create complex Spreadsheets in Business Central (Advanced Spreadsheets)](../../videos/eDi32pS8eMo.md) (video): "AI-powered Reporting Skills; Agent-driven Spreadsheet Building"
 - [Business Central Under the Hood Special Edition: The Future of AL with Vibe Coding](../../videos/K8nFVw5M-Po.md) (video): "ai-assisted development; agent mode; github copilot; specification-driven development"
 - [Getting Started With Agent Testing: Why Are Evaluations Important? (Part 1)](../../videos/xB9kszf93hE.md) (video): "ai evaluations framework; programmatic evaluation"
 

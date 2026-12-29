@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:55:31.519Z"
+  at: "2026-12-29T00:56:16.646Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 77a719349e0a1763ebabef791028af2dab2b70e47626aaf9d1003320f36cd73e
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/System%20Application/App/Email/src/Connector/DefaultEmailRateLimit.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a/src/System%20Application/App/Email/src/Connector/DefaultEmailRateLimit.Interface.al
     title: src/System Application/App/Email/src/Connector/DefaultEmailRateLimit.Interface.al (releases/29.x)
     date: null
-    commit: 0a758ff58aab22c0f4c145f1e7877a56dd11adb7
+    commit: bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Interface "Default Email Rate Limit" in System Application (System.Email). 1 public procedures. Present since at least BC23, still in BC30.
 
-System Application · System.Email · BC23-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/System%20Application/App/Email/src/Connector/DefaultEmailRateLimit.Interface.al) · facts from BC29
+System Application · System.Email · BC23-30 · [source at bdd9ce44](https://github.com/microsoft/BCApps/blob/bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a/src/System%20Application/App/Email/src/Connector/DefaultEmailRateLimit.Interface.al) · facts from BC29
 
 ## Procedures
 

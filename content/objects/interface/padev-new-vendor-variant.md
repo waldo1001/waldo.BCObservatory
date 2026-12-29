@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-28T00:55:41.872Z"
+  at: "2026-12-29T00:56:16.646Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 34dad2400e6817c3e9a77804ea303fc4bac671beb3506678041e2dcc9e5190d9
+  input_hash: 5d282fa457d627c94ba6c9a59f1e8c5a8f7ab79596b80b86f6efade700f1201f
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceNewVendor/PADevNewVendorVariant.Interface.al
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15235
 object_type: interface
 object_id: null
 name: PADev New Vendor Variant
@@ -95,6 +97,10 @@ PayablesAgentDevelopmentTools · Microsoft.Agent.PayablesAgent · BC30 · [sourc
 From the extracted call graph of BC30 (graphify-al on the snapshot checkout): calls whose target is known from a declared type or an `Object::"Name"` argument. Interface dispatch and calls through events are not counted, so the list is not complete.
 
 - [Codeunit 133310 "PADev Fixture Library"](../codeunit/133310.md) (1 call: `GetCreatedVendor → FernhillCreatedVendor`)
+
+## Recent changes
+
+- 2026-12-17 [#15235 Developer tools for the PA](../../changes/bcapps/15235.md) (main, BC30, feature, added)
 
 ## Across versions
 

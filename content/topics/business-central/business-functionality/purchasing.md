@@ -12,7 +12,7 @@ review:
   at: "2026-11-28T01:08:02.450Z"
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -420,6 +420,7 @@ links:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-6099911235084496190--4c366f79d5
     - post/thedynamicsexplorer-com/10122
     - post/thedynamicsexplorer-com/36954
+    - post/thinkaboutit-be/7730
     - post/yzhums-com/66212
     - post/yzhums-com/67269
     - post/yzhums-com/69444
@@ -500,7 +501,7 @@ coverage:
   learn: 62
   code: 82
   video: 7
-  blog: 16
+  blog: 17
   guideline: 0
 bc_forms:
   - 29
@@ -711,6 +712,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Create Purchase Quotes for Contacts in Business Central](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-6099911235084496190--4c366f79d5.md) (community post): "Creating purchase quotes in Business Central now allows selecting contacts"
 - [Dynamics 365 Business Central – Month End Accruals for GRNI Purchase Orders and Unposted Purchase Invoices](../../../posts/thedynamicsexplorer-com/10122.md) (community post): "accrue for unposted purchase invoices and goods received not invoiced"
 - [Dynamics 365 Business Central – How to default a General Ledger account onto a Purchase Invoice using “Recurring Purchase Lines”](../../../posts/thedynamicsexplorer-com/36954.md) (community post): "Recurring Purchase Lines automatically default General Ledger accounts and other details onto purchase invoices"
+- [Business Central 2026 Release Wave 1: A Mix of Platform Evolution and Practical Improvements](../../../posts/thinkaboutit-be/7730.md) (community post): "Supply chain gets dozens of practical improvements: variant-level images and attributes, independent drop shipment invoice posting"
 - [Dynamics 365 Business Central: Use a default quantity of 1 for all types on documents – Customization](../../../posts/yzhums-com/66212.md) (community post): "default quantity of 1 is currently limited to Item type"
 - [Dynamics 365 Business Central: Automatically create Lot/Serial No. Information card on posting (No customization)](../../../posts/yzhums-com/67269.md) (community post): "Serial or lot numbers can be assigned automatically using predefined number series; purchasing"
 - [Dynamics 365 Business Central: How to check whether External Document No./Vendor Invoice No. are unique or duplicated – Customization](../../../posts/yzhums-com/69444.md) (community post): "validate whether External Document No. and Vendor Invoice No. are unique or duplicated"

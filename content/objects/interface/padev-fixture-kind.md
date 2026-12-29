@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-28T00:55:41.872Z"
+  at: "2026-12-29T00:56:16.646Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: e92ed2eada13572cb1699b32cea6c806976963f38d7c93bb923d4e9c24465595
+  input_hash: 63d8302dc53be0a51896b64b645bcf5298d4d69e70421ad380b59f19a13b0149
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevFixtureKind.Interface.al
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15235
 object_type: interface
 object_id: null
 name: PADev Fixture Kind
@@ -86,6 +88,10 @@ PayablesAgentDevelopmentTools · Microsoft.Agent.PayablesAgent · BC30 · [sourc
 ## Procedures
 
 - `DeleteAllOwned()`
+
+## Recent changes
+
+- 2026-12-17 [#15235 Developer tools for the PA](../../changes/bcapps/15235.md) (main, BC30, feature, added)
 
 ## Across versions
 

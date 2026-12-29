@@ -12,7 +12,7 @@ review:
   at: "2026-12-23T01:03:44.594Z"
   flags: []
 generated:
-  at: "2026-12-23T01:03:45.974Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -483,7 +483,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to quickly check if a field is a primary key field](../../../../posts/yzhums-com/64478.md) (community post): "how to check in AL whether a field belongs to a table's primary key"
 - [Dynamics 365 Business Central: How to check whether a field is a Normal field via AL (IsNormalField)](../../../../posts/yzhums-com/70625.md) (community post): "IsNormalField method in Codeunit 423 to determine whether a field"
 - [Business Central 2026 release wave 2 (BC29): New “Recent Record” virtual table (2000000174)](../../../../posts/yzhums-com/76509.md) (community post): "Virtual table 2000000174 tracks the records most recently accessed by the current user"
-- [What's New: Server and Database - A Faster Data Stack (2023 release wave 2)](../../../../videos/a1LQ3-SCtPE.md) (video): "New companion table schema for table extensions"
+- [What's New: Server and Database - A Faster Data Stack (2023 release wave 2)](../../../../videos/a1LQ3-SCtPE.md) (video): "table extensions; companion tables; database joins; schema redesign"
 
 ## Business Central pages and reports
 

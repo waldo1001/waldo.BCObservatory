@@ -2,21 +2,21 @@
 id: topic/dev-itpro/business-central-on-premises/upgrade
 type: topic
 title: Upgrade
-summary: "Upgrade documentation for Business Central on-premises: supported upgrade paths, per-release upgrade guides from v25 to v29, earlier versions back to v14, and known issues. It answers which route to take from a source version, what to check first, and how to run the upgrade."
+summary: "Upgrade documentation for Business Central on-premises: supported upgrade paths, known issues, and version-specific upgrade guides from v14 through 2026 release wave 2 (v29). It answers which route to take from a source version, what to check before upgrading, and how to run an update or full upgrade."
 tier: official
 language: en
 system: platform
 review:
   state: reviewed
   by: opus
-  at: "2026-12-15T01:01:40.443Z"
+  at: "2026-12-29T01:10:26.681Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 7d38806a8a4cb27bd9c00d5219d8ccc82c0586199fe13c94aa1f4dcd89773649
+  input_hash: 9b728845c95d83b6f7785a1dff1e7b06a531a144485d79f751b4e5fcc61692b6
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-v14-v15-compatibility
@@ -320,7 +320,6 @@ links:
     - post/demiliani-com/12123
     - post/demiliani-com/17470
     - post/demiliani-com/17480
-    - post/dvlprlife-com/https-www-dvlprlife-com-2026-10-october-2026-cumulative-updates-for-dynamics-365-business-central--a64e9af8be
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-12-december-2026-cumulative-updates-for-dynamics-365-business-central--b77399cd82
     - post/yzhums-com/63887
     - post/yzhums-com/69394
@@ -343,7 +342,7 @@ coverage:
   learn: 113
   code: 0
   video: 0
-  blog: 8
+  blog: 7
   guideline: 0
 bc_forms:
   - 19010
@@ -353,28 +352,28 @@ narrative: generated
 
 # Upgrade
 
-> Upgrade documentation for Business Central on-premises: supported upgrade paths, per-release upgrade guides from v25 to v29, earlier versions back to v14, and known issues. It answers which route to take from a source version, what to check first, and how to run the upgrade.
+> Upgrade documentation for Business Central on-premises: supported upgrade paths, known issues, and version-specific upgrade guides from v14 through 2026 release wave 2 (v29). It answers which route to take from a source version, what to check before upgrading, and how to run an update or full upgrade.
 
 Path: [Business Central on-premises](../business-central-on-premises.md) > Upgrade · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section covers upgrading Business Central on-premises. It opens with an overview of upgrading to Business Central online or on-premises, including migration scenarios, multitenancy migration and legacy help conversion. A supported upgrade paths page holds the matrix of source versions and routes to each release, direct or indirect.
+This section covers upgrading Business Central on-premises. Three pages sit at the top level: an overview of upgrading to Business Central online or on-premises (including help migration and multitenancy considerations), a matrix of supported upgrade paths, and a list of known issues for installation, upgrade and operations.
 
-Each recent release has its own subtopic: 2026 wave 2 (v29), 2026 wave 1 (v28), 2025 wave 2 (v27), 2025 wave 1 (v26) and 2024 wave 2 (v25). Each covers upgrade paths and how to install a version update or run an upgrade. The v26 to v29 guides also cover pre-upgrade considerations. The v28 guide mentions database conversion, extension publishing, sync and data upgrade. The v26 and v27 guides cover upgrading the System and Base Application. The v25 guide adds report and permission changes and application and data upgrade steps.
+Version-specific subtopics follow, one per release: v29 (2026 wave 2), v28 (2026 wave 1), v27 (2025 wave 2), v26 (2025 wave 1) and v25 (2024 wave 2). Each covers upgrade paths and how to install a version update or run a full upgrade. The v26 to v29 guides also cover pre-upgrade considerations. The v26 and v27 guides describe upgrading the System and Base Application. The v28 guide mentions database conversion, extension publishing, sync and data upgrade. The v25 guide covers report and permission changes plus application and data upgrade steps. An Earlier versions subtopic holds documentation from v14 to version 24, including C/AL to AL upgrades. Related articles cover the Txt2Al tool and moving tables between extensions with migration.json.
 
-Older releases (spring 2019 v14 through 2024 wave 1 v24) are under Earlier versions. Related articles cover Txt2Al conversion of version 14 C/AL code to AL, moving tables between extensions with migration.json, and the India Data Migration Toolkit. Start with the paths matrix, then open the guide for your target version. The known issues page covers installation, upgrade and operations problems across versions 23 to 28.
+Start with the supported upgrade paths page to find your route from the source version. Then open the guide for your target version and read its pre-upgrade considerations before the steps. Check known issues for your version before you begin.
 
 ## Key points
 
-- The supported upgrade paths page is a matrix from v14 (Spring 2019) to v29 (2026 wave 2), showing direct and indirect routes through intermediate versions.
-- A direct upgrade from v14 to the latest release is not supported from v26 onwards. v14 must be routed through v25.
-- The v29 guide covers upgrade paths from versions 25 to 28, pre-upgrade considerations for v26 and later, and installing a v29 update or running a full upgrade.
-- The v28 guide covers database conversion, extension publishing, sync and data upgrade.
-- The v27 and v26 guides cover installing a version update and upgrading the System and Base Application from earlier versions.
-- The v25 guide also covers report and permission changes, and has more pages than the other recent releases.
-- The Earlier versions subtopic (92 pages) covers v14 to v24, including technical upgrades, C/AL to AL conversion and compatibility matrices.
-- The known issues page lists problems with the PowerShell admin shell, evaluation company creation, web server components, extension sync, NavUserPassword authentication and permission sets. It names versions from 23 to 28.
+- The supported upgrade paths page gives a matrix of direct and indirect routes to v29 (2026 wave 2) down to v14 (Spring 2019).
+- Direct upgrade from v14 to the latest version is not supported from v26 onwards. v14 must be routed through v25.
+- The v29 guide covers upgrade paths from versions 25 to 28, and pre-upgrade considerations for v26 and later.
+- The v26 and v27 guides cover installing a version update and upgrading the System and Base Application. v27 covers upgrading from versions 25 and 26.
+- The v28 guide lists database conversion, extension publishing, sync and data upgrade as steps. The v25 guide covers report and permission changes and application and data upgrade steps.
+- The known issues page lists problems with PowerShell modules, evaluation company creation, web server installation, extension sync, NavUserPassword authentication and permission sets, across versions 23 to 28.
+- Earlier versions (v14 to 24) cover technical upgrades, C/AL to AL upgrades, moving tables between extensions, and permission and report changes.
+- Related articles cover Txt2Al for converting v14 C/AL code to AL, migration.json for table ownership moves, and the India Data Migration Toolkit.
 
 ## Subtopics
 
@@ -400,7 +399,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central on-prem: be careful when referencing .NET assemblies across versions.](../../../posts/demiliani-com/12123.md) (community post): "upgrading Business Central on-premises and using custom extensions with .NET assemblies"
 - [Dynamics 365 Business Central license keys: what changes from version 28.](../../../posts/demiliani-com/17470.md) (community post): "requiring administrators to download a refreshed license file before each version upgrade"
 - [End of .NET 8 support and what it means for Dynamics 365 Business Central on-prem.](../../../posts/demiliani-com/17480.md) (community post): "BC 29 natively supports .NET 10 for both Business Central Server"
-- [October 2026 Cumulative Updates for Dynamics 365 Business Central](../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-10-october-2026-cumulative-updates-for-dynamics-365-business-central--a64e9af8be.md) (community post): "Organizations should verify implementation readiness and compatibility with customizations before upgrading"
 - [December 2026 Cumulative Updates for Dynamics 365 Business Central](../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-12-december-2026-cumulative-updates-for-dynamics-365-business-central--b77399cd82.md) (community post): "Three cumulative updates released for on-premises: version 29.2"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (May, 2025)](../../../posts/yzhums-com/63887.md) (community post): "cumulative updates released in May 2025 for Business Central versions BC26, BC25, BC24, and BC23"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2025)](../../../posts/yzhums-com/69394.md) (community post): "December 2025 cumulative updates for Business Central, listing build numbers"

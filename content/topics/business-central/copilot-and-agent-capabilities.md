@@ -12,7 +12,7 @@ review:
   at: "2026-12-23T01:03:40.847Z"
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -355,12 +355,14 @@ links:
     - topic/business-central/copilot-and-agent-capabilities/suggest-number-series-preview
     - topic/business-central/copilot-and-agent-capabilities/summarize-preview
   localizations: []
-  videos: []
+  videos:
+    - video/3jr6gUuGem4
   posts:
     - post/gerardorenteria-blog/15390
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-tech-days-2026--908b4ceb5d
     - post/thinkaboutit-be/7797
     - post/thinkaboutit-be/7977
+    - post/wingate365-com/https-blog-wingate365-com-2026-12-bc-community-2026-wrapped-blogs-videos-learn-and-commits-html--3b7085463c
     - post/yzhums-com/69476
   guidelines: []
   changes:
@@ -394,8 +396,8 @@ children:
 coverage:
   learn: 53
   code: 33
-  video: 0
-  blog: 5
+  video: 1
+  blog: 6
   guideline: 0
 bc_forms:
   - 16
@@ -500,7 +502,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [BC Tech Days 2026](../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-tech-days-2026--908b4ceb5d.md) (community post): "AI agents were the dominant topic across all sessions and conversations"
 - [Quick Tip: Business Central Launch Edition 2026 Wave 1: 37 Sessions](../../posts/thinkaboutit-be/7797.md) (community post): "New Payables Agent and Business Central integration with Microsoft Copilot Studio"
 - [Quick Tip: What’s in Business Central Update 28.2](../../posts/thinkaboutit-be/7977.md) (community post): "Sales Order Agent now supports Belgium and Switzerland with optimized text search language settings"
+- [BC Community 2026 Wrapped - Blogs, Videos, Learn and Commits](../../posts/wingate365-com/https-blog-wingate365-com-2026-12-bc-community-2026-wrapped-blogs-videos-learn-and-commits-html--3b7085463c.md) (community post): "AI and agents were the top community topic in every quarter"
 - [Dynamics 365 Business Central: All Copilot and agent capabilities](../../posts/yzhums-com/69476.md) (community post): "Business Central offers multiple AI-powered Copilot features for productivity"
+- [Modern Action Bar](../../videos/3jr6gUuGem4.md) (video): "copilot integration; Copilot on action bar; Split buttons for fast access"
 
 ## Business Central pages and reports
 

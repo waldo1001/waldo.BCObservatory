@@ -1,0 +1,23 @@
+{
+  "item_id": "blog/demiliani-com/17979",
+  "input_hash": "1d5d0240d789500744a61cf908a35ae71bfec84b34e7cc15e79a1b0d56d0b70e",
+  "verdict": "reject",
+  "by": "opus",
+  "at": "2026-12-29T01:08:00.507Z",
+  "issues": [
+    "The post is only about routing requests between language models on Azure, using Microsoft Foundry model router, API Management policies and Azure OpenAI deployments. It never mentions Business Central.",
+    "The system tags copilot, platform and integration are not supported because the post has no Business Central content.",
+    "The summary and quotes match the post, but the page is out of scope for a Business Central knowledge base."
+  ],
+  "applied": [
+    "summary and key points withheld"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.071984,
+    "posts_in_call": 1
+  }
+}

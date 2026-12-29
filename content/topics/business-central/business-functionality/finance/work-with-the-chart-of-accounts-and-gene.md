@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.958Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -227,6 +227,7 @@ links:
     - change/bcapps/14970
     - change/bcapps/15098
     - change/bcapps/15176
+    - change/bcapps/15568
     - change/bcapps/8959
     - change/bcapps/9071
     - change/bcapps/9339
@@ -379,6 +380,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14970 Align NL G/L Account omit-description field ID with W1](../../../../changes/bcapps/14970.md) (code change): "The NL localization of table 15 'G/L Account' now uses field ID 70"
 - [#15098 Update declared permissions on Review G/L Entries pages](../../../../changes/bcapps/15098.md) (code change): "Review General Ledger Entries pages now declare only the permissions they need"
 - [#15176 SAF-T: blank tax codes, VAT totals, line accounts, products, asset valuations, 2.1 checks of exported sections](../../../../changes/bcapps/15176.md) (code change): "G/L account lines always export with their own account rather than inheriting from other lines"
+- [#15568 [main] Reversing a G/L entry with the same document number as an unrelated Deferral deletes the Deferral header/lines.](../../../../changes/bcapps/15568.md) (code change): "reversing a general ledger entry incorrectly deleted unrelated posted deferral records"
 - [#8959 Deliverable 638799: Spend Requests in Base App](../../../../changes/bcapps/8959.md) (code change): "Spend Requests allow users to create requisitions for planned expenses and link them"
 - [#9071 Merged from [28.x]The transaction cannot be completed because it will cause inconsistencies in the G/L Entry table"](../../../../changes/bcapps/9071.md) (code change): "inconsistencies in the G/L Entry table in codeunit Gen. Jnl.-Post Line"
 - [#9339 [master][Gen. Jnl.-Post Line]` Add var NextEntryNo, var NextVATEntryNo, and var NextTransactionNo to OnAfterInitGLRegister in StartPosting](../../../../changes/bcapps/9339.md) (code change): "OnAfterInitGLRegister in StartPosting gains var NextEntryNo, NextVATEntryNo"

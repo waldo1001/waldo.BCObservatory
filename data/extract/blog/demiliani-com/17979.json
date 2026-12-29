@@ -5,14 +5,8 @@
   "source": "demiliani-com",
   "published_at": "2026-12-28T14:10:53.000Z",
   "words": 2471,
-  "summary": "Model routing directs requests to appropriately sized AI models based on complexity, reducing costs and latency for simple queries while ensuring quality answers for complex ones. The post explains routing approaches and shows how to implement request classification in Azure using API Management and Azure OpenAI deployments.",
-  "key_points": [
-    "Model routing sends simple requests to small, fast, cheap models and complex ones to larger models based on request classification",
-    "Microsoft Foundry offers a pre-built model router, while API Management with custom policies gives you control over routing rules and classifiers",
-    "Classification can use rule-based approaches, small classifier models, semantic embeddings, or trained routers, each with different tradeoffs between accuracy and cost",
-    "Implementation example uses a small model to label requests as SIMPLE or COMPLEX, then routes to appropriate Azure OpenAI deployment",
-    "Measurement of quality, cost, latency and distribution helps validate that routing actually improves efficiency before production use"
-  ],
+  "summary": "Summary withheld: an Opus review found that the machine-written summary did not match the post. Read the original post.",
+  "key_points": [],
   "systems": [
     "integration",
     "platform",

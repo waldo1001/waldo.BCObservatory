@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:55:31.519Z"
+  at: "2026-12-29T00:56:16.646Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 1b9f71e5ddb1cb2ff3d87b76aef8d4e26fca5e0a5e8358df15edc53a0fe1c0e3
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/System%20Application/App/Entitlements/Dynamics365BusinessCentralExternalAccountant.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a/src/System%20Application/App/Entitlements/Dynamics365BusinessCentralExternalAccountant.Entitlement.al
     title: src/System Application/App/Entitlements/Dynamics365BusinessCentralExternalAccountant.Entitlement.al (releases/29.x)
     date: null
-    commit: 0a758ff58aab22c0f4c145f1e7877a56dd11adb7
+    commit: bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a
     t: null
     quote: null
 links:
@@ -81,7 +81,7 @@ relations:
 
 > Entitlement "Dynamics 365 Business Central External Accountant" in System Application (System.Security.AccessControl). Present since at least BC23, still in BC30.
 
-System Application · System.Security.AccessControl · BC23-30 · [source at 0a758ff5](https://github.com/microsoft/BCApps/blob/0a758ff58aab22c0f4c145f1e7877a56dd11adb7/src/System%20Application/App/Entitlements/Dynamics365BusinessCentralExternalAccountant.Entitlement.al) · facts from BC29
+System Application · System.Security.AccessControl · BC23-30 · [source at bdd9ce44](https://github.com/microsoft/BCApps/blob/bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a/src/System%20Application/App/Entitlements/Dynamics365BusinessCentralExternalAccountant.Entitlement.al) · facts from BC29
 
 ## Across versions
 

@@ -12,7 +12,7 @@ review:
   at: "2026-12-21T00:47:50.207Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -630,7 +630,6 @@ links:
   videos:
     - video/_1onqwZz4rA
     - video/6dEZQlmBlyI
-    - video/eDi32pS8eMo
     - video/VuULbBjzPcs
   posts:
     - post/yzhums-com/68975
@@ -649,7 +648,7 @@ children:
 coverage:
   learn: 69
   code: 315
-  video: 4
+  video: 3
   blog: 1
   guideline: 0
 bc_forms:
@@ -1010,7 +1009,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2025 wave 2 (BC27.1): Demo analytics with new enhanced demo data](../../posts/yzhums-com/68975.md) (community post): "provides enhanced sample data for sales and purchasing documents"
 - [What's New: Demo Data for Analytics (2025 release wave 2)](../../videos/_1onqwZz4rA.md) (video): "Enhanced Demo Data Tool for Analytics"
 - [Use Data from a Report inside your Spreadsheet with Business Central (Advanced Spreadsheets)](../../videos/6dEZQlmBlyI.md) (video): "advanced spreadsheets; report regions; live data; charting"
-- [Use a reporting skill to create complex Spreadsheets in Business Central (Advanced Spreadsheets)](../../videos/eDi32pS8eMo.md) (video): "AI-powered Reporting Skills; Built-in Skill Templates; Agent-driven Spreadsheet Building"
 - [What's Cooking in Business Central: More Contoso Document Data for Analytics](../../videos/VuULbBjzPcs.md) (video): "More Contoso Document Data for Analytics"
 
 ## Business Central pages and reports

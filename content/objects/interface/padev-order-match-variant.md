@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-28T00:55:41.872Z"
+  at: "2026-12-29T00:56:16.646Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 45358c5e11fac90b6fc228cb097afde663e653aeccc1eacea53f9a1b8043dea9
+  input_hash: 29a5ab646787ef03e0a4899f383da65cdd5f4d69cd8c46764533feb49a2d4785
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceOrderMatch/PADevOrderMatchVariant.Interface.al
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15235
 object_type: interface
 object_id: null
 name: PADev Order Match Variant
@@ -88,6 +90,10 @@ PayablesAgentDevelopmentTools · Microsoft.Agent.PayablesAgent · BC30 · [sourc
 - `GetCaption(): Text`
 - `GetDescription(): Text`
 - `GetPdfResourceName(): Text`
+
+## Recent changes
+
+- 2026-12-17 [#15235 Developer tools for the PA](../../changes/bcapps/15235.md) (main, BC30, feature, added)
 
 ## Across versions
 

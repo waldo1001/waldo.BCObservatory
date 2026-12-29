@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:09:02.896Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -44,7 +44,6 @@ links:
     - topic/dev-itpro/development/extensibility
   localizations: []
   videos:
-    - video/hSJW3LiOBxg
     - video/RU3D3RMAvVI
   posts:
     - post/aardvarklabs-blog/2063
@@ -59,7 +58,7 @@ children: []
 coverage:
   learn: 2
   code: 2
-  video: 2
+  video: 1
   blog: 1
   guideline: 0
 bc_forms:
@@ -104,7 +103,6 @@ Start with the introduction to see the data and reporting options, then move to 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Understanding User Control Host in Business Central](../../../../posts/aardvarklabs-blog/2063.md) (community post): "User Control Host enables embedding web pages and Power BI reports directly"
-- [What's New: Power BI and Reporting for Developers (2023 release wave 2)](../../../../videos/hSJW3LiOBxg.md) (video): "Power BI Scorecards embedding"
 - [What's New: Power BI Embedding (For Developers) (2025 release wave 1)](../../../../videos/RU3D3RMAvVI.md) (video): "power bi embedding; user control host; page type; control addin"
 
 ## Business Central pages and reports

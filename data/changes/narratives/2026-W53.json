@@ -1,0 +1,26 @@
+{
+  "week": "2026-W53",
+  "input_hash": "1bedbf63e20285854697e8a2343f2f5b8461dd8c18d8cceea409a3b650888f8f",
+  "text": "Most of the week's changes in microsoft/BCApps touched the Shopify connector, and nearly all of them change behaviour. Refunds that fail five times when creating or releasing a sales document are now put on hold automatically (#15600), with an On Hold checkbox, a Failed Attempts counter, a list view and an activity cue. Product types and imported order company names are no longer cut off at 50 characters (#15593); longer fields replace the old ones, which are now obsolete, and an upgrade copies existing values. Payment terms handling for company and invoice exports is fixed (#15590), and the Shop Card now defaults the Admin URL from the sign-up context (#15591). A performance fix stops the Activities page from delaying the Role Center when no shop exists (#15733). Sales Order Agent, Sales Lines Suggestions and Entity Text move to GPT-6 chat deployments (#15268), possibly changing output quality and format, and Shopify tax matching makes the same move (#15194). A Sales Order Agent setup reordering is reverted after a platform fix (#15731). Reversing a G/L entry no longer deletes unrelated posted deferrals that share its document number (#15568), and Inventory Adjustment now honors G/L Setup date formulas for back-dated entries (#15207). Czech EET entry preparation now rounds drawing and settlement amounts and uses the business premises unit ID (#15438).",
+  "changes": 11,
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.02055,
+  "at": "2026-12-29T00:12:47.156Z",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-29T01:09:01.653Z",
+    "verdict": "fix",
+    "issues": [
+      "The paragraph is about 227 words, over the 220-word limit. Trimmed to about 216.",
+      "#15438: 'rounds amounts' was too broad. The summary says it rounds subsequent drawing/settlement amounts, so the wording now says that.",
+      "Every other claim checks out: all 11 pull requests are named correctly, behaviour notes match the flags (#15733 and #15731 are not presented as behaviour changes), and no breaking changes are claimed."
+    ],
+    "input_hash": "1bedbf63e20285854697e8a2343f2f5b8461dd8c18d8cceea409a3b650888f8f",
+    "cost_usd": 0.090864,
+    "applied": [
+      "text"
+    ],
+    "rejected_edits": []
+  }
+}

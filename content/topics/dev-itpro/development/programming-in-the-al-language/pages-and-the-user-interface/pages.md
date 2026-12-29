@@ -12,7 +12,7 @@ review:
   at: "2026-12-25T00:47:21.260Z"
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -290,6 +290,7 @@ links:
     - topic/dev-itpro/development/programming-in-the-al-language/pages-and-the-user-interface
   localizations: []
   videos:
+    - video/eg3FRViYFNM
     - video/Z0K38pXvjWk
   posts:
     - post/aardvarklabs-blog/1756
@@ -332,7 +333,7 @@ children: []
 coverage:
   learn: 33
   code: 0
-  video: 1
+  video: 2
   blog: 18
   guideline: 0
 bc_forms: []
@@ -451,6 +452,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: Make the same column editable or non-editable based on different conditions on the list page (Dynamic Editable Control for the Same Column)](../../../../../posts/yzhums-com/74335.md) (community post): "Make a column editable or non-editable on a list page based on row-specific conditions"
 - [Dynamics 365 Business Central: How to hide the header and footer on a worksheet page to display more lines](../../../../../posts/yzhums-com/74858.md) (community post): "Boolean variables control the visibility state of header and footer groups dynamically"
 - [Business Central 2026 release wave 2 (BC29): ToolTip and ToolTipML properties are now available on pages](../../../../../posts/yzhums-com/75931.md) (community post): "ToolTip and ToolTipML properties are now available at the page object level in BC29"
+- [What's new: Productivity features in the web client (2023 release wave 2)](../../../../../videos/eg3FRViYFNM.md) (video): "keyboard shortcuts; company data search; link sharing; inline validation"
 - [Business Central: ToolTip Property Now Available on Pages](../../../../../videos/Z0K38pXvjWk.md) (video): "ToolTip property on page objects"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

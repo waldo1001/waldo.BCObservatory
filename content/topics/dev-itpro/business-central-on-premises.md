@@ -2,20 +2,20 @@
 id: topic/dev-itpro/business-central-on-premises
 type: topic
 title: Business Central on-premises
-summary: Business Central on-premises covers deploying, administering and upgrading self-hosted installations, plus migrating legacy help content to the Business Central format. It answers questions on planning and installing, configuring and monitoring, and choosing an upgrade route.
+summary: Business Central on-premises covers deploying, administering and upgrading on-premises installations, plus migrating legacy help content to the Business Central format. It answers how to plan and install, where to configure servers and authentication, which upgrade path to take, and how to move old help content.
 tier: official
 language: en
 review:
   state: reviewed
   by: opus
-  at: "2026-12-20T00:41:22.228Z"
+  at: "2026-12-29T01:10:15.895Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
-  input_hash: 7ca27278510ad84b8180eaabfb905dac1fcc19a4bd8c8ee79c52c3178df453ff
+  input_hash: 5542bf947ee276030cac85a04f08dd27f9975737cf4d1c6614c1d9f60c554731
 evidence:
   - kind: learn
     url: https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-azure-ad-overview
@@ -338,28 +338,27 @@ narrative: generated
 
 # Business Central on-premises
 
-> Business Central on-premises covers deploying, administering and upgrading self-hosted installations, plus migrating legacy help content to the Business Central format. It answers questions on planning and installing, configuring and monitoring, and choosing an upgrade route.
+> Business Central on-premises covers deploying, administering and upgrading on-premises installations, plus migrating legacy help content to the Business Central format. It answers how to plan and install, where to configure servers and authentication, which upgrade path to take, and how to move old help content.
 
 Path: Business Central on-premises · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section is for practitioners who run Business Central on their own infrastructure. It is split into three areas that follow the life of an installation: Deployment, Administration and Upgrade. One standalone page covers migrating legacy help content.
+This section groups the documentation for running Business Central on your own infrastructure. It is split into three areas: Deployment, Administration and Upgrade. One standalone page covers migrating legacy help content.
 
-Start with Deployment to plan the component topology and install with Setup, including service account, certificate and multitenant database configuration. Then use Administration for day-to-day work: the Administration Shell and Administration Center, server, web server and database settings, authentication, encryption, session timeout, monitoring, and Entra ID, Key Vault, Excel and Outlook add-in setup.
+Start with Deployment to plan the component topology and install with Setup, including service account and certificate configuration, multitenant databases and lifecycle policy. Then use Administration for day-to-day configuration: the Administration Shell and Administration Center tool, server, web server and database settings, authentication, encryption, session timeout and monitoring. It also covers setup of Entra ID, Key Vault, and the Excel and Outlook add-ins.
 
-When moving to a newer release, use Upgrade. It lists supported upgrade paths, per-release guides from v25 to v29, older guides back to v14, and known issues. The help migration page explains how to reuse existing web content, convert PDFs or documents to Markdown, and deploy it to websites that work with Business Central help configuration, including tooltip support.
+When moving to a newer release, use Upgrade. It lists supported upgrade paths, known issues, and version-specific guides from v14 through 2026 release wave 2 (v29). The help migration page explains how to reuse existing web content, convert PDFs or documents to Markdown, and deploy to websites that work with Business Central help configuration.
 
 ## Key points
 
-- Deployment (63 pages) covers planning, component topology, installation with Setup, service account and certificate configuration, multitenant databases and lifecycle policy.
-- Deployment has subtopics for topologies, web server, database, mobile app and updates.
-- Administration (39 pages) covers the Administration Shell and Administration Center, server, web server and database configuration.
-- Administration also covers authentication, encryption, session timeout, monitoring, and Entra ID, Key Vault, Excel and Outlook add-in setup.
-- Upgrade (113 pages) gives supported upgrade paths and per-release guides from v25 to v29, with earlier guides back to v14.
-- Upgrade pages help you pick a route from a source version, decide what to check first, and find known issues.
-- Legacy help can be migrated by reusing existing web content or converting PDFs and documents to Markdown.
-- Migrated help is deployed to websites that integrate with Business Central help configuration, with tooltip support.
+- Deployment (63 pages): planning, component topology, installation with Setup, service account and certificate configuration, multitenant databases, lifecycle policy.
+- Deployment subtopics include topologies, web server, database, mobile app and updates.
+- Administration (39 pages): Administration Shell and Administration Center tool, server, web server and database configuration.
+- Administration also covers authentication, encryption, session timeout, monitoring, Entra ID, Key Vault, and Excel and Outlook add-ins.
+- Upgrade (113 pages): supported upgrade paths, known issues, and guides from v14 through 2026 release wave 2 (v29).
+- Upgrade pages help pick a route from a source version, list pre-upgrade checks, and explain update versus full upgrade.
+- Legacy help migration: reuse existing web content, convert PDFs or documents to Markdown, deploy to a website that integrates with help configuration, with tooltip support.
 
 ## Subtopics
 

@@ -1,23 +1,23 @@
 {
   "schema": "bcobs-index@1",
-  "pages": 33851,
+  "pages": 33864,
   "shards": [
     {
-      "file": "pages-hubs-ad180ace22e0.json",
+      "file": "pages-hubs-c6c4203e22b1.json",
       "count": 1618,
-      "sha256": "ad180ace22e0b3b941387b70b0cd1f23e2a2bf557f78f9b3482b53e2a18a36ae",
+      "sha256": "c6c4203e22b1142b0d148168f795e5f7fcbe4f8b35c8b7ab45352b097ffda8ae",
       "kind": "hubs"
     },
     {
-      "file": "pages-media-2b0c3b6d5a0b.json",
-      "count": 3840,
-      "sha256": "2b0c3b6d5a0bdd7e7df8e40b4d70cd99e911d625e3464f6b66f827ee177c55e3",
+      "file": "pages-media-809ee91ef89f.json",
+      "count": 3853,
+      "sha256": "809ee91ef89fb1c76c580843d92fd5e7390920fec87e9915c5a7015716a83eb0",
       "kind": "media"
     },
     {
-      "file": "pages-objects-1-eadbc7c77f29.json",
+      "file": "pages-objects-1-0dcebae5b009.json",
       "count": 14436,
-      "sha256": "eadbc7c77f295033a360a635b7940b3590e260063deb17677827ec8bf91904ad",
+      "sha256": "0dcebae5b0094edb8e12dbb27a3e635ccc81e4d17ccbe631d7e0e19d9b51670a",
       "kind": "objects"
     },
     {
@@ -39,17 +39,17 @@
   },
   "by_type": {
     "app": 99,
-    "change": 1962,
+    "change": 1973,
     "digest": 16,
     "feature": 136,
     "guideline": 626,
     "hotfix": 3,
     "localization": 22,
     "object": 28393,
-    "post": 1238,
+    "post": 1239,
     "release": 64,
     "source": 41,
     "topic": 611,
-    "video": 640
+    "video": 641
   }
 }

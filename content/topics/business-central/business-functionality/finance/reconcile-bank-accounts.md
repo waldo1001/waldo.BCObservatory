@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -93,7 +93,8 @@ links:
   topics:
     - topic/business-central/business-functionality/finance
   localizations: []
-  videos: []
+  videos:
+    - video/rTI5doKYr1M
   posts: []
   guidelines: []
   changes:
@@ -112,7 +113,7 @@ children: []
 coverage:
   learn: 7
   code: 12
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -191,6 +192,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11056 29.x: Allow bank rec. duplicated transactions surfaced in UI](../../../../changes/bcapps/11056.md) (code change): "Bank Acc. Reconciliation and Payment Reconciliation Journal pages now expose an existing option to allow duplicated transactions"
 - [#15500 [Yodlee] Harden session setup](../../../../changes/bcapps/15500.md) (code change): "Envestnet Yodlee Bank Feeds session handling has been moved to isolated storage"
 - [#299 Add AL review guidance for Finance extensions](../../../../changes/bcquality/299.md) (code change): "Covers cash receipt and bank reconciliation line field mapping to ledger entries"
+- [Dear Microsoft, all I want for Business Central is this :)](../../../../videos/rTI5doKYr1M.md) (video): "Bank integration; Config packages"
 
 ## Business Central pages and reports
 

@@ -1,0 +1,20 @@
+{
+  "item_id": "change/bcapps-prs/15731",
+  "input_hash": "376f10173f89e556f671f3d5dc0fa43e05d46b95a9f1234891c213729049c621",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-29T01:08:31.647Z",
+  "issues": [
+    "Summary and key points match the revert description and the risk note about needing the platform fix.",
+    "'Fix' is a debatable kind for a revert, but it is acceptable."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.028272,
+    "changes_in_call": 5
+  }
+}

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -48,8 +48,9 @@ links:
     - video/lpwDSdEJrIQ
     - video/M1S2_bgLd3Q
     - video/npkC4wyucyY
+    - video/XcQFvNnKpxk
   posts:
-    - post/aardvarklabs-blog/3761
+    - post/aardvarklabs-blog/1782
     - post/aardvarklabs-blog/3983
     - post/aardvarklabs-blog/4054
     - post/demiliani-com/11962
@@ -103,7 +104,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 6
+  video: 7
   blog: 21
   guideline: 0
 bc_forms: []
@@ -166,7 +167,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#275 knowledge(performance): Get behind a key-is-set check in and-condition wastes a DB call](../../../../../changes/bcquality/275.md) (code change): "Get behind a key-is-set check in and-condition wastes a DB call"
 - [#94 Correct performance knowledge guidance](../../../../../changes/bcquality/94.md) (code change): "Several performance knowledge articles and their samples were corrected for partial records, transactions, N+1 lookups"
 - [#97 Add per-row AL performance guidance](../../../../../changes/bcquality/97.md) (code change): "New performance guidance documents how to use SetAutoCalcFields for per-row FlowFields"
-- [Optimizing Business Central Indexes for Performance with Copilot](../../../../../posts/aardvarklabs-blog/3761.md) (community post): "Balance query performance gains against write performance costs"
+- [Exploring Dynamics User Groups at DynamicsCon 2025](../../../../../posts/aardvarklabs-blog/1782.md) (community post): "Business Central performance management; networking; professional development"
 - [Business Central v29: SQL Table Extensions Redesign Explained](../../../../../posts/aardvarklabs-blog/3983.md) (community post): "storing all custom fields directly in the primary SQL table instead of creating separate extension tables"
 - [Business Central Query ReadState Explained: SQL Locking, Use Cases, and the New ReadCommitted Option](../../../../../posts/aardvarklabs-blog/4054.md) (community post): "ReadUncommitted is best for dashboards and reporting"
 - [Dynamics 365 Business Central: compressing API responses at max.](../../../../../posts/demiliani-com/11962.md) (community post): "Brotli significantly decreases bandwidth usage and transfer times for high-volume API calls"
@@ -193,5 +194,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central Under the Hood episode 5: How To Make Your AL Code Super Fast](../../../../../videos/lpwDSdEJrIQ.md) (video): "al code performance; database optimization; sql queries; indexing"
 - [What's New: Server and Database (2025 release wave 2)](../../../../../videos/M1S2_bgLd3Q.md) (video): "sequential guids; lock timeout; flow field optimization"
 - [What's new in BC-Bench (2026 release wave 2)](../../../../../videos/npkC4wyucyY.md) (video): "What's new in BC-Bench (2026 release wave 2). Topics: benchmarking; ai coding agents"
+- [What's New: Performance Testing before Go-Live with Performance Toolkit (2023 release wave 2)](../../../../../videos/XcQFvNnKpxk.md) (video): "concurrency testing; deadlock detection; regression detection"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

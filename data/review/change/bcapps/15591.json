@@ -1,0 +1,20 @@
+{
+  "item_id": "change/bcapps-prs/15591",
+  "input_hash": "d2e156cb507a5ae6ebfab5e92bddc252493fb2842e7436957d1af8b5179b8853",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-29T01:08:31.647Z",
+  "issues": [
+    "Summary and key points match the description: the URL is filled in only when it is blank and no shop in the company already uses it.",
+    "The description frames the missing default as a defect, so 'fix' would also be a reasonable kind, but 'feature' is acceptable."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.028272,
+    "changes_in_call": 5
+  }
+}

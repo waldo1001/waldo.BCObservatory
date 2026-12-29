@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15590",
+  "input_hash": "97e68249f0b9b1050a344de49e7cc56647154637f243415c2df829814328f0dc",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-29T01:08:19.630Z",
+  "issues": [
+    "All three bug fixes are represented accurately. The summary does not mention that invoices without a matching or primary mapping are now skipped, but nothing it says is wrong."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022494,
+    "changes_in_call": 6
+  }
+}

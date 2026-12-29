@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:57:09.736Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -43,7 +43,6 @@ links:
   localizations: []
   videos:
     - video/4mD9R50V134
-    - video/vcKHOR4p1MQ
     - video/weDf53bJOL4
   posts:
     - post/demiliani-com/13882
@@ -68,7 +67,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 3
+  video: 2
   blog: 3
   guideline: 0
 bc_forms: []
@@ -121,7 +120,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Docs: What’s new in BC 28 for developers](../../../../posts/nataliekarolak-com/3995.md) (community post): "MCP tooling grows, including an Admin Center API MCP server usable from VS Code"
 - [Microsoft Ships an AL MCP Server. So Why Did I Build My Own?](../../../../posts/sshadows-dk/https-sshadows-dk-blog-bc-toolbox-vs-microsoft-mcp--e9364890ee.md) (community post): "Microsoft's AL MCP Server covers the writing half build, compile, publish, symbols"
 - [What's New: Smarter Pipelines (2025 release wave 2)](../../../../videos/4mD9R50V134.md) (video): "AL command line tool via dotnet tools"
-- [Microsoft presents: Looking ahead: the future of AL-Go and BCContainerHelper](../../../../videos/vcKHOR4p1MQ.md) (video): "AL-Go for GitHub; Workspace compilation; build hooks"
 - [What's New in AL: Go for GitHub (2024 release wave 2)](../../../../videos/weDf53bJOL4.md) (video): "GitHub actions referenced by commit SHA; Pre-commit for file consistency; Federated credentials"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -6,15 +6,15 @@
   "systems_joined": [
     "integration"
   ],
-  "summary": "The Shopify connector now preserves complete product types and order names instead of truncating them at 50 characters by adding new fields with longer capacity while maintaining backward compatibility through obsolete markers.",
+  "summary": "The Shopify connector no longer cuts product types and imported order company names off at 50 characters. It adds a 250-character Full Product Type field and 100-character order name fields, uses them throughout, marks the old 50-character fields obsolete and copies existing values over during upgrade.",
   "key_points": [
-    "Adds 250-character Full Product Type field and 100-character order-name fields for returns and refunds",
-    "Preserves existing 50-character fields as obsolete with CLEAN30/CLEANSCHEMA33 guards during transition",
-    "Updates import, export, item-category matching and pages to use the new replacement fields",
-    "Includes per-company upgrade logic to backfill existing values without changing audit timestamps",
-    "Provides regression tests for long product types, company names and category lookups"
+    "New 250-character Full Product Type field on products and 100-character company name fields on orders, with matching return and refund lookups",
+    "Old 50-character fields keep their IDs and are marked obsolete behind CLEAN30/CLEANSCHEMA33 guards",
+    "Import, export, item category matching, sales document creation and pages use the new fields; only the item category lookup value is truncated",
+    "Per-company upgrade code copies existing values without overwriting filled new fields or changing audit timestamps",
+    "Regression tests cover long product types, long company names and field validation in both directions"
   ],
-  "change_kind": "feature",
+  "change_kind": "fix",
   "behavior_change": true,
   "breaking": false,
   "obsoletions": [

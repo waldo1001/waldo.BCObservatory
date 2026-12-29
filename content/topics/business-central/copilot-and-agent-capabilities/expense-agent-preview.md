@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -136,6 +136,7 @@ links:
     - video/s3d9vW6tuT8
     - video/tj1vvsmAMVs
     - video/vyQnSxRGJDA
+    - video/x0XF0lBvgEE
   posts:
     - post/aardvarklabs-blog/3315
     - post/bertverbeek-nl/1263
@@ -235,7 +236,7 @@ children:
 coverage:
   learn: 11
   code: 3
-  video: 22
+  video: 23
   blog: 10
   guideline: 0
 bc_forms:
@@ -400,6 +401,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's new in Expense Agent: Use Travel Request (2026 release wave 2)](../../../videos/s3d9vW6tuT8.md) (video): "Travel Request; travel request; expense report; workflow; approval"
 - [What's new in Expense Agent: Overview (2026 release wave 2)](../../../videos/tj1vvsmAMVs.md) (video): "expense agent; mileage allowance; credit card feeds"
 - [Expense Agent: Per Diem Allowances (2026 release wave 1)](../../../videos/vyQnSxRGJDA.md) (video): "per diem allowances; expense agent; itinerary detection; meal reductions"
+- [Microsoft Ends Business Central Release Plans: What Changes?](../../../videos/x0XF0lBvgEE.md) (video): "Dynamics 365 Business Central Expense Agent - Withholding Taxes"
 
 ## Business Central pages and reports
 

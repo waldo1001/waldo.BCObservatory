@@ -12,7 +12,7 @@ review:
   at: "2026-12-26T00:41:10.077Z"
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -208,7 +208,6 @@ links:
     - topic/dev-itpro/development/programming-in-the-al-language/developing-reports
   localizations: []
   videos:
-    - video/2u5_F9Ztt7U
     - video/9ZmmQEpPyB4
     - video/c91E6IykUnk
     - video/V8CSor5qBRE
@@ -255,7 +254,7 @@ children: []
 coverage:
   learn: 22
   code: 6
-  video: 4
+  video: 3
   blog: 28
   guideline: 0
 bc_forms:
@@ -356,7 +355,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 2 (BC29): Design themes, headers, and footers for document reports with the updated Word add-in](../../../../../posts/yzhums-com/76756.md) (community post): "Five predefined header layouts and five footer layouts can be inserted with one click"
 - [Business Central 2026 release wave 2 (BC29): Custom Report Layouts are now deprecated and have been removed](../../../../../posts/yzhums-com/77038.md) (community post): "migrate all custom layouts to the new Report Layouts feature"
 - [Dynamics 365 Business Central Blog Series: Word Add-in](../../../../../posts/yzhums-com/77067.md) (community post): "Word add-in used for Business Central report layouts"
-- [What's New: Server and Database (2026 release wave 1)](../../../../../videos/2u5_F9Ztt7U.md) (video): "Word Add-in for Document Reports Enhancement; Layout Lifecycle Control"
 - [Let It Snow: How To Use Themable Layouts in Business Central (2024)](../../../../../videos/9ZmmQEpPyB4.md) (video): "Themeable layouts; Abts font in Office; Word layout watermark support"
 - [Episode 519: The Last Frontier: Can AI Finally Conquer BC Report Layouts?](../../../../../videos/c91E6IykUnk.md) (video): "AI assistance for RDL report creation; AI assistance for Word layout design"
 - [What’s New: Enhanced Document Reporting Features (For Developers) (2024 release wave 2)](../../../../../videos/V8CSor5qBRE.md) (video): "word layout engine; document reports; word add-in; layout controls"

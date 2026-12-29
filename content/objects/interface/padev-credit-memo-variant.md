@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-28T00:55:41.872Z"
+  at: "2026-12-29T00:56:16.646Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 27455f06e35d5f31fa729de7d388ae95d9f7e56585e00d5bbb489ca569906f27
+  input_hash: 092c90255e33dd6ca09acc12467768f6ccf7dfcb11f0411906ed7d0edbbd7e8a
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/CreditMemoApplied/PADevCreditMemoVariant.Interface.al
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15235
 object_type: interface
 object_id: null
 name: PADev Credit Memo Variant
@@ -88,6 +90,10 @@ PayablesAgentDevelopmentTools · Microsoft.Agent.PayablesAgent · BC30 · [sourc
 - `GetCaption(): Text`
 - `GetDescription(): Text`
 - `GetPdfResourceName(): Text`
+
+## Recent changes
+
+- 2026-12-17 [#15235 Developer tools for the PA](../../changes/bcapps/15235.md) (main, BC30, feature, added)
 
 ## Across versions
 

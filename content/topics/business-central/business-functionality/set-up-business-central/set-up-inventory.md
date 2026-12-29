@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.962Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -135,10 +135,8 @@ links:
   topics:
     - topic/business-central/business-functionality/set-up-business-central
   localizations: []
-  videos:
-    - video/X3xygXmgRqU
+  videos: []
   posts:
-    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2583765754742144129--9ec9e7f41f
     - post/yzhums-com/70273
   guidelines: []
   changes:
@@ -161,8 +159,8 @@ children: []
 coverage:
   learn: 11
   code: 22
-  video: 1
-  blog: 2
+  video: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 30
@@ -248,9 +246,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9180 Copy record links to posted Phys. Invt. Order and Recording headers](../../../../changes/bcapps/9180.md) (code change): "Record links attached to physical inventory order and recording headers are now copied"
 - [#9602 User experience for adding attribute in item categories is wrong](../../../../changes/bcapps/9602.md) (code change): "Item Category Attributes page reworked with code removed overall"
 - [#9933 [MAIN]-Fix-Bug 644909 Cant modify Item Template after Item deletion](../../../../changes/bcapps/9933.md) (code change): "Item Template validation no longer fails with warehouse entry errors"
-- [How Business Central 2026 Improves Item Variant Management with Pictures and Attributes.](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2583765754742144129--9ec9e7f41f.md) (community post): "Item variants can now have their own pictures for visual identification"
 - [Dynamics 365 Business Central: Control over adjustment of one item (Adjust Inventory)](../../../../posts/yzhums-com/70273.md) (community post): "The Allow Inventory Adjustment toggle on Inventory Setup"
-- [How to Set Up Locations in Business Central (2025)](../../../../videos/X3xygXmgRqU.md) (video): "How to Set Up Locations in Business Central"
 
 ## Business Central pages and reports
 

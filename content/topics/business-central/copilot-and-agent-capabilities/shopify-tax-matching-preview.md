@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:57:02.098Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -55,6 +55,7 @@ links:
     - change/bcapps/13052
     - change/bcapps/14284
     - change/bcapps/14491
+    - change/bcapps/15194
     - change/bcapps/9792
 learn_toc_path:
   - Copilot and agent capabilities
@@ -115,6 +116,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13052 [Shopify] Upgrade tax matching to GPT-5.6 Ceres](../../../changes/bcapps/13052.md) (code change): "Shopify tax matching agent upgrades from GPT-4.1 to GPT-5.6 Ceres"
 - [#14284 [E-Document] Default legacy PO matching to Ceres with Key Vault override](../../../changes/bcapps/14284.md) (code change): "legacy E-Document PO Copilot Matching codeunit now defaults to the Ceres deployment"
 - [#14491 Emit the E-Document LLM calls under the Payables Agent copilot capability](../../../changes/bcapps/14491.md) (code change): "E-Document LLM calls under the Payables Agent copilot capability"
+- [#15194 [Shopify] Use GPT-6 Chat for tax matching](../../../changes/bcapps/15194.md) (code change): "Shopify tax-jurisdiction matching agent now uses GPT-6 Chat instead of GPT-5.6 Ceres"
 - [#9792 Migrate ZUGFeRD, PEPPOL BIS 3.0 DE, Factur-X FR and Peppol BIS 3.0 FR to the V2 draft import pipeline](../../../changes/bcapps/9792.md) (code change): "Copilot-assisted matching previously unavailable for these localized e-document formats"
 - [What's new: Shopify Tax Matching (preview) (2026 release wave 2)](../../../videos/5OZ0g5IgC8Q.md) (video): "Shopify tax matching preview AI capability tax rate reconciliation"
 

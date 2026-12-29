@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -95,7 +95,6 @@ links:
   localizations: []
   videos:
     - video/6zj34hjbpGU
-    - video/B9VbZzC2p7E
   posts: []
   guidelines: []
 learn_toc_path:
@@ -108,7 +107,7 @@ children:
 coverage:
   learn: 8
   code: 8
-  video: 2
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -164,7 +163,6 @@ The Microsoft Fabric (preview) subtopic has five pages on mirroring Business Cen
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [How Business Central Integrates with Microsoft Excel (2025)](../../../videos/6zj34hjbpGU.md) (video): "Pivot table creation; Pivot chart visualization; Data connection refresh"
-- [Use an Agent to SQL Query data inside your Spreadsheet with Business Central (Advanced Spreadsheets)](../../../videos/B9VbZzC2p7E.md) (video): "ai agent; sql queries; spreadsheet; advanced spreadsheets; data retrieval"
 
 ## Business Central pages and reports
 

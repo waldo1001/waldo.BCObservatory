@@ -42459,10 +42459,10 @@
     "video/Sh3ySQSTw-o": {
       "kind": "video",
       "key": "video/Sh3ySQSTw-o",
-      "hash": "ab5f899d72a2f29fc75df4d190abaf0fc6e0fbec6e11661a3e206ea384e6868a",
+      "hash": "9f22bdfd7379fb66a70947915e2b53d901c3f7c198056713fa4f7956de4fa8ed",
       "video_id": "Sh3ySQSTw-o",
       "title": "What's new: Server and Database (2026 release wave 2)",
-      "at": "2026-11-27T01:00:08.397Z",
+      "at": "2026-12-29T01:04:30.873Z",
       "matches": [
         {
           "feature": 3,
@@ -42491,6 +42491,13 @@
           "t": 397,
           "roadmap_id": "573315",
           "quote": "Indexes can now span both base table and extension fields"
+        },
+        {
+          "feature": 8,
+          "name": "System fields in analysis mode",
+          "t": 447,
+          "roadmap_id": "573322",
+          "quote": "System fields like created by, created on, last modified by are now visible in analysis mode"
         },
         {
           "feature": 9,
@@ -42556,10 +42563,10 @@
     "video/SHOAw9GehdI": {
       "kind": "video",
       "key": "video/SHOAw9GehdI",
-      "hash": "21ac553ce2f2dd51ee4b0f950b095eeb25c1639817704f313f4c571d6617e739",
+      "hash": "cc65db48f297347287cf33b93843121de18d33b589ab53cf6f5497411d66dd2e",
       "video_id": "SHOAw9GehdI",
       "title": "What's New: Data Analysis (2025 release wave 2)",
-      "at": "2026-11-26T01:00:46.790Z",
+      "at": "2026-12-29T01:04:32.268Z",
       "matches": []
     },
     "video/sIWz2yPqLpo": {
@@ -42652,11 +42659,75 @@
     "video/StIVhsnOHWY": {
       "kind": "video",
       "key": "video/StIVhsnOHWY",
-      "hash": "a60bf5a7021f40a9797c23ef8289b1ef2f3b437194ca38656827290ff84beb7a",
+      "hash": "20079d7dae65df3cabada3ec6eea2932e7edba34686908fa48958547ad4629e8",
       "video_id": "StIVhsnOHWY",
       "title": "What's New in Shopify Connector: Troubleshoot Synchronization (2025 release wave 2)",
-      "at": "2026-11-27T01:00:09.920Z",
-      "matches": []
+      "at": "2026-12-29T01:04:34.579Z",
+      "matches": [
+        {
+          "feature": 3,
+          "name": "Log entry details for synchronization",
+          "t": 304,
+          "roadmap_id": "573341",
+          "quote": "Log entry details for synchronization. Connector logs each operation with detailed transaction entries"
+        },
+        {
+          "feature": 12,
+          "name": "Shopify orders to import table",
+          "t": 838,
+          "roadmap_id": "573340",
+          "quote": "Shopify orders to import table. Separate table showing all Shopify orders available for import"
+        },
+        {
+          "feature": 13,
+          "name": "Import selected order action",
+          "t": 859,
+          "roadmap_id": "573340",
+          "quote": "Import selected order action. Action allowing users to select specific orders"
+        },
+        {
+          "feature": 14,
+          "name": "Has error field for imported orders",
+          "t": 884,
+          "roadmap_id": "573341",
+          "quote": "Has error field for imported orders. A field in the Shopify orders to import table that indicates"
+        },
+        {
+          "feature": 15,
+          "name": "Inspect received information from Shopify orders",
+          "t": 905,
+          "roadmap_id": "573341",
+          "quote": "Inspect received information from Shopify orders. Ability to view detailed information received"
+        },
+        {
+          "feature": 16,
+          "name": "Shopify order fact box on sales documents",
+          "t": 952,
+          "roadmap_id": "574128",
+          "quote": "Shopify order fact box on sales documents. A fact box that displays key numbers from both"
+        },
+        {
+          "feature": 19,
+          "name": "Sync order from Shopify function",
+          "t": 1068,
+          "roadmap_id": "573343",
+          "quote": "Sync order from Shopify function. Function to import updates from Shopify for a specific order"
+        },
+        {
+          "feature": 21,
+          "name": "Fulfillment information in Shopify orders",
+          "t": 1195,
+          "roadmap_id": "573343",
+          "quote": "Fulfillment information in Shopify orders. Displays fulfillment and fulfillment order details"
+        },
+        {
+          "feature": 22,
+          "name": "Sync orders from Shopify action on fulfillment",
+          "t": 1224,
+          "roadmap_id": "573343",
+          "quote": "Sync orders from Shopify action on fulfillment. Action to sync order data from Shopify"
+        }
+      ]
     },
     "video/sv1utmneaXA": {
       "kind": "video",
@@ -42758,19 +42829,19 @@
     "video/T63y0F_38SI": {
       "kind": "video",
       "key": "video/T63y0F_38SI",
-      "hash": "436124316a4edabc4ffdb8e2a8b6cca1dc52b6b19cb441bc2e10ed50ad39d101",
+      "hash": "b60efb5760f71f54dcdf9cb4ac52ef1fffb72c669661c21d89a5aa21744590e6",
       "video_id": "T63y0F_38SI",
       "title": "Introducing: Create Power Automate Flows with Copilot (2024 release wave 1)",
-      "at": "2026-11-27T01:00:09.692Z",
+      "at": "2026-12-29T01:04:34.069Z",
       "matches": []
     },
     "video/TBBlYpwbAFk": {
       "kind": "video",
       "key": "video/TBBlYpwbAFk",
-      "hash": "13f180f1ab660325abf00e1ba8c649fe198d0dc06f3d38d944593b5369898f2f",
+      "hash": "005a1c5a06b5b6636fa6cae13c2addc149d50e41942313f845a185c10d304f41",
       "video_id": "TBBlYpwbAFk",
       "title": "What's New: Environment-Level Access Controls for Delegated Administrators (2024 release wave 2)",
-      "at": "2026-11-27T01:00:09.084Z",
+      "at": "2026-12-29T01:04:32.123Z",
       "matches": []
     },
     "video/tCmDKBszA1w": {
@@ -42887,16 +42958,16 @@
     "video/TH70oJI4Ae0": {
       "kind": "video",
       "key": "video/TH70oJI4Ae0",
-      "hash": "7e32b56dd30bdd3c3b3ab9c3e7e459590d2257f658b31dc679b7a6c5163d8ec8",
+      "hash": "5038f1f72d003c8049f2fca9f98d1e2a10be3158857003cd27d1cbee1ad40322",
       "video_id": "TH70oJI4Ae0",
       "title": "Business Central 29: How Many Fields Can a Table Really Have?",
-      "at": "2026-11-27T01:00:07.206Z",
+      "at": "2026-12-29T01:04:29.862Z",
       "matches": [
         {
           "feature": 1,
           "name": "New table extension data model",
           "t": 129,
-          "roadmap_id": "573315",
+          "roadmap_id": "573332",
           "quote": "table extension fields are stored in the same SQL server table as base table fields"
         }
       ]
@@ -42904,10 +42975,10 @@
     "video/THBCd9Y9DfE": {
       "kind": "video",
       "key": "video/THBCd9Y9DfE",
-      "hash": "5c792afbd53accde81f94cfd906c5dbe4f519b47f71a09c97a70317a8c53b525",
+      "hash": "34a4f81cfe641caff84cbf6c4baf5db74f06c16c8bbf0b7e832df411a0ace1e9",
       "video_id": "THBCd9Y9DfE",
       "title": "Reskill: Partner testimonials",
-      "at": "2026-11-27T01:00:12.363Z",
+      "at": "2026-12-29T01:04:35.794Z",
       "matches": []
     },
     "video/tj1vvsmAMVs": {
@@ -43128,28 +43199,28 @@
     "video/TVQ9ydSq6F8": {
       "kind": "video",
       "key": "video/TVQ9ydSq6F8",
-      "hash": "1c672d7c28933857b34828a071ffd70411294042546d2b2d1f7443896954a023",
+      "hash": "edab014ad73be00e86ea43ca50bdd04149bf5d8dc60932b351f779e213e7ba55",
       "video_id": "TVQ9ydSq6F8",
       "title": "What's Cooking in Business Central: Adding Resources to AL Applications",
-      "at": "2026-11-27T01:00:14.954Z",
+      "at": "2026-12-29T01:04:37.273Z",
       "matches": []
     },
     "video/Ty6ZvzJYAvI": {
       "kind": "video",
       "key": "video/Ty6ZvzJYAvI",
-      "hash": "a251773bd7300b845b08debceca5fa58b67cdb2e75352e6bd085b86e33121caf",
+      "hash": "e31a231e0b8e82363e9a6bfcef08cbb26c957ac50dc5a617cd24270100e9c4be",
       "video_id": "Ty6ZvzJYAvI",
       "title": "Episode 521: 50 Developers, Zero Playbook: The Leadership Conversation Nobody's Having",
-      "at": "2026-11-27T01:00:17.954Z",
+      "at": "2026-12-29T01:04:39.284Z",
       "matches": []
     },
     "video/TY82NR2hGEg": {
       "kind": "video",
       "key": "video/TY82NR2hGEg",
-      "hash": "f5a6fc287029df94945b6a1270ea8b087f96b4b45a87c8f7f101c4ffcf54c1bd",
+      "hash": "c95c31462de05a2ff36dd756a31f59ff7fdf025ed72b2939bb70c5cee50884a2",
       "video_id": "TY82NR2hGEg",
       "title": "What's New: Business Central Developer Tools (2023 release wave 2)",
-      "at": "2026-11-27T01:00:17.337Z",
+      "at": "2026-12-29T01:04:41.358Z",
       "matches": [
         {
           "feature": 3,
@@ -43157,6 +43228,20 @@
           "t": 295,
           "roadmap_id": "573359",
           "quote": "Namespaces in AL language. A major new feature introducing namespaces to organize AL objects"
+        },
+        {
+          "feature": 4,
+          "name": "Using directives for namespace imports",
+          "t": 507,
+          "roadmap_id": "573359",
+          "quote": "Using directives for namespace imports. Using directives allow importing all objects from a specified namespace"
+        },
+        {
+          "feature": 14,
+          "name": "Explore page in Visual Studio Code",
+          "t": 1902,
+          "roadmap_id": "573339",
+          "quote": "Explore page in Visual Studio Code. New page inspector option that automatically provisions a Visual Studio Code workspace"
         }
       ]
     },
@@ -43196,10 +43281,10 @@
     "video/U1dAdtUjidc": {
       "kind": "video",
       "key": "video/U1dAdtUjidc",
-      "hash": "65dd11bfb4b873e11a8d48ad15ee576c9a06dcd0a4ec728a8be74b9046937803",
+      "hash": "005cc581f6a4f3e598fa006f63a3bf1f47649faeb84e74571626130b7ad55de1",
       "video_id": "U1dAdtUjidc",
       "title": "What's New: Admin Center MCP Server (2026 release wave 1)",
-      "at": "2026-11-27T01:00:16.248Z",
+      "at": "2026-12-29T01:04:37.693Z",
       "matches": [
         {
           "feature": 0,
@@ -43207,6 +43292,13 @@
           "t": 5,
           "roadmap_id": "573312",
           "quote": "interact with the Admin Center API using natural language through an MCP server"
+        },
+        {
+          "feature": 1,
+          "name": "Environment Management via Natural Language",
+          "t": 111,
+          "roadmap_id": "573312",
+          "quote": "query and manage Business Central environments using natural language queries"
         }
       ]
     },
@@ -43248,64 +43340,50 @@
     "video/UFLo2XGGS14": {
       "kind": "video",
       "key": "video/UFLo2XGGS14",
-      "hash": "9a29ae3529dd40c9df738140ca6650d9715e47850dd32b1a95fb4f4fff488243",
+      "hash": "9f0df9c5579e0a363de1ff31490d9ccb42ab7bfc6ff8308d56d0f6a72f35c92e",
       "video_id": "UFLo2XGGS14",
       "title": "What's new: Agentic Developer Loop (2026 release wave 2)",
-      "at": "2026-11-27T01:00:19.364Z",
+      "at": "2026-12-29T01:04:40.639Z",
       "matches": [
         {
           "feature": 0,
           "name": "Agentic developer loop",
           "t": 45,
           "roadmap_id": "573335",
-          "quote": "AI-guided workflow for developers to investigate production problems"
+          "quote": "AI-guided workflow for developers to investigate production problems by prompting an agent"
         },
         {
           "feature": 0,
           "name": "Agentic developer loop",
           "t": 45,
           "roadmap_id": "573361",
-          "quote": "AI-guided workflow for developers to investigate production problems"
-        },
-        {
-          "feature": 2,
-          "name": "AL tool as MCP proxy",
-          "t": 208,
-          "roadmap_id": "573335",
-          "quote": "AL tool enabling snapshot debugging and sampling profiling capabilities"
-        },
-        {
-          "feature": 4,
-          "name": "AI language server protocol",
-          "t": 616,
-          "roadmap_id": "573338",
-          "quote": "language server protocol available to agents as industry standard"
+          "quote": "AI-guided workflow for developers to investigate production problems by prompting an agent to understand source code, collect runtime evidence"
         },
         {
           "feature": 7,
           "name": "Telemetry-driven agent investigation",
           "t": 263,
-          "roadmap_id": "573361",
-          "quote": "Agents can query telemetry to identify specific errors or performance issues"
+          "roadmap_id": "573335",
+          "quote": "Agents can query telemetry to identify specific errors or performance issues, then automatically configure and trigger snapshot debugging or profiling"
         }
       ]
     },
     "video/Ug_uM59DRRE": {
       "kind": "video",
       "key": "video/Ug_uM59DRRE",
-      "hash": "a3afe8d7cc29b9c340c011246e285f4a180bb80d1af3f724284f0a2c5d9cc2a7",
+      "hash": "d970b90cfd31365ee94d0c83073abcc90f346c70d212c1ae25868f406b463b3e",
       "video_id": "Ug_uM59DRRE",
       "title": "Demo or Disaster? How to build better Business Central demos?",
-      "at": "2026-11-27T01:00:24.642Z",
+      "at": "2026-12-29T01:04:40.481Z",
       "matches": []
     },
     "video/UgagVZVKCso": {
       "kind": "video",
       "key": "video/UgagVZVKCso",
-      "hash": "95d514dcd9c6cfac24a839ef7f71e156cab3272e257f5f8eda397db7d2a30992",
+      "hash": "c0cc26169d879cbffa180cdf4279d098c90468db5ad900f1a028a33b97d72e6e",
       "video_id": "UgagVZVKCso",
       "title": "Business Central Partner Learnings from the Red Carpet Copilot Program",
-      "at": "2026-11-28T01:03:14.120Z",
+      "at": "2026-12-29T01:04:45.649Z",
       "matches": []
     },
     "video/ugHFHtSxTlw": {
@@ -43320,10 +43398,10 @@
     "video/UGmL665HtzE": {
       "kind": "video",
       "key": "video/UGmL665HtzE",
-      "hash": "2f9004dfa512886f3637cf006e818f495060c1e4fb16fbc89ad81d1bb08bb8d8",
+      "hash": "435341ea7437cda7e31db7d6d85dcca9a0ca07526ada2809fcaae8283a5eef40",
       "video_id": "UGmL665HtzE",
       "title": "AL-Go for Github June Office Hour",
-      "at": "2026-11-27T01:00:19.923Z",
+      "at": "2026-12-29T01:04:42.673Z",
       "matches": []
     },
     "video/uh5S1i7uDlo": {
@@ -43432,11 +43510,19 @@
     "video/UQmuMPRlHek": {
       "kind": "video",
       "key": "video/UQmuMPRlHek",
-      "hash": "4a7fd26473a8872fc4afccba9327bbb87c4caa38a0710d4a8014ad37799909d4",
+      "hash": "bacf05ef0b6c7ef8b9b4157a6ed9f53a909af37d25a62dd0198b2b20e2c4ccd6",
       "video_id": "UQmuMPRlHek",
       "title": "What's New: Setting Up Copilot in Business Central - Tips for Admins (2024 release wave 2)",
-      "at": "2026-11-27T01:00:24.596Z",
-      "matches": []
+      "at": "2026-12-29T01:04:41.515Z",
+      "matches": [
+        {
+          "feature": 9,
+          "name": "Copilot feature permissions",
+          "t": 539,
+          "roadmap_id": "573370",
+          "quote": "Admins can control which Copilot features users can access through specific permissions"
+        }
+      ]
     },
     "video/urLsKPqOSbc": {
       "kind": "video",
@@ -43572,10 +43658,10 @@
     "video/Uy3CmPDzWpY": {
       "kind": "video",
       "key": "video/Uy3CmPDzWpY",
-      "hash": "467ae601d2c073445aba6ec4c41d59558396fb2387c25e2426760e2e8a20515a",
+      "hash": "070fcfad3be4e0c818b7e67d0f7260863c0fdd5847148ddd7e178b98fb9a4425",
       "video_id": "Uy3CmPDzWpY",
       "title": "#BCTalent Stories: Triangle",
-      "at": "2026-11-28T01:03:15.492Z",
+      "at": "2026-12-29T01:04:46.425Z",
       "matches": []
     },
     "video/V_ZyGeF5JXE": {
@@ -43608,34 +43694,19 @@
     "video/V4zCPAsYi_Y": {
       "kind": "video",
       "key": "video/V4zCPAsYi_Y",
-      "hash": "ec76ded076c19424158d8f196248064cadea18594d768e635936aca9f8e38e6b",
+      "hash": "3902055dd587f69f82c1b633aba5825698ceb2d624ac3b19459a16ef263d20f5",
       "video_id": "V4zCPAsYi_Y",
       "title": "Getting Started With Agent Testing: Test Setup and Structuring (part 3)",
-      "at": "2026-11-28T01:03:13.705Z",
-      "matches": [
-        {
-          "feature": 3,
-          "name": "Data-driven test structure with YAML",
-          "t": 86,
-          "roadmap_id": "573333",
-          "quote": "Data-driven test structure with YAML. Test configuration using YAML files for data sets"
-        },
-        {
-          "feature": 7,
-          "name": "PowerShell test runner for AL tests",
-          "t": 246,
-          "roadmap_id": "573334",
-          "quote": "PowerShell test runner for AL tests. PowerShell module enabling automated test execution in CI/CD pipelines"
-        }
-      ]
+      "at": "2026-12-29T01:04:47.849Z",
+      "matches": []
     },
     "video/V7NgFOIcGgM": {
       "kind": "video",
       "key": "video/V7NgFOIcGgM",
-      "hash": "b3bb1623a2426321d90dd83580edb149951283e19ec50234e4b22dba3ac098ed",
+      "hash": "09424e5158855038c4822a887f13a074889116be57f00be7c444a77116e6f47d",
       "video_id": "V7NgFOIcGgM",
       "title": "What's new: Demystifying the New Microsoft Copilot Chat in Business Central (2026 release wave 2)",
-      "at": "2026-11-28T01:03:14.617Z",
+      "at": "2026-12-29T01:04:46.272Z",
       "matches": [
         {
           "feature": 0,
@@ -43643,44 +43714,16 @@
           "t": 5,
           "roadmap_id": "573362",
           "quote": "New Microsoft Copilot Chat capability coming to all Business Central users"
-        },
-        {
-          "feature": 7,
-          "name": "Copilot and Agent Capabilities Control",
-          "t": 623,
-          "roadmap_id": "573362",
-          "quote": "Admins can fully control who has access to Copilot features in their organization"
-        },
-        {
-          "feature": 8,
-          "name": "MCP Server Technology",
-          "t": 677,
-          "roadmap_id": "573312",
-          "quote": "Business Central uses the Microsoft Business Central MCP server as the underlying technology"
-        },
-        {
-          "feature": 4,
-          "name": "Multi-source Data Integration",
-          "t": 429,
-          "roadmap_id": "576789",
-          "quote": "Copilot can combine data from Business Central, web sources, work data, calendar, Outlook, SharePoint"
-        },
-        {
-          "feature": 5,
-          "name": "Citations and Verification",
-          "t": 798,
-          "roadmap_id": "573366",
-          "quote": "Copilot responses include clickable citation pills that users can click to verify the source data"
         }
       ]
     },
     "video/V8CSor5qBRE": {
       "kind": "video",
       "key": "video/V8CSor5qBRE",
-      "hash": "54e96bd21214fb5a494ec26117b2059d2442a5ddf7f74239d34265397e34749f",
+      "hash": "47a3f21eea5fdfc682f8c9bf48c1d824e0f57879c2f116be03608a6a0c15cf58",
       "video_id": "V8CSor5qBRE",
       "title": "What’s New: Enhanced Document Reporting Features (For Developers) (2024 release wave 2)",
-      "at": "2026-11-28T01:03:19.751Z",
+      "at": "2026-12-29T01:04:47.835Z",
       "matches": [
         {
           "feature": 0,
@@ -43690,46 +43733,32 @@
           "quote": "new Word add-in available in the 2024 release Wave 2 that enables using Word as the layout engine"
         },
         {
-          "feature": 2,
-          "name": "Hide If Empty Table Layout Control",
-          "t": 361,
-          "roadmap_id": "573329",
-          "quote": "layout control that removes an entire table from a document if there is no data in the repeater"
-        },
-        {
           "feature": 3,
           "name": "Hide Empty Table Row Layout Control",
           "t": 463,
           "roadmap_id": "573329",
-          "quote": "hiding an entire row in a table based on whether a specific field in the repeater is empty"
+          "quote": "Allows hiding an entire row in a table based on whether a specific field in the repeater is empty"
         },
         {
           "feature": 4,
           "name": "Hide Empty Table Column Layout Control",
           "t": 596,
           "roadmap_id": "573329",
-          "quote": "Removes an entire column from a table if there is no data in that column"
+          "quote": "Removes an entire column from a table if there is no data in that column across all rows"
         },
         {
           "feature": 5,
           "name": "Hide Field If Zero Layout Control",
           "t": 682,
           "roadmap_id": "573329",
-          "quote": "Removes a field from display if its value is zero"
-        },
-        {
-          "feature": 6,
-          "name": "Word Sections Support for Merge Data Item",
-          "t": 786,
-          "roadmap_id": "573328",
-          "quote": "Word layouts can now use Word sections when the merge data item property is used"
+          "quote": "Removes a field from display if its value is zero. Useful for financial data where zero values"
         },
         {
           "feature": 7,
           "name": "Themeable reports with Office themes",
           "t": 1137,
           "roadmap_id": "573327",
-          "quote": "Ability to apply Office themes to word report layouts, allowing users to change fonts"
+          "quote": "Ability to apply Office themes to word report layouts, allowing users to change fonts and colors"
         }
       ]
     },

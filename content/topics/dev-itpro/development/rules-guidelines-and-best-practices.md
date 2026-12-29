@@ -12,7 +12,7 @@ review:
   at: "2026-12-27T00:45:50.687Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -156,6 +156,7 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/duiliotacconi-com/2117
     - post/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122
     - post/jeremyvyska-com/https-jeremyvyska-com-2025-10-22-introducing-nubimancy-where-fantasy-storytelling-meets-real-busines--aa3832556d
   guidelines: []
@@ -180,7 +181,7 @@ coverage:
   learn: 18
   code: 0
   video: 0
-  blog: 2
+  blog: 3
   guideline: 0
 bc_forms: []
 member_hash: 4979a3896af56c53fabbbd3034128fe2c3944b724b622cdae25f374405683066
@@ -233,6 +234,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#157 18 more AL/BC patterns: data-modeling, testing, style, security, error-handling, ui, upgrade, web-services, appsource](../../../changes/bcquality/157.md) (code change): "BCQuality adds 18 new knowledge articles covering data modeling, testing, style, security, error handling"
 - [#276 Minor consistency fixes: bc-version format, CI permissions, community skill retrieval](../../../changes/bcquality/276.md) (code change): "Minor consistency improvements to quality rules documentation"
 - [#281 fix: align READ domain examples and the event parameter addition article](../../../changes/bcquality/281.md) (code change): "corrected guidance on event parameter additions to align with AppSourceCop"
+- [Optimized Base64 file handling in Dynamics 365 Business Central 2026 Wave 1](../../../posts/duiliotacconi-com/2117.md) (community post): "New System.Runtime.Base64Convert codeunit provides optimized native Base64 methods"
 - [BC Code Intelligence: Your New VS Code AI Development Partner](../../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122.md) (community post): "guidance for performance optimization, architecture review, security audits"
 - [Introducing Nubimancy: Where Fantasy Storytelling Meets Real Business Central Development](../../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-10-22-introducing-nubimancy-where-fantasy-storytelling-meets-real-busines--aa3832556d.md) (community post): "working AL code following ALGuidelines and BC standards across multiple domains"
 

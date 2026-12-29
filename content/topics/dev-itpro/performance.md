@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3c132f98db248cb597b6542b46c3cf41dc0905fc13766ee01ca7d1390c61ca68
@@ -80,10 +80,11 @@ links:
   topics: []
   localizations: []
   videos:
+    - video/9PWBpwv4LhQ
+    - video/IAacWsvav1E
     - video/LW2JNV01sJo
     - video/qTZ3g75n9lk
     - video/snVsG69X-kw
-    - video/XcQFvNnKpxk
   posts:
     - post/demiliani-com/12820
     - post/demiliani-com/13096
@@ -91,8 +92,11 @@ links:
     - post/demiliani-com/13369
     - post/duiliotacconi-com/1457
     - post/duiliotacconi-com/1624
+    - post/duiliotacconi-com/1717
+    - post/duiliotacconi-com/1983
     - post/duiliotacconi-com/2001
     - post/duiliotacconi-com/2074
+    - post/duiliotacconi-com/2117
     - post/duiliotacconi-com/2238
     - post/duiliotacconi-com/2290
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c
@@ -111,8 +115,8 @@ children: []
 coverage:
   learn: 7
   code: 0
-  video: 4
-  blog: 14
+  video: 5
+  blog: 17
   guideline: 0
 bc_forms: []
 member_hash: 3c132f98db248cb597b6542b46c3cf41dc0905fc13766ee01ca7d1390c61ca68
@@ -147,19 +151,23 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central UI performance: what about the browser and the local machine?](../../posts/demiliani-com/13096.md) (community post): "Business Central UI performance depends on network latency, browser capabilities, and local machine hardware"
 - [Dynamics 365 Business Central: understanding the Database Wait Statistics page.](../../posts/demiliani-com/13254.md) (community post): "The Database Wait Statistics page shows how Azure SQL database time is spent waiting for resources"
 - [Dynamics 365 Business Central: monitoring your customer’s network speed from telemetry.](../../posts/demiliani-com/13369.md) (community post): "These metrics help diagnose whether slow page performance is caused by client infrastructure issues"
-- [Dynamics 365 Business Central 2025 Wave 1 (26.x): real values to upgrade](../../posts/duiliotacconi-com/1457.md) (community post): "introduces a less-locking inventory posting engine and optimizes FlowField calculations on pages"
-- [Dynamics 365 Business Central 2025 Wave 2. What’s New in Performance.](../../posts/duiliotacconi-com/1624.md) (community post): "performance gains are cumulative across versions"
+- [Dynamics 365 Business Central 2025 Wave 1 (26.x): real values to upgrade](../../posts/duiliotacconi-com/1457.md) (community post): "less-locking inventory posting engine and optimizes FlowField calculations; Number Sequence"
+- [Dynamics 365 Business Central 2025 Wave 2. What’s New in Performance.](../../posts/duiliotacconi-com/1624.md) (community post): "six performance enhancements across application, development, and SQL optimization"
+- [LockTimeoutDuration in AL](../../posts/duiliotacconi-com/1717.md) (community post): "lock timeout for a specific statement, overriding the global value"
+- [Dynamics 365 Business Central 2026 Wave 1. What’s New in Performance.](../../posts/duiliotacconi-com/1983.md) (community post): "enable or disable database indexes directly in the UI"
 - [Index Management with Dynamics 365 Business Central 2026 Wave 1](../../posts/duiliotacconi-com/2001.md) (community post): "ability to disable and enable indexes on demand, allowing organizations to improve write performance"
 - [Use sqlServerSessionId to spot on blocking sessions in Dynamics 365 Business Central 2026 Wave 1](../../posts/duiliotacconi-com/2074.md) (community post): "can be traced through RT0005 to find the offending AL session and method"
+- [Optimized Base64 file handling in Dynamics 365 Business Central 2026 Wave 1](../../posts/duiliotacconi-com/2117.md) (community post): "automatically improves performance and reduces memory usage"
 - [About Online Upgrades to Dynamics 365 Business Central 2026 Wave 2 (v29)](../../posts/duiliotacconi-com/2238.md) (community post): "Version 29 upgrades are slower than prior versions because of table extensions"
 - [Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application](../../posts/duiliotacconi-com/2290.md) (community post): "performance-related application changes in Business Central 2026 Wave 2"
 - [Manage Database Index Usage in Business Central.](../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c.md) (community post): "Disabling indexes reduces storage usage and improves insert/update/delete performance"
 - [Dynamics 365 Business Central Blog Series: Performance Profiler](../../posts/yzhums-com/68765.md) (community post): "Profiler Schedules in BC25 enable easier setup of in-client performance profiling"
 - [Business Central 2026 release wave 1 (BC28): Manage database index usage and cost per company (View index and Turn off indexes)](../../posts/yzhums-com/71379.md) (community post): "selectively disable non-unique indexes per company to reduce storage costs and improve write performance"
 - [Business Central 2026 release wave 2 (BC29): Administrators can turn SIFT (SumIndexField Technology) indexes on/off](../../posts/yzhums-com/75894.md) (community post): "SIFT indexes optimize performance of FlowFields and query results"
-- [Meet the OptimAL Performance Initiative](../../videos/LW2JNV01sJo.md) (video): "performance optimization; continuous improvement; proactive management; code modernization"
+- [What's New: Resource Governance for Business Central Online (2023 release wave 2)](../../videos/9PWBpwv4LhQ.md) (video): "resource governance; operational limits; quotas; concurrency limits"
+- [What's New: Enhanced Index Management (2026 release wave 1)](../../videos/IAacWsvav1E.md) (video): "index management; database performance; storage optimization; runtime index toggle"
+- [Meet the OptimAL Performance Initiative](../../videos/LW2JNV01sJo.md) (video): "performance optimization; continuous improvement; engineering discipline; agent capabilities"
 - [20261207 - Inside the Engine Room Demystifying Business Central Online Infrastructure](../../videos/qTZ3g75n9lk.md) (video): "Service fabric microservices platform; Global Azure infrastructure scale; Data center regional rollout"
-- [Business Central Under the Hood episode 3: How Many Users Can Business Central Handle in the Cloud?](../../videos/snVsG69X-kw.md) (video): "User scalability in Business Central cloud"
-- [What's New: Performance Testing before Go-Live with Performance Toolkit (2023 release wave 2)](../../videos/XcQFvNnKpxk.md) (video): "Performance Testing before Go-Live with Performance Toolkit"
+- [Business Central Under the Hood episode 3: How Many Users Can Business Central Handle in the Cloud?](../../videos/snVsG69X-kw.md) (video): "How Many Users Can Business Central Handle in the Cloud; Database scaling; capacity management"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

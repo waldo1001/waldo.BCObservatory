@@ -6,7 +6,7 @@
   "systems_joined": [
     "integration"
   ],
-  "summary": "The Shopify tax-jurisdiction matching agent now uses GPT-6 Chat instead of GPT-5.6 Ceres, upgrading the AI model for more accurate tax classification while maintaining all existing logic and processing.",
+  "summary": "Shopify tax-jurisdiction matching now uses the GPT-6 Chat deployment instead of GPT-5.6 Ceres. The Chat Completions route, forced function calling, prompts, parameters and result processing stay unchanged.",
   "key_points": [
     "Shopify tax matching upgrades from GPT-5.6 Ceres to GPT-6 Chat deployment",
     "Uses new GetGPT6ChatLatest() helper from System Application",

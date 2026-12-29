@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.0250096
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-29T01:10:15.717Z",
+    "verdict": "approve",
+    "issues": [
+      "Connectivity apps key point ends with '(2022 release wave 2)'. The page lists that version but doesn't say what it refers to, so the parenthetical could be read as the date the requirements started. Minor; still supported by the page metadata.",
+      "The connectivity apps page also lists an onboarding framework, which the narrative doesn't mention. Minor omission, not an error."
+    ],
+    "input_hash": "807186b1af128294d1dd600cadf49b58fc77458d771f08fe795c6eb245eb70b6",
+    "cost_usd": 0.042808
   }
 }

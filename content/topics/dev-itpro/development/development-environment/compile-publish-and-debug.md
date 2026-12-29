@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -122,6 +122,7 @@ links:
     - topic/dev-itpro/development/development-environment
   localizations: []
   videos:
+    - video/QT3RKx9rGJA
     - video/tzeO0mc8RJo
   posts: []
   guidelines: []
@@ -138,7 +139,7 @@ children: []
 coverage:
   learn: 12
   code: 0
-  video: 1
+  video: 2
   blog: 0
   guideline: 0
 bc_forms: []
@@ -194,6 +195,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10212 Add SetReferenceType method to SignedXml and SignedXmlImpl (#10139)](../../../../changes/bcapps/10212.md) (code change): "SetReferenceType method is added to the SignedXml codeunit"
 - [#12320 Fix 409 conflict in APIV2 Company Info E2E description test](../../../../changes/bcapps/12320.md) (code change): "Fixed 409 conflict errors in APIV2 Company Info E2E tests"
+- [AL Go for GitHub January Office Hour](../../../../videos/QT3RKx9rGJA.md) (video): "AL Go for GitHub January Office Hour. Topics: al-go; conditional settings; build modes"
 - [What's New: Developer Tools (2024 release wave 1)](../../../../videos/tzeO0mc8RJo.md) (video): "Object extensions; al language; al tool; pipelines; co-pilot"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

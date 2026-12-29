@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.879Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -149,7 +149,6 @@ links:
   videos:
     - video/a3j6JjyWDv0
     - video/LohKv5znIaY
-    - video/RNR4wsFeedI
   posts:
     - post/demiliani-com/14203
     - post/gerardorenteria-blog/12030
@@ -177,7 +176,7 @@ children:
 coverage:
   learn: 16
   code: 0
-  video: 3
+  video: 2
   blog: 9
   guideline: 0
 bc_forms: []
@@ -243,6 +242,5 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: GetLastErrorCode, GetLastErrorText and GetLastErrorCallStack Methods](../../../../posts/yzhums-com/75574.md) (community post): "GetLastErrorCode retrieves the error classification and GetLastErrorText"
 - [20261026 - The Rollback That Wasn’t Transaction & Error Handling](../../../../videos/a3j6JjyWDv0.md) (video): "Transaction & Error Handling. Topics: transaction handling; error handling; rollback behavior"
 - [Use Actionable Error Messages to Unblock Users](../../../../videos/LohKv5znIaY.md) (video): "error handling; onboarding; actionable errors"
-- [What's New: Boost Your Productivity with Business Central (2024 release wave 1)](../../../../videos/RNR4wsFeedI.md) (video): "Actions for platform-generated errors; Error sharing via Teams and email"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

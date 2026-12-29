@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15207",
+  "input_hash": "7ebafcf5400cc39bdb484dfce78ba232fd04689c06aa5dca994e3c2a8185cf94",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-29T01:08:19.630Z",
+  "issues": [
+    "Summary and key points match the description: date formula used when fixed fields are empty, only the lower bound moves entries, applied to W1, APAC and RU with tests."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022494,
+    "changes_in_call": 6
+  }
+}

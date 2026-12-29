@@ -12,7 +12,7 @@ review:
   at: "2026-12-20T00:41:23.654Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -381,8 +381,7 @@ links:
   localizations: []
   videos:
     - video/xqwJTCPD9tA
-  posts:
-    - post/demiliani-com/13215
+  posts: []
   guidelines: []
   changes:
     - change/bcapps/10141
@@ -432,7 +431,7 @@ coverage:
   learn: 378
   code: 62
   video: 1
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms:
   - 1
@@ -582,7 +581,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9784 [E-Document Formats] Fix defects in V2 draft migration for XRechnung, PINT A-NZ and Factura-E](../../changes/bcapps/9784.md) (code change): "V2 draft import for XRechnung, PINT A-NZ and Factura-E"
 - [#9796 Show a message when an e-document file cannot be viewed or no data could be extracted](../../changes/bcapps/9796.md) (code change): "E-document import handling now displays user-friendly messages when a PDF file cannot be displayed"
 - [#9872 Add missing telemetry event IDs to E-Document Session.LogMessage calls](../../changes/bcapps/9872.md) (code change): "telemetry event IDs to E-Document and Avalara connector apps"
-- [SaaS ERP misconceptions: the “on-premises thinking trap”](../../posts/demiliani-com/13215.md) (community post): "SaaS ERP deployments often fail when organizations apply on-premises thinking"
 - [Designing Modern Integrations in Business Central](../../videos/xqwJTCPD9tA.md) (video): "modern integrations; ai agents; bc quality; integration messages; spec-driven development"
 
 ## Business Central pages and reports

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -137,6 +137,7 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/aardvarklabs-blog/4056
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c
     - post/yzhums-com/71559
   guidelines: []
@@ -154,7 +155,7 @@ coverage:
   learn: 14
   code: 4
   video: 0
-  blog: 2
+  blog: 3
   guideline: 0
 bc_forms:
   - 2500
@@ -245,6 +246,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#13764 List the SIFT of a key that is disabled in metadata on the Indexes part](../../../changes/bcapps/13764.md) (code change): "List the SIFT of a key that is disabled in metadata"
 - [#13893 Add index management actions to update statistics per table or index](../../../changes/bcapps/13893.md) (code change): "Add index management actions to update statistics per table"
+- [Smarter Keys, Better Performance: Exploring Business Central v29 Index Updates](../../../posts/aardvarklabs-blog/4056.md) (community post): "Administrators can now activate, deactivate, or modify indexes and SIFT keys from the Index Management page"
 - [Manage Database Index Usage in Business Central.](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c.md) (community post): "manage database indexes directly from the client without SQL access"
 - [Business Central 2026 release wave 1 (BC28): New Early Access Preview Features page (1965, List)](../../../posts/yzhums-com/71559.md) (community post): "New optional features are initially disabled and can be individually enabled by administrators"
 

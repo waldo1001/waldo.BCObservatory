@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15438",
+  "input_hash": "c0f013ef680cd44af06ab6a9966a85ccef2e6bef90858637f9f48632a8d9d2e0",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-29T01:08:19.630Z",
+  "issues": [
+    "Rounding, the description fallback, the unit ID use, no schema changes and existing entries not migrated all match the description."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022494,
+    "changes_in_call": 6
+  }
+}

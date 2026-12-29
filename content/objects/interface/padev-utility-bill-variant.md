@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-28T00:55:41.872Z"
+  at: "2026-12-29T00:56:16.646Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 7683d55d3ba05ba7e9db5c46311022f87c75c92763de21a502e75552c1716259
+  input_hash: 9fcb802f66815c3b63fd2975f1aba6c4145ad835e3ba2f261bbb3a85241f1e9c
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/Catalog/InvoiceUtilityBill/PADevUtilityBillVariant.Interface.al
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15235
 object_type: interface
 object_id: null
 name: PADev Utility Bill Variant
@@ -98,6 +100,10 @@ PayablesAgentDevelopmentTools · Microsoft.Agent.PayablesAgent · BC30 · [sourc
 From the extracted call graph of BC30 (graphify-al on the snapshot checkout): calls whose target is known from a declared type or an `Object::"Name"` argument. Interface dispatch and calls through events are not counted, so the list is not complete.
 
 - [Codeunit 133310 "PADev Fixture Library"](../codeunit/133310.md) (2 calls: `GetAccount → AccountElectricity`, `GetVendor → NorthgridVendor`)
+
+## Recent changes
+
+- 2026-12-17 [#15235 Developer tools for the PA](../../changes/bcapps/15235.md) (main, BC30, feature, added)
 
 ## Across versions
 

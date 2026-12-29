@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -112,11 +112,11 @@ links:
     - topic/dev-itpro/administration
   localizations: []
   videos:
-    - video/9PWBpwv4LhQ
     - video/n9HaH2dZUaU
     - video/qTZ3g75n9lk
   posts:
     - post/demiliani-com/12734
+    - post/demiliani-com/13215
     - post/demiliani-com/15895
     - post/duiliotacconi-com/1537
     - post/thinkaboutit-be/7897
@@ -133,8 +133,8 @@ children: []
 coverage:
   learn: 10
   code: 6
-  video: 3
-  blog: 5
+  video: 2
+  blog: 6
   guideline: 0
 bc_forms:
   - 9
@@ -243,12 +243,12 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#9716 Expose AppService location and EUDB membership on Environment Information for internal consumption](../../../changes/bcapps/9716.md) (code change): "Environment Information now exposes App Service location and EU Data Boundary membership"
-- [Dynamics 365 Business Central: announcing Italy North availability.](../../../posts/demiliani-com/12734.md) (community post): "Italy North (Milan) hosting for Italian Business Central tenants starts with version 27.3"
+- [Dynamics 365 Business Central: announcing Italy North availability.](../../../posts/demiliani-com/12734.md) (community post): "From version 27.3, Business Central tenants for Italian customers are deployed to the new Italy North datacenter"
+- [SaaS ERP misconceptions: the “on-premises thinking trap”](../../../posts/demiliani-com/13215.md) (community post): "treating Business Central as a managed service with proper integration patterns"
 - [Dynamics 365 Business Central on Italy North Datacenter: here we are!](../../../posts/demiliani-com/15895.md) (community post): "Italy North datacenter starting with version 28.5. New IT customers will be deployed there automatically"
 - [How to choose the best Update Window in Dynamics 365 Business Central Online](../../../posts/duiliotacconi-com/1537.md) (community post): "application hotfixes, which follow the 6-hour window set in Tenant Admin Center"
 - [How Do I: Manage and Postpone BC Updates in the Admin Center](../../../posts/thinkaboutit-be/7897.md) (community post): "Configure notification recipients to get emails about new versions, schedules, failures, pauses"
 - [Can Dynamics 365 Business Central Online (SaaS) be used in Mainland China? (Is BC accessible from Mainland China?)](../../../posts/yzhums-com/69332.md) (community post): "Business Central Online (SaaS) is not officially available for purchase in Mainland China"
-- [What's New: Resource Governance for Business Central Online (2023 release wave 2)](../../../videos/9PWBpwv4LhQ.md) (video): "What's New: Resource Governance for Business Central Online"
 - [What's New: Cloud for Sovereignty (2026 release wave 1)](../../../videos/n9HaH2dZUaU.md) (video): "cloud sovereignty; data protection; access controls; encryption; compliance"
 - [20261207 - Inside the Engine Room Demystifying Business Central Online Infrastructure](../../../videos/qTZ3g75n9lk.md) (video): "cloud infrastructure; azure regions; data centers; availability zones; security"
 

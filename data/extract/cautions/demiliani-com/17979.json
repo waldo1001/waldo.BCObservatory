@@ -1,0 +1,42 @@
+{
+  "item_id": "blog/demiliani-com/17979",
+  "page_id": "post/demiliani-com/17979",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "gotcha",
+      "quote": "For long prompts, the safe limit is the smallest context window among the eligible models.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "gotcha",
+      "quote": "You also pay a routing fee on top of model usage.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "warning",
+      "quote": "If your small model doesn't support that value, remove the line or use one it accepts.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "kind": "gotcha",
+      "quote": "There is also no retry on the large model if the small one returns an error such as 429.",
+      "objects": [],
+      "events": [],
+      "versions": []
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.011991,
+    "posts_in_call": 1
+  }
+}

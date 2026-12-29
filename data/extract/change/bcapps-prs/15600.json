@@ -6,7 +6,7 @@
   "systems_joined": [
     "integration"
   ],
-  "summary": "Shopify refunds are automatically placed on hold after five consecutive failed creation attempts, with an editable hold status and counter on the refund card, plus a new activity cue and list view for held refunds.",
+  "summary": "Shopify refunds are automatically put on hold after five failed sales-document creation or release attempts, keeping the last error. The refund card gets an editable On Hold checkbox and a read-only Failed Attempts counter, and a new list view and activity cue show held refunds.",
   "key_points": [
     "Failed Shopify refunds are automatically held after 5 consecutive creation or release attempt failures",
     "New On Hold checkbox on refund card allows manual hold control, and failed attempts counter shows retry history",

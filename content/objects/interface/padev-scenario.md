@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-28T00:55:41.872Z"
+  at: "2026-12-29T00:56:16.646Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 351d9d9198b441df8a4327d9ff750103e2594b1039c3a00d9512ba37a4dd978a
+  input_hash: 8e121b5df3334c9e987891ff343294dd739532ceb8726efba1acc195c80a2058
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Scenarios/PADevScenario.Interface.al
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15235
 object_type: interface
 object_id: null
 name: PADev Scenario
@@ -98,6 +100,10 @@ From the extracted call graph of BC30 (graphify-al on the snapshot checkout): ca
 
 - [Codeunit 133301 "PADev Scenario Preparation"](../codeunit/133301.md) (1 call: `Prepare → CleanCompany`)
 - [Codeunit 133302 "PADev Scenario Declarations"](../codeunit/133302.md) (1 call: `Prepare → CreateFixtures`)
+
+## Recent changes
+
+- 2026-12-17 [#15235 Developer tools for the PA](../../changes/bcapps/15235.md) (main, BC30, feature, added)
 
 ## Across versions
 

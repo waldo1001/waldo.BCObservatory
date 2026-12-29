@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-28T00:55:41.872Z"
+  at: "2026-12-29T00:56:16.646Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 3960ec51fe5a74563df5dd934413d8f5f1e5a310845c02296032fb8bb25546de
+  input_hash: d187b6ac84b6837a7ef73baf9c10bd10e8b0e2163cec521b3cd643e6a649707e
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/PayablesAgentDevelopmentTools/app/src/Fixtures/PADevControlledFixture.Interface.al
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15235
 object_type: interface
 object_id: null
 name: PADev Controlled Fixture
@@ -98,6 +100,10 @@ PayablesAgentDevelopmentTools · Microsoft.Agent.PayablesAgent · BC30 · [sourc
 - [Codeunit 133313 "PADev G/L Account Fixture"](../codeunit/133313.md)
 - [Codeunit 133314 "PADev Purch. Order Fixture"](../codeunit/133314.md)
 - [Codeunit 133315 "PADev Posted Invoice Fixture"](../codeunit/133315.md)
+
+## Recent changes
+
+- 2026-12-17 [#15235 Developer tools for the PA](../../changes/bcapps/15235.md) (main, BC30, feature, added)
 
 ## Across versions
 

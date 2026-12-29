@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:42.546Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -59,7 +59,6 @@ links:
   localizations: []
   videos: []
   posts:
-    - post/gerardorenteria-blog/11452
     - post/yzhums-com/65710
     - post/yzhums-com/66403
     - post/yzhums-com/71227
@@ -75,7 +74,7 @@ coverage:
   learn: 4
   code: 0
   video: 0
-  blog: 4
+  blog: 3
   guideline: 0
 bc_forms: []
 member_hash: 2c3b64706f9cd9e4b6ab10fed6093bacfe91675fd52b5b1bf621225f22552777
@@ -117,7 +116,6 @@ Both procedures follow the same broad flow: convert the database, publish extens
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [(2025 JUL) Cumulative Updates for Business Central](../../../../posts/gerardorenteria-blog/11452.md) (community post): "Cumulative updates for Business Central replace previous updates and fix vulnerabilities"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (July, 2025)](../../../../posts/yzhums-com/65710.md) (community post): "cumulative updates for Microsoft Dynamics 365 Business Central across multiple versions"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (August, 2025)](../../../../posts/yzhums-com/66403.md) (community post): "BC26 CU04 (version 26.4) is listed for cloud and on-premises"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (March, 2026)](../../../../posts/yzhums-com/71227.md) (community post): "BC28 (2026 release wave 1) is available as public preview for testing"

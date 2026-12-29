@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:55:56.651Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-29T01:10:26.683Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -107,6 +107,7 @@ links:
   localizations: []
   videos:
     - video/QGG0dW6HqSg
+    - video/rTI5doKYr1M
   posts: []
   guidelines: []
   changes:
@@ -123,7 +124,7 @@ children: []
 coverage:
   learn: 5
   code: 40
-  video: 1
+  video: 2
   blog: 0
   guideline: 0
 bc_forms:
@@ -212,6 +213,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14818 [InterCompany] Disable feature-specific indexes for tenants who don't use it](../../../../../changes/bcapps/14818.md) (code change): "IC Partner Code indexes on G/L Entry, Customer and Vendor"
 - [#15137 Bug 663627: [InterCompany] Unblock BCApps uptake - only change IC Partner Code indexes on SaaS infrastructure](../../../../../changes/bcapps/15137.md) (code change): "IC Partner Code index operations outside SaaS environments"
 - [What's New: Cross Environment Intercompany Posting and Approval for IC General Journals (2023)](../../../../../videos/QGG0dW6HqSg.md) (video): "Cross environment intercompany posting and approval for IC general journals"
+- [Dear Microsoft, all I want for Business Central is this :)](../../../../../videos/rTI5doKYr1M.md) (video): "Intercompany functionality; Object naming length limitations"
 
 ## Business Central pages and reports
 

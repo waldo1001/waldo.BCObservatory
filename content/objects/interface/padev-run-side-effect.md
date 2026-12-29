@@ -18,10 +18,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-28T00:55:41.872Z"
+  at: "2026-12-29T00:56:16.646Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 9a40c6a3b02a482eaf437929c44fda0b7e3391646858fc4f9298a2bef2f96345
+  input_hash: 2fbda4bc1f8339c28385649674a5eb7fac292e547abeefa10e4bb7e5354d8457
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/blob/37d70ff7fcd5cb420af4847fde981b3b84c10fcf/src/Apps/W1/PayablesAgentDevelopmentTools/app/src/SideEffects/PADevRunSideEffect.Interface.al
@@ -39,6 +39,8 @@ links:
   videos: []
   posts: []
   guidelines: []
+  changes:
+    - change/bcapps/15235
 object_type: interface
 object_id: null
 name: PADev Run Side Effect
@@ -93,6 +95,10 @@ PayablesAgentDevelopmentTools · Microsoft.Agent.PayablesAgent · BC30 · [sourc
 
 - [Codeunit 133309 "PADev Purch. Doc. Side Effect"](../codeunit/133309.md)
 - [Codeunit 133317 "PADev New Vendor Side Effect"](../codeunit/133317.md)
+
+## Recent changes
+
+- 2026-12-17 [#15235 Developer tools for the PA](../../changes/bcapps/15235.md) (main, BC30, feature, added)
 
 ## Across versions
 
