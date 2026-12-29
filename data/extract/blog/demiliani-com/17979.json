@@ -1,0 +1,65 @@
+{
+  "item_id": "blog/demiliani-com/17979",
+  "url": "https://demiliani.com/2026/12/28/model-routing-for-llms-with-azure-openai/",
+  "title": "Model routing for LLMs with Azure OpenAI.",
+  "source": "demiliani-com",
+  "published_at": "2026-12-28T14:10:53.000Z",
+  "words": 2471,
+  "summary": "Model routing directs requests to appropriately sized AI models based on complexity, reducing costs and latency for simple queries while ensuring quality answers for complex ones. The post explains routing approaches and shows how to implement request classification in Azure using API Management and Azure OpenAI deployments.",
+  "key_points": [
+    "Model routing sends simple requests to small, fast, cheap models and complex ones to larger models based on request classification",
+    "Microsoft Foundry offers a pre-built model router, while API Management with custom policies gives you control over routing rules and classifiers",
+    "Classification can use rule-based approaches, small classifier models, semantic embeddings, or trained routers, each with different tradeoffs between accuracy and cost",
+    "Implementation example uses a small model to label requests as SIMPLE or COMPLEX, then routes to appropriate Azure OpenAI deployment",
+    "Measurement of quality, cost, latency and distribution helps validate that routing actually improves efficiency before production use"
+  ],
+  "systems": [
+    "integration",
+    "platform",
+    "copilot"
+  ],
+  "topics": [
+    "model routing",
+    "azure openai",
+    "api management",
+    "llm optimization",
+    "cost efficiency",
+    "request classification",
+    "inference scaling"
+  ],
+  "objects": [],
+  "features": [
+    "Model Router in Microsoft Foundry",
+    "Azure API Management policies",
+    "Azure OpenAI deployments",
+    "Semantic request classification",
+    "Automatic model selection",
+    "Cost-based routing",
+    "Quality-based routing",
+    "Token metrics"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "Model routing is a small decision step that reads each request and sends it to the model that fits it best.",
+      "why_it_matters": "Explains the core concept that routing optimizes AI spend by matching request complexity to model capability"
+    },
+    {
+      "text": "Without routing you usually pick one AI model for everything. A large model makes simple requests slower and more expensive than they should be.",
+      "why_it_matters": "Demonstrates the problem routing solves: unnecessary cost and latency from one-size-fits-all approaches"
+    },
+    {
+      "text": "Use the small model when it is good enough, and pay for the large one only when it is needed.",
+      "why_it_matters": "Captures the fundamental value proposition of model routing as a practical cost optimization strategy"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.013858,
+    "posts_in_call": 1
+  }
+}

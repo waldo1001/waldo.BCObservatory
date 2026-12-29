@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15733",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Shopify] Prevent Role Center delays from shipment cues",
+  "url": "https://github.com/microsoft/BCApps/pull/15733",
+  "published_at": "2026-12-28T13:40:27Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-29T00:12:47.156Z"
+    },
+    "fetched": {
+      "at": "2026-12-29T00:14:16.697Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-29T00:14:22.196Z",
+      "prompt": "extract-change@1",
+      "kind": "performance",
+      "behavior": false,
+      "cost_usd": 0.00405
+    },
+    "linked": {
+      "at": "2026-12-29T00:14:22.485Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-29T00:14:22.494Z",
+      "path": "content/changes/bcapps/15733.md"
+    }
+  },
+  "input_hash": "fc3022c4ab169e76051d9208166c6fec9d683a3c:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15733,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "fc3022c4ab169e76051d9208166c6fec9d683a3c",
+    "author": "onbuyuka",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "shopify prevent role center delays from shipment cues"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "12fd8b1cf94c372e24f89306ee1c1ca08b9c487e3a312c41576c925d123273ae"
+}

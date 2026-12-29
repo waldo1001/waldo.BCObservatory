@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15600",
+  "number": 15600,
+  "title": "[Shopify] Put failing refunds on hold after five attempts",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Shopify refunds are automatically placed on hold after five consecutive failed creation attempts, with an editable hold status and counter on the refund card, plus a new activity cue and list view for held refunds.",
+  "key_points": [
+    "Failed Shopify refunds are automatically held after 5 consecutive creation or release attempt failures",
+    "New On Hold checkbox on refund card allows manual hold control, and failed attempts counter shows retry history",
+    "Held refunds stop creating sales documents but can still synchronize with Shopify",
+    "New On Hold list view and activity cue help manage refunds requiring attention",
+    "Refund processing now scoped to the current shop to prevent cross-shop processing"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": "After five failed creation/release attempts, automatically hold the refund and retain the last error.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004601,
+    "changes_in_call": 1
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15194",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Shopify] Use GPT-6 Chat for tax matching",
+  "url": "https://github.com/microsoft/BCApps/pull/15194",
+  "published_at": "2026-12-28T14:34:36Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-29T00:12:47.156Z"
+    },
+    "fetched": {
+      "at": "2026-12-29T00:13:48.425Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-29T00:13:57.083Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.004115
+    },
+    "linked": {
+      "at": "2026-12-29T00:13:57.330Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-29T00:13:57.346Z",
+      "path": "content/changes/bcapps/15194.md"
+    }
+  },
+  "input_hash": "34c313478c6f35d5909ef8676973a01cf75b2002:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15194,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "34c313478c6f35d5909ef8676973a01cf75b2002",
+    "author": "onbuyuka",
+    "author_type": "User",
+    "labels": [
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "shopify use gpt 6 chat for tax matching"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "eb4bccd491bbb29c8a24b3e1daadf75761361395f86fa0299e8e29cedaf467a2"
+}

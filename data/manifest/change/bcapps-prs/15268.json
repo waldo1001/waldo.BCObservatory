@@ -1,0 +1,62 @@
+{
+  "id": "change/bcapps-prs/15268",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "SOA + SLS + Marketing Text model migration to GPT-6",
+  "url": "https://github.com/microsoft/BCApps/pull/15268",
+  "published_at": "2026-12-28T17:56:39Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-29T00:12:47.156Z"
+    },
+    "fetched": {
+      "at": "2026-12-29T00:13:14.425Z",
+      "change_class": "code",
+      "files": 9,
+      "al": 7,
+      "objects": 7,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-29T00:13:24.878Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.004682
+    },
+    "linked": {
+      "at": "2026-12-29T00:13:25.150Z",
+      "objects": 7,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-29T00:13:25.177Z",
+      "path": "content/changes/bcapps/15268.md"
+    }
+  },
+  "input_hash": "110075c31355ebbcc0e229734b5878f85f795f7b:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15268,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "110075c31355ebbcc0e229734b5878f85f795f7b",
+    "author": "VolodySyn",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "AL: System Application",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "soa sls marketing text model migration to gpt 6"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d95c5fbaf805a54b3d52e737ba05c8758692852fd1108cb96f10bcd974ca8497"
+}

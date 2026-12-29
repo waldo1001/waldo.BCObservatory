@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15207",
+  "number": 15207,
+  "title": "[Master]-Date Formula (-CM..CM) in General Ledger Setup not honored for back-dated inventory adjustment postings",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Inventory Adjustment now honors date formulas from G/L Setup for back-dated entries, calculating the allowed posting date from the formula when fixed date fields are empty, matching the posting date validation logic.",
+  "key_points": [
+    "Inventory Adjustment reads date formula from G/L Setup when fixed 'Allow Posting From' field is empty",
+    "Back-dated adjustments are moved to the first allowed date calculated from the formula, allowing the adjustment to post",
+    "Only the lower date bound triggers movement; entries after the range retain their date and raise an error to prevent cost posting to earlier periods",
+    "Behavior with fixed date fields remains unchanged",
+    "Changes applied to W1, APAC, and RU with new test coverage"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory"
+  ],
+  "quote": "Inventory Adjustment now calculates \"Allow Posting From\" from the date formula, the same way the posting check does.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004135,
+    "changes_in_call": 1
+  }
+}

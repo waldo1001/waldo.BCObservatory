@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15207",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Master]-Date Formula (-CM..CM) in General Ledger Setup not honored for back-dated inventory adjustment postings",
+  "url": "https://github.com/microsoft/BCApps/pull/15207",
+  "published_at": "2026-12-28T20:04:59Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-29T00:12:47.156Z"
+    },
+    "fetched": {
+      "at": "2026-12-29T00:13:13.997Z",
+      "change_class": "code",
+      "files": 8,
+      "al": 4,
+      "objects": 3,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-29T00:13:24.617Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004135
+    },
+    "linked": {
+      "at": "2026-12-29T00:13:24.863Z",
+      "objects": 3,
+      "unjoined": 1,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-29T00:13:24.872Z",
+      "path": "content/changes/bcapps/15207.md"
+    }
+  },
+  "input_hash": "819647be5a0f4120d209b153a459a7f799ad8323:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15207,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "819647be5a0f4120d209b153a459a7f799ad8323",
+    "author": "neeleshsinghal",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "master date formula cm cm in general ledger setup not honored for back dated inventory adjustment postings"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "1b1d05b2ad74a0468739facc2c8aab25ba11194ca2eca16cff9b54eacfbd0c56"
+}

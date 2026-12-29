@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15731",
+  "number": 15731,
+  "title": "[SOA] Revert item search setup reordering after platform fix (#15674)",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Setup code for Sales Order Agent is reverted to original order after a platform fix resolved the underlying SQL error 226 issue, avoiding item search initialization before potentially failed agent saves.",
+  "key_points": [
+    "Reverts previous reordering of setup operations in SOA Setup codeunit",
+    "Platform fix on separate connection handles database change tracking, making the workaround unnecessary",
+    "Restores original initialization sequence for new and existing agents",
+    "Prevents item search initialization before agent save that may fail",
+    "Requires platform fix (AB#662172) to avoid SQL error 226"
+  ],
+  "change_kind": "fix",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "platform"
+  ],
+  "quote": "Moving the AL call ahead of setup writes does not prevent that internal transaction.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003809,
+    "changes_in_call": 1
+  }
+}

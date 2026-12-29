@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15568",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[main] Reversing a G/L entry with the same document number as an unrelated Deferral deletes the Deferral header/lines.",
+  "url": "https://github.com/microsoft/BCApps/pull/15568",
+  "published_at": "2026-12-28T13:06:41Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-29T00:12:47.156Z"
+    },
+    "fetched": {
+      "at": "2026-12-29T00:14:28.072Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 3,
+      "objects": 2,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-29T00:14:33.803Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003478
+    },
+    "linked": {
+      "at": "2026-12-29T00:14:34.120Z",
+      "objects": 2,
+      "unjoined": 1,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-29T00:14:34.129Z",
+      "path": "content/changes/bcapps/15568.md"
+    }
+  },
+  "input_hash": "a0d0f5d86ebcc27c6b6f921cd491b45f7aaa137b:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15568,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "a0d0f5d86ebcc27c6b6f921cd491b45f7aaa137b",
+    "author": "Shikhverma",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "reversing a g l entry with the same document number as an unrelated deferral deletes the deferral header lines"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "9654207aa2da942a4a5b22694f6f648ea622daac6e25a925d5fb11a3509dd09b"
+}

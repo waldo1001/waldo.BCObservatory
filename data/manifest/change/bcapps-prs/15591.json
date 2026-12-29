@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15591",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Shopify] Default shop URL from sign-up context",
+  "url": "https://github.com/microsoft/BCApps/pull/15591",
+  "published_at": "2026-12-28T13:40:27Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-29T00:12:47.156Z"
+    },
+    "fetched": {
+      "at": "2026-12-29T00:13:57.612Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-29T00:14:04.792Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.003871
+    },
+    "linked": {
+      "at": "2026-12-29T00:14:05.100Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-29T00:14:05.109Z",
+      "path": "content/changes/bcapps/15591.md"
+    }
+  },
+  "input_hash": "6c129f2737e7d1cbbd85e3fddc9480e1bdb9e9c0:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15591,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "6c129f2737e7d1cbbd85e3fddc9480e1bdb9e9c0",
+    "author": "onbuyuka",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "shopify default shop url from sign up context"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "bcfb7af3dd7a93ceb5c17c77cf7265f130698b2f21ba6ff89ff397c9b9441970"
+}

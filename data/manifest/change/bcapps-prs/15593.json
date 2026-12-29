@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15593",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Shopify] Preserve full product types and order names",
+  "url": "https://github.com/microsoft/BCApps/pull/15593",
+  "published_at": "2026-12-28T13:40:27Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-29T00:12:47.156Z"
+    },
+    "fetched": {
+      "at": "2026-12-29T00:14:24.795Z",
+      "change_class": "code",
+      "files": 28,
+      "al": 22,
+      "objects": 22,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-29T00:14:32.436Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.010876
+    },
+    "linked": {
+      "at": "2026-12-29T00:14:32.684Z",
+      "objects": 22,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-29T00:14:32.696Z",
+      "path": "content/changes/bcapps/15593.md"
+    }
+  },
+  "input_hash": "83df5c303d3da891405d7b61c7bee08f307969da:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15593,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "83df5c303d3da891405d7b61c7bee08f307969da",
+    "author": "onbuyuka",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "shopify preserve full product types and order names"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "570a6667e4c9e92fb3bba63b68dc6cc5b345b1761933a451060549fde53249bb"
+}

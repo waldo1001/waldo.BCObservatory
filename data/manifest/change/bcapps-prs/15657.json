@@ -1,0 +1,35 @@
+{
+  "id": "change/bcapps-prs/15657",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 666185: [Repair Item][Test coverage] Create Purchase Orders from a Sales Order with occupied Order Planning batches",
+  "url": "https://github.com/microsoft/BCApps/pull/15657",
+  "published_at": "2026-12-28T17:27:42Z",
+  "state": "skipped",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-29T00:12:47.156Z"
+    }
+  },
+  "input_hash": "f3ed8b77355bf61f80738fc717e6ce48bdde8ea8:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15657,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "f3ed8b77355bf61f80738fc717e6ce48bdde8ea8",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 666185 repair item test coverage create purchase orders from a sales order with occupied order planning batches"
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-29T00:13:36.378Z",
+  "retry_after": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15600",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Shopify] Put failing refunds on hold after five attempts",
+  "url": "https://github.com/microsoft/BCApps/pull/15600",
+  "published_at": "2026-12-28T14:25:06Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-29T00:12:47.156Z"
+    },
+    "fetched": {
+      "at": "2026-12-29T00:14:05.482Z",
+      "change_class": "code",
+      "files": 10,
+      "al": 9,
+      "objects": 9,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-29T00:14:13.848Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.004601
+    },
+    "linked": {
+      "at": "2026-12-29T00:14:14.127Z",
+      "objects": 9,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-29T00:14:14.139Z",
+      "path": "content/changes/bcapps/15600.md"
+    }
+  },
+  "input_hash": "28827b8ee03864eb7a3b552fc2f087b1e3988f38:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15600,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "28827b8ee03864eb7a3b552fc2f087b1e3988f38",
+    "author": "onbuyuka",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "shopify put failing refunds on hold after five attempts"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "2f02434e19e3bdda5fa59822816ffea05eec6bc91471f804228c5dd1cb19c09c"
+}

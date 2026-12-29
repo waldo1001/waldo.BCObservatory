@@ -1,0 +1,71 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15591,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15591",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-28T13:40:27Z",
+  "merge_commit_sha": "6c129f2737e7d1cbbd85e3fddc9480e1bdb9e9c0",
+  "author": "onbuyuka",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "[Shopify] Default shop URL from sign-up context",
+  "body_hash": "c841faf92bed826afcb21e006bd89c0f9bb2c0b303cc66acc6d079c9f02e009c",
+  "fixes_issues": [],
+  "work_items": [
+    665981
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Base/Pages/ShpfyShopCard.Page.al",
+      "status": "modified",
+      "additions": 25,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/Test/Base/ShpfyConnectorGuideTest.Codeunit.al",
+      "status": "modified",
+      "additions": 78,
+      "deletions": 3,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 103,
+    "deletions": 3,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
+    "objects": [
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Base/Pages/ShpfyShopCard.Page.al",
+        "status": "modified",
+        "key": "page/30101",
+        "type": "page",
+        "id": 30101,
+        "name": "Shpfy Shop Card",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "page/30101"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "integration"
+  ],
+  "apps": [
+    "Shopify"
+  ]
+}

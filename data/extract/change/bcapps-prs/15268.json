@@ -1,0 +1,35 @@
+{
+  "item_id": "change/bcapps-prs/15268",
+  "number": 15268,
+  "title": "SOA + SLS + Marketing Text model migration to GPT-6",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot",
+    "development",
+    "sales"
+  ],
+  "summary": "Sales Order Agent, Sales Lines Suggestions, and Entity Text features migrate from GPT-5.6 Ceres to GPT-6 chat deployments, potentially changing AI output quality and format across these Copilot capabilities.",
+  "key_points": [
+    "Updates AOAI deployment method calls from GPT-5.6 Ceres to GPT-6 chat in seven codeunits",
+    "SOAAttachmentMLLM uses the preview deployment for file content processing",
+    "AI behavior will change as prompts now run on GPT-6 chat model instead of GPT-5.6",
+    "Existing feature tests now run against the new model through updated test utilities",
+    "No schema, permission, or upgrade impact to the system"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "copilot"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004682,
+    "changes_in_call": 1
+  }
+}

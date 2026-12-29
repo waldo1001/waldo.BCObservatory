@@ -1,0 +1,44 @@
+{
+  "id": "video/yt-hougaard/rTI5doKYr1M",
+  "pillar": "video",
+  "source": "yt-hougaard",
+  "tier": "community",
+  "title": "Dear Microsoft, all I want for Business Central is this :)",
+  "url": "https://www.youtube.com/watch?v=rTI5doKYr1M",
+  "published_at": "2026-12-28T11:00:24.000Z",
+  "language": "en",
+  "state": "captioned",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-29T00:12:47.156Z"
+    },
+    "fetched": {
+      "at": "2026-12-29T00:13:19.213Z",
+      "captions": "auto:en-orig",
+      "duration_s": 1709
+    },
+    "captioned": {
+      "at": "2026-12-29T00:13:31.931Z",
+      "path": "vault:captions/community/yt-hougaard/rTI5doKYr1M.vtt",
+      "vtt_sha256": "210a685ae549a6a04139a42f2976c59f1d43d1d42164b1f26890581c0d062970",
+      "segments": 136,
+      "words": 3740,
+      "lang": "en-orig",
+      "kind": "auto"
+    }
+  },
+  "input_hash": null,
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "channel_id": "UCcJCTa4PvbOQj50y_HJSxXw",
+    "duration_s": 1709,
+    "captions_track": {
+      "kind": "auto",
+      "lang": "en-orig"
+    }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "210a685ae549a6a04139a42f2976c59f1d43d1d42164b1f26890581c0d062970"
+}

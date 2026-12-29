@@ -1,0 +1,215 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15600,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15600",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-28T14:25:06Z",
+  "merge_commit_sha": "28827b8ee03864eb7a3b552fc2f087b1e3988f38",
+  "author": "onbuyuka",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "[Shopify] Put failing refunds on hold after five attempts",
+  "body_hash": "b6eabea645d1e8b10811cdc2929f7b17341099a669e21e3e1cc25406c033cf40",
+  "fixes_issues": [],
+  "work_items": [
+    665536
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Base/Pages/ShpfyActivities.Page.al",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Base/Tables/ShpfyCue.Table.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Order Refunds/Pages/ShpfyRefund.Page.al",
+      "status": "modified",
+      "additions": 15,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Order Refunds/Pages/ShpfyRefunds.Page.al",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Order Refunds/Tables/ShpfyRefundHeader.Table.al",
+      "status": "modified",
+      "additions": 26,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Order Return Refund Processing/Codeunits/ShpfyCreateSalesDocRefund.Codeunit.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Order Return Refund Processing/Codeunits/ShpfyRetRefProcCrMemo.Codeunit.al",
+      "status": "modified",
+      "additions": 39,
+      "deletions": 7,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Order handling/Codeunits/ShpfyProcessOrders.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/App/src/Order handling/Reports/ShpfySyncOrdersfromShopify.Report.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Shopify/Test/Order Refunds/ShpfyOrderRefundTest.Codeunit.al",
+      "status": "modified",
+      "additions": 318,
+      "deletions": 2,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 10,
+    "additions": 446,
+    "deletions": 9,
+    "al": 9
+  },
+  "join": {
+    "major": "30",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
+    "objects": [
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Base/Pages/ShpfyActivities.Page.al",
+        "status": "modified",
+        "key": "page/30100",
+        "type": "page",
+        "id": 30100,
+        "name": "Shpfy Activities",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "page/30100"
+      },
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Base/Tables/ShpfyCue.Table.al",
+        "status": "modified",
+        "key": "table/30100",
+        "type": "table",
+        "id": 30100,
+        "name": "Shpfy Cue",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "table/30100"
+      },
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Order Refunds/Pages/ShpfyRefund.Page.al",
+        "status": "modified",
+        "key": "page/30145",
+        "type": "page",
+        "id": 30145,
+        "name": "Shpfy Refund",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "page/30145"
+      },
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Order Refunds/Pages/ShpfyRefunds.Page.al",
+        "status": "modified",
+        "key": "page/30147",
+        "type": "page",
+        "id": 30147,
+        "name": "Shpfy Refunds",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "page/30147"
+      },
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Order Refunds/Tables/ShpfyRefundHeader.Table.al",
+        "status": "modified",
+        "key": "table/30142",
+        "type": "table",
+        "id": 30142,
+        "name": "Shpfy Refund Header",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "table/30142"
+      },
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Order Return Refund Processing/Codeunits/ShpfyCreateSalesDocRefund.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/30246",
+        "type": "codeunit",
+        "id": 30246,
+        "name": "Shpfy Create Sales Doc. Refund",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "codeunit/30246"
+      },
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Order Return Refund Processing/Codeunits/ShpfyRetRefProcCrMemo.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/30243",
+        "type": "codeunit",
+        "id": 30243,
+        "name": "Shpfy RetRefProc Cr.Memo",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "codeunit/30243"
+      },
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Order handling/Codeunits/ShpfyProcessOrders.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/30167",
+        "type": "codeunit",
+        "id": 30167,
+        "name": "Shpfy Process Orders",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "codeunit/30167"
+      },
+      {
+        "path": "src/Apps/W1/Shopify/App/src/Order handling/Reports/ShpfySyncOrdersfromShopify.Report.al",
+        "status": "modified",
+        "key": "report/30104",
+        "type": "report",
+        "id": 30104,
+        "name": "Shpfy Sync Orders from Shopify",
+        "app": "Shopify",
+        "cc": "w1",
+        "page": "report/30104"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "integration"
+  ],
+  "apps": [
+    "Shopify"
+  ]
+}

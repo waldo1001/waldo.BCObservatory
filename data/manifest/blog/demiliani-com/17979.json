@@ -1,0 +1,45 @@
+{
+  "id": "blog/demiliani-com/17979",
+  "pillar": "blog",
+  "source": "demiliani-com",
+  "tier": "community",
+  "title": "Model routing for LLMs with Azure OpenAI.",
+  "url": "https://demiliani.com/2026/12/28/model-routing-for-llms-with-azure-openai/",
+  "published_at": "2026-12-28T14:10:53.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-29T00:12:47.156Z"
+    },
+    "fetched": {
+      "at": "2026-12-29T00:13:13.147Z",
+      "path": "vault:posts/demiliani-com/17979.md",
+      "words": 2471
+    },
+    "extracted": {
+      "at": "2026-12-29T00:13:24.431Z",
+      "prompt": "extract-post@1",
+      "quotes": 3,
+      "trimmed": 0,
+      "cost_usd": 0.013858
+    },
+    "summarized": {
+      "at": "2026-12-29T00:13:24.433Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-29T00:13:24.434Z"
+    },
+    "published": {
+      "at": "2026-12-29T00:13:24.610Z",
+      "path": "content/posts/demiliani-com/17979.md"
+    }
+  },
+  "input_hash": "2026-12-28T14:10:53.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "90f59fcbf728f129fda496b1788baf4818e7c2d72b996d8a657218fdece46016"
+}

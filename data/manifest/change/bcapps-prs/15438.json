@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15438",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[main] bug 661264 - Refactor EET Management and Reporting: Round amounts and update business premises ID retrieval",
+  "url": "https://github.com/microsoft/BCApps/pull/15438",
+  "published_at": "2026-12-28T17:40:16Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-29T00:12:47.156Z"
+    },
+    "fetched": {
+      "at": "2026-12-29T00:13:15.277Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 5,
+      "objects": 5,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-29T00:13:22.989Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003945
+    },
+    "linked": {
+      "at": "2026-12-29T00:13:23.240Z",
+      "objects": 5,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-29T00:13:23.387Z",
+      "path": "content/changes/bcapps/15438.md"
+    }
+  },
+  "input_hash": "f9d4a5e43576fbba2e8f71a0d2d1788e3eb44aaa:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15438,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "f9d4a5e43576fbba2e8f71a0d2d1788e3eb44aaa",
+    "author": "DavidHolusa",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 661264 refactor eet management and reporting round amounts and update business premises id retrieval"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ced7c1c1b3e07ebe50a2c411fd4da0efa8f67b739c59a018e1e035cc7837efd1"
+}

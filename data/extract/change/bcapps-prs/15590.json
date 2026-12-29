@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15590",
+  "number": 15590,
+  "title": "[Shopify] Fix payment terms for company and invoice exports",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Fixed Shopify payment terms handling for company and invoice exports by preventing blank terms from matching unmapped terms, skipping exports with unsupported RECEIPT/FIXED mappings, and sharing payment-terms resolution logic between invoice validation and request generation.",
+  "key_points": [
+    "Blank customer payment terms no longer incorrectly match unmapped Shopify terms",
+    "Company exports with RECEIPT or FIXED payment terms are skipped before sending to Shopify",
+    "Payment-terms resolution logic consolidated between invoice validation and request generation",
+    "Skipped-record logging behavior reused for consistency",
+    "Regression test coverage added for all three bug fixes"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": "Skip customer-to-company/location exports whose mapped terms are RECEIPT or FIXED before sending contact, company, or location changes.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004509,
+    "changes_in_call": 1
+  }
+}

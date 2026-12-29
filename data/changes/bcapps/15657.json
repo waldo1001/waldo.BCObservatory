@@ -1,0 +1,39 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15657,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15657",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-28T17:27:42Z",
+  "merge_commit_sha": "f3ed8b77355bf61f80738fc717e6ce48bdde8ea8",
+  "author": "ChethanT",
+  "author_type": "User",
+  "labels": [
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Bug 666185: [Repair Item][Test coverage] Create Purchase Orders from a Sales Order with occupied Order Planning batches",
+  "body_hash": "01bb23540dfb7e13cfe10e5969408c2500911095d7dac10ac0f16c71c2823ad6",
+  "fixes_issues": [],
+  "work_items": [
+    666185
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 96,
+    "deletions": 0,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

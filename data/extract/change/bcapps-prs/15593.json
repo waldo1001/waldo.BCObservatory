@@ -1,0 +1,53 @@
+{
+  "item_id": "change/bcapps-prs/15593",
+  "number": 15593,
+  "title": "[Shopify] Preserve full product types and order names",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "The Shopify connector now preserves complete product types and order names instead of truncating them at 50 characters by adding new fields with longer capacity while maintaining backward compatibility through obsolete markers.",
+  "key_points": [
+    "Adds 250-character Full Product Type field and 100-character order-name fields for returns and refunds",
+    "Preserves existing 50-character fields as obsolete with CLEAN30/CLEANSCHEMA33 guards during transition",
+    "Updates import, export, item-category matching and pages to use the new replacement fields",
+    "Includes per-company upgrade logic to backfill existing values without changing audit timestamps",
+    "Provides regression tests for long product types, company names and category lookups"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [
+    {
+      "object": "Shpfy Order Header",
+      "member": "50-character product type and order name fields",
+      "replacement": "250-character Full Product Type field and 100-character order-name fields"
+    },
+    {
+      "object": "Shpfy Return Header",
+      "member": "50-character order name field",
+      "replacement": "100-character order-name field"
+    },
+    {
+      "object": "Shpfy Refund Header",
+      "member": "50-character order name field",
+      "replacement": "100-character order-name field"
+    },
+    {
+      "object": "Shpfy Product",
+      "member": "50-character product type field",
+      "replacement": "250-character Full Product Type field"
+    }
+  ],
+  "systems": [
+    "integration"
+  ],
+  "quote": "Stop silently truncating Shopify product types and imported order company names at 50 characters.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.010876,
+    "changes_in_call": 1
+  }
+}

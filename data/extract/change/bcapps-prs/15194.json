@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15194",
+  "number": 15194,
+  "title": "[Shopify] Use GPT-6 Chat for tax matching",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "The Shopify tax-jurisdiction matching agent now uses GPT-6 Chat instead of GPT-5.6 Ceres, upgrading the AI model for more accurate tax classification while maintaining all existing logic and processing.",
+  "key_points": [
+    "Shopify tax matching upgrades from GPT-5.6 Ceres to GPT-6 Chat deployment",
+    "Uses new GetGPT6ChatLatest() helper from System Application",
+    "Chat Completions flow, function calling, prompts, and result processing remain unchanged",
+    "Requires GPT-6 Chat deployment availability and System Application update",
+    "Existing tests (Shopify TMA Harms Test and Red Team XPIA Test) pass unchanged"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration",
+    "copilot"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004115,
+    "changes_in_call": 1
+  }
+}

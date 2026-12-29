@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15590",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Shopify] Fix payment terms for company and invoice exports",
+  "url": "https://github.com/microsoft/BCApps/pull/15590",
+  "published_at": "2026-12-28T14:56:09Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-29T00:12:47.156Z"
+    },
+    "fetched": {
+      "at": "2026-12-29T00:13:43.061Z",
+      "change_class": "code",
+      "files": 8,
+      "al": 5,
+      "objects": 5,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-29T00:13:49.905Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004509
+    },
+    "linked": {
+      "at": "2026-12-29T00:13:50.120Z",
+      "objects": 5,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-29T00:13:50.124Z",
+      "path": "content/changes/bcapps/15590.md"
+    }
+  },
+  "input_hash": "952ad8ccd107893e5eefe76e8c9341214ddd2ccd:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15590,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "952ad8ccd107893e5eefe76e8c9341214ddd2ccd",
+    "author": "onbuyuka",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "shopify fix payment terms for company and invoice exports"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "8aa6f538e6ed075bd841518d3da9aa17d884d5f87ac5d8f671a9476d27b7068e"
+}

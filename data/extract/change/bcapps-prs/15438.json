@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15438",
+  "number": 15438,
+  "title": "[main] bug 661264 - Refactor EET Management and Reporting: Round amounts and update business premises ID retrieval",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Czech localization EET entry preparation now rounds subsequent drawing/settlement amounts to whole units, populates descriptions from cash document payment purposes, and uses the business premises unit ID in reports and signature-code generation.",
+  "key_points": [
+    "Rounding of subsequent amounts applied consistently when creating EET entries from posted cash documents",
+    "EET entry descriptions fall back to cash document payment purpose when no applied document exists",
+    "Business premises unit ID used instead of business premises ID in reports and signature-code input",
+    "No schema or public API changes affecting extensions",
+    "Existing EET entries are not retroactively updated"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "Round subsequent drawing/settlement amounts to whole units when creating EET entries from posted cash documents",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003945,
+    "changes_in_call": 1
+  }
+}

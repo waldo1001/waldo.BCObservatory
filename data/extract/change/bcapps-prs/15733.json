@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15733",
+  "number": 15733,
+  "title": "[Shopify] Prevent Role Center delays from shipment cues",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "Shopify Activities page no longer delays Role Center loading when no shop is configured by skipping cue retrieval earlier, and a secondary key on Sales Shipment Header improves query performance for unprocessed and failed shipment counts.",
+  "key_points": [
+    "OnFindRecord now checks for shop existence before calculating FlowFields to avoid synchronous counting",
+    "Secondary key on Sales Shipment Header with Shopify fulfillment and order IDs enables efficient shipment counting",
+    "Disabled but configured shops continue to display their shipment backlog as before",
+    "Role Center loading performance improved when Shopify is not set up",
+    "Regression tests added for no-shop and disabled-shop scenarios"
+  ],
+  "change_kind": "performance",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00405,
+    "changes_in_call": 1
+  }
+}

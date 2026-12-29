@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15731",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[SOA] Revert item search setup reordering after platform fix (#15674)",
+  "url": "https://github.com/microsoft/BCApps/pull/15731",
+  "published_at": "2026-12-28T10:49:22Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-29T00:12:47.156Z"
+    },
+    "fetched": {
+      "at": "2026-12-29T00:14:30.090Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-29T00:14:35.326Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": false,
+      "cost_usd": 0.003809
+    },
+    "linked": {
+      "at": "2026-12-29T00:14:42.683Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-29T00:14:42.689Z",
+      "path": "content/changes/bcapps/15731.md"
+    }
+  },
+  "input_hash": "6a6e5706b6e64654bb11e1606c89ef881339915a:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15731,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "6a6e5706b6e64654bb11e1606c89ef881339915a",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "soa revert item search setup reordering after platform fix 15674"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "05578301e772966b2013101c06e9c437913f47b7e8bfae0e8e36978832bcbfcb"
+}

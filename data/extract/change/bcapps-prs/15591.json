@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15591",
+  "number": 15591,
+  "title": "[Shopify] Default shop URL from sign-up context",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "The Shop Card now defaults the Shopify Admin URL from the sign-up context when a new shop code is entered, as long as the URL field is blank and no other shop in the company uses that URL.",
+  "key_points": [
+    "Shop Card validates new shop codes and defaults the URL from sign-up context",
+    "Defaults only apply when the current URL is blank",
+    "Prevents defaulting if another shop already uses the same URL",
+    "Applies existing URL normalization and field validation logic",
+    "Added regression tests covering multiple defaulting scenarios"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003871,
+    "changes_in_call": 1
+  }
+}
