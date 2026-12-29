@@ -15,6 +15,6 @@ if user_exists; then
   pkill -KILL -u "$BCOBS_USER" 2>/dev/null || true
   sysadminctl -deleteUser "$BCOBS_USER" || true # the check below reports a user that is still there
 fi
-rm -rf "$BCOBS_HOME"
+rm -rf "$BCOBS_HOME" "$DAEMON_LOGS"
 if user_exists; then die "user $BCOBS_USER is still there"; fi
 ok "removed"

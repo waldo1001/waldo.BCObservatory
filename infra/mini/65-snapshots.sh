@@ -8,14 +8,16 @@ source "$(dirname "$0")/lib.sh"
 need_root
 file="$HERE/code-snapshots.tgz"
 cache="$OBS_DIR/cache"
-list() { local m; for m in "$cache"/code-snapshots/code/*/w1/manifest.json; do ok "$(/usr/bin/jq -r '"BC\(.major) \(.objects) objects, commit \(.commit[0:12]), extractor \(.extractor)"' "$m")"; done; }
+list() { local m; for m in "$cache"/code-snapshots/code/*/w1/manifest.json; do ok "$(as_bcobs /usr/bin/jq -r '"BC\(.major) \(.objects) objects, commit \(.commit[0:12]), extractor \(.extractor)"' "$m")"; done; }
 case "${1:-}" in
   export)
     [[ -d "$cache/code-snapshots" ]] || die "no $cache/code-snapshots"
     gate "pack $cache/code-snapshots into $file (read-only on the cache)" "$@"
     list
     umask 077
-    tar -C "$cache" -czf "$file" code-snapshots
+    # packed by bcobs, who can only read its own files; root only writes the result
+    rm -f "$file"
+    as_bcobs tar -C "$cache" -czf - code-snapshots > "$file"
     chown "${SUDO_USER:-root}" "$file"
     ok "$(du -h "$file" | cut -f1) in $file" ;;
   import)

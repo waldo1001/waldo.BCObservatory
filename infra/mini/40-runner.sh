@@ -29,16 +29,16 @@ pkg="actions-runner-osx-arm64-$ver.tar.gz"
 url="https://github.com/actions/runner/releases/download/v$ver/$pkg"
 expected="$(curl -fsSL "https://api.github.com/repos/actions/runner/releases/tags/v$ver" | "$NODE" -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const m=JSON.parse(s).body.match(/BEGIN SHA osx-arm64 -->([0-9a-f]{64})/);console.log(m?m[1]:"")})')"
 [[ -n "$expected" ]] || die "no published sha256 for $pkg"
-install -d -o "$BCOBS_USER" -g staff -m 700 "$RUNNER_DIR"
+as_bcobs /bin/bash -c 'mkdir -p "$1" && chmod 700 "$1"' _ "$RUNNER_DIR"
 as_bcobs bash -c "cd '$RUNNER_DIR' && curl -fsSLo '$pkg' '$url' && echo '$expected  $pkg' | shasum -a 256 -c - && tar xzf '$pkg' && rm '$pkg'"
 ok "runner $ver downloaded, sha256 verified"
 # the runner reads any config.sh option from ACTIONS_RUNNER_INPUT_<NAME>, so the token stays out of the process list
 ACTIONS_RUNNER_INPUT_TOKEN="$token" sudo -u "$BCOBS_USER" -H --preserve-env=ACTIONS_RUNNER_INPUT_TOKEN \
   bash -c 'export PATH="$1"; cd "$2" && ./config.sh --unattended --url "$3" --name "$4" --labels "$5" --work _work' \
-  register "$BCOBS_PATH" "$RUNNER_DIR" "$REPO_URL" "$name" "$label"
+  register "$BCOBS_PATH" "$RUNNER_DIR" "$REPO_URL" "$name" "$label" \
+  || die "config.sh failed. If it says the runner already exists: GitHub knows $name but this Mini has no registration; run move.sh undo, then setup"
 unset token
 [[ -f "$RUNNER_DIR/.runner" ]] || die "config.sh did not register $name"
-echo "$BCOBS_PATH" > "$RUNNER_DIR/.path"
-printf 'LANG=en_US.UTF-8\nTZ=Europe/Brussels\n' > "$RUNNER_DIR/.env"
-chown "$BCOBS_USER":staff "$RUNNER_DIR/.path" "$RUNNER_DIR/.env"
+echo "$BCOBS_PATH" | bcobs_write "$RUNNER_DIR/.path"
+printf 'LANG=en_US.UTF-8\nTZ=Europe/Brussels\n' | bcobs_write "$RUNNER_DIR/.env"
 ok "registered $name ($label); start it with 50-daemon.sh"

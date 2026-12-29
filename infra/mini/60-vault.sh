@@ -10,7 +10,7 @@ if [[ -d "$vault/.git" ]]; then
   as_bcobs git -C "$vault" pull -q --ff-only
   ok "vault up to date at $(as_bcobs git -C "$vault" log -1 --format='%h %cI')"
 else
-  rmdir "$vault" 2>/dev/null || true
+  as_bcobs rmdir "$vault" 2>/dev/null || true
   as_bcobs git clone -q "$VAULT_SSH" "$vault"
   ok "vault cloned"
 fi

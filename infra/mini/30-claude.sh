@@ -10,11 +10,12 @@ gate "install claude $ver for $BCOBS_USER and write $ENV_FILE (0600)" "$@"
 
 have="$(as_bcobs bash -c 'command -v claude >/dev/null && claude --version 2>/dev/null | cut -d" " -f1' || true)"
 if [[ "$have" == "$ver" ]]; then ok "claude $ver already installed"; else
-  as_bcobs bash -c "curl -fsSL https://claude.ai/install.sh | bash -s $ver" >/dev/null
+  as_bcobs bash -o pipefail -c "curl -fsSL https://claude.ai/install.sh | bash -s $ver" >/dev/null || die "the Claude Code installer failed"
+  [[ "$(as_bcobs claude --version 2>/dev/null | cut -d" " -f1)" == "$ver" ]] || die "claude $ver is not installed"
   ok "claude $(as_bcobs claude --version 2>/dev/null)"
 fi
 
-existing() { [[ -f "$ENV_FILE" ]] && grep -E "^$1=" "$ENV_FILE" | head -1 | cut -d= -f2- || true; }
+existing() { as_bcobs test -f "$ENV_FILE" && as_bcobs grep -E "^$1=" "$ENV_FILE" | head -1 | cut -d= -f2- || true; }
 # Claude OAuth tokens are one ~108-character word. Terminal copies often wrap them over two lines, which once split a
 # token across both prompts. So: strip whitespace, keep reading continuation lines of the same paste until the token
 # is long enough, and validate before anything is written.
@@ -41,20 +42,17 @@ if [[ -z "$usage" ]]; then
   if [[ -n "$usage" ]] && ! valid_token "$usage"; then warn "dropping an invalid stored BCOBS_USAGE_OAUTH_TOKEN"; usage=""; fi
 fi
 
-umask 077
-tmp="$(mktemp "$ENV_DIR/.env.XXXXXX")"
 {
   echo "# BC Observatory runtime env. Read only by infra/mini/run-nightly.sh. Never commit, never print."
   echo "CLAUDE_CODE_OAUTH_TOKEN=$tok"
-  [[ -n "$usage" ]] && echo "BCOBS_USAGE_OAUTH_TOKEN=$usage"
+  if [[ -n "$usage" ]]; then echo "BCOBS_USAGE_OAUTH_TOKEN=$usage"; fi
   echo "BCOBS_VAULT_DIR=$OBS_DIR/vault"
   echo "BCOBS_CACHE_DIR=$OBS_DIR/cache"
   echo "TZ=Europe/Brussels"
   echo "DISABLE_AUTOUPDATER=1"
   echo "PATH=$BCOBS_PATH"
-} > "$tmp"
+} | bcobs_write "$ENV_FILE"
 unset tok usage
-chown "$BCOBS_USER":staff "$tmp"; chmod 600 "$tmp"; mv "$tmp" "$ENV_FILE"
 grep -q '^ANTHROPIC_API_KEY' "$ENV_FILE" && die "ANTHROPIC_API_KEY must never be set"
 for rc in .zshrc .zprofile .bashrc .profile; do
   [[ -f "$BCOBS_HOME/$rc" ]] && grep -q 'ANTHROPIC_API_KEY' "$BCOBS_HOME/$rc" && die "ANTHROPIC_API_KEY found in $rc"

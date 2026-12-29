@@ -5,12 +5,14 @@
 #   setup-new.sh second                    vault, snapshots, end-to-end check
 source "$(dirname "$0")/lib.sh"
 need_root
+[[ "$(scutil --get LocalHostName)" != waldoMacMini1 ]] || die "refused on waldoMacMini1: it has a runner already"
 run() { say "$1"; /bin/bash "$HERE/$1" "${@:2}"; }
 case "${1:-}" in
   first)
     [[ $# -eq 3 && "$3" != bcobs ]] || die "usage: setup-new.sh first <runner> <waiting label, not bcobs>"
     run 20-worker-user.sh --yes
-    install -o "${SUDO_USER:?run with sudo}" -g staff -m 644 "$BCOBS_HOME/.ssh/bcobs_vault.pub" "$HERE/bcobs_vault.pub"
+    as_bcobs cat "$BCOBS_HOME/.ssh/bcobs_vault.pub" > "$HERE/bcobs_vault.pub"
+    chown "${SUDO_USER:?run with sudo}" "$HERE/bcobs_vault.pub"
     run 30-claude.sh --yes
     run 35-tools.sh --yes
     run 40-runner.sh --name "$2" --label "$3" --yes
