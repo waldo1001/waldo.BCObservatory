@@ -1,0 +1,626 @@
+{
+  "video_id": "rTI5doKYr1M",
+  "item_id": "video/yt-hougaard/rTI5doKYr1M",
+  "title": "Dear Microsoft, all I want for Business Central is this :)",
+  "duration_s": 1709,
+  "systems": [
+    "administration",
+    "integration",
+    "platform"
+  ],
+  "topics": [
+    "ui refresh",
+    "notifications",
+    "control add-ins",
+    "user management",
+    "tenant transfer",
+    "copilot events",
+    "security filtering",
+    "bank integration",
+    "config packages",
+    "marketplace apps",
+    "intercompany",
+    "object naming"
+  ],
+  "chapters": [
+    {
+      "title": "Introduction and BC Ideas feedback",
+      "t_start": 0,
+      "t_end": 119.6
+    },
+    {
+      "title": "UI refresh and visual inconsistency wishes",
+      "t_start": 119.6,
+      "t_end": 195.5
+    },
+    {
+      "title": "Notification system and bell icon improvements",
+      "t_start": 195.5,
+      "t_end": 293.8
+    },
+    {
+      "title": "Control add-ins and document creation features",
+      "t_start": 293.8,
+      "t_end": 362.3
+    },
+    {
+      "title": "User management and tenant transfer issues",
+      "t_start": 362.3,
+      "t_end": 492
+    },
+    {
+      "title": "Marketplace app experience and installation bugs",
+      "t_start": 492,
+      "t_end": 637.4
+    },
+    {
+      "title": "AI, copilot events, and security filtering",
+      "t_start": 637.4,
+      "t_end": 753.1
+    },
+    {
+      "title": "Bank integration and config packages",
+      "t_start": 753.1,
+      "t_end": 897.5
+    },
+    {
+      "title": "Config packages performance analysis",
+      "t_start": 897.5,
+      "t_end": 1029.5
+    },
+    {
+      "title": "Intercompany functionality",
+      "t_start": 1029.5,
+      "t_end": 1127.1
+    },
+    {
+      "title": "Object naming and application areas limitations",
+      "t_start": 1127.1,
+      "t_end": 1368.5
+    },
+    {
+      "title": "AL actions and promoted areas",
+      "t_start": 1368.5,
+      "t_end": 1479.3
+    },
+    {
+      "title": "Report extensions and mobile client experience",
+      "t_start": 1479.3,
+      "t_end": 1709
+    }
+  ],
+  "features": [
+    {
+      "name": "BC Ideas platform",
+      "description": "The idea collection platform for Business Central has issues with backlog management, with items under review for seven to eight years and unclear status tracking.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 60.1,
+      "t_end": 106.2,
+      "is_demoed": false,
+      "caveats": [
+        "has grown too large and difficult to manage",
+        "contains items marked as delivered but still under review"
+      ],
+      "tags": [
+        "feedback platform",
+        "issue tracking"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "UI refresh",
+      "description": "Business Central's user interface has remained visually unchanged for a long time with inconsistent styling, such as animation in the marketing text box but not elsewhere.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 131.2,
+      "t_end": 182.2,
+      "is_demoed": true,
+      "caveats": [
+        "some areas have inconsistent styling",
+        "contains dated UI patterns"
+      ],
+      "tags": [
+        "ui modernization",
+        "visual design",
+        "consistency"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Notification system",
+      "description": "The bell notification icon in the top bar is not integrated with the application notification system, limiting its usefulness as a unified notification mechanism.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 195.5,
+      "t_end": 281.6,
+      "is_demoed": true,
+      "caveats": [
+        "top bar is partial Business Central, partial Office",
+        "notifications typically show as annoying messages"
+      ],
+      "tags": [
+        "notifications",
+        "ui integration"
+      ],
+      "system": "platform"
+    },
+    {
+      "name": "Control add-ins improvements",
+      "description": "Control add-ins have shortcomings in their current implementation and are increasingly used for UI improvements, making better control add-in functionality a high priority.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 323.1,
+      "t_end": 362.3,
+      "is_demoed": false,
+      "caveats": [
+        "shortcomings in current implementation",
+        "referenced in separate video"
+      ],
+      "tags": [
+        "control add-ins",
+        "extensibility",
+        "ui"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "User security ID reassignment",
+      "description": "When tenants are transferred to another Microsoft Entra instance, users get new security IDs, breaking approvals and other processes despite being the same person.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 385.1,
+      "t_end": 480.5,
+      "is_demoed": true,
+      "caveats": [
+        "tenant transfer capability exists but causes user identity issues",
+        "audit trails remain intact but technical identity breaks"
+      ],
+      "tags": [
+        "user management",
+        "tenant transfer",
+        "security"
+      ],
+      "system": "administration"
+    },
+    {
+      "name": "Environment transfer between tenants",
+      "description": "Capability to transfer environments from one tenant to another has been delivered, allowing users to perform this operation themselves.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 385.1,
+      "t_end": 410.4,
+      "is_demoed": false,
+      "caveats": [
+        "causes user identity reassignment issues"
+      ],
+      "tags": [
+        "tenant management",
+        "environment management"
+      ],
+      "system": "administration"
+    },
+    {
+      "name": "Microsoft Marketplace app page",
+      "description": "The app marketplace page provides only bare minimum functionality and has slow refresh behavior, lacking visual enhancements like app logos and tiles.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 492,
+      "t_end": 579.3,
+      "is_demoed": true,
+      "caveats": [
+        "page refresh is slow and annoying",
+        "minimal visual design"
+      ],
+      "tags": [
+        "marketplace",
+        "app discovery",
+        "ui"
+      ],
+      "system": "integration"
+    },
+    {
+      "name": "App installation bug",
+      "description": "When installing apps, users end up back on the install page even after the installation completes, unless a specific version of assisted setup is assigned. This bug has persisted for four to five years.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 589.9,
+      "t_end": 637.4,
+      "is_demoed": true,
+      "caveats": [
+        "long-standing bug affecting user experience"
+      ],
+      "tags": [
+        "app installation",
+        "bug",
+        "assisted setup"
+      ],
+      "system": "integration"
+    },
+    {
+      "name": "Copilot event hooks for security filtering",
+      "description": "Copilot and AI functionality shortcuts AL event subscription mechanisms, preventing advanced security filters from being applied to copilot-driven data access.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 649,
+      "t_end": 742.3,
+      "is_demoed": false,
+      "caveats": [
+        "third-party security products cannot hook into copilot processes",
+        "workaround with fixed security filters is impractical"
+      ],
+      "tags": [
+        "copilot",
+        "security",
+        "events",
+        "extensibility"
+      ],
+      "system": "copilot"
+    },
+    {
+      "name": "Bank integration",
+      "description": "Core ERP functionality allowing financial institutions to connect with Business Central. Business Central lacks proper bank integration for Canadian banks. Yodlee integration does not work reliably with Canadian bank two-factor authentication.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 758,
+      "t_end": 858.1,
+      "is_demoed": false,
+      "caveats": [
+        "Yodlee integration is unreliable for Canadian implementation",
+        "Microsoft could help enable third-party implementations",
+        "seen as core ERP functionality gap"
+      ],
+      "tags": [
+        "bank integration",
+        "localization",
+        "canada",
+        "erp",
+        "missing feature"
+      ],
+      "system": "finance"
+    },
+    {
+      "name": "Config packages",
+      "description": "Configuration packages remain one of the most used data import export functionalities in Business Central despite significant limitations. Speaker notes poor performance, clunky UI, but widespread usage thousands of times daily worldwide. Hundreds of AppSource alternatives exist because of limitations.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 858.1,
+      "t_end": 1029.5,
+      "is_demoed": true,
+      "caveats": [
+        "has weirdness and limitations including exclude config tables options",
+        "Terrible performance",
+        "Clunky UI",
+        "Contains legacy rapid start functionality no longer needed",
+        "Hundreds of third-party tools exist to replace it"
+      ],
+      "tags": [
+        "data import",
+        "data export",
+        "configuration",
+        "performance",
+        "legacy"
+      ],
+      "system": "integration"
+    },
+    {
+      "name": "Intercompany functionality",
+      "description": "Multi-company operations within Business Central. Primary use case is one person operating multiple companies. Has been improved in recent versions but remains clunky in usability.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1029.5,
+      "t_end": 1127.1,
+      "is_demoed": false,
+      "caveats": [
+        "Many clunky elements remain",
+        "Third-party apps on AppSource provide workarounds"
+      ],
+      "tags": [
+        "intercompany",
+        "multi-company",
+        "usability"
+      ],
+      "system": "finance"
+    },
+    {
+      "name": "Object naming length limitations",
+      "description": "AL object names limited to 30 characters maximum. Speaker questions why this limitation persists when SQL Server removed it decades ago, suggesting 128-character limit is now standard.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1148.4,
+      "t_end": 1220.1,
+      "is_demoed": true,
+      "caveats": [
+        "Limitation remains despite namespaces"
+      ],
+      "tags": [
+        "object naming",
+        "al development",
+        "legacy limitation"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Application areas",
+      "description": "AL feature controlling which fields display on screens, originating from early 2000s merger of Damgaard and Navision to create C5 lightweight version. Now has limited value with central and premium licensing tiers.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1220.1,
+      "t_end": 1368.5,
+      "is_demoed": true,
+      "caveats": [
+        "Affects tooltip intelligence",
+        "Outdated concept with modern licensing tiers"
+      ],
+      "tags": [
+        "application areas",
+        "al development",
+        "field visibility",
+        "legacy"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "AL actions and promoted areas",
+      "description": "AL action design pattern requiring actions to be created then promoted separately. Speaker suggests it would be cleaner to allow direct insertion of actions into promoted areas instead of using action references.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1368.5,
+      "t_end": 1479.3,
+      "is_demoed": true,
+      "caveats": [
+        "Current implementation feels clunky",
+        "Current workaround with subgroups is ugly"
+      ],
+      "tags": [
+        "al actions",
+        "promoted areas",
+        "menu design"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Report extensions",
+      "description": "AL report extension objects used to extend existing reports. Limited by lack of events and triggers for accessing temporary tables used by some system reports. Cannot access temporary tables or use events and triggers in reports built with certain patterns, limiting extensibility.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1479.3,
+      "t_end": 1625.7,
+      "is_demoed": true,
+      "caveats": [
+        "No events or triggers for temporary tables",
+        "Some reports use anti-pattern temporary caching"
+      ],
+      "tags": [
+        "report extensions",
+        "al development",
+        "temporary tables",
+        "events",
+        "extensibility"
+      ],
+      "system": "development"
+    },
+    {
+      "name": "Mobile phone client",
+      "description": "Mobile client for Business Central with inconsistent quality - works well in some scenarios but poorly in others. Limited adoption. Has significant limitations and poor usability in many scenarios, requiring expensive hardware workarounds to be productive.",
+      "status": "unclear",
+      "status_evidence_t": null,
+      "status_evidence_quote": null,
+      "status_evidence_verified": false,
+      "t_start": 1625.7,
+      "t_end": 1697.5,
+      "is_demoed": false,
+      "caveats": [
+        "Poor adoption due to quality issues",
+        "Microsoft argues nobody uses it",
+        "Not suitable for productive work without premium hardware"
+      ],
+      "tags": [
+        "mobile client",
+        "phone client",
+        "user experience",
+        "mobile"
+      ],
+      "system": "platform"
+    }
+  ],
+  "objects": [
+    {
+      "type": "table",
+      "name": "user table",
+      "t": 374
+    },
+    {
+      "type": "page",
+      "name": "customer card",
+      "t": 1306.9
+    },
+    {
+      "type": "report",
+      "name": "sales invoice pre-printed",
+      "t": 1507.2
+    },
+    {
+      "type": "other",
+      "name": "report extension",
+      "t": 1565.8
+    }
+  ],
+  "presenters": [
+    {
+      "name": "Erik",
+      "confidence": "high"
+    },
+    {
+      "name": "Eric",
+      "confidence": "high"
+    }
+  ],
+  "quotes": [
+    {
+      "t": 75.6,
+      "text": "there's stuff that has been under review for seven or eight years in there. There is stuff that has been delivered but is marked",
+      "why_it_matters": "Shows that the BC Ideas platform has significant backlog management issues with unclear status tracking affecting feature requests.",
+      "check": "exact"
+    },
+    {
+      "t": 145.7,
+      "text": "BC looks the way BC have been looking for a long time. It's the same colors, it's the same font more or less.",
+      "why_it_matters": "Identifies visual stagnation in Business Central's UI that has not evolved substantially over years.",
+      "check": "exact"
+    },
+    {
+      "t": 206.2,
+      "text": "There's no way for for me to send something up there from AL. Uh there's no way to uh to we have notifications in",
+      "why_it_matters": "Demonstrates that the notification bell is not integrated with AL extensibility, limiting developer and system integration capabilities.",
+      "check": "exact"
+    },
+    {
+      "t": 338.4,
+      "text": "control add-ins are used more and more and there's a lot of shortcomings in the current implementation of control add-ins",
+      "why_it_matters": "Indicates that control add-ins are critical for modern UI but have implementation gaps that need addressing.",
+      "check": "exact"
+    },
+    {
+      "t": 385.1,
+      "text": "we now have the ability to transfer environment from one tenant to another great we can do it ourselves that is",
+      "why_it_matters": "Confirms that self-service environment transfer capability has been delivered as a requested feature.",
+      "check": "fuzzy"
+    },
+    {
+      "t": 624.9,
+      "text": "and that app that bug has been there for five four years at least so now that",
+      "why_it_matters": "Highlights a long-standing installation bug that has persisted despite other improvements and suggests AI resources should address technical debt.",
+      "check": "fuzzy"
+    },
+    {
+      "t": 693.9,
+      "text": "some of the copilot functionality kind of shortcuts all that. Uh so there's no way for us to interject and say, huh, you know",
+      "why_it_matters": "Shows that copilot bypasses security event hooks, preventing third-party security products from applying advanced filtering.",
+      "check": "exact"
+    },
+    {
+      "t": 803.6,
+      "text": "from a competitive perspective there are certain features that are expected of an erp system uh",
+      "why_it_matters": "Establishes bank integration as critical missing functionality for 2027 ERP systems",
+      "check": "fuzzy"
+    },
+    {
+      "t": 871.6,
+      "text": "One of the most, if not the most used data import export functionality of Business Central are still config packages",
+      "why_it_matters": "Contradicts potential dismissal of config packages; they remain central to daily operations despite limitations",
+      "check": "exact"
+    },
+    {
+      "t": 974.3,
+      "text": "config packages have terrible performance. They have a clunky UI. Uh and they're used so much",
+      "why_it_matters": "Documents specific performance and usability problems despite widespread critical usage",
+      "check": "exact"
+    },
+    {
+      "t": 1057.9,
+      "text": "the primary use case for intercompany is one person operating multiple companies",
+      "why_it_matters": "Clarifies design focus for intercompany feature improvements",
+      "check": "exact"
+    },
+    {
+      "t": 1171,
+      "text": "Why can an object not be more than 30 characters long? That feels like we're stuck in the uh in in the 90s",
+      "why_it_matters": "Questions obsolete technical limitation affecting developer productivity",
+      "check": "exact"
+    },
+    {
+      "t": 1334.4,
+      "text": "an essential customer and a premium customer is basically the same",
+      "why_it_matters": "Explains why application areas concept no longer serves intended differentiation purpose",
+      "check": "exact"
+    },
+    {
+      "t": 1565.8,
+      "text": "if we want to extend this report with functionality, we cannot use the report extension object because there are no events",
+      "why_it_matters": "Demonstrates a fundamental limitation in report extensibility that prevents developers from using the standard extension approach.",
+      "check": "exact"
+    },
+    {
+      "t": 1636.4,
+      "text": "the phone client is good in some cases, is super bad in other cases",
+      "why_it_matters": "Characterizes the inconsistent quality of the phone client across different use cases.",
+      "check": "exact"
+    },
+    {
+      "t": 1663.1,
+      "text": "And and and then Microsoft say, but nobody uses it. No, you know why?",
+      "why_it_matters": "This is Microsoft's stated reason for not investing in the phone client, which the speaker disputes.",
+      "check": "exact"
+    }
+  ],
+  "disclaimers": [
+    {
+      "t": 843.5,
+      "kind": "other",
+      "text": "if you don't want to do it, Microsoft, help somebody else do it perhaps"
+    }
+  ],
+  "checks": {
+    "quotes_kept": 17,
+    "quotes_dropped": 2,
+    "evidence_verified": 0,
+    "evidence_unverified": 13
+  },
+  "windows": 3,
+  "prompt_version": 1,
+  "llm": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.028551
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.025889000000000002
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.00851
+    },
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "cached": false,
+      "cost_usd": 0.043077
+    }
+  ]
+}

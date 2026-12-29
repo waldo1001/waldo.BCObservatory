@@ -1,0 +1,28 @@
+{
+  "video_id": "rTI5doKYr1M",
+  "item_id": "video/yt-hougaard/rTI5doKYr1M",
+  "summary": "Erik's personal end-of-year wishlist for Business Central: a UI refresh, a useful notification bell, better control add-ins, keeping user identity after a tenant transfer, a better Marketplace apps page, Copilot events for security filtering, Canadian bank integration, faster config packages, easier intercompany, longer AL object names, dropping application areas, cleaner promoted actions, report extension access to temp tables, and a better phone client. It is opinion, not a feature announcement.",
+  "overview": "Erik Hougaard goes through a list of changes he would like Microsoft to make to Business Central. He starts with the BC Ideas platform, where some items have been under review for seven or eight years and some delivered items are still marked as under review. He then covers the visual look of the client, the bell icon not being tied to the application notification system, and shortcomings in control add-ins.\n\nHe then moves to administration and platform topics. These include new security IDs for users after an environment is transferred to another tenant, a long-standing app installation bug, Copilot bypassing AL event subscriptions so security filters cannot apply, and missing bank integration for Canadian banks. The last part covers config packages (poor performance and a clunky UI), intercompany, the 30-character AL object name limit, application areas, AL actions and promoted areas, report extensions that cannot reach temporary tables, and an inconsistent phone client.",
+  "key_points": [
+    "After an environment transfer to another tenant (now possible without Microsoft), users get new security IDs. Approvals and other processes break even though it is the same person, while audit trails stay intact.",
+    "Copilot functionality bypasses AL event subscriptions. Third-party security products cannot add advanced security filters to Copilot data access, and fixed security filters are not a practical workaround.",
+    "The bell icon in the top bar is not connected to the application notification system, and AL cannot send anything to it.",
+    "Config packages are still among the most used import/export tools in Business Central, but they perform poorly and have a clunky UI. They also carry legacy rapid start functionality, and hundreds of AppSource alternatives exist.",
+    "AL object names are limited to 30 characters. Report extensions cannot reach temporary tables used by some system reports, because those reports offer no events or triggers.",
+    "The app installation bug, where users land back on the install page unless a specific assisted setup version is assigned, has existed for four to five years.",
+    "Yodlee bank integration does not work reliably with Canadian bank two-factor authentication. The speaker asks Microsoft to enable third-party implementations if it will not build this itself."
+  ],
+  "audience": [
+    "developer",
+    "functional consultant",
+    "administrator",
+    "partner"
+  ],
+  "extraction_hash": "9ff97c75ccb018534225e2abeaaa266fc86b7889f7aa6d3136bab8075bd2ec10",
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-sonnet-5-5",
+    "cached": false,
+    "cost_usd": 0.028480000000000002
+  }
+}

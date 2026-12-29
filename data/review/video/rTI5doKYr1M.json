@@ -1,0 +1,31 @@
+{
+  "video_id": "rTI5doKYr1M",
+  "item_id": "video/yt-hougaard/rTI5doKYr1M",
+  "flags": [],
+  "verdict": "fix",
+  "issues": [
+    "The summary used the surname 'Hougaard', which is not in the transcript (the speaker only says 'I'm Erik'). I rewrote the summary without it and added the mobile client and application areas wishes.",
+    "The quote at 1578.7 is not verbatim: the transcript reads 'There are no uh there are no triggers...'. The 1565.8 quote already covers the point, so I dropped it.",
+    "The quote at 1649.5 is a sentence fragment that says nothing useful. I replaced it with the 'nobody uses it' argument from 1663.1.",
+    "The transcript says outright that environment transfer between tenants was delivered years ago. I set that feature to ga, with evidence at 396.7.",
+    "The quote at 624.9 runs across a '[clears throat]' caption marker. It is otherwise verbatim, so I kept it.",
+    "The other quotes, features, key points and chapters match the transcript. Apart from environment transfer, these are wishes, so unclear is the right status for them."
+  ],
+  "input_hash": "6e81bca575203f78e2295b432c4b6fd95f3adbe6af1ea069bd73cd94a84bccf6",
+  "by": "opus",
+  "at": "2026-12-29T00:16:45.127Z",
+  "applied": [
+    "dropped 2 quote(s)",
+    "quote at 1663s",
+    "summary rewritten"
+  ],
+  "rejected_edits": [
+    "status Environment transfer between tenants -> ga: evidence not verbatim or does not state the status"
+  ],
+  "prompt_version": 2,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.163152
+  }
+}
