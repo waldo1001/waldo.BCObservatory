@@ -39,6 +39,9 @@ setup() {
   [[ "$active" == 0 ]] || stop "a nightly is running or queued; try again when it is finished"
   mode="$(ssh "$NEW" stat -f %Lp /Users/waldo)"
   [[ "$mode" == 700 ]] || stop "/Users/waldo on $NEW_HOST is mode $mode, expected 700"
+  ssh "$NEW" "test -x /opt/homebrew/opt/node@22/bin/node && test -x /opt/homebrew/bin/uv" \
+    || stop "node@22 or uv is missing on $NEW_HOST: run 'brew install node@22 uv' there first"
+  [[ "$(ssh "$NEW" fdesetup status)" == *"Off"* ]] || stop "FileVault is on on $NEW_HOST: it would not come back by itself after a power cut"
   copy_scripts "$NEW"
 
   if ssh "$NEW" "test -f $dir/code-snapshots.tgz"; then say "Snapshots are already on $NEW_HOST"; else
