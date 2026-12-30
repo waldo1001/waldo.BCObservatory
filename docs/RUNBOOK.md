@@ -60,7 +60,7 @@ infra/mini/80-verify.sh           # end-to-end self-check
 
 Two Minis can each hold a runner; the one with the label `bcobs` gets the jobs. `infra/mini/move.sh setup` sets up
 `waldoMacMini2` (`macmini2-bcobs`) with the waiting label `bcobs-new` and leaves `waldoMacMini1` (`macmini-bcobs`)
-alone. `infra/mini/move.sh undo` removes it again, and refuses while it has the label `bcobs`.
+alone. The jobs run on `macmini2-bcobs` since 2026-12-30; `macmini-bcobs` is the spare. `infra/mini/move.sh undo` removes it again, and refuses while it has the label `bcobs`.
 
 The nightly pushes its vault checkout but never pulls it. So **before every switch, in either direction**, bring the
 vault on the Mini that takes over up to date, after the last nightly and before the next one; a stale vault makes the
@@ -306,7 +306,7 @@ after a change in the portal, put the placeholder back and commit it here.
 ## Recovery
 
 - Nightly aborted mid-run: the next run validates and commits the partial tree first ("recover partial run").
-- Runner offline: `ssh mac-mini 'sudo launchctl kickstart -k system/com.bcobservatory.runner'`.
+- Runner offline: `ssh -t mac-mini2 'sudo launchctl kickstart -k system/com.bcobservatory.runner'`.
 - Budget guard says `unavailable`: the run continues in `reduced` mode (half quotas). Check the usage token in the
   env file; see `docs/PLAN.md` section 4.5.
 - A community author asks for removal: set `enabled: false` (or delete the entry) in `sources.yaml`; the next nightly

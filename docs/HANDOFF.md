@@ -721,6 +721,8 @@ Deliberate deviations from PLAN, all small:
   runs `reduced`. M0 makes zero LLM calls, so the usage token can wait for M1.
 - Astro 7 needs Node >= 22.12. This laptop defaults to Node 20 (pipeline is fine on 20); build the site with
   `~/.nvm/versions/node/v22.23.1/bin` on PATH.
+- Since 2026-12-30 the runner with the jobs is on `waldoMacMini2` (`ssh mac-mini2`, M5 Pro/64 GB, D137); the next
+  lines describe the first Mini, now the spare.
 - Mac Mini: `ssh mac-mini` (over Tailscale, user waldo), M4/24 GB, macOS 26.5, never sleeps. Has node 22
   at `/opt/homebrew/opt/node@22/bin` (keg-only; not on PATH in non-login shells), pm2, brew, git, gh (expired login),
   the Jarvis runner `~/actions-runner-jarvis` (labels `self-hosted,macmini`). Still missing until the gated steps run: `claude`, yt-dlp, deno for `bcobs` (uv is installed; ffmpeg is not needed).
