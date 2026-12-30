@@ -18,26 +18,30 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
+          # Prints the problem, or nothing (tests/unit/runner-health.test.ts runs this filter). Only a real nightly
+          # proves health. Successful runs that prove nothing are dropped: the 06, 12 and 18 UTC schedules, which stop
+          # at once outside catch-up (D41), derives after a push (D81) and short manual runs. Their failures do count.
+          # A waiting run only counts while no other run is busy: they share one concurrency group.
+          FILTER: |
+            def age: ($now - fromdateiso8601) / 60 | floor;
+            def proves_nothing: .conclusion == "success" and (
+              (.event == "schedule" and (.createdAt[11:13] | tonumber) >= 6) or .event == "push"
+              or (.event == "workflow_dispatch" and (.updatedAt | fromdateiso8601) - (.createdAt | fromdateiso8601) < 600));
+            ([.[] | select(.status == "completed" and (proves_nothing | not))] | sort_by(.updatedAt) | reverse) as $ended
+            | ([.[] | select(.status != "completed")] | sort_by(.createdAt)) as $open
+            | ([$ended[] | select(.conclusion == "success")][0]) as $ok
+            | if ($open | length) > 0 and all($open[]; .status != "in_progress") and ($open[0].createdAt | age) > 60 then
+                "The nightly has been queued for \($open[0].createdAt | age) minutes: the bcobs runner on the Mac Mini looks offline. \($open[0].url)"
+              elif ($ended | length) > 0 and $ended[0].conclusion != "success" then
+                "The last nightly ended with \u0027\($ended[0].conclusion)\u0027: \($ended[0].url)"
+              elif $ok != null and ($ok.updatedAt | age) > 36 * 60 then
+                "No successful nightly for \($ok.updatedAt | age / 60 | floor) hours. Last one: \($ok.url)"
+              else empty end
         run: |
           set -euo pipefail
-          runs=$(gh run list --repo "$REPO" --workflow nightly.yml --limit 10 --json status,conclusion,createdAt,url)
+          runs=$(gh run list --repo "$REPO" --workflow nightly.yml --limit 60 --json event,status,conclusion,createdAt,updatedAt,url)
           if [ "$(jq length <<<"$runs")" -eq 0 ]; then echo "no nightly runs yet (setup not finished)"; exit 0; fi
-          now=$(date +%s)
-          status=$(jq -r '.[0].status' <<<"$runs"); conclusion=$(jq -r '.[0].conclusion' <<<"$runs")
-          url=$(jq -r '.[0].url' <<<"$runs"); created=$(jq -r '.[0].createdAt' <<<"$runs")
-          age_min=$(( (now - $(date -d "$created" +%s)) / 60 ))
-          problem=""
-          if [ "$status" != completed ] && [ "$age_min" -gt 60 ] && [ "$status" = queued ]; then
-            problem="The nightly has been queued for $age_min minutes: the bcobs runner on the Mac Mini looks offline. $url"
-          elif [ "$status" = completed ] && [ "$conclusion" != success ]; then
-            problem="The last nightly ended with '$conclusion': $url"
-          else
-            last_ok=$(jq -r '[.[] | select(.conclusion == "success")][0].createdAt // empty' <<<"$runs")
-            if [ -n "$last_ok" ]; then
-              age_h=$(( (now - $(date -d "$last_ok" +%s)) / 3600 ))
-              if [ "$age_h" -gt 36 ]; then problem="No successful nightly for $age_h hours. Latest run: $url"; fi
-            fi
-          fi
+          problem=$(jq -r --argjson now "$(date +%s)" "$FILTER" <<<"$runs")
           issue=$(gh issue list --repo "$REPO" --label runner-health --state open --json number --jq '.[0].number // empty')
           if [ -n "$problem" ]; then
             echo "$problem"
@@ -47,7 +51,7 @@ jobs:
                 --body "$problem"$'\n\n'"Runbook: docs/RUNBOOK.md (Recovery). This issue closes itself after the next successful nightly."
             fi
           elif [ -n "$issue" ]; then
-            gh issue close "$issue" --repo "$REPO" --comment "Healthy again: the latest nightly succeeded ($url)."
+            gh issue close "$issue" --repo "$REPO" --comment "Healthy again: the latest nightly succeeded."
           else
             echo "healthy"
           fi
