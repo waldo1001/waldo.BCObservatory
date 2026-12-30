@@ -26,12 +26,14 @@ key_id()    { gh api "repos/$VAULT/keys" --jq ".[] | select(.title == \"$KEY_TIT
 key_body()  { gh api "repos/$VAULT/keys" --jq ".[] | select(.title == \"$KEY_TITLE\") | .key"; }
 sum_of()    { ssh "$1" "shasum -a 256 $2" | cut -d' ' -f1; }
 
-remove_key() { local id; for id in $(key_id); do gh api -X DELETE "repos/$VAULT/keys/$id"; done; }
+remove_key() { local id ids; ids="$(key_id)" || stop "GitHub does not answer; run this again"; for id in $ids; do gh api -X DELETE "repos/$VAULT/keys/$id"; done; }
 
 setup() {
   say "Checks (nothing changes yet)"
   is_host "$OLD" "$OLD_HOST"; is_host "$NEW" "$NEW_HOST"
   local active mode token pub state="" sum
+  # the nightly starts between 00:00 and 00:15 UTC and must not start while the snapshots are being packed
+  case "$(date -u +%H)" in 23|00) stop "too close to the start of the nightly; run this after it has finished" ;; esac
   if has_jobs; then stop "$NEW_RUNNER has the label bcobs already: setup would restart the runner that has the jobs"; fi
   active="$(gh run list -R "$REPO" -w nightly.yml -L 10 --json status --jq '[.[] | select(.status != "completed")] | length')"
   [[ "$active" == 0 ]] || stop "a nightly is running or queued; try again when it is finished"
@@ -72,7 +74,7 @@ setup() {
   say "Runners on GitHub"
   for _ in {1..12}; do state="$(runner_state)"; [[ "$state" == online* ]] && break; sleep 5; done
   gh api "repos/$REPO/actions/runners" --jq '.runners[] | "  \(.name) \(.status) \([.labels[].name] | join(","))"'
-  [[ "$state" == online* && "$state" == *"$WAIT_LABEL"* ]] || stop "$NEW_RUNNER is not online with $WAIT_LABEL (state: ${state:-unknown})"
+  [[ "$state" == online* && "$state" == *"$WAIT_LABEL"* ]] || stop "$NEW_RUNNER is not online with $WAIT_LABEL (state: ${state:-unknown}). If it is unknown: run move.sh undo, then setup"
   say "DONE. $NEW_RUNNER waits with the label $WAIT_LABEL; $OLD_HOST still has the jobs."
 }
 
