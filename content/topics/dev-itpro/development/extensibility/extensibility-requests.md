@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.146Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -67,6 +67,8 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/gerardorenteria-blog/15213
+    - post/olofsimren-com/3564
     - post/yzhums-com/75294
   guidelines: []
   changes:
@@ -83,7 +85,7 @@ coverage:
   learn: 5
   code: 0
   video: 0
-  blog: 1
+  blog: 3
   guideline: 0
 bc_forms: []
 member_hash: 0d5ef04919b2003a407a269205cb993af3fd6316ab4b8766241eb48804f56226
@@ -129,6 +131,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#11580 [Extensibility Request] issue 29654: customize document rejection response](../../../../changes/bcapps/11580.md) (code change): "customize document rejection response. Workflow Setup now offers an overloaded method"
 - [#281 fix: align READ domain examples and the event parameter addition article](../../../../changes/bcquality/281.md) (code change): "guidance on event parameter additions to align with AppSourceCop AS0024"
+- [🧹 Cleaning and anonymizing copies in Business Central: environments, companies, and traceability](../../../../posts/gerardorenteria-blog/15213.md) (community post): "Leverage standard events (OnClearDatabaseConfig, OnClearCompanyConfig, OnAfterCreatedNewCompanyByCopyCompany)"
+- [Record Deletion Tool for Business Central in AppSource](../../../../posts/olofsimren-com/3564.md) (community post): "Extensible via event subscribers to add custom tables to deletion suggestions"
 - [Dynamics 365 Business Central: Create an extensibility request on BCApps (ALAppExtensions is being retired)](../../../../posts/yzhums-com/75294.md) (community post): "extensibility requests including event requests must now be submitted"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

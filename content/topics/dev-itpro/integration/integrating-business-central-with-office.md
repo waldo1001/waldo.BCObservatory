@@ -7,12 +7,12 @@ tier: official
 language: en
 system: integration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-30T01:10:53.085Z"
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -188,7 +188,7 @@ narrative: generated
 
 > Integration of Business Central with Microsoft 365 and Office apps: Excel, Word, OneDrive, Teams and the Outlook add-in. It answers questions about editing data in Excel, report layouts, document sharing, Teams customization and deploying the Outlook add-in.
 
-Path: [Integration](../integration.md) > Integrating Business Central with Office apps and Microsoft 365 · tier official · system integration · narrative **unreviewed** (model text not yet checked)
+Path: [Integration](../integration.md) > Integrating Business Central with Office apps and Microsoft 365 · tier official · system integration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -202,7 +202,7 @@ The other products have their own subtopics. Excel covers editing list data, con
 
 - The integration points listed are Excel, OneDrive, Outlook, SharePoint, Teams, Word and Microsoft Graph.
 - The Outlook add-in shows customer and vendor financial data and lets users create business documents in Outlook.
-- Admins can deploy the Outlook add-in organization-wide through centralized deployment. Users can also install it themselves from an XML manifest.
+- Admins can deploy the Outlook add-in organization-wide through centralized deployment, or users can install it individually. Installation from an XML manifest is also covered.
 - Excel integration includes Edit in Excel and Open in Excel, control over the Edit in Excel action, data import and Excel report layouts.
 - Word integration maps report data fields to content controls in layouts. It also supports Word templates for mail merge with contacts, customers and vendors.
 - OneDrive for Business integration is set up by admins. Developers extend document sharing with the Document Sharing module.

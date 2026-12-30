@@ -1,0 +1,21 @@
+{
+  "item_id": "change/bcapps-prs/15658",
+  "input_hash": "ca2309c57b120386de0744b62531e39761643d6959848194d021ec9bdeff2299",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-30T01:09:43.555Z",
+  "issues": [
+    "One key point said documents can now be created; the description says posting no longer fails and cash documents are still created"
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.021511,
+    "changes_in_call": 6
+  }
+}

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.004Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -139,7 +139,8 @@ links:
   localizations: []
   videos:
     - video/DHODFt_jVO4
-  posts: []
+  posts:
+    - post/yzhums-com/76445
   guidelines: []
   changes:
     - change/bcapps/11710
@@ -166,7 +167,7 @@ coverage:
   learn: 9
   code: 40
   video: 1
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 1100
@@ -269,6 +270,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15426 [29.x]Allocation Accounts produce inconsistent results in purchase header and posted entries.](../../../../changes/bcapps/15426.md) (code change): "Allocation Accounts produce inconsistent results in purchase header and posted entries"
 - [#9545 636017 Move Cost Accounting report action tooltips to report objects](../../../../changes/bcapps/9545.md) (code change): "Report action tooltips for Cost Accounting reports are moved from page actions to report objects"
 - [#9943 [Master]-Purchase invoice in USD with deferral shows 0 "Amount LCY" in Deferral Schedule View"](../../../../changes/bcapps/9943.md) (code change): "Purchase invoices in a foreign currency with deferrals"
+- [Business Central 2026 release wave 2 (BC29): Calculate multiple excise duties per item](../../../../posts/yzhums-com/76445.md) (community post): "support for calculating multiple excise duties per item, replacing the single excise tax type limitation"
 - [What's New in Manufacturing: Costing (2025 release wave 1)](../../../../videos/DHODFt_jVO4.md) (video): "standard costing; stock keeping unit; production bill of material; cost rollup"
 
 ## Business Central pages and reports

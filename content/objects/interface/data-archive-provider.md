@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-29T00:56:16.646Z"
+  at: "2026-12-30T00:58:24.599Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 152e431496f45c6db2ff65e2588dcb290760fa3126bd96d9e02661cc7aff4dcb
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a/src/System%20Application/App/Data%20Archive/src/DataArchiveProvider.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/e66d47897914ffa7838d0fb260bbecc9d082b45d/src/System%20Application/App/Data%20Archive/src/DataArchiveProvider.Interface.al
     title: src/System Application/App/Data Archive/src/DataArchiveProvider.Interface.al (releases/29.x)
     date: null
-    commit: bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a
+    commit: e66d47897914ffa7838d0fb260bbecc9d082b45d
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Interface "Data Archive Provider" in System Application (System.DataAdministration). 12 public procedures. Present since at least BC23, still in BC30.
 
-System Application · System.DataAdministration · BC23-30 · [source at bdd9ce44](https://github.com/microsoft/BCApps/blob/bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a/src/System%20Application/App/Data%20Archive/src/DataArchiveProvider.Interface.al) · facts from BC29
+System Application · System.DataAdministration · BC23-30 · [source at e66d4789](https://github.com/microsoft/BCApps/blob/e66d47897914ffa7838d0fb260bbecc9d082b45d/src/System%20Application/App/Data%20Archive/src/DataArchiveProvider.Interface.al) · facts from BC29
 
 ## Procedures
 

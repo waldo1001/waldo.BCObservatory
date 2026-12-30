@@ -12,7 +12,7 @@ review:
   at: "2026-12-27T00:45:51.925Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -347,8 +347,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13678 [Shopify] Set the shop before looking up payment terms for a customer created from a company](../../../changes/bcapps/13678.md) (code change): "Fixes missing payment terms when syncing B2B Shopify companies with auto-create enabled"
 - [#15590 [Shopify] Fix payment terms for company and invoice exports](../../../changes/bcapps/15590.md) (code change): "Fixed Shopify payment terms handling for company and invoice exports"
 - [#15591 [Shopify] Default shop URL from sign-up context](../../../changes/bcapps/15591.md) (code change): "Shop Card now defaults the Shopify Admin URL from the sign-up context"
-- [#15593 [Shopify] Preserve full product types and order names](../../../changes/bcapps/15593.md) (code change): "Shopify connector now preserves complete product types and order names"
-- [#15600 [Shopify] Put failing refunds on hold after five attempts](../../../changes/bcapps/15600.md) (code change): "Shopify refunds are automatically placed on hold after five consecutive failed creation attempts"
+- [#15593 [Shopify] Preserve full product types and order names](../../../changes/bcapps/15593.md) (code change): "The Shopify connector no longer cuts product types and imported order company names off"
+- [#15600 [Shopify] Put failing refunds on hold after five attempts](../../../changes/bcapps/15600.md) (code change): "Shopify refunds are automatically put on hold after five failed sales-document creation"
 - [#15733 [Shopify] Prevent Role Center delays from shipment cues](../../../changes/bcapps/15733.md) (code change): "Role Center loading performance improved when Shopify is not set up"
 - [#9317 [Shopify] Add Companies to Shopify navigation menu](../../../changes/bcapps/9317.md) (code change): "The Shopify Companies list is now accessible from the Shopify navigation group"
 - [#9581 [Shopify] Add Unlisted to Status for Created Products and update status tooltip](../../../changes/bcapps/9581.md) (code change): "Add Unlisted to Status for Created Products and update status tooltip"

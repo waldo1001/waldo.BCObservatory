@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-29T00:56:16.646Z"
+  at: "2026-12-30T00:58:24.599Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 070d83ee29e282283d618617edf3b9f4790578c6eb3f176b77c7bcbe7d4a32db
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a/src/Layers/W1/BaseApp/Inventory/Costing/AverageCostEntryPoint.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/e66d47897914ffa7838d0fb260bbecc9d082b45d/src/Layers/W1/BaseApp/Inventory/Costing/AverageCostEntryPoint.Interface.al
     title: src/Layers/W1/BaseApp/Inventory/Costing/AverageCostEntryPoint.Interface.al (releases/29.x)
     date: null
-    commit: bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a
+    commit: e66d47897914ffa7838d0fb260bbecc9d082b45d
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Interface "Average Cost Entry Point" in Base Application (Microsoft.Inventory.Costing). 6 public procedures. Present since at least BC23, still in BC30.
 
-Base Application · Microsoft.Inventory.Costing · BC23-30 · [source at bdd9ce44](https://github.com/microsoft/BCApps/blob/bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a/src/Layers/W1/BaseApp/Inventory/Costing/AverageCostEntryPoint.Interface.al) · facts from BC29
+Base Application · Microsoft.Inventory.Costing · BC23-30 · [source at e66d4789](https://github.com/microsoft/BCApps/blob/e66d47897914ffa7838d0fb260bbecc9d082b45d/src/Layers/W1/BaseApp/Inventory/Costing/AverageCostEntryPoint.Interface.al) · facts from BC29
 
 ## Procedures
 

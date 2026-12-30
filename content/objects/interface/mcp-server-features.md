@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-29T00:56:16.646Z"
+  at: "2026-12-30T00:58:24.599Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 2db613a23b783d26717c1a8a15808f009aee50fc173fa9afb73c26bbe13836d5
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a/src/System%20Application/App/MCP/src/Configuration/Interfaces/MCPServerFeatures.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/e66d47897914ffa7838d0fb260bbecc9d082b45d/src/System%20Application/App/MCP/src/Configuration/Interfaces/MCPServerFeatures.Interface.al
     title: src/System Application/App/MCP/src/Configuration/Interfaces/MCPServerFeatures.Interface.al (releases/29.x)
     date: null
-    commit: bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a
+    commit: e66d47897914ffa7838d0fb260bbecc9d082b45d
     t: null
     quote: null
 links:
@@ -89,7 +89,7 @@ relations:
 
 > Interface "MCP Server Features" in System Application (System.MCP). 7 public procedures. Introduced in BC29, still in BC30.
 
-System Application · System.MCP · BC29-30 · [source at bdd9ce44](https://github.com/microsoft/BCApps/blob/bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a/src/System%20Application/App/MCP/src/Configuration/Interfaces/MCPServerFeatures.Interface.al) · facts from BC29
+System Application · System.MCP · BC29-30 · [source at e66d4789](https://github.com/microsoft/BCApps/blob/e66d47897914ffa7838d0fb260bbecc9d082b45d/src/System%20Application/App/MCP/src/Configuration/Interfaces/MCPServerFeatures.Interface.al) · facts from BC29
 
 ## Properties
 

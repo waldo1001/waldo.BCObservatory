@@ -1,0 +1,24 @@
+{
+  "item_id": "change/bcapps-prs/15623",
+  "input_hash": "76c161a9d09cd848f4952348a7a8f756b29ba477b32230915e1e80d6d098346c",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-30T01:09:43.555Z",
+  "issues": [
+    "Stored approval user ID is used in the expense user approver lookup, not the default approver lookup",
+    "Obsoletion timeline was wrong: pending in version 30, removed under CLEAN30, schema cleanup at version 33",
+    "A pending obsoletion does not break existing extensions yet, so breaking should be false"
+  ],
+  "applied": [
+    "key points rewritten",
+    "breaking false"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.021511,
+    "changes_in_call": 6
+  }
+}

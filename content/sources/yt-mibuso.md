@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-27T00:12:38.908Z"
+  at: "2026-12-30T00:12:11.386Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: efac43569ff2ebea3592edcd4be549e5e64a65c2b00a0455580eec71f4ba783d
@@ -37,7 +37,6 @@ links:
     - feature/573338
     - feature/573362
     - feature/573363
-    - feature/573370
     - feature/578068
   topics: []
   localizations: []
@@ -141,8 +140,6 @@ footprint:
       weight: 1
     - id: feature/573363
       weight: 1
-    - id: feature/573370
-      weight: 1
     - id: feature/578068
       weight: 1
 first_item: "2026-10-01"
@@ -187,7 +184,6 @@ Items per quarter, oldest first:
 - [Envision and design AI agents in Business Central](../features/578068.md): Copilot and agents, in preview, GA 2027-04, 1 video
 - [Expense Agent mobile app](../features/573265.md): generally available, GA 2026-10, 1 video
 - [Faster data loading with improved data model for table extensions](../features/573332.md): Service and platform, generally available, GA 2026-10, 1 video
-- [Manage agent permissions easier](../features/573370.md): Copilot and agents, generally available, GA 2026-10, 1 video
 - [Manage tasks from all agents in dedicated task pane](../features/573363.md): Copilot and agents, generally available, GA 2026-10, 1 video
 - [Use AL language intelligence from AI agents and other editors](../features/573338.md): Development, generally available, GA 2026-10, 1 video
 

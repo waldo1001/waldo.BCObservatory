@@ -8,11 +8,11 @@
   ],
   "summary": "Cash document creation in Czech cash desk management now handles missing or deleted payment methods gracefully by allowing creation with a blank amount type instead of failing.",
   "key_points": [
-    "Payment method lookups changed from unconditional to conditional for sales, purchase, and service documents",
-    "Documents with cash desk code and action settings can now be created even without an existing payment method",
-    "Existing payment methods continue to supply their configured cash document amount type as before",
-    "Failed lookups initialize records without interrupting the cash document creation process",
-    "No schema, data migration, or public API changes"
+    "Payment method lookups changed from unconditional to conditional for sales, purchase, and service invoices and credit memos",
+    "Posting no longer fails when Cash Desk Code and Cash Document Action are set but the payment method is missing or deleted",
+    "In that case the cash document is created with a blank Amount Type",
+    "Existing payment methods still supply their configured Cash Document Amount Type",
+    "No schema, data migration, permission, or public API changes"
   ],
   "change_kind": "fix",
   "behavior_change": true,

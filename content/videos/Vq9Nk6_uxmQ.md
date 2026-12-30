@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T22:48:37.225Z"
   flags: []
 generated:
-  at: "2026-12-03T01:04:45.865Z"
+  at: "2026-12-30T01:06:27.481Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -331,10 +331,12 @@ cautions:
     t: 2112
 features:
   - name: Custom Agents
-    status: unclear
+    status: preview
     t: 64
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "578068"
   - name: Sales Order Agent
     status: unclear
     t: 123
@@ -600,7 +602,7 @@ The video spends time on profiles, which limit the agent's UI and set the starti
 
 | Feature | Status | At | Evidence |
 |---|---|---|---|
-| Custom Agents | status not stated | [1:04](https://www.youtube.com/watch?v=Vq9Nk6_uxmQ&t=64s) |  |
+| Custom Agents | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)) | [1:04](https://www.youtube.com/watch?v=Vq9Nk6_uxmQ&t=64s) |  |
 | Sales Order Agent | status not stated | [2:03](https://www.youtube.com/watch?v=Vq9Nk6_uxmQ&t=123s) |  |
 | Payables Agent | status not stated | [2:03](https://www.youtube.com/watch?v=Vq9Nk6_uxmQ&t=123s) |  |
 | Agent Instructions | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)), demoed | [4:47](https://www.youtube.com/watch?v=Vq9Nk6_uxmQ&t=287s) |  |

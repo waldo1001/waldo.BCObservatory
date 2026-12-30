@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-29T00:56:16.646Z"
+  at: "2026-12-30T00:58:24.599Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 7a8edc9ba1e76e80f2fa897d39d213d8bafef14c03e5132fba08fc9154f84d3c
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a/src/Layers/W1/BaseApp/Entitlements/DelegatedHelpdeskagentPartnerBaseApp.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/e66d47897914ffa7838d0fb260bbecc9d082b45d/src/Layers/W1/BaseApp/Entitlements/DelegatedHelpdeskagentPartnerBaseApp.Entitlement.al
     title: src/Layers/W1/BaseApp/Entitlements/DelegatedHelpdeskagentPartnerBaseApp.Entitlement.al (releases/29.x)
     date: null
-    commit: bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a
+    commit: e66d47897914ffa7838d0fb260bbecc9d082b45d
     t: null
     quote: null
 links:
@@ -84,7 +84,7 @@ relations:
 
 > Entitlement "Delegated Helpdesk agent - Partner BaseApp" in Base Application (System.Security.AccessControl). Present since at least BC23, still in BC30, changed in BC30.
 
-Base Application · System.Security.AccessControl · BC23-30 · [source at bdd9ce44](https://github.com/microsoft/BCApps/blob/bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a/src/Layers/W1/BaseApp/Entitlements/DelegatedHelpdeskagentPartnerBaseApp.Entitlement.al) · facts from BC29
+Base Application · System.Security.AccessControl · BC23-30 · [source at e66d4789](https://github.com/microsoft/BCApps/blob/e66d47897914ffa7838d0fb260bbecc9d082b45d/src/Layers/W1/BaseApp/Entitlements/DelegatedHelpdeskagentPartnerBaseApp.Entitlement.al) · facts from BC29
 
 ## Recent changes
 

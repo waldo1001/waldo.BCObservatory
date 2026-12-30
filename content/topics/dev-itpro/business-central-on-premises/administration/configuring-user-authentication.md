@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 01907d05d59c07b0c7c47d78e0af9b157d9cafeed447f76cfa64b3bce7ef312c
@@ -64,6 +64,7 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/yzhums-com/63097
     - post/yzhums-com/67043
   guidelines: []
 learn_toc_path:
@@ -78,7 +79,7 @@ coverage:
   learn: 5
   code: 0
   video: 0
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: 01907d05d59c07b0c7c47d78e0af9b157d9cafeed447f76cfa64b3bce7ef312c
@@ -113,6 +114,7 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [Dynamics 365 Business Central: How to quickly change your password](../../../../posts/yzhums-com/63097.md) (community post): "Business Central online requires work or school email addresses, not consumer services"
 - [Dynamics 365 Business Central: Quickly find the Tenant ID, Azure AD Instance, and Tenant Scope from the domain (tenant) name without signing in](../../../../posts/yzhums-com/67043.md) (community post): "find a Business Central tenant's ID, Azure AD instance, and tenant scope"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

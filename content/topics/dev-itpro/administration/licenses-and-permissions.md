@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -52,6 +52,10 @@ links:
   videos:
     - video/y4yexz_hWPc
   posts:
+    - post/demiliani-com/17470
+    - post/thedynamicsexplorer-com/9364
+    - post/yzhums-com/16503
+    - post/yzhums-com/63897
     - post/yzhums-com/77046
     - post/yzhums-com/77267
   guidelines: []
@@ -65,7 +69,7 @@ coverage:
   learn: 3
   code: 0
   video: 1
-  blog: 2
+  blog: 6
   guideline: 0
 bc_forms: []
 member_hash: 92a2c846413dc9b61a9d662da08d828d1f735dc798d654dafdffd2807dfd21bc
@@ -116,6 +120,10 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [Dynamics 365 Business Central license keys: what changes from version 28.](../../../posts/demiliani-com/17470.md) (community post): "version-specific keys. Instead, a single '28+' key family applies to all versions"
+- [Dynamics 365 Business Central – A Closer look at the Free “Internal Administrator” and “Dynamics 365 Administrator” Licences](../../../posts/thedynamicsexplorer-com/9364.md) (community post): "Business Central offers free administrative licenses to Microsoft 365 tenant administrators"
+- [Dynamics 365 Business Central Cloud (SaaS): Find out when your license expires (expiration date)](../../../posts/yzhums-com/16503.md) (community post): "Users can find subscription renewal or expiration dates on the Billing > Your products page"
+- [New Microsoft Dynamics 365 Business Central pricing effective October 2025 (First price increase)](../../../posts/yzhums-com/63897.md) (community post): "first Dynamics 365 Business Central price increase in over five years"
 - [Dynamics 365 Business Central: How to easily check users and their licenses (User Details)](../../../posts/yzhums-com/77046.md) (community post): "view all users and their assigned licenses in Business Central"
 - [Dynamics 365 Business Central: New 28+ License Key for On-Premises (license key version update)](../../../posts/yzhums-com/77267.md) (community post): "Business Central On-Premises licensing changed effective October 1, 2026"
 - [#BCTalent in APAC: Bridging the Talent Gap Together](../../../videos/y4yexz_hWPc.md) (video): "talent acquisition; team scaling; consultant training; enablement strategy"

@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:55.264Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -152,6 +152,7 @@ links:
     - change/bcapps/14726
     - change/bcapps/15214
     - change/bcapps/15438
+    - change/bcapps/15658
     - change/bcapps/9839
 learn_toc_path:
   - Business functionality
@@ -232,6 +233,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14726 [main] bug 661276 - EET Entry Card page editability](../../../../../changes/bcapps/14726.md) (code change): "EET Entry Card now allows users to correct specific fields on entries"
 - [#15214 [main] bug 663903 - Fix Payment Order Approval Workflow Steps](../../../../../changes/bcapps/15214.md) (code change): "Czech payment order approval workflow now sets status to Approved"
 - [#15438 [main] bug 661264 - Refactor EET Management and Reporting: Round amounts and update business premises ID retrieval](../../../../../changes/bcapps/15438.md) (code change): "Czech localization EET entry preparation now rounds subsequent drawing/settlement amounts"
+- [#15658 [main] bug 661264 - Fix Payment Method retrieval in Cash Desk Management to handle missing entries](../../../../../changes/bcapps/15658.md) (code change): "Cash document creation in Czech cash desk management now handles missing or deleted payment methods"
 - [#9839 [main] feature 623913 - EET 2.0](../../../../../changes/bcapps/9839.md) (code change): "EET 2.0 message format and security model for Czech electronic sales registration"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

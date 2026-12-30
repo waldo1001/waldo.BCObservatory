@@ -6,15 +6,14 @@
   "systems_joined": [
     "copilot"
   ],
-  "summary": "The Expense Management user synchronization now includes a configuration wizard that prompts whether employees should be created when no matching employee record is found during the import process.",
+  "summary": "Changes the Import Expense User codeunit to address a bug about whether employees should be created when no matching employee is found during Expense Management user sync. Tests were added. The pull request gives no further details.",
   "key_points": [
-    "New configuration wizard added to the import process",
-    "Users are prompted whether to create employees when matches are not found",
-    "Applies to the Expense Management user synchronization flow",
-    "Test coverage added to verify the new wizard behavior",
-    "Improves flexibility in handling unmatched employee records"
+    "Changes in the Import Expense User codeunit used for expense user sync",
+    "Addresses handling of users with no matching employee",
+    "Tests added in ImportExpenseUserTest",
+    "Pull request gives no description of the exact behavior"
   ],
-  "change_kind": "feature",
+  "change_kind": "fix",
   "behavior_change": true,
   "breaking": false,
   "obsoletions": [],

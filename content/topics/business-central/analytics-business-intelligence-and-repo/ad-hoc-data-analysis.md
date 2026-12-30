@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -117,7 +117,6 @@ links:
     - video/ZpzZ6El8GXY
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2404641747766690790--5e5cc51257
-    - post/thedynamicsexplorer-com/8821
     - post/thedynamicsexplorer-com/9995
     - post/thinkaboutit-be/7503
     - post/thinkaboutit-be/7537
@@ -137,7 +136,7 @@ coverage:
   learn: 7
   code: 25
   video: 8
-  blog: 10
+  blog: 9
   guideline: 0
 bc_forms:
   - 16
@@ -210,7 +209,6 @@ Start with the overview page, then learn sorting and filtering, since the other 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Analysis Mode killed half the Excel exports on your client's shared drive](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2404641747766690790--5e5cc51257.md) (community post): "Analysis Mode is a feature that lets users group, filter, and pivot data"
-- [Dynamics GP to Business Central – How to Recreate the GL Summary Enquiry using G/L Account Balance, Analysis Mode or an Analysis View](../../../posts/thedynamicsexplorer-com/8821.md) (community post): "Analysis Mode with natural language in Copilot to view GL balances"
 - [Dynamics GP to Business Central – The Arrival of Smartlist Features via “Add Fields from Related Tables in Analysis Mode”](../../../posts/thedynamicsexplorer-com/9995.md) (community post): "Add fields from related tables in Analysis mode after activating it"
 - [How Do I: Analyze List Pages and Data Using Analysis Mode in Business Central](../../../posts/thinkaboutit-be/7503.md) (community post): "Analysis Mode allows users to group, aggregate, and filter list data interactively"
 - [How Do I: Replace Reports with Analysis Mode in Business Central](../../../posts/thinkaboutit-be/7537.md) (community post): "Analysis Mode can replace many traditional reports for data exploration and ad-hoc questions"

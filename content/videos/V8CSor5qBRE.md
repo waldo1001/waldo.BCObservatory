@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:04:48.860Z"
   flags: []
 generated:
-  at: "2026-12-29T01:05:29.982Z"
+  at: "2026-12-30T01:06:27.481Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -107,7 +107,6 @@ links:
   objects: []
   features:
     - feature/573327
-    - feature/573328
   topics: []
   localizations: []
   videos: []
@@ -159,12 +158,10 @@ cautions:
     t: 1463
 features:
   - name: Word Add-in for Document Reports
-    status: ga
+    status: unclear
     t: 6
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573328"
+    status_source: video
   - name: Developer Comments Layout Control
     status: unclear
     t: 27
@@ -297,7 +294,7 @@ It then shows Word sections working in layouts that use the merge data item prop
 
 | Feature | Status | At |
 |---|---|---|
-| Word Add-in for Document Reports | generally available (roadmap [Design document reports with the updated Word add-in](../features/573328.md)), demoed | [0:06](https://www.youtube.com/watch?v=V8CSor5qBRE&t=6s) |
+| Word Add-in for Document Reports | status not stated, demoed | [0:06](https://www.youtube.com/watch?v=V8CSor5qBRE&t=6s) |
 | Developer Comments Layout Control | status not stated, demoed | [0:27](https://www.youtube.com/watch?v=V8CSor5qBRE&t=27s) |
 | Hide If Empty Table Layout Control | status not stated, demoed | [6:01](https://www.youtube.com/watch?v=V8CSor5qBRE&t=361s) |
 | Hide Empty Table Row Layout Control | status not stated, demoed | [7:43](https://www.youtube.com/watch?v=V8CSor5qBRE&t=463s) |

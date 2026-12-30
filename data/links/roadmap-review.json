@@ -2108,90 +2108,95 @@
     "573320": {
       "docs/learn-devitpro/dev-itpro/administration/telemetry-report-layout-lifecycle-trace.md@2af6e59333e05004": {
         "verdict": "drop",
-        "reason": "Telemetry on layout add/edit/delete actions, not setting layout status to control availability.",
-        "at": "2026-12-24T01:00:03.196Z"
+        "reason": "Covers telemetry for layout actions, not setting a layout status.",
+        "at": "2026-12-30T01:06:09.025Z"
       },
       "docs/learn-smb-docs/business-central/ui-get-started-layouts.md@eb24ffab05a007dc": {
         "verdict": "keep",
-        "reason": "Documents managing layout status and retirement on the Report Layouts page, which is this feature's capability.",
-        "at": "2026-12-24T01:00:03.196Z"
+        "reason": "Describes managing layout status and retirement on the Report Layouts page.",
+        "at": "2026-12-30T01:06:09.025Z"
       },
       "video/-vdhfNMNZQk#9@484bb18a1442bce0": {
         "verdict": "keep",
-        "reason": "Shows setting a status on layouts, including Microsoft-shipped ones, to hide them from users.",
-        "at": "2026-12-24T01:00:03.196Z"
+        "reason": "Shows setting status to hide layouts, including Microsoft-shipped ones.",
+        "at": "2026-12-30T01:06:09.025Z"
       },
       "video/2N2NhNH7dsk#0@8cb09c159722fde8": {
         "verdict": "keep",
-        "reason": "Explicitly extends layout status to app-supplied and Microsoft-shipped layouts.",
-        "at": "2026-12-24T01:00:03.196Z"
+        "reason": "Explains the extension of layout status to app-supplied and Microsoft-shipped layouts.",
+        "at": "2026-12-30T01:06:09.025Z"
       },
       "video/2N2NhNH7dsk#1@8cb09c159722fde8": {
         "verdict": "keep",
-        "reason": "Shows the status states and the layout status menu used to manage them, which are part of this feature.",
-        "at": "2026-12-24T01:00:03.196Z"
+        "reason": "Demonstrates the status states and the status menu used to manage them.",
+        "at": "2026-12-30T01:06:09.025Z"
       },
       "video/2N2NhNH7dsk#2@8cb09c159722fde8": {
         "verdict": "keep",
-        "reason": "Explains the visibility behavior: users see only approved layouts, which is how the feature controls availability.",
-        "at": "2026-12-24T01:00:03.196Z"
+        "reason": "Shows the visibility behavior: users see only approved layouts.",
+        "at": "2026-12-30T01:06:09.025Z"
       },
       "video/2u5_F9Ztt7U#7@c5dc5f69fe2bd156": {
         "verdict": "keep",
-        "reason": "Announces lifecycle control for any layout in the system through status stages.",
-        "at": "2026-12-24T01:00:03.196Z"
+        "reason": "Announces lifecycle control for any layout in the system.",
+        "at": "2026-12-30T01:06:09.025Z"
       },
       "video/G0avZpiDFtI#15@3a06a4247d47f133": {
         "verdict": "drop",
-        "reason": "Other Report Layouts page properties, not status control.",
-        "at": "2026-12-24T01:00:03.196Z"
+        "reason": "Covers new properties on the Report Layouts page, not status control.",
+        "at": "2026-12-30T01:06:09.025Z"
       },
       "video/G0avZpiDFtI#16@3a06a4247d47f133": {
         "verdict": "drop",
-        "reason": "Layout validation is a different capability.",
-        "at": "2026-12-24T01:00:03.196Z"
+        "reason": "Covers layout validation, a different capability.",
+        "at": "2026-12-30T01:06:09.025Z"
       },
       "video/mS6NDhj20yI#4@abd33439ebae895b": {
         "verdict": "drop",
-        "reason": "Covers status only for user-defined layouts, the earlier capability this feature extends.",
-        "at": "2026-12-24T01:00:03.196Z"
+        "reason": "Covers status only for user-defined layouts, the older capability this feature extends.",
+        "at": "2026-12-30T01:06:09.025Z"
       },
       "video/uxQRfChp96c#2@061212d3b3f262cc": {
         "verdict": "drop",
-        "reason": "Status for financial report definitions, not report layouts.",
-        "at": "2026-12-24T01:00:03.196Z"
+        "reason": "Covers status for financial report definitions, not report layouts.",
+        "at": "2026-12-30T01:06:09.025Z"
       },
-      "video/W003w36Isto#2@273910026fa8d69c": {
+      "video/VoiUhPb6HQ0#6@23fc4905fb8e0a8a": {
         "verdict": "drop",
-        "reason": "Excel layout property setting, unrelated to layout status.",
-        "at": "2026-12-24T01:00:03.196Z"
+        "reason": "Covers a change to default layouts, not status control.",
+        "at": "2026-12-30T01:06:09.025Z"
       },
-      "video/W003w36Isto#3@273910026fa8d69c": {
+      "video/W003w36Isto#1@f30229cda375c9e3": {
         "verdict": "drop",
-        "reason": "Layout validation is a different capability.",
-        "at": "2026-12-24T01:00:03.196Z"
+        "reason": "Covers marking layouts obsolete in AL code, a different developer mechanism.",
+        "at": "2026-12-30T01:06:09.025Z"
       },
-      "video/W003w36Isto#4@273910026fa8d69c": {
+      "video/W003w36Isto#3@f30229cda375c9e3": {
         "verdict": "drop",
-        "reason": "Layout info action for troubleshooting, not status control.",
-        "at": "2026-12-24T01:00:03.196Z"
+        "reason": "Covers the validate action, a different capability.",
+        "at": "2026-12-30T01:06:09.025Z"
+      },
+      "video/W003w36Isto#4@f30229cda375c9e3": {
+        "verdict": "drop",
+        "reason": "Covers the layout info action, a different capability.",
+        "at": "2026-12-30T01:06:09.025Z"
       }
     },
     "573321": {
       "video/hSJW3LiOBxg#11@1896e3b6f1f54cb6": {
         "verdict": "drop",
-        "reason": "Describes Excel layouts with multiple worksheets, a different reporting capability.",
-        "at": "2026-11-30T14:55:02.392Z"
+        "reason": "It covers worksheets for each data item in Excel layouts, which is a different capability from a shared company information dataitem in Word layouts.",
+        "at": "2026-12-30T01:06:13.318Z"
       },
-      "video/W003w36Isto#5@273910026fa8d69c": {
+      "video/W003w36Isto#5@f30229cda375c9e3": {
         "verdict": "drop",
-        "reason": "Describes an older report and request metadata section in Word layouts, not the shared company information dataitem.",
-        "at": "2026-11-30T14:55:02.392Z"
+        "reason": "It describes an earlier report metadata section (report name, environment, user and similar fields), not the shared company information dataset.",
+        "at": "2026-12-30T01:06:13.318Z"
       },
-      "video/XLUAuUWtJDw#0@e7f553357ebd0c18": {
+      "video/XLUAuUWtJDw#0@2a390fac365ab5d8": {
         "verdict": "keep",
-        "reason": "Directly announces the pre-populated company information dataset available in all Word layouts.",
-        "at": "2026-11-30T14:55:02.392Z"
+        "reason": "It directly announces a pre-filled company information dataset that is available in all Word layouts, which is exactly this feature.",
+        "at": "2026-12-30T01:06:13.318Z"
       }
     },
     "573322": {
@@ -2554,133 +2559,128 @@
     "573328": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-hyperlinks-in-word-report-layouts.md@b9346ca48f03fee3": {
         "verdict": "drop",
-        "reason": "Covers hyperlinks in Word layouts, not the new design controls.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Hyperlinks in Word layouts are a different capability than the new design controls.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "docs/learn-smb-docs/business-central/m365-integration-overview.md@a54a061d547b0902": {
         "verdict": "drop",
-        "reason": "General overview of Microsoft 365 integration, too broad to show this feature.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "General Microsoft 365 integration page that doesn't describe the design controls.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "docs/learn-smb-docs/business-central/ui-design-word-layouts-business-central-add-in.md@ba6f303e1644b2d2": {
         "verdict": "drop",
-        "reason": "Covers Add Data, insert table, repeaters and hide-if-empty, not the address, field group, amount, signature or notes design controls.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Describes add data, insert table, repeater and hide-if-empty, not the address/field group/amount/signature/notes controls.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "docs/learn-smb-docs/business-central/ui-how-add-fields-word-report-layout.md@70a0410d70e095aa": {
         "verdict": "drop",
-        "reason": "Covers XML Mapping pane field mapping, an older capability.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "XML Mapping pane is an older, different way to design layouts.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "video/-vdhfNMNZQk#5@484bb18a1442bce0": {
         "verdict": "drop",
-        "reason": "Covers composite theme and header-footer layouts, a different capability.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Composite theme and header-footer layouts are a different feature.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "video/2u5_F9Ztt7U#6@c5dc5f69fe2bd156": {
         "verdict": "drop",
-        "reason": "Describes an earlier add-in update (search, tables), not the new design components.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Covers the 2026 wave 1 add-in update (UI, data picker search, tables), not the new design controls.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "video/9X-IWRkI2GM#6@1e2ec5609b656b93": {
         "verdict": "drop",
-        "reason": "Covers manufacturing report layouts, not add-in design controls.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "New manufacturing report layouts, not the add-in's design controls.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "video/fy96_jdL1PQ#14@374f3a36917fa2dc": {
         "verdict": "drop",
-        "reason": "General history of Word layouts and planned add-in features, not these design controls.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "General history of Word layouts and plans for the add-in.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "video/fy96_jdL1PQ#16@374f3a36917fa2dc": {
         "verdict": "drop",
-        "reason": "Covers blank zero and conditional visibility, not the design components.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Covers blank zero and conditional visibility, not the design controls.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "video/hn92Al_x-s8#0@76223401643212e1": {
         "verdict": "drop",
-        "reason": "Covers report schema export, a different capability.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Export report schema is a different, older capability.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "video/hn92Al_x-s8#1@76223401643212e1": {
         "verdict": "drop",
-        "reason": "Covers creating blank layouts, a different capability.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Creating blank layouts is a different capability.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "video/hn92Al_x-s8#2@76223401643212e1": {
         "verdict": "drop",
-        "reason": "Covers the update-and-export layout action, a different capability.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Update and export layout is a different capability.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "video/hn92Al_x-s8#3@76223401643212e1": {
         "verdict": "drop",
-        "reason": "Covers Excel named formulas, unrelated.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Named formulas for Excel are unrelated.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "video/M1S2_bgLd3Q#10@1597c878ff5a0a53": {
         "verdict": "drop",
-        "reason": "Covers data picker tooltips, an earlier add-in feature.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Data picker tooltips are an older add-in feature.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "video/mS6NDhj20yI#3@abd33439ebae895b": {
         "verdict": "drop",
-        "reason": "Covers the insert table action, not the new design controls.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Insert table action is a different add-in feature.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "video/qCqe8uw8Od4#4@9967cc2beca27eb8": {
         "verdict": "drop",
-        "reason": "Covers inventory report layout modernization, not add-in design controls.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Inventory report layout modernization, not the design controls.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
-      "video/V8CSor5qBRE#0@54e96bd21214fb5a": {
+      "video/V8CSor5qBRE#0@47a3f21eea5fdfc6": {
         "verdict": "drop",
-        "reason": "Covers the original 2024 add-in release, an older capability.",
-        "at": "2026-12-28T01:04:06.425Z"
-      },
-      "video/V8CSor5qBRE#6@54e96bd21214fb5a": {
-        "verdict": "drop",
-        "reason": "Covers Word sections with merge data item, a different capability.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Original 2024 add-in launch, an older capability.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "video/vLcb31rfZ48#0@d048a3d0fe35384f": {
         "verdict": "drop",
-        "reason": "Covers the data picker, an earlier add-in feature.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "2025 wave 2 data picker, an older capability.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "video/vLcb31rfZ48#1@d048a3d0fe35384f": {
         "verdict": "drop",
-        "reason": "Covers the Add Data action, an earlier add-in feature.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Add data action is an older add-in feature.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
       "video/vLcb31rfZ48#2@d048a3d0fe35384f": {
         "verdict": "drop",
-        "reason": "Covers adding fields, an earlier add-in feature.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Add field is an older add-in feature.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
-      "video/XLUAuUWtJDw#2@e7f553357ebd0c18": {
+      "video/XLUAuUWtJDw#2@2a390fac365ab5d8": {
         "verdict": "keep",
-        "reason": "Demonstrates the Address design control listed in the feature.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Shows the address design control listed in the feature.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
-      "video/XLUAuUWtJDw#3@e7f553357ebd0c18": {
+      "video/XLUAuUWtJDw#3@2a390fac365ab5d8": {
         "verdict": "keep",
-        "reason": "Demonstrates the Field group design control listed in the feature.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Shows the field group design control listed in the feature.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
-      "video/XLUAuUWtJDw#4@e7f553357ebd0c18": {
+      "video/XLUAuUWtJDw#4@2a390fac365ab5d8": {
         "verdict": "keep",
-        "reason": "Demonstrates the Amounts design control listed in the feature.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Shows the amounts design control listed in the feature.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
-      "video/XLUAuUWtJDw#5@e7f553357ebd0c18": {
+      "video/XLUAuUWtJDw#5@2a390fac365ab5d8": {
         "verdict": "keep",
-        "reason": "Demonstrates the Signature line design control listed in the feature.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Shows the signature line design control listed in the feature.",
+        "at": "2026-12-30T01:06:08.184Z"
       },
-      "video/XLUAuUWtJDw#6@e7f553357ebd0c18": {
+      "video/XLUAuUWtJDw#6@2a390fac365ab5d8": {
         "verdict": "keep",
-        "reason": "Demonstrates the Notes design control listed in the feature.",
-        "at": "2026-12-28T01:04:06.425Z"
+        "reason": "Shows the notes design control listed in the feature.",
+        "at": "2026-12-30T01:06:08.184Z"
       }
     },
     "573329": {
@@ -3316,83 +3316,93 @@
     "573340": {
       "docs/learn-smb-docs/business-central/shopify/background.md@674f8aa219648a2b": {
         "verdict": "drop",
-        "reason": "Covers background sync job queues, not sales document creation controls.",
-        "at": "2026-12-29T01:05:07.436Z"
+        "reason": "Covers background sync and job queues, not sales document creation controls.",
+        "at": "2026-12-30T01:06:18.337Z"
       },
       "docs/learn-smb-docs/business-central/shopify/get-started.md@9f67e047769369ae": {
         "verdict": "drop",
-        "reason": "General connector setup page that doesn't describe the order number, contact review or returns settings.",
-        "at": "2026-12-29T01:05:07.436Z"
+        "reason": "General setup page; auto create sales documents is an older, generic capability.",
+        "at": "2026-12-30T01:06:18.337Z"
       },
       "docs/learn-smb-docs/business-central/shopify/shopify-connector-overview.md@f2dcaad05577ca44": {
         "verdict": "drop",
-        "reason": "General connector overview that is too broad to tie to this feature.",
-        "at": "2026-12-29T01:05:07.436Z"
+        "reason": "General connector overview with no mention of order numbers, contacts or return document types.",
+        "at": "2026-12-30T01:06:18.337Z"
       },
       "docs/learn-smb-docs/business-central/shopify/shopify-pos.md@2d728adf2f85c997": {
         "verdict": "drop",
-        "reason": "Covers Shopify POS order handling, which is a different capability.",
-        "at": "2026-12-29T01:05:07.436Z"
+        "reason": "Covers POS order handling, which is a different capability.",
+        "at": "2026-12-30T01:06:18.337Z"
       },
       "video/3tmaVpPTQLw#8@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "Covers selecting which D2C customers to export, which is a different capability.",
-        "at": "2026-12-29T01:05:07.436Z"
+        "reason": "Covers D2C customer export control, which is unrelated to this feature.",
+        "at": "2026-12-30T01:06:18.337Z"
       },
       "video/5OZ0g5IgC8Q#6@943576a4e9994bf7": {
         "verdict": "keep",
-        "reason": "Demonstrates the new setting that uses the Shopify order number as the sales document number.",
-        "at": "2026-12-29T01:05:07.436Z"
+        "reason": "Shows the new setting that uses the Shopify order number as the Business Central sales document number.",
+        "at": "2026-12-30T01:06:18.337Z"
       },
       "video/B-pxLlb-UN0#7@dc2812d0d76b6696": {
         "verdict": "drop",
-        "reason": "Covers presentment currency, which is a different capability.",
-        "at": "2026-12-29T01:05:07.436Z"
+        "reason": "Covers presentment currency, which is a different feature.",
+        "at": "2026-12-30T01:06:18.337Z"
       },
       "video/e5Dr3jzCLM8#0@2ef62e424c6214a4": {
         "verdict": "drop",
-        "reason": "General Shopify integration introduction that is too broad.",
-        "at": "2026-12-29T01:05:07.436Z"
+        "reason": "General introduction to the Shopify integration.",
+        "at": "2026-12-30T01:06:18.337Z"
       },
       "video/lClKXB8xXIE#12@078fabdbff412d15": {
         "verdict": "drop",
-        "reason": "Covers the Orders to Import buffer table, which is an older and different capability.",
-        "at": "2026-12-29T01:05:07.436Z"
+        "reason": "Covers the older orders-to-import buffer table capability.",
+        "at": "2026-12-30T01:06:18.337Z"
       },
       "video/lClKXB8xXIE#13@078fabdbff412d15": {
         "verdict": "drop",
-        "reason": "Covers the Get Orders to Import action, which is a different capability.",
-        "at": "2026-12-29T01:05:07.436Z"
+        "reason": "Covers the Get Orders to Import action, which is an older, different capability.",
+        "at": "2026-12-30T01:06:18.337Z"
       },
       "video/NMO822Jf_4E#0@e5b86f71212f9a9f": {
         "verdict": "drop",
-        "reason": "Covers presentment currency processing, which is a different capability.",
-        "at": "2026-12-29T01:05:07.436Z"
+        "reason": "Covers presentment currency processing, which is a different feature.",
+        "at": "2026-12-30T01:06:18.337Z"
       },
       "video/NMO822Jf_4E#1@e5b86f71212f9a9f": {
         "verdict": "drop",
-        "reason": "Covers the currency handling field on the shop card, not this feature's settings.",
-        "at": "2026-12-29T01:05:07.436Z"
+        "reason": "Covers the currency handling field, which is a different Shop Card setting.",
+        "at": "2026-12-30T01:06:18.337Z"
       },
       "video/NMO822Jf_4E#2@e5b86f71212f9a9f": {
         "verdict": "drop",
-        "reason": "Covers the processed currency field, which is a different capability.",
-        "at": "2026-12-29T01:05:07.436Z"
+        "reason": "Covers the processed currency field, which is a different feature.",
+        "at": "2026-12-30T01:06:18.337Z"
       },
       "video/StIVhsnOHWY#12@20079d7dae65df3c": {
         "verdict": "drop",
-        "reason": "Covers the orders to import table, which is a different capability.",
-        "at": "2026-12-29T01:05:07.436Z"
+        "reason": "Covers the orders-to-import table, which is unrelated to document creation controls.",
+        "at": "2026-12-30T01:06:18.337Z"
       },
       "video/StIVhsnOHWY#13@20079d7dae65df3c": {
         "verdict": "drop",
-        "reason": "Covers selectively importing orders, which is a different capability.",
-        "at": "2026-12-29T01:05:07.436Z"
+        "reason": "Covers selective order import, which is a different capability.",
+        "at": "2026-12-30T01:06:18.337Z"
+      },
+      "video/VjYMhjjc3uw#1@3b036b1fba1049ab": {
+        "verdict": "drop",
+        "reason": "Describes order import in general for B2B.",
+        "at": "2026-12-30T01:06:18.337Z"
+      },
+      "video/VjYMhjjc3uw#5@3b036b1fba1049ab": {
+        "verdict": "drop",
+        "reason": "Covers customer assignment by location mapping, not reviewing contacts on Shopify orders.",
+        "at": "2026-12-30T01:06:18.337Z"
       },
       "video/YSDfDjrMUb0#9@edf9401ef5096ab0": {
         "verdict": "keep",
-        "reason": "Describes the new Use Shopify Order No. setting for Shopify order numbers on sales documents.",
-        "at": "2026-12-29T01:05:07.436Z"
+        "reason": "Describes the new Use Shopify Order No. setting that controls how the Shopify order number is used in sales documents.",
+        "at": "2026-12-30T01:06:18.337Z"
       }
     },
     "573341": {
@@ -3460,163 +3470,163 @@
     "573342": {
       "docs/learn-smb-docs/business-central/shopify/shopify-pos.md@2d728adf2f85c997": {
         "verdict": "drop",
-        "reason": "Shopify POS is a different capability from B2B companies and catalogs.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "Shopify POS page shares only the general product area, not B2B companies or catalogs.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "docs/learn-smb-docs/business-central/shopify/synchronize-customers.md@cbeaa7bee4b815b1": {
         "verdict": "keep",
-        "reason": "Documents company import, company mapping and company tax ID mapping covered by this feature.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "Documents company import, company mapping and company tax ID mapping, which are parts of this feature.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "docs/learn-smb-docs/business-central/shopify/synchronize-prices.md@51ad49348eee9464": {
         "verdict": "keep",
-        "reason": "Documents B2B catalog and market-specific price synchronization included in this feature.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "Documents B2B catalog pricing and market-specific price synchronization covered by this feature.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/3tmaVpPTQLw#10@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "Default contact permissions from the 2024 B2B release are an older capability that this feature doesn't describe.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "2024 default contact permissions setting is an older capability this feature doesn't describe.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/3tmaVpPTQLw#11@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "Automatic catalog creation from the 2024 release is an older capability, not this feature's improvements.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "Describes the 2024 automatic catalog creation capability, not this release's improvements.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/3tmaVpPTQLw#12@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "Describes the original 2024 B2B catalog management, an older capability.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "2024 B2B catalog management is an older capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/3tmaVpPTQLw#15@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "Introduces the Get Catalogs action from 2024; this feature only changes its tooltip.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "Introduces the 2024 Get Catalogs action, not the new tooltip or all-plans availability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/3tmaVpPTQLw#16@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "Describes the original 2024 catalog price sync, not the duplicate-sync prevention or market catalogs.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "2024 catalog price sync is an older capability, not the duplicate-sync prevention.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/3tmaVpPTQLw#18@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "Describes 2024 B2B order assignment, an older capability.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "2024 B2B order differentiation is an older capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/3tmaVpPTQLw#7@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "General B2B integration overview from 2024, too general to tie to this feature.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "Too general: an older overview of B2B integration.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/3tmaVpPTQLw#9@f381b3c57137df32": {
         "verdict": "drop",
-        "reason": "Describes 2024 company export settings, an older capability.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "2024 company export settings are an older capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/AR2FiD64wbw#2@40f5cd795914f79e": {
         "verdict": "drop",
-        "reason": "Describes company catalog pricing from 2024 wave 2, an older capability.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "2024 wave 2 company catalog pricing is an older capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/B-pxLlb-UN0#4@dc2812d0d76b6696": {
         "verdict": "drop",
-        "reason": "Separate product and price update controls are a different capability.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "Separating product and price update controls is a different capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/B-pxLlb-UN0#5@dc2812d0d76b6696": {
         "verdict": "drop",
         "reason": "Unit cost in price sync is a different capability.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/BwBR8JwwQa4#0@61db64003498b43b": {
         "verdict": "drop",
-        "reason": "Company location import from the 2025 release is an older capability.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "2025 wave 1 company location import is an older capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/BwBR8JwwQa4#1@61db64003498b43b": {
         "verdict": "drop",
-        "reason": "Tax ID entity mapping from 2025 wave 1 is an older capability.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "2025 wave 1 tax ID entity mapping is an older capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/BwBR8JwwQa4#2@61db64003498b43b": {
         "verdict": "drop",
-        "reason": "Customer export with tax ID from 2025 is an older capability.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "Customer export with tax ID is an older capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/BwBR8JwwQa4#3@61db64003498b43b": {
         "verdict": "drop",
         "reason": "Payment terms mapping isn't part of this feature.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/BwBR8JwwQa4#4@61db64003498b43b": {
         "verdict": "drop",
-        "reason": "Customer-specific automatic catalogs from 2025 are an older capability.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "2025 automatic catalog creation with customer pricing is an older capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/BwBR8JwwQa4#5@61db64003498b43b": {
         "verdict": "drop",
-        "reason": "The 2025 shop card tax ID export field is an older capability, not the new tax registration mapping.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "2025 wave 1 shop card tax ID export field is an older capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/BwBR8JwwQa4#6@61db64003498b43b": {
         "verdict": "drop",
-        "reason": "The company attention field in locations isn't part of this feature.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "Company attention field isn't part of this feature.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/NMO822Jf_4E#3@e5b86f71212f9a9f": {
         "verdict": "drop",
-        "reason": "Mentions market catalog price sync only as a capability from a previous release, as background to presentment currencies.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "The segment itself calls market catalog price sync a previous-release capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/p-pwG6f5srY#3@ca55c7fb3ebf87a3": {
         "verdict": "drop",
-        "reason": "Customer-specific catalog pricing from 2024 wave 2 is an older capability.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "2024 customer-specific catalog pricing is an older capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
-      "video/VjYMhjjc3uw#0@11c2ba66ad06d518": {
+      "video/VjYMhjjc3uw#0@3b036b1fba1049ab": {
         "verdict": "drop",
-        "reason": "Multi-location company import from 2025 wave 2 is an older capability.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "2025 wave 2 multi-location import is an older capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
-      "video/VjYMhjjc3uw#2@11c2ba66ad06d518": {
+      "video/VjYMhjjc3uw#2@3b036b1fba1049ab": {
         "verdict": "drop",
-        "reason": "Introduces the Companies list from 2025; this feature adds navigation access, which the evidence doesn't show.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "The Shopify Companies list from 2025 is older; this feature adds role center navigation, which isn't shown.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
-      "video/VjYMhjjc3uw#3@11c2ba66ad06d518": {
+      "video/VjYMhjjc3uw#3@3b036b1fba1049ab": {
         "verdict": "drop",
-        "reason": "The 2025 Locations list is an older capability.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "2025 Locations list page is an older capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
-      "video/VjYMhjjc3uw#4@11c2ba66ad06d518": {
+      "video/VjYMhjjc3uw#4@3b036b1fba1049ab": {
         "verdict": "drop",
-        "reason": "Location-to-customer mapping from 2025 wave 2 is an older capability.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "2025 location-to-customer mapping is an older capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
-      "video/VjYMhjjc3uw#5@11c2ba66ad06d518": {
+      "video/VjYMhjjc3uw#6@3b036b1fba1049ab": {
         "verdict": "drop",
-        "reason": "Location-based order customer assignment from 2025 wave 2 is an older capability.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "Pushing BC customers to Shopify companies is an older capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
-      "video/VjYMhjjc3uw#6@11c2ba66ad06d518": {
+      "video/VjYMhjjc3uw#7@3b036b1fba1049ab": {
         "verdict": "drop",
-        "reason": "Pushing customers to Shopify companies isn't described in this feature.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "2025 automatic catalog creation for locations is an older capability.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/YSDfDjrMUb0#5@edf9401ef5096ab0": {
         "verdict": "keep",
-        "reason": "Shows company synchronization now available on all Shopify plans, the core of this feature.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "Shows company synchronization available by default on all Shopify plans, the core of this feature.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/YSDfDjrMUb0#6@edf9401ef5096ab0": {
         "verdict": "keep",
-        "reason": "Shows market catalogs linked to BC catalogs and the prevention of duplicate price sync.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "Shows market catalogs and preventing duplicate price synchronization, which this feature describes.",
+        "at": "2026-12-30T01:06:18.478Z"
       },
       "video/YSDfDjrMUb0#7@edf9401ef5096ab0": {
         "verdict": "keep",
-        "reason": "Shows company location tax registration IDs imported and used for mapping, matching the tax ID improvements.",
-        "at": "2026-12-28T01:04:47.596Z"
+        "reason": "Shows company tax registration ID import and mapping, one of this feature's improvements.",
+        "at": "2026-12-30T01:06:18.478Z"
       }
     },
     "573343": {
@@ -5086,43 +5096,48 @@
     "573370": {
       "docs/learn-devitpro/dev-itpro/ai/ai-agent-sdk-configuration.md@200c106b57e9eee3": {
         "verdict": "drop",
-        "reason": "Covers configuring agents through code in general, not granting permissions an agent asks for.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "This page covers setting up agents in code in general, and nothing in it is about granting permissions an agent requests.",
+        "at": "2026-12-30T01:06:03.327Z"
       },
       "docs/learn-devitpro/dev-itpro/ai/ai-development-toolkit-permissions-profiles.md@5fd261b9f51144d4": {
         "verdict": "drop",
-        "reason": "Explains permission sets, profiles and permission intersection, with nothing about agents requesting more permissions.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "This page covers permission sets, profiles and permission intersection in general, not assigning permissions an agent requests.",
+        "at": "2026-12-30T01:06:03.327Z"
       },
       "docs/learn-devitpro/dev-itpro/ai/ai-development-toolkit-permissions.md@f1010f397e522010": {
         "verdict": "drop",
-        "reason": "Describes access controls and permission intersection in general, not assigning permissions when an agent requests them.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "This page covers agent access controls and admin permission sets in general, with no mention of agents requesting more permissions.",
+        "at": "2026-12-30T01:06:03.327Z"
       },
-      "video/MKuOgMWXJ_8#3@78b06bebc9753d98": {
+      "video/MNwTt06ZxwY#1@f9138a7267a8e6ab": {
         "verdict": "drop",
-        "reason": "Is about reducing a sample agent's permission sets, not handling agent permission requests.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/MNwTt06ZxwY#1@479041a494d87db7": {
-        "verdict": "drop",
-        "reason": "Is about which users can access and manage an agent, not what the agent itself is allowed to do.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "This segment is about sharing an agent with other users, not granting the agent permissions it requests.",
+        "at": "2026-12-30T01:06:03.327Z"
       },
       "video/moPzf04Mwlc#9@ffc4acb3588a0b4e": {
         "verdict": "drop",
-        "reason": "Explains that agents inherit the user's permission limits, which is a different and older behavior.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "This segment explains that an agent's permissions are capped by the user's, which is an older idea and not the request feature.",
+        "at": "2026-12-30T01:06:03.327Z"
       },
       "video/nbGw2g3KMXI#4@4ba8547ff7d2f8f1": {
         "verdict": "drop",
-        "reason": "Is a general overview of agent permissions with nothing about requesting more.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "This segment only says agents need permissions; it is too general to tell.",
+        "at": "2026-12-30T01:06:03.327Z"
+      },
+      "video/UQmuMPRlHek#9@bacf05ef0b6c7ef8": {
+        "verdict": "drop",
+        "reason": "This segment is about controlling which Copilot features users can access, a different capability.",
+        "at": "2026-12-30T01:06:03.327Z"
+      },
+      "video/Vq9Nk6_uxmQ#13@0e0f2b87a76d8470": {
+        "verdict": "drop",
+        "reason": "This segment covers permission intersection only, not assigning permissions an agent requests.",
+        "at": "2026-12-30T01:06:03.327Z"
       },
       "video/XhO4oFmoh1M#11@611199138be56fc8": {
         "verdict": "drop",
-        "reason": "Is about admins setting agent permission sets in general, not granting permissions an agent requests.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "This segment covers admins editing agent permission sets in general, with no request-based assignment.",
+        "at": "2026-12-30T01:06:03.327Z"
       }
     },
     "573371": {
@@ -6185,212 +6200,77 @@
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-23-3.md@70390aec75891c1f": {
         "verdict": "drop",
         "reason": "Generic 1099/1096 form updates in 23.3, not IRIS file generation for manual upload.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "at": "2026-12-30T01:06:07.901Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-27-2.md@5e2da10f7d862b6f": {
         "verdict": "drop",
         "reason": "IRS 1099 vendor overview is a different capability.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "at": "2026-12-30T01:06:07.901Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/UnitedStates/how-to-1099-report.md@660bb90eb064f88a": {
         "verdict": "keep",
-        "reason": "Documents 1099 submission via IRIS and manual methods, covering manual IRIS submission.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "Documents 1099 submission via IRIS, magnetic media, or manual methods, covering manual IRIS submission.",
+        "at": "2026-12-30T01:06:07.901Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/UnitedStates/introduction-to-the-irs-forms.md@25c23f52943ebe46": {
         "verdict": "drop",
-        "reason": "General 1099 overview mentioning IRIS e-filing, not manual IRIS file upload.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "General overview of 1099 forms and IRIS e-filing, not the manual upload file.",
+        "at": "2026-12-30T01:06:07.901Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/UnitedStates/tax-1099-changes.md@6d2a175c4fea4080": {
         "verdict": "drop",
-        "reason": "About form box format changes, not IRIS file generation.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "Form box format changes, unrelated to IRIS submission files.",
+        "at": "2026-12-30T01:06:07.901Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/UnitedStates/united-states-local-functionality.md@28e421b875fa818e": {
         "verdict": "drop",
-        "reason": "General US localization page listing topics.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "General US localization page listing 1099 forms.",
+        "at": "2026-12-30T01:06:07.901Z"
       },
-      "video/H5EuObmeF4o#17@81bcc46a2071446e": {
+      "video/H5EuObmeF4o#17@9c72cc78eaf2706a": {
         "verdict": "drop",
-        "reason": "Generic electronic submission, not manual IRIS file upload.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "Generic electronic submission mention, not IRIS-compatible files for manual upload.",
+        "at": "2026-12-30T01:06:07.901Z"
       },
-      "video/WI_3mjpQ2JU#0@dd41a84e9519495b": {
+      "video/WI_3mjpQ2JU#0@022465c59c641a1f": {
         "verdict": "drop",
-        "reason": "General redesign of 1099 app.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "Describes the 2024 redesign of the 1099 app, an older capability.",
+        "at": "2026-12-30T01:06:07.901Z"
       },
-      "video/WI_3mjpQ2JU#1@dd41a84e9519495b": {
+      "video/WI_3mjpQ2JU#1@022465c59c641a1f": {
         "verdict": "drop",
-        "reason": "Multi-year setup, different capability.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "Multi-year IRS setup is a different capability.",
+        "at": "2026-12-30T01:06:07.901Z"
       },
-      "video/WI_3mjpQ2JU#10@dd41a84e9519495b": {
+      "video/WI_3mjpQ2JU#2@022465c59c641a1f": {
         "verdict": "drop",
-        "reason": "Default data setup, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "Form document structure is a different capability.",
+        "at": "2026-12-30T01:06:07.901Z"
       },
-      "video/WI_3mjpQ2JU#11@dd41a84e9519495b": {
+      "video/WI_3mjpQ2JU#26@022465c59c641a1f": {
         "verdict": "drop",
-        "reason": "Reporting periods setup, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "Form document creation from invoices is a different capability.",
+        "at": "2026-12-30T01:06:07.901Z"
       },
-      "video/WI_3mjpQ2JU#12@dd41a84e9519495b": {
+      "video/WI_3mjpQ2JU#4@022465c59c641a1f": {
         "verdict": "drop",
-        "reason": "Form box minimum amounts, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "Describes API-based direct filing (A2A), not manual file upload.",
+        "at": "2026-12-30T01:06:07.901Z"
       },
-      "video/WI_3mjpQ2JU#13@dd41a84e9519495b": {
+      "video/WI_3mjpQ2JU#5@022465c59c641a1f": {
         "verdict": "drop",
-        "reason": "Vendor setup, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "PDF copy substitution is a different capability.",
+        "at": "2026-12-30T01:06:07.901Z"
       },
-      "video/WI_3mjpQ2JU#14@dd41a84e9519495b": {
+      "video/WI_3mjpQ2JU#7@022465c59c641a1f": {
         "verdict": "drop",
-        "reason": "Document constraint, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "Email distribution to vendors is a different capability.",
+        "at": "2026-12-30T01:06:07.901Z"
       },
-      "video/WI_3mjpQ2JU#15@dd41a84e9519495b": {
+      "video/WI_3mjpQ2JU#9@022465c59c641a1f": {
         "verdict": "drop",
-        "reason": "Status workflow, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#16@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Plain paper printing, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#17@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Email configuration, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#18@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "TIN masking, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#19@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Statement setup, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#2@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Document structure, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#20@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Instructions setup, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#21@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Adjustments, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#22@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Copy setup, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#23@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Suggest vendors, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#24@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Propagate vendor setup, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#25@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Vendor card fields, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#26@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Form document creation, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#27@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Replace option, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#28@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Line details, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#29@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Include field, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#3@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "History and retention, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#30@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Mark submitted workaround, not IRIS file generation.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#31@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Printing copies, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#32@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Instructions text, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#33@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Email to vendors, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#34@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Email subject config, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#4@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "API-based e-filing (A2A), not manual file upload.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#5@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "PDF substitution, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#6@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Layout customization, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#7@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Email distribution, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#8@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Manual printing for vendors, not manual IRIS upload.",
-        "at": "2026-11-30T14:55:02.349Z"
-      },
-      "video/WI_3mjpQ2JU#9@dd41a84e9519495b": {
-        "verdict": "drop",
-        "reason": "Data migration, unrelated.",
-        "at": "2026-11-30T14:55:02.349Z"
+        "reason": "Legacy data transfer is a different capability.",
+        "at": "2026-12-30T01:06:07.901Z"
       }
     },
     "574126": {
@@ -7050,63 +6930,18 @@
     "576836": {
       "docs/learn-smb-docs/business-central/shopify/synchronize-customers.md@cbeaa7bee4b815b1": {
         "verdict": "keep",
-        "reason": "This is the Learn page the feature itself links to, and it documents Company Import from Shopify and company mapping, which make up the company sync now on all plans.",
-        "at": "2026-11-30T14:55:02.398Z"
+        "reason": "The roadmap item names this Learn page, and it documents company import and mapping, which is the company sync capability.",
+        "at": "2026-12-30T01:06:20.928Z"
       },
-      "video/BwBR8JwwQa4#0@7bd4205992410d84": {
+      "video/BwBR8JwwQa4#0@61db64003498b43b": {
         "verdict": "drop",
-        "reason": "A 2025 wave 1 video on importing company locations; it shows the earlier B2B capability, not the move to more Shopify plans.",
-        "at": "2026-11-30T14:55:02.398Z"
+        "reason": "Describes the earlier 2025 wave 1 company location import, not B2B becoming available on more Shopify plans.",
+        "at": "2026-12-30T01:06:20.928Z"
       },
-      "video/BwBR8JwwQa4#1@7bd4205992410d84": {
+      "video/VjYMhjjc3uw#0@3b036b1fba1049ab": {
         "verdict": "drop",
-        "reason": "Mapping companies to customers by tax ID is an older wave 1 feature and says nothing about plan availability.",
-        "at": "2026-11-30T14:55:02.398Z"
-      },
-      "video/BwBR8JwwQa4#3@7bd4205992410d84": {
-        "verdict": "drop",
-        "reason": "Payment terms mapping from wave 1 is an earlier capability, not the plan change.",
-        "at": "2026-11-30T14:55:02.398Z"
-      },
-      "video/BwBR8JwwQa4#4@7bd4205992410d84": {
-        "verdict": "drop",
-        "reason": "Automatic catalog creation from wave 1 is the older catalog feature, not the market catalog changes for more plans.",
-        "at": "2026-11-30T14:55:02.398Z"
-      },
-      "video/BwBR8JwwQa4#6@7bd4205992410d84": {
-        "verdict": "drop",
-        "reason": "Filling in the company/attention field on locations is a minor older detail that this feature does not cover.",
-        "at": "2026-11-30T14:55:02.398Z"
-      },
-      "video/VjYMhjjc3uw#0@11c2ba66ad06d518": {
-        "verdict": "drop",
-        "reason": "Multi-location B2B company import from wave 2 predates this plan change.",
-        "at": "2026-11-30T14:55:02.398Z"
-      },
-      "video/VjYMhjjc3uw#2@11c2ba66ad06d518": {
-        "verdict": "drop",
-        "reason": "The Shopify Companies list from wave 2 is an older capability with no link to the plan change.",
-        "at": "2026-11-30T14:55:02.398Z"
-      },
-      "video/VjYMhjjc3uw#3@11c2ba66ad06d518": {
-        "verdict": "drop",
-        "reason": "The Shopify Locations list from wave 2 is an older capability, not the plan change.",
-        "at": "2026-11-30T14:55:02.398Z"
-      },
-      "video/VjYMhjjc3uw#4@11c2ba66ad06d518": {
-        "verdict": "drop",
-        "reason": "Mapping locations to customers was introduced in wave 2 and comes before the plan change.",
-        "at": "2026-11-30T14:55:02.398Z"
-      },
-      "video/VjYMhjjc3uw#5@11c2ba66ad06d518": {
-        "verdict": "drop",
-        "reason": "Assigning order customers from location mappings is a wave 2 feature; this video shows it before it reached more plans.",
-        "at": "2026-11-30T14:55:02.398Z"
-      },
-      "video/VjYMhjjc3uw#6@11c2ba66ad06d518": {
-        "verdict": "drop",
-        "reason": "Pushing Business Central customers to Shopify as companies is a different, older capability that this feature does not mention.",
-        "at": "2026-11-30T14:55:02.398Z"
+        "reason": "Describes the earlier 2025 wave 2 multi-location company import, not B2B becoming available on more Shopify plans.",
+        "at": "2026-12-30T01:06:20.928Z"
       }
     },
     "576839": {
@@ -7485,410 +7320,415 @@
     "578065": {
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-25-3.md@09bbc9e0701a0d94": {
         "verdict": "drop",
-        "reason": "Release note only mentions the Sales Order Agent early access program, not this feature.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "This links to the Early Access Program in release notes and doesn't describe this feature.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-3.md@ebbe721b34d39987": {
         "verdict": "drop",
-        "reason": "Generic release summary listing Sales Order Agent without describing these capabilities.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "This release note only mentions the Sales Order Agent by name, with no detail of this feature.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-4.md@29a223ba45d9b2d2": {
         "verdict": "drop",
-        "reason": "Generic mention of Sales Order Agent enhancements without describing this feature.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "The phrase 'Sales Order Agent enhancements' in an older update is too general to tie to this feature.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-27-1.md@9e780ad06df78933": {
         "verdict": "drop",
-        "reason": "Generic 'Enhanced Sales Order Agent' mention in an earlier release, too general.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "'Enhanced Sales Order Agent' in the 27.1 notes is too general and doesn't describe these capabilities.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "docs/learn-smb-docs/business-central/faqs-sales-order-taker-agent.md@0e761eb3444f0b3e": {
         "verdict": "drop",
-        "reason": "General FAQ about the agent, not describing multi-instance, relevance filtering, or other new capabilities.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "This general FAQ about the agent doesn't describe multiple instances, relevance filtering or the other new capabilities.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "docs/learn-smb-docs/business-central/sales-order-agent-item-availability.md@4c9f88bbe97f5cd5": {
         "verdict": "drop",
-        "reason": "Item availability is a different capability.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "Item availability checking is a different capability.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/_JkZCp64jNw#0@c0755ded5fa23f3c": {
         "verdict": "drop",
-        "reason": "General introduction of the agent from an earlier release.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "This is a general overview of the agent from the 2025 wave 1 launch.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/_JkZCp64jNw#1@c0755ded5fa23f3c": {
         "verdict": "drop",
-        "reason": "Item availability feature is a different capability.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "Item availability is a different capability.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/_JkZCp64jNw#2@c0755ded5fa23f3c": {
         "verdict": "drop",
-        "reason": "Email insights with availability/pricing is a different, older capability.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "Adding availability and pricing details to agent emails is a different capability.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/2ujWYYecA2c#1@dd3087755f6b49ef": {
         "verdict": "keep",
-        "reason": "Demonstrates the new Try it out experience for creating test tasks without a real email.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "It shows the new Try it out experience for creating test tasks without a real inbox.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/2ujWYYecA2c#5@dd3087755f6b49ef": {
         "verdict": "drop",
-        "reason": "General inbox connection setup; doesn't show the new mandatory folder selection or multi-instance.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "It shows inbox and folder connection as an optional setting, not the new mandatory folder selection or the per-instance setup.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/2ujWYYecA2c#7@dd3087755f6b49ef": {
         "verdict": "drop",
-        "reason": "Availability/capable-to-promise settings are a different capability.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "Availability and capable-to-promise settings are not part of this feature.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/4nFViDASGhg#2@f64bf532be3480c7": {
         "verdict": "drop",
-        "reason": "Custom email signature is an older 2025 wave 2 capability, not the per-instance feature.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "The custom email signature came in the earlier 2025 wave 2 release, not this one.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/4nFViDASGhg#3@f64bf532be3480c7": {
         "verdict": "drop",
-        "reason": "Attachment analysis toggle is an older capability, not the raised page limits or skip diagnostics.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "The attachment analysis toggle and daily limit are an older configuration, not the new page limits or skip diagnostics.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/4nFViDASGhg#4@f64bf532be3480c7": {
         "verdict": "drop",
         "reason": "Autonomous processing levels are a different, older capability.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/4nFViDASGhg#8@f64bf532be3480c7": {
         "verdict": "drop",
-        "reason": "Review configuration points are a different, older capability.",
-        "at": "2026-12-15T00:55:53.352Z"
-      },
-      "video/7QJeTXzZaEk#0@3e02642f608465f9": {
-        "verdict": "drop",
-        "reason": "General description of the agent.",
-        "at": "2026-12-15T00:55:53.352Z"
-      },
-      "video/7QJeTXzZaEk#1@3e02642f608465f9": {
-        "verdict": "drop",
-        "reason": "Email account wizard is general setup, not this feature.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "Review checkpoint settings are a different capability.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/9cOdjHU15rE#1@fee18aa89031d5f0": {
         "verdict": "drop",
-        "reason": "Too general mention of a sales agent.",
-        "at": "2026-12-15T00:55:53.352Z"
-      },
-      "video/EwN3xb2q7vE#5@04adb10eb2ea124e": {
-        "verdict": "drop",
-        "reason": "Describes agent instances generically in the dev toolkit, not multiple Sales Order Agents per company.",
-        "at": "2026-12-15T00:55:53.352Z"
-      },
-      "video/H5EuObmeF4o#0@61f95a0629a0e022": {
-        "verdict": "drop",
-        "reason": "Generic 2025 wave 2 enhancement mention, too general.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "This is a general mention of the sales agent.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/j6gadQyB4gM#0@ecbdfbe5ccc5b984": {
         "verdict": "drop",
-        "reason": "Custom email signature is an older capability, not this feature.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "The custom signature is an earlier, separate capability.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/Qmd6_5vYKDg#1@6e64dcbbd8acced9": {
-        "verdict": "drop",
-        "reason": "Describes the existing 2025 item search fields, not the new multi-layer matching strategy.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "verdict": "keep",
+        "reason": "It shows the agent searching items by identifiers such as GTIN, by references and by attributes, which is part of the item matching.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/Qmd6_5vYKDg#2@6e64dcbbd8acced9": {
-        "verdict": "drop",
-        "reason": "Attribute search from 2025 describes older search behavior, not the new AI semantic ranking.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "verdict": "keep",
+        "reason": "It shows matching on attributes such as material, size and color, which is the semantic attribute matching layer.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/Qmd6_5vYKDg#3@6e64dcbbd8acced9": {
         "verdict": "drop",
-        "reason": "Variant matching from 2025 is older search behavior not covered by this feature.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "Matching on item variants isn't among the matching layers this feature describes.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/Qmd6_5vYKDg#4@6e64dcbbd8acced9": {
-        "verdict": "drop",
-        "reason": "Identifier search from 2025 describes the existing search, not the new layered exact-match step.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "verdict": "keep",
+        "reason": "It shows search by item identifiers and vendor numbers, which is the exact identifier match layer.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/Qmd6_5vYKDg#5@6e64dcbbd8acced9": {
-        "verdict": "drop",
-        "reason": "Item reference search from 2025 is older search behavior.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "verdict": "keep",
+        "reason": "It shows matching through item references and vendor item numbers, which is the cross-reference identifier lookup.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/Qmd6_5vYKDg#6@6e64dcbbd8acced9": {
         "verdict": "drop",
-        "reason": "Extended text and translations search is older behavior not in this feature.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "Searching extended text and translations isn't part of this feature's matching strategy.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/Qmd6_5vYKDg#7@6e64dcbbd8acced9": {
         "verdict": "drop",
-        "reason": "General natural language item recognition from 2025, not the new multi-layer strategy.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "This general description of natural language item recognition is too broad to tie to the new multi-layer matching.",
+        "at": "2026-12-30T01:06:27.476Z"
+      },
+      "video/Vq9Nk6_uxmQ#11@0e0f2b87a76d8470": {
+        "verdict": "drop",
+        "reason": "The item availability search page is a different capability.",
+        "at": "2026-12-30T01:06:27.476Z"
+      },
+      "video/Vq9Nk6_uxmQ#12@0e0f2b87a76d8470": {
+        "verdict": "drop",
+        "reason": "Smarter search on item pages is a platform UI feature, not the agent's item matching.",
+        "at": "2026-12-30T01:06:27.476Z"
+      },
+      "video/Vq9Nk6_uxmQ#24@0e0f2b87a76d8470": {
+        "verdict": "drop",
+        "reason": "Multi-language email processing is a different capability.",
+        "at": "2026-12-30T01:06:27.476Z"
       },
       "video/xJ8gYzvWnTI#2@9983b24cf8790b94": {
         "verdict": "drop",
-        "reason": "Too general mention of the sales order agent.",
-        "at": "2026-12-15T00:55:53.352Z"
+        "reason": "This is a general mention of the agent.",
+        "at": "2026-12-30T01:06:27.476Z"
       }
     },
     "578068": {
       "docs/learn-devitpro/dev-itpro/ai/ai-agent-sdk-convert-agent.md@adaaf9e71196c4b6": {
         "verdict": "keep",
-        "reason": "Documents exporting a prototyped agent's settings (profile, permissions, instructions), which covers the export part of the feature.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Covers exporting a prototyped agent's settings (instructions, profiles, permissions), which matches the export of agent definitions.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "docs/learn-devitpro/dev-itpro/ai/ai-agent-sdk-define-register.md@5f755ea109df630e": {
         "verdict": "drop",
-        "reason": "Covers registering agents in AL code, a separate developer capability from the in-product design experience.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Covers registering agents in AL code through interfaces, a separate developer SDK capability, not the in-product design experience.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "docs/learn-devitpro/dev-itpro/ai/ai-development-toolkit-instructions.md@1e29e421e61d2c98": {
         "verdict": "keep",
-        "reason": "Explains how to write and refine agent instructions, a core part of the design experience.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Documents how to write and refine agent instructions with AI assistance, a core part of the design experience.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "docs/learn-devitpro/dev-itpro/ai/ai-development-toolkit-tasks-api.md@cfc107dec6d92d47": {
         "verdict": "keep",
-        "reason": "Documents the toolkit's AL APIs for custom agents, which the feature cites for developer integration.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Documents the toolkit's AL API for custom agents, which the feature says developers can use for integration.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "docs/learn-devitpro/dev-itpro/ai/create-agent-in-copilot-studio.md@ef98191509ce54c0": {
         "verdict": "drop",
-        "reason": "Covers Copilot Studio agents connecting to BC, not designing agents inside BC.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Covers Copilot Studio agents connecting to Business Central, a different capability.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "docs/learn-devitpro/dev-itpro/ai/transparency-note-ai-development-toolkit.md@b81a4f4836be64cb": {
         "verdict": "keep",
-        "reason": "Transparency note on the AI Development Toolkit sandbox for prototyping agents, covering instructions, permissions and troubleshooting.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Transparency note for the AI Development Toolkit sandbox prototyping experience this feature introduces.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-5.md@dfd44a2cf73d80ed": {
         "verdict": "drop",
-        "reason": "Release update page about built-in agents and hotfixes, not the agent design experience.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Release update notes about built-in agents and hotfixes, not the agent design experience.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "docs/learn-smb-docs/business-central/faqs-sales-order-taker-agent.md@0e761eb3444f0b3e": {
         "verdict": "drop",
-        "reason": "About the built-in Sales Order Agent, not custom agent design.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "About the built-in Sales Order Agent, not designing custom agents.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "docs/learn-smb-docs/business-central/sales-order-agent-process.md@b3cb55097157dc7e": {
         "verdict": "drop",
-        "reason": "About the built-in Sales Order Agent, not custom agent design.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "About the built-in Sales Order Agent's processing, a different capability.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "docs/learn-smb-docs/business-central/sales-order-agent.md@2f340116af14f51d": {
         "verdict": "drop",
-        "reason": "About the built-in Sales Order Agent, not custom agent design.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Overview of the built-in Sales Order Agent, not the design experience.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/_JkZCp64jNw#0@c0755ded5fa23f3c": {
         "verdict": "drop",
-        "reason": "Demonstrates the Sales Order Agent, a different capability.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Shows the Sales Order Agent, a separate built-in agent.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/9cOdjHU15rE#1@fee18aa89031d5f0": {
         "verdict": "drop",
-        "reason": "General mention of the sales agent, too general and a different capability.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "General mention of the sales agent, unrelated to designing agents.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/AMVAiPTfSrU#5@8e56bd0b31620b69": {
         "verdict": "drop",
-        "reason": "Too vague about partner agent development to tie to the in-product design experience.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Too general about partners building agents to tie to this feature.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/H5EuObmeF4o#0@9c72cc78eaf2706a": {
         "verdict": "drop",
-        "reason": "About Sales Order Agent enhancements.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "About Sales Order Agent enhancements, a different feature.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/juUBVPfIp8A#1@194c16f48e83d419": {
         "verdict": "keep",
-        "reason": "Describes the toolkit's support for designing agents in BC, in public preview.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Announces the toolkit's agent design capability, in public preview.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/MNwTt06ZxwY#0@f9138a7267a8e6ab": {
         "verdict": "keep",
-        "reason": "Shows creating and configuring an agent instance in the design experience.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Shows creating and configuring a custom agent instance in the design experience.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/MNwTt06ZxwY#11@f9138a7267a8e6ab": {
         "verdict": "keep",
         "reason": "Shows exporting agent definitions with profile, permissions and instructions.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/MNwTt06ZxwY#12@f9138a7267a8e6ab": {
         "verdict": "drop",
-        "reason": "About production deployment through extensions, a different capability.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Covers deploying agents to production via extensions, a later and different capability.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/MNwTt06ZxwY#20@f9138a7267a8e6ab": {
-        "verdict": "keep",
-        "reason": "Shows a designed agent running a multi-step workflow with user intervention and refinement.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "verdict": "drop",
+        "reason": "A general scenario demo that doesn't clearly show a design-experience capability.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/MNwTt06ZxwY#3@f9138a7267a8e6ab": {
         "verdict": "keep",
-        "reason": "Shows defining and refining agent instructions.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Shows defining and refining agent instructions with prompting best practices.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/MNwTt06ZxwY#5@f9138a7267a8e6ab": {
         "verdict": "keep",
-        "reason": "Shows invoking and testing an agent with simulated email tasks.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Shows invoking an agent with tasks that mimic incoming emails, as the feature describes.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/MNwTt06ZxwY#7@f9138a7267a8e6ab": {
         "verdict": "keep",
-        "reason": "Shows the task log and detailed execution views used for troubleshooting.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Shows the task log and step details used for troubleshooting agent runs.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/moPzf04Mwlc#0@ffc4acb3588a0b4e": {
         "verdict": "keep",
         "reason": "Shows the wizard for creating custom agents with profile, permissions and instructions.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/nbGw2g3KMXI#0@4ba8547ff7d2f8f1": {
         "verdict": "drop",
-        "reason": "About the built-in Sales Order Agent.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Describes the built-in Sales Order Agent only.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/nbGw2g3KMXI#1@4ba8547ff7d2f8f1": {
         "verdict": "drop",
-        "reason": "About the built-in Payables Agent.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Describes the built-in Payables Agent only.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/nbGw2g3KMXI#2@4ba8547ff7d2f8f1": {
         "verdict": "drop",
-        "reason": "About the Expense agent, a different capability.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Describes the Expense agent, a different capability.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/nbGw2g3KMXI#3@4ba8547ff7d2f8f1": {
         "verdict": "keep",
-        "reason": "Describes building custom agents inside BC in a sandbox.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Describes building custom agents inside Business Central in a sandbox.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/nbGw2g3KMXI#37@4ba8547ff7d2f8f1": {
         "verdict": "drop",
-        "reason": "About developing agents in AL code, a different capability.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Covers developing agents in AL code, a separate capability.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/nbGw2g3KMXI#5@4ba8547ff7d2f8f1": {
         "verdict": "keep",
-        "reason": "Explains configuring agents with instructions.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Explains configuring custom agents with instructions.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/nPF84Ufkn4k#0@3bac239b570ceb3b": {
         "verdict": "keep",
-        "reason": "Explains the agent runtime that the feature describes as the foundation for agents.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Explains the agent runtime, including the timeline view, which the feature describes.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/Qmd6_5vYKDg#0@6e64dcbbd8acced9": {
         "verdict": "drop",
-        "reason": "About the Sales Order Agent.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "About the built-in Sales Order Agent.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/UIL8ej7mSKQ#0@4f8446f09d13e0af": {
         "verdict": "drop",
-        "reason": "About a Sales Order Agent enhancement.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Covers a Sales Order Agent enhancement, a different feature.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/UIL8ej7mSKQ#1@4f8446f09d13e0af": {
         "verdict": "drop",
-        "reason": "About a Sales Order Agent enhancement.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Covers a Sales Order Agent enhancement, a different feature.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/UIL8ej7mSKQ#2@4f8446f09d13e0af": {
         "verdict": "drop",
-        "reason": "About a Sales Order Agent enhancement.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Covers a Sales Order Agent enhancement, a different feature.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/UIL8ej7mSKQ#3@4f8446f09d13e0af": {
         "verdict": "drop",
-        "reason": "About a Sales Order Agent enhancement.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Covers a Sales Order Agent enhancement, a different feature.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
-      "video/Vq9Nk6_uxmQ#1@6e05dd614709307e": {
-        "verdict": "drop",
-        "reason": "Only mentions the built-in Sales Order Agent.",
-        "at": "2026-12-27T00:42:07.338Z"
-      },
-      "video/Vq9Nk6_uxmQ#18@6e05dd614709307e": {
+      "video/Vq9Nk6_uxmQ#0@0e0f2b87a76d8470": {
         "verdict": "keep",
-        "reason": "Shows the custom agent creation wizard in the sandbox.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Describes no-code custom agent building in sandboxes with instructions, profile and permissions.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
-      "video/Vq9Nk6_uxmQ#2@6e05dd614709307e": {
+      "video/Vq9Nk6_uxmQ#1@0e0f2b87a76d8470": {
         "verdict": "drop",
-        "reason": "Only mentions the built-in Payables Agent.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Mentions the built-in Sales Order Agent only as a reference point.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
-      "video/Vq9Nk6_uxmQ#22@6e05dd614709307e": {
-        "verdict": "drop",
-        "reason": "About PDF and image analysis, a different platform capability.",
-        "at": "2026-12-27T00:42:07.338Z"
-      },
-      "video/Vq9Nk6_uxmQ#23@6e05dd614709307e": {
-        "verdict": "drop",
-        "reason": "General point about language model knowledge, too general to tie to this feature.",
-        "at": "2026-12-27T00:42:07.338Z"
-      },
-      "video/Vq9Nk6_uxmQ#24@6e05dd614709307e": {
-        "verdict": "drop",
-        "reason": "About Sales Order Agent multi-language handling.",
-        "at": "2026-12-27T00:42:07.338Z"
-      },
-      "video/Vq9Nk6_uxmQ#3@6e05dd614709307e": {
+      "video/Vq9Nk6_uxmQ#18@0e0f2b87a76d8470": {
         "verdict": "keep",
-        "reason": "Explains natural language instructions for custom agents.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Shows the wizard for creating custom agents in the sandbox.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
-      "video/Vq9Nk6_uxmQ#4@6e05dd614709307e": {
+      "video/Vq9Nk6_uxmQ#2@0e0f2b87a76d8470": {
+        "verdict": "drop",
+        "reason": "Mentions the built-in Payables Agent only.",
+        "at": "2026-12-30T01:06:26.890Z"
+      },
+      "video/Vq9Nk6_uxmQ#22@0e0f2b87a76d8470": {
+        "verdict": "drop",
+        "reason": "PDF and image analysis is a different platform capability not described in this feature.",
+        "at": "2026-12-30T01:06:26.890Z"
+      },
+      "video/Vq9Nk6_uxmQ#26@0e0f2b87a76d8470": {
+        "verdict": "drop",
+        "reason": "Covers the upcoming Agent SDK for shipping agents, a separate capability.",
+        "at": "2026-12-30T01:06:26.890Z"
+      },
+      "video/Vq9Nk6_uxmQ#3@0e0f2b87a76d8470": {
         "verdict": "keep",
-        "reason": "Explains agent profiles, which are configured when designing an agent.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Explains natural-language instructions for custom agents.",
+        "at": "2026-12-30T01:06:26.890Z"
+      },
+      "video/Vq9Nk6_uxmQ#4@0e0f2b87a76d8470": {
+        "verdict": "keep",
+        "reason": "Explains agent profiles, which are configured and tested in the design experience.",
+        "at": "2026-12-30T01:06:26.890Z"
+      },
+      "video/Vq9Nk6_uxmQ#6@0e0f2b87a76d8470": {
+        "verdict": "drop",
+        "reason": "Prompt-injection protection is too general to tie to this feature.",
+        "at": "2026-12-30T01:06:26.890Z"
+      },
+      "video/Vq9Nk6_uxmQ#9@0e0f2b87a76d8470": {
+        "verdict": "drop",
+        "reason": "Exposing extension fields to agents through configuration is a different capability.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/XhO4oFmoh1M#0@611199138be56fc8": {
         "verdict": "drop",
-        "reason": "About the Sales Order Agent.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Introduces the built-in Sales Order Agent.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/XhO4oFmoh1M#1@611199138be56fc8": {
         "verdict": "drop",
-        "reason": "About Sales Order Agent activation.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Covers configuring the Sales Order Agent, not designing custom agents.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/XhO4oFmoh1M#4@611199138be56fc8": {
         "verdict": "drop",
-        "reason": "About Sales Order Agent item search.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Covers Sales Order Agent item search.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/XhO4oFmoh1M#5@611199138be56fc8": {
         "verdict": "drop",
-        "reason": "About Sales Order Agent quote creation.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Covers Sales Order Agent quote creation.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/XhO4oFmoh1M#7@611199138be56fc8": {
         "verdict": "drop",
-        "reason": "About Sales Order Agent contact registration.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Covers Sales Order Agent contact registration.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/XhO4oFmoh1M#8@611199138be56fc8": {
         "verdict": "drop",
-        "reason": "About Sales Order Agent email processing.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Covers Sales Order Agent email processing.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/XhO4oFmoh1M#9@611199138be56fc8": {
         "verdict": "drop",
-        "reason": "About Sales Order Agent conversations.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Covers Sales Order Agent conversations with customers.",
+        "at": "2026-12-30T01:06:26.890Z"
       },
       "video/xJ8gYzvWnTI#2@9983b24cf8790b94": {
         "verdict": "drop",
-        "reason": "Only mentions the built-in Sales Order Agent.",
-        "at": "2026-12-27T00:42:07.338Z"
+        "reason": "Mentions the built-in Sales Order Agent only.",
+        "at": "2026-12-30T01:06:26.890Z"
       }
     },
     "579980": {

@@ -1,0 +1,23 @@
+{
+  "item_id": "blog/thinkaboutit-be/8481",
+  "page_id": "post/thinkaboutit-be/8481",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "warning",
+      "quote": "Remember that instructing an agent not to modify data is not the same as preventing it from doing so",
+      "objects": [],
+      "events": [],
+      "versions": [
+        "29"
+      ]
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.009191,
+    "posts_in_call": 2
+  }
+}

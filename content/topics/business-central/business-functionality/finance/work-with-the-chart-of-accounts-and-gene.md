@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.958Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -196,10 +196,10 @@ links:
     - post/duiliotacconi-com/2290
     - post/miljan-rs/908
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-38-keep-description--56fbbccc2b
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-51-dimension-no-in-dimension-value--f3607da2e9
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-59-allocation-account-design--edfa12d35b
     - post/thedynamicsexplorer-com/10452
     - post/thedynamicsexplorer-com/37144
-    - post/thedynamicsexplorer-com/8821
     - post/yzhums-com/64874
     - post/yzhums-com/66210
     - post/yzhums-com/66675
@@ -394,10 +394,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application](../../../../posts/duiliotacconi-com/2290.md) (community post): "hidden Use Concurrent Posting field in General Ledger Setup"
 - [Oops, I Did It Again: Reversing G/L Transactions in Business Central](../../../../posts/miljan-rs/908.md) (community post): "three methods to reverse General Ledger transactions in Business Central"
 - [BC Friday Tips #38 Keep Description](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-38-keep-description--56fbbccc2b.md) (community post): "Keep Description field preserves the description text when switching between account types"
+- [BC Friday Tips #51 Dimension No. in Dimension Value](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-51-dimension-no-in-dimension-value--f3607da2e9.md) (community post): "Dimension Value table has a hidden Global Dimension No. field."
 - [BC Friday Tips #59 Allocation Account Design](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-59-allocation-account-design--edfa12d35b.md) (community post): "Allocation Accounts automate the distribution of revenue or cost amounts through journals and documents"
 - [Dynamics 365 Business Central – Error Message “You have one or more documents that must be posted before you post document no….” when posting a Journal](../../../../posts/thedynamicsexplorer-com/10452.md) (community post): "journal's number series has manual numbers disabled but the user tries to enter a custom document number"
 - [Dynamics 365 Business Central – Handling the message “Only the Posting No. Series can be filled in on recurring journals” in Recurring Journals](../../../../posts/thedynamicsexplorer-com/37144.md) (community post): "Recurring journal lines remain after posting and their posting date moves forward"
-- [Dynamics GP to Business Central – How to Recreate the GL Summary Enquiry using G/L Account Balance, Analysis Mode or an Analysis View](../../../../posts/thedynamicsexplorer-com/8821.md) (community post): "GL account structures change from segmented codes to single codes with dimensions"
 - [Dynamics 365 Business Central: Copy Sales and Purchase Line Descriptions (Type G/L Account) to G/L Entries](../../../../posts/yzhums-com/64874.md) (community post): "Copy G/L Account line descriptions from sales and purchase documents"
 - [Dynamics 365 Business Central: Set the Document No. with dynamic dates in Recurring General Journals](../../../../posts/yzhums-com/66210.md) (community post): "Recurring General Journals allow you to set document numbers with dynamic dates"
 - [Dynamics 365 Business Central: “There is nothing to post because the journal does not contain a quantity or amount” when posting Recurring Journals](../../../../posts/yzhums-com/66675.md) (community post): "Recurring journals allow posting of fixed and variable amounts for repetitive transactions"

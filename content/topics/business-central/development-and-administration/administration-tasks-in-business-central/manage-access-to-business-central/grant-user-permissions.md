@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.256Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -62,7 +62,8 @@ links:
   topics:
     - topic/business-central/development-and-administration/administration-tasks-in-business-central/manage-access-to-business-central
   localizations: []
-  videos: []
+  videos:
+    - video/YbuO1n_Lqj0
   posts:
     - post/thedynamicsexplorer-com/37042
     - post/yzhums-com/61951
@@ -83,7 +84,7 @@ children: []
 coverage:
   learn: 2
   code: 21
-  video: 0
+  video: 1
   blog: 4
   guideline: 0
 bc_forms:
@@ -157,6 +158,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to disable/hide Power Automate action group for all users](../../../../../posts/yzhums-com/61951.md) (community post): "can be hidden per user via permission 9630 Allow Action Automate"
 - [Business Central 2026 release wave 1 (BC28): Audit user and group permissions across apps (new Permissions Overview page)](../../../../../posts/yzhums-com/71200.md) (community post): "centralized visibility into permission sets across all installed apps and extensions"
 - [Dynamics 365 Business Central: Why can’t a Super User create a new Company](../../../../../posts/yzhums-com/73365.md) (community post): "Only users with the SUPER permission set can create a new company in Business Central"
+- [What's New: Enhanced IT Audit Reporting (2026 release wave 1)](../../../../../videos/YbuO1n_Lqj0.md) (video): "Permission Overview page; Approval User Overview page; Approval Entry Overview page"
 
 ## Business Central pages and reports
 

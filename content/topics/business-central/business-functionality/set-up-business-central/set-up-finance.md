@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.770Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -519,10 +519,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#9912 Restore the IRS Forms assisted setup registration removed by the CLEAN25 sweep](../../../../changes/bcapps/9912.md) (code change): "IRS Forms setup wizard registration that was accidentally removed"
 - [Business Central 2025 wave 2 (BC27): Use alternative posting groups for employees](../../../../posts/yzhums-com/67740.md) (community post): "Allow Multiple Posting Groups toggle on the Human Resources Setup page"
-- [How to Use Posting Groups in Business Central (2025)](../../../../videos/4IumfDNN8GU.md) (video): "How to Use Posting Groups in Business Central"
-- [Comparing Posting Accounts and Posting Groups Between Dynamics GP and Dynamics Business Central](../../../../videos/5E6ikveL6N0.md) (video): "Posting groups; posting accounts; default posting accounts; business posting groups"
+- [How to Use Posting Groups in Business Central (2025)](../../../../videos/4IumfDNN8GU.md) (video): "posting groups; general ledger; vat posting; customer posting groups; vendor posting groups"
+- [Comparing Posting Accounts and Posting Groups Between Dynamics GP and Dynamics Business Central](../../../../videos/5E6ikveL6N0.md) (video): "posting groups; posting accounts; default posting accounts; business posting groups; product posting groups"
 - [Control When People Can Post to the General Ledger](../../../../videos/5zXQ_aIT03s.md) (video): "Control When People Can Post to the General Ledger. Topics: posting control; general ledger setup"
-- [How to Set Up Sales Tax in Business Central (2025)](../../../../videos/NPhOSQTheXw.md) (video): "Sales tax setup; tax groups; tax area codes; tax calculation"
+- [How to Set Up Sales Tax in Business Central (2025)](../../../../videos/NPhOSQTheXw.md) (video): "sales tax setup; tax groups; tax area codes; tax calculation; customer setup"
 - [Comparing Posting Accounts and posting groups between Dynamics SL and Dynamics 365 Business Cent](../../../../videos/XJ0JHHQ7GzA.md) (video): "posting groups; posting setup; general posting setup; business posting groups; product posting groups"
 
 ## Business Central pages and reports

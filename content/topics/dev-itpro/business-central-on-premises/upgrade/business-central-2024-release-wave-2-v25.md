@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:21:46.099Z"
   flags: []
 generated:
-  at: "2026-12-18T01:07:23.613Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -89,7 +89,8 @@ links:
   localizations: []
   videos: []
   posts:
-    - post/gerardorenteria-blog/10921
+    - post/dvlprlife-com/https-www-dvlprlife-com-2026-08-august-2026-cumulative-updates-for-dynamics-365-business-central--6c6d521699
+    - post/dvlprlife-com/https-www-dvlprlife-com-2026-09-september-2026-cumulative-updates-for-dynamics-365-business-central--f7d4d25920
   guidelines: []
 learn_toc_path:
   - Business Central on-premises
@@ -103,7 +104,7 @@ coverage:
   learn: 8
   code: 0
   video: 0
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: d0afa03f42cfe1c8a88b9d1c99b55f1825ab3abee5c7029d5d0ae8e1c268f1d9
@@ -151,6 +152,7 @@ The subtopic "Upgrade application and data" holds the step-by-step paths for unm
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [(2025 MAY) Cumulative Updates for Business Central](../../../../posts/gerardorenteria-blog/10921.md) (community post): "Cumulative updates for Business Central replace previously released updates across multiple versions"
+- [August 2026 Cumulative Updates for Dynamics 365 Business Central](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-08-august-2026-cumulative-updates-for-dynamics-365-business-central--6c6d521699.md) (community post): "cumulative updates available for Dynamics 365 Business Central across multiple release waves"
+- [September 2026 Cumulative Updates for Dynamics 365 Business Central](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-09-september-2026-cumulative-updates-for-dynamics-365-business-central--f7d4d25920.md) (community post): "cumulative updates are available for Dynamics 365 Business Central across multiple release waves"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

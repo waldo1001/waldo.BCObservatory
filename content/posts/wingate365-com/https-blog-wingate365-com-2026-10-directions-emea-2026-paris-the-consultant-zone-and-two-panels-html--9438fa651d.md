@@ -19,7 +19,7 @@ review:
   at: "2026-10-29T22:03:28.163Z"
   flags: []
 generated:
-  at: "2026-11-29T00:16:19.301Z"
+  at: "2026-12-30T00:12:11.386Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -81,7 +81,7 @@ preview:
   image_h: null
   site_name: Wingate365
   favicon: https://blog.wingate365.com/favicon.svg
-  probed_at: "2026-11-29T00:39:28.346Z"
+  probed_at: "2026-12-30T01:02:04.327Z"
 ---
 
 # Directions EMEA 2026 - Paris, the Consultant Zone, and Two Panels

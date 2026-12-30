@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -80,7 +80,12 @@ links:
     - video/8037fdtrU1o
     - video/bvGdaxC3sq8
   posts:
+    - post/miljan-rs/639
+    - post/olofsimren-com/3763
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-46-warning-on-importing-or-applying-a-large-configurat--7ea3f992ed
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-73-show-all-configuration-package-errors--5649986e9b
     - post/yzhums-com/63762
+    - post/yzhums-com/64265
     - post/yzhums-com/76760
     - post/yzhums-com/77109
   guidelines: []
@@ -95,7 +100,7 @@ coverage:
   learn: 5
   code: 10
   video: 3
-  blog: 3
+  blog: 8
   guideline: 0
 bc_forms:
   - 1340
@@ -188,7 +193,12 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [Understanding the Contoso Demo Data Tool in Business Central](../../../../posts/miljan-rs/639.md) (community post): "Microsoft transitioned from RapidStart Configuration Packages to the Contoso Demo Data Tool"
+- [ERP JumpStart: A Better Way to Get Started with Business Central](../../../../posts/olofsimren-com/3763.md) (community post): "step-by-step tasks grouped in work packages, and integrated learning content to enable companies to set up"
+- [BC Friday Tips #46 Warning on Importing or Applying a Large Configuration Package](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-46-warning-on-importing-or-applying-a-large-configurat--7ea3f992ed.md) (community post): "Import warnings trigger at files over 3MB, and apply warnings trigger"
+- [BC Friday Tips #73 Show All Configuration Package Errors](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-73-show-all-configuration-package-errors--5649986e9b.md) (community post): "Configuration Package errors can be displayed all together on one page"
 - [Dynamics 365 Business Central Blog Series: Import and Export data](../../../../posts/yzhums-com/63762.md) (community post): "Configuration packages and XMLports provide standard approaches for bulk data import/export operations"
+- [Dynamics 365 Business Central: How to restrict certain tables from importing data through Configuration Package](../../../../posts/yzhums-com/64265.md) (community post): "Configuration Packages can import data into Business Central"
 - [Dynamics 365 Business Central: How to import Change Log Setup (Table/Field) using Configuration Packages](../../../../posts/yzhums-com/76760.md) (community post): "import Change Log Setup configuration using Configuration Packages"
 - [Dynamics 365 Business Central Blog Series: Configuration Packages](../../../../posts/yzhums-com/77109.md) (community post): "Configuration Packages. This is an index page that links to yzhums articles on Business Central Configuration Packages"
 - [Why Onboarding Experiences are Important](../../../../videos/3uVf6BEXt1w.md) (video): "Template-based setup approach; In-product learning and intuitive guidance"

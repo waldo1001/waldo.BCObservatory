@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:17:44.510Z"
   flags: []
 generated:
-  at: "2026-12-27T00:42:07.347Z"
+  at: "2026-12-30T01:06:27.481Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -81,7 +81,6 @@ links:
     - object/page/4316
   features:
     - feature/573363
-    - feature/573370
     - feature/578068
   topics: []
   localizations: []
@@ -179,12 +178,10 @@ features:
     roadmap_ids:
       - "578068"
   - name: Manage user access for agents
-    status: ga
+    status: unclear
     t: 180
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573370"
+    status_source: video
   - name: Profiles and permissions configuration
     status: unclear
     t: 242
@@ -286,12 +283,10 @@ features:
     verified: true
     status_source: video
   - name: Complex agent scenarios with user intervention
-    status: preview
+    status: unclear
     t: 1473
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "578068"
+    status_source: video
   - name: AI evaluation tools for agents
     status: unclear
     t: 1614
@@ -469,7 +464,7 @@ The second half covers shipping. Agents created with instructions in the client 
 | Feature | Status | At | Evidence |
 |---|---|---|---|
 | Agent creation and configuration | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)), demoed | [1:51](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=111s) |  |
-| Manage user access for agents | generally available (roadmap [Manage agent permissions easier](../features/573370.md)), demoed | [3:00](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=180s) |  |
+| Manage user access for agents | status not stated, demoed | [3:00](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=180s) |  |
 | Profiles and permissions configuration | status not stated, demoed | [4:02](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=242s) |  |
 | Agent instructions configuration | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)), demoed | [5:12](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=312s) |  |
 | Agent model selection | status not stated, demoed | [6:09](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=369s) |  |
@@ -488,7 +483,7 @@ The second half covers shipping. Agents created with instructions in the client 
 | Agent metadata interface for runtime configuration | status not stated | [22:32](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1352s) |  |
 | Take agent task execution interface | status not stated | [23:18](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1398s) |  |
 | Optional interface methods | announced | [23:50](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1430s) | "This is a feature that's coming up. Actually, Quintin here worked on it, and he's a he's ready to release it almost" ([23:50](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1430s)) |
-| Complex agent scenarios with user intervention | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)) | [24:33](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1473s) |  |
+| Complex agent scenarios with user intervention | status not stated | [24:33](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1473s) |  |
 | AI evaluation tools for agents | status not stated, demoed | [26:54](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1614s) |  |
 | Copilot credit consumption visibility in tests | status not stated, demoed | [27:29](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1649s) |  |
 | Agent instance experimentation | status not stated, demoed | [27:42](https://www.youtube.com/watch?v=MNwTt06ZxwY&t=1662s) |  |

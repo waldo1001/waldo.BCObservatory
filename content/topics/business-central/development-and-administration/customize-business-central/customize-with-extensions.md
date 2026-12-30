@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.781Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -298,7 +298,9 @@ links:
     - video/4dCUyKyoWn8
     - video/FzsedSHN6iA
   posts:
+    - post/demiliani-com/12992
     - post/demiliani-com/13215
+    - post/gerardorenteria-blog/15051
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88
     - post/thinkaboutit-be/7197
     - post/yzhums-com/69023
@@ -318,7 +320,7 @@ coverage:
   learn: 26
   code: 61
   video: 2
-  blog: 5
+  blog: 7
   guideline: 0
 bc_forms:
   - 30
@@ -507,7 +509,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#9326 [FI] Delocalize Depreciation Differences into a first-party extension](../../../../changes/bcapps/9326.md) (code change): "New extension app DepreciationDifferencesFI provides depreciation differences functionality with table extensions"
 - [#9953 Rename AppSource UI text to Marketplace](../../../../changes/bcapps/9953.md) (code change): "User-facing text that references AppSource has been updated to use Marketplace terminology"
+- [Welcome to the CCMS project.](../../../../posts/demiliani-com/12992.md) (community post): "open-source project; customer management application for Business Central"
 - [SaaS ERP misconceptions: the “on-premises thinking trap”](../../../../posts/demiliani-com/13215.md) (community post): "Upgrade-safe layering in Business Central means extensions survive updates"
+- [🔎 Change Log Blame View: View change history in a different way](../../../../posts/gerardorenteria-blog/15051.md) (community post): "page extension action that passes the table and primary key to the CL Blame page"
 - [BC Friday Tips #87 Check for Microsoft Apps on AppSource](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88.md) (community post): "check AppSource for available Microsoft apps that may provide needed functionality"
 - [Introducing Power BI Monitor: Unified Power BI Management in Business Central](../../../../posts/thinkaboutit-be/7197.md) (community post): "Power BI Monitor is a Business Central extension that centralizes Power BI management"
 - [Dynamics 365 Business Central: How to show Experience Tier (Essential or Premium) on the Companies (list page)](../../../../posts/yzhums-com/69023.md) (community post): "A page extension on Companies adds a read-only Experience column"

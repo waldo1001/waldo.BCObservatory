@@ -12,7 +12,7 @@ review:
   at: "2026-12-23T01:03:40.847Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -357,6 +357,7 @@ links:
   localizations: []
   videos:
     - video/3jr6gUuGem4
+    - video/YL50nOTAPIY
   posts:
     - post/gerardorenteria-blog/15390
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-tech-days-2026--908b4ceb5d
@@ -396,7 +397,7 @@ children:
 coverage:
   learn: 53
   code: 33
-  video: 1
+  video: 2
   blog: 6
   guideline: 0
 bc_forms:
@@ -505,6 +506,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [BC Community 2026 Wrapped - Blogs, Videos, Learn and Commits](../../posts/wingate365-com/https-blog-wingate365-com-2026-12-bc-community-2026-wrapped-blogs-videos-learn-and-commits-html--3b7085463c.md) (community post): "AI and agents were the top community topic in every quarter"
 - [Dynamics 365 Business Central: All Copilot and agent capabilities](../../posts/yzhums-com/69476.md) (community post): "Business Central offers multiple AI-powered Copilot features for productivity"
 - [Modern Action Bar](../../videos/3jr6gUuGem4.md) (video): "copilot integration; Copilot on action bar; Split buttons for fast access"
+- [Introducing: Copilot for Finance: Why Is This a Game Changer (2024 release wave 2)](../../videos/YL50nOTAPIY.md) (video): "Copilot for Finance; role-based agents; accounts receivable; collections"
 
 ## Business Central pages and reports
 

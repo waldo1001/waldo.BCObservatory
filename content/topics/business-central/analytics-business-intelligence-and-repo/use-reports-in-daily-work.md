@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.018Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -99,6 +99,7 @@ links:
     - topic/business-central/analytics-business-intelligence-and-repo
   localizations: []
   videos:
+    - video/gMyp9JkXf9g
     - video/yXz3ZlSioWQ
   posts: []
   guidelines: []
@@ -111,7 +112,7 @@ children: []
 coverage:
   learn: 8
   code: 9
-  video: 1
+  video: 2
   blog: 0
   guideline: 0
 bc_forms:
@@ -171,6 +172,7 @@ Start with the overview page, then "Run and Print Reports". Move to layouts, sav
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [What's New: Excel Reports for Finance and Sales (2024 release wave 1)](../../../videos/gMyp9JkXf9g.md) (video): "Trial balance Excel report; Accounts receivable aging report; Accounts payable aging report"
 - [Introducing: Discover and Explore Reports (2025 release wave 1)](../../../videos/yXz3ZlSioWQ.md) (video): "Discover and Explore Reports; report discovery; report explorer; help pane"
 
 ## Business Central pages and reports

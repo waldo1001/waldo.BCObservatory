@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.962Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -146,6 +146,7 @@ links:
     - change/bcapps/14432
     - change/bcapps/14716
     - change/bcapps/14845
+    - change/bcapps/15792
     - change/bcapps/9180
     - change/bcapps/9602
     - change/bcapps/9933
@@ -243,6 +244,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14432 [Main]- Item Journal approval link fails after approver switches batches](../../../../changes/bcapps/14432.md) (code change): "Item Journal approval links failing when approvers had previously accessed a different batch"
 - [#14716 [29x] Bug 660065 Direct transfer with "Shipment and Receipt" posting can't be posted when an In-Transit Code is specified](../../../../changes/bcapps/14716.md) (code change): "Direct transfers with "Shipment and Receipt" posting now work correctly when an In-Transit Code is specified"
 - [#14845 Inventory: Transfer Routes matrix shows a configured in-transit code for direct routes](../../../../changes/bcapps/14845.md) (code change): "The Transfer Routes Matrix now correctly displays a configured in-transit code for direct routes"
+- [#15792 [main] Restrict item-data XMLport imports to demo companies and sandbox environments](../../../../changes/bcapps/15792.md) (code change): "Item data import XMLports now enforce demo company and sandbox restrictions"
 - [#9180 Copy record links to posted Phys. Invt. Order and Recording headers](../../../../changes/bcapps/9180.md) (code change): "Record links attached to physical inventory order and recording headers are now copied"
 - [#9602 User experience for adding attribute in item categories is wrong](../../../../changes/bcapps/9602.md) (code change): "Item Category Attributes page reworked with code removed overall"
 - [#9933 [MAIN]-Fix-Bug 644909 Cant modify Item Template after Item deletion](../../../../changes/bcapps/9933.md) (code change): "Item Template validation no longer fails with warehouse entry errors"

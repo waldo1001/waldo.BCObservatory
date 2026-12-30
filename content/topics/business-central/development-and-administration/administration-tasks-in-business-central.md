@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.749Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -375,10 +375,9 @@ links:
     - topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data
   localizations: []
   videos:
-    - video/efoFM5uiCxg
+    - video/HSgTJbyi0a4
     - video/Ty6ZvzJYAvI
   posts:
-    - post/thinkaboutit-be/8428
     - post/yzhums-com/63803
     - post/yzhums-com/72933
   guidelines: []
@@ -399,7 +398,7 @@ coverage:
   learn: 34
   code: 92
   video: 2
-  blog: 3
+  blog: 2
   guideline: 0
 bc_forms:
   - 1
@@ -562,10 +561,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#11489 Clear Early Access Preview feature list](../../../changes/bcapps/11489.md) (code change): "Early Access Preview feature list is cleared to an empty array"
 - [#13598 Fix concurrent initialization of My Notifications](../../../changes/bcapps/13598.md) (code change): "Fix concurrent initialization of My Notifications"
 - [#9400 Route early preview feedback to the correct OCV area](../../../changes/bcapps/9400.md) (code change): "Early Access Preview feedback now routes to the correct OCV feedback area"
-- [Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta](../../../posts/thinkaboutit-be/8428.md) (community post): "capture the failure details from the Operations log, reproduce the error in a sandbox"
 - [Dynamics 365 Business Central: How to disable/hide OneDrive action group for all users](../../../posts/yzhums-com/63803.md) (community post): "Administrators can disable OneDrive features for all users through the OneDrive Setup assisted setup guide"
 - [Business Central 2026 release wave 1 (BC28.1): Control the lifecycle of report layouts (Layout Status)](../../../posts/yzhums-com/72933.md) (community post): "Layout statuses control approval stages: Draft, Pending Approval, Approved, and Retired"
-- [What's New: Get Notified of Issues with Job Queues (2024 release wave 2)](../../../videos/efoFM5uiCxg.md) (video): "Job queue notifications; background processing; in-product notifications; business events"
+- [The Human Aspect of Onboarding](../../../videos/HSgTJbyi0a4.md) (video): "Onboarding framework; Scalable partner onboarding"
 - [Episode 521: 50 Developers, Zero Playbook: The Leadership Conversation Nobody's Having](../../../videos/Ty6ZvzJYAvI.md) (video): "team governance; change management; developer adoption; technical education; leadership conversations"
 
 ## Business Central pages and reports

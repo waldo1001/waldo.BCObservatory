@@ -6,13 +6,12 @@
   "systems_joined": [
     "copilot"
   ],
-  "summary": "Posted expense reports now display a canceled status badge on the General tab and the Send Reimbursement Notification action is disabled when the report is canceled.",
+  "summary": "The Posted Expense Report card now shows the canceled status in the General section, styled like Posted Sales Invoice. The Send Reimbursement Notification action is disabled for canceled reports.",
   "key_points": [
-    "Canceled status appears in General section with conditional styling matching Posted Sales Invoice",
-    "Send Reimbursement Notification action disabled for canceled reports",
-    "Prevents users from sending notifications after report cancellation",
-    "No breaking changes to public APIs or events",
-    "UI-only changes to expense report card presentation"
+    "Canceled status shown in the General section with conditional styling like Posted Sales Invoice",
+    "Send Reimbursement Notification action disabled when the report is canceled",
+    "No codeunit-level guard against sending a notification for a canceled report",
+    "Changes limited to card presentation and action availability"
   ],
   "change_kind": "fix",
   "behavior_change": true,

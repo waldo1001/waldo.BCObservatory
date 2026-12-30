@@ -43801,10 +43801,10 @@
     "video/VjYMhjjc3uw": {
       "kind": "video",
       "key": "video/VjYMhjjc3uw",
-      "hash": "11c2ba66ad06d518301cb23695c491412085bfd370d913f9b02282ffec2903fb",
+      "hash": "3b036b1fba1049ab20160f92cdf9d2b98e027570c8ada57e2063b381850df3fb",
       "video_id": "VjYMhjjc3uw",
       "title": "What's New in Shopify Connector: Shopify B2B Companies and Company Locations (2025 release wave 2)",
-      "at": "2026-11-28T01:03:21.639Z",
+      "at": "2026-12-30T01:05:36.391Z",
       "matches": [
         {
           "feature": 0,
@@ -43821,17 +43821,17 @@
           "quote": "Support for importing Shopify B2B companies that have multiple locations"
         },
         {
-          "feature": 2,
-          "name": "Shopify Companies List",
-          "t": 92,
-          "roadmap_id": "573342",
-          "quote": "A new list in Business Central that displays Shopify companies"
+          "feature": 1,
+          "name": "Shopify Orders Import",
+          "t": 74,
+          "roadmap_id": "573340",
+          "quote": "Ability to import orders from Shopify into Business Central"
         },
         {
           "feature": 2,
           "name": "Shopify Companies List",
           "t": 92,
-          "roadmap_id": "576836",
+          "roadmap_id": "573342",
           "quote": "A new list in Business Central that displays Shopify companies"
         },
         {
@@ -43842,13 +43842,6 @@
           "quote": "A new list page that displays Shopify company locations"
         },
         {
-          "feature": 3,
-          "name": "Shopify Locations List",
-          "t": 119,
-          "roadmap_id": "576836",
-          "quote": "A new list page that displays Shopify company locations"
-        },
-        {
           "feature": 4,
           "name": "Location-to-Customer Mapping",
           "t": 152,
@@ -43856,24 +43849,10 @@
           "quote": "Ability to map Shopify locations to different sell-to and bill-to customers"
         },
         {
-          "feature": 4,
-          "name": "Location-to-Customer Mapping",
-          "t": 152,
-          "roadmap_id": "576836",
-          "quote": "Ability to map Shopify locations to different sell-to and bill-to customers"
-        },
-        {
           "feature": 5,
           "name": "Order Synchronization with Location Mapping",
           "t": 185,
-          "roadmap_id": "573342",
-          "quote": "When orders are synchronized from Shopify, the sell-to and bill-to customers are automatically assigned"
-        },
-        {
-          "feature": 5,
-          "name": "Order Synchronization with Location Mapping",
-          "t": 185,
-          "roadmap_id": "576836",
+          "roadmap_id": "573340",
           "quote": "When orders are synchronized from Shopify, the sell-to and bill-to customers are automatically assigned"
         },
         {
@@ -43884,11 +43863,11 @@
           "quote": "Ability to create Shopify companies with locations from existing Business Central customers"
         },
         {
-          "feature": 6,
-          "name": "Push Business Central Customers to Shopify",
-          "t": 253,
-          "roadmap_id": "576836",
-          "quote": "Ability to create Shopify companies with locations from existing Business Central customers"
+          "feature": 7,
+          "name": "Automatic Catalog Creation for Locations",
+          "t": 360,
+          "roadmap_id": "573342",
+          "quote": "When creating Shopify companies from Business Central customers, the connector can automatically create separate catalogs"
         }
       ]
     },
@@ -43959,33 +43938,33 @@
     "video/Vo5DgXnKiPo": {
       "kind": "video",
       "key": "video/Vo5DgXnKiPo",
-      "hash": "c9299a9530938583cdfdba6c25ed8c21abd404e4315c44d154ec13bb770c1ecd",
+      "hash": "0b75b703ad27f8b7a7d819ae913398eea2b7da66cda153b1df2c02ec49a6e550",
       "video_id": "Vo5DgXnKiPo",
       "title": "Microsoft presents: Large scale development with AL-Go",
-      "at": "2026-11-28T01:03:22.466Z",
+      "at": "2026-12-30T01:05:37.960Z",
       "matches": []
     },
     "video/VoiUhPb6HQ0": {
       "kind": "video",
       "key": "video/VoiUhPb6HQ0",
-      "hash": "c840914b64993063ef23953afa9323db3c5a3b290e3270cf190fda22a41fa826",
+      "hash": "23fc4905fb8e0a8a2928f385634680b03924b6e02e9ffe934bec9a2b76f50b21",
       "video_id": "VoiUhPb6HQ0",
       "title": "Manufacturing version 27: use Gitlens & Github BC code history to detect the code differences",
-      "at": "2026-11-28T01:03:24.309Z",
+      "at": "2026-12-30T01:05:35.803Z",
       "matches": [
+        {
+          "feature": 6,
+          "name": "RDLC layout removal and Excel layout default",
+          "t": 755,
+          "roadmap_id": "573320",
+          "quote": "Microsoft removed the default RDLC layout in reports and made Excel the default layout"
+        },
         {
           "feature": 9,
           "name": "Ad hoc analysis on manufacturing ledger pages",
           "t": 1287,
           "roadmap_id": "573322",
-          "quote": "Ad hoc analysis on manufacturing ledger pages. Users can perform ad hoc analysis on manufacturing data"
-        },
-        {
-          "feature": 10,
-          "name": "Open in Excel from list pages",
-          "t": 1343,
-          "roadmap_id": "573317",
-          "quote": "Open in Excel from list pages. List pages support opening data directly in Excel"
+          "quote": "Users can perform ad hoc analysis on manufacturing data on ledger list pages"
         }
       ]
     },
@@ -44001,26 +43980,33 @@
     "video/VpNQ-CYNrkM": {
       "kind": "video",
       "key": "video/VpNQ-CYNrkM",
-      "hash": "8d7027768edcf3dd0d08b3f47479c24c8539b081401ece3465f3a9f176902be7",
+      "hash": "72282143e3584f89e9c32e618bd591fb4455f0eac795512062e0e3464e0f2afb",
       "video_id": "VpNQ-CYNrkM",
       "title": "What's New: Web Services in Business Central (2024 release wave 1)",
-      "at": "2026-11-28T01:03:27.952Z",
+      "at": "2026-12-30T01:05:38.677Z",
       "matches": []
     },
     "video/Vq9Nk6_uxmQ": {
       "kind": "video",
       "key": "video/Vq9Nk6_uxmQ",
-      "hash": "6e05dd614709307e22f78e8f44c67206b939b788810b8594ec04eca8551daf80",
+      "hash": "0e0f2b87a76d8470f24aa83ea3255488cb7dc2451fe57d745047bf34efbc712e",
       "video_id": "Vq9Nk6_uxmQ",
       "title": "Business Central Under the Hood episode 14: Building Agents in Business Central",
-      "at": "2026-11-28T01:03:29.078Z",
+      "at": "2026-12-30T01:05:44.545Z",
       "matches": [
+        {
+          "feature": 0,
+          "name": "Custom Agents",
+          "t": 64,
+          "roadmap_id": "578068",
+          "quote": "No-code capability allowing users to build agents in sandboxes without writing code"
+        },
         {
           "feature": 1,
           "name": "Sales Order Agent",
           "t": 123,
           "roadmap_id": "578068",
-          "quote": "Sales Order Agent. Built-in agent for handling sales orders, shipped in Business Central."
+          "quote": "Sales Order Agent. Built-in agent for handling sales orders, shipped in Business Central"
         },
         {
           "feature": 2,
@@ -44034,14 +44020,49 @@
           "name": "Agent Instructions",
           "t": 287,
           "roadmap_id": "578068",
-          "quote": "Agent Instructions. Natural language instructions that define what a custom agent should do."
+          "quote": "Agent Instructions. Natural language instructions that define what a custom agent should do"
         },
         {
           "feature": 4,
           "name": "Agent Profiles",
           "t": 638,
           "roadmap_id": "578068",
-          "quote": "Agent Profiles. Profiles limit the agent's UI to specific functionality and determine the starting role center."
+          "quote": "Agent Profiles. Profiles limit the agent's UI to specific functionality"
+        },
+        {
+          "feature": 6,
+          "name": "Agent Security Handling",
+          "t": 580,
+          "roadmap_id": "578068",
+          "quote": "Agent Security Handling. Platform protects against prompt injections and common security attacks"
+        },
+        {
+          "feature": 9,
+          "name": "Configuration-based field extension for agents",
+          "t": 898,
+          "roadmap_id": "578068",
+          "quote": "Configuration-based field extension for agents. Fields from third-party extensions can be exposed to agents"
+        },
+        {
+          "feature": 11,
+          "name": "Item availability search page",
+          "t": 1114,
+          "roadmap_id": "578065",
+          "quote": "Item availability search page. A new page created for the sales order agent"
+        },
+        {
+          "feature": 12,
+          "name": "Smarter search platform support",
+          "t": 1139,
+          "roadmap_id": "578065",
+          "quote": "Smarter search platform support. Platform support added for smarter search on item pages"
+        },
+        {
+          "feature": 13,
+          "name": "Agent permission set intersection",
+          "t": 1261,
+          "roadmap_id": "573370",
+          "quote": "Agent permission set intersection. Agents run with permissions that are the intersection"
         },
         {
           "feature": 18,
@@ -44055,21 +44076,21 @@
           "name": "PDF document and image analysis in agents",
           "t": 1823,
           "roadmap_id": "578068",
-          "quote": "PDF document and image analysis in agents. Platform capability to analyze attached PDF documents and read text from images"
-        },
-        {
-          "feature": 23,
-          "name": "Language model knowledge in agents",
-          "t": 1898,
-          "roadmap_id": "578068",
-          "quote": "Language model knowledge in agents. Agents can leverage large language model knowledge about languages, local laws, regional products"
+          "quote": "PDF document and image analysis in agents. Platform capability to analyze attached PDF documents"
         },
         {
           "feature": 24,
           "name": "Multi-language email processing",
           "t": 1998,
+          "roadmap_id": "578065",
+          "quote": "Multi-language email processing. Sales order agent can receive emails in different languages"
+        },
+        {
+          "feature": 26,
+          "name": "Agent SDK",
+          "t": 2097,
           "roadmap_id": "578068",
-          "quote": "Multi-language email processing. Sales order agent can receive emails in different languages, understand them, and reply"
+          "quote": "Agent SDK. SDK being released that will allow partners to build and ship their own agents"
         }
       ]
     },
@@ -44080,6 +44101,15 @@
       "video_id": "vQU-oYfDn88",
       "title": "What's New: Moving Tables and Fields Between AppSource Extensions (2025 release wave 1)",
       "at": "2026-11-30T14:54:55.776Z",
+      "matches": []
+    },
+    "video/VRX0iXmzm2M": {
+      "kind": "video",
+      "key": "video/VRX0iXmzm2M",
+      "hash": "67fbd9b2bbc96358bb8af10b9e27a241fdfcf93e5d76f0b6fdc4e721c14479e0",
+      "video_id": "VRX0iXmzm2M",
+      "title": "20261221 - Your Copilot Bill Is About to Explode Choose Wisely",
+      "at": "2026-12-30T01:05:37.545Z",
       "matches": []
     },
     "video/VuULbBjzPcs": {
@@ -44094,10 +44124,10 @@
     "video/VX_aPhcsIOc": {
       "kind": "video",
       "key": "video/VX_aPhcsIOc",
-      "hash": "d88f9585bb94d636ba442f2a3f879732cf2500a5027900b9448e81f48e3e0166",
+      "hash": "390c6598028c5f3ca1892c036396a9253fa70099ad4a9be87c19d228ef8e9d55",
       "video_id": "VX_aPhcsIOc",
       "title": "Enable Cost Control Strategies for Business Central Telemetry",
-      "at": "2026-10-23T23:49:28.529Z",
+      "at": "2026-12-30T01:05:37.224Z",
       "matches": []
     },
     "video/vxZqz2LPJsE": {
@@ -44129,47 +44159,47 @@
     "video/W_gve2ty7VM": {
       "kind": "video",
       "key": "video/W_gve2ty7VM",
-      "hash": "b05d0399b73509f0b9b45ee841b0c178fa2abe57f75badf56eefd762804b654a",
+      "hash": "6ca8ac3c877bbf18246d043d012b65663e6c117d967cacb57068511eab6f8eaf",
       "video_id": "W_gve2ty7VM",
       "title": "What's New: AL-Go for GitHub on Security (2025 release wave 1)",
-      "at": "2026-11-29T00:43:39.689Z",
+      "at": "2026-12-30T01:05:49.108Z",
       "matches": []
     },
     "video/W003w36Isto": {
       "kind": "video",
       "key": "video/W003w36Isto",
-      "hash": "273910026fa8d69c4fabab187777b7e0c45270848887ef97ee21e37f1505c55f",
+      "hash": "f30229cda375c9e39d83ccae797cfd0a8c088095dc9a5909a0a23c3b3c7dd133",
       "video_id": "W003w36Isto",
       "title": "What's New: Reporting (For Developers) (2025 release wave 1)",
-      "at": "2026-11-28T01:03:26.166Z",
+      "at": "2026-12-30T01:05:41.312Z",
       "matches": [
         {
-          "feature": 2,
-          "name": "Set Excel layout properties in report layouts page",
-          "t": 174,
+          "feature": 1,
+          "name": "Obsolete report layouts using AL",
+          "t": 47,
           "roadmap_id": "573320",
-          "quote": "Set Excel layout properties in report layouts page"
+          "quote": "Developers can now mark report layouts as obsolete using the obsolete tag in AL"
         },
         {
           "feature": 3,
           "name": "Validate report layouts",
           "t": 269,
           "roadmap_id": "573320",
-          "quote": "Validate report layouts"
+          "quote": "A new validate action allows users and developers to check if report layouts have any issues"
         },
         {
           "feature": 4,
           "name": "Show layout info action",
           "t": 269,
           "roadmap_id": "573320",
-          "quote": "Show layout info action"
+          "quote": "A new action shows detailed information about report layouts including system ID"
         },
         {
           "feature": 5,
           "name": "Standard BC report information in Word layouts",
           "t": 373,
           "roadmap_id": "573321",
-          "quote": "Standard BC report information in Word layouts"
+          "quote": "Word layouts now have access to standard metadata and request information through a new BC report information section"
         }
       ]
     },
@@ -44194,10 +44224,10 @@
     "video/W2yhU8eXT5w": {
       "kind": "video",
       "key": "video/W2yhU8eXT5w",
-      "hash": "2534085f77a6bf61b50851cc1250981cc293bdc0101a7ffc23f382fc0f518761",
+      "hash": "b4d3a13ba1481a3ff4839253fbf1395875d0f9047773bd8ae6e2bbccce12b229",
       "video_id": "W2yhU8eXT5w",
       "title": "What's new: Business Central Mobile App and Barcode Scanning (2024 release wave 1)",
-      "at": "2026-11-28T01:03:29.167Z",
+      "at": "2026-12-30T01:05:43.158Z",
       "matches": []
     },
     "video/W3xWt6j4-Ms": {
@@ -44360,10 +44390,10 @@
     "video/Wc8WlLZUCJc": {
       "kind": "video",
       "key": "video/Wc8WlLZUCJc",
-      "hash": "98eba423d617f733329d59cba2e5bbfd75bbf98c32105711bce8eee0e74b3244",
+      "hash": "36bf3b0fb6a1552d140187498e0c81c28d11b43f0f48b6adfb302f71542f64aa",
       "video_id": "Wc8WlLZUCJc",
       "title": "Infinity Group Internal AI Transformation",
-      "at": "2026-11-29T00:43:40.628Z",
+      "at": "2026-12-30T01:05:48.381Z",
       "matches": []
     },
     "video/weDf53bJOL4": {
@@ -44378,10 +44408,10 @@
     "video/WFAZLsUTk20": {
       "kind": "video",
       "key": "video/WFAZLsUTk20",
-      "hash": "4552ab579d198a4a8441cdb6eda4370d767e0ff81d8daeee1d1ffd3214ed1b5f",
+      "hash": "d529fd7ff91a08ec990c726d399ec818110a2ad8a717361981351f7b241ac3a2",
       "video_id": "WFAZLsUTk20",
       "title": "What's New: Business Central Agent Instruction History",
-      "at": "2026-11-28T01:03:33.272Z",
+      "at": "2026-12-30T01:05:44.711Z",
       "matches": []
     },
     "video/whtP2i7zeso": {
@@ -44396,10 +44426,10 @@
     "video/WI_3mjpQ2JU": {
       "kind": "video",
       "key": "video/WI_3mjpQ2JU",
-      "hash": "dd41a84e9519495b452433686fadd0a8571c2fa9e8710b9d5331568ad286a33a",
+      "hash": "022465c59c641a1fa461d6491e67a241681fd1293b0c736484859acc757800cb",
       "video_id": "WI_3mjpQ2JU",
       "title": "What's New: Automated IRS1099 Reporting (2024 release wave 1)",
-      "at": "2026-11-29T00:43:50.747Z",
+      "at": "2026-12-30T01:05:46.436Z",
       "matches": [
         {
           "feature": 0,
@@ -44407,6 +44437,13 @@
           "t": 427,
           "roadmap_id": "573624",
           "quote": "Complete redesign of the 1099 reporting functionality moving from the old setup to a new integrated app"
+        },
+        {
+          "feature": 4,
+          "name": "Electronic Filing through IRS Platform",
+          "t": 609,
+          "roadmap_id": "573624",
+          "quote": "Direct electronic filing to IRS through the IRS e-file platform via APIs"
         },
         {
           "feature": 1,
@@ -44420,21 +44457,7 @@
           "name": "1099 Forms with Document Headers and Lines",
           "t": 548,
           "roadmap_id": "573624",
-          "quote": "1099 forms now include document header and line structure, making it easier to review calculated 1099 data"
-        },
-        {
-          "feature": 3,
-          "name": "1099 Forms History and Retention Policy",
-          "t": 589,
-          "roadmap_id": "573624",
-          "quote": "Users can now maintain historical records of 1099 forms from previous years"
-        },
-        {
-          "feature": 4,
-          "name": "Electronic Filing through IRS Platform",
-          "t": 609,
-          "roadmap_id": "573624",
-          "quote": "Direct electronic filing to IRS through the IRS e-file platform via APIs"
+          "quote": "1099 forms now include document header and line structure"
         },
         {
           "feature": 5,
@@ -44444,217 +44467,35 @@
           "quote": "1099 forms can now be generated as PDF copy substitutions on plain paper"
         },
         {
-          "feature": 6,
-          "name": "1099 Layout Customization",
-          "t": 706,
-          "roadmap_id": "573624",
-          "quote": "New 1099 layout setup page allows users to add new boxes, configure descriptions"
-        },
-        {
           "feature": 7,
           "name": "Automated Email Distribution to Vendors",
           "t": 777,
           "roadmap_id": "573624",
-          "quote": "system can automatically send PDF copies via email to vendors"
-        },
-        {
-          "feature": 8,
-          "name": "Manual 1099 Form Printing",
-          "t": 797,
-          "roadmap_id": "573624",
-          "quote": "system can still generate and print 1099 forms on plain paper for manual distribution"
+          "quote": "Automatically send PDF copies via email to vendors who have consented"
         },
         {
           "feature": 9,
           "name": "Data Transfer from Legacy 1099 App",
           "t": 869,
           "roadmap_id": "573624",
-          "quote": "Feature management allows users to migrate existing 1099 data from the old Business Central app"
-        },
-        {
-          "feature": 10,
-          "name": "Default Data Setup for New Customers",
-          "t": 909,
-          "roadmap_id": "573624",
-          "quote": "New customers can choose to create a fresh setup with default data provided"
-        },
-        {
-          "feature": 11,
-          "name": "IRS Reporting Periods with Configurable Dates",
-          "t": 950,
-          "roadmap_id": "573624",
-          "quote": "Setup of multiple IRS reporting periods with starting and ending dates"
-        },
-        {
-          "feature": 12,
-          "name": "Form Box Configuration with Minimum Amounts",
-          "t": 950,
-          "roadmap_id": "573624",
-          "quote": "Configuration of 1099 form boxes with specific minimum reportable amounts"
-        },
-        {
-          "feature": 13,
-          "name": "Vendor-Specific IRS Setup",
-          "t": 970,
-          "roadmap_id": "573624",
-          "quote": "IRS setup per vendor allowing configuration of different 1099 codes"
-        },
-        {
-          "feature": 14,
-          "name": "Single-Form-Type Document Constraint",
-          "t": 1010,
-          "roadmap_id": "573624",
-          "quote": "Each 1099 document is for one form type only"
-        },
-        {
-          "feature": 15,
-          "name": "Document Status Workflow",
-          "t": 1031,
-          "roadmap_id": "573624",
-          "quote": "1099 documents have configurable status workflow starting with open status"
-        },
-        {
-          "feature": 16,
-          "name": "Plain Paper Substitution Forms",
-          "t": 1072,
-          "roadmap_id": "573624",
-          "quote": "Users no longer need to order preprinted forms from IRS; instead they print"
-        },
-        {
-          "feature": 17,
-          "name": "Configurable IRS Responsible Person Email",
-          "t": 1102,
-          "roadmap_id": "573624",
-          "quote": "Option to configure a specific email address for sending 1099 documents to vendors"
-        },
-        {
-          "feature": 18,
-          "name": "Tax Identification Number Security Masking",
-          "t": 1143,
-          "roadmap_id": "573624",
-          "quote": "Setup option to hide full tax identification numbers on printed forms"
-        },
-        {
-          "feature": 19,
-          "name": "Flexible Form Statement Setup",
-          "t": 1399,
-          "roadmap_id": "573624",
-          "quote": "Customizable form statement setup allowing configuration of print value type"
-        },
-        {
-          "feature": 20,
-          "name": "Editable Form Instructions Setup",
-          "t": 1419,
-          "roadmap_id": "573624",
-          "quote": "Setup page for configuring printing instructions for form headers"
-        },
-        {
-          "feature": 21,
-          "name": "Adjustments Per Reporting Period",
-          "t": 1461,
-          "roadmap_id": "573624",
-          "quote": "Setup of vendor adjustments specific to each reporting period"
-        },
-        {
-          "feature": 22,
-          "name": "Copy Setup from Prior Period",
-          "t": 1501,
-          "roadmap_id": "573624",
-          "quote": "Action to copy all forms, form boxes, vendor configurations from a prior period"
-        },
-        {
-          "feature": 23,
-          "name": "Vendor Form Box Suggest Action",
-          "t": 1583,
-          "roadmap_id": "573624",
-          "quote": "Automated suggestion action to bulk-add vendors to form box setup"
-        },
-        {
-          "feature": 24,
-          "name": "Propagate Vendor Setup to Ledger Entries",
-          "t": 1640,
-          "roadmap_id": "573624",
-          "quote": "Action to propagate vendor form box and IRS code assignments to existing vendor ledger entries"
-        },
-        {
-          "feature": 25,
-          "name": "Vendor Card Form Box Fields",
-          "t": 1741,
-          "roadmap_id": "573624",
-          "quote": "New fields added to vendor card showing miscellaneous code lookup to vendor form box setup"
+          "quote": "Data transfer from legacy 1099 app to new reporting app by selecting active year"
         },
         {
           "feature": 26,
           "name": "Form Document Creation from Purchase Invoices",
           "t": 1875,
           "roadmap_id": "573624",
-          "quote": "New experience where form documents are created from purchase invoices"
-        },
-        {
-          "feature": 27,
-          "name": "Replace Option for Form Documents",
-          "t": 1895,
-          "roadmap_id": "573624",
-          "quote": "Allows users to recreate existing form documents after modifying vendor ledger entries"
-        },
-        {
-          "feature": 28,
-          "name": "Form Document Line Details and Ledger Entry Lookup",
-          "t": 1933,
-          "roadmap_id": "573624",
-          "quote": "Users can view calculated amounts on form document lines and look up connected vendor ledger entries"
-        },
-        {
-          "feature": 29,
-          "name": "Including 1099 Field on Form Document Lines",
-          "t": 1974,
-          "roadmap_id": "573624",
-          "quote": "Field on form document lines that indicates whether an amount will be included in the 1099 report"
-        },
-        {
-          "feature": 30,
-          "name": "Mark Submitted Action",
-          "t": 2031,
-          "roadmap_id": "573624",
-          "quote": "Temporary solution allowing users to mark form documents as submitted to enable printing"
-        },
-        {
-          "feature": 31,
-          "name": "Print Form Document with Copy Types",
-          "t": 2092,
-          "roadmap_id": "573624",
-          "quote": "Printing functionality allowing users to generate form documents in different copy types"
-        },
-        {
-          "feature": 32,
-          "name": "Edit Instructions Text for Form Documents",
-          "t": 2153,
-          "roadmap_id": "573624",
-          "quote": "Flexible setup page allowing customization of recipient instructions that appear on printed 1099 forms"
-        },
-        {
-          "feature": 33,
-          "name": "Email 1099 Forms to Vendors",
-          "t": 2174,
-          "roadmap_id": "573624",
-          "quote": "Allows sending PDF form documents to vendors via email with consent validation"
-        },
-        {
-          "feature": 34,
-          "name": "Configurable Email Subject and Body for 1099 Forms",
-          "t": 2235,
-          "roadmap_id": "573624",
-          "quote": "IRS form setup page allows customization of email subject line and body"
+          "quote": "Form documents are created from purchase invoices with pre-populated form number"
         }
       ]
     },
     "video/WjF_sESaIPo": {
       "kind": "video",
       "key": "video/WjF_sESaIPo",
-      "hash": "4692f8c26e2deb63ccee0d24cd6a5baedabf2e2890d5784c043c8571cae825be",
+      "hash": "a7125638aa954112b55caf6d16cfb1eed5fcd27d838dedf07c7e15b30c627511",
       "video_id": "WjF_sESaIPo",
       "title": "Interfrucht GmbH",
-      "at": "2026-11-29T00:43:43.381Z",
+      "at": "2026-12-30T01:05:48.809Z",
       "matches": []
     },
     "video/WL3m2dffwU8": {
@@ -44747,28 +44588,28 @@
     "video/WU2fLjIQSuU": {
       "kind": "video",
       "key": "video/WU2fLjIQSuU",
-      "hash": "bccf22b59f2117a6b4005b887ab853e7853f8cf8e3c37c84b657eb338c818095",
+      "hash": "1fcd192bb18ab7f79ac6b825a90c90b88be29428b5b573fe053a46ded206f982",
       "video_id": "WU2fLjIQSuU",
       "title": "What's New: AL Go for GitHub (2023 release wave 2)",
-      "at": "2026-11-29T00:43:41.127Z",
+      "at": "2026-12-30T01:05:45.075Z",
       "matches": []
     },
     "video/WvG4EOHQuiw": {
       "kind": "video",
       "key": "video/WvG4EOHQuiw",
-      "hash": "87d5273268c8ac7020cd536b130a592e908bd20b440ce4074c149bdea82765b9",
+      "hash": "2b5f763cf5482631139c87bb3a8c8f3f7f4beb278a00a2d823c212f8056cffaf",
       "video_id": "WvG4EOHQuiw",
       "title": "What's New: Field Service Integration to Service Management (2024 release wave 2)",
-      "at": "2026-11-29T00:43:45.454Z",
+      "at": "2026-12-30T01:05:49.135Z",
       "matches": []
     },
     "video/WYd8Qn3wVQQ": {
       "kind": "video",
       "key": "video/WYd8Qn3wVQQ",
-      "hash": "2795e577445f6756f989cd78aa4a7f09beda459969cd16d02c978fc003159cbc",
+      "hash": "a2a5c2109554b2538b768a3b50116d546b3792f6bd22b39ecd8a5381c0a56cfe",
       "video_id": "WYd8Qn3wVQQ",
       "title": "Edit G/L Budgets in a Spreadsheet inside Business Central (Advanced Spreadsheets and Reporting)",
-      "at": "2026-11-29T00:43:39.533Z",
+      "at": "2026-12-30T01:05:47.858Z",
       "matches": []
     },
     "video/WZUQ9X26MLo": {
@@ -44899,10 +44740,10 @@
     "video/XGEDwzIZQj4": {
       "kind": "video",
       "key": "video/XGEDwzIZQj4",
-      "hash": "80414b684f223c8260f59202cdd73d642d03a30ec0745958bd07f3eedc79c236",
+      "hash": "4ec4e045201063110db533dc038977aeeb7445cdabbf6ead2a43cfe7d620ac46",
       "video_id": "XGEDwzIZQj4",
       "title": "What's New: BC-Bench (2026 release wave 1)",
-      "at": "2026-11-29T00:43:46.447Z",
+      "at": "2026-12-30T01:05:52.784Z",
       "matches": []
     },
     "video/xh63GaWwZqA": {
@@ -45067,17 +44908,17 @@
     "video/XLUAuUWtJDw": {
       "kind": "video",
       "key": "video/XLUAuUWtJDw",
-      "hash": "e7f553357ebd0c18216717a37c3bd945bf702557565099fa061cdb8f0ebbe2ab",
+      "hash": "2a390fac365ab5d8b2d7ddef8159b6b2e813385a6a0565d1a81ddd6e2406f774",
       "video_id": "XLUAuUWtJDw",
       "title": "What's new in Document Reporting: Word add-in (2026 release wave 2)",
-      "at": "2026-11-29T00:43:48.097Z",
+      "at": "2026-12-30T01:05:52.809Z",
       "matches": [
         {
           "feature": 0,
           "name": "Company information dataset",
           "t": 29,
           "roadmap_id": "573321",
-          "quote": "A new pre-populated dataset automatically available in all Word layouts containing company data"
+          "quote": "A new pre-populated dataset automatically available in all Word layouts"
         },
         {
           "feature": 2,
@@ -45119,7 +44960,7 @@
           "name": "Hide-if logical control",
           "t": 361,
           "roadmap_id": "573329",
-          "quote": "Hide-if logical control. A logical control that hides or shows content based on a boolean value"
+          "quote": "Hide-if logical control. A logical control that hides or shows content based"
         },
         {
           "feature": 8,
@@ -45133,7 +44974,7 @@
           "name": "Header footer layout templates",
           "t": 509,
           "roadmap_id": "573331",
-          "quote": "Header footer layout templates. Eight to ten pre-built header footer layouts available by default"
+          "quote": "Header footer layout templates. Eight to ten pre-built header footer layouts available"
         }
       ]
     },
@@ -45149,10 +44990,10 @@
     "video/XNfgf7tCeaw": {
       "kind": "video",
       "key": "video/XNfgf7tCeaw",
-      "hash": "08596c115e8d00a93994262ddd2e8e64b0f8eb81e0581e44f8a78b280bd2c016",
+      "hash": "21b8be6ffdd6965dcebaaffe2f439df8819cef6e1d3d1fd017fb246213a4ffeb",
       "video_id": "XNfgf7tCeaw",
       "title": "Overview of Customer and Partner Onboarding Journeys",
-      "at": "2026-11-29T00:43:51.794Z",
+      "at": "2026-12-30T01:05:53.992Z",
       "matches": []
     },
     "video/xqFpiqmXjk0": {

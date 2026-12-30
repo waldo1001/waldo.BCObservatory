@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3c132f98db248cb597b6542b46c3cf41dc0905fc13766ee01ca7d1390c61ca68
@@ -99,6 +99,7 @@ links:
     - post/duiliotacconi-com/2117
     - post/duiliotacconi-com/2238
     - post/duiliotacconi-com/2290
+    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4940750630260972824--c477aa77f5
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c
     - post/yzhums-com/68765
     - post/yzhums-com/71379
@@ -116,7 +117,7 @@ coverage:
   learn: 7
   code: 0
   video: 5
-  blog: 17
+  blog: 18
   guideline: 0
 bc_forms: []
 member_hash: 3c132f98db248cb597b6542b46c3cf41dc0905fc13766ee01ca7d1390c61ca68
@@ -160,6 +161,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Optimized Base64 file handling in Dynamics 365 Business Central 2026 Wave 1](../../posts/duiliotacconi-com/2117.md) (community post): "automatically improves performance and reduces memory usage"
 - [About Online Upgrades to Dynamics 365 Business Central 2026 Wave 2 (v29)](../../posts/duiliotacconi-com/2238.md) (community post): "Version 29 upgrades are slower than prior versions because of table extensions"
 - [Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application](../../posts/duiliotacconi-com/2290.md) (community post): "performance-related application changes in Business Central 2026 Wave 2"
+- [How to See When Your SQL Server Backup or Restore Will Finish](../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4940750630260972824--c477aa77f5.md) (community post): "monitoring; performance; database; query"
 - [Manage Database Index Usage in Business Central.](../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4052415603111434126--e2c225526c.md) (community post): "Disabling indexes reduces storage usage and improves insert/update/delete performance"
 - [Dynamics 365 Business Central Blog Series: Performance Profiler](../../posts/yzhums-com/68765.md) (community post): "Profiler Schedules in BC25 enable easier setup of in-client performance profiling"
 - [Business Central 2026 release wave 1 (BC28): Manage database index usage and cost per company (View index and Turn off indexes)](../../posts/yzhums-com/71379.md) (community post): "selectively disable non-unique indexes per company to reduce storage costs and improve write performance"

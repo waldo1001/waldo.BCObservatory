@@ -12,7 +12,7 @@ review:
   at: "2026-12-02T01:08:55.426Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -440,6 +440,7 @@ links:
     - post/yzhums-com/74476
     - post/yzhums-com/74523
     - post/yzhums-com/75131
+    - post/yzhums-com/76445
     - post/yzhums-com/77838
   guidelines: []
   changes:
@@ -470,7 +471,7 @@ coverage:
   learn: 75
   code: 101
   video: 3
-  blog: 10
+  blog: 11
   guideline: 0
 bc_forms:
   - 30
@@ -673,6 +674,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to add Item Attributes Factbox (9110, ListPart) to Item Ledger Entries page](../../../posts/yzhums-com/74476.md) (community post): "Item attributes allow businesses to assign and search items"
 - [Dynamics 365 Business Central Blog Series: Item Attributes](../../../posts/yzhums-com/74523.md) (community post): "item attributes in Business Central, including how to display them"
 - [Dynamics 365 Business Central: Displaying Sales/Purchase Order No. in Item Ledger Entries (Source Order No. and Source Description)](../../../posts/yzhums-com/75131.md) (community post): "Source Order No. and Source Description fields that allow users to display"
+- [Business Central 2026 release wave 2 (BC29): Calculate multiple excise duties per item](../../../posts/yzhums-com/76445.md) (community post): "assignment of multiple excise duty configurations to the same item"
 - [Dynamics 365 Business Central: Item substitution suggestions with Copilot are no longer available (Starting December 2, 2026)](../../../posts/yzhums-com/77838.md) (community post): "Item substitution suggestions with Copilot are no longer available"
 - [Warn Salespeople That a Product Will Soon be Out of Stock](../../../videos/gBB0elWQWM8.md) (video): "stock out warning; inventory management; sales order entry"
 - [What's New: Supply Chain Management - overview (2026 release wave 1)](../../../videos/sqjb_gsXqM8.md) (video): "Item Variants with Pictures and Attributes"

@@ -4316,76 +4316,214 @@
       }
     },
     "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities": {
+      "video/4nFViDASGhg@98ea1c8f26b8a0c6": {
+        "verdict": "drop",
+        "reason": "Covers Sales Order Agent feature enhancements, which the Sales Order Agent section beside this one documents more exactly.",
+        "at": "2026-12-30T01:08:43.918Z",
+        "v": 2
+      },
+      "video/6rm45dSB6xg@b8aeca62ba757cab": {
+        "verdict": "drop",
+        "reason": "About the Expense Agent's feedback experience, which belongs to the Expense Agent section beside this one.",
+        "at": "2026-12-30T01:08:43.918Z",
+        "v": 2
+      },
+      "video/9cOdjHU15rE@692cc5aeac2999eb": {
+        "verdict": "drop",
+        "reason": "A careers and learning talk about AI, not about managing Copilot or agent capabilities.",
+        "at": "2026-12-30T01:08:43.918Z",
+        "v": 2
+      },
+      "video/DRUr4byy8xQ@1f5f54b497f24407": {
+        "verdict": "keep",
+        "reason": "Agent access control through permission sets, profiles and agent user management is part of managing agent capabilities.",
+        "at": "2026-12-30T01:08:43.918Z",
+        "v": 2
+      },
+      "video/j5ULVClJaKU@fc0ea609ee965447": {
+        "verdict": "drop",
+        "reason": "Mainly about the Chat with Copilot feature, which the Microsoft Copilot in Business Central section documents more exactly; the admin page is only a side mention.",
+        "at": "2026-12-30T01:08:43.918Z",
+        "v": 2
+      },
+      "video/KpQS7c6YGRo@ea0212d11202095e": {
+        "verdict": "drop",
+        "reason": "About Marketing text suggestions, which has its own section beside this one; the capabilities page toggle is only a minor mention.",
+        "at": "2026-12-30T01:08:43.918Z",
+        "v": 2
+      },
+      "video/PB2ZG8fM3EE@dda7bf35d0c34b57": {
+        "verdict": "drop",
+        "reason": "About the Autofill feature, which the Autofill section beside this one documents.",
+        "at": "2026-12-30T01:08:43.918Z",
+        "v": 2
+      },
+      "video/QK-Qsh_6YL4@ed6871416decfdc8": {
+        "verdict": "drop",
+        "reason": "A partner's Copilot time sheet feature, which is not the management of Copilot capabilities that this section documents.",
+        "at": "2026-12-30T01:08:43.918Z",
+        "v": 2
+      },
+      "video/UQmuMPRlHek@46208c068e8cdd3a": {
+        "verdict": "keep",
+        "reason": "Admin setup of Copilot: the Copilot and AI capabilities page, turning features off, data movement and permissions match this section directly.",
+        "at": "2026-12-30T01:08:43.918Z",
+        "v": 2
+      },
+      "video/xJ8gYzvWnTI@e40f789dc675ab6a": {
+        "verdict": "keep",
+        "reason": "Covers managing agent tasks, including cancelling all agent tasks, and custom agents, which relate to managing agent capabilities.",
+        "at": "2026-12-30T01:08:43.918Z",
+        "v": 2
+      },
+      "video/ygtO_oUPil4@434f7d7fb8b9bb31": {
+        "verdict": "drop",
+        "reason": "A partner's complaint-management Copilot feature, which is unrelated to managing Copilot capabilities in Business Central.",
+        "at": "2026-12-30T01:08:43.918Z",
+        "v": 2
+      },
       "post/demiliani-com/13755@e2d1eeb58545f7ca": {
         "verdict": "keep",
-        "reason": "Covers how admins pick the model for each custom agent and the default Copilot model, which is part of managing agent capabilities.",
-        "at": "2026-12-29T01:07:51.339Z",
+        "reason": "Covers admin-facing control over agents and Copilot models (model selection setting, default model), which relates to managing Copilot and agent capabilities.",
+        "at": "2026-12-30T01:08:44.294Z",
         "v": 2
       },
       "post/demiliani-com/15935@387975f3a2a44a68": {
         "verdict": "keep",
-        "reason": "Explains the Allow data movement toggle and how processing geography works, which is a core part of managing Copilot capabilities.",
-        "at": "2026-12-29T01:07:51.339Z",
+        "reason": "Explains the Allow data movement toggle and Copilot geography consent, which is part of managing Copilot capabilities.",
+        "at": "2026-12-30T01:08:44.294Z",
         "v": 2
       },
       "post/demiliani-com/17710@cbf7bf26781e3a47": {
         "verdict": "keep",
-        "reason": "Covers Copilot credit limits and how to check and track consumption, which ties into managing and monitoring Copilot usage.",
-        "at": "2026-12-29T01:07:51.339Z",
+        "reason": "Discusses Copilot Credits consumption, capacity and billing types, which ties to how capabilities are governed and billed.",
+        "at": "2026-12-30T01:08:44.294Z",
         "v": 2
       },
       "post/katson-com/5614@b46a2d2a732c7328": {
         "verdict": "drop",
-        "reason": "Its subject is building custom agents in the Agent Design Experience, not managing capabilities.",
-        "at": "2026-12-29T01:07:51.339Z",
+        "reason": "About building custom agents in the Agent Design Experience, not about managing capabilities.",
+        "at": "2026-12-30T01:08:44.294Z",
+        "v": 2
+      },
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-1332073184894863010@03c58fced5f9f154": {
+        "verdict": "drop",
+        "reason": "About record-ownership avatars on list pages, a UI feature this section doesn't document.",
+        "at": "2026-12-30T01:08:44.294Z",
         "v": 2
       },
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-1848764778201254677@a956f3636975d680": {
         "verdict": "drop",
-        "reason": "Its subject is the unified Copilot chat, which the sibling section on Microsoft Copilot in Business Central covers more exactly.",
-        "at": "2026-12-29T01:07:51.339Z",
+        "reason": "Its subject is the unified Copilot chat, which the sibling Microsoft Copilot in Business Central section documents more exactly.",
+        "at": "2026-12-30T01:08:44.294Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-45-hide-agents-icon/@23609884cd5912fc": {
         "verdict": "keep",
-        "reason": "Shows how to deactivate Agents on the Copilot & agent capabilities page to hide the Agents icon.",
-        "at": "2026-12-29T01:07:51.339Z",
+        "reason": "Shows deactivating Agents on the Copilot & agent capabilities page to hide the icon.",
+        "at": "2026-12-30T01:08:44.294Z",
         "v": 2
       },
       "post/thinkaboutit-be/8062@9763f84538860010": {
         "verdict": "drop",
-        "reason": "This is a general update roundup, and its Copilot geography note is only passing.",
-        "at": "2026-12-29T01:07:51.339Z",
+        "reason": "General update roundup focused on Payables Agent, e-documents and hotfixes, with only a passing mention of Copilot geography.",
+        "at": "2026-12-30T01:08:44.294Z",
         "v": 2
       },
       "post/thinkaboutit-be/8204@19894faa9535a103": {
         "verdict": "drop",
-        "reason": "Its subject is developers building Copilot extensions on Microsoft-managed Azure OpenAI resources, not admin management of capabilities.",
-        "at": "2026-12-29T01:07:51.339Z",
+        "reason": "About developers using Microsoft-managed Azure OpenAI for Copilot extensions and Spanish Verifactu, not about managing capabilities.",
+        "at": "2026-12-30T01:08:44.294Z",
         "v": 2
       },
       "post/thinkaboutit-be/8348@e55ef31ed312504a": {
         "verdict": "drop",
-        "reason": "Its subject is the Edit with Copilot preview and AL page design, which this section doesn't document.",
-        "at": "2026-12-29T01:07:51.339Z",
+        "reason": "Recaps Edit with Copilot and Business Skills from a conference, not capability management.",
+        "at": "2026-12-30T01:08:44.294Z",
         "v": 2
       },
       "post/wingate365-com/https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html@0562afe1330041aa": {
         "verdict": "drop",
-        "reason": "Its subject is M365 Cowork plugins and the MCP server, not managing Business Central Copilot capabilities.",
-        "at": "2026-12-29T01:07:51.339Z",
+        "reason": "About M365 Copilot Cowork plugins and the MCP server, which this section doesn't document.",
+        "at": "2026-12-30T01:08:44.294Z",
         "v": 2
       },
       "post/yzhums-com/67462@73eed3fadd615397": {
         "verdict": "keep",
         "reason": "Explains the Billing Type column on the Copilot and Agent Capabilities page.",
-        "at": "2026-12-29T01:07:51.339Z",
+        "at": "2026-12-30T01:08:44.294Z",
         "v": 2
       },
       "post/yzhums-com/68043@951272532ac22f95": {
         "verdict": "drop",
-        "reason": "Its subject is the autofill feature, which the sibling Autofill section covers more exactly.",
-        "at": "2026-12-29T01:07:51.339Z",
+        "reason": "Subject is the autofill feature, which the sibling Autofill section documents more exactly; the capabilities page is only a prerequisite mention.",
+        "at": "2026-12-30T01:08:45.149Z",
+        "v": 2
+      },
+      "post/yzhums-com/68482@89cf3841859502bf": {
+        "verdict": "keep",
+        "reason": "Shows deactivating individual agent capabilities on the Copilot & agent capabilities page.",
+        "at": "2026-12-30T01:08:45.149Z",
+        "v": 2
+      },
+      "post/yzhums-com/68492@9c860d8844b41c9b": {
+        "verdict": "drop",
+        "reason": "About analysis assist enhancements, documented by the sibling Analysis assist section.",
+        "at": "2026-12-30T01:08:45.149Z",
+        "v": 2
+      },
+      "post/yzhums-com/72431@9d52a2634583ff2f": {
+        "verdict": "keep",
+        "reason": "Monitoring Copilot credit consumption for agents relates to administering agent capabilities and their billing.",
+        "at": "2026-12-30T01:08:45.149Z",
+        "v": 2
+      },
+      "post/yzhums-com/72479@02eba93b69c53691": {
+        "verdict": "drop",
+        "reason": "About the agent task pane user experience, not managing or enabling Copilot and agent capabilities.",
+        "at": "2026-12-30T01:08:45.149Z",
+        "v": 2
+      },
+      "post/yzhums-com/74703@57f43b5fe9353e60": {
+        "verdict": "keep",
+        "reason": "Covers the Allow data movement consent toggle on the Copilot & agent capabilities page.",
+        "at": "2026-12-30T01:08:45.149Z",
+        "v": 2
+      },
+      "post/yzhums-com/76396@7b6eda9f123b7eb2": {
+        "verdict": "keep",
+        "reason": "Covers the admin setting that turns Copilot feedback off for all users in the tenant.",
+        "at": "2026-12-30T01:08:45.149Z",
+        "v": 2
+      },
+      "video/0h8QBNmeORQ@9d6a4ed0802beba5": {
+        "verdict": "drop",
+        "reason": "Promotional showcase of Sales Order and Payables agents, covered by sibling sections, not their management.",
+        "at": "2026-12-30T01:08:45.149Z",
+        "v": 2
+      },
+      "video/0WAOtNaKjws@2d40ee24a2f7a28a": {
+        "verdict": "drop",
+        "reason": "MCP server configuration is not documented in this section.",
+        "at": "2026-12-30T01:08:45.149Z",
+        "v": 2
+      },
+      "video/1ht5nxubZ9c@05b86a8ff1291efc": {
+        "verdict": "drop",
+        "reason": "Sales Order Agent mailbox setup belongs to the sibling Sales Order Agent section.",
+        "at": "2026-12-30T01:08:45.149Z",
+        "v": 2
+      },
+      "video/1IIlArcHpOY@2f5889d377184958": {
+        "verdict": "drop",
+        "reason": "About authoring agent instructions, not managing Copilot and agent capabilities.",
+        "at": "2026-12-30T01:08:45.149Z",
+        "v": 2
+      },
+      "video/2uXVammbab0@146fc7a4d4efb57d": {
+        "verdict": "drop",
+        "reason": "Subject is Chat with Copilot, documented by the sibling Microsoft Copilot in Business Central section.",
+        "at": "2026-12-30T01:08:45.149Z",
         "v": 2
       }
     },
@@ -5410,130 +5548,148 @@
       }
     },
     "topic/business-central/responsible-ai": {
-      "post/yzhums-com/71694@89057afde8e81e57": {
+      "post/aardvarklabs-blog/3315@c4dcc931d6f2d8c5": {
         "verdict": "drop",
-        "reason": "Event photo post with no responsible AI content.",
-        "at": "2026-12-25T00:45:19.951Z",
+        "reason": "Agent troubleshooting and credit use belong to the Copilot and agent capabilities section, not responsible AI.",
+        "at": "2026-12-30T01:08:44.733Z",
         "v": 2
       },
-      "video/06vgkq2EXmA@528ea01754622423": {
-        "verdict": "keep",
-        "reason": "Covers jailbreak prevention, harmful input detection and LLM evaluation for Copilot Chat, which are core responsible AI practices.",
-        "at": "2026-12-25T00:45:19.951Z",
-        "v": 2
-      },
-      "video/bCIcq1zESKk@1d4ac779476303ec": {
-        "verdict": "keep",
-        "reason": "Feature demo that explicitly discusses responsible AI and confidence scoring for a Copilot capability.",
-        "at": "2026-12-25T00:45:19.951Z",
-        "v": 2
-      },
-      "video/cVfZoDwKYpI@3b017ef6fc08ed6c": {
-        "verdict": "keep",
-        "reason": "Includes harmful-eval testing, red teaming and LLM-judge evaluation of the Expense Agent, which are responsible AI practices.",
-        "at": "2026-12-25T00:45:19.951Z",
-        "v": 2
-      },
-      "video/cZCSi6khZFo@7fa388458a48a29e": {
+      "post/bertverbeek-nl/1263@20bf41e9f431d429": {
         "verdict": "drop",
-        "reason": "Feature demo of sales line suggestions with no responsible AI discussion; the Copilot capabilities section fits it better.",
-        "at": "2026-12-25T00:45:19.951Z",
-        "v": 2
-      },
-      "video/eA7CENx7se0@59a752fd1bf966eb": {
-        "verdict": "keep",
-        "reason": "Covers testing Copilot features for accuracy and quality, with responsible AI listed as a topic.",
-        "at": "2026-12-25T00:45:19.951Z",
-        "v": 2
-      },
-      "video/jWJc_D67Vfw@ded634f4df1fffa4": {
-        "verdict": "drop",
-        "reason": "A personal approach to learning general AI tools, not Business Central responsible AI.",
-        "at": "2026-12-25T00:45:19.951Z",
-        "v": 2
-      },
-      "video/NE7NIjpkX3c@b424dd7d0a42e5a6": {
-        "verdict": "keep",
-        "reason": "Discusses managing hallucinations, validating LLM responses and responsible AI for Copilot extensions.",
-        "at": "2026-12-25T00:45:19.951Z",
-        "v": 2
-      },
-      "video/oFG9gBkd2NU@fbc33232b0c863ad": {
-        "verdict": "keep",
-        "reason": "Covers Copilot safety and data handling, which the responsible AI documentation addresses.",
-        "at": "2026-12-25T00:45:19.951Z",
-        "v": 2
-      },
-      "video/Wc8WlLZUCJc@31383a919e466b7f": {
-        "verdict": "drop",
-        "reason": "A partner's internal AI transformation story with no responsible AI content.",
-        "at": "2026-12-25T00:45:19.951Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/3081@04921797f1d10980": {
-        "verdict": "drop",
-        "reason": "Personal card-game design story using Copilot; nothing about responsible AI in Business Central.",
-        "at": "2026-12-25T00:45:22.341Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/3099@8a2b383955b44aa0": {
-        "verdict": "drop",
-        "reason": "Hackathon event announcement, not about responsible AI practices.",
-        "at": "2026-12-25T00:45:22.341Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/3227@dcd68c71a907a0c2": {
-        "verdict": "drop",
-        "reason": "Workforce and productivity strategy for AI, not responsible AI use in Business Central.",
-        "at": "2026-12-25T00:45:22.341Z",
+        "reason": "Agent diagnostics and design pitfalls are agent capability topics, not responsible AI.",
+        "at": "2026-12-30T01:08:44.733Z",
         "v": 2
       },
       "post/bertverbeek-nl/1290@85bd3afda92b77b6": {
         "verdict": "drop",
-        "reason": "Compares BC agents with Copilot Studio; Copilot and agent capabilities covers that better.",
-        "at": "2026-12-25T00:45:22.341Z",
+        "reason": "Compares BC agents with Copilot Studio on deployment and licensing; not about responsible AI.",
+        "at": "2026-12-30T01:08:44.733Z",
         "v": 2
       },
       "post/demiliani-com/17741@972408c184aad975": {
-        "verdict": "keep",
-        "reason": "Gives agent design guidance on permissions, human approval and checking results, which are responsible AI practices for BC agents.",
-        "at": "2026-12-25T00:45:22.341Z",
+        "verdict": "drop",
+        "reason": "Hub post for a series on building agents; its permission advice is general agent design that the agent capabilities section covers better.",
+        "at": "2026-12-30T01:08:44.733Z",
         "v": 2
       },
-      "post/demiliani-com/17748@08f0fa61e9ccc6f0": {
-        "verdict": "keep",
-        "reason": "Discusses agent permission layers, prompt shields and human approval for a BC agent, which relates to safe AI operation.",
-        "at": "2026-12-25T00:45:22.341Z",
+      "post/demiliani-com/17959@23b53d303a5b8176": {
+        "verdict": "drop",
+        "reason": "About Microsoft Copilot replacing Chat with Copilot, which the Copilot capabilities section covers more exactly.",
+        "at": "2026-12-30T01:08:44.733Z",
         "v": 2
       },
       "post/freddysblog/https://freddysblog.com/2026/11/07/directions-emea-2026@c0f1843cfd04ffbc": {
         "verdict": "drop",
-        "reason": "Conference recap that only mentions responsibility for AI-written code in passing.",
-        "at": "2026-12-25T00:45:22.341Z",
+        "reason": "Conference reflections; mentioning that developers stay responsible for AI-written code doesn't make it about responsible AI in BC.",
+        "at": "2026-12-30T01:08:44.733Z",
         "v": 2
       },
       "post/freddysblog/https://freddysblog.com/2026/11/24/can-an-ai-model-be-brainwashed@a7e6f1a8670ed8a7": {
         "verdict": "keep",
-        "reason": "Covers AI model integrity risks and the governance controls (least privilege, human approval) needed for BC agents.",
-        "at": "2026-12-25T00:45:22.341Z",
+        "reason": "Covers AI model integrity risks and the controls agents in BC need, which is responsible AI governance.",
+        "at": "2026-12-30T01:08:44.733Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8062@9763f84538860010": {
+        "verdict": "drop",
+        "reason": "Release notes for an update; the line on data moving between regions is incidental.",
+        "at": "2026-12-30T01:08:44.733Z",
         "v": 2
       },
       "post/vjeko-com/https://vjeko.com/2026/05/28/the-lump-of-labour-fallacy-fallacy/@e8f160d0029ec643": {
         "verdict": "drop",
-        "reason": "Economics essay on jobs and automation, not BC responsible AI.",
-        "at": "2026-12-25T00:45:22.341Z",
+        "reason": "No usable summary; its topics (automation and jobs) aren't documented in this section.",
+        "at": "2026-12-30T01:08:44.733Z",
         "v": 2
       },
       "post/waldo-be/318712@c1c2e2e75f8d3e2f": {
         "verdict": "drop",
-        "reason": "Tool for finding features in release videos; unrelated to responsible AI.",
-        "at": "2026-12-25T00:45:22.341Z",
+        "reason": "About a navigation tool for release-wave videos, not responsible AI.",
+        "at": "2026-12-30T01:08:44.733Z",
         "v": 2
       },
-      "post/wingate365-com/https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html@415bb1a56e982734": {
+      "post/yzhums-com/71694@89057afde8e81e57": {
         "verdict": "drop",
-        "reason": "Yearly count of community content; not about responsible AI.",
-        "at": "2026-12-25T00:45:22.341Z",
+        "reason": "Event photo post with no usable summary.",
+        "at": "2026-12-30T01:08:44.733Z",
+        "v": 2
+      },
+      "video/06vgkq2EXmA@528ea01754622423": {
+        "verdict": "keep",
+        "reason": "Shows how Copilot Chat was built with jailbreak prevention, harmful-input testing and LLM evaluation, which are responsible AI practices.",
+        "at": "2026-12-30T01:08:44.733Z",
+        "v": 2
+      },
+      "video/bCIcq1zESKk@1d4ac779476303ec": {
+        "verdict": "keep",
+        "reason": "Feature video that lists responsible AI and confidence scoring as topics; borderline but kept on doubt.",
+        "at": "2026-12-30T01:08:59.480Z",
+        "v": 2
+      },
+      "video/cVfZoDwKYpI@3b017ef6fc08ed6c": {
+        "verdict": "keep",
+        "reason": "Covers evaluation methodology, harmful-content evals and red teaming of an AI agent, which are responsible AI practices.",
+        "at": "2026-12-30T01:08:59.480Z",
+        "v": 2
+      },
+      "video/cZCSi6khZFo@7fa388458a48a29e": {
+        "verdict": "drop",
+        "reason": "Shows how the sales line suggestions feature works; the Copilot capabilities section covers it more exactly.",
+        "at": "2026-12-30T01:08:59.480Z",
+        "v": 2
+      },
+      "video/eA7CENx7se0@59a752fd1bf966eb": {
+        "verdict": "keep",
+        "reason": "Copilot test toolkit for accuracy and quality testing, explicitly framed as responsible AI.",
+        "at": "2026-12-30T01:08:59.480Z",
+        "v": 2
+      },
+      "video/EyAhM6x_FVw@aca58bbd62508d91": {
+        "verdict": "drop",
+        "reason": "About AI in marketing strategy, not Business Central responsible AI.",
+        "at": "2026-12-30T01:08:59.480Z",
+        "v": 2
+      },
+      "video/FUtePZVZLKs@e152330b9f15d187": {
+        "verdict": "drop",
+        "reason": "Vague short on AI-generated documentation workflows, not responsible AI.",
+        "at": "2026-12-30T01:08:59.480Z",
+        "v": 2
+      },
+      "video/GK6hM-nBYZk@87dca2d96526eb79": {
+        "verdict": "drop",
+        "reason": "About Copilot Studio integration and licensing, which the integration sections document.",
+        "at": "2026-12-30T01:08:59.480Z",
+        "v": 2
+      },
+      "video/GlY_e-jH0V0@da88d21d723f8259": {
+        "verdict": "drop",
+        "reason": "About Copilot adoption and learning strategies, not responsible AI.",
+        "at": "2026-12-30T01:08:59.480Z",
+        "v": 2
+      },
+      "video/Hct_HE0KzEc@5e873051bea35529": {
+        "verdict": "drop",
+        "reason": "General discussion of AI adoption and the Expense Agent, with no responsible AI content.",
+        "at": "2026-12-30T01:08:59.480Z",
+        "v": 2
+      },
+      "video/HjsOuhThGKk@4d78e66276220f46": {
+        "verdict": "drop",
+        "reason": "Shows how the Summarize with Copilot feature works; belongs to Copilot capabilities.",
+        "at": "2026-12-30T01:08:59.480Z",
+        "v": 2
+      },
+      "video/NE7NIjpkX3c@b424dd7d0a42e5a6": {
+        "verdict": "keep",
+        "reason": "Covers hallucination management, LLM response validation and responsible AI for Copilot extensions.",
+        "at": "2026-12-30T01:08:59.480Z",
+        "v": 2
+      },
+      "video/YIeE63Kn8sI@11b4b27d44c468c6": {
+        "verdict": "keep",
+        "reason": "Discusses AI governance, data privacy, guardrails and human-in-the-loop, all related to responsible AI.",
+        "at": "2026-12-30T01:08:59.480Z",
         "v": 2
       }
     },
@@ -6014,130 +6170,118 @@
       }
     },
     "topic/dev-itpro/administration/understand-business-central-online": {
-      "post/demiliani-com/12734@b0ce66e4a0d97221": {
+      "post/demiliani-com/12734@c5297959ab14e5ae": {
         "verdict": "keep",
-        "reason": "Covers where Business Central online tenants are hosted and regional datacenter availability, part of understanding the online service.",
-        "at": "2026-12-17T01:03:54.022Z",
+        "reason": "New datacenter region for Business Central online tenants relates to where online data is hosted and regional availability.",
+        "at": "2026-12-30T01:08:43.797Z",
         "v": 2
       },
-      "post/demiliani-com/15895@f6513380b5c5f46b": {
+      "post/demiliani-com/13215@5fea9fbc741239b9": {
         "verdict": "keep",
-        "reason": "Discusses data residency and datacenter placement of Business Central online environments.",
-        "at": "2026-12-17T01:03:54.022Z",
+        "reason": "Discusses Business Central online as a managed SaaS service and how it differs from on-premises, which is the subject of this section.",
+        "at": "2026-12-30T01:08:43.797Z",
         "v": 2
       },
-      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-5505178199606845450@e34041abc646a537": {
+      "post/demiliani-com/14064@402df5e42d7e60c9": {
         "verdict": "drop",
-        "reason": "Mostly about update preparation (notification recipients, update windows, scheduling), which the Admin center section covers more exactly.",
-        "at": "2026-12-17T01:03:54.022Z",
+        "reason": "Covers moving the customer's own Azure and Power Platform resources, which this Business Central section doesn't document.",
+        "at": "2026-12-30T01:08:43.797Z",
         "v": 2
       },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-33-restore-environment/@fc8b5b07fee20824": {
-        "verdict": "drop",
-        "reason": "Restoring environments is an Admin center feature documented by the sibling section.",
-        "at": "2026-12-17T01:03:54.022Z",
+      "post/demiliani-com/15895@1346236655c7db5f": {
+        "verdict": "keep",
+        "reason": "Italy North datacenter rollout, data residency and environment moves explain how Business Central online is hosted.",
+        "at": "2026-12-30T01:08:43.797Z",
         "v": 2
       },
-      "post/thinkaboutit-be/7897@db5f1603589a2247": {
+      "post/duiliotacconi-com/1537@3f92f1eabcc5b4e6": {
+        "verdict": "keep",
+        "reason": "Explains how online application and platform hotfixes are rolled out relative to update windows, which is part of the online update model.",
+        "at": "2026-12-30T01:08:43.797Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/10921@a4dd7c128543dc6f": {
         "verdict": "drop",
-        "reason": "Managing and postponing updates in the Admin center belongs to the sibling Admin center section.",
-        "at": "2026-12-17T01:03:54.022Z",
+        "reason": "Lists on-premises cumulative updates, which this online section doesn't cover.",
+        "at": "2026-12-30T01:08:43.797Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/12460@92354aede282c27a": {
+        "verdict": "drop",
+        "reason": "Lists on-premises cumulative updates, which this online section doesn't cover.",
+        "at": "2026-12-30T01:08:43.797Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/12728@50edd4fa43d81488": {
+        "verdict": "drop",
+        "reason": "Lists on-premises cumulative updates, which this online section doesn't cover.",
+        "at": "2026-12-30T01:08:43.797Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/13744@e205666006a31c1e": {
+        "verdict": "drop",
+        "reason": "An index of on-premises cumulative update pages, not about Business Central online.",
+        "at": "2026-12-30T01:08:43.797Z",
+        "v": 2
+      },
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-5505178199606845450@a6eb73bb069b0c04": {
+        "verdict": "keep",
+        "reason": "Covers the online major-version upgrade cycle, new environment versions and update scheduling for cloud customers.",
+        "at": "2026-12-30T01:08:43.797Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7897@d830560ce189eb67": {
+        "verdict": "keep",
+        "reason": "Explains the online update cadence, staged rollout, pauses and postponement periods, which this section's update policy material documents.",
+        "at": "2026-12-30T01:08:43.985Z",
         "v": 2
       },
       "post/yzhums-com/64939@a966ea3bdbbcc786": {
-        "verdict": "drop",
-        "reason": "A list of cumulative update build numbers and lifecycle dates, not about environment types or the online service overview.",
-        "at": "2026-12-17T01:03:54.022Z",
-        "v": 2
-      },
-      "post/yzhums-com/67492@9005f7544f6bb079": {
-        "verdict": "drop",
-        "reason": "A cumulative update build and lifecycle roundup that has nothing to do with what this section documents.",
-        "at": "2026-12-17T01:03:54.022Z",
+        "verdict": "keep",
+        "reason": "Covers update versions and support lifecycle dates for Business Central, which relate to the online update and lifecycle policy.",
+        "at": "2026-12-30T01:08:43.985Z",
         "v": 2
       },
       "post/yzhums-com/69075@93f2b895c5521784": {
         "verdict": "drop",
-        "reason": "Cancelling running updates is an Admin center capability documented by the sibling section.",
-        "at": "2026-12-17T01:03:54.022Z",
+        "reason": "Cancelling a running update is an admin center action, and the sibling Admin center section documents it more exactly.",
+        "at": "2026-12-30T01:08:43.985Z",
         "v": 2
       },
-      "post/yzhums-com/69332@9089ae32863fd269": {
+      "post/yzhums-com/69332@3922026763eb503d": {
         "verdict": "keep",
-        "reason": "Discusses regional availability and latency requirements for accessing Business Central online, part of understanding the online service.",
-        "at": "2026-12-17T01:03:54.022Z",
+        "reason": "Discusses country availability and the latency requirements for Business Central online, which this section covers.",
+        "at": "2026-12-30T01:08:43.985Z",
         "v": 2
       },
       "post/yzhums-com/70075@356f7496cd97e15d": {
-        "verdict": "drop",
-        "reason": "A cumulative update build summary; its update-window details belong to Admin center update management.",
-        "at": "2026-12-17T01:03:54.022Z",
+        "verdict": "keep",
+        "reason": "Covers update versions, the extended major update window, optional minor updates and lifecycle for Business Central online.",
+        "at": "2026-12-30T01:08:43.985Z",
         "v": 2
       },
       "post/yzhums-com/70491@dca04dff65305c91": {
-        "verdict": "drop",
-        "reason": "A cumulative update build summary; its update-window details belong to Admin center update management.",
-        "at": "2026-12-17T01:03:54.022Z",
+        "verdict": "keep",
+        "reason": "Covers cloud update builds, update window changes and the version lifecycle relevant to understanding the online service.",
+        "at": "2026-12-30T01:08:43.985Z",
         "v": 2
       },
-      "post/yzhums-com/75216@9899d8ee28589910": {
+      "video/n9HaH2dZUaU@69192ca7fdcb9aec": {
         "verdict": "keep",
-        "reason": "Covers update cadence, versions and lifecycle dates, which help explain how Business Central online gets its updates.",
-        "at": "2026-12-17T01:03:56.561Z",
+        "reason": "Covers data protection, encryption, geographic data placement and access controls of the online service.",
+        "at": "2026-12-30T01:08:43.985Z",
         "v": 2
       },
-      "post/yzhums-com/75794@e2ee5d8f101dce6a": {
+      "video/qTZ3g75n9lk@d29e2c4588cf7d22": {
         "verdict": "keep",
-        "reason": "Monthly roundup of versions and lifecycle dates, including cloud updates and preview availability, which relates to how Business Central online is serviced.",
-        "at": "2026-12-17T01:03:56.561Z",
-        "v": 2
-      },
-      "video/9PWBpwv4LhQ@3ad1bb25659bcdd4": {
-        "verdict": "keep",
-        "reason": "Resource governance and operational limits are a core part of how Business Central online's multitenant service works.",
-        "at": "2026-12-17T01:03:56.561Z",
-        "v": 2
-      },
-      "video/b-ixzwDS41c@6b68167fbadfd796": {
-        "verdict": "keep",
-        "reason": "Customer-managed encryption keys are part of the data protection model for online environments, and no sibling section covers security.",
-        "at": "2026-12-17T01:03:56.561Z",
-        "v": 2
-      },
-      "video/kAwI0EGSyls@2e12cbd70f48a6d5": {
-        "verdict": "keep",
-        "reason": "Covers online environment governance (transfer, recovery, lockbox, encryption), which is relevant to understanding online environments.",
-        "at": "2026-12-17T01:03:56.561Z",
-        "v": 2
-      },
-      "video/n9HaH2dZUaU@39a30837db142600": {
-        "verdict": "keep",
-        "reason": "Explains environment isolation, data placement by region, encryption and access controls in Business Central online.",
-        "at": "2026-12-17T01:03:56.561Z",
-        "v": 2
-      },
-      "video/qTZ3g75n9lk@8fa5bb80c6a71285": {
-        "verdict": "keep",
-        "reason": "Deep dive into the infrastructure behind Business Central online: regions, scale units, databases, failover and update rollout.",
-        "at": "2026-12-17T01:03:56.561Z",
-        "v": 2
-      },
-      "video/uv2NsSD5P7U@78a5ef8caa3f92cb": {
-        "verdict": "keep",
-        "reason": "Explains the major/minor update policy and grace periods for online environments.",
-        "at": "2026-12-17T01:03:56.561Z",
-        "v": 2
-      },
-      "video/wPEZ3U5j4zw@aa52408b853f34ea": {
-        "verdict": "keep",
-        "reason": "Explains the flexible update policy for online environments: update period, skipping minor updates and choosing a target version.",
-        "at": "2026-12-17T01:03:56.561Z",
+        "reason": "Explains Business Central online infrastructure: regions, scaling, redundancy, update waves and safe deployment.",
+        "at": "2026-12-30T01:08:43.985Z",
         "v": 2
       },
       "video/zE6uElxwSMQ@b35ccf51beb5ecf7": {
         "verdict": "drop",
-        "reason": "A customer success story about using Business Central for bookings; it doesn't explain anything this section documents.",
-        "at": "2026-12-17T01:03:56.561Z",
+        "reason": "Customer story that only mentions using cloud Business Central and documents no part of the service.",
+        "at": "2026-12-30T01:08:43.985Z",
         "v": 2
       }
     },

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -76,7 +76,8 @@ links:
     - video/nb_a42dmSqE
     - video/QdWPlIV3Avk
     - video/WACQbAEVOJg
-  posts: []
+  posts:
+    - post/olofsimren-com/4067
   guidelines: []
   changes:
     - change/bcapps/10080
@@ -171,7 +172,7 @@ coverage:
   learn: 5
   code: 6
   video: 4
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 50
@@ -310,6 +311,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9797 Bug 641388: Fix WIP transfer remainder over-creation when open line quantity is reduced](../../../../changes/bcapps/9797.md) (code change): "Fix WIP transfer remainder over-creation when open line quantity is reduced"
 - [#9818 [Subcontracting] Added assisted setup guide for initial app configuration](../../../../changes/bcapps/9818.md) (code change): "Subcontracting app now includes a three-step assisted setup wizard"
 - [#9892 [main] Bug 644283: Renumber Subcontracting app object ids as it clashes with partner range](../../../../changes/bcapps/9892.md) (code change): "Subcontracting app object IDs renumbered to avoid clashing"
+- [The New Subcontracting Functionality in Business Central Version 29](../../../../posts/olofsimren-com/4067.md) (community post): "comprehensive subcontracting enhancements delivered through a Microsoft extension"
 - [What's New in Manufacturing: Costing (2025 release wave 1)](../../../../videos/DHODFt_jVO4.md) (video): "subcontracting. Shows: Production bill of material and routing on stock keeping unit"
 - [What's new in SCM: Migrate Italian Subcontracting (2026 release wave 2)](../../../../videos/nb_a42dmSqE.md) (video): "New global subcontracting app; Italian subcontracting migration app"
 - [What's new in SCM: Subcontracting (2026 release wave 2)](../../../../videos/QdWPlIV3Avk.md) (video): "Subcontracting extension; Component supply method; Vendor location tracking"

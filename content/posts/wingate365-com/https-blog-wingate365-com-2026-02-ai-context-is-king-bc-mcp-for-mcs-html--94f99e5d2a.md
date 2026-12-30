@@ -19,7 +19,7 @@ review:
   at: "2026-10-29T22:03:30.374Z"
   flags: []
 generated:
-  at: "2026-11-29T00:16:19.301Z"
+  at: "2026-12-30T00:12:11.386Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -83,7 +83,7 @@ preview:
   image_h: null
   site_name: Wingate365
   favicon: https://blog.wingate365.com/favicon.svg
-  probed_at: "2026-11-29T00:39:35.507Z"
+  probed_at: "2026-12-30T01:02:11.475Z"
 ---
 
 # AI context is king - BC MCP for MCS Agents - London D365PPUG - Feb 2026

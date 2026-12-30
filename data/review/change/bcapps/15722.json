@@ -1,0 +1,24 @@
+{
+  "item_id": "change/bcapps-prs/15722",
+  "input_hash": "0d9ea54b8f685187b5022c484d033a173a8d67fd50a879b26f446891dd283844",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-30T01:09:43.555Z",
+  "issues": [
+    "Summary invents a status badge; the description says the status is shown with conditional styling",
+    "Key point about no breaking changes to public APIs or events is not stated in the description",
+    "Codeunit change is not described; tests were not run although a test file was modified"
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.021511,
+    "changes_in_call": 6
+  }
+}

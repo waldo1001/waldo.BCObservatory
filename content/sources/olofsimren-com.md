@@ -2,7 +2,7 @@
 id: source/olofsimren-com
 type: source
 title: Olof Simren
-summary: "Olof Simren: 15 posts in the knowledge base, 2025-07-29 to 2026-12-18, mostly about manufacturing, administration, inventory."
+summary: "Olof Simren: 16 posts in the knowledge base, 2025-07-29 to 2026-12-29, mostly about manufacturing, inventory, administration."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T00:11:37.593Z"
+  at: "2026-12-30T00:12:11.386Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 5794b2fe8e1003a73c89cfff5689ea0521da17fef6c29af2c9ccc8d93aaf324e
+  input_hash: b049245a9446c9a014ceb3fe3421e9e280e0d543feaab36ea08f1428305646d0
 evidence:
   - kind: blog
     url: https://www.olofsimren.com
@@ -48,6 +48,7 @@ links:
     - post/olofsimren-com/3928
     - post/olofsimren-com/3981
     - post/olofsimren-com/4044
+    - post/olofsimren-com/4067
   guidelines: []
 source_id: olofsimren-com
 kind: blog
@@ -55,14 +56,14 @@ url: https://www.olofsimren.com
 author: Olof Simren
 mvp: false
 full_text: false
-item_count: 15
+item_count: 16
 footprint:
   systems:
     - id: manufacturing
-      weight: 17
-    - id: administration
-      weight: 6
+      weight: 19
     - id: inventory
+      weight: 7
+    - id: administration
       weight: 6
     - id: copilot
       weight: 5
@@ -87,9 +88,9 @@ footprint:
       weight: 2
     - id: mrp
       weight: 2
+    - id: production orders
+      weight: 2
     - id: abc classification
-      weight: 1
-    - id: access control
       weight: 1
   objects:
     - id: codeunit 50100
@@ -118,12 +119,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2025-07-29"
-last_item: "2026-12-18"
+last_item: "2026-12-29"
 ---
 
 # Olof Simren
 
-> Olof Simren: 15 posts in the knowledge base, 2025-07-29 to 2026-12-18, mostly about manufacturing, administration, inventory.
+> Olof Simren: 16 posts in the knowledge base, 2025-07-29 to 2026-12-29, mostly about manufacturing, inventory, administration.
 
 [https://www.olofsimren.com](https://www.olofsimren.com) · blog · tier community
 
@@ -131,16 +132,16 @@ last_item: "2026-12-18"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| manufacturing (17) | automation (2) | codeunit 50100 (1) |
-| administration (6) | azure openai (2) | codeunit 70666591 (1) |
-| inventory (6) | barcode scanning (2) | other BarcodeScannerProviderAddIn (1) |
+| manufacturing (19) | automation (2) | codeunit 50100 (1) |
+| inventory (7) | azure openai (2) | codeunit 70666591 (1) |
+| administration (6) | barcode scanning (2) | other BarcodeScannerProviderAddIn (1) |
 | copilot (5) | compliance (2) | other Capacity Ledger Entries (1) |
 | integration (4) | copilot (2) | other Copilot Inventory Queries extension (1) |
 | finance (3) | manufacturing (2) | other COSMO Advanced Manufacturing Pack (1) |
 |  | mobile app (2) | other COSMO Quality Assurance (1) |
 |  | mrp (2) | other COSMO Rental (1) |
-|  | abc classification (1) | other Finished Production Orders (1) |
-|  | access control (1) | other Item Availability by Event (1) |
+|  | production orders (2) | other Finished Production Orders (1) |
+|  | abc classification (1) | other Item Availability by Event (1) |
 |  |  | other Item Ledger Entries (1) |
 |  |  | other Jet Reports (1) |
 
@@ -153,10 +154,11 @@ Items per quarter, oldest first:
 - 2026-Q1: * 1
 - 2026-Q2: ** 2
 - 2026-Q3: ** 2
-- 2026-Q4: ***** 5
+- 2026-Q4: ****** 6
 
 ## Most recent
 
+- [The New Subcontracting Functionality in Business Central Version 29](../posts/olofsimren-com/4067.md) (2026-12-29)
 - [Business Central Case Study: Scaling Specialty Chemical Manufacturing at EFC Gases & Advanced Materials](../posts/olofsimren-com/4044.md) (2026-12-18)
 - [Shop Floor and Warehouse Mobile for Business Central](../posts/olofsimren-com/3981.md) (2026-11-05)
 - [Business Central Case Study: Engineer-to-Order Manufacturing at Zook](../posts/olofsimren-com/3928.md) (2026-10-26)

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -149,20 +149,10 @@ links:
     - video/bCIcq1zESKk
     - video/cVfZoDwKYpI
     - video/eA7CENx7se0
-    - video/FUtePZVZLKs
-    - video/GK6hM-nBYZk
-    - video/GlY_e-jH0V0
-    - video/Hct_HE0KzEc
-    - video/HjsOuhThGKk
     - video/NE7NIjpkX3c
     - video/YIeE63Kn8sI
   posts:
-    - post/aardvarklabs-blog/3315
-    - post/bertverbeek-nl/1263
-    - post/demiliani-com/17741
-    - post/demiliani-com/17959
     - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
-    - post/thinkaboutit-be/8062
   guidelines: []
 learn_toc_path:
   - Responsible AI
@@ -172,8 +162,8 @@ children: []
 coverage:
   learn: 15
   code: 0
-  video: 11
-  blog: 6
+  video: 6
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: dee924cf32bbd2c6aa7b572757816fe90f49498e6b1bee66071818cee41bd7e1
@@ -227,21 +217,11 @@ Start with the overview page "Responsible AI FAQs for Dynamics 365 Business Cent
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Effective Steps for Troubleshooting Business Central Agents](../../posts/aardvarklabs-blog/3315.md) (community post): "Monitor Copilot credit consumption to understand agent costs"
-- [Agents in Business Central – part 4 – troubleshooting](../../posts/bertverbeek-nl/1263.md) (community post): "Use the Agent Consumption page to monitor credit usage and communicate costs"
-- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../posts/demiliani-com/17741.md) (community post): "AI agents need defined permissions: specify which data they read, what actions they take"
-- [Copilot in Dynamics 365 Business Central: no more an halfway experience.](../../posts/demiliani-com/17959.md) (community post): "displays only data the user has permission to access, and respects existing permission sets"
 - [Can an AI model be brainwashed?](../../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (community post): "AI models can be manipulated through training data or fine-tuning to exhibit hidden behaviors or biased outputs"
-- [Quick Tip: What’s in Business Central Update 28.4](../../posts/thinkaboutit-be/8062.md) (community post): "Azure OpenAI privacy notice approval required before using Expense Agent"
 - [Business Central Under the Hood episode 4: How we built Copilot Chat in Business Central](../../videos/06vgkq2EXmA.md) (video): "jailbreak prevention; harmful input detection; llm evaluation"
 - [What's New: Item Substitution with Copilot (2024 release wave 2)](../../videos/bCIcq1zESKk.md) (video): "responsible ai; llm; embedding; product information"
 - [Microsoft presents: Behind the scenes of how we build the new Expense Agent](../../videos/cVfZoDwKYpI.md) (video): "agentic engineering; evaluation; llm testing; Offline Evaluation Methodology"
 - [What's New: Testing Copilot in Business Central (2024 release wave 2)](../../videos/eA7CENx7se0.md) (video): "prompt engineering; responsible ai; test automation"
-- [AI consuming AI output. #businesscentral #bc #msdyn365bc](../../videos/FUtePZVZLKs.md) (video): "AI consuming AI output; documentation generation; ai-driven workflows"
-- [What's New: Business Central Integration with Microsoft Copilot Studio (2026 release wave 1)](../../videos/GK6hM-nBYZk.md) (video): "Microsoft 365 copilot; licensing; power platform"
-- [Urgency without Direction is a problem with AI. Use it with purpose.](../../videos/GlY_e-jH0V0.md) (video): "Copilot adoption; ai usage; feature overwhelm; learning strategies"
-- [Episode 516: Business Central Is Transforming Business Management: Insights from Mike Morton](../../videos/Hct_HE0KzEc.md) (video): "ai adoption; copilot integration; expense agent; natural language interfaces"
-- [What's New: Summarize with Copilot (2025 release wave 1)](../../videos/HjsOuhThGKk.md) (video): "Summarize with Copilot; ai assistant; drill-down; data sources"
 - [What's New: Prepare Your Copilot Extension - Practical Considerations (2025 release wave 1)](../../videos/NE7NIjpkX3c.md) (video): "Hallucinations and Fabrications Management; LLM Response Validation"
 - [Episode 517: Flip the Script: Start with Your Business Problem, Not the AI Tool](../../videos/YIeE63Kn8sI.md) (video): "AI governance; data privacy; AI policy"
 

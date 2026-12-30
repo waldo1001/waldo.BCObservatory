@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:22:41.011Z"
   flags: []
 generated:
-  at: "2026-12-27T00:42:07.347Z"
+  at: "2026-12-30T01:06:27.481Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -78,7 +78,6 @@ links:
   learn: []
   objects: []
   features:
-    - feature/573624
     - feature/576872
     - feature/577820
     - feature/579980
@@ -232,12 +231,10 @@ features:
     verified: false
     status_source: video
   - name: 1099 forms electronic submission
-    status: preview
+    status: unclear
     t: 1004
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573624"
+    status_source: video
   - name: Cancel build and publish from Visual Studio
     status: unclear
     t: 1017
@@ -433,7 +430,7 @@ The rest covers 20-language chat support, localization items, AL and page script
 | Payables agent in more countries | status not stated | [15:40](https://www.youtube.com/watch?v=H5EuObmeF4o&t=940s) |  |
 | VAT enhancements for Checka | status not stated | [16:10](https://www.youtube.com/watch?v=H5EuObmeF4o&t=970s) |  |
 | Contoso coffee demo data for Checka | status not stated | [16:44](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1004s) |  |
-| 1099 forms electronic submission | preview (roadmap [Manually upload 1099 forms to the IRIS](../features/573624.md)) | [16:44](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1004s) |  |
+| 1099 forms electronic submission | status not stated | [16:44](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1004s) |  |
 | Cancel build and publish from Visual Studio | status not stated | [16:57](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1017s) |  |
 | Extend copilot auto field using AL | status not stated | [17:43](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1063s) |  |
 | Hide copilot summaries | status not stated, demoed | [18:00](https://www.youtube.com/watch?v=H5EuObmeF4o&t=1080s) |  |

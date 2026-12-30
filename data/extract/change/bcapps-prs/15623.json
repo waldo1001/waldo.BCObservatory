@@ -8,15 +8,15 @@
   ],
   "summary": "Expense approvers are now matched case-insensitively in lookups to prevent disappearing when email casing differs from Business Central authentication email. A FlowField in the Expense User table is marked obsolete and replaced with case-insensitive matching logic.",
   "key_points": [
-    "Case-insensitive email matching replaces case-sensitive FlowField in approver lookups",
-    "Default approver lookup now uses stored approval user ID for visibility",
-    "FlowField marked obsolete with removal scheduled after version 30",
-    "Setup page lookups use filtered marking for user selection",
-    "Tests added for case-insensitive matching and lookup scenarios"
+    "Default approver lookups now match emails case-insensitively instead of using a case-sensitive FlowField",
+    "Expense user approver lookup uses the saved approval user ID",
+    "FlowField marked obsolete: pending in version 30, removed under CLEAN30, schema cleanup at version 33",
+    "Setup page lookups use marked records to filter users",
+    "Tests added for case-insensitive matching, blank or nonmatching emails, and the approver lookup"
   ],
   "change_kind": "fix",
   "behavior_change": true,
-  "breaking": true,
+  "breaking": false,
   "obsoletions": [
     {
       "object": "Expense User",

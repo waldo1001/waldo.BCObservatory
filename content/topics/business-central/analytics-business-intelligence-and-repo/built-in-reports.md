@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.799Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -390,8 +390,7 @@ links:
     - topic/business-central/analytics-business-intelligence-and-repo/built-in-reports/manufacture
     - topic/business-central/analytics-business-intelligence-and-repo/built-in-reports/service-management
   localizations: []
-  videos:
-    - video/gMyp9JkXf9g
+  videos: []
   posts: []
   guidelines: []
 learn_toc_path:
@@ -408,7 +407,7 @@ children:
 coverage:
   learn: 22
   code: 200
-  video: 1
+  video: 0
   blog: 0
   guideline: 0
 bc_forms:
@@ -662,12 +661,6 @@ Two pages are technical. The Notification Email report builds the email body sen
 - [Sales report overview](https://learn.microsoft.com/dynamics365/business-central/sales-reports): See which sales reports and analytics are available in the standard version of Business Central so that you can keep track of your business.
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
-
-## Videos and posts
-
-Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
-
-- [What's New: Excel Reports for Finance and Sales (2024 release wave 1)](../../../videos/gMyp9JkXf9g.md) (video): "Excel reports; trial balance; accounts receivable; accounts payable; aging reports"
 
 ## Business Central pages and reports
 

@@ -12,7 +12,7 @@ review:
   at: "2026-12-22T00:52:55.119Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -443,6 +443,7 @@ links:
     - post/olofsimren-com/3545
     - post/olofsimren-com/3981
     - post/olofsimren-com/4044
+    - post/olofsimren-com/4067
     - post/yzhums-com/63708
     - post/yzhums-com/65570
     - post/yzhums-com/71239
@@ -499,7 +500,7 @@ coverage:
   learn: 63
   code: 109
   video: 12
-  blog: 9
+  blog: 10
   guideline: 0
 bc_forms:
   - 50
@@ -709,6 +710,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Reopen Finished Production Orders](../../../posts/olofsimren-com/3545.md) (community post): "reopen finished production orders, converting them back to released status"
 - [Shop Floor and Warehouse Mobile for Business Central](../../../posts/olofsimren-com/3981.md) (community post): "enables real-time data capture directly on shop floors and in warehouses"
 - [Business Central Case Study: Scaling Specialty Chemical Manufacturing at EFC Gases & Advanced Materials](../../../posts/olofsimren-com/4044.md) (community post): "specialty chemical manufacturer moved from on-premises Dynamics NAV to Business Central"
+- [The New Subcontracting Functionality in Business Central Version 29](../../../posts/olofsimren-com/4067.md) (community post): "Subcontractors are still represented as vendors connected to work centers in production routings"
 - [Business Central 2025 wave 1 (BC26): Experience improved usability in manufacturing](../../../posts/yzhums-com/63708.md) (community post): "bulk status changes for production orders, new fields and FactBoxes"
 - [Dynamics 365 Business Central Blog Series: Adding Barcodes](../../../posts/yzhums-com/65570.md) (community post): "printing barcodes from production orders work without customization"
 - [Business Central 2026 release wave 1 (BC28): Add the Description 2 field to various pages to gain more insight (planning, routing, production order creation, and related processes)](../../../posts/yzhums-com/71239.md) (community post): "Description 2 field is now available for personalization on multiple pages in Business Central 2026"

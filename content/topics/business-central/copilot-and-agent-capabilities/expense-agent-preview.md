@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -214,6 +214,7 @@ links:
     - change/bcapps/14840
     - change/bcapps/14882
     - change/bcapps/14884
+    - change/bcapps/14895
     - change/bcapps/14915
     - change/bcapps/14946
     - change/bcapps/14984
@@ -226,6 +227,8 @@ links:
     - change/bcapps/15389
     - change/bcapps/15405
     - change/bcapps/15516
+    - change/bcapps/15718
+    - change/bcapps/15722
 learn_toc_path:
   - Copilot and agent capabilities
   - Expense Agent (preview)
@@ -357,6 +360,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14840 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../changes/bcapps/14840.md) (code change): "String field filtering in the Create Expense GL Account codeunit was updated"
 - [#14882 Bug 660990: [29x][NAV] Track Translation update (AUTODETECTED)](../../../changes/bcapps/14882.md) (code change): "Filtering in the Create Expense GL Account codeunit now uses the more robust approach"
 - [#14884 [Expense Agent] Replace the receipt of a corporate card expense](../../../changes/bcapps/14884.md) (code change): "Expense Agent now supports replacing receipts on corporate card expenses"
+- [#14895 Expense Agent: keep employee reimbursement currency on API-created expense reports](../../../changes/bcapps/14895.md) (code change): "Expense Agent: keep employee reimbursement currency on API-created expense reports"
 - [#14915 [Main] - Bug 661937: Deprecate unused Expense Agent setup settings](../../../changes/bcapps/14915.md) (code change): "Deprecate unused Expense Agent setup settings. Unused prepayment, cash advance"
 - [#14946 [Expense Agent] Show actionable errors when ERP registration fails](../../../changes/bcapps/14946.md) (code change): "Show actionable errors when ERP registration fails. The Expense Agent HTTP client"
 - [#14984 [Main] - Bug 661938: [ExpenseAgent] Obsolete unused Expense Agent Setup fields (report creation/reminder, calendar tolerance, communication channel, grouping)](../../../changes/bcapps/14984.md) (code change): "Obsolete unused Expense Agent Setup fields (report creation/reminder, calendar tolerance"
@@ -369,6 +373,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15389 [Expense Agent] Fix corporate card navigation, creation, and validity](../../../changes/bcapps/15389.md) (code change): "Corporate card setup and management in Expense Agent is improved with new navigation shortcuts, better card ID layout"
 - [#15405 [Expense Agent] Restrict corporate card samples to evaluation companies](../../../changes/bcapps/15405.md) (code change): "Expense Agent corporate card sample creation is now restricted to evaluation companies to prevent sample data"
 - [#15516 Add Expense Agent V2 consumption and billing overview support](../../../changes/bcapps/15516.md) (code change): "Expense Agent now supports V2 AI consumption and billing overview details"
+- [#15718 [Main] - Bug 624708: [Expense Management] Users sync - There should be a configuration wizard to ask if the Employees should be created behind if no match is found](../../../changes/bcapps/15718.md) (code change): "The Expense Management user synchronization now includes a configuration wizard"
+- [#15722 [Main] - Bug 665305: [Expense Management] [UX] Canceled Posted Expense Report - Disable an action and consider showing the status in General tab](../../../changes/bcapps/15722.md) (code change): "Posted expense reports now display a canceled status badge"
 - [Effective Steps for Troubleshooting Business Central Agents](../../../posts/aardvarklabs-blog/3315.md) (community post): "troubleshoot Business Central agents by examining task logs, step-by-step operations"
 - [Agents in Business Central – part 4 – troubleshooting](../../../posts/bertverbeek-nl/1263.md) (community post): "troubleshoot Business Central agents when they don't behave as expected"
 - [Expense Agent just got half as expensive, and you can now try it for free](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241.md) (community post): "Expense Agent pricing is cut in half to 25 Copilot Credits per receipt"
@@ -376,7 +382,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2025 Release Wave 2 Is Here! (v27)](../../../posts/thinkaboutit-be/7159.md) (community post): "Copilot and AI capabilities now automate reconciliation, reporting, and document creation"
 - [Quick Tip: Business Central Launch Event 2025 Wave 2: 47 Must-Watch Videos](../../../posts/thinkaboutit-be/7169.md) (community post): "Major focus on Copilot and AI integration for automation and decision-making"
 - [Quick Tip: Business Central Updates 27.1 & 27.2: A Quick Look at What’s New](../../../posts/thinkaboutit-be/7284.md) (community post): "Payables Agent and Sales Order Agent are now generally available, with preview support for MCP agent integration"
-- [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?](../../../posts/thinkaboutit-be/8393.md) (community post): "Expense Agent for trip-based reports with interim approver support"
+- [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?](../../../posts/thinkaboutit-be/8393.md) (community post): "Payables Agent processes vendor credit notes; Expense Agent creates trip-based reports"
 - [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.2?](../../../posts/thinkaboutit-be/8456.md) (community post): "Expense Agent capabilities are now generally available: AI-driven approvals, automatic expense reports"
 - [Quick Tip: The Business Central Expense Agent is now generally available!](../../../posts/thinkaboutit-be/8472.md) (community post): "general availability of the Expense Agent for Business Central, now with travel request management"
 - [What's new in Expense Agent: Mobile App ( Preview) (2026 release wave 2)](../../../videos/4TE8uwIi91k.md) (video): "What's new in Expense Agent: Mobile App ( Preview)"

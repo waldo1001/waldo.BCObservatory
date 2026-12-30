@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:34.651Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -60,7 +60,6 @@ links:
   videos: []
   posts:
     - post/demiliani-com/17538
-    - post/dvlprlife-com/https-www-dvlprlife-com-2026-09-september-2026-cumulative-updates-for-dynamics-365-business-central--f7d4d25920
     - post/gerardorenteria-blog/13195
     - post/thinkaboutit-be/7073
     - post/thinkaboutit-be/7650
@@ -79,7 +78,7 @@ coverage:
   learn: 4
   code: 0
   video: 0
-  blog: 8
+  blog: 7
   guideline: 0
 bc_forms: []
 member_hash: fde84c7445504ea526bb607ea3879b00d4d926486c43dadb75b4000a827c4bd9
@@ -123,7 +122,6 @@ The technical steps are similar in both procedures: database conversion, extensi
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Dynamics 365 Business Central: introducing the new “Recent Record” virtual table](../../../../posts/demiliani-com/17538.md) (community post): "Business Central 2026 Wave 2 introduces a new Recent Record virtual table"
-- [September 2026 Cumulative Updates for Dynamics 365 Business Central](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-09-september-2026-cumulative-updates-for-dynamics-365-business-central--f7d4d25920.md) (community post): "September 2026 cumulative updates are available for Dynamics 365 Business Central across multiple release waves"
 - [(2025 DEC) Cumulative Updates for Business Central](../../../../posts/gerardorenteria-blog/13195.md) (community post): "Update 27.2 released for v27. Update 26.8 released for v26 (2025 release wave 1)"
 - [Quick Tip: Get Ready: Upcoming Mandatory Features in Business Central Release Wave 27.0](../../../../posts/thinkaboutit-be/7073.md) (community post): "Release Wave 27.0 of Dynamics 365 Business Central introduces mandatory features"
 - [Quick Tip: Business Central Update 27.5 Released and Version 28 Preview Sandboxes Available](../../../../posts/thinkaboutit-be/7650.md) (community post): "Business Central update 27.5 was released as the latest monthly update"

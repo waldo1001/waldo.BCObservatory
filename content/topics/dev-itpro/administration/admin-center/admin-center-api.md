@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: bb0d1e64560b8effb8c0287e3daf60b34965af8a0a2835bf649ea71960b081bb
@@ -149,6 +149,7 @@ links:
   posts:
     - post/aardvarklabs-blog/3950
     - post/demiliani-com/17696
+    - post/duiliotacconi-com/1748
   guidelines: []
   changes:
     - change/bcapps/10046
@@ -163,7 +164,7 @@ coverage:
   learn: 15
   code: 0
   video: 1
-  blog: 2
+  blog: 3
   guideline: 0
 bc_forms: []
 member_hash: bb0d1e64560b8effb8c0287e3daf60b34965af8a0a2835bf649ea71960b081bb
@@ -224,6 +225,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10046 Obsolete objects and add deprecation notices for PTE upload/install in Extension Management](../../../../changes/bcapps/10046.md) (code change): "Integrations should move to the Business Central admin center API for PTE upload"
 - [Mastering the Business Central Administration API: A Complete Guide for SaaS Admins](../../../../posts/aardvarklabs-blog/3950.md) (community post): "Set up Azure app registration with AdminCenter.ReadWrite.All permissions and authorize it"
 - [YAMPI (Dynamics 365 Business Central Admin MCP Server) version 2.0.x: a ground-up refresh.](../../../../posts/demiliani-com/17696.md) (community post): "AI assistants like GitHub Copilot and Claude to perform advanced Business Central"
+- [Cloud Customer Management System (CCMS): to avoid reinventing the wheel](../../../../posts/duiliotacconi-com/1748.md) (community post): "CCMS is a free, open-source Business Central app written in AL for managing partners' cloud customer tenants"
 - [Introducing: Tenant Discovery Endpoint (2025 release wave 1)](../../../../videos/669rJN75L2g.md) (video): "Tenant Discovery Endpoint; Manageable Tenants API; S2S App Authentication"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

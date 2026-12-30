@@ -1,0 +1,28 @@
+{
+  "item_id": "blog/olofsimren-com/4067",
+  "page_id": "post/olofsimren-com/4067",
+  "rule": 1,
+  "prompt_version": 1,
+  "cautions": [
+    {
+      "kind": "warning",
+      "quote": "if you assign a vendor to a subcontracting work center without a subcontracting location, Business Central now warns you because that location is required",
+      "objects": [
+        {
+          "type": "other",
+          "name": "Work Center"
+        }
+      ],
+      "events": [],
+      "versions": [
+        "29"
+      ]
+    }
+  ],
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.009191,
+    "posts_in_call": 2
+  }
+}

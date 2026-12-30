@@ -12,7 +12,7 @@ review:
   at: "2026-12-26T00:41:07.049Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -184,7 +184,8 @@ links:
     - topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie
     - topic/dev-itpro/development/programming-in-the-al-language/handling-security/using-azure-key-vault-for-app-secrets
   localizations: []
-  videos: []
+  videos:
+    - video/IIdtxatSw7A
   posts:
     - post/aardvarklabs-blog/2640
     - post/aardvarklabs-blog/2827
@@ -216,7 +217,7 @@ children:
 coverage:
   learn: 22
   code: 0
-  video: 0
+  video: 1
   blog: 6
   guideline: 0
 bc_forms: []
@@ -280,5 +281,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [BC Friday Tips #37 Inherent Permissions](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-37-inherent-permissions--d71a425273.md) (community post): "Inherent Permissions in AL allow developers to grant temporary access"
 - [Business Central 2025 wave 1 (BC26.1): New method to add SecretText values to JSON objects – WriteWithSecretsTo](../../../../posts/yzhums-com/64057.md) (community post): "WriteWithSecretsTo is a new method on the JsonObject type that adds SecretText values"
 - [Dynamics 365 Business Central: How to quickly check whether the user has write (Insert, Delete, and Modify) permission for the table in AL](../../../../posts/yzhums-com/65762.md) (community post): "use the Record.WritePermission() method in AL to check whether a user has write permissions"
+- [Business Central Under the Hood episode 10: Hackers Are at the Gate! Business Central & Security.](../../../../videos/IIdtxatSw7A.md) (video): "Security development lifecycle; Static Code Analysis and Scanning"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

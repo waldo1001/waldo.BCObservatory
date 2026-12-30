@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/15508",
+  "input_hash": "5e48c832e24144adcffb1ee46a1a9bce8bf04adeb1ae633639e8b96d13338582",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-30T01:09:30.861Z",
+  "issues": [
+    "The claims about zero remaining quantity and a calculation error go further than what was given. The title only says the report showed a remaining quantity after drop shipments were fully reversed, and the fix is a one-line report change.",
+    "The NA layer and the added test are supported."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.021486,
+    "changes_in_call": 4
+  }
+}

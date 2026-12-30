@@ -12,7 +12,7 @@ review:
   at: "2026-11-27T01:05:12.073Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -868,7 +868,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [BC Friday Tips #84 Why Is Your Item Missing from the Sales Line Lookup?](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-84-item-missing-from-sales-line-lookup--ac89a8fbc6.md) (community post): "item does not appear in the Sales Line item lookup"
 - [Dynamics 365 Business Central – How to post a Sales Credit for an Item without affecting Inventory using an Item Charge](../../../posts/thedynamicsexplorer-com/10326.md) (community post): "post a Sales Credit for an Item without affecting Inventory"
 - [Dynamics 365 Business Central: How to show a warning about low inventory on a sales document (Prohibit users from adding sales lines with low inventory)](../../../posts/yzhums-com/63644.md) (community post): "Prohibit users from adding sales lines with low inventory"
-- [Dynamics 365 Business Central: “Hide Company Bank Account” setup in General Ledger Setup (Update Company Bank Account on posted documents)](../../../posts/yzhums-com/64609.md) (community post): "hides the Company Bank Account Code field from the Posted Sales Inv. - Update page"
+- [Dynamics 365 Business Central: “Hide Company Bank Account” setup in General Ledger Setup (Update Company Bank Account on posted documents)](../../../posts/yzhums-com/64609.md) (community post): "controls whether the Company Bank Account Code field appears when users update posted sales documents"
 - [Dynamics 365 Business Central: Use a default quantity of 1 for all types on documents – Customization](../../../posts/yzhums-com/66212.md) (community post): "apply default quantity of 1 to other document line types"
 - [Dynamics 365 Business Central: Check posting date before posting (preview posting) in the sales and purchase documents – Customization](../../../posts/yzhums-com/68428.md) (community post): "checks whether the posting date on a sales or purchase document is in the current month"
 - [Dynamics 365 Business Central: How to automatically archive sales orders via AL (For example, Archive on Order Release)](../../../posts/yzhums-com/69356.md) (community post): "automatically archive sales orders when they are released using AL code"

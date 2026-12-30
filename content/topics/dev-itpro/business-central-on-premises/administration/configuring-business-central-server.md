@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -51,8 +51,7 @@ links:
   localizations: []
   videos:
     - video/KA1vHd1hITY
-  posts:
-    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4709432878034654173--026fc9bd1f
+  posts: []
   guidelines: []
 learn_toc_path:
   - Business Central on-premises
@@ -65,7 +64,7 @@ coverage:
   learn: 3
   code: 0
   video: 1
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms: []
 member_hash: d9c42c7571a4e3f231f492ad1012624741ce20710049028a6e144230c4309e13
@@ -130,7 +129,6 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [How to Install Microsoft Dynamics 365 Business Central 29 On-Premises](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4709432878034654173--026fc9bd1f.md) (community post): "configuring SQL Server and server instance, setting service ports"
 - [How to Install Business Central 29 On-Premises \| Full Setup](../../../../videos/KA1vHd1hITY.md) (video): "on-premises installation; setup wizard; service tier; web server"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

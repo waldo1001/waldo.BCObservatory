@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:18:33.535Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -171,6 +171,7 @@ links:
     - change/bcapps/14834
     - change/bcapps/15204
     - change/bcapps/15207
+    - change/bcapps/15508
     - change/bcapps/15788
     - change/bcapps/9212
     - change/bcapps/9224
@@ -276,6 +277,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14834 Inventory: Run Checks logs every item with residual cost for zero inventory](../../../../changes/bcapps/14834.md) (code change): "Cost Adjmt. Signals now correctly logs items with residual cost and zero inventory"
 - [#15204 Raise routing cost events in both production order cost overloads](../../../../changes/bcapps/15204.md) (code change): "Both production order cost calculation overloads now consistently raise routing cost events"
 - [#15207 [Master]-Date Formula (-CM..CM) in General Ledger Setup not honored for back-dated inventory adjustment postings](../../../../changes/bcapps/15207.md) (code change): "back-dated inventory adjustment postings calculating the allowed posting date from the formula"
+- [#15508 [MAIN]US Inventory Valuation shows remaining quantity after drop shipments are fully reversed](../../../../changes/bcapps/15508.md) (code change): "Inventory Valuation report now correctly displays zero remaining quantity after drop shipments are fully reversed"
 - [#15788 [main] Reset inherited operational fields when copying items](../../../../changes/bcapps/15788.md) (code change): "Reset inherited operational fields when copying items"
 - [#9212 Bug 629779: [Inventory] Show a single Export/Import item data action pair on Cost Adjustment and Item Card](../../../../changes/bcapps/9212.md) (code change): "Cost Adjustment and Item Card pages now show a single Export/Import action pair"
 - [#9224 [main] GitHub event batch 1746](../../../../changes/bcapps/9224.md) (code change): "Item Jnl.-Post Line codeunit changed in the W1, APAC, CH, ES, IT and RU layers"

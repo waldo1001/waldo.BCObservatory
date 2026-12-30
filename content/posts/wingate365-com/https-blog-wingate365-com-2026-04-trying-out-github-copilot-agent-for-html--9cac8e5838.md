@@ -20,7 +20,7 @@ review:
   at: "2026-10-29T22:03:30.374Z"
   flags: []
 generated:
-  at: "2026-12-24T00:12:12.002Z"
+  at: "2026-12-30T00:12:11.386Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -134,7 +134,7 @@ preview:
   image_h: null
   site_name: Wingate365
   favicon: https://blog.wingate365.com/favicon.svg
-  probed_at: "2026-11-29T00:39:34.354Z"
+  probed_at: "2026-12-30T01:02:10.325Z"
 ---
 
 # Trying out GitHub Copilot Agent for a Functional Task?

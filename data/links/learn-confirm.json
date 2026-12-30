@@ -13881,6 +13881,21 @@
         }
       ]
     },
+    "change/bcapps/14895": {
+      "kind": "change",
+      "hash": "1339724a0e99a4d7b8afd971ac2ae6dcd0784f0ffc746619c598305659ddbed5",
+      "at": "2026-12-30T01:08:23.759Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-agent",
+          "reason": "Expense Agent processes expenses including currency handling for employee reimbursement through API."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-post-reports",
+          "reason": "Posting expense reports to process employee reimbursements and handle currency considerations."
+        }
+      ]
+    },
     "change/bcapps/14896": {
       "kind": "change",
       "hash": "38348b8d04771d1c86069e61cd3a800125e83de3329badd22d507c25269c4d46",
@@ -14630,6 +14645,17 @@
         }
       ]
     },
+    "change/bcapps/15265": {
+      "kind": "change",
+      "hash": "a606635401702cac6a65f144483dffbe4cbcb120a1bbe1f4b896eb62a82f216f",
+      "at": "2026-12-30T01:08:23.759Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/use-alternative-posting-groups-employees",
+          "reason": "Alternative posting groups for employees allow different G/L accounts during posting, addressing accountability."
+        }
+      ]
+    },
     "change/bcapps/15268": {
       "kind": "change",
       "hash": "447208a8a72a3b095422297f28a0471381286a4de69b5f218e933a87cd02bf3b",
@@ -15088,6 +15114,21 @@
         }
       ]
     },
+    "change/bcapps/15508": {
+      "kind": "change",
+      "hash": "ff9ada10ca424d15ea5776acb3536a355f88fea3dd15caf7f0de580aab6f9e96",
+      "at": "2026-12-30T01:08:23.759Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-inventory-valuation",
+          "reason": "Inventory valuation calculates item cost and handles reverse transactions affecting inventory quantities."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/sales-how-drop-shipment",
+          "reason": "Drop shipments relate to vendor shipments directly to customers, affecting inventory calculations."
+        }
+      ]
+    },
     "change/bcapps/15510": {
       "kind": "change",
       "hash": "2a517aceff697294a591b2c9b95cba263d551b173e12a39ea141b0b38488440d",
@@ -15253,6 +15294,17 @@
         }
       ]
     },
+    "change/bcapps/15623": {
+      "kind": "change",
+      "hash": "2058b3ecb3b947f1d5c3e58d554990e60baf280c42dfae8d33edeccf6db77aec",
+      "at": "2026-12-30T01:08:23.759Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-users-teams",
+          "reason": "Setup of expense users and approvers for the expense management workflow."
+        }
+      ]
+    },
     "change/bcapps/15633": {
       "kind": "change",
       "hash": "f4386364bbc6b2ebd2e744d031a312e81ebc8733efa4625e765cd9e65659cc36",
@@ -15264,6 +15316,17 @@
         }
       ]
     },
+    "change/bcapps/15638": {
+      "kind": "change",
+      "hash": "bd1f952d5e495be0eeb3875d50e4f1b75cfff06a57853f85021a6cb4f1ebaafa",
+      "at": "2026-12-30T01:08:23.759Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-users-teams",
+          "reason": "Adding and managing expense users in the system configuration."
+        }
+      ]
+    },
     "change/bcapps/15649": {
       "kind": "change",
       "hash": "8b38ca7bdfec129892da74e654e111ce1cd3b9997652e1a426eb9ec3752272e2",
@@ -15272,6 +15335,17 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-inherent-permissions",
           "reason": "Documents inherent permissions allowing temporary elevated permissions without modifying user permission sets."
+        }
+      ]
+    },
+    "change/bcapps/15658": {
+      "kind": "change",
+      "hash": "d405651522c8cce75150abf6275c856faf3aa52eb0d9eff40432055b25d51617",
+      "at": "2026-12-30T01:08:23.759Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/cash-desk-management",
+          "reason": "Cash desk management in Czech version handles payment methods and cash receipt operations."
         }
       ]
     },
@@ -15351,6 +15425,28 @@
         }
       ]
     },
+    "change/bcapps/15718": {
+      "kind": "change",
+      "hash": "5c41a9a8f003f125cfbf27a7e5efe81fcfd4a14aa847bd35686dd52b272cdd4b",
+      "at": "2026-12-30T01:08:23.759Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-users-teams",
+          "reason": "Setup and configuration of expense users including employee matching and creation."
+        }
+      ]
+    },
+    "change/bcapps/15722": {
+      "kind": "change",
+      "hash": "0b4d505353bfcc534967b5a7b6dcdf8baa8bb1c19a986cebef544c967ea0ed19",
+      "at": "2026-12-30T01:08:23.759Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/expense-management/expense-management-post-reports",
+          "reason": "Posted expense reports show status and handle posting actions including cancellation scenarios."
+        }
+      ]
+    },
     "change/bcapps/15731": {
       "kind": "change",
       "hash": "92e7eda868afe2db05abe39847fa2b58af6e457111069c071961b143477182bc",
@@ -15373,6 +15469,17 @@
         }
       ]
     },
+    "change/bcapps/15740": {
+      "kind": "change",
+      "hash": "31ef24ca42bc01af220942a3656a49b9999bbb15742679c10ca87544b99e563f",
+      "at": "2026-12-30T01:08:23.695Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/vat-control-report",
+          "reason": "Documents VAT Control Report feature for legislative changes and management in Czech Business Central"
+        }
+      ]
+    },
     "change/bcapps/15788": {
       "kind": "change",
       "hash": "658d89960d585dcce2deed81ea126a0dba6b6db48d3546607ca1dceebfe02c8e",
@@ -15381,6 +15488,21 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/inventory-how-copy-items",
           "reason": "Documents copying items and resetting inherited operational fields in copy process"
+        }
+      ]
+    },
+    "change/bcapps/15792": {
+      "kind": "change",
+      "hash": "ed8b7ab13ae9caa5f4dbeaae18f3926d0670122572393ba8089973e78e8ff76e",
+      "at": "2026-12-30T01:08:23.695Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-xmlport-object",
+          "reason": "XMLport objects export and import data; change restricts item-data XMLport imports to specific environments"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/demo-environment-trial",
+          "reason": "Change restricts XMLport imports to demo companies and sandbox environments as described in this page"
         }
       ]
     },
@@ -22036,6 +22158,331 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-known-senders",
           "reason": "Development fixture for vendor configuration in Payables Agent, supporting sender management."
+        }
+      ]
+    },
+    "object/codeunit/133307": {
+      "kind": "object",
+      "hash": "31adbfc65687f0f995c7181eb5a6c53297d77c5ffbde27eab0333620c2b7dde4",
+      "at": "2026-12-30T01:08:23.695Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent",
+          "reason": "Codeunit is part of PayablesAgent development tools; page documents Payables Agent functionality"
+        }
+      ]
+    },
+    "object/codeunit/133309": {
+      "kind": "object",
+      "hash": "19f75639d9248bfc62ce1725b80fc9b8a1009168b4a85910dcd2d01a31144311",
+      "at": "2026-12-30T01:08:23.695Z",
+      "picks": []
+    },
+    "object/codeunit/133310": {
+      "kind": "object",
+      "hash": "83a80f4d9e28006c600cfd672d0ed5dd76c49aac9e7472ed7f64434b8498c12d",
+      "at": "2026-12-30T01:08:23.695Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-faq-dependencies-libraries",
+          "reason": "Fixture library codeunit in dependency app; page covers library and dependency app behavior and configuration"
+        }
+      ]
+    },
+    "object/codeunit/133311": {
+      "kind": "object",
+      "hash": "f75b0eda0fbafb50c2ad89c66818818a43b4ba9d8ebba7c63b1616f7183ec5ee",
+      "at": "2026-12-30T01:08:23.695Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent",
+          "reason": "Scenario composition for Payables Agent development; page documents Payables Agent functionality"
+        }
+      ]
+    },
+    "object/codeunit/133312": {
+      "kind": "object",
+      "hash": "43e4f99cb858a57a072345deac6e248dfcebd1939d81b4a19c99cfca57742586",
+      "at": "2026-12-30T01:08:23.695Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent",
+          "reason": "Scenario actions in Payables Agent development; page documents Payables Agent processing and operations"
+        }
+      ]
+    },
+    "object/codeunit/133313": {
+      "kind": "object",
+      "hash": "62728dae025c8904c58f43df89a4ee058e7696a943068dfddd152aebfbd650b5",
+      "at": "2026-12-30T01:08:23.695Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent",
+          "reason": "G/L Account fixture for Payables Agent development; page documents Payables Agent functionality and account handling"
+        }
+      ]
+    },
+    "object/codeunit/133314": {
+      "kind": "object",
+      "hash": "7e1286ebbcfa9a69f3e5f8b4c4bd6b5be3065f8c100c8a6119e53ef6ece4ea27",
+      "at": "2026-12-30T01:08:26.505Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
+          "reason": "Fixture tests core Payables Agent invoice and purchase document processing"
+        }
+      ]
+    },
+    "object/codeunit/133315": {
+      "kind": "object",
+      "hash": "f983b3d95b68e6ad9a0b5cfc0e91ad8ff602581def611a1229fdf94b566cd714",
+      "at": "2026-12-30T01:08:26.505Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
+          "reason": "Fixture tests Payables Agent processing of posted vendor invoices"
+        }
+      ]
+    },
+    "object/codeunit/133316": {
+      "kind": "object",
+      "hash": "d18a9f71d2d8b550ae4ee775dbeb0a46c8f165f5897b45466d26f95f4bc5a8b0",
+      "at": "2026-12-30T01:08:26.505Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
+          "reason": "Fixture tests Payables Agent purchase document creation and suggestion"
+        }
+      ]
+    },
+    "object/codeunit/133317": {
+      "kind": "object",
+      "hash": "c7e9ce9346ea835bd530fff5e3d15533ec8be6811f835fd58e615a808f9c8427",
+      "at": "2026-12-30T01:08:26.505Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
+          "reason": "Fixture tests vendor-related side effects in Payables Agent processing"
+        }
+      ]
+    },
+    "object/codeunit/133318": {
+      "kind": "object",
+      "hash": "8190194402cd965e7b1e0c17a4c5e792f02cac04aca9def1ffbf8a8a1255292f",
+      "at": "2026-12-30T01:08:26.505Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent",
+          "reason": "Fixture tests Payables Agent version compatibility and features"
+        }
+      ]
+    },
+    "object/codeunit/133319": {
+      "kind": "object",
+      "hash": "d08226e398f4ebb4a54678a99a0df1a7adbe1c446af5baa438fa134a0321243f",
+      "at": "2026-12-30T01:08:26.505Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent",
+          "reason": "Fixture supports testing Payables Agent functionality and features"
+        }
+      ]
+    },
+    "object/codeunit/133320": {
+      "kind": "object",
+      "hash": "b59495096ce1b0f52b1652dc0a8c47ce121a4314631714f55e79de60ec8bf264",
+      "at": "2026-12-30T01:08:26.505Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent",
+          "reason": "Fixture tests batch submission capability of Payables Agent"
+        }
+      ]
+    },
+    "object/codeunit/133330": {
+      "kind": "object",
+      "hash": "96520d193d8c49f977792cb08b9a447b325e824e66680e8fb1f6080bd6a5e8ed",
+      "at": "2026-12-30T01:08:26.505Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/match-purchase-invoice-drafts-to-orders",
+          "reason": "Fixture tests invoice processing without purchase order matching"
+        }
+      ]
+    },
+    "object/codeunit/133331": {
+      "kind": "object",
+      "hash": "7ae7e36904a9fdba8c8d42f4abd91c4b1dbb1ba8b4b5f73c29bc8df62b6e437b",
+      "at": "2026-12-30T01:08:24.971Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent",
+          "reason": "Development tool testing Payables Agent invoice scenarios without purchase orders"
+        }
+      ]
+    },
+    "object/codeunit/133332": {
+      "kind": "object",
+      "hash": "551451dda4c2c0389310769604e30a80eb202f0adfa05da18bcf492cee4c15dc",
+      "at": "2026-12-30T01:08:24.971Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent",
+          "reason": "Development tool testing Payables Agent invoice scenarios with vendor handling"
+        }
+      ]
+    },
+    "object/codeunit/133340": {
+      "kind": "object",
+      "hash": "935b4cd4280fef59c52fb016e4c2f8abf24ca34a4b87777135c1cdefb7a85e8e",
+      "at": "2026-12-30T01:08:24.971Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
+          "reason": "Development tool testing Payables Agent invoice processing with service history context"
+        }
+      ]
+    },
+    "object/codeunit/133341": {
+      "kind": "object",
+      "hash": "e895f4b932a09d747b3663d292855c128d2511d822f24b1ffd144adc9a594a92",
+      "at": "2026-12-30T01:08:24.971Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
+          "reason": "Development tool testing base service history scenarios in Payables Agent"
+        }
+      ]
+    },
+    "object/codeunit/133342": {
+      "kind": "object",
+      "hash": "578c4792d0840047fc4b42dc60d9cb10e0be315da841fb9d7c8647ad4ba85f04",
+      "at": "2026-12-30T01:08:24.971Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
+          "reason": "Development tool testing Payables Agent service history scenario variations"
+        }
+      ]
+    },
+    "object/codeunit/133350": {
+      "kind": "object",
+      "hash": "fbe722c38e5741ce91aed58183eca992df357c27f49c33e02d15da855bb8ec13",
+      "at": "2026-12-30T01:08:24.971Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent",
+          "reason": "Development tool testing Payables Agent invoice processing for new vendors"
+        }
+      ]
+    },
+    "object/codeunit/133351": {
+      "kind": "object",
+      "hash": "d19ea8688cc18eef071c4d81aca956f3ad6339a0bc8ac34314916d332f321d7d",
+      "at": "2026-12-30T01:08:24.971Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent",
+          "reason": "Development tool testing base Payables Agent new vendor invoice scenarios"
+        }
+      ]
+    },
+    "object/codeunit/133352": {
+      "kind": "object",
+      "hash": "6824b3f93c55b51996254b0d02ac2073fffe182b8d2d74a333e23bc88227204c",
+      "at": "2026-12-30T01:08:24.971Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent",
+          "reason": "Development tool testing Payables Agent vendor handling in new vendor scenarios"
+        }
+      ]
+    },
+    "object/codeunit/133360": {
+      "kind": "object",
+      "hash": "2d734cc1e70cfe1bb6e2a7a151f987bb2bb2a4b77359d16ee77a1c641b7c394c",
+      "at": "2026-12-30T01:08:24.095Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/match-purchase-invoice-drafts-to-orders",
+          "reason": "Documents invoice-to-purchase order matching that this codeunit implements"
+        }
+      ]
+    },
+    "object/codeunit/133361": {
+      "kind": "object",
+      "hash": "4275d8726b324cd763a8ee7bd59121152587daad833a288b6b4a9918565f9df4",
+      "at": "2026-12-30T01:08:24.095Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/match-purchase-invoice-drafts-to-orders",
+          "reason": "Base logic for matching invoices to purchase orders and receipts"
+        }
+      ]
+    },
+    "object/codeunit/133362": {
+      "kind": "object",
+      "hash": "b50692a3289ce01761e53f68a04f272f5d14d813c35a3ef7248989c4411dd7b9",
+      "at": "2026-12-30T01:08:24.095Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/match-purchase-invoice-drafts-to-orders",
+          "reason": "Handles invoice matching when no purchase order reference is available"
+        }
+      ]
+    },
+    "object/codeunit/133370": {
+      "kind": "object",
+      "hash": "22a550b02008040b10adb94c14caab6c9b96fee77e5f483052af142503eae273",
+      "at": "2026-12-30T01:08:24.095Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent",
+          "reason": "Payables Agent processes utility bills and vendor invoices"
+        }
+      ]
+    },
+    "object/codeunit/133371": {
+      "kind": "object",
+      "hash": "35a24b1cbbb3d30302f985b66f694dbb857bbcdfd35bbd557d161c1358b93055",
+      "at": "2026-12-30T01:08:24.095Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
+          "reason": "Base utility bill processing for Payables Agent automation"
+        }
+      ]
+    },
+    "object/codeunit/133372": {
+      "kind": "object",
+      "hash": "dadbc787c067f996b9a14283d79e82820afd67378ff185000f5085f936f9b493",
+      "at": "2026-12-30T01:08:24.095Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
+          "reason": "Specializes in telecom utility bill processing for Payables Agent"
+        }
+      ]
+    },
+    "object/codeunit/133380": {
+      "kind": "object",
+      "hash": "f8858c405e44d9d7eaf942fbd92065e4487d2a7baa73f451eb4af2bed1f2eb21",
+      "at": "2026-12-30T01:08:24.095Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/faqs-payables-agent",
+          "reason": "Payables Agent processes credit notes with invoice matching"
+        }
+      ]
+    },
+    "object/codeunit/133381": {
+      "kind": "object",
+      "hash": "19044c0f3c640512c18a8679aee0eddd4bab7f6b65d7a87c420d7b35a3c756dd",
+      "at": "2026-12-30T01:08:24.095Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
+          "reason": "Credit note processing configured in Payables Agent setup"
         }
       ]
     },

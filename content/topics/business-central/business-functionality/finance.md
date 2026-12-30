@@ -12,7 +12,7 @@ review:
   at: "2026-12-18T01:07:23.554Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -851,17 +851,17 @@ links:
     - topic/business-central/business-functionality/finance/multi-site-and-international-organizatio
   localizations: []
   videos:
-    - video/d4mYltz4Zwg
     - video/HI7VcPzR2OE
-    - video/lcpk-gPfGQU
     - video/N_J1HB_fUCM
-    - video/pE19K17wpgI
     - video/pjML7lXSsd0
     - video/rSGCNMIBcpc
   posts:
+    - post/gerardorenteria-blog/12347
+    - post/gerardorenteria-blog/13043
     - post/gerardorenteria-blog/14585
-    - post/thinkaboutit-be/8393
+    - post/gerardorenteria-blog/15130
     - post/yzhums-com/73165
+    - post/yzhums-com/73513
   guidelines: []
   changes:
     - change/bcapps/10049
@@ -897,8 +897,8 @@ children:
 coverage:
   learn: 258
   code: 523
-  video: 7
-  blog: 3
+  video: 4
+  blog: 6
   guideline: 0
 bc_forms:
   - 1
@@ -1507,14 +1507,14 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9311 Withholding Tax for Employee](../../../changes/bcapps/9311.md) (code change): "Withholding tax support for employee transactions has been added"
 - [#9341 [main][Change Request] Page 8901 - Add empty "layout" to the RoleCenter](../../../changes/bcapps/9341.md) (code change): "Empty layout section added to the Finance Manager Role Center"
 - [#9391 [Master] - Slice 616928: [Expense Management] [App part] Expense Managements Travel Requisitions 💸](../../../changes/bcapps/9391.md) (code change): "Expense Management adds travel requisition support: new API pages"
+- [New Application Ideas of Dynamics 365 Business Central (2025 SEP)](../../../posts/gerardorenteria-blog/12347.md) (community post): "Community members submitted ideas across 15+ functional areas from data migration to warehouse management."
+- [New Application Ideas of Dynamics 365 Business Central (2025 NOV)](../../../posts/gerardorenteria-blog/13043.md) (community post): "Community members submitted ideas spanning multiple systems including finance, sales, inventory, manufacturing, and administration."
 - [New Application Ideas of Dynamics 365 Business Central (2026 MAR)](../../../posts/gerardorenteria-blog/14585.md) (community post): "Finance ideas include closing retained earnings by business unit and adding subscription contracts"
-- [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?](../../../posts/thinkaboutit-be/8393.md) (community post): "new features in finance (cross-environment master data management, fixed asset journal approvals"
+- [New Application Ideas of Dynamics 365 Business Central (2026 JUL)](../../../posts/gerardorenteria-blog/15130.md) (community post): "Community-submitted improvement ideas for Business Central, grouped by functional area."
 - [Business Central 2026 release wave 1 (BC28.1): Expense Management module (Manage employee expenses)](../../../posts/yzhums-com/73165.md) (community post): "new native Expense Management module that enables employees to create, submit, and track expense reports"
-- [Introducing: Withholding Taxes (2026 release wave 1)](../../../videos/d4mYltz4Zwg.md) (video): "Withholding Tax Posting Groups Configuration; Vendor Withholding Tax Enablement"
+- [Business Central 2026 release wave 1 (BC28): Calculate excise taxes](../../../posts/yzhums-com/73513.md) (community post): "automated excise tax calculation for products and services across different regions"
 - [What's New: Financial Management - Overview (2024 release wave 1)](../../../videos/HI7VcPzR2OE.md) (video): "Topics: gl revaluation; currency posting; excel reports; consolidation; collection management"
-- [What's New: Excise Taxes Framework (2025 release wave 2)](../../../videos/lcpk-gPfGQU.md) (video): "Excise Tax Framework; Excise Journal; Excise Tax Registration Transaction Logs"
 - [What's new in Finance: Overview (2026 release wave 2)](../../../videos/N_J1HB_fUCM.md) (video): "Topics: excise taxes; self-billing; withholding taxes; cross environment master data; peppol"
-- [What's New: Using Enforced Digital Vouchers (2023 release wave 2)](../../../videos/pE19K17wpgI.md) (video): "Enforced Digital Vouchers; Automatic Digital Voucher Generation;"
 - [Introducing: Expense Management (2026 release wave 1)](../../../videos/pjML7lXSsd0.md) (video): "Per diem configuration by location; Expense payment methods; Expense categories"
 - [Expense Agent: Approvals (2026 release wave 1)](../../../videos/rSGCNMIBcpc.md) (video): "Approver email notification; Report review and receipt inspection"
 

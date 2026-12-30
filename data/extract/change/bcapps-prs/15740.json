@@ -7,7 +7,7 @@
     "finance",
     "platform"
   ],
-  "summary": "Czech VAT Control Report now validates correction types based on the XML format saved on the report header instead of statutory setup, and corrects tax-base totals to include all supported correction types in both reporting currencies.",
+  "summary": "The Czech VAT Control Report now checks correction types against the XML format saved on the report header instead of the statutory reporting setup. Exported tax-base totals now include every correction type except insolvency proceedings (§44), in both local and additional reporting currencies.",
   "key_points": [
     "Centralizes correction-type validation across VAT posting setup, report lines, and XML export",
     "Validates report-line corrections against the report header's XML format rather than statutory reporting setup",

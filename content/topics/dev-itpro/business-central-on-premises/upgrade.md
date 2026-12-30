@@ -12,7 +12,7 @@ review:
   at: "2026-12-29T01:10:26.681Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -322,6 +322,8 @@ links:
     - post/demiliani-com/17480
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-12-december-2026-cumulative-updates-for-dynamics-365-business-central--b77399cd82
     - post/yzhums-com/63887
+    - post/yzhums-com/66403
+    - post/yzhums-com/67492
     - post/yzhums-com/69394
     - post/yzhums-com/77153
   guidelines: []
@@ -342,7 +344,7 @@ coverage:
   learn: 113
   code: 0
   video: 0
-  blog: 7
+  blog: 9
   guideline: 0
 bc_forms:
   - 19010
@@ -397,10 +399,12 @@ Start with the supported upgrade paths page to find your route from the source v
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Dynamics 365 Business Central on-prem: be careful when referencing .NET assemblies across versions.](../../../posts/demiliani-com/12123.md) (community post): "upgrading Business Central on-premises and using custom extensions with .NET assemblies"
-- [Dynamics 365 Business Central license keys: what changes from version 28.](../../../posts/demiliani-com/17470.md) (community post): "requiring administrators to download a refreshed license file before each version upgrade"
+- [Dynamics 365 Business Central license keys: what changes from version 28.](../../../posts/demiliani-com/17470.md) (community post): "administrators to download a refreshed license file before each version upgrade"
 - [End of .NET 8 support and what it means for Dynamics 365 Business Central on-prem.](../../../posts/demiliani-com/17480.md) (community post): "BC 29 natively supports .NET 10 for both Business Central Server"
 - [December 2026 Cumulative Updates for Dynamics 365 Business Central](../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-12-december-2026-cumulative-updates-for-dynamics-365-business-central--b77399cd82.md) (community post): "Three cumulative updates released for on-premises: version 29.2"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (May, 2025)](../../../posts/yzhums-com/63887.md) (community post): "cumulative updates released in May 2025 for Business Central versions BC26, BC25, BC24, and BC23"
+- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (August, 2025)](../../../posts/yzhums-com/66403.md) (community post): "cumulative updates released for Business Central in August 2025"
+- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (September, 2025)](../../../posts/yzhums-com/67492.md) (community post): "roundup of the September 2025 Business Central updates"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2025)](../../../posts/yzhums-com/69394.md) (community post): "December 2025 cumulative updates for Business Central, listing build numbers"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (November, 2026)](../../../posts/yzhums-com/77153.md) (community post): "BC29 CU01 ships for SaaS and on-premises on platform 29.0.57431"
 

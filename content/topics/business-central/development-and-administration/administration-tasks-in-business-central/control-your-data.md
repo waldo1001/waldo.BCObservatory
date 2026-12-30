@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.020Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -111,7 +111,7 @@ links:
     - video/564XMP2IyLM
     - video/b-ixzwDS41c
   posts:
-    - post/olofsimren-com/3564
+    - post/gerardorenteria-blog/15051
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-79-change-log-deletion-on-one-field--e06c352acf
     - post/yzhums-com/63913
     - post/yzhums-com/69818
@@ -213,7 +213,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12152 [MCP] Clear environment description after environment copy](../../../../changes/bcapps/12152.md) (code change): "Environment descriptions are now cleared when an environment is copied"
 - [#13201 [main] Bug 592028 Retention policy fails: Bin Mandatory must be equal to 'No' in Location. Current value is 'Yes'.](../../../../changes/bcapps/13201.md) (code change): "Retention policy now works correctly with posted inventory documents"
 - [#9291 Add [NonDebuggable] to Cryptography Management encrypt/decrypt procedures](../../../../changes/bcapps/9291.md) (code change): "prevent AL debugger access to sensitive cleartext data"
-- [Record Deletion Tool for Business Central in AppSource](../../../../posts/olofsimren-com/3564.md) (community post): "Allows cleanup of test transactions in a company."
+- [🔎 Change Log Blame View: View change history in a different way](../../../../posts/gerardorenteria-blog/15051.md) (community post): "Helps quickly identify which field changed, when it changed, and which user made the change"
 - [BC Friday Tips #79 Change Log Deletion on One Field](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-79-change-log-deletion-on-one-field--e06c352acf.md) (community post): "Enable deletion logging on only one field in the primary key"
 - [Dynamics 365 Business Central: How to easily check who created an environment, company and record and when](../../../../posts/yzhums-com/63913.md) (community post): "Every table has four system audit fields created and modified, at and by"
 - [Business Central 2026 release wave 1 (BC28): Storing Document Attachments outside the database (No customization) – See benefits of external storage support for document attachments](../../../../posts/yzhums-com/69818.md) (community post): "storing attachments in SharePoint, Azure, or SFTP instead of the database"

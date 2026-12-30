@@ -1,0 +1,21 @@
+{
+  "item_id": "blog/thinkaboutit-be/8481",
+  "input_hash": "7281e24a491afe351a01bf16963e6ca9e338eb12155fc5106eae417d836b4f6d",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-30T01:09:14.850Z",
+  "issues": [
+    "The summary and key points correctly describe the MCP Server setup, the Copilot Studio agent, the testing step and the scheduled Monday workflow.",
+    "The MCP configuration page and the features listed are all named in the post.",
+    "All three quotes appear in the post and are useful."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.066882,
+    "posts_in_call": 2
+  }
+}

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.029Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -119,7 +119,6 @@ links:
   posts:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-31-block-users-using-security-group--195514d4be
     - post/thedynamicsexplorer-com/9364
-    - post/yzhums-com/63097
   guidelines: []
 learn_toc_path:
   - Development and administration
@@ -134,7 +133,7 @@ coverage:
   learn: 8
   code: 30
   video: 0
-  blog: 3
+  blog: 2
   guideline: 0
 bc_forms:
   - 1
@@ -214,8 +213,7 @@ The overview page "Manage Access to Business Central" is the best starting point
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [BC Friday Tips #31 Block Users using Security Group](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-31-block-users-using-security-group--195514d4be.md) (community post): "Environment-level security groups in Azure AD restrict access to Business Central"
-- [Dynamics 365 Business Central – A Closer look at the Free “Internal Administrator” and “Dynamics 365 Administrator” Licences](../../../../posts/thedynamicsexplorer-com/9364.md) (community post): "managing users, assigning permissions and creating permission sets"
-- [Dynamics 365 Business Central: How to quickly change your password](../../../../posts/yzhums-com/63097.md) (community post): "Users can change passwords via account.microsoft.com by navigating to Security"
+- [Dynamics 365 Business Central – A Closer look at the Free “Internal Administrator” and “Dynamics 365 Administrator” Licences](../../../../posts/thedynamicsexplorer-com/9364.md) (community post): "both free licences allow limited admin work such as managing users, assigning permissions"
 
 ## Business Central pages and reports
 

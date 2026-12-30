@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-30T01:10:58.007Z"
   flags: []
 generated:
-  at: "2026-12-02T01:09:01.079Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -178,7 +178,7 @@ narrative: generated
 
 > AL object types in Business Central: codeunits, tables and table extensions, keys, pages and page extensions or customizations, profiles, queries, reports, XMLports, enums, control add-ins, entitlements and permission sets. It answers questions about what each object does, its key properties and how to extend it.
 
-Path: [Development](../../development.md) > [The AL programming language](../the-al-programming-language.md) > Objects · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [The AL programming language](../the-al-programming-language.md) > Objects · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -193,11 +193,11 @@ Start with the Table object and Page object pages for the core data and UI model
 - Codeunits hold reusable procedures and business logic, and have an OnRun trigger.
 - Table objects define fields, keys and triggers. Table extensions add fields, keys and trigger code without changing the base table. Table keys cover primary, secondary, unique, clustered and included-field keys.
 - Page objects have page types, a SourceTable, layout sections, actions and views. Page extensions use addfirst, addlast, addafter, addbefore, modify and the move keywords.
-- Page customization changes layout and actions for specific profiles only. It is more limited than a page extension (runtime 16). A profile object sets a role center and can link customizations.
-- Extensible enums can be extended by other extensions through enumextension objects (2023 release wave 1).
+- Page customization changes layout and actions for specific profiles only, and cannot add variables, procedures or triggers, so it is more limited than a page extension. A profile object sets a role center and can link customizations.
+- Extensible enums can be extended by other extensions through enumextension objects, and can be used as table fields, variables and parameters.
 - Reports support RDL, Word and Excel layouts plus request pages. XMLports import and export XML data. Queries join tables into datasets, and the query page mentions version 23.
 - Permission sets can be composed with IncludedPermissionSets and ExcludedPermissionSets. Permission set extensions add permissions that are removed when the extension is uninstalled.
-- Entitlements define object access by license or Microsoft Entra role, to support Marketplace transactability (2023 release wave 2). Control add-ins add scripts, stylesheets and images to pages.
+- Entitlements define object access by license or Microsoft Entra role, to support Marketplace transactability. Control add-ins add scripts, stylesheets and images to pages.
 
 ## Learn pages
 

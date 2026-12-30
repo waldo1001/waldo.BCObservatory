@@ -6,12 +6,12 @@ summary: "Migrating Dynamics GP to Business Central online: planning, prerequisi
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-30T01:10:52.845Z"
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -174,7 +174,7 @@ narrative: generated
 
 > Migrating Dynamics GP to Business Central online: planning, prerequisites, cloud migration setup, data replication, data upgrade, and final completion steps. It answers questions about what to prepare, how to run and monitor the migration, and how to finish and go live.
 
-Path: [Implement Business Central online](../../implement-business-central-online.md) > [Migrate to Business Central online](../migrate-to-business-central-online.md) > Migrate from Dynamics GP · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Implement Business Central online](../../implement-business-central-online.md) > [Migrate to Business Central online](../migrate-to-business-central-online.md) > Migrate from Dynamics GP · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -186,11 +186,11 @@ Start with the Overview to understand scope, then check the Prepare pages for pr
 
 ## Key points
 
-- The Overview covers the roadmap, how cloud migration works with Azure Data Factory, what data is migrated, and how to manage runs in Business Central.
+- The Overview covers the roadmap, how cloud migration works with Azure Data Factory, what data is migrated, how to manage runs in Business Central, and how GP work processes compare.
 - Prepare lists prerequisites: tenant, permissions, apps, source system and integration runtime. It also covers strategy, assessment and diagnostic tools, and choosing companies and timing.
 - Set up cloud migration uses the Cloud Migration Setup guide, the SQL connection and integration runtime, per-company GP migration settings, and user permission handling.
 - Replicate data covers diagnostic runs, monitoring, pausing, abandoning and rerunning replication, and validating migrated GP data afterward.
-- Data upgrade runs after replication and transforms GP tables into Business Central tables in background tasks. It starts automatically after replication.
+- Data upgrade runs after replication finishes and turns GP tables into Business Central tables in background tasks. The upgrade page also covers running the migration automatically after replication.
 - If the upgrade fails, you can investigate migration errors and recover failed companies. Test and validate the results afterward.
 - Completion steps: check validation status, disable cloud migration, set up user accounts, licenses and permission sets, and go live.
 

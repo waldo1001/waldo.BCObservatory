@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -62,6 +62,7 @@ links:
   videos:
     - video/q2Fu_dqn2qo
   posts:
+    - post/thinkaboutit-be/7443
     - post/yzhums-com/72433
   guidelines: []
 learn_toc_path:
@@ -76,7 +77,7 @@ coverage:
   learn: 4
   code: 2
   video: 1
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 2500
@@ -149,6 +150,7 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [How Do I: Create a Business Central Trial From Scratch](../../../../../posts/thinkaboutit-be/7443.md) (community post): "Trial timer activates only when creating a new company beyond the default Cronus demo company"
 - [How to create a new Demo & Trial Business Central tenant via Microsoft Demo eXperiences (MDX) – formerly CDX](../../../../../posts/yzhums-com/72433.md) (community post): "Creating a trial Business Central tenant via Microsoft Demo eXperiences"
 - [What's New: Enhanced Demo Data (2026 release wave 1)](../../../../../videos/q2Fu_dqn2qo.md) (video): "Enhanced Demo Data; Fixed Assets Transaction Demo Data; demo tool"
 

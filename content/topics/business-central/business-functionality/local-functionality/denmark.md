@@ -7,12 +7,12 @@ tier: official
 language: en
 system: localization
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-30T01:10:52.950Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -182,7 +182,7 @@ narrative: generated
 
 > Denmark local functionality in Business Central: Danish Bookkeeping Act compliance, audit exports (Regnskab Basis CSV, SAF-T), VAT reporting and VAT-VIES, bank and FIK payments, OIOUBL e-invoicing, and the Payroll Data Definitions (DK) extension. It answers Denmark-specific setup and reporting questions.
 
-Path: [Business functionality](../../business-functionality.md) > [Local functionality](../local-functionality.md) > Denmark · tier official · system localization · narrative **unreviewed** (model text not yet checked)
+Path: [Business functionality](../../business-functionality.md) > [Local functionality](../local-functionality.md) > Denmark · tier official · system localization · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-29T00:56:16.646Z"
+  at: "2026-12-30T00:58:24.599Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 4031d2e272f5de5483b0a07bc6326b012e265441af9ec73fa842b482037beece
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a/src/System%20Application/App/Telemetry/src/Logging/TelemetryLogger.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/e66d47897914ffa7838d0fb260bbecc9d082b45d/src/System%20Application/App/Telemetry/src/Logging/TelemetryLogger.Interface.al
     title: src/System Application/App/Telemetry/src/Logging/TelemetryLogger.Interface.al (releases/29.x)
     date: null
-    commit: bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a
+    commit: e66d47897914ffa7838d0fb260bbecc9d082b45d
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Interface "Telemetry Logger" in System Application (System.Telemetry). 1 public procedures. Present since at least BC23, still in BC30.
 
-System Application · System.Telemetry · BC23-30 · [source at bdd9ce44](https://github.com/microsoft/BCApps/blob/bdd9ce44e2f2ebc86714eeb9450b424998fd1a4a/src/System%20Application/App/Telemetry/src/Logging/TelemetryLogger.Interface.al) · facts from BC29
+System Application · System.Telemetry · BC23-30 · [source at e66d4789](https://github.com/microsoft/BCApps/blob/e66d47897914ffa7838d0fb260bbecc9d082b45d/src/System%20Application/App/Telemetry/src/Logging/TelemetryLogger.Interface.al) · facts from BC29
 
 ## Procedures
 

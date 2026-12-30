@@ -12,7 +12,7 @@ review:
   at: "2026-12-15T01:01:34.467Z"
   flags: []
 generated:
-  at: "2026-12-17T01:07:50.929Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -323,11 +323,7 @@ links:
     - topic/dev-itpro/administration/cloud-migration-api
   localizations: []
   videos: []
-  posts:
-    - post/demiliani-com/12992
-    - post/gerardorenteria-blog/12460
-    - post/gerardorenteria-blog/12728
-    - post/gerardorenteria-blog/13744
+  posts: []
   guidelines: []
 learn_toc_path:
   - Administration
@@ -346,7 +342,7 @@ coverage:
   learn: 215
   code: 9
   video: 0
-  blog: 4
+  blog: 0
   guideline: 0
 bc_forms:
   - 9
@@ -412,15 +408,6 @@ Start with "Understand Business Central online" if you are new to the service. G
   - Switching partners requires removing reseller relationship, disabling delegated admin, clearing partner settings, and adding new partner.
 
 Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the page for the full text.
-
-## Videos and posts
-
-Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
-
-- [Welcome to the CCMS project.](../../posts/demiliani-com/12992.md) (community post): "CCMS (Cloud Customer Management System), a Business Central app for managing online customers at scale"
-- [(2025 OCT) Cumulative Updates for Business Central](../../posts/gerardorenteria-blog/12460.md) (community post): "Latest updates should always be installed due to vulnerability fixes"
-- [(2025 NOV) Cumulative Updates for Business Central](../../posts/gerardorenteria-blog/12728.md) (community post): "Latest updates should always be installed as they may fix security vulnerabilities"
-- [Cumulative Updates for Business Central – versions](../../posts/gerardorenteria-blog/13744.md) (community post): "Always install the latest update, because some updates also fix vulnerabilities"
 
 ## Business Central pages and reports
 

@@ -6,7 +6,7 @@
   "key_points": [
     "The integration points listed are Excel, OneDrive, Outlook, SharePoint, Teams, Word and Microsoft Graph.",
     "The Outlook add-in shows customer and vendor financial data and lets users create business documents in Outlook.",
-    "Admins can deploy the Outlook add-in organization-wide through centralized deployment. Users can also install it themselves from an XML manifest.",
+    "Admins can deploy the Outlook add-in organization-wide through centralized deployment, or users can install it individually. Installation from an XML manifest is also covered.",
     "Excel integration includes Edit in Excel and Open in Excel, control over the Edit in Excel action, data import and Excel report layouts.",
     "Word integration maps report data fields to content controls in layouts. It also supports Word templates for mail merge with contacts, customers and vendors.",
     "OneDrive for Business integration is set up by admins. Developers extend document sharing with the Document Sharing module.",
@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.01656
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-30T01:10:53.085Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 3 says users install the Outlook add-in 'from an XML manifest'. The page summary says users can install it individually, and 'XML manifest installation' appears as a separate feature, but nothing says the user install uses the manifest. I reworded the point so it no longer links the two.",
+      "Everything else in the summary, overview and key points matches the page and subtopic summaries."
+    ],
+    "input_hash": "e99f839b264d1a2d310907cbfda8dee4d20e83759a575f72230e6179910925a6",
+    "cost_usd": 0.043224000000000005
   }
 }

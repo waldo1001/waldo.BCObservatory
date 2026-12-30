@@ -7,11 +7,11 @@
   "words": 2565,
   "summary": "Business Central version 29 introduces comprehensive subcontracting enhancements delivered through a Microsoft extension, addressing gaps in component management, work instructions, warehouse integration, and cost allocation that manufacturers have worked around for years. This provides a complete end-to-end subcontracting process beyond the basic functionality previously available.",
   "key_points": [
-    "Subcontractors are still represented as vendors connected to work centers in production routings, but now with extensive supporting functionality",
-    "Components and work-in-progress can be managed at subcontractor-specific locations with automatic transfer order creation",
-    "Work instructions, comments, and routing attachments now flow from production orders directly to subcontracting purchase orders",
-    "Receiving subcontracting work automatically posts capacity and costs to production, with warehouse integration for receipts and put-away",
-    "Subcontractor pricing supports time-based or flat-rate costs, with separate tracking of direct and indirect charges including transportation"
+    "Subcontractors are still vendors assigned to work centers used as routing operations. Machine centers do not support the subcontracting automation.",
+    "Subcontracting purchase orders can be created directly from a released production order's routing or in batches through the Subcontracting Worksheet.",
+    "Component supply methods, a required subcontracting location on the vendor and automatically created transfer orders handle material and WIP at the subcontractor.",
+    "Comments and routing attachments carry over to subcontracting purchase lines. A Subcontracting Details FactBox links the related production, transfer and pricing records.",
+    "Receiving posts capacity and invoicing posts cost. Purchase orders must be invoiced directly, receipts work through warehouse receipts or put-away, and item charges cover transportation."
   ],
   "systems": [
     "manufacturing",

@@ -22,7 +22,7 @@ review:
   at: "2026-10-07T23:00:20.769Z"
   flags: []
 generated:
-  at: "2026-12-28T01:04:47.603Z"
+  at: "2026-12-30T01:06:27.481Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -74,8 +74,7 @@ evidence:
 links:
   learn: []
   objects: []
-  features:
-    - feature/576836
+  features: []
   topics: []
   localizations: []
   videos: []
@@ -105,12 +104,10 @@ chapters:
     title: Payment terms and location mapping completion
 features:
   - name: Shopify B2B company locations import
-    status: ga
+    status: unclear
     t: 5
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "576836"
+    status_source: video
   - name: Tax ID automatic entity mapping
     status: unclear
     t: 5
@@ -197,17 +194,17 @@ It also shows the export direction: customer export now sends tax ID and company
 
 ## Features
 
-| Feature | Status | At |
-|---|---|---|
-| Shopify B2B company locations import | generally available (roadmap [Sell to business customers on more Shopify plans with B2B company sync](../features/576836.md)), demoed | [0:05](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=5s) |
-| Tax ID automatic entity mapping | status not stated, demoed | [0:05](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=5s) |
-| Customer export with tax ID and company ID | status not stated, demoed | [0:25](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=25s) |
-| Payment terms mapping | status not stated, demoed | [1:09](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=69s) |
-| Automatic catalog creation with customer-specific pricing | status not stated, demoed | [0:25](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=25s) |
-| Shopify shop card tax ID mapping field | status not stated, demoed | [2:11](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=131s) |
-| Company attention field in location | status not stated, demoed | [3:06](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=186s) |
+Every feature below: status not stated, demoed.
 
-A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
+| Feature | At |
+|---|---|
+| Shopify B2B company locations import | [0:05](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=5s) |
+| Tax ID automatic entity mapping | [0:05](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=5s) |
+| Customer export with tax ID and company ID | [0:25](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=25s) |
+| Payment terms mapping | [1:09](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=69s) |
+| Automatic catalog creation with customer-specific pricing | [0:25](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=25s) |
+| Shopify shop card tax ID mapping field | [2:11](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=131s) |
+| Company attention field in location | [3:06](https://www.youtube.com/watch?v=BwBR8JwwQa4&t=186s) |
 
 ## AL objects mentioned
 

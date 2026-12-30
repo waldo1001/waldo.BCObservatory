@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T01:10:58.009Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -119,8 +119,12 @@ links:
     - post/demiliani-com/13215
     - post/demiliani-com/15895
     - post/duiliotacconi-com/1537
+    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5505178199606845450--d540e2e7c5
     - post/thinkaboutit-be/7897
+    - post/yzhums-com/64939
     - post/yzhums-com/69332
+    - post/yzhums-com/70075
+    - post/yzhums-com/70491
   guidelines: []
   changes:
     - change/bcapps/9716
@@ -134,7 +138,7 @@ coverage:
   learn: 10
   code: 6
   video: 2
-  blog: 6
+  blog: 10
   guideline: 0
 bc_forms:
   - 9
@@ -247,8 +251,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [SaaS ERP misconceptions: the “on-premises thinking trap”](../../../posts/demiliani-com/13215.md) (community post): "treating Business Central as a managed service with proper integration patterns"
 - [Dynamics 365 Business Central on Italy North Datacenter: here we are!](../../../posts/demiliani-com/15895.md) (community post): "Italy North datacenter starting with version 28.5. New IT customers will be deployed there automatically"
 - [How to choose the best Update Window in Dynamics 365 Business Central Online](../../../posts/duiliotacconi-com/1537.md) (community post): "application hotfixes, which follow the 6-hour window set in Tenant Admin Center"
+- [Business Central 29.0 Is Generally Available: What Cloud Customers and Partners Need to Do.](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-5505178199606845450--d540e2e7c5.md) (community post): "New Business Central cloud environments now start with version 29.0"
 - [How Do I: Manage and Postpone BC Updates in the Admin Center](../../../posts/thinkaboutit-be/7897.md) (community post): "Configure notification recipients to get emails about new versions, schedules, failures, pauses"
+- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (June, 2025)](../../../posts/yzhums-com/64939.md) (community post): "cumulative updates released for Business Central across multiple versions BC26 CU02"
 - [Can Dynamics 365 Business Central Online (SaaS) be used in Mainland China? (Is BC accessible from Mainland China?)](../../../posts/yzhums-com/69332.md) (community post): "Business Central Online (SaaS) is not officially available for purchase in Mainland China"
+- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (January, 2026)](../../../posts/yzhums-com/70075.md) (community post): "BC27 update 27.3 uses platform 27.0.44534.0 in the cloud"
+- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (February, 2026)](../../../posts/yzhums-com/70491.md) (community post): "cumulative updates are available for versions BC27, BC26, BC25, and BC24"
 - [What's New: Cloud for Sovereignty (2026 release wave 1)](../../../videos/n9HaH2dZUaU.md) (video): "cloud sovereignty; data protection; access controls; encryption; compliance"
 - [20261207 - Inside the Engine Room Demystifying Business Central Online Infrastructure](../../../videos/qTZ3g75n9lk.md) (video): "cloud infrastructure; azure regions; data centers; availability zones; security"
 
