@@ -12,6 +12,7 @@ ENV_FILE="$ENV_DIR/env"
 RUNNER_DIR="$BCOBS_HOME/actions-runner"
 DAEMON_LABEL=com.bcobservatory.runner
 DAEMON_PLIST="/Library/LaunchDaemons/$DAEMON_LABEL.plist"
+DAEMON_LOGS=/Library/Logs/bcobs-runner   # root-owned folder: bcobs writes in the two files but cannot swap them for a link
 REPO_URL=https://github.com/waldo1001/waldo.BCObservatory
 VAULT_SSH=git@github-vault:waldo1001/waldo.BCObservatory-vault.git
 BCOBS_PATH="$BCOBS_HOME/.local/bin:/opt/homebrew/opt/node@22/bin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin"
@@ -31,6 +32,9 @@ need_root() { [[ $EUID -eq 0 ]] || die "run with sudo (this step is approval-gat
 need_user() { [[ "$(id -un)" == "$1" ]] || die "run as $1"; }
 user_exists() { id "$BCOBS_USER" >/dev/null 2>&1; }
 as_bcobs() { sudo -u "$BCOBS_USER" -H env -i HOME="$BCOBS_HOME" USER="$BCOBS_USER" PATH="$BCOBS_PATH" LANG=en_US.UTF-8 TZ=Europe/Brussels "$@"; }
+
+# Root never writes inside bcobs's folders: bcobs could have put a link there. bcobs writes, content comes on stdin.
+bcobs_write() { as_bcobs /bin/bash -c 'umask 077; rm -f "$1.new"; cat > "$1.new" && mv -f "$1.new" "$1"' _ "$1"; }
 
 # Gated steps print their plan and stop unless --yes was passed.
 gate() {

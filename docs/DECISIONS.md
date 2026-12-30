@@ -1586,3 +1586,10 @@ Numbered, append-only. Each entry: decision, why, consequence. See `docs/PLAN.md
   app found in its default corpus, 2026-12-17). The pages need two MCP section keys (`tests`, `other_procedures`), so the spec's
   "no MCP release" did not hold: MCP 0.15.3 (patch: no tool or parameter changed). Spec `docs/specs/microsoft-test-apps.md`,
   issue #69.
+- **D137 The runner can live on more than one Mini; the label decides (2026-12-30).** The owner moves the CI runners to
+  `waldoMacMini2`. `40-runner.sh` had the name and label fixed and used `--replace`, so running it on a second Mini would
+  have taken over the registration of the first. Name and label are arguments now, `--replace` is gone, and a new Mini
+  registers with a waiting label; moving `bcobs` between the runners is the switch and the rollback. Consequence: the
+  full BC23 to BC27 snapshots (D62) are carried by hand (`65-snapshots.sh`), because they exist only in the runner's
+  cache, and the vault checkout is pulled before every switch, because the nightly only pushes it. The Claude token and
+  the vault deploy key are made new per Mini, never copied. D136 is reserved by `docs/specs/local-model-shadow.md`.

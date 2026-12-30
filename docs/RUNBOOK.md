@@ -48,11 +48,32 @@ infra/mini/10-brew.sh             # uv only by default (no shared-library upgrad
 infra/mini/20-worker-user.sh      # sudo: creates bcobs
 infra/mini/30-claude.sh           # installs claude for bcobs; asks for the setup-token (owner pastes)
 infra/mini/35-tools.sh            # sudo: yt-dlp, deno, graphify-al for bcobs via uv (keeps Jarvis's brew libraries untouched)
-infra/mini/40-runner.sh <token>   # registration token from: gh api -X POST repos/waldo1001/waldo.BCObservatory/actions/runners/registration-token -q .token
+infra/mini/40-runner.sh --name <runner> --label <label>   # sudo; registration token in LC_BCOBS_REG_TOKEN, never replaces a registration
 infra/mini/50-daemon.sh           # sudo: LaunchDaemon com.bcobservatory.runner
 infra/mini/60-vault.sh            # clones the private vault with the deploy key
+infra/mini/65-snapshots.sh        # sudo: carries the BC23 to BC27 snapshots from another Mini (export there, import here)
 infra/mini/70-power.sh            # sudo: pmset -a autorestart 1
 infra/mini/80-verify.sh           # end-to-end self-check
+```
+
+## Moving the runner to another Mini (D137)
+
+Two Minis can each hold a runner; the one with the label `bcobs` gets the jobs. `infra/mini/move.sh setup` sets up
+`waldoMacMini2` (`macmini2-bcobs`) with the waiting label `bcobs-new` and leaves `waldoMacMini1` (`macmini-bcobs`)
+alone. It first checks that the new Mini has `node@22` and `uv` and that FileVault is off, and it sets the restart
+after a power cut. The jobs run on `macmini2-bcobs` since 2026-12-30; `macmini-bcobs` is the spare. `infra/mini/move.sh undo` removes it again, and refuses while it has the label `bcobs`.
+
+The nightly pushes its vault checkout but never pulls it. So **before every switch, in either direction**, bring the
+vault on the Mini that takes over up to date, after the last nightly and before the next one; a stale vault makes the
+nightly's push fail. Then, with no run active:
+
+```bash
+ssh -t mac-mini2 'sudo /bin/bash ~/bcobs-provision/60-vault.sh --yes'   # the Mini that takes over; mac-mini to go back
+R=repos/waldo1001/waldo.BCObservatory/actions/runners
+gh api $R --jq '.runners[]|"\(.id) \(.name) \(.status) busy=\(.busy) \([.labels[].name]|join(","))"'
+# take the label off the old one first: a job then waits in the queue, and two Minis can never both run one
+gh api -X DELETE $R/<old id>/labels/bcobs && gh api -X POST $R/<new id>/labels -f 'labels[]=bcobs'
+gh workflow run mini-selfcheck.yml -R waldo1001/waldo.BCObservatory   # proof; then the next nightly
 ```
 
 ## Budget guard
@@ -286,7 +307,8 @@ after a change in the portal, put the placeholder back and commit it here.
 ## Recovery
 
 - Nightly aborted mid-run: the next run validates and commits the partial tree first ("recover partial run").
-- Runner offline: `ssh mac-mini 'sudo launchctl kickstart -k system/com.bcobservatory.runner'`.
+- Runner offline: `ssh -t mac-mini2 'sudo launchctl kickstart -k system/com.bcobservatory.runner'`
+  (`mac-mini` instead when the label `bcobs` is back on `macmini-bcobs`).
 - Budget guard says `unavailable`: the run continues in `reduced` mode (half quotas). Check the usage token in the
   env file; see `docs/PLAN.md` section 4.5.
 - A community author asks for removal: set `enabled: false` (or delete the entry) in `sources.yaml`; the next nightly

@@ -2,8 +2,9 @@
 # Laptop side: copy the provisioning scripts to the Mini and run one of them there.
 #   infra/mini/remote.sh 00-preflight.sh
 #   infra/mini/remote.sh --sudo 20-worker-user.sh --yes     (prompts for the Mini's sudo password)
+# The default is the Mini with the jobs; for the other one: BCOBS_MINI_HOST=mac-mini infra/mini/remote.sh ...
 set -euo pipefail
-HOST="${BCOBS_MINI_HOST:-mac-mini}"
+HOST="${BCOBS_MINI_HOST:-mac-mini2}"
 here="$(cd "$(dirname "$0")" && pwd)"
 sudo=""
 if [[ "${1:-}" == "--sudo" ]]; then sudo="sudo "; shift; fi

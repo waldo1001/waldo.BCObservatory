@@ -21,7 +21,7 @@
     <key>TZ</key><string>Europe/Brussels</string>
     <key>PATH</key><string>/Users/bcobs/.local/bin:/opt/homebrew/opt/node@22/bin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
   </dict>
-  <key>StandardOutPath</key><string>/Users/bcobs/observatory/logs/runner.out.log</string>
-  <key>StandardErrorPath</key><string>/Users/bcobs/observatory/logs/runner.err.log</string>
+  <key>StandardOutPath</key><string>/Library/Logs/bcobs-runner/runner.out.log</string>
+  <key>StandardErrorPath</key><string>/Library/Logs/bcobs-runner/runner.err.log</string>
 </dict>
 </plist>
