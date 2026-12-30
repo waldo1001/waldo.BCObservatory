@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15658",
+  "number": 15658,
+  "title": "[main] bug 661264 - Fix Payment Method retrieval in Cash Desk Management to handle missing entries",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Cash document creation in Czech cash desk management now handles missing or deleted payment methods gracefully by allowing creation with a blank amount type instead of failing.",
+  "key_points": [
+    "Payment method lookups changed from unconditional to conditional for sales, purchase, and service documents",
+    "Documents with cash desk code and action settings can now be created even without an existing payment method",
+    "Existing payment methods continue to supply their configured cash document amount type as before",
+    "Failed lookups initialize records without interrupting the cash document creation process",
+    "No schema, data migration, or public API changes"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": "Keep automatic cash document creation independent of payment method existence.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003674,
+    "changes_in_call": 1
+  }
+}

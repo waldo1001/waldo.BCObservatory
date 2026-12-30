@@ -1,0 +1,90 @@
+{
+  "item_id": "blog/olofsimren-com/4067",
+  "url": "https://www.olofsimren.com/the-new-subcontracting-functionality-in-business-central-version-29/",
+  "title": "The New Subcontracting Functionality in Business Central Version 29",
+  "source": "olofsimren-com",
+  "published_at": "2026-12-29T16:21:00.000Z",
+  "words": 2565,
+  "summary": "Business Central version 29 introduces comprehensive subcontracting enhancements delivered through a Microsoft extension, addressing gaps in component management, work instructions, warehouse integration, and cost allocation that manufacturers have worked around for years. This provides a complete end-to-end subcontracting process beyond the basic functionality previously available.",
+  "key_points": [
+    "Subcontractors are still represented as vendors connected to work centers in production routings, but now with extensive supporting functionality",
+    "Components and work-in-progress can be managed at subcontractor-specific locations with automatic transfer order creation",
+    "Work instructions, comments, and routing attachments now flow from production orders directly to subcontracting purchase orders",
+    "Receiving subcontracting work automatically posts capacity and costs to production, with warehouse integration for receipts and put-away",
+    "Subcontractor pricing supports time-based or flat-rate costs, with separate tracking of direct and indirect charges including transportation"
+  ],
+  "systems": [
+    "manufacturing",
+    "purchasing",
+    "inventory"
+  ],
+  "topics": [
+    "subcontracting",
+    "production orders",
+    "work centers",
+    "component management",
+    "warehouse receipts",
+    "vendor management",
+    "routing operations",
+    "cost allocation"
+  ],
+  "objects": [
+    {
+      "type": "other",
+      "name": "Work Center Card"
+    },
+    {
+      "type": "other",
+      "name": "Production BOM line"
+    },
+    {
+      "type": "other",
+      "name": "Production Order Component table"
+    },
+    {
+      "type": "other",
+      "name": "Subcontracting Worksheet"
+    },
+    {
+      "type": "other",
+      "name": "Vendor Card"
+    },
+    {
+      "type": "other",
+      "name": "Subcontracting Details FactBox"
+    }
+  ],
+  "features": [
+    "Direct subcontracting order creation from production orders",
+    "Subcontracting worksheet for batch processing",
+    "Subcontractor-specific pricing management",
+    "Component supply methods for subcontractor locations",
+    "Automatic transfer order creation and management",
+    "Work instructions and routing attachments flow-through",
+    "Additional charges allocation including transportation",
+    "Warehouse receipts and inventory put-away integration"
+  ],
+  "versions": [
+    "29",
+    "2026 release wave 2"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "What Microsoft has done is fill in many of the gaps around those concepts.",
+      "why_it_matters": "Explains that version 29 completes a subcontracting process rather than introducing new concepts, addressing practical manufacturing challenges that existed for 20+ years"
+    },
+    {
+      "text": "This is the difference between having subcontracting functionality and having a subcontracting process.",
+      "why_it_matters": "Captures the fundamental value proposition: version 29 provides integrated end-to-end capability rather than disconnected features"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.015206,
+    "posts_in_call": 1
+  }
+}

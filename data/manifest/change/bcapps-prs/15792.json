@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15792",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[main] Restrict item-data XMLport imports to demo companies and sandbox environments",
+  "url": "https://github.com/microsoft/BCApps/pull/15792",
+  "published_at": "2026-12-29T18:10:34Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-30T00:12:11.386Z"
+    },
+    "fetched": {
+      "at": "2026-12-30T00:12:38.158Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-30T00:12:44.239Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.003488
+    },
+    "linked": {
+      "at": "2026-12-30T00:12:44.870Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-30T00:12:45.218Z",
+      "path": "content/changes/bcapps/15792.md"
+    }
+  },
+  "input_hash": "c1f71e70c31031391ee9a96f3531c793dc3894fd:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15792,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "c1f71e70c31031391ee9a96f3531c793dc3894fd",
+    "author": "JakovljevicDusan",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "restrict item data xmlport imports to demo companies and sandbox environments"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "873f9b531482087ec0743383188d809fae8f33f1d00f3c44c746f8accd867077"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15508",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[MAIN]US Inventory Valuation shows remaining quantity after drop shipments are fully reversed",
+  "url": "https://github.com/microsoft/BCApps/pull/15508",
+  "published_at": "2026-12-29T09:28:45Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-30T00:12:11.386Z"
+    },
+    "fetched": {
+      "at": "2026-12-30T00:14:02.961Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-30T00:14:08.654Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003256
+    },
+    "linked": {
+      "at": "2026-12-30T00:14:08.896Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-30T00:14:16.801Z",
+      "path": "content/changes/bcapps/15508.md"
+    }
+  },
+  "input_hash": "bd9a319dbd78b13d5fff901a071fcf39dedf9d73:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15508,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "bd9a319dbd78b13d5fff901a071fcf39dedf9d73",
+    "author": "Shikhverma",
+    "author_type": "User",
+    "labels": [
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "us inventory valuation shows remaining quantity after drop shipments are fully reversed"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ed2d04c3a75fb290172c634ae966853c1626fe4b61917f7de3528dcd6731596d"
+}

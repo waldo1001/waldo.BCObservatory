@@ -1,16 +1,42 @@
 {
   "open": [
     {
-      "number": 2521,
-      "title": "Add useRequiredTestIsolation setting to run tests with required isolation",
-      "url": "https://github.com/microsoft/AL-Go/pull/2521",
+      "number": 2514,
+      "title": "Add a projects parameter to GetArtifactsForDeployment",
+      "url": "https://github.com/microsoft/AL-Go/pull/2514",
       "base": "main",
       "major": null,
-      "author": "Drakonian",
+      "author": "FreundDK",
       "labels": [],
       "draft": false,
-      "created_at": "2026-12-28T08:36:18Z",
-      "updated_at": "2026-12-28T08:41:13Z",
+      "created_at": "2026-12-20T20:21:08Z",
+      "updated_at": "2026-12-29T19:02:00Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2516,
+      "title": "VersioningStrategy 3 doesn't work in Pull Request builds",
+      "url": "https://github.com/microsoft/AL-Go/pull/2516",
+      "base": "main",
+      "major": null,
+      "author": "FreundDK",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-20T20:46:59Z",
+      "updated_at": "2026-12-29T18:37:09Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2515,
+      "title": "Dependency tree gets wrong when two projects built the same app",
+      "url": "https://github.com/microsoft/AL-Go/pull/2515",
+      "base": "main",
+      "major": null,
+      "author": "FreundDK",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-20T20:36:05Z",
+      "updated_at": "2026-12-29T18:31:09Z",
       "community_contribution": false
     },
     {
@@ -23,7 +49,33 @@
       "labels": [],
       "draft": false,
       "created_at": "2026-12-24T05:42:03Z",
-      "updated_at": "2026-12-25T13:54:13Z",
+      "updated_at": "2026-12-29T18:05:23Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2512,
+      "title": "Support SHA-256 Git object IDs in AL-Go",
+      "url": "https://github.com/microsoft/AL-Go/pull/2512",
+      "base": "main",
+      "major": null,
+      "author": "frottke",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-18T15:38:28Z",
+      "updated_at": "2026-12-29T11:03:32Z",
+      "community_contribution": false
+    },
+    {
+      "number": 2521,
+      "title": "Add useRequiredTestIsolation setting to run tests with required isolation",
+      "url": "https://github.com/microsoft/AL-Go/pull/2521",
+      "base": "main",
+      "major": null,
+      "author": "Drakonian",
+      "labels": [],
+      "draft": false,
+      "created_at": "2026-12-28T08:36:18Z",
+      "updated_at": "2026-12-28T08:41:13Z",
       "community_contribution": false
     },
     {
@@ -53,45 +105,6 @@
       "community_contribution": false
     },
     {
-      "number": 2514,
-      "title": "Add a projects parameter to GetArtifactsForDeployment",
-      "url": "https://github.com/microsoft/AL-Go/pull/2514",
-      "base": "main",
-      "major": null,
-      "author": "FreundDK",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-12-20T20:21:08Z",
-      "updated_at": "2026-12-21T08:46:28Z",
-      "community_contribution": false
-    },
-    {
-      "number": 2515,
-      "title": "Dependency tree gets wrong when two projects built the same app",
-      "url": "https://github.com/microsoft/AL-Go/pull/2515",
-      "base": "main",
-      "major": null,
-      "author": "FreundDK",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-12-20T20:36:05Z",
-      "updated_at": "2026-12-21T08:34:45Z",
-      "community_contribution": false
-    },
-    {
-      "number": 2516,
-      "title": "VersioningStrategy 3 doesn't work in Pull Request builds",
-      "url": "https://github.com/microsoft/AL-Go/pull/2516",
-      "base": "main",
-      "major": null,
-      "author": "FreundDK",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-12-20T20:46:59Z",
-      "updated_at": "2026-12-20T21:35:25Z",
-      "community_contribution": false
-    },
-    {
       "number": 2409,
       "title": "Include agentic workflows when updating system files from AL-Go or indirect templates",
       "url": "https://github.com/microsoft/AL-Go/pull/2409",
@@ -102,19 +115,6 @@
       "draft": false,
       "created_at": "2026-10-20T06:18:38Z",
       "updated_at": "2026-12-20T19:42:51Z",
-      "community_contribution": false
-    },
-    {
-      "number": 2512,
-      "title": "Support SHA-256 Git object IDs in AL-Go",
-      "url": "https://github.com/microsoft/AL-Go/pull/2512",
-      "base": "main",
-      "major": null,
-      "author": "frottke",
-      "labels": [],
-      "draft": false,
-      "created_at": "2026-12-18T15:38:28Z",
-      "updated_at": "2026-12-18T15:41:05Z",
       "community_contribution": false
     },
     {

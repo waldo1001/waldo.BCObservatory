@@ -1,0 +1,40 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15763,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15763",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-29T09:57:19Z",
+  "merge_commit_sha": "288e5d39bd45f8e2d50a643d998e5d4ec2f27d6f",
+  "author": "VolodySyn",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Select our item number as first keyword",
+  "body_hash": "7ec3410c7226bb965c40b57149720e832db2383805c1986f19541735d32a8414",
+  "fixes_issues": [],
+  "work_items": [
+    659663
+  ],
+  "change_class": "docs",
+  "files": [],
+  "totals": {
+    "files": 2,
+    "additions": 2,
+    "deletions": 1,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

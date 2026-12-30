@@ -1,0 +1,45 @@
+{
+  "id": "blog/thinkaboutit-be/8481",
+  "pillar": "blog",
+  "source": "thinkaboutit-be",
+  "tier": "community",
+  "title": "How Do I: Automate Business Central Tasks with Copilot Studio Workflows?",
+  "url": "https://thinkaboutit.be/2026/12/how-do-i-automate-business-central-tasks-with-copilot-studio-workflows/",
+  "published_at": "2026-12-29T11:47:01.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-30T00:12:11.386Z"
+    },
+    "fetched": {
+      "at": "2026-12-30T00:12:37.412Z",
+      "path": "vault:posts/thinkaboutit-be/8481.md",
+      "words": 2156
+    },
+    "extracted": {
+      "at": "2026-12-30T00:12:51.156Z",
+      "prompt": "extract-post@1",
+      "quotes": 3,
+      "trimmed": 0,
+      "cost_usd": 0.013056
+    },
+    "summarized": {
+      "at": "2026-12-30T00:12:51.157Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-30T00:12:51.158Z"
+    },
+    "published": {
+      "at": "2026-12-30T00:12:51.175Z",
+      "path": "content/posts/thinkaboutit-be/8481.md"
+    }
+  },
+  "input_hash": "2026-12-29T11:47:01.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "4b5c770fd328b20787a19ce2f0d36f5f33c77ca1ef26d620eec14069670c2e80"
+}

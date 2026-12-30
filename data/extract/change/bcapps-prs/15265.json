@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15265",
+  "number": 15265,
+  "title": "[Main]-Bug 663911: [All-e]Multiple Posting Groups functionality ruining accountability in the Spanish version - Scenario 3(b)- #15242",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance"
+  ],
+  "summary": "Multiple posting groups functionality in the Spanish localization has been corrected to properly maintain accountability in journal posting operations.",
+  "key_points": [
+    "Bug fixes in general journal posting line for Spanish version",
+    "Addresses accountability issues with multiple posting groups",
+    "Updates posting logic and test scenarios",
+    "Fixes bugs AB#663911 and AB#663913"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004096,
+    "changes_in_call": 1
+  }
+}

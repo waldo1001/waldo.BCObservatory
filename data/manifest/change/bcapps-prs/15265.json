@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15265",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main]-Bug 663911: [All-e]Multiple Posting Groups functionality ruining accountability in the Spanish version - Scenario 3(b)- #15242",
+  "url": "https://github.com/microsoft/BCApps/pull/15265",
+  "published_at": "2026-12-29T11:40:03Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-30T00:12:11.386Z"
+    },
+    "fetched": {
+      "at": "2026-12-30T00:13:55.736Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-30T00:14:02.437Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004096
+    },
+    "linked": {
+      "at": "2026-12-30T00:14:02.700Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-30T00:14:02.710Z",
+      "path": "content/changes/bcapps/15265.md"
+    }
+  },
+  "input_hash": "3785f8ad3ff8b330d1c1f2433eb801208efcd359:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15265,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "3785f8ad3ff8b330d1c1f2433eb801208efcd359",
+    "author": "DeepsShukla",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 663911 all e multiple posting groups functionality ruining accountability in the spanish version scenario 3 b 15242"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "d3cd0d1e5ea77703b1e70d2204817668c16df7073387be7c5d91913229da836c"
+}

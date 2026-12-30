@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15508",
+  "number": 15508,
+  "title": "[MAIN]US Inventory Valuation shows remaining quantity after drop shipments are fully reversed",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "The Inventory Valuation report now correctly displays zero remaining quantity after drop shipments are fully reversed, fixing a calculation error that previously showed residual quantities.",
+  "key_points": [
+    "Corrects quantity calculation in the Inventory Valuation report for reversed drop shipments",
+    "Drop shipments that are fully reversed now appear with zero remaining quantity",
+    "Bug affected North American (US/NA) localization",
+    "Includes test case to prevent regression"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory"
+  ],
+  "quote": "US Inventory Valuation shows remaining quantity after drop shipments are fully reversed",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003256,
+    "changes_in_call": 1
+  }
+}

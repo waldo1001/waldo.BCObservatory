@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15658",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[main] bug 661264 - Fix Payment Method retrieval in Cash Desk Management to handle missing entries",
+  "url": "https://github.com/microsoft/BCApps/pull/15658",
+  "published_at": "2026-12-29T15:02:46Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-30T00:12:11.386Z"
+    },
+    "fetched": {
+      "at": "2026-12-30T00:12:38.448Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-30T00:12:45.257Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003674
+    },
+    "linked": {
+      "at": "2026-12-30T00:12:45.848Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-30T00:12:45.873Z",
+      "path": "content/changes/bcapps/15658.md"
+    }
+  },
+  "input_hash": "e146121b45a82b58e7ee1f75bf81f6385480c3d8:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15658,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "e146121b45a82b58e7ee1f75bf81f6385480c3d8",
+    "author": "DavidHolusa",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 661264 fix payment method retrieval in cash desk management to handle missing entries"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ae145fc3e35ea6c77d3d0f4d7ee612dbd14fc0f9cb75a2bcf8e67581ea1e6a03"
+}

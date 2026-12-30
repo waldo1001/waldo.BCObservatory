@@ -1,0 +1,62 @@
+{
+  "id": "change/bcapps-prs/14895",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Expense Agent: keep employee reimbursement currency on API-created expense reports",
+  "url": "https://github.com/microsoft/BCApps/pull/14895",
+  "published_at": "2026-12-29T11:40:27Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-30T00:12:11.386Z"
+    },
+    "fetched": {
+      "at": "2026-12-30T00:13:43.296Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-30T00:13:50.055Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004733
+    },
+    "linked": {
+      "at": "2026-12-30T00:13:50.310Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-30T00:13:50.320Z",
+      "path": "content/changes/bcapps/14895.md"
+    }
+  },
+  "input_hash": "fc026639163a970d37e100239449923867d2fd67:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 14895,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "fc026639163a970d37e100239449923867d2fd67",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Engineering Factory",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "expense agent keep employee reimbursement currency on api created expense reports"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "a2d6a106118f408716a74f986ea7ab5f1d504fb847adb2fe20f0b488c9de6d2c"
+}

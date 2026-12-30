@@ -1,0 +1,36 @@
+{
+  "id": "change/bcapps-prs/15763",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Select our item number as first keyword",
+  "url": "https://github.com/microsoft/BCApps/pull/15763",
+  "published_at": "2026-12-29T09:57:19Z",
+  "state": "skipped",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-30T00:12:11.386Z"
+    }
+  },
+  "input_hash": "288e5d39bd45f8e2d50a643d998e5d4ec2f27d6f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15763,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "288e5d39bd45f8e2d50a643d998e5d4ec2f27d6f",
+    "author": "VolodySyn",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "select our item number as first keyword"
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-30T00:13:55.749Z",
+  "retry_after": null
+}

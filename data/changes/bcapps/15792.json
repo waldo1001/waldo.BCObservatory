@@ -1,0 +1,81 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15792,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15792",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-29T18:10:34Z",
+  "merge_commit_sha": "c1f71e70c31031391ee9a96f3531c793dc3894fd",
+  "author": "JakovljevicDusan",
+  "author_type": "User",
+  "labels": [
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "[main] Restrict item-data XMLport imports to demo companies and sandbox environments",
+  "body_hash": "593fcc5542781e2e5aed2eea152ed11480dfe62ff7e3e7acebf97b3a6780ae5e",
+  "fixes_issues": [],
+  "work_items": [
+    666633
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Item/ExportItemData.XmlPort.al",
+      "status": "modified",
+      "additions": 20,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Inventory/Item/MfgExportItemData.XmlPort.al",
+      "status": "modified",
+      "additions": 20,
+      "deletions": 1,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 40,
+    "deletions": 2,
+    "al": 2
+  },
+  "join": {
+    "major": "30",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Item/ExportItemData.XmlPort.al",
+        "status": "modified",
+        "key": "xmlport/5801",
+        "type": "xmlport",
+        "id": 5801,
+        "name": "Export Item Data",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "xmlport/5801"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Inventory/Item/MfgExportItemData.XmlPort.al",
+        "status": "modified",
+        "key": "xmlport/99000751",
+        "type": "xmlport",
+        "id": 99000751,
+        "name": "Mfg. Export Item Data",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "xmlport/99000751"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "inventory"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

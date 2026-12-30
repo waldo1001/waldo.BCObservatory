@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/15740",
+  "number": 15740,
+  "title": "[main] bug 665400 - Update VAT Control Report for legislative changes and improve related functionalities",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "finance",
+    "platform"
+  ],
+  "summary": "Czech VAT Control Report now validates correction types based on the XML format saved on the report header instead of statutory setup, and corrects tax-base totals to include all supported correction types in both reporting currencies.",
+  "key_points": [
+    "Centralizes correction-type validation across VAT posting setup, report lines, and XML export",
+    "Validates report-line corrections against the report header's XML format rather than statutory reporting setup",
+    "Format 03_01_17 accepts all correction types; other formats allow only no correction, insolvency proceedings, and bad-receivable corrections",
+    "Exported tax-base totals now include all correction types except insolvency proceedings, in both local and additional currencies",
+    "Minor formatting cleanup included"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "localization"
+  ],
+  "quote": "Validates report-line corrections against the XML format stored on the report header instead of the current statutory reporting setup.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00444,
+    "changes_in_call": 1
+  }
+}

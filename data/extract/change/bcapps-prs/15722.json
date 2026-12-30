@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15722",
+  "number": 15722,
+  "title": "[Main] - Bug 665305: [Expense Management] [UX] Canceled Posted Expense Report - Disable an action and consider showing the status in General tab",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Posted expense reports now display a canceled status badge on the General tab and the Send Reimbursement Notification action is disabled when the report is canceled.",
+  "key_points": [
+    "Canceled status appears in General section with conditional styling matching Posted Sales Invoice",
+    "Send Reimbursement Notification action disabled for canceled reports",
+    "Prevents users from sending notifications after report cancellation",
+    "No breaking changes to public APIs or events",
+    "UI-only changes to expense report card presentation"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003504,
+    "changes_in_call": 1
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15722",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main] - Bug 665305: [Expense Management] [UX] Canceled Posted Expense Report - Disable an action and consider showing the status in General tab",
+  "url": "https://github.com/microsoft/BCApps/pull/15722",
+  "published_at": "2026-12-29T14:54:16Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-30T00:12:11.386Z"
+    },
+    "fetched": {
+      "at": "2026-12-30T00:12:39.894Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-30T00:12:49.634Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003504
+    },
+    "linked": {
+      "at": "2026-12-30T00:12:49.886Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-30T00:12:49.898Z",
+      "path": "content/changes/bcapps/15722.md"
+    }
+  },
+  "input_hash": "9f514a059f5957fed3033f1d5fd1d9d3c22fe8aa:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15722,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "9f514a059f5957fed3033f1d5fd1d9d3c22fe8aa",
+    "author": "v-rohangarg20",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 665305 expense management ux canceled posted expense report disable an action and consider showing the status in general tab"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ca789b6113dc05f920163b51a4f4b700a2a39c5c37b451a2d61ffd2006809367"
+}

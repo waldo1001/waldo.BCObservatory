@@ -1,0 +1,36 @@
+{
+  "id": "change/bcapps-prs/15637",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main] - Bug 660280: [Expense Agent] Prevention: block reuse of legacy country-app codeunit IDs (6913-6921, 6977) in the global Expense Agent app",
+  "url": "https://github.com/microsoft/BCApps/pull/15637",
+  "published_at": "2026-12-29T13:07:10Z",
+  "state": "skipped",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-30T00:12:11.386Z"
+    }
+  },
+  "input_hash": "95bb9a9c7712088d57c0f6e259eb8db20b76cc77:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15637,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "95bb9a9c7712088d57c0f6e259eb8db20b76cc77",
+    "author": "v-rohangarg20",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 660280 expense agent prevention block reuse of legacy country app codeunit ids 6913 6921 6977 in the global expense agent app"
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-30T00:13:09.856Z",
+  "retry_after": null
+}

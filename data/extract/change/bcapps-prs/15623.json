@@ -1,0 +1,39 @@
+{
+  "item_id": "change/bcapps-prs/15623",
+  "number": 15623,
+  "title": "[Main]-Bug 665310: [Expense management][Approver] Expense User is not visible in the Approver assist edit",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Expense approvers are now matched case-insensitively in lookups to prevent disappearing when email casing differs from Business Central authentication email. A FlowField in the Expense User table is marked obsolete and replaced with case-insensitive matching logic.",
+  "key_points": [
+    "Case-insensitive email matching replaces case-sensitive FlowField in approver lookups",
+    "Default approver lookup now uses stored approval user ID for visibility",
+    "FlowField marked obsolete with removal scheduled after version 30",
+    "Setup page lookups use filtered marking for user selection",
+    "Tests added for case-insensitive matching and lookup scenarios"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": true,
+  "obsoletions": [
+    {
+      "object": "Expense User",
+      "member": "FlowField for approver matching",
+      "replacement": "Case-insensitive matching logic"
+    }
+  ],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": "Replace the case-sensitive FlowField in default approver lookups with case-insensitive matching.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004304,
+    "changes_in_call": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/14895",
+  "number": 14895,
+  "title": "Expense Agent: keep employee reimbursement currency on API-created expense reports",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The Expense Reports API now preserves the employee's reimbursement currency when creating expense reports, instead of overwriting it with a blank value. The page applies currency only when the request explicitly includes it, matching behavior in manual creation.",
+  "key_points": [
+    "API page no longer copies blank reimbursementCurrencyCode over the employee's currency on insert and modify operations",
+    "Reimbursement currency is applied only when the request includes it; explicit values including LCY still take precedence",
+    "Fixed a PATCH bug where changing expenseUserNumber would reapply the previous user with the new user's currency",
+    "Three new regression tests verify POST with employee currency, POST with explicit currency, and PATCH user number scenarios",
+    "All 46 existing tests in related codeunits pass with no new analyzer diagnostics"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "copilot"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004733,
+    "changes_in_call": 1
+  }
+}

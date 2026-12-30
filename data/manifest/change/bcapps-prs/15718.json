@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15718",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main] - Bug 624708: [Expense Management] Users sync - There should be a configuration wizard to ask if the Employees should be created behind if no match is found",
+  "url": "https://github.com/microsoft/BCApps/pull/15718",
+  "published_at": "2026-12-29T13:23:11Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-30T00:12:11.386Z"
+    },
+    "fetched": {
+      "at": "2026-12-30T00:12:56.838Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-30T00:13:04.288Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.00317
+    },
+    "linked": {
+      "at": "2026-12-30T00:13:04.535Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-30T00:13:04.546Z",
+      "path": "content/changes/bcapps/15718.md"
+    }
+  },
+  "input_hash": "3ac6f9771cce6700af5bdeb222d42b57c8522237:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15718,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "3ac6f9771cce6700af5bdeb222d42b57c8522237",
+    "author": "v-rohangarg20",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 624708 expense management users sync there should be a configuration wizard to ask if the employees should be created behind if no match is found"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "c591ea26f89c75910fd527dfd6a56a654bcdeb4ac8566c826e5444f174794f86"
+}

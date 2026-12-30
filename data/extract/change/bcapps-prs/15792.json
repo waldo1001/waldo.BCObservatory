@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15792",
+  "number": 15792,
+  "title": "[main] Restrict item-data XMLport imports to demo companies and sandbox environments",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Item data import XMLports now enforce demo company and sandbox restrictions at the XMLport level, preventing imports outside these environments even when invoked directly.",
+  "key_points": [
+    "CheckImportAllowed procedure added to OnPreXmlPort trigger in both XMLports",
+    "Imports fail with existing error message if environment is not demo company or sandbox",
+    "Export behavior and object permissions remain unchanged",
+    "Restriction now applies to direct XMLport invocations, not just page actions",
+    "No schema changes or permission modifications"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": true,
+  "obsoletions": [],
+  "systems": [
+    "inventory",
+    "manufacturing"
+  ],
+  "quote": "Imports outside demo companies and sandbox environments now fail inside either XMLport, including when invoked without the page action.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003488,
+    "changes_in_call": 1
+  }
+}

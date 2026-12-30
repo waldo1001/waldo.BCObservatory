@@ -1997,6 +1997,15 @@
       "title_key": "bug 665978 document exchange service harden setup token handling"
     }
   ],
+  "15763": [
+    {
+      "number": 15862,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-29T13:49:02Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15862",
+      "title_key": "soa repair item sales order agent misinterpreting pdf orders and omitting items"
+    }
+  ],
   "unmatched": [
     {
       "number": 10674,
@@ -4041,6 +4050,48 @@
       "merged_at": "2026-12-28T10:16:23Z",
       "url": "https://github.com/microsoft/BCApps/pull/15554",
       "title_key": "finrep dimension perspectives feature does not work with statistical account 15334"
+    },
+    {
+      "number": 15596,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-29T11:20:21Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15596",
+      "title_key": "shopify unverified returns refunds on pos unverified return lines with no item"
+    },
+    {
+      "number": 15595,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-29T11:23:43Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15595",
+      "title_key": "mcp deleting a configuration leaves orphaned configuration tools"
+    },
+    {
+      "number": 15183,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-29T14:25:53Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15183",
+      "title_key": "inventory transfer routes matrix shows a configured in transit code for direct routes"
+    },
+    {
+      "number": 15745,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-29T15:16:10Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15745",
+      "title_key": "bug 665319 fix reopening and editing advance letter applications on posted purchase and sales invoices"
+    },
+    {
+      "number": 15725,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-29T15:23:14Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15725",
+      "title_key": "bug 665405 update vat control report for legislative changes and improve related functionalities"
+    },
+    {
+      "number": 15181,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-29T15:39:23Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15181",
+      "title_key": "bug fix 413 allow five decimal currency rounding precision"
     }
   ]
 }

@@ -1,0 +1,71 @@
+{
+  "item_id": "blog/thinkaboutit-be/8481",
+  "url": "https://thinkaboutit.be/2026/12/how-do-i-automate-business-central-tasks-with-copilot-studio-workflows/",
+  "title": "How Do I: Automate Business Central Tasks with Copilot Studio Workflows?",
+  "source": "thinkaboutit-be",
+  "published_at": "2026-12-29T11:47:01.000Z",
+  "words": 2156,
+  "summary": "Automate sales order analysis in Business Central using Copilot Studio workflows. Configure the Business Central MCP Server to connect a Copilot agent that analyzes outstanding sales orders, identifies delivery problems, and sends a weekly email summary to managers without manual intervention.",
+  "key_points": [
+    "Configure the Business Central MCP Server with appropriate data access and read-only permissions for the sales order analysis scenario",
+    "Create a Copilot Studio agent with detailed instructions covering objective, analysis rules, output format and execution constraints",
+    "Test the agent interactively before automation to ensure it correctly understands Business Central data, inventory logic and business constraints",
+    "Use scheduled workflows to automatically run the agent every Monday, evaluate results and email the sales manager only when exceptions are found",
+    "Combine Business Central's deterministic facts with agent interpretation to deliver proactive insights rather than reactive question-answering"
+  ],
+  "systems": [
+    "copilot",
+    "sales",
+    "integration"
+  ],
+  "topics": [
+    "automation",
+    "copilot studio",
+    "mcp server",
+    "workflow",
+    "sales orders",
+    "agent",
+    "email notification"
+  ],
+  "objects": [
+    {
+      "type": "other",
+      "name": "Model Context Protocol (MCP) Server Configurations"
+    }
+  ],
+  "features": [
+    "Copilot Studio workflows",
+    "Business Central MCP Server",
+    "Data Query Tools",
+    "Sales order analysis",
+    "Scheduled automation",
+    "API Tools",
+    "Email delivery"
+  ],
+  "versions": [
+    "Business Central 29"
+  ],
+  "language": "en",
+  "quotes": [
+    {
+      "text": "What makes the agent approach interesting is its ability to investigate an exception, combine information from different sources and suggest what to do next.",
+      "why_it_matters": "Explains the core value proposition of using AI agents beyond simple data retrieval - they can synthesize information from multiple sources and provide actionable insights"
+    },
+    {
+      "text": "Business Central determines the facts. The Copilot agent interprets them. The workflow delivers the results to the right person.",
+      "why_it_matters": "Describes the recommended architecture pattern where deterministic business logic stays in Business Central while agents handle interpretation and delivery"
+    },
+    {
+      "text": "Remember that instructing an agent not to modify data is not the same as preventing it from doing so.",
+      "why_it_matters": "Highlights a critical security consideration - permissions must be enforced at the system level, not just through instructions"
+    }
+  ],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.013056,
+    "posts_in_call": 1
+  }
+}

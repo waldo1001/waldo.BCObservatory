@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15718",
+  "number": 15718,
+  "title": "[Main] - Bug 624708: [Expense Management] Users sync - There should be a configuration wizard to ask if the Employees should be created behind if no match is found",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "The Expense Management user synchronization now includes a configuration wizard that prompts whether employees should be created when no matching employee record is found during the import process.",
+  "key_points": [
+    "New configuration wizard added to the import process",
+    "Users are prompted whether to create employees when matches are not found",
+    "Applies to the Expense Management user synchronization flow",
+    "Test coverage added to verify the new wizard behavior",
+    "Improves flexibility in handling unmatched employee records"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00317,
+    "changes_in_call": 1
+  }
+}

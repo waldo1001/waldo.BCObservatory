@@ -1,0 +1,71 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15265,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15265",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-29T11:40:03Z",
+  "merge_commit_sha": "3785f8ad3ff8b330d1c1f2433eb801208efcd359",
+  "author": "DeepsShukla",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "[Main]-Bug 663911: [All-e]Multiple Posting Groups functionality ruining accountability in the Spanish version - Scenario 3(b)- #15242",
+  "body_hash": "3eaf4e6078372fe9e78c5a13e7cd53be1cbb3cb86e1104259c09b2d1432623b0",
+  "fixes_issues": [],
+  "work_items": [
+    663911,
+    663913
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/ES/BaseApp/Finance/GeneralLedger/Posting/GenJnlPostLine.Codeunit.al",
+      "status": "modified",
+      "additions": 38,
+      "deletions": 6,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/Tests/Local/CarteraPosting.Codeunit.al",
+      "status": "modified",
+      "additions": 306,
+      "deletions": 33,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 344,
+    "deletions": 39,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
+    "objects": [
+      {
+        "path": "src/Layers/ES/BaseApp/Finance/GeneralLedger/Posting/GenJnlPostLine.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/12",
+        "type": "codeunit",
+        "id": 12,
+        "name": "Gen. Jnl.-Post Line",
+        "app": "Base Application",
+        "cc": "es",
+        "page": "codeunit/12"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "finance"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

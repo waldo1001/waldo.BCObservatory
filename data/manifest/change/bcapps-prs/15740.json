@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15740",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[main] bug 665400 - Update VAT Control Report for legislative changes and improve related functionalities",
+  "url": "https://github.com/microsoft/BCApps/pull/15740",
+  "published_at": "2026-12-29T12:09:57Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-30T00:12:11.386Z"
+    },
+    "fetched": {
+      "at": "2026-12-30T00:13:28.431Z",
+      "change_class": "code",
+      "files": 6,
+      "al": 6,
+      "objects": 6,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-30T00:13:34.864Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.00444
+    },
+    "linked": {
+      "at": "2026-12-30T00:13:35.122Z",
+      "objects": 6,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-30T00:13:35.148Z",
+      "path": "content/changes/bcapps/15740.md"
+    }
+  },
+  "input_hash": "a5388147806e7f0e68c00cebff80a16f10d03cea:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15740,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "a5388147806e7f0e68c00cebff80a16f10d03cea",
+    "author": "DavidHolusa",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 665400 update vat control report for legislative changes and improve related functionalities"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "e3bf5374a7c1fc8df75b902716e9620b964e8aebcb079ff3033362fec8c494f0"
+}

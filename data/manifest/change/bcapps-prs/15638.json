@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15638",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main] - Bug 651134: [Expense] Suggestion: make it easier to \"Add myself\"",
+  "url": "https://github.com/microsoft/BCApps/pull/15638",
+  "published_at": "2026-12-29T13:42:57Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-30T00:12:11.386Z"
+    },
+    "fetched": {
+      "at": "2026-12-30T00:13:01.383Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-30T00:13:07.910Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.003972
+    },
+    "linked": {
+      "at": "2026-12-30T00:13:08.164Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-30T00:13:08.174Z",
+      "path": "content/changes/bcapps/15638.md"
+    }
+  },
+  "input_hash": "52758bb53f6bd1172d6534d2f5bc7cac6bf837ed:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15638,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "52758bb53f6bd1172d6534d2f5bc7cac6bf837ed",
+    "author": "v-rohangarg20",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 651134 expense suggestion make it easier to add myself"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "2804b008f24c6bb1dda31ebbc4f3e38e229817dd1f80c453b4624474c3c82f87"
+}

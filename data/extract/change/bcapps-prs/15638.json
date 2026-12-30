@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15638",
+  "number": 15638,
+  "title": "[Main] - Bug 651134: [Expense] Suggestion: make it easier to \"Add myself\"",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "An Add myself action on the Expense Users page lets the current user set up their Expense Agent access quickly by adding themselves as an Expense User, optionally creating or linking an employee.",
+  "key_points": [
+    "New AddCurrentUser and FindExpenseUserNoForCurrentUser procedures on the Expense User table",
+    "Add myself action on Expense Users page, disabled if the user already has an Expense User record",
+    "Uses current user's full name or username and authentication email",
+    "Integrates with existing employee creation and template selection logic",
+    "Comprehensive test coverage for employee creation, duplicate prevention, and setting states"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003972,
+    "changes_in_call": 1
+  }
+}

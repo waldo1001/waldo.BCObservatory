@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15623",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Main]-Bug 665310: [Expense management][Approver] Expense User is not visible in the Approver assist edit",
+  "url": "https://github.com/microsoft/BCApps/pull/15623",
+  "published_at": "2026-12-29T13:01:59Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-30T00:12:11.386Z"
+    },
+    "fetched": {
+      "at": "2026-12-30T00:13:15.892Z",
+      "change_class": "code",
+      "files": 5,
+      "al": 4,
+      "objects": 4,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-30T00:13:25.250Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004304
+    },
+    "linked": {
+      "at": "2026-12-30T00:13:25.507Z",
+      "objects": 4,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-30T00:13:25.517Z",
+      "path": "content/changes/bcapps/15623.md"
+    }
+  },
+  "input_hash": "c44805ebd93a7b98bac7239ec2a43f961952e77f:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15623,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "c44805ebd93a7b98bac7239ec2a43f961952e77f",
+    "author": "v-rohangarg20",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 665310 expense management approver expense user is not visible in the approver assist edit"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "fa6fbfe81ba06bf1cfb9342e7c1e7b25f20a241b8e0757258d4a23d0ecc4cbd2"
+}
