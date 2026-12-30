@@ -7,6 +7,7 @@ Operational notes. Provisioning lives in `infra/mini/`; the nightly in `.github/
 - The nightly runs at 00:00 UTC on the Mac Mini runner (label `bcobs`). Check the run report in
   `data/manifest/_runs/<date>.json` or the workflow summary.
 - `runner-health.yml` opens a pinned issue when the runner is offline or the nightly failed; it closes it again.
+  It judges the last real nightly: the 06, 12 and 18 UTC runs that stop at once, and derives, never count as healthy.
 - Derived data (D81). A push to main that touches `pipeline/link|render|lib/**`, `schemas/**` or `config/**` runs
   `nightly` with stages `derive` on the Mini: the render block only (digests, sources, indexes, graph), no ingest, no
   LLM, no run report, about 4 minutes on the Mini (npm ci, render, leak gate); it commits `content: derive <date> (<sha>)` when something
