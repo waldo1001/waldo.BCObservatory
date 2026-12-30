@@ -20,7 +20,7 @@ review:
   at: "2026-10-30T08:07:45.919Z"
   flags: []
 generated:
-  at: "2026-11-30T00:15:18.424Z"
+  at: "2026-12-30T08:37:37.194Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -115,7 +115,7 @@ preview:
   image_h: null
   site_name: BC Captain
   favicon: https://bccaptain.com.au/favicon.svg
-  probed_at: "2026-11-30T00:39:02.543Z"
+  probed_at: "2026-12-30T08:56:59.000Z"
 ---
 
 # BC Word Layout MCP (Part 5): Format layouts and reuse a Word design

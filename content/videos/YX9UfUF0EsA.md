@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:17:12.529Z"
   flags: []
 generated:
-  at: "2026-12-24T01:00:25.978Z"
+  at: "2026-12-30T09:01:10.173Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -102,6 +102,7 @@ links:
     - object/page/31
   features:
     - feature/573362
+    - feature/573370
   topics: []
   localizations: []
   videos: []
@@ -236,10 +237,12 @@ features:
     roadmap_ids:
       - "573362"
   - name: Business Central data access from chat
-    status: unclear
+    status: preview
     t: 470
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573362"
   - name: Chat history persistence across Microsoft 365
     status: unclear
     t: 635
@@ -293,26 +296,20 @@ features:
     verified: false
     status_source: video
   - name: Business Central tools suite for Copilot
-    status: preview
+    status: unclear
     t: 1159
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573362"
+    status_source: video
   - name: Rich content delivery in Copilot responses
-    status: preview
+    status: unclear
     t: 1192
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573362"
+    status_source: video
   - name: M365 Copilot replaces Copilot chat in BC
-    status: preview
+    status: unclear
     t: 908
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573362"
+    status_source: video
   - name: Cross-product capability within M365 Copilot
     status: unclear
     t: 816
@@ -329,15 +326,19 @@ features:
     verified: false
     status_source: video
   - name: Permission policy enforcement
-    status: unclear
+    status: ga
     t: 1723
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573370"
   - name: Copilot access control via admin portal
-    status: unclear
+    status: ga
     t: 1773
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573370"
   - name: M365 admin portal configuration for Copilot
     status: unclear
     t: 1821
@@ -483,7 +484,7 @@ The session also covers the tools and agentic loop behind multi-step queries, pe
 | Feature | Status | At | Evidence |
 |---|---|---|---|
 | M365 Copilot chat in Business Central | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [7:05](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=425s) | "we are actually already in a a limited private preview for MVPs." ([35:41](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=2141s)) |
-| Business Central data access from chat | status not stated, demoed | [7:50](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=470s) |  |
+| Business Central data access from chat | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [7:50](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=470s) |  |
 | Chat history persistence across Microsoft 365 | status not stated, demoed | [10:35](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=635s) |  |
 | Export copilot analysis to Word | status not stated, demoed | [11:29](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=689s) |  |
 | Enhanced record summarization | status not stated, demoed | [3:43](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=223s) |  |
@@ -494,14 +495,14 @@ The session also covers the tools and agentic loop behind multi-step queries, pe
 | Page and record context in Copilot chat | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [17:49](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1069s) |  |
 | Message attachments in M365 Copilot | status not stated, demoed | [18:38](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1118s) |  |
 | Agentic loop for multi-step queries | status not stated, demoed | [19:06](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1146s) |  |
-| Business Central tools suite for Copilot | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)) | [19:19](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1159s) |  |
-| Rich content delivery in Copilot responses | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [19:52](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1192s) |  |
-| M365 Copilot replaces Copilot chat in BC | preview (roadmap [Enable Microsoft Copilot chat experience](../features/573362.md)), demoed | [15:08](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=908s) |  |
+| Business Central tools suite for Copilot | status not stated | [19:19](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1159s) |  |
+| Rich content delivery in Copilot responses | status not stated, demoed | [19:52](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1192s) |  |
+| M365 Copilot replaces Copilot chat in BC | status not stated, demoed | [15:08](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=908s) |  |
 | Cross-product capability within M365 Copilot | status not stated, demoed | [13:36](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=816s) |  |
 | Copilot license requirement for M365 Copilot in BC | status not stated | [27:43](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1663s) |  |
 | Limited BC-only access investigation | status not stated | [28:11](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1691s) |  |
-| Permission policy enforcement | status not stated | [28:43](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1723s) |  |
-| Copilot access control via admin portal | status not stated, demoed | [29:33](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1773s) |  |
+| Permission policy enforcement | generally available (roadmap [Manage agent permissions easier](../features/573370.md)) | [28:43](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1723s) |  |
+| Copilot access control via admin portal | generally available (roadmap [Manage agent permissions easier](../features/573370.md)), demoed | [29:33](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1773s) |  |
 | M365 admin portal configuration for Copilot | status not stated, demoed | [30:21](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1821s) |  |
 | Audit logs with Purview integration | status not stated | [31:11](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1871s) |  |
 | Read-only Copilot Chat | status not stated | [32:17](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1937s) |  |

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.753Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -443,7 +443,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13607 [Main][ALL-E] Report 713 "Inventory Custmer Sales" – Excel (data only) export generates one row per Item Ledger Entry with NULL values instead of one aggregated row per Item/Customer combinationInitial commit](../../../../../changes/bcapps/13607.md) (code change): "Report 713 now correctly exports aggregated rows per Item/Customer combination"
 - [#13801 [29.x][ALL-E] Report 713 "Inventory Custmer Sales" – Excel (data only) export generates one row per Item Ledger Entry with NULL values instead of one aggregated row per Item/Customer combination - Copy](../../../../../changes/bcapps/13801.md) (code change): "Report 713 Inventory - Customer Sales no longer emits intermediate rows"
 - [#14186 [Master]-Production Order - WIP shows different WIP depending on Starting Date after revaluing reversed consumption](../../../../../changes/bcapps/14186.md) (code change): "Fixed the WIP calculation in report 5802 Inventory Valuation - WIP"
-- [#15508 [MAIN]US Inventory Valuation shows remaining quantity after drop shipments are fully reversed](../../../../../changes/bcapps/15508.md) (code change): "The Inventory Valuation report now correctly displays zero remaining quantity after drop shipments"
+- [#15508 [MAIN]US Inventory Valuation shows remaining quantity after drop shipments are fully reversed](../../../../../changes/bcapps/15508.md) (code change): "US Inventory Valuation report no longer shows remaining quantity after drop shipments"
 - [#9081 Bug 637846: Item Age Composition '...before' quantity reflected only last entry](../../../../../changes/bcapps/9081.md) (code change): "Report 5808 now correctly displays item age composition quantities across all ledger entries"
 - [#9774 [Extensibility Request] issue 30378: add OnItemVariantOnAfterGetRecordOnBeforePrintOnlyIfSalesCheck event in Item Sales Statistics report](../../../../../changes/bcapps/9774.md) (code change): "Item Sales Statistics report when "Only Items with Sales" and "Breakdown By Variant""
 - [#9777 [Extensibility Request] issue 30377: add OnBeforePrintOnlyIfSalesCheck event in Item Sales Statistics report](../../../../../changes/bcapps/9777.md) (code change): "Item Sales Statistics report now exposes an integration event that allows"

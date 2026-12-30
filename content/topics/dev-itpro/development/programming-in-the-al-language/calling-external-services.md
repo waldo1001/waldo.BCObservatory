@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: eead9e120b94f7d5b45a58b449ef229542f62f87c6394cb33d7c415a93f0762e
@@ -102,7 +102,6 @@ links:
     - post/demiliani-com/14203
     - post/kauffmann-nl/8332
     - post/yzhums-com/56046
-    - post/yzhums-com/63735
     - post/yzhums-com/64775
     - post/yzhums-com/65525
     - post/yzhums-com/65533
@@ -129,7 +128,7 @@ coverage:
   learn: 8
   code: 0
   video: 4
-  blog: 12
+  blog: 11
   guideline: 0
 bc_forms: []
 member_hash: eead9e120b94f7d5b45a58b449ef229542f62f87c6394cb33d7c415a93f0762e
@@ -187,16 +186,15 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Native SFTP Support in Business Central 28](../../../../posts/aardvarklabs-blog/3460.md) (community post): "SFTP Client codeunit provided native SFTP operations: list files, upload, download, and delete"
 - [Dynamics 365 Business Central: new strict URI validation in AL Http Client](../../../../posts/demiliani-com/13588.md) (community post): "stricter URI validation in AL HttpClient to prevent Server-Side Request Forgery"
 - [Dynamics 365 Business Central: using SFTP from AL (the native way)](../../../../posts/demiliani-com/13640.md) (community post): "Business Central 2026 Wave 1 introduced a native SFTP Client codeunit for connecting to SFTP servers from AL code"
-- [Why your Business Central job queue needs idempotent external effects when integrating external systems.](../../../../posts/demiliani-com/14203.md) (community post): "Job queue entries that call external APIs risk duplicating actions"
+- [Why your Business Central job queue needs idempotent external effects when integrating external systems.](../../../../posts/demiliani-com/14203.md) (community post): "Calling external APIs before updating local records; if the local update fails"
 - [OAuth library for the Rest Client](../../../../posts/kauffmann-nl/8332.md) (community post): "OAuth library for Business Central's Rest Client module supporting Authorization Code Grant"
 - [Dynamics 365 Business Central: Generate barcode through external services/APIs (Telepen, Swiss QR Code, QR codes with colors, images or text……)](../../../../posts/yzhums-com/56046.md) (community post): "external APIs like QuickChart can generate QR codes and other barcode types"
-- [Dynamics 365 Business Central Blog Series: Integrate Business Central with SharePoint](../../../../posts/yzhums-com/63735.md) (community post): "Files can be uploaded to and imported from SharePoint document libraries using AL code with Graph API"
 - [Dynamics 365 Business Central: Integrate with Microsoft Dataverse via APIs (Not using the standard Dataverse connector)](../../../../posts/yzhums-com/64775.md) (community post): "Use OAuth 2.0 with Client Credentials grant type to authenticate with Dataverse APIs before performing any operations."
 - [Dynamics 365 Business Central: How to quickly check if a Url is secure (Use https) via AL](../../../../posts/yzhums-com/65525.md) (community post): "Use codeunit 1299 Web Request Helper and its IsSecureHttpUrl procedure to validate URL security."
 - [Dynamics 365 Business Central: Automatically enable Allow HttpClient Requests after custom extension/app installation](../../../../posts/yzhums-com/65533.md) (community post): "Apps calling external services through HttpClient need Allow HttpClient Requests enabled"
 - [FTP, FTPS, SFTP, What's the difference, and what about AL and Business Central](../../../../videos/aXM5Kuo3DHM.md) (video): "SFTP code unit methods; SSH fingerprint verification; Private key authentication for SFTP"
 - [20260504 - Super fast tests covering 100% of your code](../../../../videos/EurgqGU1jG0.md) (video): "Payment API integration with environment-aware mode switching"
 - [Introducing: How to Mock Outbound Http Calls for Easier Testing (2025 release wave 1)](../../../../videos/JI9OpaBx0nk.md) (video): "external services; test isolation; request interception"
-- [What's Cooking in Business Central: Cookies and Collectible Errors in the REST Client](../../../../videos/qNHUj3ZEang.md) (video): "Cookie Support in REST Client; Get Cookie Names Function; Collectible Errors in REST Client"
+- [What's Cooking in Business Central: Cookies and Collectible Errors in the REST Client](../../../../videos/qNHUj3ZEang.md) (video): "rest client; cookies; exception handling; collectible errors; error behavior"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

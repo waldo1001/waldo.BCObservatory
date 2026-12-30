@@ -19,7 +19,7 @@ review:
   at: "2026-10-29T22:03:25.622Z"
   flags: []
 generated:
-  at: "2026-11-30T00:15:18.424Z"
+  at: "2026-12-30T08:37:37.194Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -64,7 +64,7 @@ preview:
   image_h: null
   site_name: Wingate365
   favicon: https://blog.wingate365.com/favicon.svg
-  probed_at: "2026-11-30T00:39:04.544Z"
+  probed_at: "2026-12-30T08:56:59.974Z"
 ---
 
 # DynamicsMinds 2025 - PortoroÅ¾, Slovenia

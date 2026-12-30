@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.046Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -91,7 +91,6 @@ links:
   localizations: []
   videos:
     - video/6Zb7VAvLVm4
-    - video/EVntnDFE1R4
     - video/hSJW3LiOBxg
   posts:
     - post/aardvarklabs-blog/2017
@@ -114,7 +113,7 @@ children:
 coverage:
   learn: 8
   code: 2
-  video: 3
+  video: 2
   blog: 4
   guideline: 0
 bc_forms:
@@ -173,7 +172,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 1 (BC28.2): Use new APIs for analyzing approval workflows for auditors and IT staff](../../../../posts/yzhums-com/74390.md) (community post): "integrate with Power BI, Copilot Studio, and MCP Server for analytics"
 - [Business Central 2026 release wave 2 (BC29.1): Data mirroring to Microsoft Fabric (No APIs or OData Needed)](../../../../posts/yzhums-com/77184.md) (community post): "data becomes available for analytics experiences including Fabric IQ, Power BI"
 - [What's New: Business Central Integration with Power Platform including Power BI(2024 release wave 2)](../../../../videos/6Zb7VAvLVm4.md) (video): "Business central integration with power platform including power BI"
-- [What's New: Business Central Integration with Power Platform (2023 release wave 2)](../../../../videos/EVntnDFE1R4.md) (video): "Power BI embed experience improvements; Power BI scorecard support in Business Central"
 - [What's New: Power BI and Reporting for Developers (2023 release wave 2)](../../../../videos/hSJW3LiOBxg.md) (video): "Power BI integration; analytical reports; al development; report embedding"
 
 ## Business Central pages and reports

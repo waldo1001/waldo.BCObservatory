@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:23:51.650Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -41,7 +41,8 @@ links:
   topics:
     - topic/dev-itpro/integration
   localizations: []
-  videos: []
+  videos:
+    - video/xqwJTCPD9tA
   posts:
     - post/aardvarklabs-blog/2907
     - post/demiliani-com/17748
@@ -69,7 +70,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 0
+  video: 1
   blog: 3
   guideline: 0
 bc_forms: []
@@ -127,5 +128,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Debugging Business Event Subscriptions in Business Central](../../../posts/aardvarklabs-blog/2907.md) (community post): "Business Event Subscriptions page lists all subscriptions events and notification URLs"
 - [Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.](../../../posts/demiliani-com/17748.md) (community post): "shows how to build them on Azure using Service Bus, Cosmos DB, Functions and Logic Apps"
 - [Dynamics 365 Business Central: How to deprecate external business events (ExternalBusinessEvent)](../../../posts/yzhums-com/65857.md) (community post): "deprecate external business events predictably so that external integrations can transition"
+- [Designing Modern Integrations in Business Central](../../../videos/xqwJTCPD9tA.md) (video): "modern integrations; ai agents; integration messages; spec-driven development"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

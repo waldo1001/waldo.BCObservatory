@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.158Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -63,7 +63,6 @@ links:
     - video/DVgclv3alZU
     - video/sZ7wMU1Uxio
   posts:
-    - post/thinkaboutit-be/7226
     - post/thinkaboutit-be/7753
     - post/thinkaboutit-be/7995
   guidelines: []
@@ -78,7 +77,7 @@ coverage:
   learn: 4
   code: 2
   video: 2
-  blog: 3
+  blog: 2
   guideline: 0
 bc_forms:
   - 6316
@@ -123,7 +122,6 @@ Start with the introduction to choose an approach, then go to the page for your 
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [How to Install and Configure Power BI Monitor for Business Central](../../../../posts/thinkaboutit-be/7226.md) (community post): "Power BI Monitor extension enables Business Central users to manage Power BI resources"
 - [Which Power BI License Do You Need for Business Central?](../../../../posts/thinkaboutit-be/7753.md) (community post): "Power BI Pro is required for any practical use of Power BI with Business Central"
 - [Quick Tip: Troubleshooting Business Central Power BI Reports: My 5-Minute Checklist](../../../../posts/thinkaboutit-be/7995.md) (community post): "Most Business Central Power BI issues stem from configuration problems"
 - [What's New: Enhanced Power BI and Excel with Business Central (2026 release wave 1)](../../../../videos/DVgclv3alZU.md) (video): "Excel as Client for Power BI Semantic Models; Agentic Excel Capabilities"

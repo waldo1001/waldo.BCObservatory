@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:28.780Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -154,7 +154,8 @@ links:
   topics:
     - topic/business-central/business-functionality/local-functionality/czech-republic
   localizations: []
-  videos: []
+  videos:
+    - video/Ax8yXCf7BY4
   posts: []
   guidelines: []
   changes:
@@ -179,7 +180,7 @@ children: []
 coverage:
   learn: 16
   code: 1
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -251,8 +252,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15110 [main] bug 663305 - Fix validation blocking Original Document VAT Date changes when VAT Date Usage is disabled](../../../../../changes/bcapps/15110.md) (code change): "Change limited to Czech localization with no impact on VAT Reporting Date"
 - [#15111 [main] bug 663307 - Fix "Post Payment VAT and Send" action of Sales Advance Letter](../../../../../changes/bcapps/15111.md) (code change): "Limited scope affects only the Czech advance payments localization"
 - [#15430 [main] bug 665400 - Update VAT Control Report for legislative changes and improve related functionalities](../../../../../changes/bcapps/15430.md) (code change): "The Czech VAT Control Report is updated to support legislative changes effective January 1, 2027"
-- [#15740 [main] bug 665400 - Update VAT Control Report for legislative changes and improve related functionalities](../../../../../changes/bcapps/15740.md) (code change): "Czech VAT Control Report now validates correction types based on the XML format saved on the report header"
+- [#15740 [main] bug 665400 - Update VAT Control Report for legislative changes and improve related functionalities](../../../../../changes/bcapps/15740.md) (code change): "The Czech VAT Control Report now checks correction types against the XML format"
 - [#9598 [main] bug 633618 - Add VAT Statement Calc. Events CZL codeunit and integrate with VAT Statement Calculation CZL](../../../../../changes/bcapps/9598.md) (code change): "VAT Statement Calculation CZL were moved to a new codeunit"
+- [What's New: Legislation and Localization (2023 release wave 2)](../../../../../videos/Ax8yXCf7BY4.md) (video): "Drop Shipment for Triangular Intrastat Trade; Intrastat Czech Localization"
 
 ## Business Central pages and reports
 

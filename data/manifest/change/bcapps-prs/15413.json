@@ -6,14 +6,39 @@
   "title": "Slice 576196: Extend the Production Definition Wizard for subcontracting purchase lines",
   "url": "https://github.com/microsoft/BCApps/pull/15413",
   "published_at": "2026-12-29T12:05:28Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-30T00:12:11.386Z"
+    },
+    "fetched": {
+      "at": "2026-12-30T08:38:05.906Z",
+      "change_class": "code",
+      "files": 38,
+      "al": 18,
+      "objects": 14,
+      "unjoined": 4
+    },
+    "extracted": {
+      "at": "2026-12-30T08:38:10.431Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.005766
+    },
+    "linked": {
+      "at": "2026-12-30T08:38:10.613Z",
+      "objects": 14,
+      "unjoined": 4,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-30T08:38:10.718Z",
+      "path": "content/changes/bcapps/15413.md"
     }
   },
   "input_hash": "a51251f78fca6e6c718dd17e3da183633c5271de:c1",
-  "attempts": 1,
+  "attempts": 0,
   "flags": [],
   "meta": {
     "number": 15413,
@@ -30,6 +55,12 @@
     "community_contribution": false,
     "title_key": "slice 576196 extend the production definition wizard for subcontracting purchase lines"
   },
-  "last_error": "The operation was aborted due to timeout",
-  "retry_after": "2026-12-30T02:13:50.322Z"
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "db0c92b43ff0a0d308394cb24bf99f1f66b54cf4c15c4f522dadd91ca51d3702",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-30T09:03:11.483Z"
+  }
 }

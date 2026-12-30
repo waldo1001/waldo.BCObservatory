@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -102,6 +102,8 @@ links:
     - change/bcapps/15013
     - change/bcapps/15382
     - change/bcapps/15633
+    - change/bcapps/15718
+    - change/bcapps/15722
 learn_toc_path:
   - Business functionality
   - Expense management (preview)
@@ -175,6 +177,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15013 Deliverable 660642: Handle Receipt number required vs. no receipt](../../../../changes/bcapps/15013.md) (code change): "Handle Receipt number required vs. no receipt. Backport to 29.x: expense rule validation"
 - [#15382 [Expense Agent] Trip time zones for travel requests and per diem](../../../../changes/bcapps/15382.md) (code change): "Per diem days, amounts and Expense Date now use the traveler's local calendar days"
 - [#15633 [Main]-Slice 638116: [Expense Agent][VENDOR] Adding interim approver to the workflow (January '27)](../../../../changes/bcapps/15633.md) (code change): "Adding interim approver to the workflow"
+- [#15718 [Main] - Bug 624708: [Expense Management] Users sync - There should be a configuration wizard to ask if the Employees should be created behind if no match is found](../../../../changes/bcapps/15718.md) (code change): "configuration wizard to ask if the Employees should be created"
+- [#15722 [Main] - Bug 665305: [Expense Management] [UX] Canceled Posted Expense Report - Disable an action and consider showing the status in General tab](../../../../changes/bcapps/15722.md) (code change): "Posted Expense Report card now shows the canceled status"
 - [Expense Agent just got half as expensive, and you can now try it for free](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241.md) (community post): "Free trial of 50 expenses allows full workflow evaluation"
 - [Introducing: Web App for Expense Agent (2026 release wave 1)](../../../../videos/q-udoJPGUKE.md) (video): "Web App for Expense Agent; AI Receipt Extraction"
 

@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15413",
+  "number": 15413,
+  "title": "Slice 576196: Extend the Production Definition Wizard for subcontracting purchase lines",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "The Production Definition Wizard can now be used from subcontracting purchase lines. It adds BOM and routing selection, component configuration, save behavior and subcontracting defaults, plus a new Manufacturing Setup field. Integration tests were added.",
+  "key_points": [
+    "New subscriber codeunit and page extensions connect the wizard's temporary BOM, component and routing lists to subcontracting",
+    "Manufacturing Setup gets a new field through its table and page extensions",
+    "Subcontracting price management and purchase line logic are updated to work with the wizard",
+    "Two BaseApp wizard pages and the BaseApp manifest get small changes",
+    "Large new test suites cover general wizard use, configuration, changes, BOM/routing, variants, source and save"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "purchasing"
+  ],
+  "quote": "Extends the Production Definition Wizard for subcontracting purchase lines, including BOM/routing selection, component configuration, save behavior, subcontracting defaults, and integration tests.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005766,
+    "changes_in_call": 1
+  }
+}

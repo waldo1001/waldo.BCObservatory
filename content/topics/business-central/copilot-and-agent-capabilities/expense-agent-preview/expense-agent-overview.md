@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -76,7 +76,6 @@ links:
     - change/bcapps/14817
     - change/bcapps/15382
     - change/bcapps/15417
-    - change/bcapps/15623
     - change/bcapps/15638
     - change/bcapps/15674
     - change/bcapps/9910
@@ -146,7 +145,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14817 [Expense Agent] Provider-specific corporate card identification, numbering, and samples](../../../../changes/bcapps/14817.md) (code change): "Expense Agent corporate cards now support provider-specific identification digit lengths"
 - [#15382 [Expense Agent] Trip time zones for travel requests and per diem](../../../../changes/bcapps/15382.md) (code change): "Trip time zones for travel requests and per diem. Expense management now tracks trip time zones separately"
 - [#15417 [SOA] Allow the Sales Order Agent to update Application Area Setup](../../../../changes/bcapps/15417.md) (code change): "Sales Order Agent role now has direct Modify permission"
-- [#15623 [Main]-Bug 665310: [Expense management][Approver] Expense User is not visible in the Approver assist edit](../../../../changes/bcapps/15623.md) (code change): "Expense approvers are now matched case-insensitively in lookups"
 - [#15638 [Main] - Bug 651134: [Expense] Suggestion: make it easier to "Add myself"](../../../../changes/bcapps/15638.md) (code change): "An Add myself action on the Expense Users page lets the current user"
 - [#15674 Bug 659977: [SOA] Enable item search before setup writes](../../../../changes/bcapps/15674.md) (code change): "Item search initialization for Sales Order Agent now occurs before setup writes"
 - [#9910 [SOA] Move attachment processing to direct model reading](../../../../changes/bcapps/9910.md) (code change): "Sales Order Agent now processes PDF and image attachments directly with GPT-4.1 mini"

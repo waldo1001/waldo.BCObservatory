@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.848Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -167,8 +167,7 @@ links:
   localizations: []
   videos:
     - video/YTA8c2XyTX4
-  posts:
-    - post/wingate365-com/https-blog-wingate365-com-2025-08-dynamicsminds-2025-portoroz-slovenia-html--fc223b1359
+  posts: []
   guidelines: []
   changes:
     - change/bcapps/13692
@@ -185,7 +184,7 @@ coverage:
   learn: 19
   code: 2
   video: 1
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms:
   - 6316
@@ -235,7 +234,6 @@ A separate page covers Power Pages on virtual tables (preview), which lets unlic
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#13692 Fix SharePoint REST upload 404 caused by trailing slash in parent folder](../../../changes/bcapps/13692.md) (code change): "SharePoint REST connector now correctly handles trailing slashes"
-- [DynamicsMinds 2025 - PortoroÅ¾, Slovenia](../../../posts/wingate365-com/https-blog-wingate365-com-2025-08-dynamicsminds-2025-portoroz-slovenia-html--fc223b1359.md) (community post): "BC to PP integration talk compared lo-code, Virtual Tables, BC Data Sync and API calls"
 - [What's New: Dataverse & Dynamics 365 App Integration (2023 release wave 2) Part 2](../../../videos/YTA8c2XyTX4.md) (video): "Power Automate-driven customer record creation; Business Events Versioning Support"
 
 ## Business Central pages and reports

@@ -17,7 +17,7 @@ review:
   at: "2026-10-30T01:09:39.249Z"
   flags: []
 generated:
-  at: "2026-11-30T00:15:18.424Z"
+  at: "2026-12-30T08:37:37.194Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -79,7 +79,7 @@ preview:
   image_h: null
   site_name: null
   favicon: https://thatnavguy.com/favicon.svg
-  probed_at: "2026-11-30T00:39:02.259Z"
+  probed_at: "2026-12-30T08:56:58.700Z"
 ---
 
 # BC Friday Tips #86 Restart the VS Code Extension Host

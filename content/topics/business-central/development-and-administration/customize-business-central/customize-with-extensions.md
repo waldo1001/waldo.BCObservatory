@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.781Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -300,6 +300,7 @@ links:
   posts:
     - post/demiliani-com/12992
     - post/demiliani-com/13215
+    - post/gerardorenteria-blog/13537
     - post/gerardorenteria-blog/15051
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88
     - post/thinkaboutit-be/7197
@@ -320,7 +321,7 @@ coverage:
   learn: 26
   code: 61
   video: 2
-  blog: 7
+  blog: 8
   guideline: 0
 bc_forms:
   - 30
@@ -511,6 +512,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9953 Rename AppSource UI text to Marketplace](../../../../changes/bcapps/9953.md) (code change): "User-facing text that references AppSource has been updated to use Marketplace terminology"
 - [Welcome to the CCMS project.](../../../../posts/demiliani-com/12992.md) (community post): "open-source project; customer management application for Business Central"
 - [SaaS ERP misconceptions: the “on-premises thinking trap”](../../../../posts/demiliani-com/13215.md) (community post): "Upgrade-safe layering in Business Central means extensions survive updates"
+- [🎂 Birthday Message Wall (Enhancing Business Central’s HR)🎉](../../../../posts/gerardorenteria-blog/13537.md) (community post): "A Birthday Message Wall extension adds human celebration features to Business Central's HR module"
 - [🔎 Change Log Blame View: View change history in a different way](../../../../posts/gerardorenteria-blog/15051.md) (community post): "page extension action that passes the table and primary key to the CL Blame page"
 - [BC Friday Tips #87 Check for Microsoft Apps on AppSource](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88.md) (community post): "check AppSource for available Microsoft apps that may provide needed functionality"
 - [Introducing Power BI Monitor: Unified Power BI Management in Business Central](../../../../posts/thinkaboutit-be/7197.md) (community post): "Power BI Monitor is a Business Central extension that centralizes Power BI management"

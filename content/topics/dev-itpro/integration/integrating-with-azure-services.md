@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.157Z"
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -70,8 +70,10 @@ links:
     - video/oN0XfuCe6Qg
   posts:
     - post/demiliani-com/11817
+    - post/demiliani-com/11932
     - post/demiliani-com/12002
-    - post/demiliani-com/17940
+    - post/demiliani-com/13324
+    - post/demiliani-com/17492
     - post/jpearson-blog/1485
     - post/jpearson-blog/1535
     - post/jpearson-blog/1601
@@ -90,7 +92,7 @@ coverage:
   learn: 5
   code: 0
   video: 2
-  blog: 6
+  blog: 8
   guideline: 0
 bc_forms: []
 member_hash: 5f81750627e96a1b61a6b2522a5843d9ff2fca65b2e2e1fb45389ef056851762
@@ -159,11 +161,13 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#8318 SharePoint Graph Module - extend functionality with additional methods](../../../changes/bcapps/8318.md) (code change): "SharePoint Graph module gains update and rename operations for drive items"
 - [#9430 Fix untrappable JSON error in E-Document ADI import (Bug 640122)](../../../changes/bcapps/9430.md) (code change): "E-Document matching assistance import now handles malformed Azure Document Intelligence responses gracefully"
 - [Azure Function SQL Trigger: how to use it (and why it can be useful in your Business Central projects)](../../../posts/demiliani-com/11817.md) (community post): "Azure SQL Triggers for Azure Functions enable real-time event-driven integrations with Business Central"
+- [High performance workflows with Azure Logic Apps: using Azure SQL as storage provider.](../../../posts/demiliani-com/11932.md) (community post): "High performance workflows with Azure Logic Apps: using Azure SQL as storage provider"
 - [Azure Logic Apps: are you handling large blobs? Keep memory usage under control.](../../../posts/demiliani-com/12002.md) (community post): "Azure Logic Apps: are you handling large blobs? Keep memory usage under control"
-- [Copilots & Agents for BC #9: The conference is over. The learning isn’t.](../../../posts/demiliani-com/17940.md) (community post): "ASP.NET Core backend indexes speaker PDFs in Azure AI Search"
+- [Azure Logic Apps: never share the same storage account between different apps.](../../../posts/demiliani-com/13324.md) (community post): "Azure Logic Apps: never share the same storage account between different apps"
+- [Securing your Azure Storage Account: a guide to enabling Business Central-only access using Network Security Perimeter (part2) – now with Service Tags.](../../../posts/demiliani-com/17492.md) (community post): "Restrict an Azure Storage Account to Business Central traffic by choosing the Dynamics365BusinessCentral service tag"
 - [Calling Business Central APIs Without a Client Secret](../../../posts/jpearson-blog/1485.md) (community post): "Azure Function or Static Web App backend can call Business Central APIs"
 - [Calling Business Central Directly from a Managed Identity](../../../posts/jpearson-blog/1535.md) (community post): "Managed identities can be granted Business Central API permissions directly"
-- [Integration with Azure Static Web Apps from Business Central](../../../posts/jpearson-blog/1601.md) (community post): "Integration with Azure Static Web Apps from Business Central"
+- [Integration with Azure Static Web Apps from Business Central](../../../posts/jpearson-blog/1601.md) (community post): "Integration with Azure Static Web Apps from Business Central by using the WebPageViewer control add-in"
 - [Store Files Outside Business Central Using External File Accounts (BC 2025 Wave 1)](../../../videos/2vUCR16b85o.md) (video): "Store files outside business central using external file accounts"
 - [What's Cooking in Business Central: External File Storage Module](../../../videos/oN0XfuCe6Qg.md) (video): "External File Storage Module. Topics: external file storage; api; azure blob storage"
 

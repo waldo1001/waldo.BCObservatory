@@ -20,7 +20,7 @@ review:
   at: "2026-10-07T22:58:35.966Z"
   flags: []
 generated:
-  at: "2026-10-07T22:58:36.005Z"
+  at: "2026-12-30T09:01:10.173Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -86,7 +86,8 @@ evidence:
 links:
   learn: []
   objects: []
-  features: []
+  features:
+    - feature/576815
   topics: []
   localizations: []
   videos: []
@@ -117,15 +118,19 @@ chapters:
     title: Admin Center API Support
 features:
   - name: PTEs visible in Admin Center
-    status: unclear
+    status: ga
     t: 6
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "576815"
   - name: Admin Center API for PTEs
-    status: unclear
+    status: ga
     t: 6
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "576815"
   - name: App Filter Dropdown
     status: unclear
     t: 22
@@ -213,13 +218,15 @@ It also demos uninstalling global apps from the admin center, with a choice of w
 
 | Feature | Status | At |
 |---|---|---|
-| PTEs visible in Admin Center | status not stated, demoed | [0:06](https://www.youtube.com/watch?v=_nmA6xJXKiY&t=6s) |
-| Admin Center API for PTEs | status not stated | [0:06](https://www.youtube.com/watch?v=_nmA6xJXKiY&t=6s) |
+| PTEs visible in Admin Center | generally available (roadmap [Upload, install, and manage PTEs in the admin center](../features/576815.md)), demoed | [0:06](https://www.youtube.com/watch?v=_nmA6xJXKiY&t=6s) |
+| Admin Center API for PTEs | generally available (roadmap [Upload, install, and manage PTEs in the admin center](../features/576815.md)) | [0:06](https://www.youtube.com/watch?v=_nmA6xJXKiY&t=6s) |
 | App Filter Dropdown | status not stated, demoed | [0:22](https://www.youtube.com/watch?v=_nmA6xJXKiY&t=22s) |
 | Uninstall Apps from Admin Center | status not stated, demoed | [0:44](https://www.youtube.com/watch?v=_nmA6xJXKiY&t=44s) |
 | Dependency Visibility on Uninstall | status not stated, demoed | [1:16](https://www.youtube.com/watch?v=_nmA6xJXKiY&t=76s) |
 | Uninstall Requirements API Endpoint | status not stated | [1:54](https://www.youtube.com/watch?v=_nmA6xJXKiY&t=114s) |
 | App Type Property in API | status not stated | [2:09](https://www.youtube.com/watch?v=_nmA6xJXKiY&t=129s) |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## Quotes
 

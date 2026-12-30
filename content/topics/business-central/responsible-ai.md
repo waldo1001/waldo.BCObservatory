@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-30T09:04:03.841Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -174,7 +174,7 @@ narrative: generated
 
 > Responsible AI documentation for Copilot and AI agents in Dynamics 365 Business Central. It answers questions about what each AI feature does, its limitations, safety controls, data handling, evaluation and feedback, for features like Payables Agent, Sales Order Agent, Expense Agent, Autofill, summarize and analysis assist.
 
-Path: Responsible AI · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: Responsible AI · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -189,11 +189,11 @@ Start with the overview page "Responsible AI FAQs for Dynamics 365 Business Cent
 - The Copilot application card explains that Copilot answers questions about Business Central data within user permissions and gives references to the information it uses.
 - Payables Agent monitors email, extracts invoice data, identifies vendors, suggests account classification and creates draft purchase documents for review.
 - Sales Order Agent handles email requests: it identifies customers, checks item availability, prepares quotes and converts them to sales orders, with notifications and approvals.
-- Expense Agent captures receipts, extracts and categorizes expenses, validates rules and drafts reports for human review and approval (preview).
+- Expense Agent (preview) captures receipts, extracts and categorizes expenses, validates rules and drafts reports for human review and approval.
 - E-documents Matching Assistance for purchase orders is deprecated in favor of the Payables Agent.
 - Shopify Tax Matching maps free-text Shopify tax descriptions to Business Central tax jurisdictions for US-based organizations, with confidence levels, rate-conflict detection and review and approval.
-- Autofill (preview, version 26.4) suggests field values, including from the clipboard and web search, and the page covers data residency and content filtering.
-- Bank reconciliation assist, analysis assist, summarize, sales line suggestions and number series suggestions are preview features, and their FAQs cover limitations and feedback options.
+- Autofill (preview) suggests field values, including from the clipboard and web search. Its FAQ references version 26.4 and covers evaluation, data residency, security and content filtering.
+- Bank reconciliation assist (transaction matching and G/L account suggestions), analysis assist, summarize, sales line suggestions and number series suggestions are marked preview.
 
 ## Learn pages
 

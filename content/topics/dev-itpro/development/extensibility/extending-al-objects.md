@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -87,6 +87,8 @@ links:
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-6265805346314332006--6288317504
     - post/yzhums-com/61818
     - post/yzhums-com/67949
+    - post/yzhums-com/72539
+    - post/yzhums-com/77505
   guidelines: []
   changes:
     - change/bcapps/10067
@@ -106,7 +108,7 @@ coverage:
   learn: 7
   code: 0
   video: 0
-  blog: 4
+  blog: 6
   guideline: 0
 bc_forms: []
 member_hash: 9ebfd0c8a95564cad3895173960c88fe73af3e7b6e4de945b95a59be2bfcd58c
@@ -165,5 +167,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 29: How Many Fields Can a Table Really Have?](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-6265805346314332006--6288317504.md) (community post): "stores table-extension fields in the same database table as the base"
 - [Dynamics 365 Business Central: How to substitute a page for another page via AL](../../../../posts/yzhums-com/61818.md) (community post): "Page substitution in Dynamics 365 Business Central allows developers to redirect users to a different page"
 - [Business Central 2025 wave 2 (BC27): Editable fields in page customizations](../../../../posts/yzhums-com/67949.md) (community post): "page fields defined in page customizations can be made editable"
+- [Dynamics 365 Business Central: How to display/add “Sent To” on the Sent Emails (8883, List) page?](../../../../posts/yzhums-com/72539.md) (community post): "page extension that reads the Message Id with RecordRef, loads the message through the public Email Message codeunit"
+- [Business Central 2027 wave 1 (BC30): Remove ability to expose a Microsoft page as an OData endpoint (Disable OData web services on Microsoft UI pages)](../../../../posts/yzhums-com/77505.md) (community post): "copy the page source code into their own extensions before upgrading"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

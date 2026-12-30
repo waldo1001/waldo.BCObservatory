@@ -12,7 +12,7 @@ review:
   at: "2026-12-26T00:41:07.049Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -191,6 +191,7 @@ links:
     - post/aardvarklabs-blog/2827
     - post/demiliani-com/15914
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-37-inherent-permissions--d71a425273
+    - post/wingate365-com/https-blog-wingate365-com-2026-06-graph-api-email-account-types-for-d365-html--562e57de51
     - post/yzhums-com/64057
     - post/yzhums-com/65762
   guidelines: []
@@ -218,7 +219,7 @@ coverage:
   learn: 22
   code: 0
   video: 1
-  blog: 6
+  blog: 7
   guideline: 0
 bc_forms: []
 member_hash: b2776cd836898a8a19e7effa719a058b48cb3a07b751f1ad520ac02281d58fdf
@@ -279,6 +280,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [How to Use Concealed Text Fields in Business Central AL](../../../../posts/aardvarklabs-blog/2827.md) (community post): "Concealed Text Fields mask sensitive data during input to prevent shoulder surfing"
 - [Dynamics 365 Business Central: locking down IsolatedStorage reads.](../../../../posts/demiliani-com/15914.md) (community post): "protecting sensitive data like secret keys, feature flags, and cached tokens"
 - [BC Friday Tips #37 Inherent Permissions](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-37-inherent-permissions--d71a425273.md) (community post): "Inherent Permissions in AL allow developers to grant temporary access"
+- [Graph API Email account types for D365 BC](../../../../posts/wingate365-com/https-blog-wingate365-com-2026-06-graph-api-email-account-types-for-d365-html--562e57de51.md) (community post): "Client Credentials app-only authentication eliminating per-user setup"
 - [Business Central 2025 wave 1 (BC26.1): New method to add SecretText values to JSON objects – WriteWithSecretsTo](../../../../posts/yzhums-com/64057.md) (community post): "WriteWithSecretsTo is a new method on the JsonObject type that adds SecretText values"
 - [Dynamics 365 Business Central: How to quickly check whether the user has write (Insert, Delete, and Modify) permission for the table in AL](../../../../posts/yzhums-com/65762.md) (community post): "use the Record.WritePermission() method in AL to check whether a user has write permissions"
 - [Business Central Under the Hood episode 10: Hackers Are at the Gate! Business Central & Security.](../../../../videos/IIdtxatSw7A.md) (video): "Security development lifecycle; Static Code Analysis and Scanning"

@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:57:10.067Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -46,6 +46,7 @@ links:
   posts:
     - post/aardvarklabs-blog/2953
     - post/demiliani-com/13588
+    - post/demiliani-com/17568
     - post/yzhums-com/64057
     - post/yzhums-com/67761
   guidelines: []
@@ -68,7 +69,7 @@ coverage:
   learn: 2
   code: 0
   video: 1
-  blog: 4
+  blog: 5
   guideline: 0
 bc_forms: []
 member_hash: 6c89dc26efa30a17537ece60767fa3ce2a7e9049c191393d9ad1dd5a2b8afdde
@@ -117,6 +118,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#49 Promote security knowledge from community to Microsoft layer](../../../../../changes/bcquality/49.md) (code change): "Best practice guidance improved for temporary table data protection"
 - [How to Use External APIs in Business Central](../../../../../posts/aardvarklabs-blog/2953.md) (community post): "Business Central shows a security prompt when extensions attempt to access external services"
 - [Dynamics 365 Business Central: new strict URI validation in AL Http Client](../../../../../posts/demiliani-com/13588.md) (community post): "SSRF protection is mandatory in cloud/SaaS environments with no bypass options"
+- [Giving an AI agent the keys to Business Central: practical security tips.](../../../../../posts/demiliani-com/17568.md) (community post): "Securing AI agents that act on data in Business Central requires deliberate choices about identity, permissions, validation and oversight"
 - [Business Central 2025 wave 1 (BC26.1): New method to add SecretText values to JSON objects – WriteWithSecretsTo](../../../../../posts/yzhums-com/64057.md) (community post): "protect sensitive values from exposure"
 - [Business Central 2025 wave 2 (BC27): ‘Concealed’ text field type for sensitive data (New field-level property: MaskType)](../../../../../posts/yzhums-com/67761.md) (community post): "conceal sensitive text field values by default with a toggle"
 - [How Good Can AL Code Get? — A Live ISO 5055 Review](../../../../../videos/JI5KlMxrtoA.md) (video): "Security; CWE 732 Permission Assignment Mapping; Isolated Storage Encryption"

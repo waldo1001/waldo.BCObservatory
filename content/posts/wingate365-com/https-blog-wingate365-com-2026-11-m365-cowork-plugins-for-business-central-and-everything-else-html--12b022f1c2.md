@@ -21,7 +21,7 @@ review:
   at: "2026-11-30T00:46:13.401Z"
   flags: []
 generated:
-  at: "2026-11-30T00:15:18.424Z"
+  at: "2026-12-30T08:37:37.194Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -99,7 +99,7 @@ preview:
   image_h: null
   site_name: Wingate365
   favicon: https://blog.wingate365.com/favicon.svg
-  probed_at: "2026-11-30T00:39:02.258Z"
+  probed_at: "2026-12-30T08:56:58.699Z"
 ---
 
 # M365 Cowork Plugins for Business Central and Everything Else

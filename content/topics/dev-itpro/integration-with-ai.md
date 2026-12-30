@@ -12,7 +12,7 @@ review:
   at: "2026-12-06T00:54:52.153Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -317,8 +317,10 @@ links:
     - video/K8nFVw5M-Po
     - video/xB9kszf93hE
   posts:
+    - post/demiliani-com/12036
     - post/demiliani-com/13611
     - post/demiliani-com/13695
+    - post/demiliani-com/13840
     - post/demiliani-com/17940
     - post/olofsimren-com/3585
     - post/olofsimren-com/3630
@@ -338,7 +340,7 @@ coverage:
   learn: 56
   code: 3
   video: 4
-  blog: 5
+  blog: 7
   guideline: 0
 bc_forms:
   - 8350
@@ -384,8 +386,10 @@ For connecting outside tools, the Model Context Protocol pages describe the Busi
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#10205 Deprecate Text Completion API in AI SDK (work item 621038)](../../changes/bcapps/10205.md) (code change): "The Text Completion API in the Azure OpenAI AI module is marked obsolete"
+- [Why not start improving Business Central APIs definitions for supporting AI?](../../posts/demiliani-com/12036.md) (community post): "Business Central APIs lack AI-ready metadata that LLMs need to reliably call functions"
 - [From Chat Completions to Responses API: why Azure OpenAI’s new paradigm changes everything.](../../posts/demiliani-com/13611.md) (community post): "Business Central's System.AI namespace currently wraps Chat Completions and provides guardrails, telemetry, and managed resources"
 - [Why Customer’s AI project fail? The gap between hype and reality.](../../posts/demiliani-com/13695.md) (community post): "Successful AI agents need orchestration layers handling multiple integrations"
+- [Securely accessing an Azure OpenAI model from an Azure Logic Apps Standard AI agent using a Private Endpoint.](../../posts/demiliani-com/13840.md) (community post): "Securely accessing an Azure OpenAI model from an Azure Logic Apps Standard AI agent"
 - [Copilots & Agents for BC #9: The conference is over. The learning isn’t.](../../posts/demiliani-com/17940.md) (community post): "retrieval-augmented generation and Microsoft Agent Framework"
 - [Copilot Inventory Queries](../../posts/olofsimren-com/3585.md) (community post): "sends the user question plus JSON inventory data to an Azure OpenAI model"
 - [Copilot in Planning Parameter Worksheet](../../posts/olofsimren-com/3630.md) (community post): "uses Copilot powered by Azure OpenAI to suggest inventory planning parameters"

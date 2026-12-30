@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-17T00:11:31.754Z"
+  at: "2026-12-30T08:37:37.194Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 974d582e8056096fa994097e6f93822fc4534f11d85a1e8fab5d7d71a034115e
@@ -30,7 +30,6 @@ links:
   objects: []
   features:
     - feature/573329
-    - feature/576776
   topics: []
   localizations: []
   videos:
@@ -114,8 +113,6 @@ footprint:
   features:
     - id: feature/573329
       weight: 1
-    - id: feature/576776
-      weight: 1
 first_item: "2026-04-08"
 last_item: "2026-07-14"
 ---
@@ -152,7 +149,6 @@ Items per quarter, oldest first:
 
 ## Roadmap features it demonstrates
 
-- [Try Payables Agent for free without setting up email](../features/576776.md): Copilot and agents, generally available, GA 2026-07, 1 video
 - [Use conditional visibility in the updated Word add-in](../features/573329.md): Reporting and data analysis, generally available, GA 2026-10, 1 video
 
 ## Most recent

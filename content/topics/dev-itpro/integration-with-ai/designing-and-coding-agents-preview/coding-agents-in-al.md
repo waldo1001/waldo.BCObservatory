@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -98,6 +98,7 @@ links:
     - post/bertverbeek-nl/1290
     - post/demiliani-com/12644
     - post/demiliani-com/13814
+    - post/demiliani-com/17568
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-may-31-june-6-2026--8c97173165
     - post/katson-com/5614
     - post/kauffmann-nl/8436
@@ -206,7 +207,7 @@ coverage:
   learn: 8
   code: 0
   video: 4
-  blog: 7
+  blog: 8
   guideline: 0
 bc_forms: []
 member_hash: 69eac98ac3509b30b15900079714f9d3546b4ea11aac6d5b7228ce8677ee298c
@@ -353,6 +354,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Agents in Business Central – part 6 – The conclusion](../../../../posts/bertverbeek-nl/1290.md) (community post): "BC agents offer familiar ALM, easy multi-customer deployment via AppSource"
 - [Dynamics 365 Business Central: debugging agent sessions.](../../../../posts/demiliani-com/12644.md) (community post): "AL Language extension runtime 17.0 introduces debugging support for agent sessions in Business Central"
 - [Dynamics 365 Business Central: new model choice in Agent definition.](../../../../posts/demiliani-com/13814.md) (community post): "new Agent codeunit methods: SetModelId, SetModelIdToAuto, GetModelId"
+- [Giving an AI agent the keys to Business Central: practical security tips.](../../../../posts/demiliani-com/17568.md) (community post): "AI agents need their own application identity with narrow permissions built from the task backwards"
 - [Weekly Review: Business Central AL Development – May 31–June 6, 2026](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-may-31-june-6-2026--8c97173165.md) (community post): "AL APIs (SetModelId, GetModelId, etc.) for code-defined agents"
 - [Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It](../../../../posts/katson-com/5614.md) (community post): "Production agents require AL implementation for versioning and upgrades"
 - [Designing Agents for Business Central](../../../../posts/kauffmann-nl/8436.md) (community post): "Production agents require manual conversion to AL code"

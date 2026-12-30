@@ -12,7 +12,7 @@ review:
   at: "2026-12-22T00:52:55.119Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -430,6 +430,7 @@ links:
     - video/bnqxycPzbeI
     - video/GEuUFcgFZF0
     - video/giNi8WtCX_s
+    - video/N30HebR5nJk
     - video/oIoH3gxc0uk
     - video/Pt8LrNv_Lgc
     - video/QdWPlIV3Avk
@@ -475,6 +476,7 @@ links:
     - change/bcapps/14111
     - change/bcapps/14655
     - change/bcapps/14811
+    - change/bcapps/15413
     - change/bcapps/15428
     - change/bcapps/15429
     - change/bcapps/15510
@@ -499,7 +501,7 @@ children:
 coverage:
   learn: 63
   code: 109
-  video: 12
+  video: 13
   blog: 10
   guideline: 0
 bc_forms:
@@ -694,6 +696,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14111 Slice 636866: [Subcontracting] Subcontracting Summary Factbox on Released Production Order Card](../../../changes/bcapps/14111.md) (code change): "New FactBox displays nine order-level indicators for subcontracting orders"
 - [#14655 Bug 654802: [Subcontracting] Changing worksheet vendor replaces the production location and leaves the routing subcontractor unchanged](../../../changes/bcapps/14655.md) (code change): "Preserves the production receiving location when changing the worksheet vendor"
 - [#14811 [main] Manufacturing – Changing Starting Date-Time on a Prod. Order Routing line fails with "The sum of setup, move and wait time exceeds the available time in the period" when Queue Time is set and Schedule Manually is enabled](../../../changes/bcapps/14811.md) (code change): "Changing Starting Date-Time on a Prod. Order Routing line"
+- [#15413 Slice 576196: Extend the Production Definition Wizard for subcontracting purchase lines](../../../changes/bcapps/15413.md) (code change): "manufacturing orders is extended to handle subcontracting purchase lines"
 - [#15428 [Manufacturing] Quantity field is now available in Production BOM lines](../../../changes/bcapps/15428.md) (code change): "Quantity field is now available in Production BOM lines"
 - [#15429 [Manufacturing] Line no. can be added to the page now.](../../../changes/bcapps/15429.md) (code change): "Line no. can be added to the page now"
 - [#15510 Bug 659213: [Subcontracting] Transfer order to subcontractor doesn't apply the SKU Flushing Method on Prod. Order Components](../../../changes/bcapps/15510.md) (code change): "Outbound subcontracting transfers now let location validation apply the destination SKU's flushing method to production order components"
@@ -710,7 +713,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Reopen Finished Production Orders](../../../posts/olofsimren-com/3545.md) (community post): "reopen finished production orders, converting them back to released status"
 - [Shop Floor and Warehouse Mobile for Business Central](../../../posts/olofsimren-com/3981.md) (community post): "enables real-time data capture directly on shop floors and in warehouses"
 - [Business Central Case Study: Scaling Specialty Chemical Manufacturing at EFC Gases & Advanced Materials](../../../posts/olofsimren-com/4044.md) (community post): "specialty chemical manufacturer moved from on-premises Dynamics NAV to Business Central"
-- [The New Subcontracting Functionality in Business Central Version 29](../../../posts/olofsimren-com/4067.md) (community post): "Subcontractors are still represented as vendors connected to work centers in production routings"
+- [The New Subcontracting Functionality in Business Central Version 29](../../../posts/olofsimren-com/4067.md) (community post): "manufacturers have worked around for years. This provides a complete"
 - [Business Central 2025 wave 1 (BC26): Experience improved usability in manufacturing](../../../posts/yzhums-com/63708.md) (community post): "bulk status changes for production orders, new fields and FactBoxes"
 - [Dynamics 365 Business Central Blog Series: Adding Barcodes](../../../posts/yzhums-com/65570.md) (community post): "printing barcodes from production orders work without customization"
 - [Business Central 2026 release wave 1 (BC28): Add the Description 2 field to various pages to gain more insight (planning, routing, production order creation, and related processes)](../../../posts/yzhums-com/71239.md) (community post): "Description 2 field is now available for personalization on multiple pages in Business Central 2026"
@@ -720,6 +723,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Value Chain Automation with Transfer Orders (2025 release wave 1)](../../../videos/bnqxycPzbeI.md) (video): "Emissions from Production and Assembly Orders; automatic emission updates"
 - [Manufacturing Foundations BOM (2026)](../../../videos/GEuUFcgFZF0.md) (video): "bill of materials; bom; production order; assembly; replenishment; components"
 - [What's New in Manufacturing: Streamline Product Design (2025 release wave 1)](../../../videos/giNi8WtCX_s.md) (video): "production bom; document attachments; bom versions; version comparison; subassembly display; bulk editing; version certification"
+- [Execution & Control Cost Control (2026)](../../../videos/N30HebR5nJk.md) (video): "manufacturing overhead; production variances; flushing methods"
 - [Execution & Control Flushing Methods (2026)](../../../videos/oIoH3gxc0uk.md) (video): "flushing methods; production orders; material consumption; routing link codes; forward flushing; backward flushing"
 - [Manufacturing Fundamentals Routing (2026)](../../../videos/Pt8LrNv_Lgc.md) (video): "routing; production order; serial operations; parallel operations; operational times"
 - [What's new in SCM: Subcontracting (2026 release wave 2)](../../../videos/QdWPlIV3Avk.md) (video): "production orders; routing; work in progress items"

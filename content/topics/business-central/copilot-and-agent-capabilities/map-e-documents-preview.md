@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:20.721Z"
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -42,6 +42,9 @@ links:
     - topic/business-central/copilot-and-agent-capabilities
   localizations: []
   videos:
+    - video/CoQH7Z-leVE
+    - video/D56EVy3JgHA
+    - video/S5Xw-b8YF-c
     - video/z1H6nQCEIeY
   posts: []
   guidelines: []
@@ -56,7 +59,7 @@ children: []
 coverage:
   learn: 2
   code: 0
-  video: 1
+  video: 4
   blog: 0
   guideline: 0
 bc_forms: []
@@ -98,6 +101,9 @@ Start with the how-to page to understand the workflow, then read the FAQ for the
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#12575 [Backport 29.x] E-Documents supported type direction configuration](../../../changes/bcapps/12575.md) (code change): "E-Documents app backport adds direction configuration for service-supported document types"
+- [E-invoice Matching with Copilot in Dynamics 365 Business Central (2024)](../../../videos/CoQH7Z-leVE.md) (video): "E-invoice Matching with Copilot; e-invoicing; invoice matching; copilot"
+- [What's New: Enhanced Purchase Order Matching with Copilot (2025 release wave 1)](../../../videos/D56EVy3JgHA.md) (video): "purchase order matching; copilot; automatic matching; Copilot Matching with LLM"
+- [What's New: APIs in E-Documents (2025 release wave 2)](../../../videos/S5Xw-b8YF-c.md) (video): "E-Documents APIs; E-Document Business Events; Create E-Document from External Sources"
 - [Introducing: E-Invoice Matching with Copilot (2024 release wave 1)](../../../videos/z1H6nQCEIeY.md) (video): "E-Invoice Matching with Copilot automatic 80% text similarity matching price validation control"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

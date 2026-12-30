@@ -1,0 +1,489 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15413,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15413",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-29T12:05:28Z",
+  "merge_commit_sha": "a51251f78fca6e6c718dd17e3da183633c5271de",
+  "author": "ChethanT",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Slice 576196: Extend the Production Definition Wizard for subcontracting purchase lines",
+  "body_hash": "2866ff58c984fba7a3257c4610624575058efee964dc9a83539c5e6ecd243834",
+  "fixes_issues": [],
+  "work_items": [
+    576196,
+    619329
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/General/SubcontractingManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 90,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcProdOrderRtngExt.Codeunit.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcProdOrderRtngLineExt.TableExt.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Permissions/SubcontractObjs.PermissionSet.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Prod Order Creation Wizard/Refactoring/SubcProdDefSubscriber.Codeunit.al",
+      "status": "added",
+      "additions": 563,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Prod Order Creation Wizard/Refactoring/SubcTempBOMLineExt.PageExt.al",
+      "status": "added",
+      "additions": 64,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Prod Order Creation Wizard/Refactoring/SubcTempProdOrdRtngListExt.PageExt.al",
+      "status": "added",
+      "additions": 32,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Prod Order Creation Wizard/Refactoring/SubcTempProdOrderCompExt.PageExt.al",
+      "status": "added",
+      "additions": 119,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcCalculateSubcontracts.Report.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPOSubform.PageExt.al",
+      "status": "modified",
+      "additions": 15,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPriceManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 86,
+      "deletions": 33,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPurchaseLine.TableExt.al",
+      "status": "modified",
+      "additions": 28,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPurchaseLineExt.Codeunit.al",
+      "status": "modified",
+      "additions": 42,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPurchaseOrderCreator.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Setup/SubcManufacturingSetup.PageExt.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Setup/SubcManufacturingSetup.TableExt.al",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Libraries/SubcCreateProdOrdWizLibrary.Codeunit.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 5,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Libraries/SubcProdOrderCheckLib.Codeunit.al",
+      "status": "modified",
+      "additions": 243,
+      "deletions": 5,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Libraries/SubcSetupLibrary.Codeunit.al",
+      "status": "modified",
+      "additions": 74,
+      "deletions": 5,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Libraries/SubcTSTWizComp.PageExt.al",
+      "status": "added",
+      "additions": 42,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Libraries/SubcTSTWizProdRtng.PageExt.al",
+      "status": "added",
+      "additions": 30,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcLocationHandlerTest.Codeunit.al",
+      "status": "modified",
+      "additions": 90,
+      "deletions": 1,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcPurchSubcontTest.Codeunit.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcSubcontractingSyncTest.Codeunit.al",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 3,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcSubcontractingTest.Codeunit.al",
+      "status": "modified",
+      "additions": 106,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcSubcontractingUITest.Codeunit.al",
+      "status": "modified",
+      "additions": 305,
+      "deletions": 2,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcWIPAvailWarnTest.Codeunit.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 6,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcWIPTransCreateTest.Codeunit.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 8,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcWizBOMRtngTest.Codeunit.al",
+      "status": "added",
+      "additions": 458,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcWizChangeTest.Codeunit.al",
+      "status": "added",
+      "additions": 1407,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcWizConfigTest.Codeunit.al",
+      "status": "added",
+      "additions": 1054,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcWizGeneralTest.Codeunit.al",
+      "status": "added",
+      "additions": 2315,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcWizSaveTest.Codeunit.al",
+      "status": "added",
+      "additions": 755,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcWizSourceTest.Codeunit.al",
+      "status": "added",
+      "additions": 389,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/Test/Tests/SubcWizVariantTest.Codeunit.al",
+      "status": "added",
+      "additions": 1155,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Wizard/TempProdOrdRtngList.Page.al",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Wizard/TempProdOrderCompList.Page.al",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/app.json",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "other"
+    }
+  ],
+  "totals": {
+    "files": 38,
+    "additions": 9520,
+    "deletions": 79,
+    "al": 18
+  },
+  "join": {
+    "major": "30",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
+    "objects": [
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/General/SubcontractingManagement.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20505",
+        "type": "codeunit",
+        "id": 20505,
+        "name": "Subcontracting Management",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20505"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcProdOrderRtngExt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20520",
+        "type": "codeunit",
+        "id": 20520,
+        "name": "Subc. Prod. Order Rtng. Ext.",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20520"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcProdOrderRtngLineExt.TableExt.al",
+        "status": "modified",
+        "key": "tableextension/20506",
+        "type": "tableextension",
+        "id": 20506,
+        "name": "Subc. ProdOrderRtngLine Ext.",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "tableextension/20506"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Permissions/SubcontractObjs.PermissionSet.al",
+        "status": "modified",
+        "key": "permissionset/20501",
+        "type": "permissionset",
+        "id": 20501,
+        "name": "Subcontract. - Objs",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "permissionset/20501"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcCalculateSubcontracts.Report.al",
+        "status": "modified",
+        "key": "report/20505",
+        "type": "report",
+        "id": 20505,
+        "name": "Subc. Calculate Subcontracts",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "report/20505"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPOSubform.PageExt.al",
+        "status": "modified",
+        "key": "pageextension/20524",
+        "type": "pageextension",
+        "id": 20524,
+        "name": "Subc. PO Subform",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "pageextension/20524"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPriceManagement.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20508",
+        "type": "codeunit",
+        "id": 20508,
+        "name": "Subc. Price Management",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20508"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPurchaseLine.TableExt.al",
+        "status": "modified",
+        "key": "tableextension/20512",
+        "type": "tableextension",
+        "id": 20512,
+        "name": "Subc. Purchase Line",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "tableextension/20512"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPurchaseLineExt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20534",
+        "type": "codeunit",
+        "id": 20534,
+        "name": "Subc. Purchase Line Ext",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20534"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPurchaseOrderCreator.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20557",
+        "type": "codeunit",
+        "id": 20557,
+        "name": "Subc. Purchase Order Creator",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20557"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Setup/SubcManufacturingSetup.PageExt.al",
+        "status": "modified",
+        "key": "pageextension/20542",
+        "type": "pageextension",
+        "id": 20542,
+        "name": "Subc. Manufacturing Setup",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "pageextension/20542"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Setup/SubcManufacturingSetup.TableExt.al",
+        "status": "modified",
+        "key": "tableextension/20501",
+        "type": "tableextension",
+        "id": 20501,
+        "name": "Subc. Manufacturing Setup",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "tableextension/20501"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Wizard/TempProdOrdRtngList.Page.al",
+        "status": "modified",
+        "key": "page/99001020",
+        "type": "page",
+        "id": 99001020,
+        "name": "Temp Prod. Ord. Rtng List",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/99001020"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Wizard/TempProdOrderCompList.Page.al",
+        "status": "modified",
+        "key": "page/99001019",
+        "type": "page",
+        "id": 99001019,
+        "name": "Temp Prod. Order Comp. List",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/99001019"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Prod Order Creation Wizard/Refactoring/SubcProdDefSubscriber.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Prod Order Creation Wizard/Refactoring/SubcTempBOMLineExt.PageExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Prod Order Creation Wizard/Refactoring/SubcTempProdOrdRtngListExt.PageExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Prod Order Creation Wizard/Refactoring/SubcTempProdOrderCompExt.PageExt.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "manufacturing"
+  ],
+  "apps": [
+    "Base Application",
+    "Subcontracting"
+  ]
+}

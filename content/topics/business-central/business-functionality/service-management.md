@@ -12,7 +12,7 @@ review:
   at: "2026-11-29T00:47:14.563Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -348,6 +348,7 @@ links:
   videos:
     - video/7v0jxCl_WR8
     - video/N8Unj6WLB6U
+    - video/PeI-Jv4KVn8
     - video/pEXl-POet_4
     - video/WvG4EOHQuiw
   posts:
@@ -373,7 +374,7 @@ children:
 coverage:
   learn: 56
   code: 35
-  video: 4
+  video: 5
   blog: 1
   guideline: 0
 bc_forms:
@@ -465,6 +466,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 1 (BC28): Filter receipt and shipment lines to quickly find documents you want to invoice (New filters on the Get Receipt Lines, Get Shipment Lines, and Get Service Shipment Lines pages)](../../../posts/yzhums-com/71648.md) (community post): "Get Service Shipment Lines pages to help users quickly locate"
 - [What's New: Service Management Demo Data (2023 release wave 2)](../../../videos/7v0jxCl_WR8.md) (video): "Service Management Model in Contoso Demo Tool; Simplified Configuration Pages"
 - [What's New: Service Management (2024 release wave 1)](../../../videos/N8Unj6WLB6U.md) (video): "Service quote; service order; service contract; service items; invoicing policy"
+- [Copilot Managing Maintenance Intake by Zig](../../../videos/PeI-Jv4KVn8.md) (video): "maintenance intake; copilot; natural language; image analysis; maintenance request"
 - [What's New: Project and Service Management (2024 release wave 1)](../../../videos/pEXl-POet_4.md) (video): "service archiving; service filing; service contract filing improvements"
 - [What's New: Field Service Integration to Service Management (2024 release wave 2)](../../../videos/WvG4EOHQuiw.md) (video): "Field Service Integration to Service Management; Integration Type Selection"
 

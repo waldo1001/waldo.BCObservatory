@@ -12,7 +12,7 @@ review:
   at: "2026-11-28T01:08:02.450Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -727,11 +727,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 2 (BC29): Set up vendor-specific number series for self-billing invoices](../../../posts/yzhums-com/76268.md) (community post): "vendor-specific number series for self-billed purchase invoices"
 - [Allow Over Receipts of Products](../../../videos/8C9JmtHdExM.md) (video): "over receipt codes; over receipt code tolerance percentages; Item-level over receipt codes"
 - [Introducing: Self-Billing Invoices (2026 release wave 1)](../../../videos/8VRtBLNAOiI.md) (video): "Self-billing; purchase invoice; vendor setup; invoicing process; number series"
-- [What's New: Enhanced Purchase Order Matching with Copilot (2025 release wave 1)](../../../videos/D56EVy3JgHA.md) (video): "purchase order matching; copilot; automatic matching"
+- [What's New: Enhanced Purchase Order Matching with Copilot (2025 release wave 1)](../../../videos/D56EVy3JgHA.md) (video): "purchase order matching; item references; invoice lines; matching rules"
 - [What's Cooking in Business Central: Edit Purchase Order Emails before Sending them to your Supplier](../../../videos/DvZd6y69sWk.md) (video): "Edit purchase order emails before sending them to your Supplier"
 - [What's New: Matching Purchase Invoices to Order and Receipt Lines (2026 release wave 1)](../../../videos/kDiDMPEaU0E.md) (video): "Match invoice line to multiple order lines; Match invoice to partial"
 - [What's New: Supply Chain Management - overview (2026 release wave 1)](../../../videos/sqjb_gsXqM8.md) (video): "Drop Shipment Process Enhancements"
-- [Interfrucht GmbH](../../../videos/WjF_sESaIPo.md) (video): "purchase order creation; vendor management; automated"
+- [Interfrucht GmbH](../../../videos/WjF_sESaIPo.md) (video): "purchase order creation; mailbox monitoring; document extraction"
 
 ## Business Central pages and reports
 

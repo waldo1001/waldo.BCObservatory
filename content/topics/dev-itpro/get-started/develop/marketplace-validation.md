@@ -6,12 +6,12 @@ summary: Marketplace validation covers what Business Central apps need before an
 tier: official
 language: en
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-30T09:03:58.896Z"
   flags: []
 generated:
-  at: "2026-12-03T01:09:30.345Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -161,7 +161,7 @@ narrative: generated
 
 > Marketplace validation covers what Business Central apps need before and during Microsoft Marketplace publishing. It answers questions on technical validation, the technical checklist, marketing validation rules, and best practices for landing pages and videos.
 
-Path: [Get started](../../get-started.md) > [Develop](../develop.md) > Marketplace validation · tier official · system none · narrative **unreviewed** (model text not yet checked)
+Path: [Get started](../../get-started.md) > [Develop](../develop.md) > Marketplace validation · tier official · system none · narrative reviewed (checked by Opus)
 
 ## Overview
 

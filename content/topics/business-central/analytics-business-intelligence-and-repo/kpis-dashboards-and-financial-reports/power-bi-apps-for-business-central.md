@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.017Z"
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -100,6 +100,7 @@ links:
     - video/VEVo5LgCGfw
   posts:
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-may-31-june-6-2026--8c97173165
+    - post/thinkaboutit-be/7226
     - post/thinkaboutit-be/7943
     - post/yzhums-com/68178
   guidelines: []
@@ -114,7 +115,7 @@ coverage:
   learn: 8
   code: 1
   video: 7
-  blog: 3
+  blog: 4
   guideline: 0
 bc_forms:
   - 36951
@@ -165,6 +166,7 @@ Start with the install page, then pick a calendar type that matches how your com
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Weekly Review: Business Central AL Development – May 31–June 6, 2026](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-may-31-june-6-2026--8c97173165.md) (community post): "Standard BC Power BI reports are now distributed via template apps"
+- [How to Install and Configure Power BI Monitor for Business Central](../../../../posts/thinkaboutit-be/7226.md) (community post): "Power BI Monitor extension enables Business Central users to manage Power BI resources"
 - [Quick Tip: How Can You Download the Standard Business Central Power BI Reports?](../../../../posts/thinkaboutit-be/7943.md) (community post): "Standard Power BI reports for Business Central are available through official Microsoft Power BI template apps"
 - [Business Central 2025 wave 2 (BC27): Access open-sourced Power BI apps](../../../../posts/yzhums-com/68178.md) (community post): "open-sources Power BI apps for sales, purchasing, and projects"
 - [What's New: Power BI for Projects and Inventory (2025 release wave 2)](../../../../videos/6lUli23t3fU.md) (video): "Project Power BI App Open Source; Project Profitability Analysis"

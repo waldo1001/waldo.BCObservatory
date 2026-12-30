@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.783Z"
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -309,6 +309,7 @@ links:
   localizations: []
   videos:
     - video/-SGaVGOkiF0
+    - video/CoQH7Z-leVE
   posts:
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2182793503205531345--62a5e86030
     - post/thinkaboutit-be/7496
@@ -351,7 +352,7 @@ children:
 coverage:
   learn: 25
   code: 94
-  video: 1
+  video: 2
   blog: 5
   guideline: 0
 bc_forms:
@@ -556,6 +557,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 1 (BC28): Calculate withholding taxes for vendors (Withholding Tax)](../../../../posts/yzhums-com/71463.md) (community post): "automatically calculates and withholds taxes from vendor payments"
 - [Business Central 2026 release wave 2 (BC29): Set up vendor-specific number series for self-billing invoices](../../../../posts/yzhums-com/76268.md) (community post): "Organizations can now define and assign dedicated numbering sequences per vendor"
 - [Introducing Payment Times Analysis in Business Central (2023 release wave 2)](../../../../videos/-SGaVGOkiF0.md) (video): "vendor payments; payment practices; due dates"
+- [E-invoice Matching with Copilot in Dynamics 365 Business Central (2024)](../../../../videos/CoQH7Z-leVE.md) (video): "vendor management; tolerance levels; discrepancies"
 
 ## Business Central pages and reports
 

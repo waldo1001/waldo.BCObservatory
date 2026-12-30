@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:28:14.151Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -55,6 +55,7 @@ links:
     - post/freddysblog/https-freddysblog-com-2026-08-06-accessing-fkh-containers-using-a-terminal--97f2673eb6
     - post/olofsimren-com/3653
     - post/waldo-be/318581
+    - post/wingate365-com/https-blog-wingate365-com-2026-04-trying-out-github-copilot-agent-for-html--9cac8e5838
   guidelines: []
   changes:
     - change/bcapps/12947
@@ -70,7 +71,7 @@ coverage:
   learn: 3
   code: 0
   video: 0
-  blog: 4
+  blog: 5
   guideline: 0
 bc_forms: []
 member_hash: 65eebd9af81fd595dc18bdf793e4c9ef9821938e8715db9823a8cfbad8615fa7
@@ -118,5 +119,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Accessing Fkh containers using a terminal](../../../../posts/freddysblog/https-freddysblog-com-2026-08-06-accessing-fkh-containers-using-a-terminal--97f2673eb6.md) (community post): "Fkh provides secure, just-in-time terminal access to Business Central containers"
 - [Business Central Configuration Audit using Vibe Coding](../../../../posts/olofsimren-com/3653.md) (community post): "AI agent generated over 5400 lines of code in basic structures"
 - [BC Telemetry Buddy .. now with (community) knowledge](../../../../posts/waldo-be/318581.md) (community post): "BC Telemetry Buddy now includes a two-layer knowledge base that shares telemetry troubleshooting patterns"
+- [Trying out GitHub Copilot Agent for a Functional Task?](../../../../posts/wingate365-com/https-blog-wingate365-com-2026-04-trying-out-github-copilot-agent-for-html--9cac8e5838.md) (community post): "GitHub Copilot Agent can validate large numbers of CSV schema files"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

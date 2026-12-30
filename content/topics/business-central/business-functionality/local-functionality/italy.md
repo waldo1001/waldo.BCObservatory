@@ -12,7 +12,7 @@ review:
   at: "2026-10-29T21:38:16.951Z"
   flags: []
 generated:
-  at: "2026-10-29T21:38:16.952Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -229,7 +229,8 @@ links:
     - topic/business-central/business-functionality/local-functionality/italy/fixed-assets
     - topic/business-central/business-functionality/local-functionality/italy/general
   localizations: []
-  videos: []
+  videos:
+    - video/nb_a42dmSqE
   posts: []
   guidelines: []
 learn_toc_path:
@@ -249,7 +250,7 @@ children:
 coverage:
   learn: 28
   code: 0
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -355,6 +356,12 @@ General covers company information setup with the Italian fiscal fields, Intrast
 ## More Learn pages
 
 - [Italy Local Functionality in Business Central](https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Italy/italy-local-functionality): Explore Italian functionality in Business Central for VAT, withholding tax, bank payments, fiscal inventory valuation, fixed assets, and subcontracting.
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [What's new in SCM: Migrate Italian Subcontracting (2026 release wave 2)](../../../../videos/nb_a42dmSqE.md) (video): "Italian subcontracting migration app; work in progress item migration"
 
 ## Business Central pages and reports
 

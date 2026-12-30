@@ -2,12 +2,12 @@
   "hub_id": "topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions/business-central-2022-release-wave-1",
   "input_hash": "162ed39dff7ae5ababa8044f9b6920a1727074e0f70368ba0dfbd6646b8d5c5f",
   "summary": "Upgrade guidance for on-premises Business Central 2022 release wave 1 (version 20). It covers technical upgrades from versions 14 to 19, C/AL to AL conversion, installing a version 20 update, moving tables between extensions, and upgrading permissions and reports. It also covers the compatibility matrix and the India data migration toolkit.",
-  "overview": "This section explains how to get an on-premises Business Central installation to version 20 (2022 release wave 1), or how to apply a cumulative update to it. The entry page, \"Upgrade to Business Central 2022 Wave 1\", describes the paths: a technical upgrade, or application refactoring to the system application.\n\nThe path depends on the source version. Versions 15 to 19 follow a database conversion, extension publishing and recompilation, tenant synchronization and data upgrade, with PowerShell cmdlets. Version 14 needs a C/AL to AL step. Separate pages cover an unmodified C/AL application and a customized one. The customized path uses the Txt2Al tool, DestinationAppsForMigration and migration.json. Supporting pages cover upgrading reports for platform rendering and upgrading permission sets to AL objects.\n\nStart with the entry page and the compatibility matrix to confirm your path. Then use the page for your source version. The table and field migration pages (up and down the dependency graph) apply when you move data between extensions. The India toolkit page covers a separate migration from Dynamics NAV 2016.",
+  "overview": "This section explains how to get an on-premises Business Central installation to version 20 (2022 release wave 1), or how to apply a cumulative update to it. The entry page, \"Upgrade to Business Central 2022 Wave 1\", describes the paths: a technical upgrade, or application refactoring to the system application.\n\nThe path depends on the source version. Versions 15 to 19 follow a database conversion, extension publishing and recompilation, tenant synchronization and data upgrade, with PowerShell cmdlets. Version 14 needs a C/AL to AL step. Separate pages cover an unmodified C/AL application and a customized one. The customized path uses the Txt2Al tool, DestinationAppsForMigration and migration.json. Supporting pages cover upgrading reports for platform rendering and upgrading permission sets to AL objects.\n\nStart with the entry page and the compatibility matrix to confirm your path. Then use the page for your source version. The table and field migration pages (up and down the dependency graph) apply when you move data between extensions. The India toolkit page covers a separate migration from Dynamics NAV 2016 India to Business Central 2021 release wave 2. It covers localization data but not customizations.",
   "key_points": [
     "The compatibility matrix lists supported upgrade paths between versions 14 and 29. Version 24 or earlier cannot upgrade directly to version 26 or later.",
-    "Technical upgrade to version 20 is supported from versions 17, 18 and 19. It covers database conversion, extension recompilation, tenant synchronization and data encryption management.",
+    "The Technical Upgrade to Version 20 page covers upgrades from versions 17, 18 or 19. It covers database conversion, report changes for platform rendering, extension recompilation, tenant synchronization and data encryption management.",
     "Versions 15 to 19 have a PowerShell-based upgrade covering database conversion, extension publishing, tenant mounting and synchronization, data upgrade and permission set installation.",
-    "Version 14 upgrades convert C/AL to AL with Txt2Al. The customized path uses DestinationAppsForMigration and migration.json for two-phase table migration. The unmodified path replaces the C/AL base application with the Microsoft System and Base Application extensions.",
+    "Customized version 14 C/AL solutions are converted to AL with Txt2Al, and the upgrade uses DestinationAppsForMigration and migration.json for two-phase table migration. An unmodified C/AL application instead replaces the C/AL base application with the Microsoft System and Base Application extensions.",
     "Reports from version 20 use platform rendering. Applications with Word and custom report layouts need a migration path, and report events change.",
     "Permissions move from legacy data-based permissions to AL object-based Permission Set and Permission Set Extension objects.",
     "Moving tables and fields between extensions uses migration.json. Moving down the dependency graph is direct. Moving up needs a two-stage process with a transition extension.",
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.028446000000000003
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-30T09:04:08.826Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 2 implied that technical upgrade to version 20 is supported only from versions 17, 18 and 19. The hub also has paths from version 14 and from versions 15 to 19. That point now describes the specific page and adds its report changes for platform rendering.",
+      "Key point 4 said all version 14 upgrades use Txt2Al. The sources tie Txt2Al only to customized C/AL solutions. The unmodified path replaces the C/AL base application with the Microsoft System and Base Application extensions.",
+      "The overview did not say that the India toolkit targets Business Central 2021 release wave 2, not version 20, or that it does not cover customizations. Both details are now added."
+    ],
+    "input_hash": "162ed39dff7ae5ababa8044f9b6920a1727074e0f70368ba0dfbd6646b8d5c5f",
+    "cost_usd": 0.09498799999999999
   }
 }

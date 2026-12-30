@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -136,6 +136,7 @@ links:
     - change/bcapps/14991
     - change/bcapps/15158
     - change/bcapps/15197
+    - change/bcapps/15413
     - change/bcapps/15510
     - change/bcapps/8643
     - change/bcapps/8747
@@ -286,6 +287,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14991 [29.x]-Bug 660833 [Subcontracting] Create Return reports nothing to return when an open return order exists](../../../../changes/bcapps/14991.md) (code change): "Create Return previously reported nothing to return if an open return order already existed"
 - [#15158 [29.x][Subcontracting] Cannot delete an unposted receipt invoice while WIP remains at the subcontractor](../../../../changes/bcapps/15158.md) (code change): "Cannot delete an unposted receipt invoice while WIP remains"
 - [#15197 Expose subcontractor lookup event to extensions](../../../../changes/bcapps/15197.md) (code change): "Expose subcontractor lookup event to extensions"
+- [#15413 Slice 576196: Extend the Production Definition Wizard for subcontracting purchase lines](../../../../changes/bcapps/15413.md) (code change): "Production Definition Wizard for subcontracting purchase lines"
 - [#15510 Bug 659213: [Subcontracting] Transfer order to subcontractor doesn't apply the SKU Flushing Method on Prod. Order Components](../../../../changes/bcapps/15510.md) (code change): "Transfer order to subcontractor doesn't apply the SKU Flushing Method on Prod. Order Components"
 - [#8643 Fix Subcontracting feature flag handler ObsoleteReason](../../../../changes/bcapps/8643.md) (code change): "The Subcontracting feature flag handler's obsolete messages are clarified"
 - [#8747 [Subcontracting] Disable "WIP Item Transfer" for Machine Center](../../../../changes/bcapps/8747.md) (code change): "Transfer WIP Item field on routing lines is now restricted"
@@ -313,7 +315,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9892 [main] Bug 644283: Renumber Subcontracting app object ids as it clashes with partner range](../../../../changes/bcapps/9892.md) (code change): "Subcontracting app object IDs renumbered to avoid clashing"
 - [The New Subcontracting Functionality in Business Central Version 29](../../../../posts/olofsimren-com/4067.md) (community post): "comprehensive subcontracting enhancements delivered through a Microsoft extension"
 - [What's New in Manufacturing: Costing (2025 release wave 1)](../../../../videos/DHODFt_jVO4.md) (video): "subcontracting. Shows: Production bill of material and routing on stock keeping unit"
-- [What's new in SCM: Migrate Italian Subcontracting (2026 release wave 2)](../../../../videos/nb_a42dmSqE.md) (video): "New global subcontracting app; Italian subcontracting migration app"
+- [What's new in SCM: Migrate Italian Subcontracting (2026 release wave 2)](../../../../videos/nb_a42dmSqE.md) (video): "subcontracting; migration; italian localization; work in progress"
 - [What's new in SCM: Subcontracting (2026 release wave 2)](../../../../videos/QdWPlIV3Avk.md) (video): "Subcontracting extension; Component supply method; Vendor location tracking"
 - [What's new in SCM: Overview (2026 release wave 2)](../../../../videos/WACQbAEVOJg.md) (video): "subcontracting; production orders; planning worksheet; direct transfers; transfer routes"
 

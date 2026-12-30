@@ -14940,6 +14940,21 @@
         }
       ]
     },
+    "change/bcapps/15413": {
+      "kind": "change",
+      "hash": "ab153ec3b809bd92bb1e58ab82075a30cbd3c6fb94a2a1b8739786bdee27bb10",
+      "at": "2026-12-30T09:02:29.829Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-order",
+          "reason": "Covers order subcontracting and purchase order creation from production orders"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-setup-configurator",
+          "reason": "Documents production definition wizard setup for subcontracting purchase orders"
+        }
+      ]
+    },
     "change/bcapps/15416": {
       "kind": "change",
       "hash": "9e9d5d516019535c2a8eef5b6393ec1fc07904db359bf5fbbab97b1ec50b46e3",
@@ -22486,6 +22501,17 @@
         }
       ]
     },
+    "object/codeunit/133382": {
+      "kind": "object",
+      "hash": "cfd90d1398f37f9106e48f1c1abafdb4ce279d2113b637892f48dfe74687d61e",
+      "at": "2026-12-30T09:02:29.829Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
+          "reason": "Documents Payables Agent setup and configuration including document processing workflows"
+        }
+      ]
+    },
     "object/codeunit/1339": {
       "kind": "object",
       "hash": "2be59464325eb5a6857fe6a35a9cc01b2b19abc86d599caeb36b68758191ad60",
@@ -22604,6 +22630,61 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/fa-depreciation-methods",
           "reason": "Documents depreciation methods and setup for fixed assets, relevant to FI depreciation configuration."
+        }
+      ]
+    },
+    "object/codeunit/13518-fi": {
+      "kind": "object",
+      "hash": "86f3c8d6e743d6e77179ef11cf21b238703cb68a7b2c207df0bb16427f365b66",
+      "at": "2026-12-30T09:02:29.829Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/ui-extensions-core-localization-pack-cz",
+          "reason": "Czech localization core features for finance and accounting compliance"
+        }
+      ]
+    },
+    "object/codeunit/13519-fi": {
+      "kind": "object",
+      "hash": "066aef00c85c19a94e49848e7e44cf8459a9a7d7b8ae601c168a2d3e9e3af6ca",
+      "at": "2026-12-30T09:02:29.829Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-powerbi-general-ledger-entries",
+          "reason": "General Ledger Entries Power BI report for transaction tracking and analysis"
+        }
+      ]
+    },
+    "object/codeunit/13521-fi": {
+      "kind": "object",
+      "hash": "8948df58f9a71c2907cf144c956b8d804291d2b91160f920c611cf8e9efb0120",
+      "at": "2026-12-30T09:02:29.829Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/ad-hoc-analysis-finance",
+          "reason": "Ad-hoc analysis of general ledger data and finance transaction details"
+        }
+      ]
+    },
+    "object/codeunit/13522-fi": {
+      "kind": "object",
+      "hash": "a38cd6118955888a7395e883a7de0396c870b573629d6775188ebec30912045f",
+      "at": "2026-12-30T09:02:29.829Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/ui-extensions-core-localization-pack-cz",
+          "reason": "Czech localization core features and upgrade handling"
+        }
+      ]
+    },
+    "object/codeunit/13523-fi": {
+      "kind": "object",
+      "hash": "78b80f914041a9c85860a7d871eeebcd65c3e2d0cf1b59df6b1bc6f3bdde5673",
+      "at": "2026-12-30T09:02:29.829Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/ui-extensions-core-localization-pack-cz",
+          "reason": "Czech localization upgrade tags and version management"
         }
       ]
     },
@@ -23342,6 +23423,17 @@
         }
       ]
     },
+    "object/codeunit/179": {
+      "kind": "object",
+      "hash": "3ccb01805e81b037bd17d4a2d2afa1d9a0db27dba28ad24553efe08bcdb360f1",
+      "at": "2026-12-30T09:02:29.829Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-onafterdocumentprintready-event",
+          "reason": "OnAfterDocumentPrintReady event for document printing functionality"
+        }
+      ]
+    },
     "object/codeunit/18": {
       "kind": "object",
       "hash": "3b41b2a12f48889dfa8791b98637ccc529b18e7f4572106a7d1af313437b0d4e",
@@ -23495,12 +23587,12 @@
     },
     "object/codeunit/1818": {
       "kind": "object",
-      "hash": "6cdc62f76bc27c6c7790ddf87055bfa7b9ed4fe5abf19143730878c496001578",
-      "at": "2026-11-30T14:57:34.582Z",
+      "hash": "cf6a0a1a0b27b4ce9ee9592222eb75d71b2c975cbe842c35518d9feeeff110ec",
+      "at": "2026-12-30T09:02:29.946Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-set-up-an-environment",
-          "reason": "Documents System Application module development and environment setup"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-new-module",
+          "reason": "Navigation bar subscriber in System Application module requires module structure setup documentation."
         }
       ]
     },
@@ -23545,23 +23637,18 @@
     },
     "object/codeunit/1831": {
       "kind": "object",
-      "hash": "f20113e5fe7eaa9bbe695619a1a18876c0b48da008b55a316446ff575ca60aa6",
-      "at": "2026-11-30T14:57:34.582Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-data-upgrade",
-          "reason": "Documents running data upgrade during cloud migration from QuickBooks"
-        }
-      ]
+      "hash": "336ce93d7f61e7445a215df22bcb697c964733e2185d380764c5c5933e6fbafc",
+      "at": "2026-12-30T09:02:29.946Z",
+      "picks": []
     },
     "object/codeunit/18318-in": {
       "kind": "object",
-      "hash": "46d2311e00b9aa9464c29d49ad418a445e186801fb1b915439d9f6fb8defc04a",
-      "at": "2026-10-28T10:52:24.344Z",
+      "hash": "56b0e7512d4bbd69a6377ac83e5b144c488dd2cfc962fe1a65fae519da2d4f17",
+      "at": "2026-12-30T09:02:29.946Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/India/GST-Settelement",
-          "reason": "Documents GST settlement process for discharging tax liability."
+          "reason": "GST Settlement codeunit for India implements GST settlement process and tax liability discharge."
         }
       ]
     },
@@ -23672,12 +23759,12 @@
     },
     "object/codeunit/1867-dk": {
       "kind": "object",
-      "hash": "d8b304fa47aaaa7b27033c3e8e7dc15b412a6fbd26005a9a094309739b424345",
-      "at": "2026-11-30T14:57:35.221Z",
+      "hash": "a6a7059a1a6cd172f20c67f2e16cf8444c3d9a019ee45013a451168badff7ed7",
+      "at": "2026-12-30T09:02:29.946Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-migration-json-file",
-          "reason": "Migrates C5 items using migration.json file for data transformation between extensions"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-create-data-migration-app",
+          "reason": "C5 Item Migrator implements data migration from C5 using migration facades framework."
         }
       ]
     },
@@ -23692,6 +23779,17 @@
         }
       ]
     },
+    "object/codeunit/18695-in": {
+      "kind": "object",
+      "hash": "0dee6e738c6f3a1b19ec0ef008fc5279faec2e1e49e14e9696e0badd1d3f2605",
+      "at": "2026-12-30T09:02:29.946Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/India/GST-TDS-and-GST-on-Purchase",
+          "reason": "TDS Stats Management handles Tax Deducted at Source calculations on purchase transactions."
+        }
+      ]
+    },
     "object/codeunit/18716-in": {
       "kind": "object",
       "hash": "370affabd7d6fef1da842cc3b3e97b0969e88649cd525197e5c4156a1e4e211a",
@@ -23700,6 +23798,17 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/India/TDS-Transactions",
           "reason": "Documents TDS calculation on purchase and payment transactions that subscribers would implement"
+        }
+      ]
+    },
+    "object/codeunit/18719-in": {
+      "kind": "object",
+      "hash": "7903d9c648ff9afa5d8998ece718ec9fcc7156ac7dea8d8a19c5496f5a376244",
+      "at": "2026-12-30T09:02:29.946Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/India/TDS-Transactions",
+          "reason": "TDS Statistics codeunit calculates TDS on purchase orders, invoices, and payments in India."
         }
       ]
     },
@@ -23716,25 +23825,36 @@
     },
     "object/codeunit/1873-dk": {
       "kind": "object",
-      "hash": "b2c1b740142f76e2752fb6b139c095f3b735361e8c2f1bda95fabbffddf7184a",
-      "at": "2026-11-30T14:57:35.221Z",
+      "hash": "1bb7db3a44e39b2d4c965730ff42a7cf676778918379b0dc65667a3273875598",
+      "at": "2026-12-30T09:02:29.946Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/migration-data-upgrade",
-          "reason": "Runs data upgrade during cloud migration from C5 to Business Central online"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-create-data-migration-app",
+          "reason": "C5 Upgrade codeunit handles data upgrade during migration from C5 to Business Central."
+        }
+      ]
+    },
+    "object/codeunit/1876": {
+      "kind": "object",
+      "hash": "350624954539af64daac66f953147a5cf758742cc7668235debc5170be4d4eaa",
+      "at": "2026-12-30T09:02:29.946Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/deleted-objects-25w1",
+          "reason": "Business Setup Subscribers in Base Application manages deleted obsolete objects in v26 release."
         }
       ]
     },
     "object/codeunit/1883-es": {
       "kind": "object",
-      "hash": "7a3166ebea749e73d890ac4643ae069a9f51047150e8038e410c226888fe86ad",
-      "at": "2026-11-30T14:57:35.221Z",
+      "hash": "8aca4aecbe4426f982498e975966de619ce268d3bf1233b8ab528b274d19c276",
+      "at": "2026-12-30T09:02:29.872Z",
       "picks": []
     },
     "object/codeunit/1883-nl": {
       "kind": "object",
-      "hash": "e6520c12fffdb92adc89dab0a5b94d79cdf53b07e1e0280fb08a0af7f2e2bc7f",
-      "at": "2026-11-30T14:57:35.221Z",
+      "hash": "d7af703088364b80397ad84160ad659eab04b066f268258b1f83b8d3572f442d",
+      "at": "2026-12-30T09:02:29.872Z",
       "picks": []
     },
     "object/codeunit/1890": {
@@ -23776,33 +23896,29 @@
     },
     "object/codeunit/1915": {
       "kind": "object",
-      "hash": "31f30ae2826ba2bae99d73a27bde29b403d131442308fc184f7d271098a2cdc2",
-      "at": "2026-10-28T10:52:26.084Z",
+      "hash": "b87dbdcac575cfaf7f76b571edfe3874d076f34f14dc121cd5b061b8c1cd3e55",
+      "at": "2026-12-30T09:02:29.872Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/ui-extensions-quickbooks-data-migration",
-          "reason": "QuickBooks migration dashboard management relates to QB data migration extension"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/ui-extensions-data-replication",
+          "reason": "QuickBooks migration dashboard management for migrating to Business Central online"
         }
       ]
     },
     "object/codeunit/1921": {
       "kind": "object",
-      "hash": "975eb8448d252c2851a0acdbe3f49a1bd86dceee583386b0edf36bc651e2c2d0",
-      "at": "2026-11-30T14:57:37.827Z",
+      "hash": "b81c6816c7737bf0ed8f6a5a47d3effaa26f3faf6b51274ebd614a1e6eea85f1",
+      "at": "2026-12-30T09:02:29.872Z",
       "picks": []
     },
     "object/codeunit/1965": {
       "kind": "object",
-      "hash": "935ca2f0c7c7e30fec360294f8ee58195aa7dad29201304a0948a95612a41c65",
-      "at": "2026-11-30T14:57:37.827Z",
+      "hash": "23aee06e3cfdde97932b3091c646942835e423a662b0abb77f4f0e7e56610a83",
+      "at": "2026-12-30T09:02:29.872Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/early-preview/early-access-preview-environments",
-          "reason": "Early Access Preview Management controls early access preview environments for testing new features."
-        },
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/preview-environments",
-          "reason": "Early Access Preview Management enables major update testing through preview environments."
+          "reason": "Manages early access preview environment functionality and configuration"
         }
       ]
     },
@@ -23819,9 +23935,14 @@
     },
     "object/codeunit/20": {
       "kind": "object",
-      "hash": "142c854ae91969132c22a22494e8c6cedec0545366a17004d8cc9d1cf9549275",
-      "at": "2026-11-30T14:57:37.827Z",
-      "picks": []
+      "hash": "4ce0600791b2ad5341c1742bfb763cf6a75725e7a0768592a554917ec64196e6",
+      "at": "2026-12-30T09:02:29.872Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/France/how-to-view-ledger-reconciliations",
+          "reason": "Event handler for posting preview with ledger reconciliation support"
+        }
+      ]
     },
     "object/codeunit/20116": {
       "kind": "object",
@@ -23836,9 +23957,14 @@
     },
     "object/codeunit/2012": {
       "kind": "object",
-      "hash": "20cf5ae7fce472dc320a3e9ce957ffd5b28a2cb46cc3d36648da31b9fac59b18",
-      "at": "2026-11-30T14:57:37.827Z",
-      "picks": []
+      "hash": "37f32365f16d6ed78c8ba707d0567dc1b357affe2172bcda7f94697ce4894b15",
+      "at": "2026-12-30T09:02:29.872Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-blueprint",
+          "reason": "Entity text implementation in System Application module architecture"
+        }
+      ]
     },
     "object/codeunit/20165": {
       "kind": "object",
@@ -23885,12 +24011,27 @@
     },
     "object/codeunit/20301": {
       "kind": "object",
-      "hash": "9c4ac114030fed9eb2809eedc242dcb4ff963f1fd4095f31f375812ebfe87a5b",
-      "at": "2026-10-28T10:52:29.570Z",
+      "hash": "28c6e4e0d4f523b0b7932dd4dd19d9d63ea8cdf74597101aac7969190b8816c8",
+      "at": "2026-12-30T09:02:29.872Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/India/TaxEngine-003.1-Tax-Configuration",
-          "reason": "Describes use case configuration including tax document statistics and totals by tax type managed by this codeunit."
+          "reason": "Tax document statistics management in tax engine use case configuration"
+        }
+      ]
+    },
+    "object/codeunit/20343": {
+      "kind": "object",
+      "hash": "31d019d7980fbd9a7d481a20b6451662385ccb30d60b19050d2c80c6ce064261",
+      "at": "2026-12-30T09:02:30.756Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/India/TaxEngine-003-Tax-Configuration",
+          "reason": "Documents tax engine configuration including components and posting to G/L accounts that this codeunit manages."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/India/TaxEngine-001-Overview",
+          "reason": "Documents tax engine modules and configuration that this codeunit handles for tax posting and buffer management."
         }
       ]
     },
@@ -23981,12 +24122,12 @@
     },
     "object/codeunit/20406": {
       "kind": "object",
-      "hash": "394fae1bd56921feb90959bb2a91c4253f3702023abb45796441b593192ac03a",
-      "at": "2026-11-30T14:57:39.900Z",
+      "hash": "2ee93930a84a3dd73cb81ed083a9785f722bad6fddbfe77093c5f00a6dd23bb1",
+      "at": "2026-12-30T09:02:30.756Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/ui-security-groups",
-          "reason": "Documents permission management for user access control using security groups."
+          "reason": "Documents access control and permission management that this codeunit manages for quality management users."
         }
       ]
     },
@@ -24176,16 +24317,16 @@
     },
     "object/codeunit/20424": {
       "kind": "object",
-      "hash": "5e9be958e8bc0d666e63105427881f2b35f59339cbd1bc80f8d53d1fff4431e4",
-      "at": "2026-11-30T14:57:41.688Z",
+      "hash": "52fb4cf297200b5810bcccc14e3e860a7abd3764b1deb0bd1a8afe82ba97664e",
+      "at": "2026-12-30T09:02:30.756Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/qms-quality-workflows",
-          "reason": "Documents quality management workflows that automate responses to inspection events, matching this codeunit's workflow response…"
+          "reason": "Documents quality management workflows and automated responses that this codeunit executes for quality inspections."
         },
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-walkthrough-workflow-events-responses",
-          "reason": "Describes implementing workflow responses and registering objects through event subscribers, relevant to the OnExecuteWorkflowResponse…"
+          "reason": "Documents workflow events and responses implementation patterns relevant to this codeunit's workflow response execution."
         }
       ]
     },
@@ -24295,12 +24436,12 @@
     },
     "object/codeunit/20442": {
       "kind": "object",
-      "hash": "3ed3f704c3b14e5e592069cfeb3312b68938ef2d47198f60623608abc2d826c2",
-      "at": "2026-11-30T14:57:41.688Z",
+      "hash": "c7ec1e3ec3ce123aaa34df5df3ae033e6b64b9d54f3c9bb8faf0d4ce8ab02f64",
+      "at": "2026-12-30T09:02:30.756Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/qms-quality-workflows",
-          "reason": "Documents quality management workflows for inventory movement and disposition handling triggered by this codeunit's process disposition…"
+          "reason": "Documents quality management workflows and disposition moves that this codeunit automatically processes."
         }
       ]
     },
@@ -24406,27 +24547,27 @@
     },
     "object/codeunit/20454": {
       "kind": "object",
-      "hash": "f1904b0814f340fc631440e5f4dfe7ffdf7b674695bd436e3970e7d7a364383d",
-      "at": "2026-11-30T14:57:40.367Z",
+      "hash": "a4184b6a3b58cc2a35356c9f126c9cc89857a1d812dd57fbacd49909a20df837",
+      "at": "2026-12-30T09:02:30.756Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-integration-with-inventory",
-          "reason": "Documents item journal and warehouse journal posting for inventory and bin adjustments"
+          "reason": "Documents inventory integration with item and warehouse journal operations that this codeunit manages for quality dispositions."
         }
       ]
     },
     "object/codeunit/20455": {
       "kind": "object",
-      "hash": "a507e08353c083c864e5b84968c1ca4900863b1d42af0496fff7d75b9cf17913",
-      "at": "2026-11-30T14:57:41.211Z",
+      "hash": "d4f133ab5cb1805685d2c4a4b3f90515078ac5583484fda9a10aefbb35e907d1",
+      "at": "2026-12-30T09:02:30.756Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/qms-scheduled-test-creation",
-          "reason": "Documents scheduled quality inspections created via job queue entries for proactive quality management."
+          "reason": "Documents scheduled quality inspections created by job queue that this codeunit manages."
         },
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-job-queue",
-          "reason": "Documents job queue functionality and dispatcher codeunit handling for background task execution."
+          "reason": "Documents job queue functionality that this codeunit uses to schedule quality inspection generation."
         }
       ]
     },
@@ -24493,12 +24634,16 @@
     },
     "object/codeunit/20505": {
       "kind": "object",
-      "hash": "9f35874b23177caf28560f4de6f4629394d8b4f8a1760598b9c1d2da4ff23a9b",
-      "at": "2026-12-01T01:06:29.558Z",
+      "hash": "6be4d86b653b8631abaa59440c8157bed6e88697c41ddd0b8e8a827035f159b2",
+      "at": "2026-12-30T09:02:30.756Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-subcontract-manufacturing",
-          "reason": "Codeunit coordinates subcontracting workflows and vendor management."
+          "reason": "Documents subcontracting management and vendor operations that this codeunit handles."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-components",
+          "reason": "Documents component management in subcontracting that this codeunit processes."
         }
       ]
     },
@@ -24521,12 +24666,12 @@
     },
     "object/codeunit/20508": {
       "kind": "object",
-      "hash": "c477113a1fee3fe0bf56c2d617240f63589300d461925e10fd759b31aebf9cc2",
-      "at": "2026-11-30T14:57:41.211Z",
+      "hash": "9d280ec6f4418793c5f061f6d0d0c09072b15f6d7dac3dc2f29d467b35393221",
+      "at": "2026-12-30T09:02:30.756Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/contoso-coffee/manufacturing/subcontracting-pricing-item-charges",
-          "reason": "Documents setting up subcontractor prices and allocating costs for manufacturing operations."
+          "reason": "Documents subcontracting prices and cost management that this codeunit handles for price determination."
         }
       ]
     },
@@ -24637,12 +24782,12 @@
     },
     "object/codeunit/20520": {
       "kind": "object",
-      "hash": "e7cbb105b573804e881672bda9fcb04de4826fd33b870db69f7b9053f2d235a3",
-      "at": "2026-11-30T14:57:44.179Z",
+      "hash": "f9831b4639eef4de821c34bdb66532e26ea34ca06d4f960180885a08313cc3c5",
+      "at": "2026-12-30T09:02:29.752Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-subcontract-manufacturing",
-          "reason": "Manages production order routing extensions for subcontracting operations"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-order",
+          "reason": "Codeunit handles subcontracting production order routing extensions for purchase order creation."
         }
       ]
     },
@@ -24670,23 +24815,23 @@
     },
     "object/codeunit/20523": {
       "kind": "object",
-      "hash": "004906ba40a38e6ec508c1221dcebdc4d64f6c491bd7376cea3f09e3659761b3",
-      "at": "2026-11-30T14:57:44.179Z",
+      "hash": "d6524da68045735cae13e7929b47e8b21ce50af5063a82bba5da57f88e9dbb4c",
+      "at": "2026-12-30T09:02:29.752Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-subcontract-manufacturing",
-          "reason": "Processes carry-out action extensions in subcontracting workflows"
+          "reason": "Codeunit extends carry out action functionality within the subcontracting manufacturing framework."
         }
       ]
     },
     "object/codeunit/20524": {
       "kind": "object",
-      "hash": "c690ef61acff7aff65091707d057af7435c957a0368e0987c2cb5f0b77c7ee92",
-      "at": "2026-11-30T14:57:44.179Z",
+      "hash": "718d1550973ca52f0ef0cb131bc3d9665844e49d98d053d13161a1b5bdaf1119",
+      "at": "2026-12-30T09:02:29.752Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-subcontract-manufacturing",
-          "reason": "Manages production order component extensions for subcontracting"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-components",
+          "reason": "Codeunit manages production order components in subcontracting with routing link code validation and location handling."
         }
       ]
     },
@@ -24740,23 +24885,23 @@
     },
     "object/codeunit/20533": {
       "kind": "object",
-      "hash": "52a1e48ff8e2f1b59089042e1c8ebb3db7b1bba2341f9c765d35df029263c6c9",
-      "at": "2026-11-30T14:57:45.539Z",
+      "hash": "09be15c9705de86c76184f7ae2e9e0b39a5972ad752d7bf674cb2ebc0fdca0a7",
+      "at": "2026-12-30T09:02:29.752Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-subcontract-manufacturing",
-          "reason": "Subc. Purchase Header Ext extends purchase header for subcontracting operations management."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-order",
+          "reason": "Codeunit extends purchase header functionality for subcontracted manufacturing operations and order creation."
         }
       ]
     },
     "object/codeunit/20534": {
       "kind": "object",
-      "hash": "e0b401ef8e83837defa69bb9405f4b486eae25e9c1760d2dd1665c45aa35d8e5",
-      "at": "2026-11-30T14:57:45.539Z",
+      "hash": "61c151ddf90f9eac9cb8f2a858f8fdaa65a5100e3c7c09afd84710bfa612f4f2",
+      "at": "2026-12-30T09:02:29.752Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-subcontract-manufacturing",
-          "reason": "Subc. Purchase Line Ext extends purchase lines for subcontracting order line handling."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-order",
+          "reason": "Codeunit extends purchase line functionality for subcontracted manufacturing operations and order management."
         }
       ]
     },
@@ -24806,34 +24951,34 @@
     },
     "object/codeunit/20539": {
       "kind": "object",
-      "hash": "0ca9c031b0f1ddaa3bdd92cd7fca679a01a1a3a92f8f851505bba84939b7c4ec",
-      "at": "2026-11-30T14:57:45.539Z",
+      "hash": "073578c1bb83dcd3b64ae58bcd11453261f82548189c2d14ec0a3e80a3b877fe",
+      "at": "2026-12-30T09:02:29.752Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-components",
-          "reason": "Subc. TransOrderPostShpt Ext posts transfer order shipments for component supply in subcontracting."
+          "reason": "Codeunit handles transfer order shipment posting for WIP component transfers in subcontracting workflows."
         }
       ]
     },
     "object/codeunit/20540": {
       "kind": "object",
-      "hash": "cec8ee55beb167cd6a7e144b756ccc0347f4c9786137fa075c45982674cee320",
-      "at": "2026-11-30T14:57:45.539Z",
+      "hash": "007000177de7e97c29080ca2e88533c4c353c62cf2225ca7e6b0b01ecca1e22a",
+      "at": "2026-12-30T09:02:29.752Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-components",
-          "reason": "Subc. TransOrderPostRcpt Ext posts transfer order receipts for component returns from subcontractors."
+          "reason": "Codeunit handles transfer order receipt posting for WIP component transfers in subcontracting workflows."
         }
       ]
     },
     "object/codeunit/20541": {
       "kind": "object",
-      "hash": "089ae78f21d6753ccc473350c45794b46e9422dccbe18c85a6a27cd2e7a6d47a",
-      "at": "2026-11-30T14:57:45.539Z",
+      "hash": "a4d617baef30e911ff7abdbbdf926fb1da56c557907902540cd82b870710b36a",
+      "at": "2026-12-30T09:02:29.752Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-wip-transfers",
-          "reason": "Subc. Transfer WIP Posting manages WIP ledger entries for transfers between subcontractors."
+          "reason": "Codeunit manages WIP ledger entry posting for transfers between subcontractors using transfer orders."
         }
       ]
     },

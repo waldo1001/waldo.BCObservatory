@@ -7,11 +7,11 @@
     "The Copilot application card explains that Copilot answers questions about Business Central data within user permissions and gives references to the information it uses.",
     "Payables Agent monitors email, extracts invoice data, identifies vendors, suggests account classification and creates draft purchase documents for review.",
     "Sales Order Agent handles email requests: it identifies customers, checks item availability, prepares quotes and converts them to sales orders, with notifications and approvals.",
-    "Expense Agent captures receipts, extracts and categorizes expenses, validates rules and drafts reports for human review and approval (preview).",
+    "Expense Agent (preview) captures receipts, extracts and categorizes expenses, validates rules and drafts reports for human review and approval.",
     "E-documents Matching Assistance for purchase orders is deprecated in favor of the Payables Agent.",
     "Shopify Tax Matching maps free-text Shopify tax descriptions to Business Central tax jurisdictions for US-based organizations, with confidence levels, rate-conflict detection and review and approval.",
-    "Autofill (preview, version 26.4) suggests field values, including from the clipboard and web search, and the page covers data residency and content filtering.",
-    "Bank reconciliation assist, analysis assist, summarize, sales line suggestions and number series suggestions are preview features, and their FAQs cover limitations and feedback options."
+    "Autofill (preview) suggests field values, including from the clipboard and web search. Its FAQ references version 26.4 and covers evaluation, data residency, security and content filtering.",
+    "Bank reconciliation assist (transaction matching and G/L account suggestions), analysis assist, summarize, sales line suggestions and number series suggestions are marked preview."
   ],
   "members_used": 15,
   "subtopics_used": 0,
@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.022649000000000002
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-30T09:04:03.841Z",
+    "verdict": "fix",
+    "issues": [
+      "Key point 8 claims all listed preview FAQs cover limitations and feedback options; the summaries for bank reconciliation assist and analysis assist mention neither, number series mentions limitations only, and summarize mentions feedback only.",
+      "Key point 7 phrasing '(preview, version 26.4)' could imply a release timeline; the source only lists version 26.4 for the page, so it was reworded to say just that."
+    ],
+    "input_hash": "f39adcd36dcba01e10c7666f87d5fc020ca2739f90c3e72fa1cae85fc0880abe",
+    "cost_usd": 0.077088
   }
 }

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:09:07.163Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -46,7 +46,6 @@ links:
   localizations: []
   videos:
     - video/GK6hM-nBYZk
-    - video/S5Xw-b8YF-c
     - video/uMKLsKfKPc0
     - video/YX9UfUF0EsA
   posts:
@@ -64,7 +63,7 @@ children: []
 coverage:
   learn: 2
   code: 3
-  video: 4
+  video: 3
   blog: 3
   guideline: 0
 bc_forms:
@@ -112,7 +111,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Data agent inside Fabric ask question on your Business Central Data](../../../../posts/bertverbeek-nl/1196.md) (community post): "agent can be added to Copilot Studio"
 - [How Do I: Automate Business Central Tasks with Copilot Studio Workflows?](../../../../posts/thinkaboutit-be/8481.md) (community post): "Automate sales order analysis in Business Central using Copilot Studio workflows"
 - [What's New: Business Central Integration with Microsoft Copilot Studio (2026 release wave 1)](../../../../videos/GK6hM-nBYZk.md) (video): "Integration with Microsoft Copilot Studio; agent building; mcp server"
-- [What's New: APIs in E-Documents (2025 release wave 2)](../../../../videos/S5Xw-b8YF-c.md) (video): "Custom Agents with Copilot Studio Integration"
 - [Microsoft presents: Build Agents with Microsoft Copilot Studio and surface them in M365 Copilot Chat](../../../../videos/uMKLsKfKPc0.md) (video): "Business Central agents; microsoft 365 copilot"
 - [Microsoft presents: Introducing M365 Copilot Chat in Business Central](../../../../videos/YX9UfUF0EsA.md) (video): "Copilot Studio agents integration; Partner extension guidance for Copilot"
 

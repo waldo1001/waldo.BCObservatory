@@ -12,7 +12,7 @@ review:
   at: "2026-12-26T00:41:09.092Z"
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -223,6 +223,7 @@ links:
     - post/aardvarklabs-blog/2965
     - post/demiliani-com/13611
     - post/katson-com/5556
+    - post/olofsimren-com/3605
     - post/thinkaboutit-be/8170
   guidelines: []
   changes:
@@ -246,7 +247,7 @@ coverage:
   learn: 24
   code: 0
   video: 9
-  blog: 10
+  blog: 11
   guideline: 0
 bc_forms: []
 member_hash: aeabb0e354c64dab6f26c0a75a3b42f75aacb52e074d17031f180db246dc234e
@@ -317,6 +318,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Step-by-Step Guide to AI Campaigns in Business Central](../../../posts/aardvarklabs-blog/2965.md) (community post): "Uses two sequential AI agents: one for grounded search to find postal codes"
 - [From Chat Completions to Responses API: why Azure OpenAI’s new paradigm changes everything.](../../../posts/demiliani-com/13611.md) (community post): "Azure OpenAI's Responses API replaces Chat Completions as the recommended approach for new AI projects"
 - [Copilots & Agents for BC #3: The Agenda Won’t Build Itself](../../../posts/katson-com/5556.md) (community post): "AI Development Toolkit provides direct access to tables and code"
+- [Copilot in Planning Worksheet](../../../posts/olofsimren-com/3605.md) (community post): "Copilot extension for Planning Worksheet analyzes multiple suggestions"
 - [Plan, Custom Agents, and Session Target: What Actually Changed in Copilot Chat](../../../posts/thinkaboutit-be/8170.md) (community post): "For AL work, Copilot or Local harnesses are recommended as they understand Business Central workspace context"
 - [Business Central Under the Hood episode 4: How we built Copilot Chat in Business Central](../../../videos/06vgkq2EXmA.md) (video): "prompt engineering; ai architecture; intent detection; data grounding"
 - [What's New: Business Central AI Resources (2025 release wave 1)](../../../videos/7SSNcUMFtCw.md) (video): "ai resources; copilot; azure openai; content safety; developer tools"

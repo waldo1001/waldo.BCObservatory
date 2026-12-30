@@ -3848,82 +3848,70 @@
       }
     },
     "topic/business-central/copilot-and-agent-capabilities": {
-      "post/freddysblog/https://freddysblog.com/2026/08/17/which-tasks-should-you-delegate-to-ai-agents@f72e8594b3e110d4": {
+      "post/gerardorenteria-blog/15390@7c52a0aaa8fc00f8": {
         "verdict": "drop",
-        "reason": "General advice on delegating tasks to AI agents, not about Business Central's Copilot or agent features.",
-        "at": "2026-12-03T01:06:45.539Z",
+        "reason": "A list of user feature ideas across many areas; it only names copilot/agents as one category.",
+        "at": "2026-12-30T09:02:59.538Z",
         "v": 2
       },
-      "post/freddysblog/https://freddysblog.com/2026/08/23/which-model-should-you-use-for-which-task@80c0cd1239080258": {
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-tech-days-2026/@6c5bebdab718a456": {
         "verdict": "drop",
-        "reason": "General guidance on choosing AI models, not about any capability this section documents.",
-        "at": "2026-12-03T01:06:45.539Z",
+        "reason": "Reflects on AI agents at a conference and community sentiment; it explains no documented capability.",
+        "at": "2026-12-30T09:02:59.538Z",
         "v": 2
       },
-      "post/thinkaboutit-be/7169@710ebd95f4cc2a1c": {
-        "verdict": "keep",
-        "reason": "A list of launch-event videos whose main focus includes Business Central Copilot and AI features.",
-        "at": "2026-12-03T01:06:45.539Z",
+      "post/thinkaboutit-be/7797@5064a2d54c0d4382": {
+        "verdict": "drop",
+        "reason": "Points to launch training sessions across all areas and only names the Payables Agent in passing.",
+        "at": "2026-12-30T09:02:59.538Z",
         "v": 2
       },
-      "post/thinkaboutit-be/7797@7ee0656dce168aca": {
+      "post/thinkaboutit-be/7977@f230452c3c6199cb": {
         "verdict": "keep",
-        "reason": "A list of launch sessions that covers the new Payables Agent and other Copilot and agent features.",
-        "at": "2026-12-03T01:06:45.539Z",
+        "reason": "Details Sales Order Agent changes and data-movement settings on the Copilot & agent capabilities page.",
+        "at": "2026-12-30T09:02:59.538Z",
+        "v": 2
+      },
+      "post/wingate365-com/https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html@55c94bf732cea27f": {
+        "verdict": "drop",
+        "reason": "A yearly statistics review of community content, not about any Copilot capability.",
+        "at": "2026-12-30T09:02:59.538Z",
         "v": 2
       },
       "post/yzhums-com/69476@cf192735d838cb17": {
         "verdict": "keep",
-        "reason": "Directly surveys the Copilot and agent capabilities listed in this section.",
-        "at": "2026-12-03T01:06:45.539Z",
+        "reason": "An overview of the Copilot and agent capabilities this section documents.",
+        "at": "2026-12-30T09:02:59.538Z",
         "v": 2
       },
-      "video/94Lqd7Ap8YQ@0a1b2b9fe5077066": {
+      "video/3jr6gUuGem4@49cd19ea3989c9b2": {
         "verdict": "drop",
-        "reason": "About partner AI upskilling and the BC Talent program, not about the product's Copilot features.",
-        "at": "2026-12-03T01:06:45.539Z",
+        "reason": "About the action bar user interface redesign, not the Copilot capabilities documented here.",
+        "at": "2026-12-30T09:02:59.538Z",
         "v": 2
       },
-      "video/GlY_e-jH0V0@247f507f5eedf235": {
+      "video/JBGuaqk5nXk@4c0a7ddbc0b072f5": {
         "verdict": "drop",
-        "reason": "General advice on adopting AI and Copilot, not about Business Central's Copilot capabilities.",
-        "at": "2026-12-03T01:06:45.539Z",
+        "reason": "The Sustainability Copilot is not among this section's documented capabilities.",
+        "at": "2026-12-30T09:02:59.538Z",
         "v": 2
       },
-      "video/JBGuaqk5nXk@b9f8b39223f9c12c": {
+      "video/PeI-Jv4KVn8@c2c39e88d5fbaab7": {
         "verdict": "drop",
-        "reason": "The Sustainability Copilot isn't one of this section's subtopics and is likely documented in the sustainability area.",
-        "at": "2026-12-03T01:06:45.539Z",
+        "reason": "A partner's own Copilot feature for maintenance intake, not a documented Business Central capability.",
+        "at": "2026-12-30T09:02:59.538Z",
         "v": 2
       },
-      "video/p460TIQL2zw@051ea811e09479f4": {
+      "video/QK-Qsh_6YL4@306c7df6cfbe15af": {
         "verdict": "drop",
-        "reason": "About mental load from AI tools in general, with nothing on Business Central features.",
-        "at": "2026-12-03T01:06:45.539Z",
+        "reason": "A partner's Copilot time sheet extension, not a capability documented in this section.",
+        "at": "2026-12-30T09:02:59.538Z",
         "v": 2
       },
-      "video/q0TxpWfm9rc@05e46dc086a9b338": {
-        "verdict": "keep",
-        "reason": "Covers improvements to Copilot summaries, which matches the Summarize subtopic.",
-        "at": "2026-12-03T01:06:45.539Z",
-        "v": 2
-      },
-      "video/RtG0l-4zlCI@a0f16b33a91ad6b3": {
-        "verdict": "keep",
-        "reason": "A Business Central Copilot data-editing preview; the closest match is Autofill or Copilot chat.",
-        "at": "2026-12-03T01:06:45.539Z",
-        "v": 2
-      },
-      "video/WFAZLsUTk20@b5038b1844a7c226": {
-        "verdict": "keep",
-        "reason": "Covers the history of instructions given to Business Central agents, which relates to managing agent capabilities.",
-        "at": "2026-12-03T01:06:45.539Z",
-        "v": 2
-      },
-      "video/xJ8gYzvWnTI@c35c64bfa5d8707f": {
-        "verdict": "keep",
-        "reason": "Covers the Sales Order Agent, the Payables Agent and the agent task pane.",
-        "at": "2026-12-03T01:06:45.539Z",
+      "video/YL50nOTAPIY@903595c9d2300c7a": {
+        "verdict": "drop",
+        "reason": "Copilot for Finance is a separate Microsoft product, not documented in this section.",
+        "at": "2026-12-30T09:02:59.538Z",
         "v": 2
       }
     },
@@ -6660,58 +6648,88 @@
       }
     },
     "topic/dev-itpro/business-central-on-premises/upgrade/business-central-2026-release-wave-2-v29": {
-      "post/dvlprlife-com/https://www.dvlprlife.com/2026/10/october-2026-cumulative-updates-for-dynamics-365-business-central/@2ed787663cdc95fc": {
+      "post/duiliotacconi-com/2238@915382d137016084": {
         "verdict": "keep",
-        "reason": "Covers the v29 release and its cumulative updates, and advises checking upgrade readiness and customization compatibility.",
-        "at": "2026-12-07T00:53:37.053Z",
+        "reason": "Explains what makes upgrades to v29 slow and how to analyse them, which is directly about upgrading to this version.",
+        "at": "2026-12-30T09:02:49.858Z",
+        "v": 2
+      },
+      "post/dvlprlife-com/https://www.dvlprlife.com/2026/06/june-2026-cumulative-updates-for-dynamics-365-business-central/@266ce37ada6fef3e": {
+        "verdict": "drop",
+        "reason": "June updates cover only versions 28, 27, 26 and 25; nothing about v29.",
+        "at": "2026-12-30T09:02:49.858Z",
+        "v": 2
+      },
+      "post/dvlprlife-com/https://www.dvlprlife.com/2026/07/july-2026-cumulative-updates-for-dynamics-365-business-central/@43af5a06aa1a97d5": {
+        "verdict": "drop",
+        "reason": "July updates cover only versions 28, 27 and 26; nothing about v29.",
+        "at": "2026-12-30T09:02:49.858Z",
+        "v": 2
+      },
+      "post/dvlprlife-com/https://www.dvlprlife.com/2026/10/october-2026-cumulative-updates-for-dynamics-365-business-central/@52909858b2baee6c": {
+        "verdict": "keep",
+        "reason": "Announces the v29.0 release and the related cumulative updates, with notes on checking upgrade readiness.",
+        "at": "2026-12-30T09:02:49.858Z",
+        "v": 2
+      },
+      "post/dvlprlife-com/https://www.dvlprlife.com/2026/11/november-2026-cumulative-updates-for-dynamics-365-business-central/@ce748bf7428628ef": {
+        "verdict": "keep",
+        "reason": "Covers the v29.1 cumulative update for on-premises, an update within this release.",
+        "at": "2026-12-30T09:02:49.858Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-3088305037286723104@37d3954d9a52f8f4": {
         "verdict": "drop",
-        "reason": "About online general availability and deleting preview sandboxes, not upgrading on-premises to v29.",
-        "at": "2026-12-07T00:53:37.053Z",
+        "reason": "About v29 general availability for online environments and deleting preview sandboxes, not the on-premises upgrade.",
+        "at": "2026-12-30T09:02:49.858Z",
         "v": 2
       },
-      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-3697577773817687094@3568b599018657cc": {
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-4709432878034654173@9600f1651fb473fb": {
         "verdict": "keep",
-        "reason": "A v29 schema-sync behavior that changes Integer fields to BigInteger during upgrades, which matters when upgrading extensions to v29.",
-        "at": "2026-12-07T00:53:37.053Z",
+        "reason": "Gives the prerequisites and setup for v29 on-premises, which helps readers moving to this version.",
+        "at": "2026-12-30T09:02:49.858Z",
         "v": 2
       },
-      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-4709432878034654173@41f7d07e3dae215a": {
-        "verdict": "keep",
-        "reason": "Lists v29 on-premises prerequisites (.NET 10, Windows Server, SQL compatibility levels) that apply to an on-premises v29 upgrade.",
-        "at": "2026-12-07T00:53:37.053Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8442@5e5191bc85c9feac": {
+      "post/thinkaboutit-be/8111@77b0b12a763b2471": {
         "verdict": "drop",
-        "reason": "A Word layout editing error in BC29, not an upgrade topic.",
-        "at": "2026-12-07T00:53:37.053Z",
+        "reason": "About creating online preview sandboxes in the admin center, not the on-premises upgrade to v29.",
+        "at": "2026-12-30T09:02:49.858Z",
+        "v": 2
+      },
+      "post/yzhums-com/75794@d26530436bf9ab31": {
+        "verdict": "drop",
+        "reason": "September roundup is about v28 and older updates; v29 is mentioned only as a preview.",
+        "at": "2026-12-30T09:02:49.858Z",
         "v": 2
       },
       "post/yzhums-com/76495@b3251c34b8e5259d": {
         "verdict": "keep",
-        "reason": "Gives v29 build numbers and on-premises support dates, which are relevant to planning a v29 upgrade.",
-        "at": "2026-12-07T00:53:37.053Z",
+        "reason": "Lists the build numbers and on-premises support dates for v29 CU00, the first release of this version.",
+        "at": "2026-12-30T09:02:49.858Z",
         "v": 2
       },
-      "post/yzhums-com/77038@be016f5dadc0fd79": {
+      "post/yzhums-com/76631@59c18daf5c2688ea": {
+        "verdict": "drop",
+        "reason": "About scheduling online environment updates in the admin center, which is documented elsewhere.",
+        "at": "2026-12-30T09:02:49.858Z",
+        "v": 2
+      },
+      "post/yzhums-com/77038@9c10bba17afc4e72": {
         "verdict": "keep",
-        "reason": "Custom report layouts must be migrated before upgrading to BC29, a v29-specific upgrade consideration.",
-        "at": "2026-12-07T00:53:37.053Z",
+        "reason": "Custom report layouts were removed in v29 and must be migrated before upgrading, which is an upgrade consideration for this version.",
+        "at": "2026-12-30T09:02:49.858Z",
         "v": 2
       },
       "post/yzhums-com/77124@627b1dae7dbd238b": {
         "verdict": "drop",
-        "reason": "About a sandbox-only notification bar feature with no connection to upgrading.",
-        "at": "2026-12-07T00:53:37.053Z",
+        "reason": "About a user interface feature switch, not upgrading to v29.",
+        "at": "2026-12-30T09:02:49.858Z",
         "v": 2
       },
-      "video/Sh3ySQSTw-o@7e91f23c0d0b729a": {
+      "post/yzhums-com/77877@4a4e967a867757c4": {
         "verdict": "keep",
-        "reason": "Covers v29 server and database changes such as the .NET 10 runtime and the table extension data model, which affect on-premises upgrades.",
-        "at": "2026-12-07T00:53:37.053Z",
+        "reason": "Gives the v29.2 on-premises build numbers and v29 support dates.",
+        "at": "2026-12-30T09:02:49.858Z",
         "v": 2
       }
     },
@@ -10963,6 +10981,74 @@
         "v": 2
       }
     },
+    "topic/dev-itpro/implement-business-central-online/prepare-business-central/setup-with-configuration-packages": {
+      "post/miljan-rs/639@ee5ee307fa9bbfe8": {
+        "verdict": "drop",
+        "reason": "Its subject is the Contoso Demo Data Tool for demo companies, a different capability from setting up a company with configuration packages.",
+        "at": "2026-12-30T09:02:43.962Z",
+        "v": 2
+      },
+      "post/olofsimren-com/3763@3241585f3a625d86": {
+        "verdict": "drop",
+        "reason": "A third-party guided implementation product built on work packages, not on configuration packages.",
+        "at": "2026-12-30T09:02:43.962Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-46-warning-on-importing-or-applying-a-large-configuration-package/@38249e51383ae78b": {
+        "verdict": "keep",
+        "reason": "Covers the warnings shown when importing or applying large configuration packages.",
+        "at": "2026-12-30T09:02:43.962Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-73-show-all-configuration-package-errors/@faa6099df8219a36": {
+        "verdict": "keep",
+        "reason": "Shows how to view all errors from applying a configuration package on one page.",
+        "at": "2026-12-30T09:02:43.962Z",
+        "v": 2
+      },
+      "post/yzhums-com/63762@b1ae57cf2a571e11": {
+        "verdict": "keep",
+        "reason": "Configuration packages are one of the main import/export methods this series covers.",
+        "at": "2026-12-30T09:02:43.962Z",
+        "v": 2
+      },
+      "post/yzhums-com/64265@2b9160ecfa8975bd": {
+        "verdict": "keep",
+        "reason": "Explains which tables configuration packages can import and how to restrict more of them.",
+        "at": "2026-12-30T09:02:43.962Z",
+        "v": 2
+      },
+      "post/yzhums-com/76760@33f53941bafc3fd0": {
+        "verdict": "keep",
+        "reason": "Shows how to use configuration packages to bulk-import setup data (Change Log Setup).",
+        "at": "2026-12-30T09:02:43.962Z",
+        "v": 2
+      },
+      "post/yzhums-com/77109@913563187fd811d8": {
+        "verdict": "keep",
+        "reason": "An index of articles on using configuration packages for import, export and setup.",
+        "at": "2026-12-30T09:02:43.962Z",
+        "v": 2
+      },
+      "video/3uVf6BEXt1w@60bc3cf358a4e278": {
+        "verdict": "drop",
+        "reason": "A general video on partner onboarding experiences that never mentions configuration packages.",
+        "at": "2026-12-30T09:02:43.962Z",
+        "v": 2
+      },
+      "video/8037fdtrU1o@bd68ca29f1e9b21e": {
+        "verdict": "drop",
+        "reason": "About new features in the Contoso Demo Tool for demo data, not setup with configuration packages.",
+        "at": "2026-12-30T09:02:43.962Z",
+        "v": 2
+      },
+      "video/bvGdaxC3sq8@a8c04afd94477314": {
+        "verdict": "drop",
+        "reason": "Introduces the Contoso Demo Tool for demo data modules, a different capability from configuration packages.",
+        "at": "2026-12-30T09:02:43.962Z",
+        "v": 2
+      }
+    },
     "topic/dev-itpro/integration": {
       "post/demiliani-com/13215@5b88d2b04e82099c": {
         "verdict": "keep",
@@ -12078,238 +12164,244 @@
       }
     },
     "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol": {
+      "post/waldo-be/318371@fa42298e4ed2637d": {
+        "verdict": "drop",
+        "reason": "Its subject is telemetry analysis through its own separate MCP tool, not Business Central's MCP server integration.",
+        "at": "2026-12-30T09:02:46.330Z",
+        "v": 2
+      },
       "post/wingate365-com/https://blog.wingate365.com/2026/02/ai-context-is-king-bc-mcp-for-mcs.html@40f8b6adc22814a8": {
         "verdict": "keep",
-        "reason": "Discusses Business Central's built-in MCP server for connecting AI agents to business data.",
-        "at": "2026-12-23T01:01:14.915Z",
+        "reason": "Discusses Business Central's built-in MCP server for connecting AI tools to business data.",
+        "at": "2026-12-30T09:02:46.330Z",
         "v": 2
       },
       "post/wingate365-com/https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html@0562afe1330041aa": {
         "verdict": "keep",
-        "reason": "Explains building plugins on the BC MCP server and Data Query Tools, with security practices.",
-        "at": "2026-12-23T01:01:14.915Z",
+        "reason": "Explains building plugins on the Business Central MCP server and its Data Query Tools, including security.",
+        "at": "2026-12-30T09:02:46.330Z",
         "v": 2
       },
       "post/yzhums-com/65908@464ac535a8d14ee6": {
         "verdict": "drop",
-        "reason": "General release-wave overview in which the MCP server is just one item in a long list.",
-        "at": "2026-12-23T01:01:14.915Z",
+        "reason": "A general release-plan overview that only names the MCP server as one item in a list.",
+        "at": "2026-12-30T09:02:46.330Z",
         "v": 2
       },
       "post/yzhums-com/68873@7416d1f03b10a7e1": {
         "verdict": "keep",
-        "reason": "Walks through MCP server setup, the configuration page settings and the Copilot Studio connection.",
-        "at": "2026-12-23T01:01:14.915Z",
+        "reason": "Walks through the Business Central MCP server preview, its configuration page and connecting it to Copilot Studio.",
+        "at": "2026-12-30T09:02:46.330Z",
         "v": 2
       },
       "post/yzhums-com/76419@3098ea51017691d0": {
         "verdict": "keep",
-        "reason": "Covers the MCP Server Data Query Tools and their settings on the MCP Server Configuration page.",
-        "at": "2026-12-23T01:01:14.915Z",
+        "reason": "Covers the Data Query Tools added to the Business Central MCP server and their configuration.",
+        "at": "2026-12-30T09:02:46.330Z",
         "v": 2
       },
       "video/0WAOtNaKjws@2d40ee24a2f7a28a": {
         "verdict": "keep",
-        "reason": "Shows new MCP server features: configuration validation, import/export, resources and multiple hosts.",
-        "at": "2026-12-23T01:01:14.915Z",
+        "reason": "Shows the enhanced MCP server features: configuration validation, import/export, resources and multiple hosts.",
+        "at": "2026-12-30T09:02:46.330Z",
         "v": 2
       },
       "video/4HE3BBCcV84@944fb5679e7d1142": {
         "verdict": "keep",
-        "reason": "Covers configuring the MCP server to expose API queries.",
-        "at": "2026-12-23T01:01:14.915Z",
+        "reason": "Demonstrates exposing API queries through the MCP server configuration.",
+        "at": "2026-12-30T09:02:46.330Z",
         "v": 2
       },
-      "video/AMVAiPTfSrU@dc8a2f18240d5977": {
+      "video/AMVAiPTfSrU@8344b43bb9dfc7c8": {
         "verdict": "keep",
-        "reason": "Shows partners building agents on the Business Central MCP server through Copilot Studio.",
-        "at": "2026-12-23T01:01:14.915Z",
+        "reason": "Partner demos of agents built in Copilot Studio using the Business Central MCP server.",
+        "at": "2026-12-30T09:02:46.330Z",
         "v": 2
       },
       "video/C5cmG3sNjUg@9142ad7cc89d8af1": {
         "verdict": "keep",
-        "reason": "Advanced MCP server topics: named configurations, dynamic tools, discovering additional objects and the MCP proxy.",
-        "at": "2026-12-23T01:01:14.915Z",
+        "reason": "Advanced topics on Business Central MCP server configurations, dynamic tools and other hosts.",
+        "at": "2026-12-30T09:02:46.330Z",
         "v": 2
       },
-      "video/EpDIrJE0HzA@ebe048c15fb47045": {
+      "video/c91E6IykUnk@fc4e59277e76e2d3": {
+        "verdict": "drop",
+        "reason": "A podcast about AI-assisted AL development and report layouts; telemetry over MCP is only a passing mention.",
+        "at": "2026-12-30T09:02:46.330Z",
+        "v": 2
+      },
+      "video/EpDIrJE0HzA@228e28c2c326a9fa": {
         "verdict": "keep",
-        "reason": "Demonstrates connecting a Copilot Studio agent through the BC MCP server and its MCP Configurations page.",
-        "at": "2026-12-23T01:01:14.915Z",
+        "reason": "Shows building a Copilot Studio agent with the Business Central MCP server and its MCP Configurations page.",
+        "at": "2026-12-30T09:02:46.330Z",
         "v": 2
       },
       "video/GeT5E_f9A9Q@6729dad8efe9fc13": {
         "verdict": "keep",
-        "reason": "Explains MCP server configurations, dynamic tool mode, bound actions and the authentication model.",
-        "at": "2026-12-23T01:01:14.915Z",
+        "reason": "Introduces MCP server configurations, dynamic tool mode, bound actions and the authentication model.",
+        "at": "2026-12-30T09:02:46.330Z",
         "v": 2
       },
-      "video/iViHfCgL2L8@86bf1ad9e4406c42": {
-        "verdict": "keep",
-        "reason": "Introduces the BC MCP server, including its default read-only configuration and the feature switch that turns it on.",
-        "at": "2026-12-23T01:01:14.915Z",
-        "v": 2
-      },
-      "video/K8nFVw5M-Po@643e82f9b7c66777": {
+      "video/Ir5BCNHgLm8@ee11d2d0882fd18c": {
         "verdict": "drop",
-        "reason": "About AI-assisted AL coding with developer MCP servers, which the sibling developer-tools section documents.",
-        "at": "2026-12-23T01:01:14.915Z",
+        "reason": "An AI-assisted course for learning AL with Claude, with no MCP integration content.",
+        "at": "2026-12-30T09:02:46.330Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2724@1b8c74c1530398af": {
         "verdict": "keep",
-        "reason": "Explains setting up a Business Central MCP server configuration and permissions, and using it from Copilot Studio.",
-        "at": "2026-12-23T01:01:19.761Z",
+        "reason": "Explains setting up a Business Central MCP server configuration, its permissions and its use from Copilot Studio.",
+        "at": "2026-12-30T09:02:47.061Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3775@66a0a29e207aad61": {
         "verdict": "keep",
-        "reason": "Step-by-step guide to connecting a client to the Business Central MCP server, including app registration.",
-        "at": "2026-12-23T01:01:19.761Z",
+        "reason": "Step-by-step guide to connecting Claude Desktop to the Business Central MCP server.",
+        "at": "2026-12-30T09:02:47.061Z",
         "v": 2
       },
-      "post/bertverbeek-nl/1183@a5254da3e6ac76f2": {
+      "post/bertverbeek-nl/1183@33d59ce667d890aa": {
         "verdict": "keep",
-        "reason": "Shows pro-code agents authenticating to and using the Business Central MCP server endpoint.",
-        "at": "2026-12-23T01:01:19.761Z",
+        "reason": "Shows connecting Agent Framework agents to the Business Central MCP endpoint.",
+        "at": "2026-12-30T09:02:47.061Z",
         "v": 2
       },
       "post/demiliani-com/13470@7c4b76ebef83e8ec": {
         "verdict": "keep",
-        "reason": "Covers creating MCP servers that expose Business Central to AI agents, which fits integrating Business Central with MCP.",
-        "at": "2026-12-23T01:01:19.761Z",
+        "reason": "Covers MCP servers built in Logic Apps that connect AI agents to Business Central, which complements the section's topic.",
+        "at": "2026-12-30T09:02:47.061Z",
         "v": 2
       },
       "post/demiliani-com/17795@d0a74e50aa2dba37": {
         "verdict": "keep",
-        "reason": "Discusses how the Business Central MCP server and its configuration page work, and proposes adding events to it.",
-        "at": "2026-12-23T01:01:19.761Z",
+        "reason": "Discusses how the Business Central MCP server works today and proposes adding events to its configuration page.",
+        "at": "2026-12-30T09:02:47.061Z",
+        "v": 2
+      },
+      "post/demiliani-com/17867@de33431b13ca5307": {
+        "verdict": "drop",
+        "reason": "The subject is a general MCP protocol extension (Skills); Business Central is only a hypothetical example.",
+        "at": "2026-12-30T09:02:47.061Z",
         "v": 2
       },
       "post/gerardorenteria-blog/12682@4938f40a0e0d7f45": {
         "verdict": "keep",
-        "reason": "AboutText describes APIs exposed through the Business Central MCP server to AI tools.",
-        "at": "2026-12-23T01:01:19.761Z",
+        "reason": "AboutText supplies the tool descriptions for APIs exposed through the Business Central MCP server.",
+        "at": "2026-12-30T09:02:47.061Z",
         "v": 2
       },
       "post/jeremyvyska-com/https://jeremyvyska.com/2025/08/20/building-ai-infrastructure-that-actually-works/@17097b45a7f937a6": {
         "verdict": "drop",
-        "reason": "About general MCP use with Azure DevOps and team AI setup, not Business Central's MCP integration.",
-        "at": "2026-12-23T01:01:19.761Z",
+        "reason": "Covers general team AI infrastructure and MCP with Azure DevOps, not the Business Central MCP integration.",
+        "at": "2026-12-30T09:02:47.061Z",
         "v": 2
       },
       "post/katson-com/4678@bebdd5c2d7b827e9": {
         "verdict": "keep",
-        "reason": "Covers connecting external agents to the Business Central MCP server, including its configuration prerequisites.",
-        "at": "2026-12-23T01:01:19.761Z",
+        "reason": "Covers connecting external agents to the Business Central MCP server through a proxy, including the MCP Server Configuration prerequisites.",
+        "at": "2026-12-30T09:02:47.061Z",
         "v": 2
       },
-      "post/katson-com/5026@35368743dd31b1d6": {
+      "post/katson-com/5026@6f68aaf716382a69": {
         "verdict": "keep",
-        "reason": "Explains enabling Business Central's native MCP server and connecting Claude Desktop to it.",
-        "at": "2026-12-23T01:01:19.761Z",
+        "reason": "Guide to enabling the native Business Central MCP server and connecting Claude Desktop to it.",
+        "at": "2026-12-30T09:02:47.061Z",
         "v": 2
       },
       "post/thinkaboutit-be/8342@db12efb86f1c31b6": {
         "verdict": "drop",
-        "reason": "Mainly about the new Copilot Chat; MCP is only mentioned in passing as a backend.",
-        "at": "2026-12-23T01:01:19.761Z",
+        "reason": "The subject is the new Copilot Chat experience; the MCP server is only mentioned in passing.",
+        "at": "2026-12-30T09:02:47.061Z",
         "v": 2
       },
       "post/thinkaboutit-be/8359@918f3b5aafb67934": {
         "verdict": "drop",
-        "reason": "Conference recap on Cowork, Fabric and agentic development with no MCP server content.",
-        "at": "2026-12-23T01:01:19.761Z",
+        "reason": "Conference recap about Cowork, agentic development and Fabric, not MCP integration.",
+        "at": "2026-12-30T09:02:47.061Z",
         "v": 2
       },
       "post/thinkaboutit-be/8400@ec2036d06d09503a": {
         "verdict": "keep",
-        "reason": "Describes new Business Central MCP server tools and changes to its configuration.",
-        "at": "2026-12-23T01:01:19.761Z",
+        "reason": "Describes new MCP server data query tools and changes to MCP Server Configuration.",
+        "at": "2026-12-30T09:02:47.061Z",
         "v": 2
       },
-      "post/waldo-be/318371@fa42298e4ed2637d": {
+      "post/thinkaboutit-be/8481@7cbd55a74e524803": {
+        "verdict": "keep",
+        "reason": "Configures the Business Central MCP Server for a Copilot Studio agent workflow.",
+        "at": "2026-12-30T09:02:47.061Z",
+        "v": 2
+      },
+      "video/iViHfCgL2L8@f88cf48beefe98ed": {
+        "verdict": "keep",
+        "reason": "Introduces the Business Central MCP server, its configurations and Copilot Studio integration, which is what this section documents.",
+        "at": "2026-12-30T09:02:48.109Z",
+        "v": 2
+      },
+      "video/K8nFVw5M-Po@25f6591d6978a8d4": {
         "verdict": "drop",
-        "reason": "Its subject is telemetry analysis with a bundled MCP tool, not the Business Central MCP integration.",
-        "at": "2026-12-23T01:01:19.761Z",
+        "reason": "Mainly about AI-assisted AL coding with GitHub Copilot, which the sibling developer-tools section covers better; MCP comes up only as dev tooling.",
+        "at": "2026-12-30T09:02:48.109Z",
         "v": 2
       },
       "video/LerAo-GGl8U@3e42e2e73ea543d2": {
         "verdict": "keep",
-        "reason": "Covers the Business Central Admin MCP server, its authentication, and connecting it from VS Code and Copilot Studio.",
-        "at": "2026-12-23T01:01:20.596Z",
-        "v": 2
-      },
-      "video/LuAHCXiwYn4@9b82df1936e2c49c": {
-        "verdict": "drop",
-        "reason": "About a generic Claude profile and container setup; MCP config there is not Business Central MCP integration.",
-        "at": "2026-12-23T01:01:20.596Z",
-        "v": 2
-      },
-      "video/nPF84Ufkn4k@dee0569db1149362": {
-        "verdict": "drop",
-        "reason": "About the agent runtime internals, which the agents sibling section documents; MCP is only a passing mention.",
-        "at": "2026-12-23T01:01:20.596Z",
+        "reason": "Covers MCP basics, connecting through Copilot Studio and VS Code, and signing in to a Business Central admin MCP server.",
+        "at": "2026-12-30T09:02:48.109Z",
         "v": 2
       },
       "video/oF_wSP0xrSQ@bd9aeb8602154b06": {
         "verdict": "drop",
-        "reason": "Turns telemetry into GitHub issues using a Logic App; nothing about MCP.",
-        "at": "2026-12-23T01:01:20.596Z",
-        "v": 2
-      },
-      "video/OyXkgR5X4do@c0b8e7c9af27d400": {
-        "verdict": "drop",
-        "reason": "About AL code generation with a local model; MCP config for AL dev tooling is not this section's subject.",
-        "at": "2026-12-23T01:01:20.596Z",
+        "reason": "Automates telemetry triage with a Logic App and GitHub; MCP isn't part of it.",
+        "at": "2026-12-30T09:02:48.109Z",
         "v": 2
       },
       "video/q3xnjJD32kk@2b71446f3432092a": {
         "verdict": "keep",
-        "reason": "Shows new Business Central MCP server tools, configuration and security settings.",
-        "at": "2026-12-23T01:01:20.596Z",
+        "reason": "Shows new MCP server tools and configuration options for Business Central.",
+        "at": "2026-12-30T09:02:48.109Z",
         "v": 2
       },
       "video/qs1cg-GoDeQ@dbf48e1b2f414146": {
         "verdict": "keep",
-        "reason": "Shows Business Central MCP server data tools, configuration UI and security toggle.",
-        "at": "2026-12-23T01:01:20.596Z",
+        "reason": "Shows MCP server data tools, the configuration UI and the security toggle.",
+        "at": "2026-12-30T09:02:48.109Z",
         "v": 2
       },
       "video/rm-FstU_I80@f658b51a78ebf052": {
         "verdict": "keep",
-        "reason": "Explains the Business Central MCP server, its configuration and connecting it in Copilot Studio and VS Code.",
-        "at": "2026-12-23T01:01:20.596Z",
+        "reason": "Walks in depth through the Business Central MCP server: configuration, read-only access and connecting from Copilot Studio.",
+        "at": "2026-12-30T09:02:48.109Z",
         "v": 2
       },
       "video/U1dAdtUjidc@fe90da256814909e": {
         "verdict": "keep",
-        "reason": "Shows the Admin Center MCP server for Business Central and its authentication.",
-        "at": "2026-12-23T01:01:20.596Z",
+        "reason": "Shows the Admin Center MCP server and how it signs in, which is an MCP integration with Business Central.",
+        "at": "2026-12-30T09:02:48.109Z",
         "v": 2
       },
-      "video/UFLo2XGGS14@672e6d5f3019befa": {
+      "video/UFLo2XGGS14@24ac972591e9c2b3": {
         "verdict": "drop",
-        "reason": "About the AL developer tooling's debugging and profiling MCP, which the developer tools sibling covers more exactly.",
-        "at": "2026-12-23T01:01:20.596Z",
+        "reason": "About the agentic developer loop with debugging and profiling MCP tools in VS Code, which fits the developer-tools sibling, not MCP server integration.",
+        "at": "2026-12-30T09:02:48.109Z",
         "v": 2
       },
       "video/V7NgFOIcGgM@5408f236dcdbc20d": {
         "verdict": "drop",
-        "reason": "About Copilot Chat in Business Central; MCP is only mentioned as underlying technology.",
-        "at": "2026-12-23T01:01:20.596Z",
-        "v": 2
-      },
-      "video/yIYUCSK0Bh4@86b6c5254c903ff8": {
-        "verdict": "drop",
-        "reason": "About benchmarking coding agents on AL tasks, not integrating with Business Central's MCP server.",
-        "at": "2026-12-23T01:01:20.596Z",
+        "reason": "About Copilot Chat in Business Central; MCP server technology is only mentioned in passing.",
+        "at": "2026-12-30T09:02:48.109Z",
         "v": 2
       },
       "video/zei-IszvYNU@59b00e0818711fc0": {
         "verdict": "keep",
-        "reason": "Shows adding Microsoft API groups as tools in the Business Central MCP server configuration.",
-        "at": "2026-12-23T01:01:20.596Z",
+        "reason": "Covers adding Microsoft API groups as tools in the MCP server configuration.",
+        "at": "2026-12-30T09:02:48.109Z",
+        "v": 2
+      },
+      "video/zQg48VT0crU@19de4747adada301": {
+        "verdict": "drop",
+        "reason": "A podcast on AI models for AL development; it doesn't cover the Business Central MCP server integration this section documents.",
+        "at": "2026-12-30T09:02:48.109Z",
         "v": 2
       }
     },
@@ -12434,64 +12526,82 @@
       }
     },
     "topic/dev-itpro/integration/integrating-with-azure-services": {
-      "post/demiliani-com/11817@23569dcbcdce4b11": {
+      "post/demiliani-com/11817@2a9d0f208d3b4bf8": {
         "verdict": "keep",
-        "reason": "Uses an Azure Function with a SQL trigger to drive event-driven integration with Business Central.",
-        "at": "2026-11-30T15:07:01.159Z",
+        "reason": "Demonstrates an Azure Functions-based event-driven integration feeding data to Business Central.",
+        "at": "2026-12-30T09:02:50.691Z",
         "v": 2
       },
-      "post/demiliani-com/11887@3dd74eaefcf5dcf3": {
+      "post/demiliani-com/11932@01f4de86d3aa7258": {
         "verdict": "keep",
-        "reason": "Uses an Azure Function and a NAT gateway as middleware so Business Central API calls come from a static IP.",
-        "at": "2026-11-30T15:07:01.159Z",
-        "v": 2
-      },
-      "post/demiliani-com/11932@d683f5fc53c2c64a": {
-        "verdict": "drop",
-        "reason": "The evidence covers Logic Apps storage-provider internals only, with no Business Central integration shown.",
-        "at": "2026-11-30T15:07:01.159Z",
+        "reason": "Covers Azure Logic Apps workflow configuration, an Azure service used for Business Central integrations.",
+        "at": "2026-12-30T09:02:50.691Z",
         "v": 2
       },
       "post/demiliani-com/12002@4ee2abd3c5ac3076": {
         "verdict": "keep",
-        "reason": "Covers handling large blobs in Logic Apps for Business Central integration, delegating the work to Azure Functions.",
-        "at": "2026-11-30T15:07:01.159Z",
+        "reason": "Addresses memory handling in Azure Logic Apps and Azure Functions for Business Central integration.",
+        "at": "2026-12-30T09:02:50.691Z",
         "v": 2
       },
-      "post/demiliani-com/13020@f7dae5689730161f": {
+      "post/demiliani-com/13020@605e1bc1cb1d8ce1": {
         "verdict": "keep",
-        "reason": "Secures an Azure Storage account so that only Business Central can access it.",
-        "at": "2026-11-30T15:07:01.159Z",
+        "reason": "Explains securing an Azure Storage account that Business Central integrates with.",
+        "at": "2026-12-30T09:02:50.691Z",
         "v": 2
       },
-      "post/demiliani-com/13840@fc2809e819637852": {
-        "verdict": "drop",
-        "reason": "About reaching Azure OpenAI from a Logic Apps agent over a private endpoint; the evidence shows no Business Central integration.",
-        "at": "2026-11-30T15:07:01.159Z",
-        "v": 2
-      },
-      "post/demiliani-com/17508@9452654ce2671c30": {
-        "verdict": "drop",
-        "reason": "A conference session announcement about fine-tuning models and monitoring agents with telemetry, which are not this section's subject.",
-        "at": "2026-11-30T15:07:01.159Z",
-        "v": 2
-      },
-      "post/jpearson-blog/1601@4c55a177bc50c3c9": {
+      "post/demiliani-com/13324@ed9b2cedaf9a6970": {
         "verdict": "keep",
-        "reason": "Integrates an Azure Static Web App with Business Central through the WebPageViewer control and postMessage.",
-        "at": "2026-11-30T15:07:01.159Z",
+        "reason": "Architecture guidance for Azure Logic Apps storage, relevant to Logic Apps-based integrations.",
+        "at": "2026-12-30T09:02:50.691Z",
+        "v": 2
+      },
+      "post/demiliani-com/17492@f3b9c992575c6ac2": {
+        "verdict": "keep",
+        "reason": "Follow-up on restricting Azure Storage access to Business Central via service tags.",
+        "at": "2026-12-30T09:02:50.691Z",
+        "v": 2
+      },
+      "post/demiliani-com/17940@806090e9e0789cd3": {
+        "verdict": "drop",
+        "reason": "Its lesson is AI agent orchestration and RAG; Azure hosting is only the demo's plumbing.",
+        "at": "2026-12-30T09:02:50.691Z",
+        "v": 2
+      },
+      "post/jpearson-blog/1485@0be6cd62b9ffc5bb": {
+        "verdict": "keep",
+        "reason": "Shows Azure Functions/Static Web Apps calling Business Central APIs using managed identity.",
+        "at": "2026-12-30T09:02:50.691Z",
+        "v": 2
+      },
+      "post/jpearson-blog/1535@2a7d09bce83e5d80": {
+        "verdict": "keep",
+        "reason": "Shows Azure resources calling Business Central APIs directly with managed identities.",
+        "at": "2026-12-30T09:02:50.691Z",
+        "v": 2
+      },
+      "post/jpearson-blog/1601@c5bc09ea8f61ff17": {
+        "verdict": "keep",
+        "reason": "Demonstrates integrating an Azure Static Web App into Business Central pages.",
+        "at": "2026-12-30T09:02:50.691Z",
         "v": 2
       },
       "post/yzhums-com/64982@59f49eabb89b48fc": {
         "verdict": "drop",
-        "reason": "About translating extension XLF files with Custom Translator, a localization topic rather than integrating Business Central with Azure.",
-        "at": "2026-11-30T15:07:01.159Z",
+        "reason": "About translating AL app XLF files with a translation tool, not integrating Business Central with Azure services.",
+        "at": "2026-12-30T09:02:50.691Z",
         "v": 2
       },
-      "video/2vUCR16b85o@e6de14b6b85d21a7": {
+      "video/2vUCR16b85o@2329e1334fa018da": {
         "verdict": "keep",
-        "reason": "Shows Business Central connecting to Azure Blob and Azure File storage through external file accounts.",
-        "at": "2026-11-30T15:07:01.159Z",
+        "reason": "Shows storing Business Central files in Azure Blob and Azure Files via external file accounts.",
+        "at": "2026-12-30T09:02:50.691Z",
+        "v": 2
+      },
+      "video/oN0XfuCe6Qg@4c75792a168208ea": {
+        "verdict": "keep",
+        "reason": "Covers the External File Storage module with Azure Blob storage connectors.",
+        "at": "2026-12-30T09:02:50.691Z",
         "v": 2
       }
     },

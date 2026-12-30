@@ -1,6 +1,102 @@
 {
   "open": [
     {
+      "number": 15922,
+      "title": "Slice 646380: [SOA] Let non-admins create the Sales Order Agent through Agent Creation Control",
+      "url": "https://github.com/microsoft/BCApps/pull/15922",
+      "base": "main",
+      "major": "30",
+      "author": "ChethanT",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-12-29T15:21:24Z",
+      "updated_at": "2026-12-30T08:36:32Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15549,
+      "title": "[Main] - Slice 361067: [IPD][Vendor][SCM] Add Expiration Date for Physical Inventory Orders / Recordings",
+      "url": "https://github.com/microsoft/BCApps/pull/15549",
+      "base": "main",
+      "major": "30",
+      "author": "v-rohangarg20",
+      "labels": [
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-12-18T06:28:06Z",
+      "updated_at": "2026-12-30T08:28:52Z",
+      "community_contribution": false
+    },
+    {
+      "number": 14772,
+      "title": "[Main] - Slice 638371: [Expense Management][US][VENDOR] Employee Payment Automation with Bank Integration ACH",
+      "url": "https://github.com/microsoft/BCApps/pull/14772",
+      "base": "main",
+      "major": "30",
+      "author": "v-rohangarg20",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-12-01T09:27:31Z",
+      "updated_at": "2026-12-30T08:25:38Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15748,
+      "title": "[Payables Agent] Add per-agent Business Skills opt-in to V2 setup",
+      "url": "https://github.com/microsoft/BCApps/pull/15748",
+      "base": "main",
+      "major": "30",
+      "author": "ventselartur",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-12-22T14:04:57Z",
+      "updated_at": "2026-12-30T08:16:44Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15330,
+      "title": "Slice 658782: [Subcontracting] Complete IT Legacy Subcontracting data migration for existing transactions and historical data",
+      "url": "https://github.com/microsoft/BCApps/pull/15330",
+      "base": "main",
+      "major": "30",
+      "author": "ChethanT",
+      "labels": [
+        "AL: Apps (W1)",
+        "Build: scripts & configs",
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-12-14T10:19:23Z",
+      "updated_at": "2026-12-30T07:40:35Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15815,
+      "title": "Bug 654802: Reduce repeated setup in Subcontracting vendor and WIP regression tests",
+      "url": "https://github.com/microsoft/BCApps/pull/15815",
+      "base": "main",
+      "major": "30",
+      "author": "ChethanT",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-12-24T21:04:25Z",
+      "updated_at": "2026-12-30T07:38:30Z",
+      "community_contribution": false
+    },
+    {
       "number": 12759,
       "title": "Slice 598056: [DE][RegF][Vendor] Export euBP with Audit Files Export",
       "url": "https://github.com/microsoft/BCApps/pull/12759",
@@ -13,7 +109,117 @@
       ],
       "draft": false,
       "created_at": "2026-10-13T10:11:07Z",
-      "updated_at": "2026-12-30T00:08:16Z",
+      "updated_at": "2026-12-30T06:53:45Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15916,
+      "title": "Bug 666911: Restrict business unit BC API URL to the Business Central API host",
+      "url": "https://github.com/microsoft/BCApps/pull/15916",
+      "base": "main",
+      "major": "30",
+      "author": "AleksanderGladkov",
+      "labels": [
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-12-29T11:39:16Z",
+      "updated_at": "2026-12-30T02:26:42Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15918,
+      "title": "Bug 666913: Use HTTPS for VAT registration number validation through VIES",
+      "url": "https://github.com/microsoft/BCApps/pull/15918",
+      "base": "main",
+      "major": "30",
+      "author": "AleksanderGladkov",
+      "labels": [
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-12-29T12:27:55Z",
+      "updated_at": "2026-12-30T02:19:07Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15749,
+      "title": "[Subcontracting] Replay WIP cleanup after reopening a finished production order",
+      "url": "https://github.com/microsoft/BCApps/pull/15749",
+      "base": "main",
+      "major": "30",
+      "author": "ChethanT",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-12-22T14:54:55Z",
+      "updated_at": "2026-12-30T01:29:02Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15888,
+      "title": "Slice 576196: [Subcontracting] Avoid reusing rejected wizard prices on purchase lines",
+      "url": "https://github.com/microsoft/BCApps/pull/15888",
+      "base": "main",
+      "major": "30",
+      "author": "ChethanT",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: SCM"
+      ],
+      "draft": false,
+      "created_at": "2026-12-28T23:18:34Z",
+      "updated_at": "2026-12-30T01:28:59Z",
+      "community_contribution": false
+    },
+    {
+      "number": 12818,
+      "title": "Use AllowOutboundFromHandler in API test codeunits",
+      "url": "https://github.com/microsoft/BCApps/pull/12818",
+      "base": "main",
+      "major": "30",
+      "author": "darjoo",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: Integrations"
+      ],
+      "draft": false,
+      "created_at": "2026-10-14T12:04:29Z",
+      "updated_at": "2026-12-30T00:38:24Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15835,
+      "title": "Count Expense trial usage once per source after paid or older evaluations",
+      "url": "https://github.com/microsoft/BCApps/pull/15835",
+      "base": "main",
+      "major": "30",
+      "author": "nikolakukrika",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-12-25T13:24:49Z",
+      "updated_at": "2026-12-30T00:31:34Z",
+      "community_contribution": false
+    },
+    {
+      "number": 15741,
+      "title": "[Main] - Slice 649594: [Expense Agent]  Optional Approvals for Expense Agent",
+      "url": "https://github.com/microsoft/BCApps/pull/15741",
+      "base": "main",
+      "major": "30",
+      "author": "v-rohangarg20",
+      "labels": [
+        "AL: Apps (W1)",
+        "Team: Finance"
+      ],
+      "draft": false,
+      "created_at": "2026-12-22T11:40:16Z",
+      "updated_at": "2026-12-30T00:22:30Z",
       "community_contribution": false
     },
     {
@@ -82,38 +288,6 @@
       "community_contribution": false
     },
     {
-      "number": 15922,
-      "title": "Slice 646380: [SOA] Let non-admins create the Sales Order Agent through Agent Creation Control",
-      "url": "https://github.com/microsoft/BCApps/pull/15922",
-      "base": "main",
-      "major": "30",
-      "author": "ChethanT",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: SCM"
-      ],
-      "draft": false,
-      "created_at": "2026-12-29T15:21:24Z",
-      "updated_at": "2026-12-29T22:46:37Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15749,
-      "title": "[Subcontracting] Replay WIP cleanup after reopening a finished production order",
-      "url": "https://github.com/microsoft/BCApps/pull/15749",
-      "base": "main",
-      "major": "30",
-      "author": "ChethanT",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: SCM"
-      ],
-      "draft": false,
-      "created_at": "2026-12-22T14:54:55Z",
-      "updated_at": "2026-12-29T22:40:52Z",
-      "community_contribution": false
-    },
-    {
       "number": 15927,
       "title": "Keep stored Document Exchange client secrets out of page fields",
       "url": "https://github.com/microsoft/BCApps/pull/15927",
@@ -126,55 +300,6 @@
       "draft": true,
       "created_at": "2026-12-29T22:29:51Z",
       "updated_at": "2026-12-29T22:31:31Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15815,
-      "title": "Bug 654802: Reduce repeated setup in Subcontracting vendor and WIP regression tests",
-      "url": "https://github.com/microsoft/BCApps/pull/15815",
-      "base": "main",
-      "major": "30",
-      "author": "ChethanT",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: SCM"
-      ],
-      "draft": false,
-      "created_at": "2026-12-24T21:04:25Z",
-      "updated_at": "2026-12-29T22:01:33Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15888,
-      "title": "Slice 576196: [Subcontracting] Avoid reusing rejected wizard prices on purchase lines",
-      "url": "https://github.com/microsoft/BCApps/pull/15888",
-      "base": "main",
-      "major": "30",
-      "author": "ChethanT",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: SCM"
-      ],
-      "draft": false,
-      "created_at": "2026-12-28T23:18:34Z",
-      "updated_at": "2026-12-29T20:35:20Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15330,
-      "title": "Slice 658782: [Subcontracting] Complete IT Legacy Subcontracting data migration for existing transactions and historical data",
-      "url": "https://github.com/microsoft/BCApps/pull/15330",
-      "base": "main",
-      "major": "30",
-      "author": "ChethanT",
-      "labels": [
-        "AL: Apps (W1)",
-        "Build: scripts & configs",
-        "Team: SCM"
-      ],
-      "draft": false,
-      "created_at": "2026-12-14T10:19:23Z",
-      "updated_at": "2026-12-29T20:30:43Z",
       "community_contribution": false
     },
     {
@@ -359,22 +484,6 @@
       "community_contribution": false
     },
     {
-      "number": 15741,
-      "title": "[Main] - Slice 649594: [Expense Agent]  Optional Approvals for Expense Agent",
-      "url": "https://github.com/microsoft/BCApps/pull/15741",
-      "base": "main",
-      "major": "30",
-      "author": "v-rohangarg20",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-22T11:40:16Z",
-      "updated_at": "2026-12-29T16:02:37Z",
-      "community_contribution": false
-    },
-    {
       "number": 13908,
       "title": "[main] bug 658687 - Unreliable Payer for Customer",
       "url": "https://github.com/microsoft/BCApps/pull/13908",
@@ -402,21 +511,6 @@
       "draft": false,
       "created_at": "2026-12-08T06:11:03Z",
       "updated_at": "2026-12-29T15:37:59Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15549,
-      "title": "[Main] - Slice 361067: [IPD][Vendor][SCM] Add Expiration Date for Physical Inventory Orders / Recordings",
-      "url": "https://github.com/microsoft/BCApps/pull/15549",
-      "base": "main",
-      "major": "30",
-      "author": "v-rohangarg20",
-      "labels": [
-        "Team: SCM"
-      ],
-      "draft": false,
-      "created_at": "2026-12-18T06:28:06Z",
-      "updated_at": "2026-12-29T15:37:23Z",
       "community_contribution": false
     },
     {
@@ -484,22 +578,6 @@
       "draft": false,
       "created_at": "2026-11-19T14:42:38Z",
       "updated_at": "2026-12-29T15:03:09Z",
-      "community_contribution": false
-    },
-    {
-      "number": 14772,
-      "title": "[Main] - Slice 638371: [Expense Management][US][VENDOR] Employee Payment Automation with Bank Integration ACH",
-      "url": "https://github.com/microsoft/BCApps/pull/14772",
-      "base": "main",
-      "major": "30",
-      "author": "v-rohangarg20",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-01T09:27:31Z",
-      "updated_at": "2026-12-29T15:01:30Z",
       "community_contribution": false
     },
     {
@@ -579,36 +657,6 @@
       "draft": false,
       "created_at": "2026-12-29T10:31:50Z",
       "updated_at": "2026-12-29T13:22:13Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15918,
-      "title": "Bug 666913: Use HTTPS for VAT registration number validation through VIES",
-      "url": "https://github.com/microsoft/BCApps/pull/15918",
-      "base": "main",
-      "major": "30",
-      "author": "AleksanderGladkov",
-      "labels": [
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-29T12:27:55Z",
-      "updated_at": "2026-12-29T12:29:28Z",
-      "community_contribution": false
-    },
-    {
-      "number": 15916,
-      "title": "Bug 666911: Restrict business unit BC API URL to the Business Central API host",
-      "url": "https://github.com/microsoft/BCApps/pull/15916",
-      "base": "main",
-      "major": "30",
-      "author": "AleksanderGladkov",
-      "labels": [
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-29T11:39:16Z",
-      "updated_at": "2026-12-29T12:13:25Z",
       "community_contribution": false
     },
     {
@@ -1039,22 +1087,6 @@
       "community_contribution": false
     },
     {
-      "number": 15835,
-      "title": "Count Expense trial usage once per source after paid or older evaluations",
-      "url": "https://github.com/microsoft/BCApps/pull/15835",
-      "base": "main",
-      "major": "30",
-      "author": "nikolakukrika",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-25T13:24:49Z",
-      "updated_at": "2026-12-28T23:03:02Z",
-      "community_contribution": false
-    },
-    {
       "number": 15406,
       "title": "[main] bug 663929 - Fix reopening and editing advance letter applications on posted purchase and sales invoices",
       "url": "https://github.com/microsoft/BCApps/pull/15406",
@@ -1253,22 +1285,6 @@
       "community_contribution": true
     },
     {
-      "number": 15748,
-      "title": "[Payables Agent] Add per-agent Business Skills opt-in to V2 setup",
-      "url": "https://github.com/microsoft/BCApps/pull/15748",
-      "base": "main",
-      "major": "30",
-      "author": "ventselartur",
-      "labels": [
-        "AL: Apps (W1)",
-        "Team: Finance"
-      ],
-      "draft": false,
-      "created_at": "2026-12-22T14:04:57Z",
-      "updated_at": "2026-12-28T10:52:04Z",
-      "community_contribution": false
-    },
-    {
       "number": 15190,
       "title": "Inventory: Supply What-If no longer lists demand that the reduced supply still covers",
       "url": "https://github.com/microsoft/BCApps/pull/15190",
@@ -1299,39 +1315,6 @@
       "draft": false,
       "created_at": "2026-11-06T10:28:31Z",
       "updated_at": "2026-12-28T10:34:58Z",
-      "community_contribution": true
-    },
-    {
-      "number": 15483,
-      "title": "Reject out-of-range discountPercent on APIV2 sales order lines",
-      "url": "https://github.com/microsoft/BCApps/pull/15483",
-      "base": "main",
-      "major": "30",
-      "author": "ryantirkey",
-      "labels": [
-        "AL: Apps (W1)",
-        "From Fork",
-        "Team: SCM"
-      ],
-      "draft": false,
-      "created_at": "2026-12-17T06:18:28Z",
-      "updated_at": "2026-12-28T09:51:25Z",
-      "community_contribution": true
-    },
-    {
-      "number": 15512,
-      "title": "Add item journal post batch sort event",
-      "url": "https://github.com/microsoft/BCApps/pull/15512",
-      "base": "main",
-      "major": "30",
-      "author": "rishivyas7283",
-      "labels": [
-        "From Fork",
-        "Team: SCM"
-      ],
-      "draft": false,
-      "created_at": "2026-12-17T11:53:37Z",
-      "updated_at": "2026-12-28T09:45:43Z",
       "community_contribution": true
     },
     {

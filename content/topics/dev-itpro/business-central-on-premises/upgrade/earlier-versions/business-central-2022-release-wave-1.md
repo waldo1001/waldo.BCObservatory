@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-30T09:04:08.826Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -172,7 +172,7 @@ narrative: generated
 
 > Upgrade guidance for on-premises Business Central 2022 release wave 1 (version 20). It covers technical upgrades from versions 14 to 19, C/AL to AL conversion, installing a version 20 update, moving tables between extensions, and upgrading permissions and reports. It also covers the compatibility matrix and the India data migration toolkit.
 
-Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2022 release wave 1 · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2022 release wave 1 · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -180,14 +180,14 @@ This section explains how to get an on-premises Business Central installation to
 
 The path depends on the source version. Versions 15 to 19 follow a database conversion, extension publishing and recompilation, tenant synchronization and data upgrade, with PowerShell cmdlets. Version 14 needs a C/AL to AL step. Separate pages cover an unmodified C/AL application and a customized one. The customized path uses the Txt2Al tool, DestinationAppsForMigration and migration.json. Supporting pages cover upgrading reports for platform rendering and upgrading permission sets to AL objects.
 
-Start with the entry page and the compatibility matrix to confirm your path. Then use the page for your source version. The table and field migration pages (up and down the dependency graph) apply when you move data between extensions. The India toolkit page covers a separate migration from Dynamics NAV 2016.
+Start with the entry page and the compatibility matrix to confirm your path. Then use the page for your source version. The table and field migration pages (up and down the dependency graph) apply when you move data between extensions. The India toolkit page covers a separate migration from Dynamics NAV 2016 India to Business Central 2021 release wave 2. It covers localization data but not customizations.
 
 ## Key points
 
 - The compatibility matrix lists supported upgrade paths between versions 14 and 29. Version 24 or earlier cannot upgrade directly to version 26 or later.
-- Technical upgrade to version 20 is supported from versions 17, 18 and 19. It covers database conversion, extension recompilation, tenant synchronization and data encryption management.
+- The Technical Upgrade to Version 20 page covers upgrades from versions 17, 18 or 19. It covers database conversion, report changes for platform rendering, extension recompilation, tenant synchronization and data encryption management.
 - Versions 15 to 19 have a PowerShell-based upgrade covering database conversion, extension publishing, tenant mounting and synchronization, data upgrade and permission set installation.
-- Version 14 upgrades convert C/AL to AL with Txt2Al. The customized path uses DestinationAppsForMigration and migration.json for two-phase table migration. The unmodified path replaces the C/AL base application with the Microsoft System and Base Application extensions.
+- Customized version 14 C/AL solutions are converted to AL with Txt2Al, and the upgrade uses DestinationAppsForMigration and migration.json for two-phase table migration. An unmodified C/AL application instead replaces the C/AL base application with the Microsoft System and Base Application extensions.
 - Reports from version 20 use platform rendering. Applications with Word and custom report layouts need a migration path, and report events change.
 - Permissions move from legacy data-based permissions to AL object-based Permission Set and Permission Set Extension objects.
 - Moving tables and fields between extensions uses migration.json. Moving down the dependency graph is direct. Moving up needs a two-stage process with a transition extension.

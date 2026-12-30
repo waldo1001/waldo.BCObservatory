@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 2f1dbba42e33f5c41569e78796ed7b9cff4ba8e48d3dd174c52b959817d225fb
@@ -330,7 +330,6 @@ links:
   localizations: []
   videos:
     - video/2N2NhNH7dsk
-    - video/S5Xw-b8YF-c
   posts:
     - post/aardvarklabs-blog/2017
     - post/aardvarklabs-blog/2678
@@ -373,7 +372,7 @@ children:
 coverage:
   learn: 261
   code: 1
-  video: 2
+  video: 1
   blog: 16
   guideline: 0
 bc_forms:
@@ -464,7 +463,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central’s New API Overview: A Modern Replacement for Web Services](../../../../posts/aardvarklabs-blog/4082.md) (community post): "API Overview page provides a modern, unified interface to discover all API pages in your environment"
 - [Dynamics 365 Business Central 2025 Wave 1 release: the state of SOAP deprecation.](../../../../posts/demiliani-com/11654.md) (community post): "New RT0053 telemetry signal available in version 26 to identify tenants using deprecated SOAP endpoints"
 - [Dynamics 365 Business Central: using a static IP address to access APIs.](../../../../posts/demiliani-com/11887.md) (community post): "third-party systems require a static IP address for API calls to Business Central"
-- [Why not start improving Business Central APIs definitions for supporting AI?](../../../../posts/demiliani-com/12036.md) (community post): "Business Central APIs lack AI-ready metadata that LLMs need to reliably call functions"
+- [Why not start improving Business Central APIs definitions for supporting AI?](../../../../posts/demiliani-com/12036.md) (community post): "API page Description properties should be exposed in Page Metadata table to pass dynamic API context"
 - [D365 Business Central: How to Fix Missing Sales Invoices in the API](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-d365-business-central-how-to-fix-missing-sales-invoices-in-the-api--9b9a0831d9.md) (community post): "The Sales Invoices API is built on the Sales Invoice Entity Aggregate table"
 - [API Pages vs API Queries in Business Central: When to Use Each](../../../../posts/thinkaboutit-be/7683.md) (community post): "API pages and API queries are two distinct REST API object types in Business Central"
 - [Quick Tip: BC28: What Is New in Document Reporting](../../../../posts/thinkaboutit-be/7813.md) (community post): "36 new document APIs covering sales, purchasing, inventory, and assembly"
@@ -475,7 +474,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 1 (BC28.2): Use new APIs for analyzing approval workflows for auditors and IT staff](../../../../posts/yzhums-com/74390.md) (community post): "Seven new read-only APIs for analyzing approval workflows"
 - [Business Central 2026 release wave 2 (BC29): New API Overview page to view all available APIs (Discover APIs with the API Overview page)](../../../../posts/yzhums-com/77607.md) (community post): "new API Overview page that provides a standard way to explore all available APIs"
 - [What's new in reporting: Layout Management and Report Inbox API's (2026 release wave 2)](../../../../videos/2N2NhNH7dsk.md) (video): "Report inbox APIs; API overview page for report inbox"
-- [What's New: APIs in E-Documents (2025 release wave 2)](../../../../videos/S5Xw-b8YF-c.md) (video): "E-Documents APIs; E-Document Business Events; Create E-Document from External Sources"
 
 ## Business Central pages and reports
 

@@ -12,7 +12,7 @@ review:
   at: "2026-12-20T00:41:23.654Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -379,9 +379,9 @@ links:
     - topic/dev-itpro/integration/integrating-with-infrastructure-services
     - topic/dev-itpro/integration/integrating-with-shopify
   localizations: []
-  videos:
-    - video/xqwJTCPD9tA
-  posts: []
+  videos: []
+  posts:
+    - post/demiliani-com/14203
   guidelines: []
   changes:
     - change/bcapps/10141
@@ -430,8 +430,8 @@ children:
 coverage:
   learn: 378
   code: 62
-  video: 1
-  blog: 0
+  video: 0
+  blog: 1
   guideline: 0
 bc_forms:
   - 1
@@ -581,7 +581,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9784 [E-Document Formats] Fix defects in V2 draft migration for XRechnung, PINT A-NZ and Factura-E](../../changes/bcapps/9784.md) (code change): "V2 draft import for XRechnung, PINT A-NZ and Factura-E"
 - [#9796 Show a message when an e-document file cannot be viewed or no data could be extracted](../../changes/bcapps/9796.md) (code change): "E-document import handling now displays user-friendly messages when a PDF file cannot be displayed"
 - [#9872 Add missing telemetry event IDs to E-Document Session.LogMessage calls](../../changes/bcapps/9872.md) (code change): "telemetry event IDs to E-Document and Avalara connector apps"
-- [Designing Modern Integrations in Business Central](../../videos/xqwJTCPD9tA.md) (video): "modern integrations; ai agents; bc quality; integration messages; spec-driven development"
+- [Why your Business Central job queue needs idempotent external effects when integrating external systems.](../../posts/demiliani-com/14203.md) (community post): "Job queue entries that call external APIs risk duplicating actions when AL transactions roll back"
 
 ## Business Central pages and reports
 

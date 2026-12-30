@@ -12,7 +12,7 @@ review:
   at: "2026-12-30T01:10:53.085Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -152,7 +152,10 @@ links:
     - video/_OClSlushOU
     - video/gAzmWJg9Z5g
   posts:
+    - post/wingate365-com/https-blog-wingate365-com-2026-06-graph-api-email-account-types-for-d365-html--562e57de51
     - post/yzhums-com/63730
+    - post/yzhums-com/63735
+    - post/yzhums-com/69818
     - post/yzhums-com/77475
   guidelines: []
   changes:
@@ -172,7 +175,7 @@ coverage:
   learn: 16
   code: 5
   video: 2
-  blog: 2
+  blog: 5
   guideline: 0
 bc_forms:
   - 1480
@@ -227,7 +230,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#8742 Enhance SharePoint error handling and add tests](../../../changes/bcapps/8742.md) (code change): "SharePoint error handling and add tests"
 - [#9454 Fix site scoped contextinfo](../../../changes/bcapps/9454.md) (code change): "SharePoint request-digest calls now correctly target site-scoped URLs"
+- [Graph API Email account types for D365 BC](../../../posts/wingate365-com/https-blog-wingate365-com-2026-06-graph-api-email-account-types-for-d365-html--562e57de51.md) (community post): "enables Business Central guest users to send email from their home domain addresses"
 - [Dynamics 365 Business Central Blog Series: Preview files directly in the web client](../../../posts/yzhums-com/63730.md) (community post): "preview various file types PDF, images, Word, Excel, PowerPoint, video directly in the Business Central web client"
+- [Dynamics 365 Business Central Blog Series: Integrate Business Central with SharePoint](../../../posts/yzhums-com/63735.md) (community post): "reading and uploading SharePoint files through AL and Graph API"
+- [Business Central 2026 release wave 1 (BC28): Storing Document Attachments outside the database (No customization) – See benefits of external storage support for document attachments](../../../posts/yzhums-com/69818.md) (community post): "external storage support for document attachments, allowing organizations to store attachments in SharePoint"
 - [Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365](../../../posts/yzhums-com/77475.md) (community post): "uses the Assisted Setup wizard to retrieve billing account information already maintained in Microsoft 365"
 - [Work Seamlessly with Microsoft Outlook, Excel, and Teams](../../../videos/_OClSlushOU.md) (video): "Work Seamlessly with Microsoft Outlook, Excel, and Teams"
 - [What's New: Key Updates in Learning Content (docs) for Systems Architects and Integration Developers](../../../videos/gAzmWJg9Z5g.md) (video): "Microsoft 365 and Office Apps Integration Documentation; Power Platform Integration Documentation"

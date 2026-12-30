@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:22:18.230Z"
   flags: []
 generated:
-  at: "2026-12-30T01:06:27.481Z"
+  at: "2026-12-30T09:01:10.173Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -72,8 +72,7 @@ links:
   objects:
     - object/report/99000791
     - object/report/99000753
-  features:
-    - feature/573322
+  features: []
   topics: []
   localizations: []
   videos: []
@@ -180,12 +179,10 @@ features:
     verified: false
     status_source: video
   - name: Ad hoc analysis on manufacturing ledger pages
-    status: ga
+    status: unclear
     t: 1287
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573322"
+    status_source: video
   - name: Open in Excel from list pages
     status: unclear
     t: 1343
@@ -267,10 +264,8 @@ The presenter then runs the Where Used report and reviews code changes in it and
 | RDLC layout removal and Excel layout default | status not stated, demoed | [12:35](https://www.youtube.com/watch?v=VoiUhPb6HQ0&t=755s) |
 | Report data export to data set only | status not stated | [14:49](https://www.youtube.com/watch?v=VoiUhPb6HQ0&t=889s) |
 | Manufacturing analytics site | status not stated | [20:42](https://www.youtube.com/watch?v=VoiUhPb6HQ0&t=1242s) |
-| Ad hoc analysis on manufacturing ledger pages | generally available (roadmap [Use system audit fields in analysis mode and in profiles](../features/573322.md)), demoed | [21:27](https://www.youtube.com/watch?v=VoiUhPb6HQ0&t=1287s) |
+| Ad hoc analysis on manufacturing ledger pages | status not stated, demoed | [21:27](https://www.youtube.com/watch?v=VoiUhPb6HQ0&t=1287s) |
 | Open in Excel from list pages | status not stated, demoed | [22:23](https://www.youtube.com/watch?v=VoiUhPb6HQ0&t=1343s) |
-
-A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

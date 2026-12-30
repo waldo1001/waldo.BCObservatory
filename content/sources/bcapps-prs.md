@@ -2,7 +2,7 @@
 id: source/bcapps-prs
 type: source
 title: microsoft/BCApps pull requests
-summary: "microsoft/BCApps pull requests: 1781 code changes in the knowledge base, 2026-07-07 to 2026-12-29, mostly about finance, development, integration."
+summary: "microsoft/BCApps pull requests: 1782 code changes in the knowledge base, 2026-07-07 to 2026-12-29, mostly about finance, development, integration."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-30T00:12:11.386Z"
+  at: "2026-12-30T08:37:37.194Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 87b92d1712347156d1501e314632632bfa668ac5cf2e2fd449d8a996fe371379
+  input_hash: ef08d1beaf5a20e091c00577cd554e7add4b30a98db8143669391f519692a840
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
@@ -1809,6 +1809,7 @@ links:
     - change/bcapps/15508
     - change/bcapps/15265
     - change/bcapps/14895
+    - change/bcapps/15413
     - change/bcapps/15740
     - change/bcapps/15623
     - change/bcapps/15718
@@ -1822,7 +1823,7 @@ url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 1781
+item_count: 1782
 footprint:
   systems:
     - id: finance
@@ -1839,13 +1840,13 @@ footprint:
       weight: 313
   topics:
     - id: bc30
-      weight: 1608
+      weight: 1609
     - id: main
-      weight: 1608
+      weight: 1609
     - id: fix
       weight: 1123
     - id: feature
-      weight: 479
+      weight: 480
     - id: bc29
       weight: 173
     - id: releases/29.x
@@ -1890,7 +1891,7 @@ last_item: "2026-12-29"
 
 # microsoft/BCApps pull requests
 
-> microsoft/BCApps pull requests: 1781 code changes in the knowledge base, 2026-07-07 to 2026-12-29, mostly about finance, development, integration.
+> microsoft/BCApps pull requests: 1782 code changes in the knowledge base, 2026-07-07 to 2026-12-29, mostly about finance, development, integration.
 
 [https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -1898,10 +1899,10 @@ last_item: "2026-12-29"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| finance (698) | bc30 (1608) | codeunit Gen. Jnl.-Post Line (39) |
-| development (691) | main (1608) | page Expense Agent Setup Wizard (33) |
+| finance (698) | bc30 (1609) | codeunit Gen. Jnl.-Post Line (39) |
+| development (691) | main (1609) | page Expense Agent Setup Wizard (33) |
 | integration (538) | fix (1123) | table Expense Report Header (28) |
-| inventory (355) | feature (479) | codeunit Export XRechnung Document (27) |
+| inventory (355) | feature (480) | codeunit Export XRechnung Document (27) |
 | copilot (343) | bc29 (173) | table Expense Agent Setup (27) |
 | sales (313) | releases/29.x (173) | table Expense Report Line (27) |
 |  | refactor (83) | page Expense Agent Setup (26) |
@@ -1916,7 +1917,7 @@ last_item: "2026-12-29"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 882
-- 2026-Q4: **************************************** 899
+- 2026-Q4: **************************************** 900
 
 ## Most recent
 
@@ -1927,6 +1928,7 @@ Items per quarter, oldest first:
 - [#15718 [Main] - Bug 624708: [Expense Management] Users sync - There should be a configuration wizard to ask if the Employees should be created behind if no match is found](../changes/bcapps/15718.md) (2026-12-29)
 - [#15623 [Main]-Bug 665310: [Expense management][Approver] Expense User is not visible in the Approver assist edit](../changes/bcapps/15623.md) (2026-12-29)
 - [#15740 [main] bug 665400 - Update VAT Control Report for legislative changes and improve related functionalities](../changes/bcapps/15740.md) (2026-12-29)
+- [#15413 Slice 576196: Extend the Production Definition Wizard for subcontracting purchase lines](../changes/bcapps/15413.md) (2026-12-29)
 - [#14895 Expense Agent: keep employee reimbursement currency on API-created expense reports](../changes/bcapps/14895.md) (2026-12-29)
 - [#15265 [Main]-Bug 663911: [All-e]Multiple Posting Groups functionality ruining accountability in the Spanish version - Scenario 3(b)- #15242](../changes/bcapps/15265.md) (2026-12-29)
 - [#15508 [MAIN]US Inventory Valuation shows remaining quantity after drop shipments are fully reversed](../changes/bcapps/15508.md) (2026-12-29)
@@ -1939,6 +1941,5 @@ Items per quarter, oldest first:
 - [#15733 [Shopify] Prevent Role Center delays from shipment cues](../changes/bcapps/15733.md) (2026-12-28)
 - [#15593 [Shopify] Preserve full product types and order names](../changes/bcapps/15593.md) (2026-12-28)
 - [#15591 [Shopify] Default shop URL from sign-up context](../changes/bcapps/15591.md) (2026-12-28)
-- [#15568 [main] Reversing a G/L entry with the same document number as an unrelated Deferral deletes the Deferral header/lines.](../changes/bcapps/15568.md) (2026-12-28)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

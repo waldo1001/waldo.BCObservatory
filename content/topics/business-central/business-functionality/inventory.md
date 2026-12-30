@@ -12,7 +12,7 @@ review:
   at: "2026-12-02T01:08:55.426Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -455,6 +455,7 @@ links:
     - change/bcapps/14639
     - change/bcapps/15092
     - change/bcapps/15231
+    - change/bcapps/15508
     - change/bcapps/9447
     - change/bcapps/9582
     - change/bcapps/9631
@@ -660,6 +661,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14639 [29.x]- Item Journal approval link fails after approver switches batches](../../../changes/bcapps/14639.md) (code change): "Item Journal approval link fails after approver switches batches"
 - [#15092 Inventory: Reject off-precision Qty. to Ship and Qty. to Receive on transfer lines](../../../changes/bcapps/15092.md) (code change): "Transfer lines now validate Qty. to Ship and Qty. to Receive against the unit of measure's quantity rounding precision"
 - [#15231 Bug 663934: [IcM] Race condition issue in concurrent inventory posting](../../../changes/bcapps/15231.md) (code change): "Item Jnl.-Post Line no longer uses a ReadUncommitted read that could pick up a dirty record"
+- [#15508 [MAIN]US Inventory Valuation shows remaining quantity after drop shipments are fully reversed](../../../changes/bcapps/15508.md) (code change): "The report no longer shows remaining quantity after drop shipments are fully reversed"
 - [#9447 [Extensibility Request] issue 30239: add OnBeforeOnRunOnCheckWarehouse event in Mfg. Item Jnl. Check Line](../../../changes/bcapps/9447.md) (code change): "manufacturing warehouse validation for specific item journal transactions"
 - [#9582 636017 Move Inventory report action tooltips to report objects](../../../changes/bcapps/9582.md) (code change): "11 inventory reports now define their tooltip on the report object"
 - [#9631 [Main]- "Filter by Attribute" action does not apply the filter under specific circumstances](../../../changes/bcapps/9631.md) (code change): "Filter by Attribute action on the Item List page now preserves user-applied filters"

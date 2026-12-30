@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -140,6 +140,7 @@ links:
   videos: []
   posts:
     - post/aardvarklabs-blog/3348
+    - post/demiliani-com/17568
     - post/yzhums-com/22035
     - post/yzhums-com/64474
     - post/yzhums-com/65999
@@ -175,7 +176,7 @@ coverage:
   learn: 14
   code: 0
   video: 0
-  blog: 6
+  blog: 7
   guideline: 0
 bc_forms: []
 member_hash: f33e0b05969bd241cd9a1772129a10fa1fed0a52c873f9fef18f928c6cfd523a
@@ -261,6 +262,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#321 Clarify DataClassification inheritance and AS0016 in privacy reviews](../../../../../changes/bcquality/321.md) (code change): "DataClassification inheritance and AS0016 in privacy reviews"
 - [#325 Clarify company selection after Reset and test intentional remote reads](../../../../../changes/bcquality/325.md) (code change): "clarify how to distinguish legitimate cross-company lookups from unauthorized data exposure"
 - [Step-by-Step Guide to Secure Business Central Agent Implementations in AL](../../../../../posts/aardvarklabs-blog/3348.md) (community post): "implementing restrictive profiles, page customizations, and permission sets"
+- [Giving an AI agent the keys to Business Central: practical security tips.](../../../../../posts/demiliani-com/17568.md) (community post): "AI agents need their own application identity with narrow permissions built from the task backwards"
 - [Dynamics 365 Business Central: Do users really need permissions for Temporary Tables? (Permissions and temporary tables)](../../../../../posts/yzhums-com/22035.md) (community post): "Temporary tables in Dynamics 365 Business Central do not require Table Data permissions"
 - [Dynamics 365 Business Central: How to check whether the current user has only the Microsoft 365 Plan in AL](../../../../../posts/yzhums-com/64474.md) (community post): "Check if the user's Plan ID matches the Microsoft 365 Plan ID from the Plan Ids codeunit"
 - [Dynamics 365 Business Central: Remove obsolete permissions from all permission sets](../../../../../posts/yzhums-com/65999.md) (community post): "Permission sets contain permissions for specific database objects and must be assigned to users"

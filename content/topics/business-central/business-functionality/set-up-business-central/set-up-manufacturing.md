@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:57.224Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -198,6 +198,7 @@ links:
   localizations: []
   videos: []
   posts:
+    - post/olofsimren-com/4067
     - post/yzhums-com/67657
     - post/yzhums-com/71239
   guidelines: []
@@ -212,6 +213,7 @@ links:
     - change/bcapps/14112
     - change/bcapps/14811
     - change/bcapps/15331
+    - change/bcapps/15413
     - change/bcapps/15473
     - change/bcapps/9067
     - change/bcapps/9122
@@ -232,7 +234,7 @@ coverage:
   learn: 13
   code: 67
   video: 0
-  blog: 2
+  blog: 3
   guideline: 0
 bc_forms:
   - 911
@@ -372,6 +374,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14112 Slice 638981: Add default production order location to Manufacturing Setup](../../../../changes/bcapps/14112.md) (code change): "Manufacturing Setup gets a Default Location Code that fills in once on new"
 - [#14811 [main] Manufacturing – Changing Starting Date-Time on a Prod. Order Routing line fails with "The sum of setup, move and wait time exceeds the available time in the period" when Queue Time is set and Schedule Manually is enabled](../../../../changes/bcapps/14811.md) (code change): "queue time was set and manual scheduling was enabled"
 - [#15331 Skip production-order warning when Manufacturing Setup is missing](../../../../changes/bcapps/15331.md) (code change): "Skip production-order warning when Manufacturing Setup is missing"
+- [#15413 Slice 576196: Extend the Production Definition Wizard for subcontracting purchase lines](../../../../changes/bcapps/15413.md) (code change): "Subcontracting management codeunit enhanced with manufacturing setup field"
 - [#15473 Slice 574064: Add a Manufacturing category to Manual Setup](../../../../changes/bcapps/15473.md) (code change): "Manufacturing category is now available in Manual Setup"
 - [#9067 Production Definition Wizard - Implementation](../../../../changes/bcapps/9067.md) (code change): "New wizard pages and configuration fields added to Manufacturing Setup"
 - [#9122 Bug 641488: Add "Calendar Entries Available Until" FlowField to Work/Machine Center](../../../../changes/bcapps/9122.md) (code change): "new FlowField called Calendar Entries Available Until has been added to Work Center and Machine Center"
@@ -381,6 +384,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9277 Add PRODUCED item template to Contoso Coffee manufacturing demo data](../../../../changes/bcapps/9277.md) (code change): "PRODUCED item template with manufacturing-specific settings like replenishment system, manufacturing policy"
 - [#9787 [Subcontracting] Added actionable notification when a vendor does not have a subcontracting location code](../../../../changes/bcapps/9787.md) (code change): "enabling early detection of missing configuration before downstream"
 - [#9818 [Subcontracting] Added assisted setup guide for initial app configuration](../../../../changes/bcapps/9818.md) (code change): "Added assisted setup guide for initial app configuration"
+- [The New Subcontracting Functionality in Business Central Version 29](../../../../posts/olofsimren-com/4067.md) (community post): "subcontracting location on the vendor and automatically created transfer orders"
 - [Business Central 2025 wave 2 (BC27): Configure the default calculation for the Calculate Consumption report (Default Consumption Calculation Based on)](../../../../posts/yzhums-com/67657.md) (community post): "Manufacturing Setup now has a Default Consumption Calculation Based on field"
 - [Business Central 2026 release wave 1 (BC28): Add the Description 2 field to various pages to gain more insight (planning, routing, production order creation, and related processes)](../../../../posts/yzhums-com/71239.md) (community post): "Description 2 is added at table level and supported across planning, routing, production order creation"
 

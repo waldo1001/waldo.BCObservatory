@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2026-12-30T09:04:08.828Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: dc583f683b80cced0c41f014cc2377849c66cc61e58b88d03d8e61c32a919883
@@ -218,6 +218,7 @@ links:
   videos:
     - video/6bX7Ab4KYMA
     - video/Gwgpj1U1wxI
+    - video/mZNfMPpxovE
     - video/O921cRqXdiw
   posts: []
   guidelines: []
@@ -240,7 +241,7 @@ children:
 coverage:
   learn: 26
   code: 0
-  video: 3
+  video: 4
   blog: 0
   guideline: 0
 bc_forms: []
@@ -286,6 +287,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12206 Track C5 migration usage consistently](../../../changes/bcapps/12206.md) (code change): "C5 migration now emits standard cloud migration telemetry events"
 - [What's New: Cloud Migration Tooling (2026 release wave 1)](../../../videos/6bX7Ab4KYMA.md) (video): "cloud migration; custom migration tool; migration platform; sql sources"
 - [Introduction to Business Central Cloud Migration (2023)](../../../videos/Gwgpj1U1wxI.md) (video): "cloud migration; azure data factory; sql to sql copy; integration runtime"
+- [Historical Snapshot (2024)](../../../videos/mZNfMPpxovE.md) (video): "GP migration; historical snapshot; transactional data; gp cloud migration tool"
 - [What's New: Cloud Migration and Upgrade (2023)](../../../videos/O921cRqXdiw.md) (video): "cloud migration; data replication; performance optimization; azure data factory"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

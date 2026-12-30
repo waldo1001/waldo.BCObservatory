@@ -18,7 +18,7 @@ review:
   at: "2026-10-30T08:07:45.919Z"
   flags: []
 generated:
-  at: "2026-11-30T00:15:18.424Z"
+  at: "2026-12-30T08:37:37.194Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -100,7 +100,7 @@ preview:
   image_h: null
   site_name: BC Captain
   favicon: https://bccaptain.com.au/favicon.svg
-  probed_at: "2026-11-30T00:39:06.744Z"
+  probed_at: "2026-12-30T08:57:02.392Z"
 ---
 
 # BC Word Layout MCP (Part 2): Build your first sales quote layout

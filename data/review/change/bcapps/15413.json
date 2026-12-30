@@ -1,0 +1,26 @@
+{
+  "item_id": "change/bcapps-prs/15413",
+  "input_hash": "dd4f82134b25d42aac14f39e69db9b79d40dc59d6f52525b80ac00d9afa4b06b",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-30T09:03:11.483Z",
+  "issues": [
+    "Key point says the new Manufacturing Setup field lives in the Subcontracting Management codeunit. The files show it in the Manufacturing Setup table and page extensions.",
+    "Key point about 'new wizard pages' overstates the change: the added objects are page extensions on the temporary BOM, component and routing list pages, plus a subscriber codeunit.",
+    "Key point about purchase line component and routing synchronization is not supported by the description.",
+    "The summary leaves out save behavior and the new setup field, both of which the description mentions. 'For manufacturing orders' is not stated in the source.",
+    "Change kind feature, behavior_change true and breaking false are reasonable. The BaseApp page diffs only add lines (+1 and +2, no deletions), so nothing is removed that would break extensions."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.061548,
+    "changes_in_call": 1
+  }
+}

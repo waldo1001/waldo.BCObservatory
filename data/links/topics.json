@@ -17443,14 +17443,14 @@
     "change/bcapps/14895": {
       "kind": "change",
       "key": "change/bcapps/14895",
-      "hash": "808b9044f7d31ea3e875c6e519c9d5dee9d707538a01211b1a15f6546c21a153",
+      "hash": "60685793979d4c08476f2122ec15eaef463b4c04b7972163c2da945ded03ffb2",
       "title": "#14895 Expense Agent: keep employee reimbursement currency on API-created expense reports",
       "source": "bcapps-prs",
-      "at": "2026-12-30T01:07:00.950Z",
+      "at": "2026-12-30T09:01:33.644Z",
       "matches": [
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Expense Agent: keep employee reimbursement currency on API-created expense reports"
+          "quote": "Expense Reports API now preserves the employee's reimbursement currency"
         }
       ]
     },
@@ -18707,6 +18707,28 @@
         }
       ]
     },
+    "change/bcapps/15413": {
+      "kind": "change",
+      "key": "change/bcapps/15413",
+      "hash": "90d34e2bf594a30bc01bc4dee2e6045ac6a2fcbec71250d0fcf6ed153d66996d",
+      "title": "#15413 Slice 576196: Extend the Production Definition Wizard for subcontracting purchase lines",
+      "source": "bcapps-prs",
+      "at": "2026-12-30T09:01:34.907Z",
+      "matches": [
+        {
+          "topic": "topic/business-central/business-functionality/manufacturing/subcontracting",
+          "quote": "Production Definition Wizard for subcontracting purchase lines"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/manufacturing",
+          "quote": "manufacturing orders is extended to handle subcontracting purchase lines"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-manufacturing",
+          "quote": "Subcontracting management codeunit enhanced with manufacturing setup field"
+        }
+      ]
+    },
     "change/bcapps/15416": {
       "kind": "change",
       "key": "change/bcapps/15416",
@@ -18891,18 +18913,22 @@
     "change/bcapps/15508": {
       "kind": "change",
       "key": "change/bcapps/15508",
-      "hash": "6e40ded7beb94793b4d06e69dd856a33f192e5f29703a5855496cdafbafd0370",
+      "hash": "26b4b6709fb5f456bd7d97415a65f285ae777e4d431f0af975f146783e35e49b",
       "title": "#15508 [MAIN]US Inventory Valuation shows remaining quantity after drop shipments are fully reversed",
       "source": "bcapps-prs",
-      "at": "2026-12-30T01:07:01.058Z",
+      "at": "2026-12-30T09:01:34.011Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
-          "quote": "Inventory Valuation report now correctly displays zero remaining quantity after drop shipments are fully reversed"
+          "topic": "topic/business-central/business-functionality/inventory/inventory-analytics/built-in-inventory-and-warehouse-reports",
+          "quote": "US Inventory Valuation report no longer shows remaining quantity after drop shipments"
         },
         {
-          "topic": "topic/business-central/business-functionality/inventory/inventory-analytics/built-in-inventory-and-warehouse-reports",
-          "quote": "The Inventory Valuation report now correctly displays zero remaining quantity after drop shipments"
+          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
+          "quote": "Inventory Valuation shows remaining quantity after drop shipments are fully reversed"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/inventory",
+          "quote": "The report no longer shows remaining quantity after drop shipments are fully reversed"
         }
       ]
     },
@@ -19104,13 +19130,13 @@
     "change/bcapps/15623": {
       "kind": "change",
       "key": "change/bcapps/15623",
-      "hash": "495f8c6191ebafec9512b115e020bd543dfa6663ddf9e5e03a62a4de806adf46",
+      "hash": "3592a77a52dfc74462665d6563e9a26361beac484fbb4f470b4d4195e50252c8",
       "title": "#15623 [Main]-Bug 665310: [Expense management][Approver] Expense User is not visible in the Approver assist edit",
       "source": "bcapps-prs",
-      "at": "2026-12-30T01:07:00.950Z",
+      "at": "2026-12-30T09:01:33.644Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview/expense-agent-overview",
+          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
           "quote": "Expense approvers are now matched case-insensitively in lookups"
         }
       ]
@@ -19160,10 +19186,10 @@
     "change/bcapps/15658": {
       "kind": "change",
       "key": "change/bcapps/15658",
-      "hash": "aa5ebe58d8828a24da4e8bd5b18b1fec9bb22f8a893f3a51b31a45601312f27c",
+      "hash": "686eaf103760dc6e5a31968c8acf59c294bb78457f60e21a8341e676c4d9faad",
       "title": "#15658 [main] bug 661264 - Fix Payment Method retrieval in Cash Desk Management to handle missing entries",
       "source": "bcapps-prs",
-      "at": "2026-12-30T01:07:01.808Z",
+      "at": "2026-12-30T09:01:32.636Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/local-functionality/czech-republic/core-finance",
@@ -19272,28 +19298,28 @@
     "change/bcapps/15718": {
       "kind": "change",
       "key": "change/bcapps/15718",
-      "hash": "d3164387b237ee1a3b0731dff8b34a966e0dc8fb23a7b9dc3a509e0ddd23a790",
+      "hash": "64c3679a0c3155445ac099e40f9e2ef302a632bd1d32e778d19e2d665d63fe8a",
       "title": "#15718 [Main] - Bug 624708: [Expense Management] Users sync - There should be a configuration wizard to ask if the Employees should be created behind if no match is found",
       "source": "bcapps-prs",
-      "at": "2026-12-30T01:07:00.950Z",
+      "at": "2026-12-30T09:01:33.644Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "The Expense Management user synchronization now includes a configuration wizard"
+          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
+          "quote": "configuration wizard to ask if the Employees should be created"
         }
       ]
     },
     "change/bcapps/15722": {
       "kind": "change",
       "key": "change/bcapps/15722",
-      "hash": "caa96c5450caa8953b0da2f2d5d07c0515c37fcf290c040b055e2ba6b3fa73cf",
+      "hash": "4dbf2e329a8277723688eb92082248a99c0cb89e1592761c670796e4f274e093",
       "title": "#15722 [Main] - Bug 665305: [Expense Management] [UX] Canceled Posted Expense Report - Disable an action and consider showing the status in General tab",
       "source": "bcapps-prs",
-      "at": "2026-12-30T01:07:00.950Z",
+      "at": "2026-12-30T09:01:33.644Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview",
-          "quote": "Posted expense reports now display a canceled status badge"
+          "topic": "topic/business-central/business-functionality/expense-management-preview/work-with-expense-agent",
+          "quote": "Posted Expense Report card now shows the canceled status"
         }
       ]
     },
@@ -19331,14 +19357,14 @@
     "change/bcapps/15740": {
       "kind": "change",
       "key": "change/bcapps/15740",
-      "hash": "2bb8fd50d5e04d52c4f0206c8cd5491d7f4caf24b7eb3eba8b8fd92e3f271406",
+      "hash": "9a3a43968c90f658ab3f405640d751a88aab8fa640f3231ede012fb027aa850b",
       "title": "#15740 [main] bug 665400 - Update VAT Control Report for legislative changes and improve related functionalities",
       "source": "bcapps-prs",
-      "at": "2026-12-30T01:07:01.808Z",
+      "at": "2026-12-30T09:01:32.636Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/local-functionality/czech-republic/vat",
-          "quote": "Czech VAT Control Report now validates correction types based on the XML format saved on the report header"
+          "quote": "The Czech VAT Control Report now checks correction types against the XML format"
         }
       ]
     },
@@ -29224,10 +29250,10 @@
     "post/demiliani-com/11666": {
       "kind": "post",
       "key": "post/demiliani-com/11666",
-      "hash": "d2e9aadb1781157a66ab4bfae0d26ccafe205c29b05f937967bd9c45270217cd",
+      "hash": "8252d4eb24dc4088871cbba56808812a8e68ff66571ead2a8a4ce7a322c717c0",
       "title": "An MCP server for Dynamics 365 Business Central? Why not?",
       "source": "demiliani-com",
-      "at": "2026-11-30T11:11:49.048Z",
+      "at": "2026-12-30T09:01:38.268Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -29324,10 +29350,10 @@
     "post/demiliani-com/11932": {
       "kind": "post",
       "key": "post/demiliani-com/11932",
-      "hash": "d683f5fc53c2c64aed220229395fba0a99f358668e3ec7875108eb52319b520e",
+      "hash": "01f4de86d3aa7258d8094dbd309d3fec9a39c64d58ba10b4e220b96d982d891a",
       "title": "High performance workflows with Azure Logic Apps: using Azure SQL as storage provider.",
       "source": "demiliani-com",
-      "at": "2026-11-30T11:11:49.048Z",
+      "at": "2026-12-30T09:01:39.019Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-azure-services",
@@ -29384,14 +29410,18 @@
     "post/demiliani-com/12036": {
       "kind": "post",
       "key": "post/demiliani-com/12036",
-      "hash": "ef60bd3e8479b9765aeee99aaf6205b61d3752d396777449d97d096ce7b9068a",
+      "hash": "d8e83a54ce742ddb56f26afbdde6434f37e41c79ef5ef8d6744be9bcf7ccd372",
       "title": "Why not start improving Business Central APIs definitions for supporting AI?",
       "source": "demiliani-com",
-      "at": "2026-11-30T11:11:49.048Z",
+      "at": "2026-12-30T09:01:39.019Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/web-services/apis",
+          "topic": "topic/dev-itpro/integration-with-ai",
           "quote": "Business Central APIs lack AI-ready metadata that LLMs need to reliably call functions"
+        },
+        {
+          "topic": "topic/dev-itpro/integration/web-services/apis",
+          "quote": "API page Description properties should be exposed in Page Metadata table to pass dynamic API context"
         }
       ],
       "second": {
@@ -29671,10 +29701,10 @@
     "post/demiliani-com/12532": {
       "kind": "post",
       "key": "post/demiliani-com/12532",
-      "hash": "a4fb59d8a671787027822184616d184e8a5a6126e88e4b779da154e7bcb80ceb",
+      "hash": "c40ee96570aaf4f636b75a989dd1dff19fde039cd904a3984bf838a311b88237",
       "title": "Do you have Azure Functions running on Linux Consumption plan? It’s time to migrate…",
       "source": "demiliani-com",
-      "at": "2026-11-30T11:11:49.056Z",
+      "at": "2026-12-30T09:01:39.019Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -29993,10 +30023,10 @@
     "post/demiliani-com/13197": {
       "kind": "post",
       "key": "post/demiliani-com/13197",
-      "hash": "f94d050eaa551accbcfaad35f9579beb7c9a02efc6dd4a07a1c808617482851e",
+      "hash": "b09eba672a22510f99f5e689423522ef1f552fe802fb98257eaf2cce0b46b854",
       "title": "Do you have applications connecting to an Azure Storage Account? Be sure to use TLS 1.2 or later.",
       "source": "demiliani-com",
-      "at": "2026-11-30T11:11:49.056Z",
+      "at": "2026-12-30T09:01:39.019Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -30073,11 +30103,16 @@
     "post/demiliani-com/13324": {
       "kind": "post",
       "key": "post/demiliani-com/13324",
-      "hash": "35981757973e2229c4b1fd4744118974d396f6038edf62c7fe7c0e137452e87b",
+      "hash": "ed9b2cedaf9a6970c407c7a2ae71fbfeb6270ff1d68e2dcf882bd19983157199",
       "title": "Azure Logic Apps: never share the same storage account between different apps.",
       "source": "demiliani-com",
-      "at": "2026-11-30T11:11:49.056Z",
-      "matches": [],
+      "at": "2026-12-30T09:01:39.019Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-azure-services",
+          "quote": "Azure Logic Apps: never share the same storage account between different apps"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -30390,14 +30425,14 @@
     "post/demiliani-com/13840": {
       "kind": "post",
       "key": "post/demiliani-com/13840",
-      "hash": "fc2809e8196378526b3879996d43101ff0357ba862f15cc8dce8a0b0a72e90ee",
+      "hash": "354799758e6d032414bd3acb404980de4ebb5384240861cf3c3d255611d60b82",
       "title": "Securely accessing an Azure OpenAI model from an Azure Logic Apps Standard AI agent using a Private Endpoint.",
       "source": "demiliani-com",
-      "at": "2026-11-30T11:11:49.056Z",
+      "at": "2026-12-30T09:01:39.019Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-with-azure-services",
-          "quote": "Securely accessing an Azure OpenAI model from an Azure Logic Apps"
+          "topic": "topic/dev-itpro/integration-with-ai",
+          "quote": "Securely accessing an Azure OpenAI model from an Azure Logic Apps Standard AI agent"
         }
       ],
       "second": {
@@ -30654,18 +30689,22 @@
     "post/demiliani-com/14203": {
       "kind": "post",
       "key": "post/demiliani-com/14203",
-      "hash": "77e4b51413905af150ead6c97bfd98764aac7cd94005ec7ae2897a7b55e453ee",
+      "hash": "4783b85a6b1c6620de11f72ce81c525970c479e1324f8b4489085aea822446e0",
       "title": "Why your Business Central job queue needs idempotent external effects when integrating external systems.",
       "source": "demiliani-com",
-      "at": "2026-11-30T11:11:49.056Z",
+      "at": "2026-12-30T09:01:46.980Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/calling-external-services",
-          "quote": "Job queue entries that call external APIs risk duplicating actions"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/error-handling",
+          "quote": "AL transaction rollback does not undo external API calls, creating a gap"
         },
         {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/error-handling",
-          "quote": "AL transaction rollback does not undo external API calls"
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/calling-external-services",
+          "quote": "Calling external APIs before updating local records; if the local update fails"
+        },
+        {
+          "topic": "topic/dev-itpro/integration",
+          "quote": "Job queue entries that call external APIs risk duplicating actions when AL transactions roll back"
         }
       ],
       "second": {
@@ -30846,11 +30885,16 @@
     "post/demiliani-com/17492": {
       "kind": "post",
       "key": "post/demiliani-com/17492",
-      "hash": "928e05fd7fa37b14605602cdb37649420391a7fdaa7157aa1106970a5d4164c5",
+      "hash": "f3b9c992575c6ac2b4db6f68695d31a3e9d5d3254452e5686cb90d78d60dd880",
       "title": "Securing your Azure Storage Account: a guide to enabling Business Central-only access using Network Security Perimeter (part2) – now with Service Tags.",
       "source": "demiliani-com",
-      "at": "2026-12-01T01:05:29.149Z",
-      "matches": [],
+      "at": "2026-12-30T09:01:46.980Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/integrating-with-azure-services",
+          "quote": "Restrict an Azure Storage Account to Business Central traffic by choosing the Dynamics365BusinessCentral service tag"
+        }
+      ],
       "second": {
         "at": "2026-12-01T01:05:11.077Z",
         "dropped": [
@@ -30957,11 +31001,24 @@
     "post/demiliani-com/17568": {
       "kind": "post",
       "key": "post/demiliani-com/17568",
-      "hash": "c2646ae33f7714dd7149f89b281f3d2922d89b88e93c8e6011025468482785a4",
+      "hash": "cb14509965ac1df3d4c76146e3e45cda7872dd98f0133787cc9dc589e3a06e73",
       "title": "Giving an AI agent the keys to Business Central: practical security tips.",
       "source": "demiliani-com",
-      "at": "2026-12-01T01:05:29.149Z",
-      "matches": [],
+      "at": "2026-12-30T09:01:46.980Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
+          "quote": "AI agents need their own application identity with narrow permissions built from the task backwards"
+        },
+        {
+          "topic": "topic/dev-itpro/development/rules-guidelines-and-best-practices/best-practices/security",
+          "quote": "Securing AI agents that act on data in Business Central requires deliberate choices about identity, permissions, validation and oversight"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security/permission-sets-and-entitlements-overvie",
+          "quote": "AI agents need their own application identity with narrow permissions built from the task backwards"
+        }
+      ],
       "second": {
         "at": "2026-12-01T01:05:11.077Z",
         "dropped": [
@@ -32593,10 +32650,10 @@
     "post/gerardorenteria-blog/11401": {
       "kind": "post",
       "key": "post/gerardorenteria-blog/11401",
-      "hash": "d4a0ced553c10582996c29fd6efb95853364ce0b2b606f572e7f87c68a95882a",
+      "hash": "9542895b9a91bf5aca49a45f2befece0824e6839fd575a54a5ed9e7c010efe17",
       "title": "🤖 Manage your projects, repositories, and more with Azure DevOps MCP Server ✅",
       "source": "gerardorenteria-blog",
-      "at": "2026-11-30T11:11:49.056Z",
+      "at": "2026-12-30T09:01:46.980Z",
       "matches": [],
       "second": {
         "at": "2026-11-30T11:11:48.038Z",
@@ -33281,14 +33338,14 @@
     "post/gerardorenteria-blog/13537": {
       "kind": "post",
       "key": "post/gerardorenteria-blog/13537",
-      "hash": "98a068907b79bd2c48deeef6e9ae83885ef71ef907d6483f2ee226c3e962c091",
+      "hash": "4f81cab7a8846664e400ca6474e839ae8fd11b747b7fd2d9f90279c3bfa156ca",
       "title": "🎂 Birthday Message Wall (Enhancing Business Central’s HR)🎉",
       "source": "gerardorenteria-blog",
-      "at": "2026-10-21T09:18:53.317Z",
+      "at": "2026-12-30T09:01:48.963Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/development/extensibility/extending-al-objects",
-          "quote": "Stores birthday data via extended employee table with automatic calculations"
+          "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
+          "quote": "A Birthday Message Wall extension adds human celebration features to Business Central's HR module"
         }
       ],
       "second": {
@@ -34623,10 +34680,10 @@
     "post/jpearson-blog/1563": {
       "kind": "post",
       "key": "post/jpearson-blog/1563",
-      "hash": "720e827108bcf8e8cd7bdc1bb0e61624fa313340b135405c8cf8b29dcbac4e40",
+      "hash": "28b68d470d96dcde062884e01363e2bf64679cde22c5cc7b372c3cb9b997b292",
       "title": "Using Azure DevOps Wiki as a WYSIWYG Editor for Your Static Site",
       "source": "jpearson-blog",
-      "at": "2026-11-30T11:11:49.056Z",
+      "at": "2026-12-30T09:01:46.980Z",
       "matches": [],
       "second": {
         "at": "2026-10-23T01:10:26.625Z",
@@ -34664,14 +34721,14 @@
     "post/jpearson-blog/1601": {
       "kind": "post",
       "key": "post/jpearson-blog/1601",
-      "hash": "4c55a177bc50c3c973dde385bb0929d3a4db937ffb93c13edc58b3f1636904a8",
+      "hash": "c5bc09ea8f61ff178fde87a1e199dc8392d56759ca82aa09d0f80144627e8d74",
       "title": "Integration with Azure Static Web Apps from Business Central",
       "source": "jpearson-blog",
-      "at": "2026-11-30T11:11:49.056Z",
+      "at": "2026-12-30T09:01:46.980Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-azure-services",
-          "quote": "Integration with Azure Static Web Apps from Business Central"
+          "quote": "Integration with Azure Static Web Apps from Business Central by using the WebPageViewer control add-in"
         }
       ],
       "second": {
@@ -34760,14 +34817,14 @@
     "post/katson-com/5026": {
       "kind": "post",
       "key": "post/katson-com/5026",
-      "hash": "35368743dd31b1d60d3046be40395a3b60a0223c09ce5b7b7105637f87b8079f",
+      "hash": "6f68aaf716382a6901f75ba01ce8c10fd8cfbaf33ba801e1e323a94b15217aea",
       "title": "How to Connect Business Central MCP to Claude Desktop",
       "source": "katson-com",
-      "at": "2026-11-30T11:11:49.056Z",
+      "at": "2026-12-30T09:01:39.039Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration-with-ai/integrate-with-model-context-protocol",
-          "quote": "Business Central's native MCP server enabling third-party AI agents to access BC data"
+          "quote": "set up Business Central's native MCP server with Claude Desktop"
         }
       ],
       "second": {
@@ -35457,10 +35514,10 @@
     "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-693116706571215184": {
       "kind": "post",
       "key": "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-693116706571215184",
-      "hash": "869939be67afea217b228ba0360f98775ea06626684ee04089d1979c42ca8634",
+      "hash": "807160caf46fb16aa6d820cb232361ba805493a1f82c8d43193673cff61b3cfa",
       "title": "Data query tools in the Business Central MCP server: a hands-on test guide",
       "source": "mohana-blog",
-      "at": "2026-11-30T11:11:49.056Z",
+      "at": "2026-12-30T09:01:39.039Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -35493,16 +35550,11 @@
     "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-7429326284625186983": {
       "kind": "post",
       "key": "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-7429326284625186983",
-      "hash": "3df82f19b24cac259344cb55b8cc208b0f28a4d45aa191460391776ebbe7ad3d",
+      "hash": "a2e083ab2b29f6a67117c2a788a544fcfc56c24e6634da75eb481372c05b39a1",
       "title": "Testing Your MCP Connection with Real Business Central Questions and Best Practices (BLOG 4 OF 4)",
       "source": "mohana-blog",
-      "at": "2026-11-30T11:11:49.058Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/integration/web-services/apis",
-          "quote": "Custom API pages are needed when standard BC APIs lack required data"
-        }
-      ],
+      "at": "2026-12-30T09:01:53.167Z",
+      "matches": [],
       "second": {
         "at": "2026-10-24T00:07:00.898Z",
         "dropped": [
@@ -35561,10 +35613,10 @@
     "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-8092462798375727234": {
       "kind": "post",
       "key": "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-8092462798375727234",
-      "hash": "a943d5293a17ddf6cb1bb6e1ef6526a0623fdbfdf2fd16335cff461fe716b533",
+      "hash": "c0228f531be979148ba14797f37adc1a77607bb316a4cc223d1f6d7449e89fb5",
       "title": "Building BcMCPProxy.exe and Connecting to Claude Desktop (BLOG 3 OF 4)",
       "source": "mohana-blog",
-      "at": "2026-11-30T11:11:49.056Z",
+      "at": "2026-12-30T09:01:39.039Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -35952,11 +36004,16 @@
     "post/olofsimren-com/3605": {
       "kind": "post",
       "key": "post/olofsimren-com/3605",
-      "hash": "6785c384c1bcb17a1491cb4cc80787c0ba2c8b1d053144ffc88c9225632a69a3",
+      "hash": "c2507f324ffdb285579dc42ce5d3c84fc519d3feb2e29f97299b7092e0415ef2",
       "title": "Copilot in Planning Worksheet",
       "source": "olofsimren-com",
-      "at": "2026-11-19T00:54:38.392Z",
-      "matches": [],
+      "at": "2026-12-30T09:01:49.189Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
+          "quote": "Copilot extension for Planning Worksheet analyzes multiple suggestions"
+        }
+      ],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -36234,10 +36291,10 @@
     "post/olofsimren-com/4067": {
       "kind": "post",
       "key": "post/olofsimren-com/4067",
-      "hash": "2224c7584e3a193645d8628f74e7f1c3d76ff8cedb60c15d47955ce5af83ac53",
+      "hash": "3914edda954bdd9cf5e42744c63e8d1e0a5cde8a409a1fed761b732361ce8642",
       "title": "The New Subcontracting Functionality in Business Central Version 29",
       "source": "olofsimren-com",
-      "at": "2026-12-30T01:07:01.231Z",
+      "at": "2026-12-30T09:01:34.907Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/manufacturing/subcontracting",
@@ -36245,7 +36302,11 @@
         },
         {
           "topic": "topic/business-central/business-functionality/manufacturing",
-          "quote": "Subcontractors are still represented as vendors connected to work centers in production routings"
+          "quote": "manufacturers have worked around for years. This provides a complete"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/set-up-business-central/set-up-manufacturing",
+          "quote": "subcontracting location on the vendor and automatically created transfer orders"
         }
       ]
     },
@@ -37999,10 +38060,10 @@
     "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-41-line-separator-in-data-exchange-definition/": {
       "kind": "post",
       "key": "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-41-line-separator-in-data-exchange-definition/",
-      "hash": "3cc48f9830ce4009404aa56d361bff6d367fe7a656645eab8f7a6b7eef6040d2",
+      "hash": "98b2c77dca0b8113d274010343cb237accde15d0cfeb502a606c226efe5748fd",
       "title": "BC Friday Tips #41 Line Separator in Data Exchange Definition",
       "source": "thatnavguy-com",
-      "at": "2026-11-30T11:11:49.056Z",
+      "at": "2026-12-30T09:01:39.039Z",
       "matches": [],
       "second": {
         "at": "2026-11-30T11:11:48.038Z",
@@ -39653,13 +39714,13 @@
     "post/thinkaboutit-be/7226": {
       "kind": "post",
       "key": "post/thinkaboutit-be/7226",
-      "hash": "278a4f5b4e95a285a9abb6fc5ae206aea909fd232c4c4bfda44bde091f3add77",
+      "hash": "51ee62c866ca801c5b3fb4b68a6c25cebf69ec3eee91591aee5561481b0c8515",
       "title": "How to Install and Configure Power BI Monitor for Business Central",
       "source": "thinkaboutit-be",
-      "at": "2026-11-30T11:11:49.056Z",
+      "at": "2026-12-30T09:01:39.039Z",
       "matches": [
         {
-          "topic": "topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-and-business-central",
+          "topic": "topic/business-central/analytics-business-intelligence-and-repo/kpis-dashboards-and-financial-reports/power-bi-apps-for-business-central",
           "quote": "Power BI Monitor extension enables Business Central users to manage Power BI resources"
         }
       ],
@@ -42144,16 +42205,11 @@
     "post/wingate365-com/https://blog.wingate365.com/2025/08/dynamicsminds-2025-portoroz-slovenia.html": {
       "kind": "post",
       "key": "post/wingate365-com/https://blog.wingate365.com/2025/08/dynamicsminds-2025-portoroz-slovenia.html",
-      "hash": "4b5cb775f75fa014aabd2b671050a11f64f4acd22efb16bb3003d1fd5d5437fd",
+      "hash": "71555c097e15e1fb05e77beb6c173d39e7d5e90e3869e20bf2ea153e1034b41c",
       "title": "DynamicsMinds 2025 - PortoroÅ¾, Slovenia",
       "source": "wingate365-com",
-      "at": "2026-11-30T11:11:49.057Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-power-platfor",
-          "quote": "BC to PP integration talk compared lo-code, Virtual Tables, BC Data Sync and API calls"
-        }
-      ],
+      "at": "2026-12-30T09:01:39.039Z",
+      "matches": [],
       "second": {
         "at": "2026-10-30T01:07:32.525Z",
         "dropped": [
@@ -42263,20 +42319,11 @@
     "post/wingate365-com/https://blog.wingate365.com/2026/04/fixing-email-for-guest-users-in-d365.html": {
       "kind": "post",
       "key": "post/wingate365-com/https://blog.wingate365.com/2026/04/fixing-email-for-guest-users-in-d365.html",
-      "hash": "12c2fd8cd830c02b5da19216e231813888592082c504aa691e8a62dc3b7730dc",
+      "hash": "c5f5808cfefea5a6787f6c406c38c2e76ec93a26864003644f14729b62dd2835",
       "title": "Fixing Email for Guest Users in D365 Business Central",
       "source": "wingate365-com",
-      "at": "2026-11-30T11:11:49.057Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/integration/integrating-business-central-with-office",
-          "quote": "Guest users in Dynamics 365 Business Central cannot use the built-in email connectors"
-        },
-        {
-          "topic": "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions",
-          "quote": "Current User Email API extension that uses Microsoft Graph to enable guest users to send email"
-        }
-      ],
+      "at": "2026-12-30T09:01:40.918Z",
+      "matches": [],
       "second": {
         "at": "2026-10-31T01:01:09.675Z",
         "dropped": [
@@ -42294,10 +42341,10 @@
     "post/wingate365-com/https://blog.wingate365.com/2026/04/trying-out-github-copilot-agent-for.html": {
       "kind": "post",
       "key": "post/wingate365-com/https://blog.wingate365.com/2026/04/trying-out-github-copilot-agent-for.html",
-      "hash": "d4b672f6ba0bb87ee0faaaa5c471375770f00e15ec64511ebb43fcf0403d9102",
+      "hash": "7b550d450cfab203cb1ae6b7ac96c6cbd8dc0434d08d8e26682a4823d1242f01",
       "title": "Trying out GitHub Copilot Agent for a Functional Task?",
       "source": "wingate365-com",
-      "at": "2026-11-30T11:11:49.057Z",
+      "at": "2026-12-30T09:01:40.918Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/development-environment/other-tools",
@@ -42317,14 +42364,18 @@
     "post/wingate365-com/https://blog.wingate365.com/2026/06/graph-api-email-account-types-for-d365.html": {
       "kind": "post",
       "key": "post/wingate365-com/https://blog.wingate365.com/2026/06/graph-api-email-account-types-for-d365.html",
-      "hash": "87f07d4d813fe37075975f30e2dd5cbe057cdf4e635c5632ca5f5134a2cb6ee9",
+      "hash": "f798b148ff844e0041cc44df852502fbdb505cd2d627252f91259e0947ba8e74",
       "title": "Graph API Email account types for D365 BC",
       "source": "wingate365-com",
-      "at": "2026-11-30T11:11:49.057Z",
+      "at": "2026-12-30T09:01:40.918Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-business-central-with-office",
-          "quote": "enables Business Central guest users to send email from their home domain addresses using Microsoft Graph API"
+          "quote": "enables Business Central guest users to send email from their home domain addresses"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/handling-security",
+          "quote": "Client Credentials app-only authentication eliminating per-user setup"
         }
       ],
       "second": {
@@ -42957,22 +43008,18 @@
     "post/yzhums-com/63735": {
       "kind": "post",
       "key": "post/yzhums-com/63735",
-      "hash": "19d2e8d125383de2234f9f0a3297057286d62c1c92b184aa765abd0566289df2",
+      "hash": "b361906ea68e2c60e418b0da525394edd8dac822981a9c2fb142f6851306e12d",
       "title": "Dynamics 365 Business Central Blog Series: Integrate Business Central with SharePoint",
       "source": "yzhums-com",
-      "at": "2026-11-30T11:11:49.057Z",
+      "at": "2026-12-30T09:01:40.918Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/integrating-business-central-with-office/integrating-with-microsoft-word",
+          "topic": "topic/dev-itpro/integration/integrating-business-central-with-office",
+          "quote": "reading and uploading SharePoint files through AL and Graph API"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data/importing-and-exporting-data",
           "quote": "storing document attachments outside the database without customization"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/calling-external-services",
-          "quote": "Files can be uploaded to and imported from SharePoint document libraries using AL code with Graph API"
-        },
-        {
-          "topic": "topic/dev-itpro/development/programming-in-the-al-language/developing-reports",
-          "quote": "Reports can be saved directly to SharePoint both manually and automatically via AL integration"
         }
       ],
       "second": {
@@ -43355,14 +43402,14 @@
     "post/yzhums-com/64392": {
       "kind": "post",
       "key": "post/yzhums-com/64392",
-      "hash": "824079b5eaaa86d007fbc79a1031895b296a653f45699a3e77d0632bef8d9c5b",
+      "hash": "921760973369c89e3bbcdd36efd98ff147a31487db8c134a528ac076322e5e25",
       "title": "Using OAuth 2.0 to connect Dataverse tables (APIs) in Postman (Using Grant type: Client Credentials, not Implicit) – Get, Patch, Post and Delete",
       "source": "yzhums-com",
-      "at": "2026-11-30T11:11:49.057Z",
+      "at": "2026-12-30T09:01:40.918Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/integration/integrating-with-microsoft-dataverse/data-synchronization/dataverse-api",
-          "quote": "OAuth 2.0 to authenticate and interact with Dataverse APIs via Postman"
+          "quote": "OAuth 2.0 with Client Credentials grant type to authenticate and interact with Dataverse APIs"
         }
       ],
       "second": {
@@ -43487,14 +43534,18 @@
     "post/yzhums-com/64939": {
       "kind": "post",
       "key": "post/yzhums-com/64939",
-      "hash": "a966ea3bdbbcc7868118d8e91dd2b5a60d8bd6c80dea5cf3df6a259261b2826f",
+      "hash": "9e82705b99574e54ea5bc53c95de08ee193d7f36b8ff26662a38814dce513e79",
       "title": "Cumulative Update Summary for Microsoft Dynamics 365 Business Central (June, 2025)",
       "source": "yzhums-com",
-      "at": "2026-12-09T01:01:28.509Z",
+      "at": "2026-12-30T09:01:33.442Z",
       "matches": [
         {
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade",
+          "quote": "cumulative updates released for Business Central across multiple versions"
+        },
+        {
           "topic": "topic/dev-itpro/administration/understand-business-central-online",
-          "quote": "cumulative updates released for Business Central across multiple versions BC26 CU02"
+          "quote": "cloud SaaS and on-premises deployments, plus lifecycle information"
         }
       ]
     },
@@ -45691,14 +45742,14 @@
     "post/yzhums-com/69818": {
       "kind": "post",
       "key": "post/yzhums-com/69818",
-      "hash": "ea3e5ea22954f023c3d230d192f55841bce947aaa117d3f3d7fdd0f2082f29bb",
+      "hash": "6bd74dde69d645760b80b786cdade926c36e226125dcb2c0c89368c8d3e7fc73",
       "title": "Business Central 2026 release wave 1 (BC28): Storing Document Attachments outside the database (No customization) – See benefits of external storage support for document attachments",
       "source": "yzhums-com",
-      "at": "2026-11-30T11:11:49.057Z",
+      "at": "2026-12-30T09:01:40.918Z",
       "matches": [
         {
-          "topic": "topic/business-central/development-and-administration/administration-tasks-in-business-central/control-your-data",
-          "quote": "storing attachments in SharePoint, Azure, or SFTP instead of the database"
+          "topic": "topic/dev-itpro/integration/integrating-business-central-with-office",
+          "quote": "external storage support for document attachments, allowing organizations to store attachments in SharePoint"
         }
       ],
       "second": {
@@ -46031,14 +46082,22 @@
     "post/yzhums-com/70491": {
       "kind": "post",
       "key": "post/yzhums-com/70491",
-      "hash": "dca04dff65305c91fad6cea275b2488f1540df16fe5ee9523c87a6b173ee0ca5",
+      "hash": "841085f09bffd75cc88242a15231d3f726735fa82407af13aac1132d06c28805",
       "title": "Cumulative Update Summary for Microsoft Dynamics 365 Business Central (February, 2026)",
       "source": "yzhums-com",
-      "at": "2026-12-17T01:02:18.440Z",
+      "at": "2026-12-30T09:01:34.005Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/administration/understand-business-central-online",
-          "quote": "cumulative updates are available for versions BC27, BC26, BC25, and BC24"
+          "quote": "Microsoft Dynamics 365 Business Central February 2026 cumulative updates are available for versions BC27, BC26, BC25, and BC24"
+        },
+        {
+          "topic": "topic/dev-itpro/business-central-on-premises/upgrade",
+          "quote": "cumulative updates; release management; cloud saas; on-premises; version lifecycle"
+        },
+        {
+          "topic": "topic/dev-itpro/administration/licenses-and-permissions",
+          "quote": "New customers automatically receive BC27.4, while existing customers get email notifications"
         }
       ]
     },
@@ -47168,11 +47227,20 @@
     "post/yzhums-com/72539": {
       "kind": "post",
       "key": "post/yzhums-com/72539",
-      "hash": "8b2637110de2f291318e82d2ca72b3cf6233702de0b3965f3f92354c32780855",
+      "hash": "d5c13f7aca877ef9f10f3081afaa3fd8639d768a2fb6a74c47b31d9b1b5f81f7",
       "title": "Dynamics 365 Business Central: How to display/add “Sent To” on the Sent Emails (8883, List) page?",
       "source": "yzhums-com",
-      "at": "2026-11-30T11:11:49.057Z",
-      "matches": [],
+      "at": "2026-12-30T09:01:46.083Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/extensibility/extending-al-objects",
+          "quote": "page extension that reads the Message Id with RecordRef, loads the message through the public Email Message codeunit"
+        },
+        {
+          "topic": "topic/dev-itpro/development/programming-in-the-al-language/tables-and-data",
+          "quote": "table extension field can be added if you need to filter on them"
+        }
+      ],
       "second": {
         "at": "2026-10-26T08:14:44.288Z",
         "dropped": [
@@ -49271,11 +49339,20 @@
     "post/yzhums-com/77505": {
       "kind": "post",
       "key": "post/yzhums-com/77505",
-      "hash": "05d4a542e1657e976811a350e7b7b8c9495ef65ab101e3377e37dea7135dd1e0",
+      "hash": "feb89107fec1a48cb90cec396bce0140b75bbb16f07f78b46008861d617651d6",
       "title": "Business Central 2027 wave 1 (BC30): Remove ability to expose a Microsoft page as an OData endpoint (Disable OData web services on Microsoft UI pages)",
       "source": "yzhums-com",
-      "at": "2026-12-01T01:05:29.149Z",
-      "matches": [],
+      "at": "2026-12-30T09:01:46.083Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/integration/web-services/odata",
+          "quote": "Microsoft pages can no longer be exposed as OData endpoints starting in BC v30"
+        },
+        {
+          "topic": "topic/dev-itpro/development/extensibility/extending-al-objects",
+          "quote": "copy the page source code into their own extensions before upgrading"
+        }
+      ],
       "second": {
         "at": "2026-12-01T01:05:11.077Z",
         "dropped": [
@@ -51428,11 +51505,16 @@
     "video/9i6hVsw9x_U": {
       "kind": "video",
       "key": "video/9i6hVsw9x_U",
-      "hash": "318d3b1269a98df7ee78082ee37db722c0e8d040ab027f42fb10cddbfab88219",
+      "hash": "9b280535706afe59a749dd4494f58d6d270ea86b1025f128b7b1d20eec62127a",
       "title": "AppSource App Previews",
       "source": "yt-microsoft",
-      "at": "2026-11-30T11:11:49.048Z",
-      "matches": [],
+      "at": "2026-12-30T09:01:38.712Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/development/get-started/marketplace-validation",
+          "quote": "Preview Key for AppSource Apps; Preview Version Installation URL; Automatic Preview Key Generation"
+        }
+      ],
       "second": {
         "at": "2026-10-23T01:10:26.625Z",
         "dropped": [
@@ -51771,14 +51853,22 @@
     "video/Ax8yXCf7BY4": {
       "kind": "video",
       "key": "video/Ax8yXCf7BY4",
-      "hash": "58fae7f30f27954edca855fac1d867da17d9f9a9f77a4a4033499afb868f4037",
+      "hash": "9bc873aa56a13c6e5dbdb3e00f4b4ca9e4d571beddd5bded0a4e09b5363ca232",
       "title": "What's New: Legislation and Localization (2023 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:18:54.809Z",
+      "at": "2026-12-30T09:01:45.969Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/local-functionality",
-          "quote": "Topics: legislation compliance; delocalization; eu three-party trade"
+          "quote": "Legislation and Localization (2023 release wave 2). Topics: legislation compliance"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/local-functionality/czech-republic/vat",
+          "quote": "Drop Shipment for Triangular Intrastat Trade; Intrastat Czech Localization"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/set-up-and-use-e-documents",
+          "quote": "audit file export; Audit File Expert"
         }
       ],
       "second": {
@@ -51977,16 +52067,11 @@
     "video/bHXEbtsx0JY": {
       "kind": "video",
       "key": "video/bHXEbtsx0JY",
-      "hash": "9d22cd0f9ad7ab14f9ad09a5c8d1ee5415c233f17f40dd138569c742443c2093",
+      "hash": "476ba4d080e85680e4c6eb5bd9129bfe1d7aaff9e226d6f97d90f96614e4c725",
       "title": "What's New: Sustainability Copilot (2025 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-12-01T01:05:28.581Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/business-functionality/sustainability-management",
-          "quote": "Calculate CO2 in Sustainability Journal; Emission Factor Lookup"
-        }
-      ],
+      "at": "2026-12-30T09:01:46.698Z",
+      "matches": [],
       "second": {
         "at": "2026-12-01T01:05:11.077Z",
         "dropped": [
@@ -52437,14 +52522,18 @@
     "video/CoQH7Z-leVE": {
       "kind": "video",
       "key": "video/CoQH7Z-leVE",
-      "hash": "b75e9025b4f2fb49e67618b4d4095a0a7fe46cbf560992ef2aebd15d844a88d0",
+      "hash": "80c1fa3a166a7dfe30db55f73aa647c6f20f02798eee0e858d0c2b70d910ad75",
       "title": "E-invoice Matching with Copilot in Dynamics 365 Business Central (2024)",
       "source": "yt-microsoft",
-      "at": "2026-11-18T00:54:37.562Z",
+      "at": "2026-12-30T09:01:44.759Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/finance/manage-payables/make-payments",
-          "quote": "e-invoicing; invoice matching; copilot; purchase order"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/map-e-documents-preview",
+          "quote": "E-invoice Matching with Copilot; e-invoicing; invoice matching; copilot"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/finance/manage-payables",
+          "quote": "vendor management; tolerance levels; discrepancies"
         }
       ],
       "second": {
@@ -52659,18 +52748,18 @@
     "video/D56EVy3JgHA": {
       "kind": "video",
       "key": "video/D56EVy3JgHA",
-      "hash": "473f5b06e3eab033cc16cf5bab55d42b0f708b753014b34ac51724b47ca3da1a",
+      "hash": "ff64ab0b7cfef87508434efb6f7d791cafb1c4146488d6e3109d31aa61ddee27",
       "title": "What's New: Enhanced Purchase Order Matching with Copilot (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-30T11:11:49.037Z",
+      "at": "2026-12-30T09:01:44.759Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/purchasing",
-          "quote": "purchase order matching; copilot; automatic matching"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/map-e-documents-preview",
+          "quote": "purchase order matching; copilot; automatic matching; Copilot Matching with LLM"
         },
         {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "purchase order matching; copilot; automatic matching; LLM"
+          "topic": "topic/business-central/business-functionality/purchasing",
+          "quote": "purchase order matching; item references; invoice lines; matching rules"
         }
       ],
       "second": {
@@ -52758,14 +52847,14 @@
     "video/DJ3LPRxn27g": {
       "kind": "video",
       "key": "video/DJ3LPRxn27g",
-      "hash": "b41fa844f8240e503e37c11b2873f459b3b54072c6bf1d540c03ac6cfb83e8f6",
+      "hash": "53b79728eee4f5baca2c6c965cf402c22c3fc60f53b5cce248d39f1b5234162d",
       "title": "What's New: Drop Shipments (2026 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-12-01T01:05:27.643Z",
+      "at": "2026-12-30T09:01:44.759Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/sales",
-          "quote": "Drop Shipments; flexible operation sequences; Get Order Lines; Receipt on Invoice"
+          "quote": "Drop Shipments; flexible operation sequences; get order lines; undo shipment"
         }
       ],
       "second": {
@@ -53168,16 +53257,11 @@
     "video/EVntnDFE1R4": {
       "kind": "video",
       "key": "video/EVntnDFE1R4",
-      "hash": "a244ccdbec2c504b7bb7173774d21e0c4fbf6700688fd1329a8d570dc28f5e16",
+      "hash": "a4defc1504b8e54740283882fd37037c6a70401ae17ab8e6583dbfa08798a4ed",
       "title": "What's New: Business Central Integration with Power Platform (2023 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-30T11:11:49.048Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-power-platfor/integrating-with-microsoft-power-bi",
-          "quote": "Power BI embed experience improvements; Power BI scorecard support in Business Central"
-        }
-      ],
+      "at": "2026-12-30T09:01:38.712Z",
+      "matches": [],
       "second": {
         "at": "2026-11-30T11:11:48.038Z",
         "dropped": [
@@ -53232,16 +53316,11 @@
     "video/f_i4_BRz-oA": {
       "kind": "video",
       "key": "video/f_i4_BRz-oA",
-      "hash": "fc6ab92738e52c3692f2ac06f0bfd288a373a2e666da87fc493b31e3c773668c",
+      "hash": "a524c9843050ba4b7c97c7c79c02bf33f3206939b7caa9c521cfc6fb640154bb",
       "title": "Microsoft presents: Cloud Migration from any SQL",
       "source": "yt-mibuso",
-      "at": "2026-11-30T11:11:49.048Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/administration/migrate-to-business-central-online",
-          "quote": "Cloud Migration Management Page; Replication Progress Tracking; Upgrade Progress Tracking"
-        }
-      ],
+      "at": "2026-12-30T09:01:38.712Z",
+      "matches": [],
       "second": {
         "at": "2026-10-23T01:10:26.625Z",
         "dropped": [
@@ -54703,18 +54782,18 @@
     "video/JBGuaqk5nXk": {
       "kind": "video",
       "key": "video/JBGuaqk5nXk",
-      "hash": "b9f8b39223f9c12c93a3087ddc93885153080fbbdda18633658ab0d552126b9b",
+      "hash": "4c0a7ddbc0b072f5cdcee58fa6f119c150954a15cacf0f80a00c9036c1295759",
       "title": "What's New: Copilot for Sustainability (2025 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-12-01T01:05:28.581Z",
+      "at": "2026-12-30T09:01:46.698Z",
       "matches": [
-        {
-          "topic": "topic/business-central/business-functionality/sustainability-management",
-          "quote": "Calculate CO2 copilot action; Emission factor file uploads"
-        },
         {
           "topic": "topic/business-central/copilot-and-agent-capabilities",
           "quote": "Calculate CO2 copilot action; Automated emission factor suggestions"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/sustainability-management",
+          "quote": "emissions calculation; sustainability journal; carbon accounting"
         }
       ],
       "second": {
@@ -55105,10 +55184,10 @@
     "video/KAC_ukH-C7I": {
       "kind": "video",
       "key": "video/KAC_ukH-C7I",
-      "hash": "bd330e47601bf6f8aebe268a1f10ae469f716edbe1dad20643dc64af0264b196",
+      "hash": "5a83efba842a7e9a5a53ea6fb32243f42718c6705d8b00daf7f830b551e85085",
       "title": "The ReSKILL program - Explained",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:18:48.883Z",
+      "at": "2026-12-30T09:01:48.963Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -55123,22 +55202,14 @@
     "video/kAFdLxb2ghc": {
       "kind": "video",
       "key": "video/kAFdLxb2ghc",
-      "hash": "780a8c6020e794e072bcad71c7f1c3a127f3a53b4e8d8578d3870edfc8134486",
+      "hash": "42118a9d06ec822fcd7e8e3eb403542fd327d266b69e5548e653090d9c3e4cf1",
       "title": "What's New: E-Documents (2024 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-11-30T11:11:49.048Z",
+      "at": "2026-12-30T09:01:38.712Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/general-business-functionality/exchange-data-electronically/collect-payments-with-sepa-direct-debit",
-          "quote": "E-documents core app; Third-party access point integration app; Data exchange definition for e-documents"
-        },
-        {
-          "topic": "topic/dev-itpro/development/extensibility",
-          "quote": "E-Document Framework; Peppol Format E-Document Service; Document format interface"
-        },
-        {
-          "topic": "topic/business-central/business-functionality/general-business-functionality/workflows/use-approval-workflows",
-          "quote": "E-Document Workflow Automation; E-Document Line Matching Interface; Background job processing for e-documents"
+          "topic": "topic/business-central/copilot-and-agent-capabilities/analysis-assist",
+          "quote": "Copilot-assisted purchase order matching; Copilot support for e-document extensions"
         }
       ],
       "second": {
@@ -55191,10 +55262,10 @@
     "video/KbXzMR4n4h8": {
       "kind": "video",
       "key": "video/KbXzMR4n4h8",
-      "hash": "788f8fdf3b077d5106a42b21d3dd63e203526c6796e13edc3a38d16c82e3a15f",
+      "hash": "8281759e0710fd0f09dab9a35151f85640cef7a7c49171ec59714605fd946637",
       "title": "What's New: Commerce Capabilities of Business Central Apps (2024 release wave 1)",
       "source": "yt-microsoft",
-      "at": "2026-12-01T01:05:29.149Z",
+      "at": "2026-12-30T09:01:38.712Z",
       "matches": [],
       "second": {
         "at": "2026-12-01T01:05:11.077Z",
@@ -56155,11 +56226,16 @@
     "video/mZNfMPpxovE": {
       "kind": "video",
       "key": "video/mZNfMPpxovE",
-      "hash": "4016ce99cddb4a590a730b58182a573335da4d903c9520343d17ac20eecd23b7",
+      "hash": "7dca98fca30c898ae48b84240b6ab5957c2258901b43b4045040cc8831235370",
       "title": "Historical Snapshot (2024)",
       "source": "yt-microsoft",
-      "at": "2026-11-30T11:11:49.048Z",
-      "matches": [],
+      "at": "2026-12-30T09:01:38.268Z",
+      "matches": [
+        {
+          "topic": "topic/dev-itpro/administration/cloud-migration-api",
+          "quote": "GP migration; historical snapshot; transactional data; gp cloud migration tool"
+        }
+      ],
       "second": {
         "at": "2026-10-23T01:10:26.625Z",
         "dropped": [
@@ -56200,18 +56276,18 @@
     "video/N30HebR5nJk": {
       "kind": "video",
       "key": "video/N30HebR5nJk",
-      "hash": "406a7b7b7b864a758e7ddfc3d0f5c0557ebf0aeb65dbb143c5f068dd135c40f6",
+      "hash": "9fbc44f475c9d071fb81904b64efa61be327a861fcb581a3b66d59e85ee6ad73",
       "title": "Execution & Control Cost Control (2026)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:21:18.107Z",
+      "at": "2026-12-30T09:01:49.189Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs",
-          "quote": "Costing methods; Cost shares on item card; BOM cost share distribution report"
+          "quote": "cost control; costing methods; production orders; item costing; bom cost"
         },
         {
-          "topic": "topic/business-central/business-functionality/finance/manage-inventory-costs/report-inventory-costs-and-reconcile-wit",
-          "quote": "BOM cost share distribution report; Work center capacity rates; Production order statistics"
+          "topic": "topic/business-central/business-functionality/manufacturing",
+          "quote": "manufacturing overhead; production variances; flushing methods"
         }
       ],
       "second": {
@@ -56227,16 +56303,11 @@
     "video/n4qog_IpKqw": {
       "kind": "video",
       "key": "video/n4qog_IpKqw",
-      "hash": "e205b3d8eca5dd630ffa243c9142e0d1f918f671bcaf03f753b802478bb7bd22",
+      "hash": "d344083a4bd254d8e9cde3ac1ed864d19014ef2bc00da71fa553a9a68234c27d",
       "title": "BCTalent Stories: Navitrans",
       "source": "yt-microsoft",
-      "at": "2026-11-30T11:11:49.048Z",
-      "matches": [
-        {
-          "topic": "topic/business-central/development-and-administration",
-          "quote": "Microsoft Reskilling Program"
-        }
-      ],
+      "at": "2026-12-30T09:01:38.268Z",
+      "matches": [],
       "second": {
         "at": "2026-10-23T01:10:26.625Z",
         "dropped": [
@@ -56301,14 +56372,18 @@
     "video/nb_a42dmSqE": {
       "kind": "video",
       "key": "video/nb_a42dmSqE",
-      "hash": "745144e55fbfabb5843001f6ea99967d38c883d658db77ff8d29e8bc8177523f",
+      "hash": "819814d94b998e929fab8ee5dff9a5b0b072d3a5d65714367873063ed47c5cce",
       "title": "What's new in SCM: Migrate Italian Subcontracting (2026 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:21:18.107Z",
+      "at": "2026-12-30T09:01:49.189Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/manufacturing/subcontracting",
-          "quote": "New global subcontracting app; Italian subcontracting migration app"
+          "quote": "subcontracting; migration; italian localization; work in progress"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/local-functionality/italy",
+          "quote": "Italian subcontracting migration app; work in progress item migration"
         }
       ],
       "second": {
@@ -56960,14 +57035,18 @@
     "video/PeI-Jv4KVn8": {
       "kind": "video",
       "key": "video/PeI-Jv4KVn8",
-      "hash": "d8197333c80fea87166be33a91f55f4d4feb4f301f8ac9d5fc3f3497ed30be82",
+      "hash": "c2c39e88d5fbaab7030bf6ba626eeb928261d381eacfe0012a6815e7d21e75f0",
       "title": "Copilot Managing Maintenance Intake by Zig",
       "source": "yt-microsoft",
-      "at": "2026-11-19T00:54:43.931Z",
+      "at": "2026-12-30T09:01:51.966Z",
       "matches": [
         {
-          "topic": "topic/business-central/business-functionality/service-management",
+          "topic": "topic/business-central/copilot-and-agent-capabilities",
           "quote": "Copilot-powered maintenance intake; Image-based maintenance issue analysis"
+        },
+        {
+          "topic": "topic/business-central/business-functionality/service-management",
+          "quote": "maintenance intake; copilot; natural language; image analysis; maintenance request"
         }
       ],
       "second": {
@@ -57442,18 +57521,14 @@
     "video/QK-Qsh_6YL4": {
       "kind": "video",
       "key": "video/QK-Qsh_6YL4",
-      "hash": "ed6871416decfdc847824956ecdd547a30f1da26b0f04a623e15435b9d444ca7",
+      "hash": "306c7df6cfbe15af493e4ab22e5ddd70ebb2a92f772ce17f6afedad643404c91",
       "title": "Copilot Completing Time Sheets by Pryme Global",
       "source": "yt-microsoft",
-      "at": "2026-11-30T11:11:49.058Z",
+      "at": "2026-12-30T09:01:53.167Z",
       "matches": [
         {
-          "topic": "topic/business-central/copilot-and-agent-capabilities/manage-copilot-and-agent-capabilities",
+          "topic": "topic/business-central/copilot-and-agent-capabilities",
           "quote": "Copilot time sheet completion; Calendar view for time sheets"
-        },
-        {
-          "topic": "topic/dev-itpro/integration-with-ai",
-          "quote": "Microsoft Graph integration for time sheet data"
         }
       ],
       "second": {
@@ -57538,14 +57613,14 @@
     "video/qNHUj3ZEang": {
       "kind": "video",
       "key": "video/qNHUj3ZEang",
-      "hash": "1cbd71888d4cf21915f7c4739a0caf331224704437b5365ce92b9ba7cbbe11d1",
+      "hash": "dc234dcfc0ceb2c6396ca0bb4a326a2b97447876250254db800e8422940633b1",
       "title": "What's Cooking in Business Central: Cookies and Collectible Errors in the REST Client",
       "source": "yt-microsoft",
-      "at": "2026-11-30T11:11:49.048Z",
+      "at": "2026-12-30T09:01:38.268Z",
       "matches": [
         {
           "topic": "topic/dev-itpro/development/programming-in-the-al-language/calling-external-services",
-          "quote": "Cookie Support in REST Client; Get Cookie Names Function; Collectible Errors in REST Client"
+          "quote": "rest client; cookies; exception handling; collectible errors; error behavior"
         }
       ],
       "second": {
@@ -58185,18 +58260,14 @@
     "video/S5Xw-b8YF-c": {
       "kind": "video",
       "key": "video/S5Xw-b8YF-c",
-      "hash": "ef480f924e55e92b7dd35fb7af80f55ea6f982991f472c435af8db957332b978",
+      "hash": "b7b2b481a1102dbb07a566b08a33228f22ed5a03fdc743aab343a2ef4ff95597",
       "title": "What's New: APIs in E-Documents (2025 release wave 2)",
       "source": "yt-microsoft",
-      "at": "2026-11-30T11:11:49.048Z",
+      "at": "2026-12-30T09:01:38.712Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration/web-services/apis",
+          "topic": "topic/business-central/copilot-and-agent-capabilities/map-e-documents-preview",
           "quote": "E-Documents APIs; E-Document Business Events; Create E-Document from External Sources"
-        },
-        {
-          "topic": "topic/dev-itpro/integration/integrating-with-microsoft-fabric/integrating-with-microsoft-copilot-studi",
-          "quote": "Custom Agents with Copilot Studio Integration"
         }
       ],
       "second": {
@@ -58449,16 +58520,11 @@
     "video/sycmF3cJa_s": {
       "kind": "video",
       "key": "video/sycmF3cJa_s",
-      "hash": "0055d7202fe4643d2f8c32c0c0c4531f69e5066eab4011fcf2cd24cc246f215a",
+      "hash": "21c1051fcacc6a738e14699cf92d89ca179484d5d3fb29156a9339c65bb7bcf0",
       "title": "Copilot Assisted Scheduling by PrintVis",
       "source": "yt-microsoft",
-      "at": "2026-11-19T00:54:38.392Z",
-      "matches": [
-        {
-          "topic": "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c",
-          "quote": "Copilot Assisted Scheduling; Optimization Options; Schedule Loading"
-        }
-      ],
+      "at": "2026-12-30T09:01:49.189Z",
+      "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
         "dropped": [
@@ -58476,10 +58542,10 @@
     "video/symEeOiih_Q": {
       "kind": "video",
       "key": "video/symEeOiih_Q",
-      "hash": "80a15e9c2834d63d33cd013c31a955faf7b0f020d4c4ff05f22fc024194eaef2",
+      "hash": "0d972b739a9e23f16afb15a193d57f29cb073b56209a268de525fd0edaeb1b69",
       "title": "BCTalent Stories: iFacto",
       "source": "yt-microsoft",
-      "at": "2026-11-30T11:11:49.048Z",
+      "at": "2026-12-30T09:01:38.268Z",
       "matches": [],
       "second": {
         "at": "2026-10-23T01:10:26.625Z",
@@ -59975,18 +60041,14 @@
     "video/WjF_sESaIPo": {
       "kind": "video",
       "key": "video/WjF_sESaIPo",
-      "hash": "1172f3f72a2ca043842b8f9fc4b0ca528811aea9bc4a8d98af7094c4e6c0b78b",
+      "hash": "e205fdbeee622c4662be0b6ac258ba0aac8ffb3cbd6f377559eef13b56ab3154",
       "title": "Interfrucht GmbH",
       "source": "yt-microsoft",
-      "at": "2026-11-30T11:11:49.037Z",
+      "at": "2026-12-30T09:01:44.759Z",
       "matches": [
         {
           "topic": "topic/business-central/business-functionality/purchasing",
-          "quote": "purchase order creation; vendor management; automated"
-        },
-        {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview",
-          "quote": "agent automation; purchase order creation; mailbox monitoring"
+          "quote": "purchase order creation; mailbox monitoring; document extraction"
         }
       ],
       "second": {
@@ -60243,10 +60305,10 @@
     "video/xBORySiYWog": {
       "kind": "video",
       "key": "video/xBORySiYWog",
-      "hash": "de87caa87bbea98b6feeccf610f025bf55479bdbc91f4361ca23fc1ea1db8832",
+      "hash": "0f3984f84c3bd94773d6102d4e1b315bf59beba6edc09008dc38965c59d9a2ff",
       "title": "#BCTalent Stories: SwissSalary",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:18:48.883Z",
+      "at": "2026-12-30T09:01:48.963Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -60298,10 +60360,10 @@
     "video/xez5m71_Yig": {
       "kind": "video",
       "key": "video/xez5m71_Yig",
-      "hash": "41a649b960aafad12ac4406ba881c677127c738a186466126266a72cd93ece71",
+      "hash": "3b4f721b44d4b6f9cb3502dfadfdd241265ed08baa71b26d89021850bef5cb22",
       "title": "#BCTalent in North America: Bridging the Talent Gap Together",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:18:53.317Z",
+      "at": "2026-12-30T09:01:48.963Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -60426,10 +60488,10 @@
     "video/xk3JFul0HfM": {
       "kind": "video",
       "key": "video/xk3JFul0HfM",
-      "hash": "16fb8e0b5d0e5ba499537996eca879de395ae8acc9b8882a4a26436a9055e7e6",
+      "hash": "9417bf561987c72fef729c365534073db7fd0091e2b35d8a0d2c1da50250942f",
       "title": "Mike Morton on the Business Central talent gap",
       "source": "yt-microsoft",
-      "at": "2026-10-21T09:18:53.317Z",
+      "at": "2026-12-30T09:01:48.963Z",
       "matches": [],
       "second": {
         "at": "2026-10-21T09:15:29.370Z",
@@ -60485,18 +60547,14 @@
     "video/xqwJTCPD9tA": {
       "kind": "video",
       "key": "video/xqwJTCPD9tA",
-      "hash": "30b12bb0b359b50cd4777eda1d0af4981e0c21a60b8e4be33e78f3cdaafea164",
+      "hash": "7cb2a090bec824d8cea0c8e808e3105ec5f279dfd3de6ab31018b532bc40d9f8",
       "title": "Designing Modern Integrations in Business Central",
       "source": "yt-mibuso",
-      "at": "2026-11-30T11:11:49.048Z",
+      "at": "2026-12-30T09:01:38.268Z",
       "matches": [
         {
-          "topic": "topic/dev-itpro/integration",
-          "quote": "modern integrations; ai agents; bc quality; integration messages; spec-driven development"
-        },
-        {
-          "topic": "topic/dev-itpro/integration-with-ai/designing-and-coding-agents-preview/coding-agents-in-al",
-          "quote": "AI agents for integration design; Agent skills documentation with architectural decisions"
+          "topic": "topic/dev-itpro/integration/integrating-with-external-systems-using",
+          "quote": "modern integrations; ai agents; integration messages; spec-driven development"
         }
       ],
       "second": {
