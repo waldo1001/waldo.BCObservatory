@@ -1,0 +1,943 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15330,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15330",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-30T15:29:24Z",
+  "merge_commit_sha": "6bf452ba4412a6609147f8f7912d625015d842ab",
+  "author": "ChethanT",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Build: scripts & configs",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Slice 658782: [Subcontracting] Complete IT Legacy Subcontracting data migration for existing transactions and historical data",
+  "body_hash": "fed63366464be63d55bae903989fd1c64f424177d38d10fad95f7ae24ca498b2",
+  "fixes_issues": [],
+  "work_items": [
+    658782
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "build/groups.json",
+      "status": "modified",
+      "additions": 25,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "build/projects.json",
+      "status": "modified",
+      "additions": 13,
+      "deletions": 1,
+      "class": "build"
+    },
+    {
+      "path": "build/projects/Apps IT/.AL-Go/settings.json",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "class": "build"
+    },
+    {
+      "path": "src/Apps/IT/SubcontractingMigrationIT/App/src/ITSubcMigration.Codeunit.al",
+      "status": "modified",
+      "additions": 2491,
+      "deletions": 124,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/IT/SubcontractingMigrationIT/App/src/ITSubcMigrationObjs.PermissionSet.al",
+      "status": "renamed",
+      "additions": 2,
+      "deletions": 1,
+      "class": "al-src",
+      "previous_filename": "src/Apps/IT/SubcontractingMigrationIT/App/src/ITSubcMigrationObjs.permissionset.al"
+    },
+    {
+      "path": "src/Apps/IT/SubcontractingMigrationIT/App/src/ITSubcWIPCapture.Codeunit.al",
+      "status": "added",
+      "additions": 2267,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/IT/SubcontractingMigrationIT/Test/app.json",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/IT/SubcontractingMigrationIT/Test/src/ITSubcHistoryMigrTests.Codeunit.al",
+      "status": "added",
+      "additions": 7932,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/IT/SubcontractingMigrationIT/Test/src/ITSubcMigrationTests.Codeunit.al",
+      "status": "modified",
+      "additions": 108,
+      "deletions": 65,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/IT/SubcontractingMigrationIT/Test/src/ITSubcPlanningMigrTests.Codeunit.al",
+      "status": "added",
+      "additions": 2001,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/IT/SubcontractingMigrationIT/Test/src/ITSubcPricePartnerTest.TableExt.al",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/IT/SubcontractingMigrationIT/Test/src/ITSubcTestRunner.Codeunit.al",
+      "status": "added",
+      "additions": 46,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/IT/SubcontractingMigrationIT/Test/src/ITSubcWIPProvenanceTests.Codeunit.al",
+      "status": "added",
+      "additions": 6286,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/app.json",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcProductionOrderExt.TableExt.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcReqWkshMakeOrd.Codeunit.al",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Permissions/SubcontractEdit.PermissionSet.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Permissions/SubcontractObjs.PermissionSet.al",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Permissions/SubcontractRead.PermissionSet.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcCreateSubCReturnOrder.Report.al",
+      "status": "modified",
+      "additions": 27,
+      "deletions": 8,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPurchaseHeaderArch.TableExt.al",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPurchaseLineArchive.TableExt.al",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPurchaseOrderCreator.Codeunit.al",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Transfer/SubcCreateTransfOrder.Report.al",
+      "status": "modified",
+      "additions": 27,
+      "deletions": 8,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Transfer/SubcTransferLineExt.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPAssessmentState.Enum.al",
+      "status": "added",
+      "additions": 14,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPConsumerGuard.Codeunit.al",
+      "status": "added",
+      "additions": 371,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPEvidenceState.Enum.al",
+      "status": "added",
+      "additions": 16,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPOperationScope.Enum.al",
+      "status": "added",
+      "additions": 15,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPOperationState.Table.al",
+      "status": "added",
+      "additions": 101,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPProdLifecycle.Codeunit.al",
+      "status": "added",
+      "additions": 320,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPProvenanceMgt.Codeunit.al",
+      "status": "added",
+      "additions": 2571,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPProvenanceSetup.Table.al",
+      "status": "added",
+      "additions": 31,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPRecordProvenance.Table.al",
+      "status": "added",
+      "additions": 99,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPSourceProducers.Codeunit.al",
+      "status": "added",
+      "additions": 378,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPStatusTransfer.Table.al",
+      "status": "added",
+      "additions": 43,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/SubcTransferWIPPosting.Codeunit.al",
+      "status": "modified",
+      "additions": 79,
+      "deletions": 3,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Warehouse/SubcWhsePostReceiptExt.Codeunit.al",
+      "status": "modified",
+      "additions": 17,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Subcontracting/App/src/Warehouse/SubcWhsePostShipmentExt.Codeunit.al",
+      "status": "modified",
+      "additions": 18,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/APAC/BaseApp/Inventory/Posting/ItemJnlPostLine.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/CH/BaseApp/Inventory/Posting/ItemJnlPostLine.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Inventory/Posting/ItemJnlPostLine.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 43,
+      "deletions": 8,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Inventory/Posting/ItemJnlPostLine.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Inventory/Transfer/TransferOrderPostReceipt.Codeunit.al",
+      "status": "modified",
+      "additions": 42,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Inventory/Transfer/TransferOrderPostShipment.Codeunit.al",
+      "status": "modified",
+      "additions": 32,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Local/Manufacturing/Document/LegacySubcFeatureHandler.Codeunit.al",
+      "status": "modified",
+      "additions": 230,
+      "deletions": 13,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Manufacturing/Document/CalculateProdOrder.Codeunit.al",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 43,
+      "deletions": 8,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/IT/Tests/Local/SCMLegacySubcontracting.Codeunit.al",
+      "status": "modified",
+      "additions": 1147,
+      "deletions": 2,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 43,
+      "deletions": 8,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Inventory/Posting/ItemJnlPostLine.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Inventory/Transfer/TransferOrderPostTransfer.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/RU/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 43,
+      "deletions": 8,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Posting/ItemJnlPostLine.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Transfer/TransferLineReserve.Codeunit.al",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Transfer/TransferOrderPostReceipt.Codeunit.al",
+      "status": "modified",
+      "additions": 31,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Transfer/TransferOrderPostShipment.Codeunit.al",
+      "status": "modified",
+      "additions": 26,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Transfer/TransferOrderPostTransfer.Codeunit.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Document/CalculateProdOrder.Codeunit.al",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Document/ProdOrderStatusManagement.Codeunit.al",
+      "status": "modified",
+      "additions": 179,
+      "deletions": 42,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Document/RefreshProductionOrder.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 43,
+      "deletions": 8,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/app.json",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0,
+      "class": "other"
+    }
+  ],
+  "totals": {
+    "files": 64,
+    "additions": 27405,
+    "deletions": 316,
+    "al": 51
+  },
+  "join": {
+    "major": "30",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
+    "objects": [
+      {
+        "path": "src/Apps/IT/SubcontractingMigrationIT/App/src/ITSubcMigration.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/149951",
+        "type": "codeunit",
+        "id": 149951,
+        "name": "IT Subc. Migration",
+        "app": "SubcontractingMigrationIT",
+        "cc": "it",
+        "page": "codeunit/149951-it"
+      },
+      {
+        "path": "src/Apps/IT/SubcontractingMigrationIT/App/src/ITSubcMigrationObjs.PermissionSet.al",
+        "status": "renamed",
+        "key": "permissionset/149951",
+        "type": "permissionset",
+        "id": 149951,
+        "name": "ITSubcMigration-Objs",
+        "app": "SubcontractingMigrationIT",
+        "cc": "it",
+        "page": "permissionset/149951-it",
+        "previous_filename": "src/Apps/IT/SubcontractingMigrationIT/App/src/ITSubcMigrationObjs.permissionset.al"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcProductionOrderExt.TableExt.al",
+        "status": "modified",
+        "key": "tableextension/20505",
+        "type": "tableextension",
+        "id": 20505,
+        "name": "Subc. Production Order Ext.",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "tableextension/20505"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Manufacturing/SubcReqWkshMakeOrd.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20516",
+        "type": "codeunit",
+        "id": 20516,
+        "name": "Subc. Req. Wksh. Make Ord.",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20516"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Permissions/SubcontractEdit.PermissionSet.al",
+        "status": "modified",
+        "key": "permissionset/20503",
+        "type": "permissionset",
+        "id": 20503,
+        "name": "Subcontract. - Edit",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "permissionset/20503"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Permissions/SubcontractObjs.PermissionSet.al",
+        "status": "modified",
+        "key": "permissionset/20501",
+        "type": "permissionset",
+        "id": 20501,
+        "name": "Subcontract. - Objs",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "permissionset/20501"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Permissions/SubcontractRead.PermissionSet.al",
+        "status": "modified",
+        "key": "permissionset/20502",
+        "type": "permissionset",
+        "id": 20502,
+        "name": "Subcontract. - Read",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "permissionset/20502"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcCreateSubCReturnOrder.Report.al",
+        "status": "modified",
+        "key": "report/20502",
+        "type": "report",
+        "id": 20502,
+        "name": "Subc. Create SubCReturnOrder",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "report/20502"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPurchaseHeaderArch.TableExt.al",
+        "status": "modified",
+        "key": "tableextension/20511",
+        "type": "tableextension",
+        "id": 20511,
+        "name": "Subc. Purchase Header Arch",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "tableextension/20511"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPurchaseLineArchive.TableExt.al",
+        "status": "modified",
+        "key": "tableextension/20516",
+        "type": "tableextension",
+        "id": 20516,
+        "name": "Subc. Purchase Line Archive",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "tableextension/20516"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Purchase/SubcPurchaseOrderCreator.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20557",
+        "type": "codeunit",
+        "id": 20557,
+        "name": "Subc. Purchase Order Creator",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20557"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Transfer/SubcCreateTransfOrder.Report.al",
+        "status": "modified",
+        "key": "report/20501",
+        "type": "report",
+        "id": 20501,
+        "name": "Subc. Create Transf. Order",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "report/20501"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Transfer/SubcTransferLineExt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20544",
+        "type": "codeunit",
+        "id": 20544,
+        "name": "Subc. Transfer Line Ext.",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20544"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/SubcTransferWIPPosting.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20541",
+        "type": "codeunit",
+        "id": 20541,
+        "name": "Subc. Transfer WIP Posting",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20541"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Warehouse/SubcWhsePostReceiptExt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20551",
+        "type": "codeunit",
+        "id": 20551,
+        "name": "Subc. WhsePostReceipt Ext",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20551"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/Warehouse/SubcWhsePostShipmentExt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20563",
+        "type": "codeunit",
+        "id": 20563,
+        "name": "Subc. WhsePostShipment Ext",
+        "app": "Subcontracting",
+        "cc": "w1",
+        "page": "codeunit/20563"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6620",
+        "type": "codeunit",
+        "id": 6620,
+        "name": "Copy Document Mgt.",
+        "app": "Base Application",
+        "cc": "es",
+        "page": "codeunit/6620"
+      },
+      {
+        "path": "src/Layers/IT/BaseApp/Inventory/Transfer/TransferOrderPostReceipt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5705",
+        "type": "codeunit",
+        "id": 5705,
+        "name": "TransferOrder-Post Receipt",
+        "app": "Base Application",
+        "cc": "it",
+        "page": "codeunit/5705"
+      },
+      {
+        "path": "src/Layers/IT/BaseApp/Inventory/Transfer/TransferOrderPostShipment.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5704",
+        "type": "codeunit",
+        "id": 5704,
+        "name": "TransferOrder-Post Shipment",
+        "app": "Base Application",
+        "cc": "it",
+        "page": "codeunit/5704"
+      },
+      {
+        "path": "src/Layers/IT/BaseApp/Local/Manufacturing/Document/LegacySubcFeatureHandler.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/99008501",
+        "type": "codeunit",
+        "id": 99008501,
+        "name": "Legacy Subc. Feature Handler",
+        "app": "Base Application",
+        "cc": "it",
+        "page": "codeunit/99008501-it"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6620",
+        "type": "codeunit",
+        "id": 6620,
+        "name": "Copy Document Mgt.",
+        "app": "Base Application",
+        "cc": "ca",
+        "page": "codeunit/6620"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Inventory/Posting/ItemJnlPostLine.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/22",
+        "type": "codeunit",
+        "id": 22,
+        "name": "Item Jnl.-Post Line",
+        "app": "Base Application",
+        "cc": "ru",
+        "page": "codeunit/22"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Posting/ItemJnlPostLine.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/22",
+        "type": "codeunit",
+        "id": 22,
+        "name": "Item Jnl.-Post Line",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/22"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Transfer/TransferLineReserve.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/99000836",
+        "type": "codeunit",
+        "id": 99000836,
+        "name": "Transfer Line-Reserve",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/99000836"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Transfer/TransferOrderPostReceipt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5705",
+        "type": "codeunit",
+        "id": 5705,
+        "name": "TransferOrder-Post Receipt",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/5705"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Transfer/TransferOrderPostShipment.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5704",
+        "type": "codeunit",
+        "id": 5704,
+        "name": "TransferOrder-Post Shipment",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/5704"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Transfer/TransferOrderPostTransfer.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5856",
+        "type": "codeunit",
+        "id": 5856,
+        "name": "TransferOrder-Post Transfer",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/5856"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Document/CalculateProdOrder.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/99000773",
+        "type": "codeunit",
+        "id": 99000773,
+        "name": "Calculate Prod. Order",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/99000773"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Document/ProdOrderStatusManagement.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/5407",
+        "type": "codeunit",
+        "id": 5407,
+        "name": "Prod. Order Status Management",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/5407"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Document/RefreshProductionOrder.Report.al",
+        "status": "modified",
+        "key": "report/99001025",
+        "type": "report",
+        "id": 99001025,
+        "name": "Refresh Production Order",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "report/99001025"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/6620",
+        "type": "codeunit",
+        "id": 6620,
+        "name": "Copy Document Mgt.",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/6620"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Apps/IT/SubcontractingMigrationIT/App/src/ITSubcWIPCapture.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPAssessmentState.Enum.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPConsumerGuard.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPEvidenceState.Enum.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPOperationScope.Enum.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPOperationState.Table.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPProdLifecycle.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPProvenanceMgt.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPProvenanceSetup.Table.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPRecordProvenance.Table.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPSourceProducers.Codeunit.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Apps/W1/Subcontracting/App/src/WIPItem/Provenance/SubcWIPStatusTransfer.Table.al",
+        "status": "added",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/APAC/BaseApp/Inventory/Posting/ItemJnlPostLine.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/CH/BaseApp/Inventory/Posting/ItemJnlPostLine.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Inventory/Posting/ItemJnlPostLine.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/IT/BaseApp/Inventory/Posting/ItemJnlPostLine.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/IT/BaseApp/Manufacturing/Document/CalculateProdOrder.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/IT/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Inventory/Transfer/TransferOrderPostTransfer.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/RU/BaseApp/Utilities/CopyDocumentMgt.Codeunit.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "manufacturing",
+    "inventory",
+    "platform"
+  ],
+  "apps": [
+    "Base Application",
+    "Subcontracting",
+    "SubcontractingMigrationIT"
+  ]
+}

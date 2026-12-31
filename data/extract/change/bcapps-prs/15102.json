@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/15102",
+  "number": 15102,
+  "title": "Purchases: Undo receipt reverses only the not invoiced warehouse quantity",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "purchasing",
+    "warehouse"
+  ],
+  "summary": "Undo Receipt now reverses only the not invoiced warehouse quantity instead of all warehouse entries, fixing inventory and warehouse mismatches when a partially invoiced purchase receipt is cancelled.",
+  "key_points": [
+    "Undo Receipt now matches the item ledger behavior by reversing only warehouse entries corresponding to not invoiced quantities",
+    "New internal overload of InsertTempWhseJnlLine takes item ledger entries to reverse and applies their exact quantities to warehouse",
+    "Warehouse entries are matched on tracking numbers (lot, serial, package) and quantity; newest entries are used first",
+    "Public procedure behavior unchanged; existing code paths preserved for non-partially-invoiced scenarios",
+    "Applied only for partially invoiced purchase receipt lines, not job or production order lines"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing",
+    "warehouse"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004718,
+    "changes_in_call": 1
+  }
+}

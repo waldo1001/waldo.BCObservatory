@@ -1,0 +1,162 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15622,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15622",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-30T14:14:56Z",
+  "merge_commit_sha": "e932b39afea873b83f97c4f8cc11100101e8abb5",
+  "author": "alexei-dobriansky",
+  "author_type": "User",
+  "labels": [
+    "Engineering Factory",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Journals: allow adding Line No. through personalization",
+  "body_hash": "a6a97bcd2adf0a7b995b7ec2e4bc5399a9d05fe5e2cb1b33d591131a61e30611",
+  "fixes_issues": [],
+  "work_items": [
+    665391
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/RU/BaseApp/Inventory/Journal/ItemJournal.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Inventory/Journal/ItemJournal.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Capacity/CapacityJournal.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Journal/ConsumptionJournal.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Journal/OutputJournal.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Manufacturing/Journal/ProductionJournal.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SCM-Manufacturing/SCMProductionJournal.Codeunit.al",
+      "status": "modified",
+      "additions": 131,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 7,
+    "additions": 167,
+    "deletions": 0,
+    "al": 6
+  },
+  "join": {
+    "major": "30",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
+    "objects": [
+      {
+        "path": "src/Layers/RU/BaseApp/Inventory/Journal/ItemJournal.Page.al",
+        "status": "modified",
+        "key": "page/40",
+        "type": "page",
+        "id": 40,
+        "name": "Item Journal",
+        "app": "Base Application",
+        "cc": "ru",
+        "page": "page/40"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Inventory/Journal/ItemJournal.Page.al",
+        "status": "modified",
+        "key": "page/40",
+        "type": "page",
+        "id": 40,
+        "name": "Item Journal",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/40"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Capacity/CapacityJournal.Page.al",
+        "status": "modified",
+        "key": "page/99000773",
+        "type": "page",
+        "id": 99000773,
+        "name": "Capacity Journal",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/99000773"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Journal/ConsumptionJournal.Page.al",
+        "status": "modified",
+        "key": "page/99000846",
+        "type": "page",
+        "id": 99000846,
+        "name": "Consumption Journal",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/99000846"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Journal/OutputJournal.Page.al",
+        "status": "modified",
+        "key": "page/99000823",
+        "type": "page",
+        "id": 99000823,
+        "name": "Output Journal",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/99000823"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Manufacturing/Journal/ProductionJournal.Page.al",
+        "status": "modified",
+        "key": "page/5510",
+        "type": "page",
+        "id": 5510,
+        "name": "Production Journal",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/5510"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "manufacturing",
+    "inventory"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

@@ -4092,6 +4092,41 @@
       "merged_at": "2026-12-29T15:39:23Z",
       "url": "https://github.com/microsoft/BCApps/pull/15181",
       "title_key": "bug fix 413 allow five decimal currency rounding precision"
+    },
+    {
+      "number": 15928,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-30T10:47:31Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15928",
+      "title_key": "harden xml url resolution opt in default credentials"
+    },
+    {
+      "number": 15178,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-30T11:08:21Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15178",
+      "title_key": "inventory run checks logs every item with residual cost for zero inventory"
+    },
+    {
+      "number": 15388,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-30T12:07:32Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15388",
+      "title_key": "inventory reject off precision qty to ship and qty to receive on transfer lines"
+    },
+    {
+      "number": 15387,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-30T12:07:58Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15387",
+      "title_key": "bug fix 644 treat location and variant filter characters literally"
+    },
+    {
+      "number": 15385,
+      "base": "releases/29.x",
+      "merged_at": "2026-12-30T14:36:42Z",
+      "url": "https://github.com/microsoft/BCApps/pull/15385",
+      "title_key": "report 400 convert applied refunds into the payment currency for the total"
     }
   ]
 }

@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15883",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Purchases: Block Make Order on a blanket purchase order pending approval",
+  "url": "https://github.com/microsoft/BCApps/pull/15883",
+  "published_at": "2026-12-30T15:21:26Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-31T00:12:02.809Z"
+    },
+    "fetched": {
+      "at": "2026-12-31T00:12:34.414Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 3,
+      "objects": 2,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-31T00:12:39.109Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.00438
+    },
+    "linked": {
+      "at": "2026-12-31T00:12:39.320Z",
+      "objects": 2,
+      "unjoined": 1,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-31T00:12:39.330Z",
+      "path": "content/changes/bcapps/15883.md"
+    }
+  },
+  "input_hash": "43eee0856cc9440c16af7a28a29093717df05c43:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15883,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "43eee0856cc9440c16af7a28a29093717df05c43",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "Engineering Factory",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "purchases block make order on a blanket purchase order pending approval"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "ec6ae2915e35db518fa6cd49b7168e3c8387edf1e337bcfccce390d4194665aa"
+}

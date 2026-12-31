@@ -1,0 +1,62 @@
+{
+  "id": "change/bcapps-prs/15330",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Slice 658782: [Subcontracting] Complete IT Legacy Subcontracting data migration for existing transactions and historical data",
+  "url": "https://github.com/microsoft/BCApps/pull/15330",
+  "published_at": "2026-12-30T15:29:24Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-31T00:12:02.809Z"
+    },
+    "fetched": {
+      "at": "2026-12-31T00:12:35.078Z",
+      "change_class": "code",
+      "files": 64,
+      "al": 51,
+      "objects": 31,
+      "unjoined": 20
+    },
+    "extracted": {
+      "at": "2026-12-31T00:12:40.277Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.013178
+    },
+    "linked": {
+      "at": "2026-12-31T00:12:40.467Z",
+      "objects": 31,
+      "unjoined": 20,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-31T00:12:40.480Z",
+      "path": "content/changes/bcapps/15330.md"
+    }
+  },
+  "input_hash": "6bf452ba4412a6609147f8f7912d625015d842ab:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15330,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "6bf452ba4412a6609147f8f7912d625015d842ab",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Build: scripts & configs",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "slice 658782 subcontracting complete it legacy subcontracting data migration for existing transactions and historical data"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "92df7599917d6090953a268cd757c34a55e8e1bad2460af4a15a1fbb481958b3"
+}

@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15922",
+  "number": 15922,
+  "title": "Slice 646380: [SOA] Let non-admins create the Sales Order Agent through Agent Creation Control",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot"
+  ],
+  "summary": "Non-administrators can now create a Sales Order Agent if they have a matching Agent Creation Control rule, without requiring broader administration rights. The eligibility check applies consistently across the Role Center, setup, and save operations.",
+  "key_points": [
+    "Non-admins with Agent Creation Control rules can create Sales Order Agents",
+    "Existing agents still need configuration rights to modify",
+    "Per-owner agent limit still applies",
+    "Same eligibility checks used for Role Center, new setup, and save operations",
+    "No schema or upgrade changes required"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "copilot"
+  ],
+  "quote": "Allow non-admins with a matching Agent Creation Control rule to create a Sales Order Agent without granting administration rights over other agents.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003784,
+    "changes_in_call": 1
+  }
+}

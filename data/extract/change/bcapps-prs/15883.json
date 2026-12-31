@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15883",
+  "number": 15883,
+  "title": "Purchases: Block Make Order on a blanket purchase order pending approval",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "purchasing"
+  ],
+  "summary": "Codeunit 97 now checks purchase restrictions before creating orders from blanket purchase orders, preventing users from bypassing approval workflows by making orders while blanket orders are pending approval.",
+  "key_points": [
+    "Make Order on a pending blanket purchase order now fails with the same restriction error that Release gives",
+    "Codeunit 97 now calls CheckPurchasePostRestrictions() like codeunit 96 already does",
+    "Users can still make orders once the approval is completed and restriction is lifted",
+    "Blanket sales orders (codeunit 87) have the same gap but are addressed separately",
+    "The change applies to W1, IT, and NA layers"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "purchasing"
+  ],
+  "quote": "Make Order on a pending blanket order now fails with the existing \"You cannot use ... for this action.\" error",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00438,
+    "changes_in_call": 1
+  }
+}

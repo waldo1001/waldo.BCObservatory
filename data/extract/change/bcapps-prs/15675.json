@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/15675",
+  "number": 15675,
+  "title": "Bug 659998: [SOA] Exclude invoicing items from Item Availability quote candidates",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "copilot",
+    "sales"
+  ],
+  "summary": "Sales Order Agent's item availability page now filters out invoicing items from quote candidates by applying shared sales quote item filters when the page loads and after agent searches reset the item view.",
+  "key_points": [
+    "Item availability page applies a shared filter that excludes invoicing items during quote price preview",
+    "Subscription Billing subscribes to the new sales quote item filter event to exclude only invoicing items",
+    "Filter is applied both on page open and after agent search resets the item view",
+    "Ordinary non-inventory items remain eligible for quotes",
+    "New test validates that invoicing items are excluded while other non-inventory items are included"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "copilot"
+  ],
+  "quote": "SOA Item Availability kept Invoicing Items visible after Subscription Billing rejected them during quote price preview.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004043,
+    "changes_in_call": 1
+  }
+}

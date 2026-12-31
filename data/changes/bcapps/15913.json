@@ -1,0 +1,39 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15913,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15913",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-30T16:50:25Z",
+  "merge_commit_sha": "a0d34504c48086058ecb09ebbdcf41508463d961",
+  "author": "AleksandricMarko",
+  "author_type": "User",
+  "labels": [
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "[Tests-SCM] Allow SQL timestamp rounding in the item tracking audit test",
+  "body_hash": "ff0f352140bc5ed27a26e130e22b44235d372dfc4943ea266baf31a1cd413105",
+  "fixes_issues": [],
+  "work_items": [
+    663615
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 3,
+    "deletions": 2,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

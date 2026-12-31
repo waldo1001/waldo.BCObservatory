@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15749",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "[Subcontracting] Replay WIP cleanup after reopening a finished production order",
+  "url": "https://github.com/microsoft/BCApps/pull/15749",
+  "published_at": "2026-12-30T16:33:54Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-31T00:12:02.809Z"
+    },
+    "fetched": {
+      "at": "2026-12-31T00:12:28.640Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-31T00:12:33.878Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004369
+    },
+    "linked": {
+      "at": "2026-12-31T00:12:34.068Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-31T00:12:34.074Z",
+      "path": "content/changes/bcapps/15749.md"
+    }
+  },
+  "input_hash": "36967b9354cccab2039a3b716bec6d0bc42089f2:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15749,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "36967b9354cccab2039a3b716bec6d0bc42089f2",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "subcontracting replay wip cleanup after reopening a finished production order"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "df9367fc89e9c515bb0a8aff1aeb9c18835fa18e41c775bdaac5c07631b23202"
+}

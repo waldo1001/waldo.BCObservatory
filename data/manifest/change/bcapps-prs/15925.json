@@ -1,0 +1,45 @@
+{
+  "id": "change/bcapps-prs/15925",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Quality Management: Don't mark the company's checklist setup as done",
+  "url": "https://github.com/microsoft/BCApps/pull/15925",
+  "published_at": "2026-12-30T14:01:14Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-31T00:12:02.809Z"
+    },
+    "fetched": {
+      "at": "2026-12-31T00:12:40.643Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "c6346d3e7b338482f0afbe50ef0d3ecb7acb0657:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15925,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "c6346d3e7b338482f0afbe50ef0d3ecb7acb0657",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Engineering Factory",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "quality management don t mark the company s checklist setup as done"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "dc87fc554dd251532bee5ffcb1d3acab2e1bead4dab7dc312766ea64058eb15a"
+}

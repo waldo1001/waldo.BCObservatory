@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15923",
+  "number": 15923,
+  "title": "Sales: Fix invoice and credit memo RDLC rendering when language and region formats differ",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "sales"
+  ],
+  "summary": "Fixed RDLC rendering failures in sales invoices and credit memos when document format regions differ from the user's format region, by adding numeric columns to prevent text-to-number conversion errors during conditional display logic.",
+  "key_points": [
+    "Added numeric decimal columns to datasets for VAT and invoice discount amounts to avoid format region conversion failures",
+    "RDLC layouts now compare numeric values instead of formatted text strings when deciding whether to hide zero-amount rows",
+    "Fix applied to both Standard Sales - Invoice and Standard Sales - Credit Memo reports across all localization layers",
+    "Formatted columns remain unchanged, preserving custom and Word layout output",
+    "Three new tests validate the fix for cross-format-region document rendering"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "sales",
+    "reporting"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005042,
+    "changes_in_call": 1
+  }
+}

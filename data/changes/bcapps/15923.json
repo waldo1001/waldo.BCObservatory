@@ -1,0 +1,267 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15923,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15923",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-30T14:01:14Z",
+  "merge_commit_sha": "c7b9cee4646970ddd8fe4aa45072bacdfd4c491b",
+  "author": "alexei-dobriansky",
+  "author_type": "User",
+  "labels": [
+    "Engineering Factory",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Sales: Fix invoice and credit memo RDLC rendering when language and region formats differ",
+  "body_hash": "3dd437e4c08e2aa38de46785035c935d49c51598e18292a2db73b50cec38ce20",
+  "fixes_issues": [],
+  "work_items": [
+    666837
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/ES/BaseApp/Sales/History/StandardSalesCreditMemo.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Sales/History/StandardSalesCreditMemo.rdlc",
+      "status": "modified",
+      "additions": 17,
+      "deletions": 5,
+      "class": "other"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Sales/History/StandardSalesInvoice.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Sales/History/StandardSalesInvoice.rdlc",
+      "status": "modified",
+      "additions": 18,
+      "deletions": 6,
+      "class": "other"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/Sales/History/StandardSalesCreditMemo.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/Sales/History/StandardSalesCreditMemo.rdlc",
+      "status": "modified",
+      "additions": 17,
+      "deletions": 5,
+      "class": "other"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/Sales/History/StandardSalesInvoice.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/Sales/History/StandardSalesInvoice.rdlc",
+      "status": "modified",
+      "additions": 18,
+      "deletions": 6,
+      "class": "other"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Sales/History/StandardSalesCreditMemo.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Sales/History/StandardSalesCreditMemo.rdlc",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Sales/History/StandardSalesInvoice.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Sales/History/StandardSalesInvoice.rdlc",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "class": "other"
+    },
+    {
+      "path": "src/Layers/NO/BaseApp/Sales/History/StandardSalesInvoice.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NO/BaseApp/Sales/History/StandardSalesInvoice.rdlc",
+      "status": "modified",
+      "additions": 18,
+      "deletions": 6,
+      "class": "other"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Sales/History/StandardSalesCreditMemo.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Sales/History/StandardSalesCreditMemo.rdlc",
+      "status": "modified",
+      "additions": 17,
+      "deletions": 5,
+      "class": "other"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Sales/History/StandardSalesInvoice.Report.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/Sales/History/StandardSalesInvoice.rdlc",
+      "status": "modified",
+      "additions": 18,
+      "deletions": 6,
+      "class": "other"
+    },
+    {
+      "path": "src/Layers/W1/Tests/SMB/O365StandardDocumentReports.Codeunit.al",
+      "status": "modified",
+      "additions": 157,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 19,
+    "additions": 358,
+    "deletions": 39,
+    "al": 9
+  },
+  "join": {
+    "major": "30",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
+    "objects": [
+      {
+        "path": "src/Layers/ES/BaseApp/Sales/History/StandardSalesCreditMemo.Report.al",
+        "status": "modified",
+        "key": "report/1307",
+        "type": "report",
+        "id": 1307,
+        "name": "Standard Sales - Credit Memo",
+        "app": "Base Application",
+        "cc": "es",
+        "page": "report/1307"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/Sales/History/StandardSalesCreditMemo.Report.al",
+        "status": "modified",
+        "key": "report/1307",
+        "type": "report",
+        "id": 1307,
+        "name": "Standard Sales - Credit Memo",
+        "app": "Base Application",
+        "cc": "fr",
+        "page": "report/1307"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/Sales/History/StandardSalesInvoice.Report.al",
+        "status": "modified",
+        "key": "report/1306",
+        "type": "report",
+        "id": 1306,
+        "name": "Standard Sales - Invoice",
+        "app": "Base Application",
+        "cc": "fr",
+        "page": "report/1306"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Sales/History/StandardSalesCreditMemo.Report.al",
+        "status": "modified",
+        "key": "report/1307",
+        "type": "report",
+        "id": 1307,
+        "name": "Standard Sales - Credit Memo",
+        "app": "Base Application",
+        "cc": "ca",
+        "page": "report/1307"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Sales/History/StandardSalesInvoice.Report.al",
+        "status": "modified",
+        "key": "report/1306",
+        "type": "report",
+        "id": 1306,
+        "name": "Standard Sales - Invoice",
+        "app": "Base Application",
+        "cc": "ca",
+        "page": "report/1306"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Sales/History/StandardSalesCreditMemo.Report.al",
+        "status": "modified",
+        "key": "report/1307",
+        "type": "report",
+        "id": 1307,
+        "name": "Standard Sales - Credit Memo",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "report/1307"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/Sales/History/StandardSalesInvoice.Report.al",
+        "status": "modified",
+        "key": "report/1306",
+        "type": "report",
+        "id": 1306,
+        "name": "Standard Sales - Invoice",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "report/1306"
+      }
+    ],
+    "unjoined": [
+      {
+        "path": "src/Layers/ES/BaseApp/Sales/History/StandardSalesInvoice.Report.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      },
+      {
+        "path": "src/Layers/NO/BaseApp/Sales/History/StandardSalesInvoice.Report.al",
+        "status": "modified",
+        "reason": "not-in-snapshot"
+      }
+    ]
+  },
+  "systems": [
+    "sales"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

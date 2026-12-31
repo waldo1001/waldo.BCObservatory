@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15888",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Slice 576196: [Subcontracting] Avoid reusing rejected wizard prices on purchase lines",
+  "url": "https://github.com/microsoft/BCApps/pull/15888",
+  "published_at": "2026-12-30T17:07:10Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-31T00:12:02.809Z"
+    },
+    "fetched": {
+      "at": "2026-12-31T00:12:26.994Z",
+      "change_class": "code",
+      "files": 4,
+      "al": 3,
+      "objects": 2,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-31T00:12:31.658Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003959
+    },
+    "linked": {
+      "at": "2026-12-31T00:12:31.846Z",
+      "objects": 2,
+      "unjoined": 1,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-31T00:12:31.952Z",
+      "path": "content/changes/bcapps/15888.md"
+    }
+  },
+  "input_hash": "a1a97e37084d66213b84c6790560ad040b50188b:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15888,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "a1a97e37084d66213b84c6790560ad040b50188b",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "slice 576196 subcontracting avoid reusing rejected wizard prices on purchase lines"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "7b8523cbbe4a10b05e250c8ad7a47a85dad2e6e1ff32833e921a73754895c96a"
+}

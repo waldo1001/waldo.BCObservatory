@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15298",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Reporting: Use default document sending profile when emailing an electronic document",
+  "url": "https://github.com/microsoft/BCApps/pull/15298",
+  "published_at": "2026-12-30T15:40:36Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-31T00:12:02.809Z"
+    },
+    "fetched": {
+      "at": "2026-12-31T00:12:32.808Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-31T00:12:37.511Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004255
+    },
+    "linked": {
+      "at": "2026-12-31T00:12:37.666Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-31T00:12:37.672Z",
+      "path": "content/changes/bcapps/15298.md"
+    }
+  },
+  "input_hash": "7ec5a2f06ceacfb358fb5960c255839b18978f99:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15298,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "7ec5a2f06ceacfb358fb5960c255839b18978f99",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "Engineering Factory",
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "reporting use default document sending profile when emailing an electronic document"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "65e015b7eee82cd69df109b9150eabd35c08ce9a22de5477b5df7e66206ce36d"
+}

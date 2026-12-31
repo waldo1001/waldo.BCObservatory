@@ -1,0 +1,44 @@
+{
+  "id": "change/bcapps-prs/15622",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Journals: allow adding Line No. through personalization",
+  "url": "https://github.com/microsoft/BCApps/pull/15622",
+  "published_at": "2026-12-30T14:14:56Z",
+  "state": "fetched",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-31T00:12:02.809Z"
+    },
+    "fetched": {
+      "at": "2026-12-31T00:12:38.221Z",
+      "change_class": "code",
+      "files": 7,
+      "al": 6,
+      "objects": 6,
+      "unjoined": 0
+    }
+  },
+  "input_hash": "e932b39afea873b83f97c4f8cc11100101e8abb5:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15622,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "e932b39afea873b83f97c4f8cc11100101e8abb5",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "Engineering Factory",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "journals allow adding line no through personalization"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "70322989d7e07c4a8b1528ff606d797c283bdbb38cba743e15ddf2101c8fb61b"
+}

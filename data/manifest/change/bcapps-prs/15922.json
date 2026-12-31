@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15922",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Slice 646380: [SOA] Let non-admins create the Sales Order Agent through Agent Creation Control",
+  "url": "https://github.com/microsoft/BCApps/pull/15922",
+  "published_at": "2026-12-30T15:02:47Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-31T00:12:02.809Z"
+    },
+    "fetched": {
+      "at": "2026-12-31T00:12:38.606Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-31T00:12:42.504Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.003784
+    },
+    "linked": {
+      "at": "2026-12-31T00:12:42.666Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-31T00:12:42.672Z",
+      "path": "content/changes/bcapps/15922.md"
+    }
+  },
+  "input_hash": "0a6b2a2090a3c9f95d9095c64435e47c934a87e7:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15922,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "0a6b2a2090a3c9f95d9095c64435e47c934a87e7",
+    "author": "ChethanT",
+    "author_type": "User",
+    "labels": [
+      "AL: Apps (W1)",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "slice 646380 soa let non admins create the sales order agent through agent creation control"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "083d8444a9c52c0116ceb8ad4a6ca97f65b88e2a80a3d411daa5aa13515c0da9"
+}

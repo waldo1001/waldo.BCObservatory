@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15749",
+  "number": 15749,
+  "title": "[Subcontracting] Replay WIP cleanup after reopening a finished production order",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "Fixed WIP cleanup in subcontracting to allow new purchase transfers after reopening a finished production order by properly recognizing negative finish adjustments as reductions rather than transfer searches.",
+  "key_points": [
+    "Replay WIP cleanup now correctly identifies negative finish adjustments as operation and location reductions, not as posted transfers",
+    "Negative adjustments must exactly clear the remaining balance including pending successor spend to establish reduction",
+    "Manual adjustments still require a single proven owner to be recognized",
+    "New purchase transfers can now be created after reopening a finished order with posted output",
+    "Two regression tests added to verify cleanup behavior and WIP ownership after reopen"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing"
+  ],
+  "quote": "After finishing with WIP cleanup and reopening an order with posted output, a new purchase could not create its transfer.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004369,
+    "changes_in_call": 1
+  }
+}

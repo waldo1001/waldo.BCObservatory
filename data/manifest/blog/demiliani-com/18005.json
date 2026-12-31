@@ -1,0 +1,45 @@
+{
+  "id": "blog/demiliani-com/18005",
+  "pillar": "blog",
+  "source": "demiliani-com",
+  "tier": "community",
+  "title": "What a year of AI projects taught me.",
+  "url": "https://demiliani.com/2026/12/30/what-a-year-of-ai-projects-taught-me/",
+  "published_at": "2026-12-30T09:10:18.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-31T00:12:02.809Z"
+    },
+    "fetched": {
+      "at": "2026-12-31T00:12:26.427Z",
+      "path": "vault:posts/demiliani-com/18005.md",
+      "words": 802
+    },
+    "extracted": {
+      "at": "2026-12-31T00:12:34.432Z",
+      "prompt": "extract-post@1",
+      "quotes": 2,
+      "trimmed": 0,
+      "cost_usd": 0.005488
+    },
+    "summarized": {
+      "at": "2026-12-31T00:12:34.433Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-31T00:12:34.434Z"
+    },
+    "published": {
+      "at": "2026-12-31T00:12:34.442Z",
+      "path": "content/posts/demiliani-com/18005.md"
+    }
+  },
+  "input_hash": "2026-12-30T09:10:18.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "943d0b51d0f0a92b4d76308d9e7b12ebb2599c0a96c4b37575869e4489824212"
+}

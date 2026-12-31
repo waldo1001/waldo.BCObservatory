@@ -1,0 +1,50 @@
+{
+  "id": "change/bcapps-prs/15597",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Bug 665929: Preserve financial report cell cache across row marking",
+  "url": "https://github.com/microsoft/BCApps/pull/15597",
+  "published_at": "2026-12-30T13:51:26Z",
+  "state": "extracted",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-31T00:12:02.809Z"
+    },
+    "fetched": {
+      "at": "2026-12-31T00:12:41.794Z",
+      "change_class": "code",
+      "files": 7,
+      "al": 4,
+      "objects": 3,
+      "unjoined": 1
+    },
+    "extracted": {
+      "at": "2026-12-31T00:12:47.512Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": false,
+      "cost_usd": 0.00383
+    }
+  },
+  "input_hash": "58b0ba704855bd2525b4f2cc263c6d7927fc56c9:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15597,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "58b0ba704855bd2525b4f2cc263c6d7927fc56c9",
+    "author": "AleksanderGladkov",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "bug 665929 preserve financial report cell cache across row marking"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "7f8a7355f367aceb106ee914e01098c57cfad0988adacaeee4370f9096fee495"
+}

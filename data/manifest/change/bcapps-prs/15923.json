@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15923",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Sales: Fix invoice and credit memo RDLC rendering when language and region formats differ",
+  "url": "https://github.com/microsoft/BCApps/pull/15923",
+  "published_at": "2026-12-30T14:01:14Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-31T00:12:02.809Z"
+    },
+    "fetched": {
+      "at": "2026-12-31T00:12:41.448Z",
+      "change_class": "code",
+      "files": 19,
+      "al": 9,
+      "objects": 7,
+      "unjoined": 2
+    },
+    "extracted": {
+      "at": "2026-12-31T00:12:47.262Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.005042
+    },
+    "linked": {
+      "at": "2026-12-31T00:12:47.501Z",
+      "objects": 7,
+      "unjoined": 2,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-31T00:12:47.508Z",
+      "path": "content/changes/bcapps/15923.md"
+    }
+  },
+  "input_hash": "c7b9cee4646970ddd8fe4aa45072bacdfd4c491b:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15923,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "c7b9cee4646970ddd8fe4aa45072bacdfd4c491b",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "Engineering Factory",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "sales fix invoice and credit memo rdlc rendering when language and region formats differ"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "267c3b69c489a3e83ad9e916abe32a234ce7a1fe0106c36ef582333146b1bb80"
+}

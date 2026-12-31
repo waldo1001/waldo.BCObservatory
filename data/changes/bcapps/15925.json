@@ -1,0 +1,72 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15925,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15925",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-30T14:01:14Z",
+  "merge_commit_sha": "c6346d3e7b338482f0afbe50ef0d3ecb7acb0657",
+  "author": "alexei-dobriansky",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Engineering Factory",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Quality Management: Don't mark the company's checklist setup as done",
+  "body_hash": "f450c8a1bd963e9ac612810f2be22f91e365f8be91d3751e90f9b97572de2ad0",
+  "fixes_issues": [],
+  "work_items": [
+    665982
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/W1/Quality Management/app/src/Setup/SetupGuide/QltyGuidedExperience.Codeunit.al",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/W1/Quality Management/test/src/QltyTestsMoreTests.Codeunit.al",
+      "status": "modified",
+      "additions": 88,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 88,
+    "deletions": 2,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
+    "objects": [
+      {
+        "path": "src/Apps/W1/Quality Management/app/src/Setup/SetupGuide/QltyGuidedExperience.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/20419",
+        "type": "codeunit",
+        "id": 20419,
+        "name": "Qlty. Guided Experience",
+        "app": "Quality Management",
+        "cc": "w1",
+        "page": "codeunit/20419"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "inventory"
+  ],
+  "apps": [
+    "Quality Management"
+  ]
+}

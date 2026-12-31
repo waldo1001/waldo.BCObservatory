@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15298",
+  "number": 15298,
+  "title": "Reporting: Use default document sending profile when emailing an electronic document",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "platform"
+  ],
+  "summary": "The email sending of posted sales invoices with electronic document attachments now falls back to the default document sending profile when a customer has no specific profile, fixing a 'profile does not exist' error.",
+  "key_points": [
+    "SendXmlEmailAttachment now uses GetDefaultForCustomer instead of a plain Get to retrieve the document sending profile",
+    "Customers with blank document sending profiles can now send invoices by email with electronic document attachments",
+    "Aligns the electronic document email behavior with existing PDF and combined PDF/electronic document attachment types",
+    "New test validates the scenario of a customer without a profile falling back to the default",
+    "No changes to public signatures or events; low risk for extensions"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "reporting",
+    "integration"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004255,
+    "changes_in_call": 1
+  }
+}

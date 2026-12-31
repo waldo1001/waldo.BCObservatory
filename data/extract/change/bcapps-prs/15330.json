@@ -1,0 +1,36 @@
+{
+  "item_id": "change/bcapps-prs/15330",
+  "number": 15330,
+  "title": "Slice 658782: [Subcontracting] Complete IT Legacy Subcontracting data migration for existing transactions and historical data",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing",
+    "inventory",
+    "platform"
+  ],
+  "summary": "Italian Legacy Subcontracting migration now handles existing transactions and historical data with safeguards for WIP provenance, transfer documents, purchase archives, and production data preservation.",
+  "key_points": [
+    "Extends migration across ledgers, transfer documents, purchase archives, production data, journals, pricing and planning",
+    "Adds durable WIP provenance tracking and consumer guards without reconstructing historical WIP balances",
+    "Preserves historical references and commercial values while rejecting unresolved active semantics",
+    "Includes lifecycle and copy propagation for subcontracted items",
+    "Strengthens positive continuity regression testing and fixes component stock handling"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "purchasing",
+    "inventory"
+  ],
+  "quote": "Complete Italian Legacy Subcontracting migration for existing transactions and historical data, with conservative safeguards for post-migration continuity.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.013178,
+    "changes_in_call": 1
+  }
+}

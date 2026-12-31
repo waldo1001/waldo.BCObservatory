@@ -1,0 +1,61 @@
+{
+  "id": "change/bcapps-prs/15102",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Purchases: Undo receipt reverses only the not invoiced warehouse quantity",
+  "url": "https://github.com/microsoft/BCApps/pull/15102",
+  "published_at": "2026-12-30T15:05:41Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-31T00:12:02.809Z"
+    },
+    "fetched": {
+      "at": "2026-12-31T00:12:35.287Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-31T00:12:40.711Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.004718
+    },
+    "linked": {
+      "at": "2026-12-31T00:12:40.866Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-31T00:12:40.872Z",
+      "path": "content/changes/bcapps/15102.md"
+    }
+  },
+  "input_hash": "9837a32b2e86ee8281da3fd6c4b595d21e8955bd:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15102,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "9837a32b2e86ee8281da3fd6c4b595d21e8955bd",
+    "author": "alexei-dobriansky",
+    "author_type": "User",
+    "labels": [
+      "Engineering Factory",
+      "Team: SCM"
+    ],
+    "community_contribution": false,
+    "title_key": "purchases undo receipt reverses only the not invoiced warehouse quantity"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "dae94fc3c5b9d728449306e14d42da23539ad63e04681f8ab8605cd61c6cee66"
+}

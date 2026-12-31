@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15888",
+  "number": 15888,
+  "title": "Slice 576196: [Subcontracting] Avoid reusing rejected wizard prices on purchase lines",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing"
+  ],
+  "summary": "Subcontracting wizard now saves the direct cost on production order routing lines before applying subcontractor pricing, ensuring rejected purchase prices don't get reused when pricing the routing cost on subsequent purchases.",
+  "key_points": [
+    "Routing prices valid at original quantity or work date no longer override rejected purchase prices",
+    "Direct cost saved on routing line used only when no purchase price qualifies",
+    "Purchase vendor pricing and conversions remain unchanged",
+    "Two internal fields added to track saved cost and distinguish it from operations without snapshots",
+    "No change to price eligibility or non-wizard purchase pricing logic"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "manufacturing",
+    "purchasing"
+  ],
+  "quote": "Save the direct cost before subcontractor pricing on the wizard's purchase-linked operation.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003959,
+    "changes_in_call": 1
+  }
+}

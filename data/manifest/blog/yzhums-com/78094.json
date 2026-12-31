@@ -1,0 +1,45 @@
+{
+  "id": "blog/yzhums-com/78094",
+  "pillar": "blog",
+  "source": "yzhums-com",
+  "tier": "community",
+  "title": "Blog Posts for 2026 (Dynamics 365 Lab)",
+  "url": "https://yzhums.com/78094/",
+  "published_at": "2026-12-30T23:03:14.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2026-12-31T00:12:02.809Z"
+    },
+    "fetched": {
+      "at": "2026-12-31T00:12:27.322Z",
+      "path": "vault:posts/yzhums-com/78094.md",
+      "words": 4326
+    },
+    "extracted": {
+      "at": "2026-12-31T00:12:33.428Z",
+      "prompt": "extract-post@1",
+      "quotes": 0,
+      "trimmed": 0,
+      "cost_usd": 0.023028
+    },
+    "summarized": {
+      "at": "2026-12-31T00:12:33.429Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2026-12-31T00:12:33.430Z"
+    },
+    "published": {
+      "at": "2026-12-31T00:12:33.557Z",
+      "path": "content/posts/yzhums-com/78094.md"
+    }
+  },
+  "input_hash": "2026-12-30T23:03:14.000Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "1d1527e9f3fb8db5691f1475775cf7b43ddc4076188c5576a785b61098f2b25e"
+}

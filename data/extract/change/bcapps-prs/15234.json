@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15234",
+  "number": 15234,
+  "title": "Inventory: Issue order tracking action messages once per item tracking change",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "inventory"
+  ],
+  "summary": "Order tracking action messages in item tracking are now calculated once per change instead of repeatedly, eliminating performance degradation when assigning tracking numbers to order-tracked source lines.",
+  "key_points": [
+    "Action messages for surplus entries are recalculated once at the end of all modifications, not after each entry",
+    "Performance improves from quadratic to linear when handling many order-tracked entries",
+    "Final action message results remain identical to previous behavior",
+    "Callers like Assemble-to-Order and Copy Document benefit from the optimization without interface changes",
+    "No procedure signatures or events modified"
+  ],
+  "change_kind": "performance",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004084,
+    "changes_in_call": 1
+  }
+}
