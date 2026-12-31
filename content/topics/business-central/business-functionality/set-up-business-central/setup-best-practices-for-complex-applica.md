@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:23:03.450Z"
   flags: []
 generated:
-  at: "2026-10-22T01:12:33.102Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -72,7 +72,8 @@ links:
     - topic/business-central/business-functionality/set-up-business-central
     - topic/business-central/business-functionality/set-up-business-central/setup-best-practices-for-complex-applica/setup-best-practices-supply-planning
   localizations: []
-  videos: []
+  videos:
+    - video/3uVf6BEXt1w
   posts: []
   guidelines: []
 learn_toc_path:
@@ -86,7 +87,7 @@ children:
 coverage:
   learn: 6
   code: 2
-  video: 0
+  video: 1
   blog: 0
   guideline: 0
 bc_forms:
@@ -128,6 +129,12 @@ The supply planning subtopic covers reordering policies, item-level planning par
 
 - [Set Up Complex Application Areas Using Best Practices](https://learn.microsoft.com/dynamics365/business-central/set-up-complex-application-areas-using-best-practices): Entering the correct setup values from the start is important to the success of any new business software.
 - [Setup best practices - Costing method](https://learn.microsoft.com/dynamics365/business-central/setup-best-practices-costing-method): The Costing Method on the item card defines item's cost flow is recorded and whether an actual or budgeted value is capitalized and used in the cost calculation.
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [Why Onboarding Experiences are Important](../../../../videos/3uVf6BEXt1w.md) (video): "Template-based setup approach; Partner-knowledge apps for AppSource"
 
 ## Business Central pages and reports
 

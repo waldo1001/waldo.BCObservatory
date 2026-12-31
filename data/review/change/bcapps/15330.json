@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15330",
+  "input_hash": "d637ac8db01f22e3ccc26ebeca919d3275da18b18c09a6a1885c3d81afa0843c",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-31T00:46:29.775Z",
+  "issues": [
+    "Key point 5 says the PR fixes component stock handling; the description only says the regression test now posts and ships component stock.",
+    "Key point 4 adds 'for subcontracted items', which the description does not say; it describes lifecycle and copy propagation of WIP provenance."
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.030319,
+    "changes_in_call": 6
+  }
+}

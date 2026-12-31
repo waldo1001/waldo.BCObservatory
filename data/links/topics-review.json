@@ -5280,82 +5280,94 @@
       }
     },
     "topic/business-central/development-and-administration/customize-business-central": {
-      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-1316829649948552218@cc97fae0bf9b0c3b": {
+      "post/aardvarklabs-blog/2523@6fc833cd813a872a": {
         "verdict": "keep",
-        "reason": "Covers no-code profile customization exposing audit fields, a customization option for roles.",
-        "at": "2026-12-03T01:06:44.947Z",
+        "reason": "Shows page customization and profile objects in AL, which is core to customizing Business Central.",
+        "at": "2026-12-31T00:45:52.439Z",
         "v": 2
       },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/d365-business-central-why-is-my-job-queue-tasks-cue-in-red/@bd7ec74c69528731": {
-        "verdict": "keep",
-        "reason": "Adjusting cue thresholds via Cue Setup is a UI configuration/customization task.",
-        "at": "2026-12-03T01:06:44.947Z",
+      "post/gerardorenteria-blog/11769@91d511b5ab1338ab": {
+        "verdict": "drop",
+        "reason": "About gamification for user adoption; the extension is only the example.",
+        "at": "2026-12-31T00:45:52.439Z",
         "v": 2
       },
-      "post/yzhums-com/12967@1f435a89ad53959c": {
-        "verdict": "keep",
-        "reason": "Extending a Role Center via AL page extension is customizing with extensions.",
-        "at": "2026-12-03T01:06:44.947Z",
+      "post/gerardorenteria-blog/15213@b6e9130e9cec72be": {
+        "verdict": "drop",
+        "reason": "About anonymizing environment and company copies, which belongs with administration, not customization.",
+        "at": "2026-12-31T00:45:52.439Z",
         "v": 2
       },
-      "post/yzhums-com/66714@49d3b9b3f89eb0fb": {
-        "verdict": "keep",
-        "reason": "Customizing role centers and profiles to extend Role Explorer is a customization task.",
-        "at": "2026-12-03T01:06:44.947Z",
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-70-email-scenario-attachment/@512dc1932c2f8cf4": {
+        "verdict": "drop",
+        "reason": "About email scenario attachments, which this section doesn't document.",
+        "at": "2026-12-31T00:45:52.439Z",
         "v": 2
       },
-      "post/yzhums-com/69023@e816badee66fc338": {
+      "post/yzhums-com/66714@ff291ed36875c34e": {
         "verdict": "keep",
-        "reason": "Demonstrates an AL page extension adding a column to a standard page.",
-        "at": "2026-12-03T01:06:44.947Z",
+        "reason": "Customizes Role Explorer content through role centers and profile settings.",
+        "at": "2026-12-31T00:45:52.439Z",
         "v": 2
       },
       "post/yzhums-com/69067@70942fb479014582": {
         "verdict": "keep",
-        "reason": "Index of Role Center customization articles using AL extensions.",
-        "at": "2026-12-03T01:06:44.947Z",
+        "reason": "Index of articles on customizing the Role Center.",
+        "at": "2026-12-31T00:45:52.439Z",
         "v": 2
       },
-      "post/yzhums-com/75960@750659456cd1ec62": {
+      "post/yzhums-com/71047@a17dff9e21bb823d": {
+        "verdict": "drop",
+        "reason": "A new list-view feature for record audit avatars that needs no customization.",
+        "at": "2026-12-31T00:45:52.439Z",
+        "v": 2
+      },
+      "post/yzhums-com/72984@c07d47aa0dddb4f7": {
+        "verdict": "drop",
+        "reason": "About country/region address field configuration, not customization.",
+        "at": "2026-12-31T00:45:52.439Z",
+        "v": 2
+      },
+      "post/yzhums-com/74599@8c9ffdef90d962b7": {
+        "verdict": "drop",
+        "reason": "About exporting and importing workflows, which this section doesn't document.",
+        "at": "2026-12-31T00:45:52.439Z",
+        "v": 2
+      },
+      "post/yzhums-com/75960@3ab6bb472b8e997a": {
         "verdict": "keep",
-        "reason": "Managing and clearing profile page customizations is part of customizing Business Central.",
-        "at": "2026-12-03T01:06:44.947Z",
+        "reason": "Covers managing and clearing profile page customizations.",
+        "at": "2026-12-31T00:45:52.439Z",
         "v": 2
       },
-      "video/2Zz55J8rt8I@2b255acdd1c24684": {
+      "video/a4DaacZvOMM@95528aa97cbba731": {
         "verdict": "drop",
-        "reason": "Teaching tips for user onboarding are not part of what this customization section documents.",
-        "at": "2026-12-03T01:06:44.947Z",
+        "reason": "A partner talent program story with nothing about customization.",
+        "at": "2026-12-31T00:45:52.439Z",
         "v": 2
       },
-      "video/6SyNNeHQDUo@f0b8fb96da94959f": {
-        "verdict": "drop",
-        "reason": "Co-development initiative feature roundup is not about customizing Business Central.",
-        "at": "2026-12-03T01:06:44.947Z",
-        "v": 2
-      },
-      "video/7muCHEF593Q@c2b60089d7e3cb02": {
-        "verdict": "drop",
-        "reason": "Navigation and feature discovery overview, not customization.",
-        "at": "2026-12-03T01:06:44.947Z",
-        "v": 2
-      },
-      "video/7SezOKelI7k@1f9dc6e749457e17": {
-        "verdict": "drop",
-        "reason": "Autofill/paste data entry feature is not covered by this section.",
-        "at": "2026-12-03T01:06:44.947Z",
-        "v": 2
-      },
-      "video/cwCZUHgDb9Q@fd4306fbd1d9a8b7": {
-        "verdict": "drop",
-        "reason": "Magic Paste data entry tips are unrelated to customization or extensions.",
-        "at": "2026-12-03T01:06:44.947Z",
-        "v": 2
-      },
-      "video/iHgaNJucyvI@f42c45e529692370": {
+      "video/iHgaNJucyvI@0e76492703a7dd75": {
         "verdict": "keep",
-        "reason": "Adding table fields to pages via role customization is directly a customization capability.",
-        "at": "2026-12-03T01:06:44.947Z",
+        "reason": "Covers adding table fields to pages through role customization and page customizations in AL.",
+        "at": "2026-12-31T00:45:52.439Z",
+        "v": 2
+      },
+      "video/KQRT25igPTk@98369d6eced2da51": {
+        "verdict": "keep",
+        "reason": "Includes customization guidelines for welcome banner and checklist content; borderline but kept.",
+        "at": "2026-12-31T00:45:52.439Z",
+        "v": 2
+      },
+      "video/RNR4wsFeedI@64dba08b25c26ec8": {
+        "verdict": "drop",
+        "reason": "About general productivity and user-interface features, not customization.",
+        "at": "2026-12-31T00:45:52.439Z",
+        "v": 2
+      },
+      "video/uxYuoJP-uH8@88c13d7049b1ce95": {
+        "verdict": "keep",
+        "reason": "Shows how to extend application areas with custom areas in extensions.",
+        "at": "2026-12-31T00:45:52.439Z",
         "v": 2
       }
     },
@@ -5710,182 +5722,74 @@
     "topic/dev-itpro/administration/admin-center": {
       "post/aardvarklabs-blog/3950@632cf0eee806753b": {
         "verdict": "keep",
-        "reason": "Covers authentication and calls to the Admin Center API, a documented subtopic.",
-        "at": "2026-12-18T01:04:13.080Z",
+        "reason": "Covers authenticating with the Admin Center API and calling it, which is this section's subtopic.",
+        "at": "2026-12-31T00:45:54.479Z",
         "v": 2
       },
-      "post/demiliani-com/14163@452b00377fe0a22e": {
+      "post/aardvarklabs-blog/4023@591ee2a7e7f7c6a3": {
         "verdict": "keep",
-        "reason": "Explains managing per-tenant extensions on the admin center's Manage Apps page and the matching Admin Center API.",
-        "at": "2026-12-18T01:04:13.080Z",
+        "reason": "A PowerShell script that deploys extensions through the Admin Center API, so it automates what the section documents.",
+        "at": "2026-12-31T00:45:54.479Z",
+        "v": 2
+      },
+      "post/demiliani-com/14163@1c84a3d2bbea3212": {
+        "verdict": "keep",
+        "reason": "Covers managing per-tenant extensions (PTEs) in the admin center and the new Admin Center API version.",
+        "at": "2026-12-31T00:45:54.479Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-1170961607735589786@9dff37e6f6354813": {
         "verdict": "keep",
-        "reason": "Walks through the admin center Manage Apps page: installing, updating and uninstalling apps.",
-        "at": "2026-12-18T01:04:13.080Z",
+        "reason": "Walks through the admin center's Manage Apps page.",
+        "at": "2026-12-31T00:45:54.479Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-33-restore-environment/@55e91f23df95c5cc": {
+        "verdict": "keep",
+        "reason": "Shows how to restore an environment from the admin center.",
+        "at": "2026-12-31T00:45:54.479Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-85-schedule-pte-extension-updates/@7c75a9d4d16eb464": {
         "verdict": "keep",
-        "reason": "Shows how to schedule per-tenant extension updates for the update window in the admin center.",
-        "at": "2026-12-18T01:04:13.080Z",
+        "reason": "Shows how to schedule PTE updates for the update window in the admin center.",
+        "at": "2026-12-31T00:45:54.479Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/introducing-bc-mission-control/@6e71b78bef04bc23": {
+        "verdict": "keep",
+        "reason": "A third-party tool that manages cloud environments through the Admin Center API.",
+        "at": "2026-12-31T00:45:54.479Z",
         "v": 2
       },
       "post/thinkaboutit-be/7897@d830560ce189eb67": {
         "verdict": "keep",
-        "reason": "Covers update windows, postponing updates and notification recipients in the admin center.",
-        "at": "2026-12-18T01:04:13.080Z",
+        "reason": "Covers managing and postponing updates, update windows and notification recipients in the admin center.",
+        "at": "2026-12-31T00:45:54.479Z",
         "v": 2
       },
       "post/thinkaboutit-be/7930@ca4882fa30bfeddb": {
         "verdict": "keep",
-        "reason": "Advises on update scheduling and notification recipients, both admin center environment update settings.",
-        "at": "2026-12-18T01:04:13.080Z",
+        "reason": "Its advice on scheduling updates and setting notification recipients refers to admin center settings.",
+        "at": "2026-12-31T00:45:54.479Z",
         "v": 2
       },
       "post/thinkaboutit-be/8077@0551cce490fc3dc9": {
         "verdict": "keep",
         "reason": "Explains the Capacity page in the admin center.",
-        "at": "2026-12-18T01:04:13.080Z",
+        "at": "2026-12-31T00:45:54.479Z",
         "v": 2
       },
       "post/thinkaboutit-be/8313@b6413029bde4e931": {
         "verdict": "keep",
-        "reason": "Covers per-tenant extension deployment and scheduling from the admin center and its APIs.",
-        "at": "2026-12-18T01:04:13.080Z",
+        "reason": "Covers PTE management in the admin center and the API that goes with it.",
+        "at": "2026-12-31T00:45:54.479Z",
         "v": 2
       },
       "post/thinkaboutit-be/8379@b8bab3a9dccf3787": {
         "verdict": "keep",
-        "reason": "Describes an admin center sandbox action that can also be automated through the Admin Center API.",
-        "at": "2026-12-18T01:04:13.080Z",
-        "v": 2
-      },
-      "post/waldo-be/317739@1cd390e9c6c48232": {
-        "verdict": "keep",
-        "reason": "Covers the admin center Sessions window and cancelling sessions.",
-        "at": "2026-12-18T01:04:13.080Z",
-        "v": 2
-      },
-      "post/yzhums-com/68406@765eb19158c64741": {
-        "verdict": "keep",
-        "reason": "Shows rescheduling a major update in the admin center and the environment operation log.",
-        "at": "2026-12-18T01:04:13.080Z",
-        "v": 2
-      },
-      "post/yzhums-com/69209@fa8cc8bdd14826be": {
-        "verdict": "keep",
-        "reason": "Shows uninstalling apps from the admin center's Manage Apps page.",
-        "at": "2026-12-18T01:04:13.080Z",
-        "v": 2
-      },
-      "post/yzhums-com/72784@dd45e1e2c332e8a9": {
-        "verdict": "keep",
-        "reason": "Covers choosing the country/region when creating an environment in the admin center.",
-        "at": "2026-12-18T01:04:13.080Z",
-        "v": 2
-      },
-      "post/yzhums-com/74541@4d13a795d01f82ce": {
-        "verdict": "keep",
-        "reason": "Covers uploading and managing per-tenant extensions in the admin center and Admin Center API 2.29.",
-        "at": "2026-12-18T01:04:13.080Z",
-        "v": 2
-      },
-      "post/yzhums-com/75111@fb38532c7c9e0da0": {
-        "verdict": "keep",
-        "reason": "Describes going from the admin center's environment support action to the Power Platform admin center.",
-        "at": "2026-12-18T01:04:13.080Z",
-        "v": 2
-      },
-      "post/yzhums-com/75370@f8987f8ff7065fc8": {
-        "verdict": "keep",
-        "reason": "Covers database exports in the admin center, the Operations page and the change to the Admin Center API.",
-        "at": "2026-12-18T01:04:13.900Z",
-        "v": 2
-      },
-      "post/yzhums-com/76443@f113289c5090059b": {
-        "verdict": "drop",
-        "reason": "A general release announcement for BC29, not about using the admin center.",
-        "at": "2026-12-18T01:04:13.900Z",
-        "v": 2
-      },
-      "post/yzhums-com/76546@4425d474a12a60fb": {
-        "verdict": "keep",
-        "reason": "Shows how to cancel a scheduled PTE install from the admin center.",
-        "at": "2026-12-18T01:04:13.900Z",
-        "v": 2
-      },
-      "post/yzhums-com/76863@aa822ad18d30c433": {
-        "verdict": "keep",
-        "reason": "Covers creating Early Access Preview sandboxes from the admin center.",
-        "at": "2026-12-18T01:04:13.900Z",
-        "v": 2
-      },
-      "post/yzhums-com/77813@6f4203f65b88ad70": {
-        "verdict": "keep",
-        "reason": "Covers the new filters on the admin center Environments page.",
-        "at": "2026-12-18T01:04:13.900Z",
-        "v": 2
-      },
-      "video/_6bYqpKzL8s@169d0e70353523c7": {
-        "verdict": "keep",
-        "reason": "Shows how to schedule a sandbox update to a preview version from the admin center.",
-        "at": "2026-12-18T01:04:13.900Z",
-        "v": 2
-      },
-      "video/_nmA6xJXKiY@b3e5939f2b6ac790": {
-        "verdict": "keep",
-        "reason": "Covers managing PTEs in the admin center and through the Admin Center API.",
-        "at": "2026-12-18T01:04:13.900Z",
-        "v": 2
-      },
-      "video/-uAvdZAWWwI@71b7ed389ed34441": {
-        "verdict": "keep",
-        "reason": "Covers environment transfers and the environment operations page in the admin center.",
-        "at": "2026-12-18T01:04:13.900Z",
-        "v": 2
-      },
-      "video/kAwI0EGSyls@c49c73f69cd6a4f8": {
-        "verdict": "keep",
-        "reason": "Covers admin center features: environment transfer, recovering deleted environments and partner access controls.",
-        "at": "2026-12-18T01:04:13.900Z",
-        "v": 2
-      },
-      "video/KNy2KujjheU@d79bf9d585b0f92b": {
-        "verdict": "keep",
-        "reason": "Covers database export changes in the admin center and the API deprecation.",
-        "at": "2026-12-18T01:04:13.900Z",
-        "v": 2
-      },
-      "video/qYW5wo0fKgA@6f9dd36dc1dd07ca": {
-        "verdict": "keep",
-        "reason": "Shows how to create Early Access Preview sandboxes in the admin center.",
-        "at": "2026-12-18T01:04:13.900Z",
-        "v": 2
-      },
-      "video/TBBlYpwbAFk@9e8ea598aa1531d6": {
-        "verdict": "keep",
-        "reason": "Covers the partner access setting on the environment details page in the admin center.",
-        "at": "2026-12-18T01:04:13.900Z",
-        "v": 2
-      },
-      "video/U1dAdtUjidc@fe90da256814909e": {
-        "verdict": "keep",
-        "reason": "An MCP server built on the Admin Center API that automates environment management.",
-        "at": "2026-12-18T01:04:13.900Z",
-        "v": 2
-      },
-      "video/uv2NsSD5P7U@e7cf657e2154044c": {
-        "verdict": "keep",
-        "reason": "Covers update management settings and update-scheduling API changes in the admin center.",
-        "at": "2026-12-18T01:04:13.900Z",
-        "v": 2
-      },
-      "video/wPEZ3U5j4zw@7a6601201b48c101": {
-        "verdict": "keep",
-        "reason": "Covers update settings in the admin center, including choosing a target version, and the related API.",
-        "at": "2026-12-18T01:04:13.900Z",
+        "reason": "Covers a new admin center action for sandboxes that can also be automated through the Admin Center API.",
+        "at": "2026-12-31T00:45:54.479Z",
         "v": 2
       }
     },
@@ -6374,58 +6278,88 @@
       }
     },
     "topic/dev-itpro/business-central-on-premises/upgrade": {
-      "post/demiliani-com/17470@daef1b92a1a4eb1d": {
+      "post/demiliani-com/12123@5b2752fbc2794cd0": {
         "verdict": "keep",
-        "reason": "Explains that on-premises admins must download a refreshed 28+ license key before each version upgrade, which is an upgrade step.",
-        "at": "2026-12-01T01:06:48.447Z",
+        "reason": "Explains a .NET add-in compatibility issue to check when upgrading on-premises to version 21 or later.",
+        "at": "2026-12-31T00:45:47.808Z",
         "v": 2
       },
-      "post/demiliani-com/17480@faa6c97f526e2a92": {
+      "post/demiliani-com/17470@9c08385fea2861a4": {
         "verdict": "keep",
-        "reason": "Discusses which on-premises versions support .NET 10 and the need to plan upgrades or updates before .NET 8 support ends.",
-        "at": "2026-12-01T01:06:48.447Z",
+        "reason": "Explains that a new license key must be downloaded before each on-premises upgrade from version 28 on, which is an upgrade checklist step.",
+        "at": "2026-12-31T00:45:47.808Z",
         "v": 2
       },
-      "post/demiliani-com/17586@74fcece8695a9dc9": {
-        "verdict": "drop",
-        "reason": "Mainly about Microsoft's cluster-level .NET hotfix and maintenance windows for online environments, not on-premises upgrades.",
-        "at": "2026-12-01T01:06:48.447Z",
-        "v": 2
-      },
-      "post/dvlprlife-com/https://www.dvlprlife.com/2026/10/october-2026-cumulative-updates-for-dynamics-365-business-central/@2ed787663cdc95fc": {
+      "post/demiliani-com/17480@c3f449692c849aa9": {
         "verdict": "keep",
-        "reason": "Covers new on-premises cumulative updates and the v29 release, with advice on checking upgrade readiness and customization compatibility.",
-        "at": "2026-12-01T01:06:48.447Z",
+        "reason": "Covers planning on-premises upgrades or update installs for v27 - v29 before .NET 8 support ends.",
+        "at": "2026-12-31T00:45:47.808Z",
         "v": 2
       },
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-8858724149942666914@2c5e1c5912e89cb4": {
+      "post/dvlprlife-com/https://www.dvlprlife.com/2026/10/business-central-is-transitioning-to-dotnet-10/@3bca14cdb4668e38": {
         "verdict": "keep",
-        "reason": "Explains which on-premises cumulative updates bring .NET 10 and what to check before applying them.",
-        "at": "2026-12-01T01:06:48.447Z",
+        "reason": "Explains which on-premises cumulative updates per version bring .NET 10 and what to check before applying them.",
+        "at": "2026-12-31T00:45:47.808Z",
         "v": 2
       },
-      "post/thinkaboutit-be/8428@ab16c85c603ec2a8": {
-        "verdict": "drop",
-        "reason": "Troubleshoots a failed online update from the admin center; on-premises is only briefly mentioned.",
-        "at": "2026-12-01T01:06:48.447Z",
+      "post/dvlprlife-com/https://www.dvlprlife.com/2026/12/december-2026-cumulative-updates-for-dynamics-365-business-central/@34918f800f388fa7": {
+        "verdict": "keep",
+        "reason": "Announces on-premises cumulative updates for v27 - v29 and advises checking compatibility before upgrading.",
+        "at": "2026-12-31T00:45:47.808Z",
         "v": 2
       },
       "post/yzhums-com/63887@8da8a498d2daaf9e": {
         "verdict": "keep",
-        "reason": "Lists on-premises cumulative update builds and support dates for the versions this section covers, though it isn't about the upgrade process itself.",
-        "at": "2026-12-01T01:06:48.447Z",
+        "reason": "Lists on-premises build numbers and support dates for v25/v26, which help choose a version to upgrade to.",
+        "at": "2026-12-31T00:45:47.808Z",
         "v": 2
       },
-      "post/yzhums-com/69394@c57246b4bfe6b618": {
+      "post/yzhums-com/64939@9e82705b99574e54": {
         "verdict": "keep",
-        "reason": "Gives on-premises build numbers and support dates for v27 and earlier, useful when planning an upgrade, though it isn't about the upgrade process itself.",
-        "at": "2026-12-01T01:06:48.447Z",
+        "reason": "Gives on-premises builds and lifecycle dates for versions covered by the upgrade section.",
+        "at": "2026-12-31T00:45:47.808Z",
         "v": 2
       },
-      "post/yzhums-com/77153@418b0f4b4049502c": {
+      "post/yzhums-com/66403@ab32f492211df6b6": {
         "verdict": "keep",
-        "reason": "Gives on-premises builds for BC29 CU01 and lifecycle dates for v27 to v29, versions this section covers, though it isn't about the upgrade process itself.",
-        "at": "2026-12-01T01:06:48.447Z",
+        "reason": "Gives on-premises builds and support windows for v25/v26 that matter for upgrade planning.",
+        "at": "2026-12-31T00:45:47.808Z",
+        "v": 2
+      },
+      "post/yzhums-com/67492@191fdd8f85233fdd": {
+        "verdict": "keep",
+        "reason": "Lists on-premises update builds and lifecycle dates for v25 - v27 that matter for upgrade planning.",
+        "at": "2026-12-31T00:45:47.808Z",
+        "v": 2
+      },
+      "post/yzhums-com/69394@0fe3b63122b7e631": {
+        "verdict": "keep",
+        "reason": "Gives on-premises builds for v27 CU02 and earlier updates, plus support dates.",
+        "at": "2026-12-31T00:45:47.808Z",
+        "v": 2
+      },
+      "post/yzhums-com/70491@841085f09bffd75c": {
+        "verdict": "keep",
+        "reason": "Lists on-premises v27.4 builds and lifecycle dates that matter for upgrade planning.",
+        "at": "2026-12-31T00:45:47.808Z",
+        "v": 2
+      },
+      "post/yzhums-com/74104@3d216a562dd69451": {
+        "verdict": "keep",
+        "reason": "Gives on-premises builds for v26 - v28 updates and their support timelines.",
+        "at": "2026-12-31T00:45:47.808Z",
+        "v": 2
+      },
+      "post/yzhums-com/75794@fbbadf45d179e84c": {
+        "verdict": "keep",
+        "reason": "Lists on-premises builds for v26 - v28 and the v29 preview, plus support dates.",
+        "at": "2026-12-31T00:45:47.808Z",
+        "v": 2
+      },
+      "post/yzhums-com/77153@7a14bd2164119c2f": {
+        "verdict": "keep",
+        "reason": "Gives on-premises builds for v27 - v29 and support dates that matter for upgrade planning.",
+        "at": "2026-12-31T00:45:47.808Z",
         "v": 2
       }
     },
@@ -11756,304 +11690,292 @@
       }
     },
     "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c": {
-      "post/gerardorenteria-blog/14730@291342724016cef4": {
-        "verdict": "drop",
-        "reason": "About cutting GitHub Copilot credit spend. It doesn't cover building Copilot features in Business Central.",
-        "at": "2026-12-27T00:44:18.354Z",
-        "v": 2
-      },
-      "post/gerardorenteria-blog/15298@fd9dd06bc5970be6": {
-        "verdict": "drop",
-        "reason": "Describes a GitHub Copilot chat skill, not the Business Central developer tools for Copilot.",
-        "at": "2026-12-27T00:44:18.354Z",
-        "v": 2
-      },
-      "post/katson-com/5556@529e50336d29a05b": {
-        "verdict": "keep",
-        "reason": "Shows how to build copilots with the AI Development Toolkit, including PromptDialog, the System.AI module, capability registration and tool calling.",
-        "at": "2026-12-27T00:44:18.354Z",
-        "v": 2
-      },
-      "post/olofsimren-com/3585@15ba5b5a0e881166": {
-        "verdict": "keep",
-        "reason": "An extension built with Microsoft's Copilot capability tools for AL and Azure OpenAI, so it shows the section's toolkit in use.",
-        "at": "2026-12-27T00:44:18.354Z",
-        "v": 2
-      },
-      "post/olofsimren-com/3630@6b0fd3846f4092a2": {
-        "verdict": "keep",
-        "reason": "A custom Business Central Copilot feature that calls Azure OpenAI with structured prompts and JSON output, built with the developer tools this section covers.",
-        "at": "2026-12-27T00:44:18.354Z",
-        "v": 2
-      },
-      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-7674654517960739875@6f73990c21cad57e": {
-        "verdict": "drop",
-        "reason": "About writing AL code with GitHub Copilot, not about building Copilot features in Business Central.",
-        "at": "2026-12-27T00:44:18.354Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/7299@a66c13e9f08239bf": {
-        "verdict": "drop",
-        "reason": "Explains GitHub Copilot's modes in VS Code for AL development, which this section doesn't document.",
-        "at": "2026-12-27T00:44:18.354Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/7352@e3c58f6b35d5bd05": {
-        "verdict": "drop",
-        "reason": "Covers using GitHub Copilot Agent for AL coding, not extending Copilot in Business Central.",
-        "at": "2026-12-27T00:44:18.354Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8331@9aace12bc41bce82": {
-        "verdict": "drop",
-        "reason": "Benchmarks AI coding agents on AL tasks, which is unrelated to the Copilot developer toolkit.",
-        "at": "2026-12-27T00:44:18.354Z",
-        "v": 2
-      },
-      "post/vondervoort-be/84@76d6c845b8b82118": {
-        "verdict": "drop",
-        "reason": "Covers building agents, which the sibling agents section documents more exactly, and GitHub Copilot pair programming, which isn't in this section.",
-        "at": "2026-12-27T00:44:18.354Z",
-        "v": 2
-      },
-      "video/06vgkq2EXmA@528ea01754622423": {
-        "verdict": "keep",
-        "reason": "Explains how Microsoft built Copilot Chat, covering prompt engineering, security and the Copilot developer tools.",
-        "at": "2026-12-27T00:44:18.354Z",
-        "v": 2
-      },
-      "video/7SSNcUMFtCw@d5490bdb669b3523": {
-        "verdict": "keep",
-        "reason": "Covers Business Central AI Resources for developers: billing, bringing your own Azure OpenAI subscription, and the Azure OpenAI Deployments codeunit.",
-        "at": "2026-12-27T00:44:18.354Z",
-        "v": 2
-      },
-      "video/9zQZHfXK-PQ@cb8838f490722c3c": {
-        "verdict": "drop",
-        "reason": "About automating documentation with GitHub Copilot, not building Copilot features in Business Central.",
-        "at": "2026-12-27T00:44:18.354Z",
-        "v": 2
-      },
-      "video/c91E6IykUnk@f6e298ea60c4a4dc": {
-        "verdict": "drop",
-        "reason": "About using GitHub Copilot and agents to write AL code and reports, not about building Copilot features into Business Central.",
-        "at": "2026-12-27T00:44:20.421Z",
-        "v": 2
-      },
-      "video/D56EVy3JgHA@473f5b06e3eab033": {
-        "verdict": "drop",
-        "reason": "A user-facing e-document purchase order matching feature, not the developer tools for extending Copilot.",
-        "at": "2026-12-27T00:44:20.421Z",
-        "v": 2
-      },
-      "video/e4S2LXKAARs@e784f55627dba144": {
-        "verdict": "drop",
-        "reason": "About generating test plans with AI prompts, not about building Copilot capabilities in Business Central.",
-        "at": "2026-12-27T00:44:20.421Z",
-        "v": 2
-      },
-      "video/ecYXnXULijI@37f5942c3cf1d189": {
-        "verdict": "drop",
-        "reason": "About setting up a Claude Code dev container for AL coding, not about extending Copilot in Business Central.",
-        "at": "2026-12-27T00:44:20.421Z",
-        "v": 2
-      },
-      "video/FUtePZVZLKs@0e26e74618fa30f5": {
-        "verdict": "drop",
-        "reason": "A short clip on AI-driven documentation workflows, unrelated to the Copilot developer toolkit.",
-        "at": "2026-12-27T00:44:20.421Z",
-        "v": 2
-      },
-      "video/gd2TycVywv4@1638e67468f00ec6": {
-        "verdict": "drop",
-        "reason": "About the mindset for agentic AI-assisted AL development, not about building Copilot features.",
-        "at": "2026-12-27T00:44:20.421Z",
-        "v": 2
-      },
-      "video/jdevJbGgB-k@3b95c296c2040e38": {
-        "verdict": "keep",
-        "reason": "Covers developing AI in Business Central with the AI developer toolkit, prompt engineering, function calling and the Copilot architecture.",
-        "at": "2026-12-27T00:44:20.421Z",
-        "v": 2
-      },
-      "video/jfvUkNa4gyg@ee059fdf0a23745c": {
-        "verdict": "drop",
-        "reason": "About using Claude Code agents to write AL code, not about extending Copilot in Business Central.",
-        "at": "2026-12-27T00:44:20.421Z",
-        "v": 2
-      },
-      "video/jWJc_D67Vfw@ded634f4df1fffa4": {
-        "verdict": "drop",
-        "reason": "About personal ways of learning AI tools, not about the Copilot developer toolkit.",
-        "at": "2026-12-27T00:44:20.421Z",
-        "v": 2
-      },
-      "video/lNASlydCidI@2788aa3736ab7ba6": {
-        "verdict": "keep",
-        "reason": "Demonstrates the Generative AI Developer Toolkit: the PromptDialog page type, the AI module, capability registration and Azure OpenAI.",
-        "at": "2026-12-27T00:44:20.421Z",
-        "v": 2
-      },
       "video/LuAHCXiwYn4@f0e92facc94629cd": {
         "verdict": "drop",
-        "reason": "About Claude Code profile configuration via containers, unrelated to extending Copilot in Business Central.",
-        "at": "2026-12-27T00:44:20.421Z",
+        "reason": "Covers setting up Claude profiles and containers for AI-assisted AL coding, not building Copilot features into Business Central.",
+        "at": "2026-12-31T00:45:46.671Z",
         "v": 2
       },
       "video/mBU2Iu0urw8@e0fe5ed3c14eab04": {
         "verdict": "drop",
-        "reason": "About AI-assisted AL development with GitHub Copilot agent tools and the AL MCP server, not about building Copilot features.",
-        "at": "2026-12-27T00:44:20.421Z",
+        "reason": "Covers agentic coding tools and the AL MCP server for AL developers, not the Copilot toolkit for building Copilot features.",
+        "at": "2026-12-31T00:45:46.671Z",
         "v": 2
       },
       "video/nMiLzdfidos@7de923170320d356": {
         "verdict": "drop",
-        "reason": "Covers AL language updates and AL tools for GitHub Copilot coding, not the Copilot extensibility toolkit.",
-        "at": "2026-12-27T00:44:20.421Z",
-        "v": 2
-      },
-      "video/RfHVHa_Qiqk@cc0c8bf13e8f1e08": {
-        "verdict": "keep",
-        "reason": "Covers the AI test toolkit, test data generation and prompt engineering for Business Central AI features, which are part of the Copilot developer tools.",
-        "at": "2026-12-27T00:44:22.368Z",
+        "reason": "A general overview of what's new in the AL language and its GitHub Copilot coding tools, not extending Copilot in Business Central.",
+        "at": "2026-12-31T00:45:46.671Z",
         "v": 2
       },
       "video/Rvgt_VXFr1I@16393ef18981559a": {
         "verdict": "drop",
-        "reason": "About running AL tests in VS Code with a coding agent, not about building Copilot features with the AL toolkit.",
-        "at": "2026-12-27T00:44:22.368Z",
+        "reason": "About running tests in VS Code, which this section does not document.",
+        "at": "2026-12-31T00:45:46.671Z",
         "v": 2
       },
-      "video/sycmF3cJa_s@0055d7202fe4643d": {
-        "verdict": "drop",
-        "reason": "A partner's demo of a finished Copilot scheduling feature, with nothing on the developer tools used to build it.",
-        "at": "2026-12-27T00:44:22.368Z",
+      "video/sv1utmneaXA@67684cb5af077074": {
+        "verdict": "keep",
+        "reason": "Shows how to extend Business Central Copilot Chat with an app's documentation, which is part of extending Copilot.",
+        "at": "2026-12-31T00:45:46.671Z",
         "v": 2
       },
       "video/Ty6ZvzJYAvI@1381a16c1f65be7c": {
         "verdict": "drop",
-        "reason": "A leadership discussion about AI adoption and GitHub Copilot pricing, not about building Copilot features in AL.",
-        "at": "2026-12-27T00:44:22.368Z",
+        "reason": "A leadership discussion about developer teams adopting AI, not the Copilot developer toolkit.",
+        "at": "2026-12-31T00:45:46.671Z",
         "v": 2
       },
       "video/UFLo2XGGS14@24ac972591e9c2b3": {
         "verdict": "drop",
-        "reason": "About MCP-based debugging and profiling for coding agents, which the MCP sibling section and developer tooling cover, not the Copilot toolkit.",
-        "at": "2026-12-27T00:44:22.368Z",
+        "reason": "Covers MCP-based debugging and profiling for AI coding agents, not building Copilot features.",
+        "at": "2026-12-31T00:45:46.671Z",
         "v": 2
       },
-      "video/VRX0iXmzm2M@7cb781ae22519600": {
-        "verdict": "drop",
-        "reason": "About GitHub Copilot billing and choosing models for coding, not about building Copilot features in Business Central.",
-        "at": "2026-12-27T00:44:22.368Z",
+      "video/UgagVZVKCso@b06cdb3a7f55461d": {
+        "verdict": "keep",
+        "reason": "Partners share lessons from building Copilot features in Business Central, including prompt engineering and testing.",
+        "at": "2026-12-31T00:45:46.671Z",
         "v": 2
       },
       "video/XGEDwzIZQj4@cdf3502dd232f37b": {
         "verdict": "drop",
-        "reason": "About benchmarking AI coding agents on fixing AL bugs, not about building Copilot features.",
-        "at": "2026-12-27T00:44:22.368Z",
+        "reason": "Introduces a benchmark for AI coding agents, not the toolkit for extending Copilot.",
+        "at": "2026-12-31T00:45:46.671Z",
         "v": 2
       },
       "video/xWOddQt1GUM@c5863a91300a796e": {
         "verdict": "drop",
-        "reason": "About AI-assisted AL coding, agents and MCP, which sibling sections cover, not the Copilot developer toolkit.",
-        "at": "2026-12-27T00:44:22.368Z",
+        "reason": "A podcast about AI-assisted AL development and developer roles, not building Copilot features.",
+        "at": "2026-12-31T00:45:46.671Z",
         "v": 2
       },
       "video/yIYUCSK0Bh4@2c93a11e658d878c": {
         "verdict": "drop",
-        "reason": "About benchmarking coding agents on AL tasks, not about building Copilot capabilities with the toolkit.",
-        "at": "2026-12-27T00:44:22.368Z",
-        "v": 2
-      },
-      "video/YL50nOTAPIY@5d246f0ff26b5690": {
-        "verdict": "drop",
-        "reason": "About the Microsoft 365 Copilot for Finance product, not about extending Copilot in Business Central with AL.",
-        "at": "2026-12-27T00:44:22.368Z",
+        "reason": "Mainly about benchmarking coding agents on AL tasks, not building Copilot features with the toolkit.",
+        "at": "2026-12-31T00:45:46.671Z",
         "v": 2
       },
       "video/ytYKvn2MiGs@8d19f5b048dab7c9": {
         "verdict": "keep",
-        "reason": "Directly demonstrates extending Copilot in AL: prompt dialog, function calling, token counting and the Copilot developer toolkit.",
-        "at": "2026-12-27T00:44:22.368Z",
+        "reason": "Directly covers extending Copilot with AL code: the prompt dialog, function calling, token counting and the AI module.",
+        "at": "2026-12-31T00:45:46.671Z",
         "v": 2
       },
-      "post/aardvarklabs-blog/1609@b4585a6b729f5024": {
-        "verdict": "keep",
-        "reason": "Walks through building a Copilot capability in AL with Azure OpenAI, registering the capability, and writing prompts, all of which this section documents.",
-        "at": "2026-12-27T00:44:23.103Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/1816@2950bf61bf4cfaa2": {
-        "verdict": "keep",
-        "reason": "Builds a Copilot codeunit that sends prompts to Azure OpenAI and sets the temperature, which is a direct use of the Copilot developer tools.",
-        "at": "2026-12-27T00:44:23.103Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/1891@acd02c808815148e": {
-        "verdict": "keep",
-        "reason": "Shows how to use AI in AL code inside a multi-step process, which is a way of extending Copilot features in Business Central.",
-        "at": "2026-12-27T00:44:23.103Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/2467@848efaa7afe2cec5": {
-        "verdict": "keep",
-        "reason": "Uses Azure OpenAI chat completion with system prompts from AL code, which this section documents.",
-        "at": "2026-12-27T00:44:23.103Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/2663@8922993c3a103e02": {
-        "verdict": "keep",
-        "reason": "Compares SetAuthorization with SetManagedResourceAuthorization in the AL Azure OpenAI module, a core part of these developer tools.",
-        "at": "2026-12-27T00:44:23.103Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/2759@5080d2061f00297c": {
-        "verdict": "keep",
-        "reason": "Builds a PromptDialog page with Azure OpenAI chat completion, which is the documented Copilot development pattern.",
-        "at": "2026-12-27T00:44:23.103Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/3564@f900ad469ae547e1": {
+      "post/vondervoort-be/84@76d6c845b8b82118": {
         "verdict": "drop",
-        "reason": "It is about VS Code skills for AI-assisted AL coding, not about building Copilot features into Business Central.",
-        "at": "2026-12-27T00:44:23.103Z",
+        "reason": "Covers creating agents (sibling section) and AI pair programming for AL coding, not the Copilot developer toolkit.",
+        "at": "2026-12-31T00:45:47.320Z",
         "v": 2
       },
-      "post/aardvarklabs-blog/4198@6b4087b24bff0f75": {
-        "verdict": "drop",
-        "reason": "Its topics are managing GitHub Copilot agents to boost developer productivity, not the Business Central Copilot developer tools.",
-        "at": "2026-12-27T00:44:23.103Z",
-        "v": 2
-      },
-      "post/demiliani-com/13611@686b4f57a9dc5057": {
+      "video/06vgkq2EXmA@528ea01754622423": {
         "verdict": "keep",
-        "reason": "Discusses the System.AI namespace that wraps Chat Completions and how it could evolve, which is the toolkit this section documents.",
-        "at": "2026-12-27T00:44:23.103Z",
+        "reason": "Explains how a Copilot feature was built: prompt engineering, meta prompts, safety and Copilot developer tools.",
+        "at": "2026-12-31T00:45:47.320Z",
         "v": 2
       },
-      "post/demiliani-com/17508@9452654ce2671c30": {
-        "verdict": "drop",
-        "reason": "It covers fine-tuning local LLMs and monitoring agents with telemetry, neither of which this section documents.",
-        "at": "2026-12-27T00:44:23.103Z",
+      "video/7SSNcUMFtCw@d5490bdb669b3523": {
+        "verdict": "keep",
+        "reason": "Covers AI Resources, the Azure OpenAI codeunit, authorization and system prompts used when building Copilot features in AL.",
+        "at": "2026-12-31T00:45:47.320Z",
         "v": 2
       },
-      "post/demiliani-com/17741@972408c184aad975": {
+      "video/9zQZHfXK-PQ@cb8838f490722c3c": {
         "verdict": "drop",
-        "reason": "This hub post centers on agent design, the AI Development Toolkit and MCP, which the neighboring agents and MCP sections cover more exactly.",
-        "at": "2026-12-27T00:44:23.103Z",
+        "reason": "About using GitHub Copilot to generate documentation, not building Copilot features in Business Central.",
+        "at": "2026-12-31T00:45:47.320Z",
+        "v": 2
+      },
+      "video/c91E6IykUnk@fc4e59277e76e2d3": {
+        "verdict": "drop",
+        "reason": "About AI-assisted AL coding and report layouts with GitHub Copilot, not the Copilot developer toolkit.",
+        "at": "2026-12-31T00:45:47.320Z",
+        "v": 2
+      },
+      "video/e4S2LXKAARs@e784f55627dba144": {
+        "verdict": "drop",
+        "reason": "About AI-generated test plans, which this section does not document.",
+        "at": "2026-12-31T00:45:47.320Z",
+        "v": 2
+      },
+      "video/ecYXnXULijI@37f5942c3cf1d189": {
+        "verdict": "drop",
+        "reason": "About a Claude Code dev container setup for AL coding, not building Copilot capabilities.",
+        "at": "2026-12-31T00:45:47.320Z",
+        "v": 2
+      },
+      "video/FUtePZVZLKs@e152330b9f15d187": {
+        "verdict": "drop",
+        "reason": "Vague clip about AI documentation generation with no link to the Copilot developer tools.",
+        "at": "2026-12-31T00:45:47.320Z",
+        "v": 2
+      },
+      "video/gd2TycVywv4@1638e67468f00ec6": {
+        "verdict": "drop",
+        "reason": "About agentic AI coding practices for developers, not building Copilot features in extensions.",
+        "at": "2026-12-31T00:45:47.320Z",
+        "v": 2
+      },
+      "video/GlY_e-jH0V0@da88d21d723f8259": {
+        "verdict": "drop",
+        "reason": "About adopting GitHub Copilot instructions and skills, not the Business Central Copilot toolkit.",
+        "at": "2026-12-31T00:45:47.320Z",
+        "v": 2
+      },
+      "video/jfvUkNa4gyg@ee059fdf0a23745c": {
+        "verdict": "drop",
+        "reason": "About AL development using Claude Code agents, not building Copilot features.",
+        "at": "2026-12-31T00:45:47.320Z",
+        "v": 2
+      },
+      "video/lNASlydCidI@2788aa3736ab7ba6": {
+        "verdict": "keep",
+        "reason": "Directly demonstrates the generative AI developer toolkit: PromptDialog page, AI module, capability registration and Azure OpenAI.",
+        "at": "2026-12-31T00:45:47.320Z",
+        "v": 2
+      },
+      "post/dvlprlife-com/https://www.dvlprlife.com/2026/06/weekly-review-business-central-al-development-june-21-27-2026/@6b79d868306c086a": {
+        "verdict": "drop",
+        "reason": "Its Copilot topic is token costs in GitHub Copilot coding modes (Ask vs Agent), not building Copilot features in Business Central.",
+        "at": "2026-12-31T00:45:47.666Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/11354@95a9076de78c9f79": {
+        "verdict": "drop",
+        "reason": "About connecting GitHub Copilot to the Microsoft Learn Docs MCP server, not the Business Central Copilot developer toolkit.",
+        "at": "2026-12-31T00:45:47.666Z",
         "v": 2
       },
       "post/gerardorenteria-blog/14522@bad4b76377204575": {
         "verdict": "drop",
-        "reason": "VS Code agent hooks are a feature of the coding assistant, not of the Business Central Copilot developer tools.",
-        "at": "2026-12-27T00:44:23.103Z",
+        "reason": "Covers VS Code agent hooks for GitHub Copilot, which this section doesn't document.",
+        "at": "2026-12-31T00:45:47.666Z",
         "v": 2
       },
       "post/gerardorenteria-blog/14663@1b6ca2e438286ef2": {
         "verdict": "drop",
-        "reason": "The machine summary was withheld, and from the remaining text it covers VS Code agent memory settings, which have nothing to do with extending Copilot in Business Central.",
-        "at": "2026-12-27T00:44:23.103Z",
+        "reason": "Covers memory settings for the VS Code Copilot agent, not building Copilot capabilities in Business Central.",
+        "at": "2026-12-31T00:45:47.666Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/14730@291342724016cef4": {
+        "verdict": "drop",
+        "reason": "Covers how to spend fewer GitHub Copilot credits, which is unrelated to the Business Central AI developer tools.",
+        "at": "2026-12-31T00:45:47.666Z",
+        "v": 2
+      },
+      "post/katson-com/5556@529e50336d29a05b": {
+        "verdict": "keep",
+        "reason": "Shows how to build Business Central copilots with the AI Development Toolkit: PromptDialog, System.AI, capability registration and tool calling.",
+        "at": "2026-12-31T00:45:47.666Z",
+        "v": 2
+      },
+      "post/olofsimren-com/3605@c2507f324ffdb285": {
+        "verdict": "keep",
+        "reason": "Describes a Copilot extension that adds AI explanations to the Planning Worksheet, an example of extending Copilot in Business Central.",
+        "at": "2026-12-31T00:45:47.666Z",
+        "v": 2
+      },
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-7674654517960739875@6f73990c21cad57e": {
+        "verdict": "drop",
+        "reason": "About using GitHub Copilot to write AL code (vibe coding), not about building Copilot features.",
+        "at": "2026-12-31T00:45:47.666Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7299@a66c13e9f08239bf": {
+        "verdict": "drop",
+        "reason": "Introduces the GitHub Copilot modes in VS Code for AL coding, not the Business Central Copilot developer toolkit.",
+        "at": "2026-12-31T00:45:47.666Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7352@e3c58f6b35d5bd05": {
+        "verdict": "drop",
+        "reason": "About using the GitHub Copilot agent to write AL code, not about building Copilot capabilities.",
+        "at": "2026-12-31T00:45:47.666Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8170@6cd846f0c8e7de59": {
+        "verdict": "drop",
+        "reason": "Covers changes to VS Code Copilot Chat roles and session targets, a developer IDE tool rather than this section's subject.",
+        "at": "2026-12-31T00:45:47.666Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8331@9aace12bc41bce82": {
+        "verdict": "drop",
+        "reason": "BC-Bench measures AI coding agents on AL tasks, not Copilot features built in Business Central.",
+        "at": "2026-12-31T00:45:47.666Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/1609@b4585a6b729f5024": {
+        "verdict": "keep",
+        "reason": "Walks through building a Copilot feature with Azure OpenAI in AL, including registering the Copilot capability, which this section documents.",
+        "at": "2026-12-31T00:45:48.010Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/1816@2950bf61bf4cfaa2": {
+        "verdict": "keep",
+        "reason": "Builds a Copilot that generates text using the AL Azure OpenAI toolkit and prompt settings.",
+        "at": "2026-12-31T00:45:48.010Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/1891@886a6c996cd2a236": {
+        "verdict": "keep",
+        "reason": "Shows a multi-step AI feature built in AL with the Azure OpenAI developer tools.",
+        "at": "2026-12-31T00:45:48.010Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/2467@848efaa7afe2cec5": {
+        "verdict": "keep",
+        "reason": "Uses Azure OpenAI from AL, driven by a system prompt, to match addresses: an example of extending Copilot.",
+        "at": "2026-12-31T00:45:48.010Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/2663@29abab31c1c19877": {
+        "verdict": "keep",
+        "reason": "Compares the SetAuthorization and SetManagedResourceAuthorization methods of the AL Azure OpenAI toolkit.",
+        "at": "2026-12-31T00:45:48.010Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/2759@5080d2061f00297c": {
+        "verdict": "keep",
+        "reason": "Builds a Copilot prompt dialog page that calls Azure OpenAI chat completion, which is core to this section.",
+        "at": "2026-12-31T00:45:48.010Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/2965@5bd4eae84d5f69e5": {
+        "verdict": "keep",
+        "reason": "Its 'agents' are two chained AI calls through the managed AI resource from AL, so it is developer-tools Copilot work, not the agent designer.",
+        "at": "2026-12-31T00:45:48.010Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/3564@f900ad469ae547e1": {
+        "verdict": "drop",
+        "reason": "Covers VS Code skills for AI-assisted AL coding, not building Copilot features into Business Central.",
+        "at": "2026-12-31T00:45:48.010Z",
+        "v": 2
+      },
+      "post/aardvarklabs-blog/4198@6b4087b24bff0f75": {
+        "verdict": "drop",
+        "reason": "Topics are managing GitHub Copilot agents to speed up development, which this section does not document.",
+        "at": "2026-12-31T00:45:48.010Z",
+        "v": 2
+      },
+      "post/demiliani-com/13611@686b4f57a9dc5057": {
+        "verdict": "keep",
+        "reason": "Discusses how the System.AI chat completions wrapper works and where it could go next.",
+        "at": "2026-12-31T00:45:48.010Z",
+        "v": 2
+      },
+      "post/demiliani-com/17741@972408c184aad975": {
+        "verdict": "keep",
+        "reason": "Borderline: a hub series on copilots and agents in Business Central that includes the AI Development Toolkit, so it is related enough to keep.",
+        "at": "2026-12-31T00:45:48.010Z",
+        "v": 2
+      },
+      "post/dvlprlife-com/https://www.dvlprlife.com/2026/05/weekly-review-business-central-al-development-may-17-23-2026/@1a1e7f8c1befdbe7": {
+        "verdict": "drop",
+        "reason": "A weekly roundup on VS Code security, container MCP and AI-assisted development workflows, not on extending Copilot.",
+        "at": "2026-12-31T00:45:48.010Z",
         "v": 2
       }
     },

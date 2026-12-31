@@ -3,8 +3,25 @@
 > Merged pull requests of Microsoft's Business Central code (microsoft/BCApps) that touch AL source: what changed, in our words,
 > joined by exact file path to the AL object pages. Tier official, metadata only. Frontmatter: schemas/frontmatter.change.json.
 
-1984 changes, newest first.
+2001 changes, newest first.
 
+- [#15234 Inventory: Issue order tracking action messages once per item tracking change](bcapps/15234.md): Order tracking action messages in item tracking are now calculated once per change instead of repeatedly, eliminating performance degradation when assigning tracking numbers to order-tracked source lines. (main, 2026-12-30, performance)
+- [#15888 Slice 576196: [Subcontracting] Avoid reusing rejected wizard prices on purchase lines](bcapps/15888.md): Subcontracting wizard now saves the direct cost on production order routing lines before applying subcontractor pricing, ensuring rejected purchase prices don't get reused when pricing the routing cost on subsequent purchases. (main, 2026-12-30, fix)
+- [#15675 Bug 659998: [SOA] Exclude invoicing items from Item Availability quote candidates](bcapps/15675.md): Sales Order Agent's item availability page now filters out invoicing items from quote candidates by applying shared sales quote item filters when the page loads and after agent searches reset the item view. (main, 2026-12-30, fix)
+- [#15749 [Subcontracting] Replay WIP cleanup after reopening a finished production order](bcapps/15749.md): Fixed WIP cleanup in subcontracting to allow new purchase transfers after reopening a finished production order by properly recognizing negative finish adjustments as reductions rather than transfer searches. (main, 2026-12-30, fix)
+- [#15298 Reporting: Use default document sending profile when emailing an electronic document](bcapps/15298.md): The email sending of posted sales invoices with electronic document attachments now falls back to the default document sending profile when a customer has no specific profile, fixing a 'profile does not exist' error. (main, 2026-12-30, fix)
+- [#15330 Slice 658782: [Subcontracting] Complete IT Legacy Subcontracting data migration for existing transactions and historical data](bcapps/15330.md): Italian Legacy Subcontracting migration now handles existing transactions and historical data with safeguards for WIP provenance, transfer documents, purchase archives, and production data preservation. (main, 2026-12-30, feature)
+- [#15883 Purchases: Block Make Order on a blanket purchase order pending approval](bcapps/15883.md): Codeunit 97 now checks purchase restrictions before creating orders from blanket purchase orders, preventing users from bypassing approval workflows by making orders while blanket orders are pending approval. (main, 2026-12-30, fix)
+- [#15102 Purchases: Undo receipt reverses only the not invoiced warehouse quantity](bcapps/15102.md): Undo Receipt now reverses only the not invoiced warehouse quantity instead of all warehouse entries, fixing inventory and warehouse mismatches when a partially invoiced purchase receipt is cancelled. (main, 2026-12-30, fix)
+- [#15922 Slice 646380: [SOA] Let non-admins create the Sales Order Agent through Agent Creation Control](bcapps/15922.md): Non-administrators can now create a Sales Order Agent if they have a matching Agent Creation Control rule, without requiring broader administration rights. The eligibility check applies consistently across the Role Center, setup, and save operations. (main, 2026-12-30, feature)
+- [#15622 Journals: allow adding Line No. through personalization](bcapps/15622.md): Line No. field is now available for personalization on five journal pages (Item Journal, Production Journal, Output Journal, Consumption Journal, and Capacity Journal) by adding hidden, read-only controls bound to the Line No. field. (main, 2026-12-30, feature)
+- [#15925 Quality Management: Don't mark the company's checklist setup as done](bcapps/15925.md): Quality Management no longer marks the company's checklist setup as done at first sign-in, allowing the Base Application and Shopify Connector to properly add their own tasks instead of being skipped. (main, 2026-12-30, fix)
+- [#15923 Sales: Fix invoice and credit memo RDLC rendering when language and region formats differ](bcapps/15923.md): Fixed RDLC rendering failures in sales invoices and credit memos when document format regions differ from the user's format region, by adding numeric columns to prevent text-to-number conversion errors during conditional display logic. (main, 2026-12-30, fix)
+- [#15682 Harden XML URL resolution: opt-in default credentials](bcapps/15682.md): XML Buffer Writer no longer uses default Windows credentials by default; callers on-premises must explicitly opt in via SetUseDefaultCredentials(true) when loading URLs requiring Windows authentication. (main, 2026-12-30, feature)
+- [#15597 Bug 665929: Preserve financial report cell cache across row marking](bcapps/15597.md): Financial reports now reuse cached cell values when only row visibility changes, avoiding repeated calculations and improving performance by approximately 9.5% for large reports. (main, 2026-12-30, fix)
+- [#13267 [Backport 29.x] [Extensibility Request] [SCM] 2026-10-26](bcapps/13267.md): Multiple extensibility points are added to inventory, manufacturing, service, quality, and intrastat objects to allow customization through AL events and exposed procedures. (releases/29.x, 2026-12-30, feature)
+- [#15868 Bug 666462: [NO] Mask VAT token exchange responses in Activity Log](bcapps/15868.md): Token exchange responses for Norwegian electronic VAT submission are now masked in Activity Log entries to prevent sensitive information exposure, while actual responses returned to callers remain unchanged. (main, 2026-12-30, fix)
+- [#15884 Bug 666461: [29.x] [NO] Mask VAT token exchange responses in Activity Log](bcapps/15884.md): Token exchange responses in Electronic VAT submission for Norway are now masked in Activity Log to prevent storing sensitive content, while error messages are limited to HTTP status and reason. (releases/29.x, 2026-12-30, fix)
 - [#15792 [main] Restrict item-data XMLport imports to demo companies and sandbox environments](bcapps/15792.md): Item data import XMLports now enforce demo company and sandbox restrictions at the XMLport level, preventing imports outside these environments even when invoked directly. (main, 2026-12-29, fix)
 - [#15658 [main] bug 661264 - Fix Payment Method retrieval in Cash Desk Management to handle missing entries](bcapps/15658.md): Cash document creation in Czech cash desk management now handles missing or deleted payment methods gracefully by allowing creation with a blank amount type instead of failing. (main, 2026-12-29, fix)
 - [#15722 [Main] - Bug 665305: [Expense Management] [UX] Canceled Posted Expense Report - Disable an action and consider showing the status in General tab](bcapps/15722.md): The Posted Expense Report card now shows the canceled status in the General section, styled like Posted Sales Invoice. The Send Reimbursement Notification action is disabled for canceled reports. (main, 2026-12-29, fix)
@@ -12,7 +29,7 @@
 - [#15718 [Main] - Bug 624708: [Expense Management] Users sync - There should be a configuration wizard to ask if the Employees should be created behind if no match is found](bcapps/15718.md): Changes the Import Expense User codeunit to address a bug about whether employees should be created when no matching employee is found during Expense Management user sync. Tests were added. The pull request gives no further details. (main, 2026-12-29, fix)
 - [#15623 [Main]-Bug 665310: [Expense management][Approver] Expense User is not visible in the Approver assist edit](bcapps/15623.md): Expense approvers are now matched case-insensitively in lookups to prevent disappearing when email casing differs from Business Central authentication email. A FlowField in the Expense User table is marked obsolete and replaced with case-insensitive matching logic. (main, 2026-12-29, fix)
 - [#15740 [main] bug 665400 - Update VAT Control Report for legislative changes and improve related functionalities](bcapps/15740.md): The Czech VAT Control Report now checks correction types against the XML format saved on the report header instead of the statutory reporting setup. Exported tax-base totals now include every correction type except insolvency proceedings (§44), in both local and additional reporting currencies. (main, 2026-12-29, fix)
-- [#15413 Slice 576196: Extend the Production Definition Wizard for subcontracting purchase lines](bcapps/15413.md): The Production Definition Wizard for manufacturing orders is extended to handle subcontracting purchase lines, including BOM and routing selection, component configuration, and integration with subcontracting defaults. (main, 2026-12-29, feature)
+- [#15413 Slice 576196: Extend the Production Definition Wizard for subcontracting purchase lines](bcapps/15413.md): The Production Definition Wizard can now be used from subcontracting purchase lines. It adds BOM and routing selection, component configuration, save behavior and subcontracting defaults, plus a new Manufacturing Setup field. Integration tests were added. (main, 2026-12-29, feature)
 - [#14895 Expense Agent: keep employee reimbursement currency on API-created expense reports](bcapps/14895.md): The Expense Reports API now preserves the employee's reimbursement currency when creating expense reports, instead of overwriting it with a blank value. The page applies currency only when the request explicitly includes it, matching behavior in manual creation. (main, 2026-12-29, fix)
 - [#15265 [Main]-Bug 663911: [All-e]Multiple Posting Groups functionality ruining accountability in the Spanish version - Scenario 3(b)- #15242](bcapps/15265.md): Multiple posting groups functionality in the Spanish localization has been corrected to properly maintain accountability in journal posting operations. (main, 2026-12-29, fix)
 - [#15508 [MAIN]US Inventory Valuation shows remaining quantity after drop shipments are fully reversed](bcapps/15508.md): The US Inventory Valuation report no longer shows a leftover remaining quantity for items whose drop shipments were fully reversed. The fix is a one-line change in the NA report, and a regression test was added. (main, 2026-12-29, fix)
@@ -1994,50 +2011,41 @@
 
 Open pull requests (no page until merged), most recently updated first; then the newest open issues and the releases.
 
-- [#15922 Slice 646380: [SOA] Let non-admins create the Sales Order Agent through Agent Creation Control](https://github.com/microsoft/BCApps/pull/15922) (open into main, updated 2026-12-30)
-- [#15549 [Main] - Slice 361067: [IPD][Vendor][SCM] Add Expiration Date for Physical Inventory Orders / Recordings](https://github.com/microsoft/BCApps/pull/15549) (open into main, updated 2026-12-30)
-- [#14772 [Main] - Slice 638371: [Expense Management][US][VENDOR] Employee Payment Automation with Bank Integration ACH](https://github.com/microsoft/BCApps/pull/14772) (open into main, updated 2026-12-30)
-- [#15748 [Payables Agent] Add per-agent Business Skills opt-in to V2 setup](https://github.com/microsoft/BCApps/pull/15748) (open into main, updated 2026-12-30)
-- [#15330 Slice 658782: [Subcontracting] Complete IT Legacy Subcontracting data migration for existing transactions and historical data](https://github.com/microsoft/BCApps/pull/15330) (open into main, updated 2026-12-30)
-- [#15815 Bug 654802: Reduce repeated setup in Subcontracting vendor and WIP regression tests](https://github.com/microsoft/BCApps/pull/15815) (open into main, updated 2026-12-30)
-- [#12759 Slice 598056: [DE][RegF][Vendor] Export euBP with Audit Files Export](https://github.com/microsoft/BCApps/pull/12759) (open into main, updated 2026-12-30)
-- [#15916 Bug 666911: Restrict business unit BC API URL to the Business Central API host](https://github.com/microsoft/BCApps/pull/15916) (open into main, updated 2026-12-30)
+- [#12453 Localized file check-in by OneLocBuild Task: Build definition ID 12892: Build ID 2872313](https://github.com/microsoft/BCApps/pull/12453) (open into main, updated 2026-12-30)
+- [#15934 Bug 667029: [29.x] Keep stored Document Exchange client secrets out of page fields](https://github.com/microsoft/BCApps/pull/15934) (open into releases/29.x, updated 2026-12-30)
+- [#15239 [Copilot v3] Admin control & auditing](https://github.com/microsoft/BCApps/pull/15239) (open into main, updated 2026-12-30)
+- [#15966 Make the User Access in SaaS and Shopify rate limit tests independent of the environment](https://github.com/microsoft/BCApps/pull/15966) (open into main, updated 2026-12-30)
+- [#15968 test](https://github.com/microsoft/BCApps/pull/15968) (open into main, draft, updated 2026-12-30)
+- [#9141 Delocalize FR local trial balance and journal reports into Reports FR app](https://github.com/microsoft/BCApps/pull/9141) (open into main, updated 2026-12-30)
+- [#15912 Use the bank account on each purchase invoice for vendor payments](https://github.com/microsoft/BCApps/pull/15912) (open into main, updated 2026-12-30)
+- [#15967 Require warehouse receipts for final subcontracting operations](https://github.com/microsoft/BCApps/pull/15967) (open into main, draft, updated 2026-12-30)
+- [#15544 Remove remaining duplicate country-layer files](https://github.com/microsoft/BCApps/pull/15544) (open into main, updated 2026-12-30)
+- [#15958 E-Document DE: Import ZUGFeRD line allowances as line discount](https://github.com/microsoft/BCApps/pull/15958) (open into main, updated 2026-12-30)
+- [#15959 Intrastat FR: Export declarations only for flows in the exported report](https://github.com/microsoft/BCApps/pull/15959) (open into main, updated 2026-12-30)
 - [#15918 Bug 666913: Use HTTPS for VAT registration number validation through VIES](https://github.com/microsoft/BCApps/pull/15918) (open into main, updated 2026-12-30)
-- [#15749 [Subcontracting] Replay WIP cleanup after reopening a finished production order](https://github.com/microsoft/BCApps/pull/15749) (open into main, updated 2026-12-30)
-- [#15888 Slice 576196: [Subcontracting] Avoid reusing rejected wizard prices on purchase lines](https://github.com/microsoft/BCApps/pull/15888) (open into main, updated 2026-12-30)
-- [#12818 Use AllowOutboundFromHandler in API test codeunits](https://github.com/microsoft/BCApps/pull/12818) (open into main, updated 2026-12-30)
-- [#15835 Count Expense trial usage once per source after paid or older evaluations](https://github.com/microsoft/BCApps/pull/15835) (open into main, updated 2026-12-30)
-- [#15741 [Main] - Slice 649594: [Expense Agent] Optional Approvals for Expense Agent](https://github.com/microsoft/BCApps/pull/15741) (open into main, updated 2026-12-30)
-- [#12453 Localized file check-in by OneLocBuild Task: Build definition ID 12892: Build ID 2871212](https://github.com/microsoft/BCApps/pull/12453) (open into main, updated 2026-12-29)
-- [#15239 [Copilot v3] Admin control & auditing](https://github.com/microsoft/BCApps/pull/15239) (open into main, updated 2026-12-29)
-- [#15727 Allow platform-enabled system tables in cloud migration](https://github.com/microsoft/BCApps/pull/15727) (open into main, updated 2026-12-29)
-- [#15783 [MCP] Add MCP page tools](https://github.com/microsoft/BCApps/pull/15783) (open into main, updated 2026-12-29)
-- [#15927 Keep stored Document Exchange client secrets out of page fields](https://github.com/microsoft/BCApps/pull/15927) (open into main, draft, updated 2026-12-29)
-- [#14298 [Bug][Subscription Billing] Supplier charge period is ignored when crediting usage-based vendor subscription lines](https://github.com/microsoft/BCApps/pull/14298) (open into main, updated 2026-12-29)
-- [#15919 Subscription Billing: End the term update when the Subsequent Term doesn't move the date](https://github.com/microsoft/BCApps/pull/15919) (open into main, updated 2026-12-29)
-- [#15924 Excel Reports: Trial Balance by Period stops when Period Length does not move the date](https://github.com/microsoft/BCApps/pull/15924) (open into main, updated 2026-12-29)
-- [#15923 Sales: Fix invoice and credit memo RDLC rendering when language and region formats differ](https://github.com/microsoft/BCApps/pull/15923) (open into main, updated 2026-12-29)
-- [#15868 Bug 666462: [NO] Mask VAT token exchange responses in Activity Log](https://github.com/microsoft/BCApps/pull/15868) (open into main, updated 2026-12-29)
-- [#15884 Bug 666461: [29.x] [NO] Mask VAT token exchange responses in Activity Log](https://github.com/microsoft/BCApps/pull/15884) (open into releases/29.x, updated 2026-12-29)
-- [#15234 Inventory: Issue order tracking action messages once per item tracking change](https://github.com/microsoft/BCApps/pull/15234) (open into main, updated 2026-12-29)
-- [#15920 Sales: Require assignment of negative item charges when an order is invoiced in part](https://github.com/microsoft/BCApps/pull/15920) (open into main, updated 2026-12-29)
-- [#15921 Inventory: export the selected standard cost worksheet with Edit in Excel](https://github.com/microsoft/BCApps/pull/15921) (open into main, updated 2026-12-29)
-- [#15925 Quality Management: Don't mark the company's checklist setup as done](https://github.com/microsoft/BCApps/pull/15925) (open into main, updated 2026-12-29)
-- [#15650 [Main] - Bug 665176: Prevent duplicate expense participants](https://github.com/microsoft/BCApps/pull/15650) (open into main, updated 2026-12-29)
+- [#15697 Manufacturing: reverse capacity entries with the opposite sign of each value](https://github.com/microsoft/BCApps/pull/15697) (open into main, updated 2026-12-30)
+- [#15954 Bug 654802: Consolidate Subcontracting regressions and isolate moved WIP](https://github.com/microsoft/BCApps/pull/15954) (open into main, updated 2026-12-30)
+- [#15960 Order matching - Receipt on Invoice - auto posted receipt picks posting date from order, not from invoice](https://github.com/microsoft/BCApps/pull/15960) (open into main, updated 2026-12-30)
+- [#15957 [DO NOT MERGE] Exercise the candidate inventory traversal across test runner invocations](https://github.com/microsoft/BCApps/pull/15957) (open into main, updated 2026-12-30)
+- [#14737 [Telemetry] Emit Database Missing Index telemetry signals](https://github.com/microsoft/BCApps/pull/14737) (open into main, updated 2026-12-30)
+- [#15765 Reduce reservation queries and redundant planning writes during assemble-to-order updates](https://github.com/microsoft/BCApps/pull/15765) (open into main, updated 2026-12-30)
+- [#15927 Keep stored Document Exchange client secrets out of page fields](https://github.com/microsoft/BCApps/pull/15927) (open into main, updated 2026-12-30)
+- [#15107 G/L Account Currency FactBox: support Date Filters with several ranges](https://github.com/microsoft/BCApps/pull/15107) (open into main, updated 2026-12-30)
+- [#15916 Bug 666911: Restrict business unit BC API URL to the Business Central API host](https://github.com/microsoft/BCApps/pull/15916) (open into main, updated 2026-12-30)
+- [#15956 Add key on Reference No. to Cust. Ledger Entry in the FI layer](https://github.com/microsoft/BCApps/pull/15956) (open into main, updated 2026-12-30)
+- [#14334 Bug 660000: [64bit] Overflow in item application entry. Amend tests to run with big integers](https://github.com/microsoft/BCApps/pull/14334) (open into main, updated 2026-12-30)
+- [#15955 Intrastat DE: Export declarations only for the exported report](https://github.com/microsoft/BCApps/pull/15955) (open into main, updated 2026-12-30)
+- [#13051 Improve navigation between posted sales invoices and shipments](https://github.com/microsoft/BCApps/pull/13051) (open into main, updated 2026-12-30)
+- [#15549 [Main] - Slice 361067: [IPD][Vendor][SCM] Add Expiration Date for Physical Inventory Orders / Recordings](https://github.com/microsoft/BCApps/pull/15549) (open into main, updated 2026-12-30)
+- [#15787 Fix Sales Order Agent availability context and reviewer edits](https://github.com/microsoft/BCApps/pull/15787) (open into main, updated 2026-12-30)
+- [#15810 Features/15308 posted sales invoice attachments List](https://github.com/microsoft/BCApps/pull/15810) (open into main, updated 2026-12-30)
+- [#15166 Use Fast2 for W1 main pull request compilation](https://github.com/microsoft/BCApps/pull/15166) (open into main, updated 2026-12-30)
+- [#15528 PEPPOL: Embed the PDF of posted service invoices and credit memos](https://github.com/microsoft/BCApps/pull/15528) (open into main, updated 2026-12-30)
 
 Open issues:
 
 - [#15915 New Event in Codeunit 1002 "Job Create-Invoice"](https://github.com/microsoft/BCApps/issues/15915) (2026-12-29, Team: SCM, missing-info)
 - [#15911 New Event in Codeunit 1002 "Job Create-Invoice"](https://github.com/microsoft/BCApps/issues/15911) (2026-12-29, Team: SCM, missing-info)
-- [#15910 New Event in Codeunit 1002 "Job Create-Invoice"](https://github.com/microsoft/BCApps/issues/15910) (2026-12-29, Team: SCM, missing-info)
-- [#15909 New Event in Codeunit 1002 "Job Create-Invoice"](https://github.com/microsoft/BCApps/issues/15909) (2026-12-29, Team: SCM, missing-info)
-- [#15908 New Event in Codeunit 1002 "Job Create-Invoice"](https://github.com/microsoft/BCApps/issues/15908) (2026-12-29, Team: SCM, missing-info)
-- [#15906 Modify event "OnBeforeCreateSalesInvoiceJobTask" in Codeunit 1002 "Job Create-Invoice"](https://github.com/microsoft/BCApps/issues/15906) (2026-12-29, Approved, Team: SCM, event-request)
-- [#15881 New event in codeunit 1005 'Job Calculate Batches](https://github.com/microsoft/BCApps/issues/15881) (2026-12-28, Team: SCM, missing-info)
-- [#15880 New event in codeunit 1005 'Job Calculate Batches'](https://github.com/microsoft/BCApps/issues/15880) (2026-12-28, Team: SCM, missing-info)
-- [#15879 New event in procedure "Code" in Codeunit 7000006 Document-Post](https://github.com/microsoft/BCApps/issues/15879) (2026-12-28, Team: Finance, missing-info)
-- [#15878 [Bug]: Create Corrective Credit Memo no longer restores purchase order quantities for G/L account lines (version 30)](https://github.com/microsoft/BCApps/issues/15878) (2026-12-28, Team: Finance)
-- [#15877 Add a parameter to event OnCodeOnBeforeGenJnlPostBatchRun in Codeunit 7000006 Document-Post.](https://github.com/microsoft/BCApps/issues/15877) (2026-12-28, Team: Finance, missing-info)
 
 Releases:
 
@@ -2056,16 +2064,17 @@ Releases:
 
 Open pull requests (no page until merged), most recently updated first; then the newest open issues and the releases.
 
+- [#2516 VersioningStrategy 3 doesn't work in Pull Request builds](https://github.com/microsoft/AL-Go/pull/2516) (open into main, updated 2026-12-30)
+- [#2524 Set GH_HOST when creating pull requests from AL-Go workflows](https://github.com/microsoft/AL-Go/pull/2524) (open into main, updated 2026-12-30)
+- [#2509 Add onlyModifiedApps incremental builds mode](https://github.com/microsoft/AL-Go/pull/2509) (open into main, updated 2026-12-30)
+- [#2508 Add projectBuildPatterns setting for incremental project selection](https://github.com/microsoft/AL-Go/pull/2508) (open into main, updated 2026-12-30)
 - [#2514 Add a projects parameter to GetArtifactsForDeployment](https://github.com/microsoft/AL-Go/pull/2514) (open into main, updated 2026-12-29)
-- [#2516 VersioningStrategy 3 doesn't work in Pull Request builds](https://github.com/microsoft/AL-Go/pull/2516) (open into main, updated 2026-12-29)
 - [#2515 Dependency tree gets wrong when two projects built the same app](https://github.com/microsoft/AL-Go/pull/2515) (open into main, updated 2026-12-29)
 - [#2520 Sign on linux](https://github.com/microsoft/AL-Go/pull/2520) (open into main, updated 2026-12-29)
 - [#2512 Support SHA-256 Git object IDs in AL-Go](https://github.com/microsoft/AL-Go/pull/2512) (open into main, updated 2026-12-29)
 - [#2521 Add useRequiredTestIsolation setting to run tests with required isolation](https://github.com/microsoft/AL-Go/pull/2521) (open into main, updated 2026-12-28)
-- [#2508 Add projectBuildPatterns setting for incremental project selection](https://github.com/microsoft/AL-Go/pull/2508) (open into main, draft, updated 2026-12-22)
 - [#2510 Pinned python version](https://github.com/microsoft/AL-Go/pull/2510) (open into main, updated 2026-12-21)
 - [#2409 Include agentic workflows when updating system files from AL-Go or indirect templates](https://github.com/microsoft/AL-Go/pull/2409) (open into main, updated 2026-12-20)
-- [#2509 Add onlyModifiedApps incremental builds mode](https://github.com/microsoft/AL-Go/pull/2509) (open into main, updated 2026-12-18)
 - [#2484 Opt-in merge-queue baselines for PR validation](https://github.com/microsoft/AL-Go/pull/2484) (open into main, updated 2026-12-18)
 - [#2385 Issue 2336 - Option to fail deployment](https://github.com/microsoft/AL-Go/pull/2385) (open into main, updated 2026-12-17)
 - [#2397 Support calling AL-Go workflows as reusable workflows (workflow_call)](https://github.com/microsoft/AL-Go/pull/2397) (open into main, updated 2026-12-15)
@@ -2088,6 +2097,7 @@ Open pull requests (no page until merged), most recently updated first; then the
 
 Open issues:
 
+- [#2525 [Bug]: Deploy Reference Documentation returns error creating release notes fro Main](https://github.com/microsoft/AL-Go/issues/2525) (2026-12-30, bug)
 - [#2517 [Bug]: VersioningStrategy 3 doesn't work in Pull Request builds](https://github.com/microsoft/AL-Go/issues/2517) (2026-12-20, bug)
 - [#2511 [Bug]: V10.1 GHE update is replacing the GH_HOST even if the update is done from Local Template](https://github.com/microsoft/AL-Go/issues/2511) (2026-12-18, bug)
 - [#2497 Deploy: intermittent 422 "The Extension cannot be unpublished because it is in use by the following tenants" leaves the environment partly updated](https://github.com/microsoft/AL-Go/issues/2497) (2026-12-08)
@@ -2107,7 +2117,6 @@ Open issues:
 - [#2416 [Bug]: PipelineCleanup of one build mode removes the container of another build mode of the same project (shared Docker host)](https://github.com/microsoft/AL-Go/issues/2416) (2026-10-22, In Preview, bug)
 - [#2354 [Bug]: Build jobs are failing after upgrade to 9.2 where an installed dependency isn't being seen](https://github.com/microsoft/AL-Go/issues/2354) (2026-08-27, bug)
 - [#2339 [Bug]: DeliverToAppSource ignores includeDependencies and packages additional dependency apps](https://github.com/microsoft/AL-Go/issues/2339) (2026-08-05, bug)
-- [#2281 [Bug]: Publish to appsource - current version failback](https://github.com/microsoft/AL-Go/issues/2281) (2026-06-16, bug)
 
 Releases:
 

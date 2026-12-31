@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/15682",
+  "input_hash": "ca3f8145001faeb46b74b95e6c62e5a6d694b3d11ab674c7dea8e9650de2987e",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-31T00:46:31.578Z",
+  "issues": [
+    "This is security hardening that fixes a work item, so it is a fix rather than a feature.",
+    "On-premises callers relying on implicit Windows authentication will stop authenticating until they call SetUseDefaultCredentials(true), so existing extensions can stop working; breaking set to true."
+  ],
+  "applied": [
+    "kind fix",
+    "breaking true"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.023131,
+    "changes_in_call": 5
+  }
+}

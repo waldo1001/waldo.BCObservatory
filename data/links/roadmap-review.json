@@ -175,153 +175,148 @@
     "573255": {
       "docs/learn-smb-docs/business-central/expense-management/expense-agent-approve-reports.md@01968a33987e157f": {
         "verdict": "keep",
-        "reason": "Documents approvers reviewing compliance warnings and policy issues on submitted reports.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Documents approvers reviewing compliance warnings and policy flags and approving reports with policy issues.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "docs/learn-smb-docs/business-central/expense-management/expense-agent-policy-compliance.md@4e244709448ac6a1": {
         "verdict": "keep",
-        "reason": "Describes AI-assisted policy evaluation and flagging, including background evaluation after submission.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Explains AI-assisted policy evaluation and how approvers find and act on compliance outcomes.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "docs/learn-smb-docs/business-central/expense-management/expense-management-categories-rules.md@b28da42debf3deac": {
         "verdict": "keep",
-        "reason": "Covers setup of expense policies with AI evaluation, which this feature relies on.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Covers setting up AI-evaluated natural-language expense policies used for validation.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "docs/learn-smb-docs/business-central/expense-management/faqs-expense-agent.md@bb51fd57eacca564": {
         "verdict": "drop",
-        "reason": "General responsible AI FAQ that only mentions rule validation, not AI policy approvals.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "General Responsible AI overview of the agent that mentions only rule validation, not AI policy approvals.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/4TE8uwIi91k#6@4151766ef06f91dc": {
         "verdict": "drop",
-        "reason": "About the mobile app approval experience, not specifically AI policy validation.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Focuses on the mobile app approval experience rather than the AI policy validation capability.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/ARKckFygbWQ#6@a609e2db11d837c2": {
         "verdict": "drop",
-        "reason": "Wave 1 compliance check based on configured rules, an earlier capability.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Generic compliance checking based on rules and settings, with no natural-language AI policy evaluation described.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
-      "video/cVfZoDwKYpI#15@eaf903be6424c76f": {
+      "video/cVfZoDwKYpI#42@c5721fa61e29960d": {
+        "verdict": "drop",
+        "reason": "About expense category configuration, which is a different capability.",
+        "at": "2026-12-31T00:44:12.624Z"
+      },
+      "video/cVfZoDwKYpI#45@c5721fa61e29960d": {
+        "verdict": "drop",
+        "reason": "Describes deterministic hard rules, not natural-language AI policies.",
+        "at": "2026-12-31T00:44:12.624Z"
+      },
+      "video/cVfZoDwKYpI#46@c5721fa61e29960d": {
         "verdict": "keep",
-        "reason": "Explains LLM-based policy validation against written policies.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Shows natural-language policies for business class, hotel and alcohol scenarios, matching the feature.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
-      "video/cVfZoDwKYpI#42@eaf903be6424c76f": {
+      "video/cVfZoDwKYpI#8@c5721fa61e29960d": {
         "verdict": "drop",
-        "reason": "About expense category configuration, not policy approvals.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Describes the general approval workflow without AI policy guidance.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
-      "video/cVfZoDwKYpI#45@eaf903be6424c76f": {
+      "video/cVfZoDwKYpI#9@c5721fa61e29960d": {
         "verdict": "drop",
-        "reason": "Describes fixed hard rules rather than the natural-language policies this feature adds.",
-        "at": "2026-11-30T14:55:02.313Z"
-      },
-      "video/cVfZoDwKYpI#46@eaf903be6424c76f": {
-        "verdict": "keep",
-        "reason": "Shows natural-language policies such as business class and hotel eligibility.",
-        "at": "2026-11-30T14:55:02.313Z"
-      },
-      "video/cVfZoDwKYpI#8@eaf903be6424c76f": {
-        "verdict": "drop",
-        "reason": "Generic approval workflow without AI policy validation.",
-        "at": "2026-11-30T14:55:02.313Z"
-      },
-      "video/cVfZoDwKYpI#9@eaf903be6424c76f": {
-        "verdict": "drop",
-        "reason": "Too general a description of the policy and rules engine.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Too general a mention of running policies and rules to tie to AI-driven approvals.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/egE6UdOfar0#6@67389b4438580ebc": {
         "verdict": "drop",
-        "reason": "Deterministic compliance rules such as maximum amounts, not AI policies.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Covers fixed compliance rules like maximum amounts, not natural-language policies.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/egE6UdOfar0#7@67389b4438580ebc": {
         "verdict": "keep",
-        "reason": "Announces the planned policy-based approval mechanism for complex conditions like business class travel.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Announces the policy-based approval mechanism for complex conditions like business class and hotel ratings.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/M0IzeLSn7qU#0@9f5cb02d6d7f5207": {
         "verdict": "keep",
-        "reason": "Directly demonstrates AI-driven approval policies that flag expenses for approvers.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Directly demonstrates AI-driven approval policies that flag expenses for approvers without blocking them.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/o94V_lF8oNM#0@1d512c6f6ef0500e": {
         "verdict": "keep",
-        "reason": "Shows the toggle to evaluate free-text policies with AI to help approvers.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Shows the toggle that enables AI evaluation of free-text policies to help approvers decide.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/o94V_lF8oNM#1@1d512c6f6ef0500e": {
         "verdict": "drop",
-        "reason": "Submitter checks before submission, a different capability from post-submission approval guidance.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "About submitters running checks before submission, which is a different capability from approval-time validation.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/o94V_lF8oNM#2@1d512c6f6ef0500e": {
         "verdict": "keep",
-        "reason": "Shows the flagged-policy status that needs approver attention.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Shows the flagged-policy status indicator that draws approvers' attention to possible non-compliance.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/o94V_lF8oNM#3@1d512c6f6ef0500e": {
         "verdict": "keep",
-        "reason": "Shows AI analyzing free-text policies against submitted expenses.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Shows free-text policies that AI analyzes against submitted expenses.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/o94V_lF8oNM#4@1d512c6f6ef0500e": {
         "verdict": "drop",
-        "reason": "Submitter-initiated check before submission, not approver guidance after submission.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "About a check the submitter starts before submitting, not the approval-time validation.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/pjML7lXSsd0#0@f20771d19afa43c6": {
         "verdict": "drop",
-        "reason": "About AI categorization, not policy approvals.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "About AI categorization, not policy-based approvals.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/pjML7lXSsd0#2@f20771d19afa43c6": {
         "verdict": "keep",
-        "reason": "Agent checks approval compliance against human-language company policies.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Describes the agent checking compliance against human-language policies during approval.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/qZALauRY_So#0@bcb3d6ff0f8898f2": {
         "verdict": "drop",
-        "reason": "Basic approval workflow and notifications without AI policy validation.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Describes the general approval workflow and notifications without AI policy validation.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/qZALauRY_So#1@bcb3d6ff0f8898f2": {
         "verdict": "drop",
-        "reason": "AI suggestions before submission, not the post-submission approval validation.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Describes AI suggestions given before submission rather than validation after submission for approvers.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/qZALauRY_So#4@bcb3d6ff0f8898f2": {
         "verdict": "drop",
-        "reason": "Approval notifications only.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "About approval notifications only.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/qZALauRY_So#5@bcb3d6ff0f8898f2": {
         "verdict": "drop",
-        "reason": "Reject and send-back workflow only.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "About rejecting and sending back reports, which is a generic approval action.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/qZALauRY_So#6@bcb3d6ff0f8898f2": {
         "verdict": "drop",
-        "reason": "Approval registration and posting only.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "About recording the approval and posting it in Business Central.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/rSGCNMIBcpc#10@a5e7bc7a136aeeeb": {
-        "verdict": "keep",
-        "reason": "Previews the future capability to enforce company policies on expense reports.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "verdict": "drop",
+        "reason": "Vague mention of future policy enforcement, too general to tie to this feature.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/tj1vvsmAMVs#5@58405336054111d0": {
         "verdict": "keep",
-        "reason": "Shows AI checking expenses against human-readable travel policies.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Demonstrates AI checking expenses against human-readable travel policies.",
+        "at": "2026-12-31T00:44:12.624Z"
       },
       "video/tj1vvsmAMVs#6@58405336054111d0": {
         "verdict": "keep",
-        "reason": "Shows policy flags that help approvers decide without hard blocking.",
-        "at": "2026-11-30T14:55:02.313Z"
+        "reason": "Shows flagging non-compliant expenses to help approvers decide without hard blocking.",
+        "at": "2026-12-31T00:44:12.624Z"
       }
     },
     "573256": {
@@ -560,118 +555,123 @@
     "573265": {
       "docs/learn-smb-docs/business-central/expense-management/expense-agent-mobile-app.md@b002ff4ab3a52935": {
         "verdict": "keep",
-        "reason": "Learn page documenting the Expense Agent mobile app and its capture, submission, approval and offline features.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "Learn page documents the Expense Agent mobile app's capture, submission, approval and offline features.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/4TE8uwIi91k#0@4151766ef06f91dc": {
         "verdict": "keep",
-        "reason": "Shows camera receipt auto-capture in the mobile app.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "Shows automatic receipt capture from the phone camera in the mobile app.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/4TE8uwIi91k#1@4151766ef06f91dc": {
         "verdict": "keep",
-        "reason": "Shows multiple receipt upload from the mobile app.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "Shows capturing and uploading multiple receipts at once in the mobile app.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/4TE8uwIi91k#2@4151766ef06f91dc": {
         "verdict": "keep",
-        "reason": "Shows native share from gallery to the mobile app.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "Shows OS share functionality sending gallery photos to the mobile app.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/4TE8uwIi91k#4@4151766ef06f91dc": {
         "verdict": "keep",
-        "reason": "Shows offline mode with queued processing in the mobile app.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "Shows offline mode with receipts queued until the connection returns.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/4TE8uwIi91k#5@4151766ef06f91dc": {
         "verdict": "keep",
-        "reason": "Shows expense report submission from the mobile app.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "Shows submitting expense reports from the mobile app.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
-      "video/cVfZoDwKYpI#0@eaf903be6424c76f": {
+      "video/cVfZoDwKYpI#0@c5721fa61e29960d": {
         "verdict": "drop",
-        "reason": "General Expense Agent introduction; only lists mobile as one input channel.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "Describes the Expense Agent in general, not the mobile app capability.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
-      "video/cVfZoDwKYpI#36@eaf903be6424c76f": {
+      "video/cVfZoDwKYpI#35@c5721fa61e29960d": {
         "verdict": "drop",
-        "reason": "About shared mailbox submission, not the mobile app.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "About the expense users entity, not the mobile app.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
-      "video/cVfZoDwKYpI#6@eaf903be6424c76f": {
+      "video/cVfZoDwKYpI#36@c5721fa61e29960d": {
+        "verdict": "drop",
+        "reason": "About shared mailbox submission, a different channel.",
+        "at": "2026-12-31T00:44:04.775Z"
+      },
+      "video/cVfZoDwKYpI#6@c5721fa61e29960d": {
         "verdict": "keep",
-        "reason": "Describes the mobile app with camera capture and share-to-app functionality.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "Describes the mobile app's camera capture and share-to-app functionality.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
-      "video/cVfZoDwKYpI#7@eaf903be6424c76f": {
+      "video/cVfZoDwKYpI#7@c5721fa61e29960d": {
         "verdict": "drop",
-        "reason": "About the web app, a different capability.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "About the web app, not the mobile app.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/e_x5QF0vXgs#0@967003b9b7abfac9": {
         "verdict": "keep",
-        "reason": "Introduces the iOS/Android Expense Agent mobile app for receipt capture.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "Introduces the iOS/Android mobile app for capturing receipts with AI extraction.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/e_x5QF0vXgs#1@967003b9b7abfac9": {
         "verdict": "keep",
         "reason": "Shows receipt capture with edge detection in the mobile app.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/e_x5QF0vXgs#3@967003b9b7abfac9": {
         "verdict": "keep",
-        "reason": "Shows AI extraction of receipt details within the mobile experience.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "Shows automatic extraction of expense details from receipts captured in the mobile app.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/e_x5QF0vXgs#4@967003b9b7abfac9": {
         "verdict": "keep",
-        "reason": "Shows modifying expense details in the mobile app before submission.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "Shows modifying extracted expense details in the mobile app before submission.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/e_x5QF0vXgs#6@967003b9b7abfac9": {
         "verdict": "keep",
-        "reason": "Shows OS-level sharing of receipts to the mobile app.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "Shows sharing receipts from the photo library into the app via OS sharing.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/e_x5QF0vXgs#7@967003b9b7abfac9": {
         "verdict": "keep",
-        "reason": "Shows offline capture with queued processing in the mobile app.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "Shows offline receipt capture queued for later processing.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/e_x5QF0vXgs#8@967003b9b7abfac9": {
-        "verdict": "keep",
-        "reason": "Explains mobile app users can capture and submit without a BC license.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "verdict": "drop",
+        "reason": "About licensing requirements, which this feature doesn't describe.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/e_x5QF0vXgs#9@967003b9b7abfac9": {
         "verdict": "keep",
-        "reason": "States mobile app availability on iOS and Android.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "Confirms the mobile app is available on iOS and Android, which the feature names.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/egE6UdOfar0#0@67389b4438580ebc": {
         "verdict": "drop",
-        "reason": "About attaching receipts via email or web app, not the mobile app.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "About attaching receipts via email or the web app, not the mobile app.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/egE6UdOfar0#9@67389b4438580ebc": {
         "verdict": "drop",
         "reason": "About the web app, not the mobile app.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/Hct_HE0KzEc#0@92f57be52a454799": {
         "verdict": "drop",
-        "reason": "General Expense Agent mention, too vague to tie to the mobile app.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "reason": "Too general an Expense Agent mention to identify the mobile app feature.",
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/q-udoJPGUKE#0@197a381908b9969f": {
         "verdict": "drop",
         "reason": "About the web app, not the mobile app.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "at": "2026-12-31T00:44:04.775Z"
       },
       "video/tj1vvsmAMVs#11@58405336054111d0": {
         "verdict": "keep",
         "reason": "Announces the new mobile app with receipt scanning and offline support.",
-        "at": "2026-12-17T01:01:27.917Z"
+        "at": "2026-12-31T00:44:04.775Z"
       }
     },
     "573304": {
@@ -1763,115 +1763,100 @@
     "573315": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-protected-variables.md@da9c07fceaf7890a": {
         "verdict": "drop",
-        "reason": "Protected variables are a different capability and have nothing to do with indexes or keys.",
-        "at": "2026-12-28T01:04:06.423Z"
+        "reason": "Covers protected variables, not keys or indexes that span base and extension fields.",
+        "at": "2026-12-31T00:44:06.119Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-table-keys.md@99a6b1f290768b0c": {
         "verdict": "drop",
-        "reason": "This is a general Table keys page and its text never mentions keys that span base and extension fields.",
-        "at": "2026-12-28T01:04:06.423Z"
+        "reason": "General Learn page on table keys; its text never mentions keys that combine base-table and table-extension fields.",
+        "at": "2026-12-31T00:44:06.119Z"
       },
       "video/1x3QyBX3swg#18@8fe3d677cfd081bc": {
         "verdict": "keep",
-        "reason": "It explains that merging extension fields into the base table makes it possible to create keys on extension fields.",
-        "at": "2026-12-28T01:04:06.423Z"
+        "reason": "Explains that merging extension fields into the base table makes it possible to create keys on extension fields.",
+        "at": "2026-12-31T00:44:06.119Z"
       },
-      "video/a1LQ3-SCtPE#9@6f1a982f8542aa47": {
+      "video/a1LQ3-SCtPE#9@d9c2871f2ecc248a": {
         "verdict": "drop",
-        "reason": "It covers a field-loading method from an earlier release, which is a different capability.",
-        "at": "2026-12-28T01:04:06.423Z"
+        "reason": "Covers a set-based field-loading method from 2023, a different capability.",
+        "at": "2026-12-31T00:44:06.119Z"
       },
       "video/D_Lur52IrIg#8@fafcb9ea6b66ebff": {
         "verdict": "keep",
-        "reason": "It announces SQL indexes that combine base table fields with extension fields.",
-        "at": "2026-12-28T01:04:06.423Z"
+        "reason": "Announces SQL indexes that combine base-table fields with extension fields.",
+        "at": "2026-12-31T00:44:06.119Z"
       },
       "video/PZVTTem-nZw#1@0d9ad07a2ee98feb": {
         "verdict": "keep",
-        "reason": "It shows keys in BC29 that combine base table fields with extension fields.",
-        "at": "2026-12-28T01:04:06.423Z"
+        "reason": "Shows BC29 creating keys that combine base-table fields with extension fields.",
+        "at": "2026-12-31T00:44:06.119Z"
       },
       "video/qABlX4AL3GM#1@99158a65803ff117": {
         "verdict": "keep",
-        "reason": "It says directly that developers can define indexes spanning base table and extension fields.",
-        "at": "2026-12-28T01:04:06.423Z"
+        "reason": "States directly that developers can define indexes spanning base-table and extension fields.",
+        "at": "2026-12-31T00:44:06.119Z"
       },
-      "video/Sh3ySQSTw-o#7@ab5f899d72a2f29f": {
+      "video/Sh3ySQSTw-o#7@9f22bdfd7379fb66": {
         "verdict": "keep",
-        "reason": "It announces that indexes can now span both base table and extension fields.",
-        "at": "2026-12-28T01:04:06.423Z"
-      },
-      "video/TH70oJI4Ae0#1@7e32b56dd30bdd3c": {
-        "verdict": "drop",
-        "reason": "It describes only the new storage model and performance gain, not defining keys or indexes across fields.",
-        "at": "2026-12-28T01:04:06.423Z"
+        "reason": "Announces indexes spanning base-table and extension fields, made possible by the consolidated table structure.",
+        "at": "2026-12-31T00:44:06.119Z"
       }
     },
     "573316": {
       "docs/learn-devitpro/dev-itpro/administration/telemetry-table-index-trace.md@575e7e33bd95bba1": {
         "verdict": "drop",
-        "reason": "This page is about telemetry for index lifecycle events when extensions sync, not about administrators turning SIFT indexes on or off.",
-        "at": "2026-12-25T00:42:48.642Z"
+        "reason": "Telemetry page about index lifecycle events; it doesn't describe turning SIFT indexes on/off in the client.",
+        "at": "2026-12-31T00:44:03.265Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-ncci-performance.md@8a71ccefd6e44dce": {
         "verdict": "drop",
-        "reason": "This page is about evaluating nonclustered columnstore indexes and only mentions SIFT configuration in general terms.",
-        "at": "2026-12-25T00:42:48.642Z"
+        "reason": "About nonclustered columnstore index evaluation, a different topic.",
+        "at": "2026-12-31T00:44:03.265Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-sift-performance.md@c01166c049c1ec99": {
         "verdict": "drop",
-        "reason": "This is general guidance on SIFT design and the MaintainSIFTIndex property, which is older AL-level design work, not toggling from the app.",
-        "at": "2026-12-25T00:42:48.642Z"
+        "reason": "General guidance on SIFT design and performance; it doesn't cover the new in-app toggle.",
+        "at": "2026-12-31T00:44:03.265Z"
       },
       "video/1x3QyBX3swg#0@8fe3d677cfd081bc": {
         "verdict": "drop",
-        "reason": "It describes the earlier index management page for regular indexes and never mentions SIFT.",
-        "at": "2026-12-25T00:42:48.642Z"
+        "reason": "Describes the general index management page from earlier work, with no SIFT toggle.",
+        "at": "2026-12-31T00:44:03.265Z"
       },
       "video/1x3QyBX3swg#1@8fe3d677cfd081bc": {
         "verdict": "drop",
-        "reason": "It covers enabling and disabling regular indexes, which is the earlier capability, with no mention of SIFT.",
-        "at": "2026-12-25T00:42:48.642Z"
+        "reason": "General enable/disable for regular indexes (the wave 1 capability), not SIFT specifically.",
+        "at": "2026-12-31T00:44:03.265Z"
       },
       "video/1x3QyBX3swg#2@8fe3d677cfd081bc": {
         "verdict": "drop",
-        "reason": "Per-company management of regular indexes is the earlier release's capability and SIFT isn't mentioned.",
-        "at": "2026-12-25T00:42:48.642Z"
+        "reason": "Per-company index management is a related but different capability.",
+        "at": "2026-12-31T00:44:03.265Z"
       },
       "video/2u5_F9Ztt7U#4@c5dc5f69fe2bd156": {
         "verdict": "drop",
-        "reason": "This is about insights into index usage in general, not turning SIFT indexes on or off.",
-        "at": "2026-12-25T00:42:48.642Z"
+        "reason": "Index usage insights is a different capability.",
+        "at": "2026-12-31T00:44:03.265Z"
       },
-      "video/bVPFIhkvZEA#0@842f3879d1936592": {
+      "video/bVPFIhkvZEA#0@58cc4bf7c6d89dea": {
         "verdict": "keep",
-        "reason": "It directly announces that administrators can turn SIFT indexes on or off from the Business Central client.",
-        "at": "2026-12-25T00:42:48.642Z"
+        "reason": "Directly announces that administrators can turn SIFT indexes on or off from the Business Central client.",
+        "at": "2026-12-31T00:44:03.265Z"
       },
-      "video/bVPFIhkvZEA#1@842f3879d1936592": {
-        "verdict": "keep",
-        "reason": "The SIFT video shows the Index Management page, which is where administrators manage SIFT indexes.",
-        "at": "2026-12-25T00:42:48.642Z"
+      "video/bVPFIhkvZEA#1@58cc4bf7c6d89dea": {
+        "verdict": "drop",
+        "reason": "Describes the existing Index Management page and its statistics without mentioning SIFT toggling.",
+        "at": "2026-12-31T00:44:03.265Z"
       },
-      "video/bVPFIhkvZEA#2@842f3879d1936592": {
+      "video/bVPFIhkvZEA#2@58cc4bf7c6d89dea": {
         "verdict": "keep",
-        "reason": "It shows the index management experience now marking indexes as SIFT, which is part of this feature.",
-        "at": "2026-12-25T00:42:48.642Z"
-      },
-      "video/bVPFIhkvZEA#3@842f3879d1936592": {
-        "verdict": "keep",
-        "reason": "The SIFT video shows enabling or disabling indexes per company as part of the feature.",
-        "at": "2026-12-25T00:42:48.642Z"
-      },
-      "video/bVPFIhkvZEA#5@842f3879d1936592": {
-        "verdict": "keep",
-        "reason": "It explains that disabling a SIFT takes effect immediately while enabling waits for the overnight maintenance cycle.",
-        "at": "2026-12-25T00:42:48.642Z"
+        "reason": "Shows the index management experience now identifying SIFT indexes, which is part of the SIFT management feature.",
+        "at": "2026-12-31T00:44:03.265Z"
       },
       "video/IAacWsvav1E#2@dcac297b6df5086d": {
-        "verdict": "drop",
-        "reason": "It covers turning regular indexes on and off from 2026 release wave 1, the earlier capability, without mentioning SIFT.",
-        "at": "2026-12-25T00:42:48.642Z"
+        "verdict": "keep",
+        "reason": "Shows turning indexes on and off directly in the client at runtime, the behavior this feature extends to SIFT indexes.",
+        "at": "2026-12-31T00:44:03.265Z"
       }
     },
     "573317": {
@@ -2398,63 +2383,63 @@
     "573325": {
       "docs/learn-devitpro/dev-itpro/administration/telemetry-financial-report-lifecycle-trace.md@74b8bd6f4ec41b9f": {
         "verdict": "drop",
-        "reason": "Covers lifecycle telemetry events, not automatic change log recording.",
-        "at": "2026-12-27T00:41:35.416Z"
+        "reason": "Covers lifecycle telemetry in Application Insights, not automatic change log recording.",
+        "at": "2026-12-31T00:44:00.229Z"
       },
       "docs/learn-devitpro/dev-itpro/auditing/auditing-overview.md@1c2920831589d7d4": {
         "verdict": "drop",
-        "reason": "General auditing overview with no mention of financial report change logging.",
-        "at": "2026-12-27T00:41:35.416Z"
+        "reason": "General auditing overview that doesn't describe financial report change logging.",
+        "at": "2026-12-31T00:44:00.229Z"
       },
       "docs/learn-smb-docs/business-central/across-setup-auditing.md@bc5f1a86f158195e": {
         "verdict": "keep",
-        "reason": "Explicitly documents automatic tracking of financial report changes in the change log starting 2026 release wave 2.",
-        "at": "2026-12-27T00:41:35.416Z"
+        "reason": "Explicitly documents automatic change log tracking of financial report changes starting in 2026 release wave 2.",
+        "at": "2026-12-31T00:44:00.229Z"
       },
       "docs/learn-smb-docs/business-central/finance-financial-reporting-auditing.md@b26a5ba12e3522c3": {
         "verdict": "keep",
-        "reason": "Documents monitoring changes to financial report definitions via the change log in 2026 release wave 2.",
-        "at": "2026-12-27T00:41:35.416Z"
+        "reason": "Documents monitoring changes to financial report definitions with the change log in 2026 release wave 2.",
+        "at": "2026-12-31T00:44:00.229Z"
       },
-      "video/b54ehH4AlFA#1@751cfaab67383ae0": {
+      "video/b54ehH4AlFA#1@cfe512900f5f106e": {
         "verdict": "drop",
-        "reason": "Row definition telemetry is a different capability than change log recording.",
-        "at": "2026-12-27T00:41:35.416Z"
+        "reason": "Telemetry events for row definitions are a different capability from change log recording.",
+        "at": "2026-12-31T00:44:00.229Z"
       },
-      "video/b54ehH4AlFA#2@751cfaab67383ae0": {
+      "video/b54ehH4AlFA#2@cfe512900f5f106e": {
         "verdict": "drop",
-        "reason": "Column definition telemetry is a different capability than change log recording.",
-        "at": "2026-12-27T00:41:35.416Z"
+        "reason": "Telemetry events for column definitions are a different capability from change log recording.",
+        "at": "2026-12-31T00:44:00.229Z"
       },
-      "video/b54ehH4AlFA#3@751cfaab67383ae0": {
+      "video/b54ehH4AlFA#3@cfe512900f5f106e": {
         "verdict": "drop",
-        "reason": "Modification telemetry, not the change log feature.",
-        "at": "2026-12-27T00:41:35.416Z"
+        "reason": "Telemetry for report modifications, not the change log.",
+        "at": "2026-12-31T00:44:00.229Z"
       },
       "video/hS8yWS3bxWE#1@4e7389883e69c59e": {
         "verdict": "drop",
-        "reason": "Older telemetry feature from 2025 wave 1, not change log.",
-        "at": "2026-12-27T00:41:35.416Z"
+        "reason": "Older 2025 wave 1 telemetry capability, not automatic change log recording.",
+        "at": "2026-12-31T00:44:00.229Z"
       },
       "video/Oxfai-_UnTI#0@0a467f65c7042426": {
         "verdict": "drop",
-        "reason": "Telemetry on usage and lifecycle, not automatic change logging.",
-        "at": "2026-12-27T00:41:35.416Z"
+        "reason": "Usage and lifecycle telemetry, not the change log feature.",
+        "at": "2026-12-31T00:44:00.229Z"
       },
       "video/Oxfai-_UnTI#1@0a467f65c7042426": {
         "verdict": "drop",
-        "reason": "Describes the older manual change log setup, not the new always-on logging.",
-        "at": "2026-12-27T00:41:35.416Z"
+        "reason": "Older 2025 wave 1 capability that needed manual change log setup, not automatic logging.",
+        "at": "2026-12-31T00:44:00.229Z"
       },
       "video/qj0VHB2Pmvc#7@dcc68ef03a7abd5c": {
         "verdict": "keep",
-        "reason": "Announces change log automatically set up on all financial report, row and column definitions.",
-        "at": "2026-12-27T00:41:35.416Z"
+        "reason": "Directly announces that the change log is now set up automatically on all financial report definitions.",
+        "at": "2026-12-31T00:44:00.229Z"
       },
       "video/uxQRfChp96c#9@061212d3b3f262cc": {
         "verdict": "drop",
-        "reason": "Report usage audit log is a different capability from definition change logging.",
-        "at": "2026-12-27T00:41:35.416Z"
+        "reason": "Audit log of report usage (who ran reports), not changes to definitions.",
+        "at": "2026-12-31T00:44:00.229Z"
       }
     },
     "573326": {
@@ -2742,255 +2727,280 @@
     "573332": {
       "video/1x3QyBX3swg#18@8fe3d677cfd081bc": {
         "verdict": "keep",
-        "reason": "Says that version 29 merges extension fields into the base table, which is this feature.",
-        "at": "2026-12-29T01:05:00.069Z"
+        "reason": "Announces version 29 merging extension fields into the base table, which is this feature.",
+        "at": "2026-12-31T00:43:59.728Z"
       },
       "video/1x3QyBX3swg#19@8fe3d677cfd081bc": {
         "verdict": "keep",
-        "reason": "Explains the speed gain from merged extension fields, with inserts going from two SQL inserts to one.",
-        "at": "2026-12-29T01:05:00.069Z"
+        "reason": "Explains the runtime performance gain from merged extension fields, with one insert instead of two.",
+        "at": "2026-12-31T00:43:59.728Z"
       },
-      "video/a1LQ3-SCtPE#0@6f1a982f8542aa47": {
+      "video/a1LQ3-SCtPE#0@d9c2871f2ecc248a": {
         "verdict": "drop",
-        "reason": "Covers the older 2023 model with one companion table, not storage in the base table.",
-        "at": "2026-12-29T01:05:00.069Z"
+        "reason": "Describes the older 2023 single companion table model, not storing fields in the base table.",
+        "at": "2026-12-31T00:43:59.728Z"
       },
-      "video/a1LQ3-SCtPE#1@6f1a982f8542aa47": {
+      "video/a1LQ3-SCtPE#1@d9c2871f2ecc248a": {
         "verdict": "drop",
-        "reason": "The faster deletes come from the older 2023 companion table model.",
-        "at": "2026-12-29T01:05:00.069Z"
+        "reason": "Delete speed figures belong to the older 2023 companion table model.",
+        "at": "2026-12-31T00:43:59.728Z"
       },
-      "video/a1LQ3-SCtPE#13@6f1a982f8542aa47": {
+      "video/a1LQ3-SCtPE#2@d9c2871f2ecc248a": {
         "verdict": "drop",
-        "reason": "Covers an unrelated speed fix for AutoIncrement fields.",
-        "at": "2026-12-29T01:05:00.069Z"
+        "reason": "Insert speed figures belong to the older 2023 companion table model.",
+        "at": "2026-12-31T00:43:59.728Z"
       },
-      "video/a1LQ3-SCtPE#14@6f1a982f8542aa47": {
+      "video/a1LQ3-SCtPE#3@d9c2871f2ecc248a": {
         "verdict": "drop",
-        "reason": "Covers an unrelated SetRange SQL query optimization.",
-        "at": "2026-12-29T01:05:00.069Z"
+        "reason": "Modify speed figures belong to the older 2023 companion table model.",
+        "at": "2026-12-31T00:43:59.728Z"
       },
-      "video/a1LQ3-SCtPE#2@6f1a982f8542aa47": {
+      "video/a1LQ3-SCtPE#4@d9c2871f2ecc248a": {
         "verdict": "drop",
-        "reason": "The faster inserts come from the older 2023 companion table model.",
-        "at": "2026-12-29T01:05:00.069Z"
+        "reason": "Read speed figures belong to the older 2023 companion table model.",
+        "at": "2026-12-31T00:43:59.728Z"
       },
-      "video/a1LQ3-SCtPE#3@6f1a982f8542aa47": {
+      "video/a1LQ3-SCtPE#5@d9c2871f2ecc248a": {
         "verdict": "drop",
-        "reason": "The faster modifies come from the older 2023 companion table schema.",
-        "at": "2026-12-29T01:05:00.069Z"
+        "reason": "Database size savings come from the older 2023 companion table model.",
+        "at": "2026-12-31T00:43:59.728Z"
       },
-      "video/a1LQ3-SCtPE#4@6f1a982f8542aa47": {
+      "video/a1LQ3-SCtPE#6@d9c2871f2ecc248a": {
         "verdict": "drop",
-        "reason": "The faster reads come from the older 2023 companion table model.",
-        "at": "2026-12-29T01:05:00.069Z"
-      },
-      "video/a1LQ3-SCtPE#5@6f1a982f8542aa47": {
-        "verdict": "drop",
-        "reason": "The database size reduction comes from the older 2023 companion table model.",
-        "at": "2026-12-29T01:05:00.069Z"
-      },
-      "video/a1LQ3-SCtPE#6@6f1a982f8542aa47": {
-        "verdict": "drop",
-        "reason": "Covers cloud migration support for the version 23 schema, not the version 29 merge.",
-        "at": "2026-12-29T01:05:00.069Z"
-      },
-      "video/a1LQ3-SCtPE#7@6f1a982f8542aa47": {
-        "verdict": "drop",
-        "reason": "Covers database views for the 2023 companion table schema.",
-        "at": "2026-12-29T01:05:00.069Z"
-      },
-      "video/a1LQ3-SCtPE#8@6f1a982f8542aa47": {
-        "verdict": "drop",
-        "reason": "Gives SetLoadFields advice under the 2023 schema, not this feature.",
-        "at": "2026-12-29T01:05:00.069Z"
+        "reason": "Cloud migration support is for the version 23 companion table schema, a different capability.",
+        "at": "2026-12-31T00:43:59.728Z"
       },
       "video/PZVTTem-nZw#0@0d9ad07a2ee98feb": {
         "verdict": "keep",
-        "reason": "Says that in BC29 table extensions are stored in a single SQL table together with the base table.",
-        "at": "2026-12-29T01:05:00.069Z"
+        "reason": "Explains that BC29 stores table extensions in a single SQL table with the base table.",
+        "at": "2026-12-31T00:43:59.728Z"
       },
       "video/qABlX4AL3GM#0@99158a65803ff117": {
         "verdict": "keep",
-        "reason": "Announces that BC29 stores extension fields in the same table as the base table.",
-        "at": "2026-12-29T01:05:00.069Z"
+        "reason": "Describes BC29 storing extension fields in the same table as the base table.",
+        "at": "2026-12-31T00:43:59.728Z"
       },
       "video/qABlX4AL3GM#2@99158a65803ff117": {
         "verdict": "keep",
-        "reason": "Explains the faster data loading because all fields now sit in a single table.",
-        "at": "2026-12-29T01:05:00.069Z"
+        "reason": "Explains faster data loading because all fields are now in a single table.",
+        "at": "2026-12-31T00:43:59.728Z"
       },
       "video/Sh3ySQSTw-o#3@9f22bdfd7379fb66": {
         "verdict": "keep",
-        "reason": "Says extension fields are now stored on the base table, which removes the joins.",
-        "at": "2026-12-29T01:05:00.069Z"
+        "reason": "Describes extension fields stored back on the base table with no joins.",
+        "at": "2026-12-31T00:43:59.728Z"
       },
       "video/Sh3ySQSTw-o#4@9f22bdfd7379fb66": {
         "verdict": "keep",
-        "reason": "Describes the performance gains from the new table extension data model.",
-        "at": "2026-12-29T01:05:00.069Z"
+        "reason": "Gives the performance gains from the new zero-join data model.",
+        "at": "2026-12-31T00:43:59.728Z"
       },
       "video/TH70oJI4Ae0#1@5038f1f72d003c80": {
         "verdict": "keep",
-        "reason": "Says BC29 stores extension fields in the same SQL table as the base table fields.",
-        "at": "2026-12-29T01:05:00.069Z"
+        "reason": "Explains the BC29 data model that stores extension fields in the base SQL table and the speed gain.",
+        "at": "2026-12-31T00:43:59.728Z"
       }
     },
     "573333": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-httpclient-mock-outbound-calls.md@99838c799bf0b9a8": {
         "verdict": "drop",
         "reason": "HttpClient mocking is a different testing capability.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-testing-reports.md@9a02b3e8012a25b4": {
         "verdict": "drop",
         "reason": "Report dataset testing is unrelated to data-driven tests or test handlers.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-testrunner-codeunits.md@65278af81d435d78": {
         "verdict": "drop",
-        "reason": "Test runner codeunit triggers are an older, existing capability, not the new test handlers.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Test runner codeunit triggers are an older capability, not the new test handlers.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/9CW5mydS9Vs#9@a0d4332f2584b146": {
         "verdict": "keep",
-        "reason": "Announces native data-driven AL tests with test data source attributes.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Announces native data-driven tests with test data source attributes.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
-      "video/aNRzlbxVPWE#11@9731deb9400c27d6": {
+      "video/aNRzlbxVPWE#10@ad30f1538ba1d407": {
         "verdict": "drop",
-        "reason": "Agent eval YAML setup keyword belongs to the AI test toolkit, not native data-driven AL tests.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Agent picker in agent evals is a different capability.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
-      "video/aNRzlbxVPWE#12@9731deb9400c27d6": {
+      "video/aNRzlbxVPWE#11@ad30f1538ba1d407": {
         "verdict": "drop",
-        "reason": "Test library field defaulting is unrelated to this feature.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "YAML eval suite setup keyword belongs to agent test library, not native data-driven AL tests.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
-      "video/aNRzlbxVPWE#13@9731deb9400c27d6": {
+      "video/aNRzlbxVPWE#12@ad30f1538ba1d407": {
         "verdict": "drop",
-        "reason": "Agent eval suite setup caching is not the test handler capability.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Test library field defaulting is unrelated.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
-      "video/aNRzlbxVPWE#19@9731deb9400c27d6": {
+      "video/aNRzlbxVPWE#13@ad30f1538ba1d407": {
         "verdict": "drop",
-        "reason": "Agent test library methods are a different capability.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Agent eval suite setup caching is not the test handler feature.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
-      "video/aNRzlbxVPWE#2@9731deb9400c27d6": {
+      "video/aNRzlbxVPWE#14@ad30f1538ba1d407": {
         "verdict": "drop",
-        "reason": "YAML-driven agent evals are part of the AI test toolkit, not the native data-driven test feature.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Agent turn helper is unrelated.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
-      "video/aNRzlbxVPWE#3@9731deb9400c27d6": {
+      "video/aNRzlbxVPWE#15@ad30f1538ba1d407": {
         "verdict": "drop",
-        "reason": "Describes the agent eval framework's building blocks in general terms.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Agent eval expected data keyword is a different capability.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
-      "video/aNRzlbxVPWE#4@9731deb9400c27d6": {
+      "video/aNRzlbxVPWE#16@ad30f1538ba1d407": {
         "verdict": "drop",
-        "reason": "Agent eval YAML syntax is a different capability.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Agent eval error reason field is unrelated.",
+        "at": "2026-12-31T00:44:09.257Z"
+      },
+      "video/aNRzlbxVPWE#17@ad30f1538ba1d407": {
+        "verdict": "drop",
+        "reason": "Agent turn history logging is a different capability.",
+        "at": "2026-12-31T00:44:09.257Z"
+      },
+      "video/aNRzlbxVPWE#18@ad30f1538ba1d407": {
+        "verdict": "drop",
+        "reason": "Agent eval log download is unrelated.",
+        "at": "2026-12-31T00:44:09.257Z"
+      },
+      "video/aNRzlbxVPWE#19@ad30f1538ba1d407": {
+        "verdict": "drop",
+        "reason": "Library agent methods are a different capability.",
+        "at": "2026-12-31T00:44:09.257Z"
+      },
+      "video/aNRzlbxVPWE#2@ad30f1538ba1d407": {
+        "verdict": "drop",
+        "reason": "YAML-driven agent evals are the AI test toolkit, not native AL data-driven tests.",
+        "at": "2026-12-31T00:44:09.257Z"
+      },
+      "video/aNRzlbxVPWE#4@ad30f1538ba1d407": {
+        "verdict": "drop",
+        "reason": "YAML agent test syntax is a different capability.",
+        "at": "2026-12-31T00:44:09.257Z"
+      },
+      "video/aNRzlbxVPWE#5@ad30f1538ba1d407": {
+        "verdict": "drop",
+        "reason": "Agent YAML turn setup is unrelated.",
+        "at": "2026-12-31T00:44:09.257Z"
+      },
+      "video/aNRzlbxVPWE#6@ad30f1538ba1d407": {
+        "verdict": "drop",
+        "reason": "Agent message attachments are unrelated.",
+        "at": "2026-12-31T00:44:09.257Z"
+      },
+      "video/aNRzlbxVPWE#7@ad30f1538ba1d407": {
+        "verdict": "drop",
+        "reason": "Agent expected data YAML is a different capability.",
+        "at": "2026-12-31T00:44:09.257Z"
+      },
+      "video/aNRzlbxVPWE#8@ad30f1538ba1d407": {
+        "verdict": "drop",
+        "reason": "Multi-turn agent testing is unrelated.",
+        "at": "2026-12-31T00:44:09.257Z"
+      },
+      "video/aNRzlbxVPWE#9@ad30f1538ba1d407": {
+        "verdict": "drop",
+        "reason": "Date placeholders in agent YAML data are a different capability.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/D_Lur52IrIg#12@fafcb9ea6b66ebff": {
         "verdict": "keep",
-        "reason": "Shows the new test source pattern that runs one test method over reusable data rows.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Demonstrates the new data-driven test source pattern iterating over reusable data rows.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/D_Lur52IrIg#13@fafcb9ea6b66ebff": {
         "verdict": "keep",
-        "reason": "Explains the test handler lifecycle hooks at codeunit, procedure and test case level.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Demonstrates the test handler interface with lifecycle hooks.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/EurgqGU1jG0#0@4975ea2dd245d9c0": {
         "verdict": "drop",
-        "reason": "Code coverage design pattern, not this feature.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Code coverage coding pattern is unrelated.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/EurgqGU1jG0#11@4975ea2dd245d9c0": {
         "verdict": "drop",
-        "reason": "General advice on writing testable code, not this feature.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Record parameter passing pattern is unrelated.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/EurgqGU1jG0#16@4975ea2dd245d9c0": {
         "verdict": "drop",
-        "reason": "Pure functions are a general design practice.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Pure function pattern is unrelated.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/EurgqGU1jG0#4@4975ea2dd245d9c0": {
         "verdict": "drop",
-        "reason": "Context interfaces pattern is unrelated to test handlers.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Context interface design pattern is unrelated.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/EurgqGU1jG0#7@4975ea2dd245d9c0": {
         "verdict": "drop",
-        "reason": "Test doubles are a general technique, not this feature.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Stubs and spies are general testing techniques, not this feature.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/hNom9ZZuca0#0@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Introduces data-driven testing in AL.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Announces data-driven testing in AL.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/hNom9ZZuca0#2@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Shows data-driven tests in the VS Code Test Explorer.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Shows data-driven tests in VS Code test explorer, part of the feature.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/hNom9ZZuca0#4@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Explains test handlers for setup and teardown at several levels.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Explains test handlers for setup and teardown at multiple levels.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/hNom9ZZuca0#5@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Describes opt-in test handlers declared through the Test Handlers property.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Explains opt-in test handlers declared via property.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/hNom9ZZuca0#6@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Describes default global test handlers.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Explains default test handlers running on every test.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/hNom9ZZuca0#7@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Documents the ITestHandler interface hooks.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Documents the ITestHandler interface lifecycle hooks.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/hNom9ZZuca0#8@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Documents the Test Handlers property on test codeunits.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Documents the TestHandlers property for registering handlers.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/hNom9ZZuca0#9@bd852cf9e2d2f847": {
         "verdict": "keep",
-        "reason": "Shows skipping test cases from a test handler.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Shows skipping test cases via test handlers, a handler behavior.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/MNwTt06ZxwY#30@f9138a7267a8e6ab": {
         "verdict": "drop",
-        "reason": "AI development toolkit eval extension is a different capability.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "AI evaluation extension is a different agent-testing capability.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/MNwTt06ZxwY#31@f9138a7267a8e6ab": {
         "verdict": "drop",
         "reason": "Agent test library is a different capability.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/MNwTt06ZxwY#32@f9138a7267a8e6ab": {
         "verdict": "drop",
-        "reason": "Data-driven agent tests use the AI test toolkit datasets, not native AL data sources.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Agent dataset tests belong to the AI test toolkit, not native AL data-driven tests.",
+        "at": "2026-12-31T00:44:09.257Z"
       },
       "video/MNwTt06ZxwY#39@f9138a7267a8e6ab": {
         "verdict": "drop",
-        "reason": "Agent test dataset framework is separate from native AL data-driven tests.",
-        "at": "2026-12-27T00:41:53.805Z"
-      },
-      "video/V4zCPAsYi_Y#3@ec76ded076c19424": {
-        "verdict": "drop",
-        "reason": "YAML/XML agent test configuration is part of the AI test toolkit, not this feature.",
-        "at": "2026-12-27T00:41:53.805Z"
+        "reason": "Agent test dataset framework is AI test toolkit, not the native AL test data sources and handlers.",
+        "at": "2026-12-31T00:44:09.257Z"
       }
     },
     "573334": {
@@ -3658,72 +3668,72 @@
       "video/3tmaVpPTQLw#19@f381b3c57137df32": {
         "verdict": "drop",
         "reason": "Cancelling Shopify orders is a different capability from processing exchanges and refunds.",
-        "at": "2026-12-29T01:05:01.739Z"
+        "at": "2026-12-31T00:44:00.230Z"
       },
       "video/3tmaVpPTQLw#21@f381b3c57137df32": {
         "verdict": "drop",
         "reason": "Describes the older 2024 order editing with refunds capability, not the exchange item handling on credit memos or return orders.",
-        "at": "2026-12-29T01:05:01.739Z"
+        "at": "2026-12-31T00:44:00.230Z"
       },
       "video/3tmaVpPTQLw#22@f381b3c57137df32": {
         "verdict": "drop",
         "reason": "Older logic for filtering out zero-value refunds, not exchange lines or moving negative lines.",
-        "at": "2026-12-29T01:05:01.739Z"
+        "at": "2026-12-31T00:44:00.230Z"
       },
       "video/3tmaVpPTQLw#26@f381b3c57137df32": {
         "verdict": "drop",
         "reason": "Older automatic credit memo creation for order edits, not the exchange processing this feature adds.",
-        "at": "2026-12-29T01:05:01.739Z"
+        "at": "2026-12-31T00:44:00.230Z"
       },
       "video/5OZ0g5IgC8Q#7@943576a4e9994bf7": {
         "verdict": "drop",
         "reason": "About tax configuration on refund documents, a different feature.",
-        "at": "2026-12-29T01:05:01.739Z"
+        "at": "2026-12-31T00:44:00.230Z"
       },
       "video/B-pxLlb-UN0#10@dc2812d0d76b6696": {
         "verdict": "drop",
         "reason": "A Shopify API field change for return information doesn't describe exchange processing.",
-        "at": "2026-12-29T01:05:01.739Z"
+        "at": "2026-12-31T00:44:00.230Z"
       },
       "video/B-pxLlb-UN0#9@dc2812d0d76b6696": {
         "verdict": "drop",
         "reason": "Fulfillment limitations are a different topic.",
-        "at": "2026-12-29T01:05:01.739Z"
+        "at": "2026-12-31T00:44:00.230Z"
       },
       "video/p-pwG6f5srY#12@ca55c7fb3ebf87a3": {
         "verdict": "drop",
         "reason": "Matching payments that use several payment methods is a different capability.",
-        "at": "2026-12-29T01:05:01.739Z"
+        "at": "2026-12-31T00:44:00.230Z"
       },
       "video/p-pwG6f5srY#7@ca55c7fb3ebf87a3": {
         "verdict": "drop",
         "reason": "The return location setting is an older, separate refund setting.",
-        "at": "2026-12-29T01:05:01.739Z"
+        "at": "2026-12-31T00:44:00.230Z"
       },
       "video/StIVhsnOHWY#19@20079d7dae65df3c": {
         "verdict": "drop",
         "reason": "Syncing a single order is a troubleshooting tool, not exchange or refund document processing.",
-        "at": "2026-12-29T01:05:01.739Z"
+        "at": "2026-12-31T00:44:00.230Z"
       },
       "video/StIVhsnOHWY#21@20079d7dae65df3c": {
         "verdict": "drop",
         "reason": "Showing fulfillment information is unrelated to exchanges and refunds.",
-        "at": "2026-12-29T01:05:01.739Z"
+        "at": "2026-12-31T00:44:00.230Z"
       },
       "video/StIVhsnOHWY#22@20079d7dae65df3c": {
         "verdict": "drop",
         "reason": "Syncing fulfillment information is unrelated to exchange processing.",
-        "at": "2026-12-29T01:05:01.739Z"
+        "at": "2026-12-31T00:44:00.230Z"
       },
-      "video/YSDfDjrMUb0#11@edf9401ef5096ab0": {
+      "video/YSDfDjrMUb0#11@f368d26ab91e5c21": {
         "verdict": "keep",
         "reason": "Shows Shopify exchanges and returns turning into several lines on Business Central sales documents, which is the core of this feature.",
-        "at": "2026-12-29T01:05:01.739Z"
+        "at": "2026-12-31T00:44:00.230Z"
       },
-      "video/YSDfDjrMUb0#12@edf9401ef5096ab0": {
+      "video/YSDfDjrMUb0#12@f368d26ab91e5c21": {
         "verdict": "keep",
         "reason": "Shows refunds processed as return orders with positive and negative lines, matching how this feature handles exchanges.",
-        "at": "2026-12-29T01:05:01.739Z"
+        "at": "2026-12-31T00:44:00.230Z"
       }
     },
     "573344": {
@@ -5083,15 +5093,15 @@
       }
     },
     "573367": {
-      "video/_JkZCp64jNw#25@c0755ded5fa23f3c": {
+      "video/_JkZCp64jNw#25@8f6c896ac1847973": {
         "verdict": "drop",
-        "reason": "Describes viewing PDF attachments in the client, which is the earlier PDF preview capability rather than the new image preview.",
-        "at": "2026-11-30T00:43:45.362Z"
+        "reason": "Describes viewing PDF attachments in the client, an older capability, not the new image preview viewer.",
+        "at": "2026-12-31T00:44:04.897Z"
       },
-      "video/_JkZCp64jNw#4@c0755ded5fa23f3c": {
+      "video/_JkZCp64jNw#4@8f6c896ac1847973": {
         "verdict": "drop",
-        "reason": "Covers PDF preview for the Sales Order Agent, a different and older capability than previewing image files.",
-        "at": "2026-11-30T00:43:45.362Z"
+        "reason": "Covers PDF preview for the Sales Order Agent, a different and earlier capability than previewing image files.",
+        "at": "2026-12-31T00:44:04.897Z"
       }
     },
     "573368": {
@@ -5111,48 +5121,53 @@
     "573370": {
       "docs/learn-devitpro/dev-itpro/ai/ai-agent-sdk-configuration.md@200c106b57e9eee3": {
         "verdict": "drop",
-        "reason": "This page covers setting up agents in code in general, and nothing in it is about granting permissions an agent requests.",
-        "at": "2026-12-30T01:06:03.327Z"
+        "reason": "Lists Agent codeunit methods for programmatic setup, but nothing about granting permissions when an agent requests them.",
+        "at": "2026-12-31T00:44:10.389Z"
       },
       "docs/learn-devitpro/dev-itpro/ai/ai-development-toolkit-permissions-profiles.md@5fd261b9f51144d4": {
         "verdict": "drop",
-        "reason": "This page covers permission sets, profiles and permission intersection in general, not assigning permissions an agent requests.",
-        "at": "2026-12-30T01:06:03.327Z"
+        "reason": "Covers general permission set and profile setup and permission intersection, not granting permissions an agent requests.",
+        "at": "2026-12-31T00:44:10.389Z"
       },
       "docs/learn-devitpro/dev-itpro/ai/ai-development-toolkit-permissions.md@f1010f397e522010": {
         "verdict": "drop",
-        "reason": "This page covers agent access controls and admin permission sets in general, with no mention of agents requesting more permissions.",
-        "at": "2026-12-30T01:06:03.327Z"
+        "reason": "General agent access controls page with no mention of agents requesting more permissions.",
+        "at": "2026-12-31T00:44:10.389Z"
       },
       "video/MNwTt06ZxwY#1@f9138a7267a8e6ab": {
         "verdict": "drop",
-        "reason": "This segment is about sharing an agent with other users, not granting the agent permissions it requests.",
-        "at": "2026-12-30T01:06:03.327Z"
+        "reason": "About sharing agents with users, not giving agents the extra permissions they request.",
+        "at": "2026-12-31T00:44:10.389Z"
       },
       "video/moPzf04Mwlc#9@ffc4acb3588a0b4e": {
         "verdict": "drop",
-        "reason": "This segment explains that an agent's permissions are capped by the user's, which is an older idea and not the request feature.",
-        "at": "2026-12-30T01:06:03.327Z"
+        "reason": "Explains that agent permissions are capped by the user's permissions, an existing behavior rather than this feature.",
+        "at": "2026-12-31T00:44:10.389Z"
       },
       "video/nbGw2g3KMXI#4@4ba8547ff7d2f8f1": {
         "verdict": "drop",
-        "reason": "This segment only says agents need permissions; it is too general to tell.",
-        "at": "2026-12-30T01:06:03.327Z"
+        "reason": "Only says agents need permissions; too general to show this feature.",
+        "at": "2026-12-31T00:44:10.389Z"
       },
       "video/UQmuMPRlHek#9@bacf05ef0b6c7ef8": {
         "verdict": "drop",
-        "reason": "This segment is about controlling which Copilot features users can access, a different capability.",
-        "at": "2026-12-30T01:06:03.327Z"
+        "reason": "About admins controlling which Copilot features users can access, a different capability.",
+        "at": "2026-12-31T00:44:10.389Z"
       },
       "video/Vq9Nk6_uxmQ#13@0e0f2b87a76d8470": {
         "verdict": "drop",
-        "reason": "This segment covers permission intersection only, not assigning permissions an agent requests.",
-        "at": "2026-12-30T01:06:03.327Z"
+        "reason": "Describes permission intersection, not granting permissions on an agent's request.",
+        "at": "2026-12-31T00:44:10.389Z"
       },
-      "video/XhO4oFmoh1M#11@611199138be56fc8": {
+      "video/YX9UfUF0EsA#18@bde178ee1e8ad500": {
         "verdict": "drop",
-        "reason": "This segment covers admins editing agent permission sets in general, with no request-based assignment.",
-        "at": "2026-12-30T01:06:03.327Z"
+        "reason": "About M365 Copilot tools running under the user's permissions, which is unrelated to agent permission requests.",
+        "at": "2026-12-31T00:44:10.389Z"
+      },
+      "video/YX9UfUF0EsA#19@bde178ee1e8ad500": {
+        "verdict": "drop",
+        "reason": "About admin control over who can use M365 Copilot, a different capability.",
+        "at": "2026-12-31T00:44:10.389Z"
       }
     },
     "573371": {

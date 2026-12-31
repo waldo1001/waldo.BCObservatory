@@ -6,13 +6,13 @@
   "systems_joined": [
     "inventory"
   ],
-  "summary": "Order tracking action messages in item tracking are now calculated once per change instead of repeatedly, eliminating performance degradation when assigning tracking numbers to order-tracked source lines.",
+  "summary": "Reservation Engine Mgt. now recalculates order tracking action messages once, after all reservation entries of an item tracking change are modified, instead of after each entry. This removes the repeated work that made assigning lots or serial numbers to heavily order-tracked lines slow and lock Action Message Entry; final action messages are unchanged.",
   "key_points": [
-    "Action messages for surplus entries are recalculated once at the end of all modifications, not after each entry",
-    "Performance improves from quadratic to linear when handling many order-tracked entries",
-    "Final action message results remain identical to previous behavior",
-    "Callers like Assemble-to-Order and Copy Document benefit from the optimization without interface changes",
-    "No procedure signatures or events modified"
+    "Action messages for collected surplus entries are recalculated once at the end of AddItemTrackingToTempRecSet",
+    "Removes work that grew with the square of the number of order tracking entries for a single tracking change",
+    "Final Action Message Entries match the previous result; intermediate ones are no longer written",
+    "Assemble-to-Order and Copy Document callers benefit with no signature or event changes",
+    "Closing Item Tracking Lines with many separate lines improves about 2x but is not made linear"
   ],
   "change_kind": "performance",
   "behavior_change": false,

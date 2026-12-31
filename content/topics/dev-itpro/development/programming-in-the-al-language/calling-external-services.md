@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: eead9e120b94f7d5b45a58b449ef229542f62f87c6394cb33d7c415a93f0762e
@@ -113,6 +113,7 @@ links:
     - change/bcapps/12140
     - change/bcapps/12557
     - change/bcapps/12755
+    - change/bcapps/15682
     - change/bcapps/5833
     - change/bcapps/8499
     - change/bcapps/9744
@@ -177,6 +178,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12140 [Email - SMTP Connector] Fix OAuth Base64URL token parsing](../../../../changes/bcapps/12140.md) (code change): "OAuth2 SMTP authentication now correctly decodes Base64URL tokens"
 - [#12557 Implement first-party app authentication for Microsoft Fabric Export](../../../../changes/bcapps/12557.md) (code change): "first-party app authentication to the Microsoft Fabric Mirroring export"
 - [#12755 Flow Service Management: use native HttpClient instead of Web Request Helper](../../../../changes/bcapps/12755.md) (code change): "Flow Service Management.GetEnvironments now calls the endpoint through native AL HttpClient"
+- [#15682 Harden XML URL resolution: opt-in default credentials](../../../../changes/bcapps/15682.md) (code change): "New SetUseDefaultCredentials method lets on-premises callers enable Windows authentication"
 - [#5833 Add Microsoft Graph API Support to SharePoint Connector](../../../../changes/bcapps/5833.md) (code change): "SharePoint Connector now supports Microsoft Graph API as an alternative to REST API"
 - [#8499 Adding `IsVerifiedDomain` to the `AzureADTenant` module](../../../../changes/bcapps/8499.md) (code change): "checks whether a domain is among the tenant's verified domains"
 - [#9744 [Email - Outlook REST API] Skip attachments without contentBytes in RetrieveEmails](../../../../changes/bcapps/9744.md) (code change): "Attachments without contentBytes (item and reference attachments) are now skipped"

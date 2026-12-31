@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:57:09.736Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -116,7 +116,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#2382 Fix dependency artifact pattern for branch names with glob-special characters](../../../../changes/al-go/2382.md) (code change): "dependency artifact downloads failed silently when branch names contained special characters"
 - [#2451 Add missing settings to JSON schema](../../../../changes/al-go/2451.md) (code change): "AL-Go settings JSON schema now defines settings that were documented"
 - [#2460 Fix non-ASCII characters in generated release notes](../../../../changes/al-go/2460.md) (code change): "Release notes generation now preserves non-ASCII characters like umlauts"
-- [Dynamics 365 Business Central: using AL MCP Server from GitHub Copilot CLI.](../../../../posts/demiliani-com/13882.md) (community post): "AL MCP Server exposes AL development tools through the Model Context Protocol"
+- [Dynamics 365 Business Central: using AL MCP Server from GitHub Copilot CLI.](../../../../posts/demiliani-com/13882.md) (community post): "Install via dotnet tool install global microsoft.dynamics.businesscentral.development.tools"
 - [Docs: What’s new in BC 28 for developers](../../../../posts/nataliekarolak-com/3995.md) (community post): "MCP tooling grows, including an Admin Center API MCP server usable from VS Code"
 - [Microsoft Ships an AL MCP Server. So Why Did I Build My Own?](../../../../posts/sshadows-dk/https-sshadows-dk-blog-bc-toolbox-vs-microsoft-mcp--e9364890ee.md) (community post): "Microsoft's AL MCP Server covers the writing half build, compile, publish, symbols"
 - [What's New: Smarter Pipelines (2025 release wave 2)](../../../../videos/4mD9R50V134.md) (video): "AL command line tool via dotnet tools"

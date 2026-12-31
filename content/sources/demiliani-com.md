@@ -2,7 +2,7 @@
 id: source/demiliani-com
 type: source
 title: Stefano Demiliani
-summary: "Stefano Demiliani (MVP): 110 posts in the knowledge base, 2025-04-07 to 2026-12-28, mostly about development, platform, integration."
+summary: "Stefano Demiliani (MVP): 111 posts in the knowledge base, 2025-04-07 to 2026-12-30, mostly about development, platform, integration."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-29T00:12:47.156Z"
+  at: "2026-12-31T00:12:02.809Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 4663dbf14ddd4aa6dca9fb7de15cdddc960f6830aba4cccd66017b3fad8e3f5b
+  input_hash: 35c2c134fb4d1185f0fd47d645a9cbdbf3f73fea3cfe7ea4bf6b747beb75c0ab
 evidence:
   - kind: blog
     url: https://demiliani.com
@@ -143,6 +143,7 @@ links:
     - post/demiliani-com/17940
     - post/demiliani-com/17959
     - post/demiliani-com/17979
+    - post/demiliani-com/18005
   guidelines: []
 source_id: demiliani-com
 kind: blog
@@ -150,24 +151,24 @@ url: https://demiliani.com
 author: Stefano Demiliani
 mvp: true
 full_text: false
-item_count: 110
+item_count: 111
 footprint:
   systems:
     - id: development
       weight: 85
     - id: platform
-      weight: 83
+      weight: 84
     - id: integration
-      weight: 81
+      weight: 82
     - id: copilot
-      weight: 58
+      weight: 60
     - id: administration
       weight: 53
     - id: purchasing
       weight: 3
   topics:
     - id: security
-      weight: 15
+      weight: 16
     - id: performance
       weight: 13
     - id: al development
@@ -213,12 +214,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2025-04-07"
-last_item: "2026-12-28"
+last_item: "2026-12-30"
 ---
 
 # Stefano Demiliani
 
-> Stefano Demiliani (MVP): 110 posts in the knowledge base, 2025-04-07 to 2026-12-28, mostly about development, platform, integration.
+> Stefano Demiliani (MVP): 111 posts in the knowledge base, 2025-04-07 to 2026-12-30, mostly about development, platform, integration.
 
 [https://demiliani.com](https://demiliani.com) · blog · tier community
 
@@ -226,10 +227,10 @@ last_item: "2026-12-28"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (85) | security (15) | api API v2.0 (1) |
-| platform (83) | performance (13) | api Dynamics 365 Business Central connector (1) |
-| integration (81) | al development (11) | codeunit Agent (1) |
-| copilot (58) | ai agents (9) | codeunit AOAI Chat Completion Params (1) |
+| development (85) | security (16) | api API v2.0 (1) |
+| platform (84) | performance (13) | api Dynamics 365 Business Central connector (1) |
+| integration (82) | al development (11) | codeunit Agent (1) |
+| copilot (60) | ai agents (9) | codeunit AOAI Chat Completion Params (1) |
 | administration (53) | agents (8) | codeunit AOAI Chat Messages (1) |
 | purchasing (3) | azure logic apps (7) | codeunit AOAI Operation Response (1) |
 |  | on-premises (7) | codeunit AOAI Token (1) |
@@ -249,10 +250,11 @@ Items per quarter, oldest first:
 - 2026-Q1: ************* 13
 - 2026-Q2: ************* 13
 - 2026-Q3: ***************** 17
-- 2026-Q4: *********************** 23
+- 2026-Q4: ************************ 24
 
 ## Most recent
 
+- [What a year of AI projects taught me.](../posts/demiliani-com/18005.md) (2026-12-30)
 - [Model routing for LLMs with Azure OpenAI.](../posts/demiliani-com/17979.md) (2026-12-28)
 - [Copilot in Dynamics 365 Business Central: no more an halfway experience.](../posts/demiliani-com/17959.md) (2026-12-25)
 - [Copilots & Agents for BC #9: The conference is over. The learning isn’t.](../posts/demiliani-com/17940.md) (2026-12-23)
@@ -272,6 +274,5 @@ Items per quarter, oldest first:
 - [Dynamics 365 Business Central: matching Production database configuration for Sandboxes.](../posts/demiliani-com/17552.md) (2026-10-26)
 - [Dynamics 365 Business Central: introducing the new “Recent Record” virtual table](../posts/demiliani-com/17538.md) (2026-10-23)
 - [Copilots and agents for Dynamics 365 Business Central: our new book is out!](../posts/demiliani-com/17529.md) (2026-10-23)
-- [Me @ Directions EMEA 2026](../posts/demiliani-com/17508.md) (2026-10-21)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

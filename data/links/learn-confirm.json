@@ -9443,6 +9443,21 @@
         }
       ]
     },
+    "change/bcapps/13267": {
+      "kind": "change",
+      "hash": "7383d6aec776229a5f30ff88f1a266919980a555b073b7aaa379549d71d501ac",
+      "at": "2026-12-31T00:45:32.522Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/qms-purchase-receipt-testing-simple",
+          "reason": "Documents creating quality inspections from item tracking, relevant to Codeunit 20404 Qlty. Inspection - Create"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/contoso-coffee/manufacturing/create-new-routing",
+          "reason": "Documents creating production routing, relevant to Page 99000765 Routing Lines"
+        }
+      ]
+    },
     "change/bcapps/13272": {
       "kind": "change",
       "hash": "662b38bb038b9a64c2bd657b1e37e8e4f0f9a887d9a676600032e205782c5854",
@@ -14315,6 +14330,17 @@
         }
       ]
     },
+    "change/bcapps/15102": {
+      "kind": "change",
+      "hash": "9d58eb31cfb121d355ee4092d8a094c143534070fd0ff955c018d9d04b3a5799",
+      "at": "2026-12-31T00:45:32.522Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-how-reverse-journal-posting",
+          "reason": "Documents undo receipt functionality using reversing entries, relevant to Codeunit 5813 Undo Purchase Receipt Line"
+        }
+      ]
+    },
     "change/bcapps/15105": {
       "kind": "change",
       "hash": "b42f4ab77e97980fc1c3a517dc341672a5a6520a54c35086e6e5edbae32fc42c",
@@ -14617,6 +14643,17 @@
         }
       ]
     },
+    "change/bcapps/15234": {
+      "kind": "change",
+      "hash": "7b151349ef40ce15ce2fd8b72e7a826883c1661be2ce2c986d9f93634e8878c4",
+      "at": "2026-12-31T00:45:32.522Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-reservation-order-tracking-and-action-messaging",
+          "reason": "Documents reservation, order tracking, and action messaging system design principles"
+        }
+      ]
+    },
     "change/bcapps/15235": {
       "kind": "change",
       "hash": "302346ce19a34763bc90122badc7b4617070d2af2e8b6a9f3f1f3f2d4b041632",
@@ -14682,6 +14719,17 @@
         }
       ]
     },
+    "change/bcapps/15298": {
+      "kind": "change",
+      "hash": "d9cfcb2b5dd7d57682eb347d5f7af313bdbad91908c65cca2e80333b34010276",
+      "at": "2026-12-31T00:45:32.522Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/sales-how-setup-document-send-profiles",
+          "reason": "Documents document sending profiles for sales documents, relevant to Codeunit 452 Report Distribution Management"
+        }
+      ]
+    },
     "change/bcapps/15300": {
       "kind": "change",
       "hash": "8f306b03c744b30390af6c82894fd75c121805bb0ffea3fa9a57f7e3f4c3169a",
@@ -14727,6 +14775,21 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/inventory-how-setup-general",
           "reason": "Inventory Setup configures concurrent posting features that affect concurrent inventory transaction posting"
+        }
+      ]
+    },
+    "change/bcapps/15330": {
+      "kind": "change",
+      "hash": "1017b27c288e162186039f8974ef88fa74eb46e63a08fc2aae25195cefb7313d",
+      "at": "2026-12-31T00:45:32.522Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-wip-transfers",
+          "reason": "Documents WIP item transfers between subcontractors, core to subcontracting data migration"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-create-production-orders",
+          "reason": "Documents production order creation, relevant to production order handling in migration"
         }
       ]
     },
@@ -15298,6 +15361,17 @@
         }
       ]
     },
+    "change/bcapps/15597": {
+      "kind": "change",
+      "hash": "db1c5b80b7e03f8d07bef34be7a2f1a46a7292e45baf5bdbec29611d849ce5a1",
+      "at": "2026-12-31T00:45:32.522Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/bi-design-financial-reports",
+          "reason": "Documents designing financial reports with row definitions and cell calculations"
+        }
+      ]
+    },
     "change/bcapps/15600": {
       "kind": "change",
       "hash": "163a843c5f3e8dc5d34a377b9218bb598a3db91ce4a16a4600c2b4b76a5478ce",
@@ -15306,6 +15380,17 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/sales-how-process-sales-returns-cancellations",
           "reason": "Documents processing sales returns and credit memos for refunds, relevant to refund processing with retry logic."
+        }
+      ]
+    },
+    "change/bcapps/15622": {
+      "kind": "change",
+      "hash": "a35723c55213fc8e66ce12a2adfa3d77c0060abfe50723e7ce48bff3934e9abb",
+      "at": "2026-12-31T00:45:32.522Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-register-consumption-and-output",
+          "reason": "Documents production journal for recording consumption and output, relevant to Production Journal page"
         }
       ]
     },
@@ -15372,6 +15457,28 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-table-field-text-search",
           "reason": "Documents optimized text search on table fields in Business Central setup."
+        }
+      ]
+    },
+    "change/bcapps/15675": {
+      "kind": "change",
+      "hash": "52759c81e066165c16b9f2e97f8f566508439265268d5443f002d166fb9143bd",
+      "at": "2026-12-31T00:45:32.522Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/sales-order-agent-item-availability",
+          "reason": "Documents item availability in Sales Order Agent for checking stock during order creation"
+        }
+      ]
+    },
+    "change/bcapps/15682": {
+      "kind": "change",
+      "hash": "2be61d9d91c8c6f5629ad7283eef3b419289831a39e18811deee92bb4a3bc7d3",
+      "at": "2026-12-31T00:45:31.079Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-restapi-overview",
+          "reason": "Documents HTTP and XML API data types including XML handling classes used by XML Buffer Writer."
         }
       ]
     },
@@ -15495,6 +15602,17 @@
         }
       ]
     },
+    "change/bcapps/15749": {
+      "kind": "change",
+      "hash": "31eadc05c467bd568a93aa31ddf106ee7505bbe7e208a3704d73a76df24b3c1f",
+      "at": "2026-12-31T00:45:31.079Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-about-finished-production-order-costs",
+          "reason": "Documents WIP cleanup when finished production orders are reopened and cost adjustments."
+        }
+      ]
+    },
     "change/bcapps/15788": {
       "kind": "change",
       "hash": "658d89960d585dcce2deed81ea126a0dba6b6db48d3546607ca1dceebfe02c8e",
@@ -15529,6 +15647,87 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/India/GST-Advance-Normal-Payment-and-Purchase-Invoice-Goods-Application",
           "reason": "GST on purchase invoices under India's rules, covering RCM self-invoices and IRN e-invoicing requirements."
+        }
+      ]
+    },
+    "change/bcapps/15868": {
+      "kind": "change",
+      "hash": "b040ddc007c31bc3d81a0433b8c3c5b9190ec3c58c568fa408d9fae8b32e28bb",
+      "at": "2026-12-31T00:45:31.079Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/webservices/authenticate-web-services-using-oauth",
+          "reason": "Documents OAuth 2.0 authentication for Business Central services including token management."
+        }
+      ]
+    },
+    "change/bcapps/15883": {
+      "kind": "change",
+      "hash": "2f6d3c46dde8ed871da64b4042788c0b62f41715a13ff9a45f4cdf2810655c1c",
+      "at": "2026-12-31T00:45:31.079Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/sales-how-to-create-blanket-sales-orders",
+          "reason": "Documents blanket purchase orders and the Make Order conversion process with approval workflows."
+        }
+      ]
+    },
+    "change/bcapps/15884": {
+      "kind": "change",
+      "hash": "d690faa4ae68ceab468ab05062cc2a0b8b8da6c81b6f0ad2fe0e9c0a479cb63a",
+      "at": "2026-12-31T00:45:31.079Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/webservices/authenticate-web-services-using-oauth",
+          "reason": "Documents OAuth 2.0 authentication for Business Central services including token management."
+        }
+      ]
+    },
+    "change/bcapps/15888": {
+      "kind": "change",
+      "hash": "722a3496797d51dc77f2e3a5825ed383042a09508e9bf99071dc7fcacf8eebd9",
+      "at": "2026-12-31T00:45:31.079Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-setup-configurator",
+          "reason": "Documents subcontracting setup and price management for purchase provision wizard and routing lines."
+        }
+      ]
+    },
+    "change/bcapps/15922": {
+      "kind": "change",
+      "hash": "0603cd17f62d8e34106d68bc8b240cb63a835081e0f4f4f7bd22e58fd4f81f97",
+      "at": "2026-12-31T00:45:31.079Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/sales-order-agent",
+          "reason": "Documents Sales Order Agent creation and automation of sales order handling."
+        }
+      ]
+    },
+    "change/bcapps/15923": {
+      "kind": "change",
+      "hash": "366f11d5584aef26b9bd15567cfd473db7fc1aaad68bb68fbcad5277a13aa29f",
+      "at": "2026-12-31T00:45:31.079Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-1307",
+          "reason": "Documents Standard Sales Credit Memo report rendering for posted credit memos."
+        }
+      ]
+    },
+    "change/bcapps/15925": {
+      "kind": "change",
+      "hash": "ecbaceb76201413ecd2bb4dff9ab18c933a96d7ff3941e4314363263e4aba79b",
+      "at": "2026-12-31T00:45:31.711Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/onboarding-experiences",
+          "reason": "Checklist setup and onboarding experiences framework for guided customer learning"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/qms-setup",
+          "reason": "Quality Management setup configuration including checklist completion tracking"
         }
       ]
     },
@@ -21537,6 +21736,17 @@
         }
       ]
     },
+    "object/codeunit/1140": {
+      "kind": "object",
+      "hash": "844dcd1eca7d6346f160ca27fc14b72b3cb4bc232ccf01329fdf91ea595c6e68",
+      "at": "2026-12-31T00:45:31.711Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/webservices/authenticate-web-services-using-oauth",
+          "reason": "OAuth 2.0 authentication for Business Central web services using codeunit implementation"
+        }
+      ]
+    },
     "object/codeunit/11400-nl": {
       "kind": "object",
       "hash": "6a209d305eb89ed996febdcf89ab692c9e25048125b5f555e1e4185c35138f34",
@@ -21859,6 +22069,17 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/finance-collect-payments-with-sepa-direct-debit",
           "reason": "SEPA Direct Debit check codeunit validates collection entries and customer mandates for SEPA payments."
+        }
+      ]
+    },
+    "object/codeunit/1235": {
+      "kind": "object",
+      "hash": "cdd596a469e097c7ce4832aa8f6fb910db6d57c15ef0368bf59640f84fb0d43b",
+      "at": "2026-12-31T00:45:31.711Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-using-namespaces-with-xmlports",
+          "reason": "XML namespace handling for importing/exporting XML data with element conflicts"
         }
       ]
     },
@@ -25017,14 +25238,9 @@
     },
     "object/codeunit/20547": {
       "kind": "object",
-      "hash": "f57f337c538edb04353624f0668fc87f0ef9da67f6b24032be3252aeb5dbb5a2",
-      "at": "2026-11-30T14:57:45.782Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/India/Subcontracting-Transactions",
-          "reason": "Processes transfer orders for subcontracting order creation and material delivery workflows."
-        }
-      ]
+      "hash": "2675536262284d338d446f72c5988aa948409f442895b5ab25f76338e138199f",
+      "at": "2026-12-31T00:45:31.711Z",
+      "picks": []
     },
     "object/codeunit/20548": {
       "kind": "object",
@@ -25039,12 +25255,12 @@
     },
     "object/codeunit/20549": {
       "kind": "object",
-      "hash": "3d39c5949edb56d86b489dec2d00d299f43ca31ffb92b01317a63bf51da5a35e",
-      "at": "2026-11-30T14:57:45.782Z",
+      "hash": "8e889e87a0e7f2f76c5dcbba8fd372aadd6ec3442a9e471eb6fa5fe0f26271c3",
+      "at": "2026-12-31T00:45:31.711Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/production-how-to-subcontract-manufacturing",
-          "reason": "Changes production order status during subcontracting operations lifecycle management."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-order",
+          "reason": "Production order status changes within subcontracting workflows and operations"
         }
       ]
     },
@@ -25072,23 +25288,27 @@
     },
     "object/codeunit/20557": {
       "kind": "object",
-      "hash": "d83433824f4105741aa0bb047ddf02f8778670e365a889d16c71773a9d4f5088",
-      "at": "2026-12-01T01:06:28.904Z",
+      "hash": "95be5451c7c46577c67bffc0672235792ae15c2d4a9d6576ad7c3583a414d41d",
+      "at": "2026-12-31T00:45:31.711Z",
       "picks": [
         {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-order",
+          "reason": "Purchase order creation from production orders for outsourced manufacturing operations"
+        },
+        {
           "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-prices",
-          "reason": "Documents setting up and managing subcontractor prices for work centers and task codes."
+          "reason": "Subcontractor pricing and work center assignment for purchase order creation"
         }
       ]
     },
     "object/codeunit/20558": {
       "kind": "object",
-      "hash": "96695ee484ae7aa33fc52447dbce10b2e40e9e181b5afe9716bc865fba1344b5",
-      "at": "2026-10-28T10:52:30.799Z",
+      "hash": "1d8f5847c0fe98259aa2bcb6fc1b65141051b8f9cde9cc23984adbcd9d4f5749",
+      "at": "2026-12-31T00:45:31.711Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/India/Subcontracting-Transactions",
-          "reason": "Manages subcontracting worksheet used to generate orders and handle material delivery."
+          "reason": "Subcontracting worksheet handling for order creation and material management"
         }
       ]
     },
@@ -25144,12 +25364,12 @@
     },
     "object/codeunit/20564": {
       "kind": "object",
-      "hash": "584191998207a7b3221b21d5dcc6ad615e818176be16d3fdb4de1be8545bae9b",
-      "at": "2026-11-30T14:57:47.848Z",
+      "hash": "b06b2238a668df4aba5e8542b57e1017d3430a92fd73441f1da79165e924470d",
+      "at": "2026-12-31T00:45:31.711Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-wip-transfers",
-          "reason": "Finds WIP item ledger entries for transferring work-in-progress between subcontractors"
+          "reason": "WIP item ledger entry lookups for tracking semi-finished products between subcontractors"
         }
       ]
     },
@@ -25246,12 +25466,12 @@
     },
     "object/codeunit/20578": {
       "kind": "object",
-      "hash": "8dee5250c962b0e723760973fff4f09c14bcbcc55dc7889bb1f7668403d7836f",
-      "at": "2026-10-24T00:28:45.937Z",
+      "hash": "7e9cee8d7a94070156fcfbfbbfe005711545a8f35cfa155d1ebb675072fc9622",
+      "at": "2026-12-31T00:45:31.432Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-order",
-          "reason": "Attachment details management for subcontracting orders"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-setup",
+          "reason": "Documents setup of subcontracting including routing attachments related to attachment details."
         }
       ]
     },
@@ -25268,12 +25488,29 @@
     },
     "object/codeunit/20580": {
       "kind": "object",
-      "hash": "05eb8f21e342b4b8d8a4f908f7f791d7dc73336146a57cd134ff6b8c14059213",
-      "at": "2026-11-30T14:57:47.043Z",
+      "hash": "cb9f10d9df6f86e7c21d772cf52651d23ca6b6f9e3446f0b4372f773ee841a08",
+      "at": "2026-12-31T00:45:31.432Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/reports/report-107",
-          "reason": "Manages order summaries for subcontracting operations, similar to customer order summary reporting."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-order",
+          "reason": "Documents ordering subcontracting and managing subcontracted work operations and summaries."
+        }
+      ]
+    },
+    "object/codeunit/20581": {
+      "kind": "object",
+      "hash": "2e0a3a2982fe1fe4ef67bd0c284ff5a8be86373aef22ebddc95f8e9c889948ca",
+      "at": "2026-12-31T00:45:31.432Z",
+      "picks": []
+    },
+    "object/codeunit/20582": {
+      "kind": "object",
+      "hash": "890bac25e69d32c18d292638078b01bc4ac42152324b3960cefb942add916d0e",
+      "at": "2026-12-31T00:45:31.432Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/subcontract-components",
+          "reason": "Documents managing components in subcontracting including component flush and preservation."
         }
       ]
     },
@@ -25301,9 +25538,14 @@
     },
     "object/codeunit/2114": {
       "kind": "object",
-      "hash": "f476aa0423fb738083b54a4e3219b62cf774935d8369cff3df3cfb45d946f3af",
-      "at": "2026-11-30T14:57:47.043Z",
-      "picks": []
+      "hash": "778adae2a4eba41000a48055b26906ba4d635aa2cf50ef9629ef1df0cdf2c695",
+      "at": "2026-12-31T00:45:31.432Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/check-purchase-amounts",
+          "reason": "Documents amount validation on purchase invoices which codeunit handles via VAT calculation events."
+        }
+      ]
     },
     "object/codeunit/22200": {
       "kind": "object",
@@ -25335,9 +25577,14 @@
     },
     "object/codeunit/2300": {
       "kind": "object",
-      "hash": "05998fc4123f87c7320691166396a30540be35d51517810ec5be8b9592939391",
-      "at": "2026-11-30T14:57:48.479Z",
-      "picks": []
+      "hash": "bafef7ec49b4985faa4a0acd5b7cd8f0955b8ead58527b5be82434a0cb8a6dca",
+      "at": "2026-12-31T00:45:31.432Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/upgrade-unmodified-application-to-v24",
+          "reason": "Documents version upgrade procedures where license state management is a critical step."
+        }
+      ]
     },
     "object/codeunit/231": {
       "kind": "object",
@@ -25356,12 +25603,12 @@
     },
     "object/codeunit/2362": {
       "kind": "object",
-      "hash": "8a3bce7e3027a6fff4d83f28e3ba7dc7525d741e9c0f713b4a9649ad6288669c",
-      "at": "2026-10-24T00:28:48.909Z",
+      "hash": "45a2f471bf9b7ff0853a293e164c66aa9b43e6327aad9e8f6584c300e7b1a49b",
+      "at": "2026-12-31T00:45:31.432Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/webservices/dynamics-error-codes",
-          "reason": "Documents REST API error handling and troubleshooting of failed web service calls"
+          "reason": "Documents REST API error handling and troubleshooting which exception builder supports."
         }
       ]
     },
@@ -25439,12 +25686,12 @@
     },
     "object/codeunit/2501": {
       "kind": "object",
-      "hash": "11a96aaf82956cf885dcd813899579adf7d9a89d14f65ebbac5be82a2ec9a209",
-      "at": "2026-11-30T14:57:50.446Z",
+      "hash": "cf1e499e7c0470698610a041e58101874aef4a9aaaab2fbde5e53d324a4df2bf",
+      "at": "2026-12-31T00:45:31.432Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/admin-manage-appsource-apps",
-          "reason": "Documents Marketplace app discovery and management interface"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/app-maintain",
+          "reason": "Documents Marketplace app lifecycle and management including extension updates and versioning."
         }
       ]
     },
@@ -25482,12 +25729,12 @@
     },
     "object/codeunit/2580": {
       "kind": "object",
-      "hash": "bf1143fe914ddffcf59ac75652fc87c4427b76038edac7c7154c16c13e8731d4",
-      "at": "2026-11-30T14:57:50.446Z",
+      "hash": "3ab74acbd895e5d6cf8665293773d3665626519dc5d3862481ec8b650ec68ec6",
+      "at": "2026-12-31T00:45:31.359Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-setcurrentkey-setrange-setfilter-getrangemin-and-getrangemax-methods",
-          "reason": "Documents SetRange and SetFilter methods for filtering dimension-related records"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/types-of-events-for-extensibility",
+          "reason": "Documents event types including OnBefore/OnAfter events used in this codeunit's dimension correction logic."
         }
       ]
     },
@@ -25506,6 +25753,17 @@
         }
       ]
     },
+    "object/codeunit/2622": {
+      "kind": "object",
+      "hash": "04f62d0a6cc40050c784654a6b8d02b570ed7229d9822394985c3486f97c22f2",
+      "at": "2026-12-31T00:45:31.359Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/bi-use-statistical-accounts",
+          "reason": "Documents statistical accounts for analyzing non-transactional data, which this codeunit manages for financial reporting."
+        }
+      ]
+    },
     "object/codeunit/265": {
       "kind": "object",
       "hash": "d7e67c73d7282824a06288eaebc80387c04b1be7b4c35d676025babbb34434ce",
@@ -25519,9 +25777,14 @@
     },
     "object/codeunit/2674": {
       "kind": "object",
-      "hash": "7cfd3a09d00340521900466259d9ec57c101896557da9f99cf0f5446579e1a09",
-      "at": "2026-11-30T14:57:50.958Z",
-      "picks": []
+      "hash": "cae3b1492b09a8e04ab403bb3b99b1445633e5ffcf6da9409778525eea3f211e",
+      "at": "2026-12-31T00:45:31.359Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-powerbi-app-semantic-model",
+          "reason": "Documents Power BI Finance fact tables and dimensions that allocation accounts post to."
+        }
+      ]
     },
     "object/codeunit/2677": {
       "kind": "object",
@@ -25540,12 +25803,12 @@
     },
     "object/codeunit/2679": {
       "kind": "object",
-      "hash": "d87290471987efd2edc8749ec39d468bb013086f1daa04d85b71a12eb1a06d19",
-      "at": "2026-11-30T14:57:50.958Z",
+      "hash": "ab1562e67d0b0e614df141d0d47b1376d4a75b6737bd3f9f276e24216e178b06",
+      "at": "2026-12-31T00:45:31.359Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/how-to-set-up-validation-of-purchase-amounts",
-          "reason": "Purchase allocation account management relates to purchase document amount validation"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/purchasing-how-work-recurring-purchase-lines",
+          "reason": "Documents recurring purchase lines feature; codeunit manages allocation accounts in purchase documents."
         }
       ]
     },
@@ -25601,14 +25864,9 @@
     },
     "object/codeunit/29": {
       "kind": "object",
-      "hash": "6c8b32c7fdd943220175ccd2fdcff325135e48600572da47ecf3bf530609ea6c",
-      "at": "2026-10-28T10:52:31.049Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extension-errors-recommendations",
-          "reason": "Documents error message handling with recommendations using ErrorMessageFix interface."
-        }
-      ]
+      "hash": "f8f06a0c525c95958c487a7ada6dd27dac3c1b629f9d066e39a94c797755b7f2",
+      "at": "2026-12-31T00:45:31.359Z",
+      "picks": []
     },
     "object/codeunit/30101": {
       "kind": "object",
@@ -25623,23 +25881,34 @@
     },
     "object/codeunit/30103": {
       "kind": "object",
-      "hash": "1c71fb72b4c45bbba9e3cf1e54f9e957bb1f9c54567b3037abc942baedf82ae6",
-      "at": "2026-11-30T14:57:50.958Z",
+      "hash": "1a895bcb28f94b9f2b4f7c530d9667709ef8f04bce39578fa25f51e06b2aaa60",
+      "at": "2026-12-31T00:45:31.359Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/integration-overview",
-          "reason": "Shopify communication management relates to Business Central and Shopify integration scenarios"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify",
+          "reason": "Documents extending Shopify integration with codeunits; this codeunit handles Shopify communication."
         }
       ]
     },
     "object/codeunit/30104": {
       "kind": "object",
-      "hash": "6c56d43c3c5cb08e954e7b3b96f8b6a73acf901ddc916247e2b3a0d84dd47b57",
-      "at": "2026-11-30T14:57:50.958Z",
+      "hash": "7d090afcc8c0f2be3d3dcf03d8393edd3ecc3dad937698a039d6cc929cde88d2",
+      "at": "2026-12-31T00:45:31.359Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/integration-overview",
-          "reason": "Shopify filter management relates to Business Central and Shopify integration"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify",
+          "reason": "Documents Shopify integration extensibility; this codeunit implements filtering logic for Shopify data."
+        }
+      ]
+    },
+    "object/codeunit/30105": {
+      "kind": "object",
+      "hash": "a9315323f65a3e40c048f3131d8df29735ecec2c56f369a51d6fc0b65d8d9e57",
+      "at": "2026-12-31T00:45:31.359Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-faq",
+          "reason": "Documents Shopify API extensibility and public codeunits available for extending Shopify integration."
         }
       ]
     },

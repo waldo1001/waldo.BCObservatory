@@ -10,11 +10,11 @@
   ],
   "summary": "Italian Legacy Subcontracting migration now handles existing transactions and historical data with safeguards for WIP provenance, transfer documents, purchase archives, and production data preservation.",
   "key_points": [
-    "Extends migration across ledgers, transfer documents, purchase archives, production data, journals, pricing and planning",
-    "Adds durable WIP provenance tracking and consumer guards without reconstructing historical WIP balances",
-    "Preserves historical references and commercial values while rejecting unresolved active semantics",
-    "Includes lifecycle and copy propagation for subcontracted items",
-    "Strengthens positive continuity regression testing and fixes component stock handling"
+    "Extends typed migration and value verification across ledgers, transfer documents, purchase archives, production data, journals, pricing and planning",
+    "Adds durable WIP provenance, consumer guards and lifecycle and copy propagation without reconstructing historical WIP balances",
+    "Preserves historical references and commercial values and rejects unresolved active semantics instead of guessing",
+    "Rechecks prerequisites and source state within the disable transaction, including historical-only companies",
+    "Registers the migration test app in the IT build and country CI configuration"
   ],
   "change_kind": "feature",
   "behavior_change": true,

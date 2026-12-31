@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-30T00:58:24.599Z"
+  at: "2026-12-31T00:37:27.119Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 9f6566d3ddd461a54934f96fe602ccb83ba1af2e19b0814bef410a2bcbfdb1ef
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/e66d47897914ffa7838d0fb260bbecc9d082b45d/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAHistPurchaseLines.PageCust.al
+    url: https://github.com/microsoft/BCApps/blob/a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAHistPurchaseLines.PageCust.al
     title: src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAHistPurchaseLines.PageCust.al (releases/29.x)
     date: null
-    commit: e66d47897914ffa7838d0fb260bbecc9d082b45d
+    commit: a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46
     t: null
     quote: null
 links:
@@ -84,7 +84,7 @@ relations:
 
 > Page customization "PA Hist. Purchase Lines" in PayablesAgent (Microsoft.Agent.PayablesAgent). Introduced in BC29, still in BC30.
 
-PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at e66d4789](https://github.com/microsoft/BCApps/blob/e66d47897914ffa7838d0fb260bbecc9d082b45d/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAHistPurchaseLines.PageCust.al) · facts from BC29
+PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at a3a3c72e](https://github.com/microsoft/BCApps/blob/a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAHistPurchaseLines.PageCust.al) · facts from BC29
 
 ## Recent changes
 

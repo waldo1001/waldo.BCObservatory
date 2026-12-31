@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -100,7 +100,6 @@ links:
   posts:
     - post/aardvarklabs-blog/3214
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-07-al-eventlens-0-1-6-the-handler-lens-and-a-fix-that-needed-fixing--1510616044
-    - post/gerardorenteria-blog/11565
     - post/katson-com/5562
     - post/sshadows-dk/https-sshadows-dk-blog-your-tests-all-pass--ed8005b620
     - post/stefanmaron-com/https-stefanmaron-com-posts-al-runner-autonomous-agent-weekend--030ecee688
@@ -144,7 +143,7 @@ coverage:
   learn: 8
   code: 0
   video: 7
-  blog: 12
+  blog: 11
   guideline: 0
 bc_forms:
   - 149000
@@ -223,7 +222,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#292 Refactor review fixtures into article-local registrations](../../../../changes/bcquality/292.md) (code change): "Review fixtures can now be registered in article-local JSON files"
 - [Streamline AL Development Using Copilot Code Review](../../../../posts/aardvarklabs-blog/3214.md) (community post): "assist with AL code reviews by checking code against detailed standards"
 - [AL EventLens 0.1.6: the handler lens, and a fix that needed fixing](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-07-al-eventlens-0-1-6-the-handler-lens-and-a-fix-that-needed-fixing--1510616044.md) (community post): "Handler lens shows test usage counts above handler functions such as MessageHandler, ConfirmHandler and PageHandler"
-- [AL Language extension for Microsoft Dynamics 365 Business Central version 16.2.1869542 (New version)](../../../../posts/gerardorenteria-blog/11565.md) (community post): "Testing enhancements enable HTTP request mocking with TestHttpRequestPolicy"
 - [Copilots & Agents for BC #4: Trust, but Test](../../../../posts/katson-com/5562.md) (community post): "Testing copilots in Business Central requires a different approach than traditional AL code testing"
 - [Your Tests All Pass. I Have Bad News.](../../../../posts/sshadows-dk/https-sshadows-dk-blog-your-tests-all-pass--ed8005b620.md) (community post): "Mutation testing is a technique that validates test quality by intentionally breaking code"
 - [AL Runner: A Weekend of Autonomous Agents, a Windows Cross-Check, and 59% of Microsoft's Tests Passing](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-autonomous-agent-weekend--030ecee688.md) (community post): "Microsoft BaseApp tests now passes 59.2%, and a hang was traced"

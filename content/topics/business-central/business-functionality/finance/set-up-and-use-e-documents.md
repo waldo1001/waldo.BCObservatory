@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.018Z"
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -127,6 +127,7 @@ links:
     - change/bcapps/12651
     - change/bcapps/15582
     - change/bcapps/15806
+    - change/bcapps/15884
     - change/bcapps/9578
     - change/bcapps/9646
     - change/bcapps/9648
@@ -218,6 +219,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12651 [FR] Remove XML DOM Management usage from SEPA ISO20022 FR report](../../../../changes/bcapps/12651.md) (code change): "SEPA ISO20022 FR report now builds the pain.001.001.02"
 - [#15582 [MAIN] GST e-invoicing (IRN) not supported for RCM self-invoices (RCMDOM/RCMIMP)](../../../../changes/bcapps/15582.md) (code change): "purchase e-invoice JSON generation for eligible RCM self-invoices"
 - [#15806 [MAIN] GST e-invoicing (IRN) not supported for RCM self-invoices (RCMDOM/RCMIMP) Required by Notification 04/2026-CT from 1 Jan 2027](../../../../changes/bcapps/15806.md) (code change): "GST e-invoicing (IRN) now supports RCM self-invoices with response import, QR code display"
+- [#15884 Bug 666461: [29.x] [NO] Mask VAT token exchange responses in Activity Log](../../../../changes/bcapps/15884.md) (code change): "Electronic VAT submission for Norway are now masked in Activity Log"
 - [#9578 [E-Documents Core] - Enabling remittance advice export via E-Documents (payment journal + posted payments)](../../../../changes/bcapps/9578.md) (code change): "E-Documents now supports exporting remittance advice from payment journals and posted vendor payments"
 - [#9646 [Bug]: [DE] XRechnung/ZUGFeRD — no posting-time error when SELLER CONTACT (BG-6) source data is incomplete, producing non-compliant e-invoices](../../../../changes/bcapps/9646.md) (code change): "E-Document posting now validates that seller contact information"
 - [#9648 [master]-[BE] [PEPPOL] There is a problem between the totals on the invoice printout and the XML PEPPOL with Payment discount](../../../../changes/bcapps/9648.md) (code change): "Fixed discrepancy between invoice printout and PEPPOL XML totals"

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.768Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -308,14 +308,11 @@ links:
   videos:
     - video/iHgaNJucyvI
     - video/KQRT25igPTk
-    - video/RNR4wsFeedI
     - video/uxYuoJP-uH8
   posts:
     - post/aardvarklabs-blog/2523
-    - post/gerardorenteria-blog/15213
     - post/yzhums-com/66714
     - post/yzhums-com/69067
-    - post/yzhums-com/74599
     - post/yzhums-com/75960
   guidelines: []
 learn_toc_path:
@@ -328,8 +325,8 @@ children:
 coverage:
   learn: 30
   code: 65
-  video: 4
-  blog: 6
+  video: 3
+  blog: 4
   guideline: 0
 bc_forms:
   - 1
@@ -498,14 +495,11 @@ The subtopic Customize with extensions covers installing, uninstalling and manag
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Step-by-Step Guide to Page Customizations for Business Central in AL](../../../posts/aardvarklabs-blog/2523.md) (community post): "Page customizations in Business Central allow developers to tailor page layouts to specific user profiles"
-- [🧹 Cleaning and anonymizing copies in Business Central: environments, companies, and traceability](../../../posts/gerardorenteria-blog/15213.md) (community post): "automatically anonymizing sensitive data, marking copied companies, and adjusting settings"
 - [Dynamics 365 Business Central: How to add custom pages, reports, and queries to Role Explorer (Customizing Role Explorer)](../../../posts/yzhums-com/66714.md) (community post): "Enabling 'Show in Role Explorer' on a profile makes its role center content visible"
 - [Dynamics 365 Business Central Blog Series: Customize the Role Center](../../../posts/yzhums-com/69067.md) (community post): "AL Role Center customization, the error caused by OnAction triggers"
-- [Dynamics 365 Business Central: How to simply back up and transfer your workflows to another environment](../../../posts/yzhums-com/74599.md) (community post): "Export workflows as XML files from the Workflows page using the Export to File action"
 - [Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)](../../../posts/yzhums-com/75960.md) (community post): "clear all customized pages for a Business Central profile"
 - [What's new: Add existing table fields to pages (2023 release wave 2)](../../../videos/iHgaNJucyvI.md) (video): "Add existing table fields to pages; role customization; personalization; page design"
 - [Guidelines for Using the Welcome Banner](../../../videos/KQRT25igPTk.md) (video): "Welcome banner; User checklist; Evaluation and trial checklist"
-- [What's New: Boost Your Productivity with Business Central (2024 release wave 1)](../../../videos/RNR4wsFeedI.md) (video): "Modern action bar made mandatory; New date picker control; Multiple file uploads"
 - [Let's pass MB-820: Episode 19 - Extend ApplicationArea with custom areas](../../../videos/uxYuoJP-uH8.md) (video): "Application Area extension; Enable custom area function; Application area validation"
 
 ## Business Central pages and reports

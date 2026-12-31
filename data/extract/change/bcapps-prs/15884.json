@@ -7,13 +7,13 @@
     "administration",
     "finance"
   ],
-  "summary": "Token exchange responses in Electronic VAT submission for Norway are now masked in Activity Log to prevent storing sensitive content, while error messages are limited to HTTP status and reason.",
+  "summary": "Backport to 29.x: token exchange content for Norwegian electronic VAT submission is now masked in new Activity Log entries, and error messages are limited to HTTP status and reason. The response returned to the caller is preserved.",
   "key_points": [
-    "OAuth token exchange responses no longer logged in Activity Log",
-    "Error details sanitized to show only HTTP status and reason phrase",
+    "OAuth token exchange content is masked in new Activity Log entries",
+    "Error details sanitized to show only HTTP status and reason",
     "Caller receives full response unchanged",
-    "Affects new log entries only; historical logs remain unchanged",
-    "New regression tests verify masking and error sanitization"
+    "Historical log entries remain unchanged",
+    "New regression tests cover plain-text and JSON responses and JSON failures"
   ],
   "change_kind": "fix",
   "behavior_change": true,

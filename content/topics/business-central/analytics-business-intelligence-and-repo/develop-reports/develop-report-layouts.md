@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.993Z"
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -117,6 +117,7 @@ links:
   posts:
     - post/aardvarklabs-blog/2271
     - post/aardvarklabs-blog/3544
+    - post/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-may-24-30-2026--fa7b3b0afa
     - post/miljan-rs/698
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-76-barcode-fonts-in-rdl--2785e5dd8e
@@ -145,7 +146,7 @@ coverage:
   learn: 9
   code: 7
   video: 9
-  blog: 18
+  blog: 19
   guideline: 0
 bc_forms:
   - 9650
@@ -202,6 +203,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Understanding RDLC Reports in Business Central](../../../../posts/aardvarklabs-blog/2271.md) (community post): "RDLC reports use Report Definition Language Client to create self-hosted pixel-perfect printed reports"
 - [New Features for Report Lifecycle Management in Business Central 28.1](../../../../posts/aardvarklabs-blog/3544.md) (community post): "report layout lifecycle management with status tracking; Draft, Pending Approval, Approved, and Retired"
+- [Weekly Review: Business Central AL Development – May 24–30, 2026](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-may-24-30-2026--fa7b3b0afa.md) (community post): "BC 28.1 adds four layout status states to the Report Layouts page"
 - [Conditional Page Breaks in Word Layouts for Business Central Reports](../../../../posts/miljan-rs/698.md) (community post): "Conditional page breaks in Word layouts for Business Central Reports"
 - [Composite Layouts in Business Central 29.0: Brand One Report End to End](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4594837215872264619--a1f1a65db5.md) (community post): "composite layouts where branding is split into three separate parts"
 - [BC Friday Tips #76 Barcode Fonts in RDL Reports](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-76-barcode-fonts-in-rdl--2785e5dd8e.md) (community post): "Set FontFamily directly in RDL text boxes to render barcodes"

@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.017053000000000002
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-31T00:47:12.392Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the key point on conflicting per-tenant extensions says data export and RapidStart 'can preserve data'. The source lists data export and RapidStart as features but doesn't say what they're for. Preserving data is a reasonable reading, not a stated fact.",
+      "Minor: the key point on conflicting per-tenant extensions puts the steps in a different order from the source. The source says uninstall the conflicting extension, remove the conflicting elements, then reinstall. The meaning doesn't change."
+    ],
+    "input_hash": "fdc86717dd5ca9e8c768cbe0d0aca96bf428d46a6cdcb3258af2c368d24c9003",
+    "cost_usd": 0.046004
   }
 }

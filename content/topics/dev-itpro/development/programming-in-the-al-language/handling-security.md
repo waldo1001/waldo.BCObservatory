@@ -12,7 +12,7 @@ review:
   at: "2026-12-26T00:41:07.049Z"
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -200,6 +200,7 @@ links:
     - change/bcapps/10492
     - change/bcapps/11996
     - change/bcapps/12140
+    - change/bcapps/15682
     - change/bcapps/9360
     - change/bcapps/9717
     - change/bcapps/9838
@@ -270,6 +271,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10492 [SOA] Restrict direct deletion of contact overrides](../../../../changes/bcapps/10492.md) (code change): "Inherent delete permission removed from table to prevent unauthorized direct deletion"
 - [#11996 Restrict expense configuration maintenance to admins](../../../../changes/bcapps/11996.md) (code change): "Restrict configuration maintenance for expense management to administrators"
 - [#12140 [Email - SMTP Connector] Fix OAuth Base64URL token parsing](../../../../changes/bcapps/12140.md) (code change): "Base64URL tokens are converted to standard Base64 format before decoding"
+- [#15682 Harden XML URL resolution: opt-in default credentials](../../../../changes/bcapps/15682.md) (code change): "XML Buffer Writer no longer uses default Windows credentials by default"
 - [#9360 Harden SFTP Client module (security review phase 1)](../../../../changes/bcapps/9360.md) (code change): "MD5 host-key fingerprints are no longer supported; only SHA256 prefixes accepted"
 - [#9717 Fix internal admin losing SUPER during customized plan provisioning](../../../../changes/bcapps/9717.md) (code change): "Internal tenant administrators no longer lose SUPER permission set when their customized plan"
 - [#9838 Grant indirect read on Privacy Notice tables in Privacy Notice Impl.](../../../../changes/bcapps/9838.md) (code change): "The Privacy Notice Impl. codeunit now grants indirect read permission on Privacy Notice"
@@ -278,7 +280,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#92 Correct security and privacy knowledge guidance](../../../../changes/bcquality/92.md) (code change): "Security and privacy knowledge articles were corrected to align with current Business Central APIs"
 - [Securing Sensitive Data in Business Central AL using SecretText](../../../../posts/aardvarklabs-blog/2640.md) (community post): "SecretText is a data type in Business Central AL that protects sensitive values"
 - [How to Use Concealed Text Fields in Business Central AL](../../../../posts/aardvarklabs-blog/2827.md) (community post): "Concealed Text Fields mask sensitive data during input to prevent shoulder surfing"
-- [Dynamics 365 Business Central: locking down IsolatedStorage reads.](../../../../posts/demiliani-com/15914.md) (community post): "protecting sensitive data like secret keys, feature flags, and cached tokens"
+- [Dynamics 365 Business Central: locking down IsolatedStorage reads.](../../../../posts/demiliani-com/15914.md) (community post): "IsolatedStorage.Get now accepts an optional IsolationLevel parameter to control how the key row is locked"
 - [BC Friday Tips #37 Inherent Permissions](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-37-inherent-permissions--d71a425273.md) (community post): "Inherent Permissions in AL allow developers to grant temporary access"
 - [Graph API Email account types for D365 BC](../../../../posts/wingate365-com/https-blog-wingate365-com-2026-06-graph-api-email-account-types-for-d365-html--562e57de51.md) (community post): "Client Credentials app-only authentication eliminating per-user setup"
 - [Business Central 2025 wave 1 (BC26.1): New method to add SecretText values to JSON objects – WriteWithSecretsTo](../../../../posts/yzhums-com/64057.md) (community post): "WriteWithSecretsTo is a new method on the JsonObject type that adds SecretText values"

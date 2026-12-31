@@ -12,7 +12,7 @@ review:
   at: "2026-12-26T00:41:06.049Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -220,6 +220,7 @@ links:
     - post/bertverbeek-nl/1290
     - post/demiliani-com/13755
     - post/demiliani-com/17741
+    - post/demiliani-com/18005
     - post/katson-com/5614
     - post/kauffmann-nl/8436
     - post/yzhums-com/70502
@@ -250,7 +251,7 @@ coverage:
   learn: 23
   code: 0
   video: 8
-  blog: 12
+  blog: 13
   guideline: 0
 bc_forms: []
 member_hash: 2363f50364b2a6e5ec17552aa75d99987877fc7bce7ed791a7189963ccc729d0
@@ -331,6 +332,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Agents in Business Central – part 6 – The conclusion](../../../posts/bertverbeek-nl/1290.md) (community post): "Agents built directly in Business Central with those created in Copilot Studio"
 - [Dynamics 365 Business Central agents: announcing new updates.](../../../posts/demiliani-com/13755.md) (community post): "custom Business Central agents can be deployed to production environments"
 - [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../../posts/demiliani-com/17741.md) (community post): "AI agents in BC should solve measurable bottlenecks with clear success metrics"
+- [What a year of AI projects taught me.](../../../posts/demiliani-com/18005.md) (community post): "Implement agents with controlled autonomy that grows as results improve"
 - [Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It](../../../posts/katson-com/5614.md) (community post): "Custom agents in Business Central execute complex, reasoning-intensive tasks autonomously"
 - [Designing Agents for Business Central](../../../posts/kauffmann-nl/8436.md) (community post): "The Agent Design Experience in Business Central v27.4 is a sandbox tool"
 - [Business Central 2025 wave 2 (BC27.4): Envision and design AI agents in Business Central (Custom Agent)](../../../posts/yzhums-com/70502.md) (community post): "build custom AI agents that turn natural language goals into actions"

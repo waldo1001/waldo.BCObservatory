@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15883",
+  "input_hash": "134eaec4b7a9a4e7c250fe8095e0e460020038334a84b87a862a711ccf951031",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-31T00:46:24.268Z",
+  "issues": [
+    "Key point on codeunit 87 implied the sales gap is being addressed separately; the PR only says it is not changed here and needs its own fix",
+    "Missing side effect: blanket orders whose buy-from or pay-to vendor is pending approval are now also blocked"
+  ],
+  "applied": [
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025003,
+    "changes_in_call": 6
+  }
+}

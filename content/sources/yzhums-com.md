@@ -2,7 +2,7 @@
 id: source/yzhums-com
 type: source
 title: Dynamics 365 Lab - Yun Zhu
-summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 426 posts in the knowledge base, 2025-04-28 to 2026-12-24, mostly about development, administration, platform."
+summary: "Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 427 posts in the knowledge base, 2025-04-28 to 2026-12-30, mostly about development, administration, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-25T00:11:47.195Z"
+  at: "2026-12-31T00:12:02.809Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 6dbd0b2289718579e91c71b26474ef5190a2043dd7e24fb0571ae682fbeadeec
+  input_hash: cd87e315a3326e458325b30447a560cb532481449c70cb20cbc2495c078b0bc5
 evidence:
   - kind: blog
     url: https://yzhums.com
@@ -459,6 +459,7 @@ links:
     - post/yzhums-com/77996
     - post/yzhums-com/78009
     - post/yzhums-com/78063
+    - post/yzhums-com/78094
   guidelines: []
 source_id: yzhums-com
 kind: blog
@@ -466,24 +467,24 @@ url: https://yzhums.com
 author: Yun Zhu
 mvp: true
 full_text: false
-item_count: 426
+item_count: 427
 footprint:
   systems:
     - id: development
-      weight: 308
+      weight: 310
     - id: administration
       weight: 224
     - id: platform
-      weight: 210
+      weight: 211
     - id: sales
       weight: 95
-    - id: integration
-      weight: 80
     - id: reporting
+      weight: 81
+    - id: integration
       weight: 80
   topics:
     - id: al development
-      weight: 72
+      weight: 73
     - id: bc28
       weight: 27
     - id: customization
@@ -529,12 +530,12 @@ footprint:
       weight: 5
   features: []
 first_item: "2025-04-28"
-last_item: "2026-12-24"
+last_item: "2026-12-30"
 ---
 
 # Dynamics 365 Lab - Yun Zhu
 
-> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 426 posts in the knowledge base, 2025-04-28 to 2026-12-24, mostly about development, administration, platform.
+> Dynamics 365 Lab - Yun Zhu (Yun Zhu, MVP): 427 posts in the knowledge base, 2025-04-28 to 2026-12-30, mostly about development, administration, platform.
 
 [https://yzhums.com](https://yzhums.com) · blog · tier community
 
@@ -542,12 +543,12 @@ last_item: "2026-12-24"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| development (308) | al development (72) | table Customer (14) |
+| development (310) | al development (73) | table Customer (14) |
 | administration (224) | bc28 (27) | table Sales Header (12) |
-| platform (210) | customization (24) | page Customer Card (10) |
+| platform (211) | customization (24) | page Customer Card (10) |
 | sales (95) | bc27 (23) | page Item List (10) |
-| integration (80) | bc29 (23) | page Item Card (9) |
-| reporting (80) | release wave 2 (21) | page Customer List (8) |
+| reporting (81) | bc29 (23) | page Item Card (9) |
+| integration (80) | release wave 2 (21) | page Customer List (8) |
 |  | on-premises (19) | page Sales Order (8) |
 |  | admin center (18) | table Sales Line (7) |
 |  | al language (16) | codeunit Temp Blob (6) |
@@ -565,10 +566,11 @@ Items per quarter, oldest first:
 - 2026-Q1: **************************************** 68
 - 2026-Q2: **************************************** 54
 - 2026-Q3: **************************************** 71
-- 2026-Q4: **************************************** 56
+- 2026-Q4: **************************************** 57
 
 ## Most recent
 
+- [Blog Posts for 2026 (Dynamics 365 Lab)](../posts/yzhums-com/78094.md) (2026-12-30)
 - [My Dynamics 365 Community life in 2026](../posts/yzhums-com/78063.md) (2026-12-24)
 - [Dynamics 365 Business Central: How to export Item List to Excel with pictures (Using JavaScript Control Add-in and ExcelJS)](../posts/yzhums-com/78009.md) (2026-12-23)
 - [Dynamics 365 Business Central Blog Series: JavaScript Control Add-ins](../posts/yzhums-com/77996.md) (2026-12-22)
@@ -588,6 +590,5 @@ Items per quarter, oldest first:
 - [Dynamics 365 Business Central: How to add a new menu to the Role Center](../posts/yzhums-com/12967.md) (2026-12-01)
 - [Dynamics 365 Business Central Blog Series: Configuration Packages](../posts/yzhums-com/77109.md) (2026-11-30)
 - [Dynamics 365 Business Central: How to pad a string to a specified length with a character (GetPaddedString)](../posts/yzhums-com/77663.md) (2026-11-26)
-- [Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)](../posts/yzhums-com/75960.md) (2026-11-25)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

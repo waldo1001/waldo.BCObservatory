@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.020Z"
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -114,7 +114,6 @@ links:
     - post/gerardorenteria-blog/15051
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-79-change-log-deletion-on-one-field--e06c352acf
     - post/yzhums-com/63913
-    - post/yzhums-com/71047
     - post/yzhums-com/76760
   guidelines: []
   changes:
@@ -135,7 +134,7 @@ coverage:
   learn: 8
   code: 18
   video: 2
-  blog: 5
+  blog: 4
   guideline: 0
 bc_forms:
   - 107
@@ -215,7 +214,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [🔎 Change Log Blame View: View change history in a different way](../../../../posts/gerardorenteria-blog/15051.md) (community post): "Helps quickly identify which field changed, when it changed, and which user made the change"
 - [BC Friday Tips #79 Change Log Deletion on One Field](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-79-change-log-deletion-on-one-field--e06c352acf.md) (community post): "Enable deletion logging on only one field in the primary key"
 - [Dynamics 365 Business Central: How to easily check who created an environment, company and record and when](../../../../posts/yzhums-com/63913.md) (community post): "Every table has four system audit fields created and modified, at and by"
-- [Business Central 2026 release wave 1 (BC28): Show avatars for record creators and modifiers in lists (Created / Updated by) – Display data audit fields without customization](../../../../posts/yzhums-com/71047.md) (community post): "visual avatars in list pages to display which user or agent created or modified records"
 - [Dynamics 365 Business Central: How to import Change Log Setup (Table/Field) using Configuration Packages](../../../../posts/yzhums-com/76760.md) (community post): "change log records direct user changes to data in the tables"
 - [Use Retention Policies to Avoid Unnecessary Database Growth](../../../../videos/564XMP2IyLM.md) (video): "retention policies; database growth; data archiving; job queue; logging; automated deletion"
 - [What's New: Customer-Managed Encryption Key (2025 release wave 1)](../../../../videos/b-ixzwDS41c.md) (video): "customer-managed encryption; key vault; azure setup; data governance; privacy; security"

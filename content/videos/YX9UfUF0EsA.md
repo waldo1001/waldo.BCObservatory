@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:17:12.529Z"
   flags: []
 generated:
-  at: "2026-12-30T09:01:10.173Z"
+  at: "2026-12-31T00:44:12.629Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -102,7 +102,6 @@ links:
     - object/page/31
   features:
     - feature/573362
-    - feature/573370
   topics: []
   localizations: []
   videos: []
@@ -326,19 +325,15 @@ features:
     verified: false
     status_source: video
   - name: Permission policy enforcement
-    status: ga
+    status: unclear
     t: 1723
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573370"
+    status_source: video
   - name: Copilot access control via admin portal
-    status: ga
+    status: unclear
     t: 1773
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573370"
+    status_source: video
   - name: M365 admin portal configuration for Copilot
     status: unclear
     t: 1821
@@ -501,8 +496,8 @@ The session also covers the tools and agentic loop behind multi-step queries, pe
 | Cross-product capability within M365 Copilot | status not stated, demoed | [13:36](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=816s) |  |
 | Copilot license requirement for M365 Copilot in BC | status not stated | [27:43](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1663s) |  |
 | Limited BC-only access investigation | status not stated | [28:11](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1691s) |  |
-| Permission policy enforcement | generally available (roadmap [Manage agent permissions easier](../features/573370.md)) | [28:43](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1723s) |  |
-| Copilot access control via admin portal | generally available (roadmap [Manage agent permissions easier](../features/573370.md)), demoed | [29:33](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1773s) |  |
+| Permission policy enforcement | status not stated | [28:43](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1723s) |  |
+| Copilot access control via admin portal | status not stated, demoed | [29:33](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1773s) |  |
 | M365 admin portal configuration for Copilot | status not stated, demoed | [30:21](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1821s) |  |
 | Audit logs with Purview integration | status not stated | [31:11](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1871s) |  |
 | Read-only Copilot Chat | status not stated | [32:17](https://www.youtube.com/watch?v=YX9UfUF0EsA&t=1937s) |  |

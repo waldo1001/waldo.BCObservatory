@@ -12,7 +12,7 @@ review:
   at: "2026-12-26T00:41:09.092Z"
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -206,9 +206,6 @@ links:
   videos:
     - video/06vgkq2EXmA
     - video/7SSNcUMFtCw
-    - video/c91E6IykUnk
-    - video/FUtePZVZLKs
-    - video/GlY_e-jH0V0
     - video/lNASlydCidI
     - video/sv1utmneaXA
     - video/UgagVZVKCso
@@ -222,9 +219,9 @@ links:
     - post/aardvarklabs-blog/2759
     - post/aardvarklabs-blog/2965
     - post/demiliani-com/13611
+    - post/demiliani-com/17741
     - post/katson-com/5556
     - post/olofsimren-com/3605
-    - post/thinkaboutit-be/8170
   guidelines: []
   changes:
     - change/al-go/2402
@@ -246,7 +243,7 @@ children:
 coverage:
   learn: 24
   code: 0
-  video: 9
+  video: 6
   blog: 11
   guideline: 0
 bc_forms: []
@@ -317,14 +314,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Using CoPilot to Upgrade Service Notes for Invoices in Business Central AL](../../../posts/aardvarklabs-blog/2759.md) (community post): "automatically upgrade raw service technician notes into professional customer-facing text for invoices"
 - [Step-by-Step Guide to AI Campaigns in Business Central](../../../posts/aardvarklabs-blog/2965.md) (community post): "Uses two sequential AI agents: one for grounded search to find postal codes"
 - [From Chat Completions to Responses API: why Azure OpenAI’s new paradigm changes everything.](../../../posts/demiliani-com/13611.md) (community post): "Azure OpenAI's Responses API replaces Chat Completions as the recommended approach for new AI projects"
+- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../../posts/demiliani-com/17741.md) (community post): "tools used in each chapter Copilot Studio, the BC MCP server, the AI Development Toolkit"
 - [Copilots & Agents for BC #3: The Agenda Won’t Build Itself](../../../posts/katson-com/5556.md) (community post): "AI Development Toolkit provides direct access to tables and code"
 - [Copilot in Planning Worksheet](../../../posts/olofsimren-com/3605.md) (community post): "Copilot extension for Planning Worksheet analyzes multiple suggestions"
-- [Plan, Custom Agents, and Session Target: What Actually Changed in Copilot Chat](../../../posts/thinkaboutit-be/8170.md) (community post): "For AL work, Copilot or Local harnesses are recommended as they understand Business Central workspace context"
 - [Business Central Under the Hood episode 4: How we built Copilot Chat in Business Central](../../../videos/06vgkq2EXmA.md) (video): "prompt engineering; ai architecture; intent detection; data grounding"
 - [What's New: Business Central AI Resources (2025 release wave 1)](../../../videos/7SSNcUMFtCw.md) (video): "ai resources; copilot; azure openai; content safety; developer tools"
-- [Episode 519: The Last Frontier: Can AI Finally Conquer BC Report Layouts?](../../../videos/c91E6IykUnk.md) (video): "AI-assisted development; workflow consistency; al development; multi-agent workflows"
-- [AI consuming AI output. #businesscentral #bc #msdyn365bc](../../../videos/FUtePZVZLKs.md) (video): "AI consuming AI output; documentation generation; extension development"
-- [Urgency without Direction is a problem with AI. Use it with purpose.](../../../videos/GlY_e-jH0V0.md) (video): "Copilot adoption; ai usage; Copilot instructions; Copilot skills"
 - [What's New: Designing and Developing Generative AI Experiences for Your Apps (2023 Release Wave 2)](../../../videos/lNASlydCidI.md) (video): "Generative AI Developer Toolkit; Prompt Dialogue Page Type; System Actions for Generate"
 - [Introducing: Extending Copilot Chat with Your App's Documentation (2025 release wave 2)](../../../videos/sv1utmneaXA.md) (video): "Extending Copilot Chat with Your App's Documentation; app.json configuration"
 - [Business Central Partner Learnings from the Red Carpet Copilot Program](../../../videos/UgagVZVKCso.md) (video): "copilot development; prompt engineering; testing and validation"

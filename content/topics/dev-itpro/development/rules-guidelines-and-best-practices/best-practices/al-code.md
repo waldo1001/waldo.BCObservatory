@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -59,7 +59,6 @@ links:
   localizations: []
   videos: []
   posts:
-    - post/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-june-21-27-2026--a323467e2a
     - post/jeremyvyska-com/1449
     - post/nataliekarolak-com/3494
     - post/yzhums-com/20603
@@ -94,7 +93,7 @@ coverage:
   learn: 4
   code: 0
   video: 0
-  blog: 4
+  blog: 3
   guideline: 0
 bc_forms: []
 member_hash: ba956ebb86ef285878ddc0a53474259a24c07dfcd7d43b7bbd61833d0d693b78
@@ -153,7 +152,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#323 Remove the local Label example from mechanical suggested-code fixes](../../../../../changes/bcquality/323.md) (code change): "Remove the local Label example from mechanical suggested-code fixes"
 - [#65 Add data-modeling and appsource knowledge articles (MICROSOFT layer)](../../../../../changes/bcquality/65.md) (code change): "Seven remedial BCQuality knowledge articles added to the MICROSOFT layer covering data-modeling patterns, AppSource conventions, and styling best practices"
 - [#95 style-review: calibrate analyzer-redundant rules to info; keep correctness bugs out of style scope](../../../../../changes/bcquality/95.md) (code change): "al-style-review skill recalibrates analyzer-redundant rules to info severity and clarifies domain boundaries"
-- [Weekly Review: Business Central AL Development – June 21–27, 2026](../../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-june-21-27-2026--a323467e2a.md) (community post): "Moving older AL apps to namespaces improves object clarity, reduces naming friction"
 - [BC Code Intelligence: Your New VS Code AI Development Partner](../../../../../posts/jeremyvyska-com/1449.md) (community post): "BC-specific guidance from 14 specialized AI experts covering architecture, coding, debugging, testing, security"
 - [How to write good tooltips as a BC developer](../../../../../posts/nataliekarolak-com/3494.md) (community post): "following patterns like starting with Specifies"
 - [Dynamics 365 Business Central: 5 ways to check whether a string starts or ends with specific text in AL](../../../../../posts/yzhums-com/20603.md) (community post): "StartsWith() and EndsWith() are the recommended standard methods for simple"

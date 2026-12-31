@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-30T08:37:37.194Z"
+  at: "2026-12-31T00:12:02.809Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 9ac4704aaf3fd4174ba3aeb9c81a81de415d1e0dea116ac158f5ed930120fb0f
@@ -48,6 +48,7 @@ links:
     - feature/573313
     - feature/573314
     - feature/573315
+    - feature/573316
     - feature/573317
     - feature/573318
     - feature/573319
@@ -88,7 +89,6 @@ links:
     - feature/573363
     - feature/573364
     - feature/573366
-    - feature/573367
     - feature/573372
     - feature/573374
     - feature/573376
@@ -723,7 +723,7 @@ footprint:
       weight: 3
   features:
     - id: feature/573255
-      weight: 6
+      weight: 5
     - id: feature/578068
       weight: 5
     - id: feature/573362
@@ -789,7 +789,7 @@ Items per quarter, oldest first:
 
 ## Roadmap features it demonstrates
 
-- [AI-Driven Approvals](../features/573255.md): Expense Agent, in preview, GA 2026-12, 6 videos
+- [AI-Driven Approvals](../features/573255.md): Expense Agent, in preview, GA 2026-12, 5 videos
 - [Envision and design AI agents in Business Central](../features/578068.md): Copilot and agents, in preview, GA 2027-04, 5 videos
 - [Enable Microsoft Copilot chat experience](../features/573362.md): Copilot and agents, in preview, GA 2027-01, 4 videos
 - [Use AI resources for your Copilot extensions](../features/577820.md): Copilot and agents, in preview, GA 2027-04, 4 videos
@@ -833,6 +833,7 @@ Items per quarter, oldest first:
 - [Use system audit fields in analysis mode and in profiles](../features/573322.md): Reporting and data analysis, generally available, GA 2026-10, 2 videos
 - [Use withholding taxes (WHT) with employee transactions](../features/573308.md): Finance, in preview, GA 2027-01, 2 videos
 - [[US] Match Shopify tax lines to tax jurisdictions](../features/574128.md): Ecommerce, in preview, GA 2027-04, 1 video
+- [Administrators can turn SIFT indexes on/off](../features/573316.md): Governance and administration, generally available, GA 2026-10, 1 video
 - [AL developers can turn indexes on/off in AL code.](../features/573314.md): Development, generally available, GA 2026-10, 1 video
 - [Calculate and report VAT based on expense reports](../features/573262.md): Expense Agent, in preview, GA 2026-12, 1 video
 - [Calculate multiple excise duties per item](../features/573306.md): Finance, in preview, GA 2027-01, 1 video
@@ -859,7 +860,6 @@ Items per quarter, oldest first:
 - [Monitor usage of Open in Excel with telemetry](../features/573317.md): Governance and administration, generally available, GA 2026-10, 1 video
 - [More countries and languages](../features/573253.md): Expense Agent, in preview, GA 2026-10, 1 video
 - [Post direct transfer orders from warehouse-enabled locations](../features/573347.md): Supply Chain Management, generally available, GA 2026-10, 1 video
-- [Preview images directly in web client](../features/573367.md): User experience, generally available, GA 2026-10, 1 video
 - [Process Shopify order changes, exchanges, and refunds](../features/573343.md): Ecommerce, generally available, GA 2026-10, 1 video
 - [Reduce complexity of report datasets](../features/573321.md): Reporting and data analysis, generally available, GA 2026-10, 1 video
 - [Reduce manual work in quality tests and inspections](../features/573350.md): Supply Chain Management, generally available, GA 2026-10, 1 video

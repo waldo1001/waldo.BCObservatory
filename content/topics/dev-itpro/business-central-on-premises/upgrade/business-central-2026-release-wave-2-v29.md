@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -63,6 +63,8 @@ links:
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-10-october-2026-cumulative-updates-for-dynamics-365-business-central--a64e9af8be
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-11-november-2026-cumulative-updates-for-dynamics-365-business-central--702bed97e1
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4709432878034654173--026fc9bd1f
+    - post/yzhums-com/68861
+    - post/yzhums-com/70075
     - post/yzhums-com/76495
     - post/yzhums-com/77038
     - post/yzhums-com/77877
@@ -78,7 +80,7 @@ coverage:
   learn: 4
   code: 0
   video: 0
-  blog: 7
+  blog: 9
   guideline: 0
 bc_forms: []
 member_hash: bb19bc24266d3770671d62d35bcd52382bc7b9188b90751e4908b857e79e74cb
@@ -125,6 +127,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [October 2026 Cumulative Updates for Dynamics 365 Business Central](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-10-october-2026-cumulative-updates-for-dynamics-365-business-central--a64e9af8be.md) (community post): "October 2026 cumulative updates for Dynamics 365 Business Central are available"
 - [November 2026 Cumulative Updates for Dynamics 365 Business Central](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-11-november-2026-cumulative-updates-for-dynamics-365-business-central--702bed97e1.md) (community post): "Three cumulative updates released in November 2026 for different on-premises versions"
 - [How to Install Microsoft Dynamics 365 Business Central 29 On-Premises](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4709432878034654173--026fc9bd1f.md) (community post): "installation steps for deploying Microsoft Dynamics 365 Business Central 29 on-premises"
+- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (November, 2025)](../../../../posts/yzhums-com/68861.md) (community post): "BC27.1 is generally available; new SaaS customers get it automatically"
+- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (January, 2026)](../../../../posts/yzhums-com/70075.md) (community post): "BC27 update 27.3 uses platform 27.0.44534.0 in the cloud"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (October, 2026)](../../../../posts/yzhums-com/76495.md) (community post): "Cumulative Update October 2026 for Dynamics 365 Business Central release wave 2 version 29.0 is now available"
 - [Business Central 2026 release wave 2 (BC29): Custom Report Layouts are now deprecated and have been removed](../../../../posts/yzhums-com/77038.md) (community post): "Custom Report Layouts are now deprecated and have been removed"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2026)](../../../../posts/yzhums-com/77877.md) (community post): "December 2026 cumulative updates for Business Central: 29.2 (CU02, 2026 wave 2)"

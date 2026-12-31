@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:16:41.310Z"
   flags: []
 generated:
-  at: "2026-11-30T14:55:02.403Z"
+  at: "2026-12-31T00:44:12.629Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -86,7 +86,10 @@ links:
   objects:
     - object/page/6910
   features:
+    - feature/573253
+    - feature/573254
     - feature/573255
+    - feature/573261
     - feature/573265
   topics: []
   localizations: []
@@ -229,20 +232,24 @@ features:
     verified: false
     status_source: video
   - name: Mileage Expense Calculation
-    status: unclear
+    status: preview
     t: 473
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573254"
   - name: Per Diem Allowance Detection
     status: unclear
     t: 441
     verified: false
     status_source: video
   - name: Multi-Language Receipt Processing
-    status: unclear
+    status: preview
     t: 365
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573253"
   - name: Currency Conversion
     status: unclear
     t: 548
@@ -296,12 +303,10 @@ features:
     verified: false
     status_source: video
   - name: Model-First LLM Approach
-    status: preview
+    status: unclear
     t: 1178
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573255"
+    status_source: video
   - name: Offline Evaluation Methodology
     status: unclear
     t: 1421
@@ -480,10 +485,12 @@ features:
     verified: false
     status_source: video
   - name: Expense Report View and Adjustment
-    status: unclear
+    status: preview
     t: 3962
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573261"
   - name: Intelligent Reimbursement Classification
     status: unclear
     t: 4048
@@ -624,9 +631,9 @@ It then explains how the team built it. The team worked AI-first, with 99 percen
 |---|---|---|---|
 | Expense Agent | preview, demoed | [0:04](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=4s) | "we are already in public preview. Uh we are in US only. More regions will come next month" ([1:12:00](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=4320s)) |
 | Receipt Extraction via AI | status not stated, demoed | [4:43](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=283s) |  |
-| Mileage Expense Calculation | status not stated, demoed | [7:53](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=473s) |  |
+| Mileage Expense Calculation | preview (roadmap [Add date ranges and vehicle types in your mileage calculation](../features/573254.md)), demoed | [7:53](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=473s) |  |
 | Per Diem Allowance Detection | status not stated, demoed | [7:21](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=441s) |  |
-| Multi-Language Receipt Processing | status not stated, demoed | [6:05](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=365s) |  |
+| Multi-Language Receipt Processing | preview (roadmap [More countries and languages](../features/573253.md)), demoed | [6:05](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=365s) |  |
 | Currency Conversion | status not stated, demoed | [9:08](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=548s) |  |
 | Mobile Expense Submission | generally available (roadmap [Expense Agent mobile app](../features/573265.md)), demoed | [10:23](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=623s) |  |
 | Web App for Expense Entry | status not stated, demoed | [10:04](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=604s) |  |
@@ -637,7 +644,7 @@ It then explains how the team built it. The team worked AI-first, with 99 percen
 | AI-First Development Approach | status not stated | [17:10](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=1030s) |  |
 | Agentic Development with Code Generation | status not stated | [17:52](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=1072s) |  |
 | Unified Repository Architecture | status not stated | [18:53](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=1133s) |  |
-| Model-First LLM Approach | preview (roadmap [AI-Driven Approvals](../features/573255.md)) | [19:38](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=1178s) |  |
+| Model-First LLM Approach | status not stated | [19:38](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=1178s) |  |
 | Offline Evaluation Methodology | status not stated | [23:41](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=1421s) |  |
 | Online Evaluation with LLM Judge | status not stated | [23:55](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=1435s) |  |
 | Receipt Data Extraction and Categorization | status not stated, demoed | [24:26](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=1466s) |  |
@@ -673,7 +680,7 @@ It then explains how the team built it. The team worked AI-first, with 99 percen
 | Mileage Expense Configuration | status not stated | [1:04:19](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=3859s) |  |
 | Expense Agent Consumption Tracking | status not stated, demoed | [1:04:59](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=3899s) |  |
 | Expense Agent KPIs | status not stated, demoed | [1:05:23](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=3923s) |  |
-| Expense Report View and Adjustment | status not stated, demoed | [1:06:02](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=3962s) |  |
+| Expense Report View and Adjustment | preview (roadmap [Use Expense Manager role center](../features/573261.md)), demoed | [1:06:02](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=3962s) |  |
 | Intelligent Reimbursement Classification | status not stated, demoed | [1:07:28](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=4048s) |  |
 | Refundable Classification Tab | status not stated, demoed | [1:07:56](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=4076s) |  |
 | Billable Expense Line Marking | status not stated, demoed | [1:08:14](https://www.youtube.com/watch?v=cVfZoDwKYpI&t=4094s) |  |

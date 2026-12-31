@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -123,7 +123,6 @@ links:
     - post/thinkaboutit-be/7897
     - post/yzhums-com/64939
     - post/yzhums-com/69332
-    - post/yzhums-com/70075
     - post/yzhums-com/70491
   guidelines: []
   changes:
@@ -138,7 +137,7 @@ coverage:
   learn: 10
   code: 6
   video: 2
-  blog: 10
+  blog: 9
   guideline: 0
 bc_forms:
   - 9
@@ -255,7 +254,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [How Do I: Manage and Postpone BC Updates in the Admin Center](../../../posts/thinkaboutit-be/7897.md) (community post): "Configure notification recipients to get emails about new versions, schedules, failures, pauses"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (June, 2025)](../../../posts/yzhums-com/64939.md) (community post): "cloud SaaS and on-premises deployments, plus lifecycle information"
 - [Can Dynamics 365 Business Central Online (SaaS) be used in Mainland China? (Is BC accessible from Mainland China?)](../../../posts/yzhums-com/69332.md) (community post): "Business Central Online (SaaS) is not officially available for purchase in Mainland China"
-- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (January, 2026)](../../../posts/yzhums-com/70075.md) (community post): "BC27 update 27.3 uses platform 27.0.44534.0 in the cloud"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (February, 2026)](../../../posts/yzhums-com/70491.md) (community post): "Microsoft Dynamics 365 Business Central February 2026 cumulative updates are available for versions BC27, BC26, BC25, and BC24"
 - [What's New: Cloud for Sovereignty (2026 release wave 1)](../../../videos/n9HaH2dZUaU.md) (video): "cloud sovereignty; data protection; access controls; encryption; compliance"
 - [20261207 - Inside the Engine Room Demystifying Business Central Online Infrastructure](../../../videos/qTZ3g75n9lk.md) (video): "cloud infrastructure; azure regions; data centers; availability zones; security"

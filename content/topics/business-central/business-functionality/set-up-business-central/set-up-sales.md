@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.800Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -393,7 +393,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13642 Preserve work descriptions on posted sales prepayment documents](../../../../changes/bcapps/13642.md) (code change): "Posting sales prepayment invoices and credit memos now loads the order's Work Description"
 - [Business Central 2025 wave 1 (BC26): Edit price lists in Excel (New sales pricing experience)](../../../../posts/yzhums-com/64277.md) (community post): "Edit in Excel action now available on Sales Price List page"
 - [Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)](../../../../posts/yzhums-com/77717.md) (community post): "Logo Position on Documents setting in Sales & Receivables Setup allows you"
-- [Comparing Classes and Templates between Dynamics SL and Dynamics 365 Business Central](../../../../videos/cc6rEVDhlzs.md) (video): "Customer templates in Business Central"
+- [Comparing Classes and Templates between Dynamics SL and Dynamics 365 Business Central](../../../../videos/cc6rEVDhlzs.md) (video): "customer templates; customer classes; default values; posting groups"
 - [Sales Order Agent for Dynamics 365 Business Central (2025)](../../../../videos/I7i25zBfyEQ.md) (video): "Agent setup and configuration; Outlook email integration for agent; Agent approval workflow"
 - [Comparing Classes and Templates between Dynamics GP and Dynamics Business Central (2024)](../../../../videos/tP-0VcN7fcU.md) (video): "Customer templates; Posting groups in customer templates"
 

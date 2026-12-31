@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -100,6 +100,8 @@ links:
     - post/demiliani-com/13814
     - post/demiliani-com/17568
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-may-31-june-6-2026--8c97173165
+    - post/dvlprlife-com/https-www-dvlprlife-com-2026-07-weekly-review-business-central-al-development-june-28-july-4-2026--3ba0f69570
+    - post/freddysblog/https-freddysblog-com-2026-11-07-directions-emea-2026--4bd603011b
     - post/katson-com/5614
     - post/kauffmann-nl/8436
     - post/yzhums-com/71363
@@ -207,7 +209,7 @@ coverage:
   learn: 8
   code: 0
   video: 4
-  blog: 8
+  blog: 10
   guideline: 0
 bc_forms: []
 member_hash: 69eac98ac3509b30b15900079714f9d3546b4ea11aac6d5b7228ce8677ee298c
@@ -356,6 +358,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: new model choice in Agent definition.](../../../../posts/demiliani-com/13814.md) (community post): "new Agent codeunit methods: SetModelId, SetModelIdToAuto, GetModelId"
 - [Giving an AI agent the keys to Business Central: practical security tips.](../../../../posts/demiliani-com/17568.md) (community post): "AI agents need their own application identity with narrow permissions built from the task backwards"
 - [Weekly Review: Business Central AL Development – May 31–June 6, 2026](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-may-31-june-6-2026--8c97173165.md) (community post): "AL APIs (SetModelId, GetModelId, etc.) for code-defined agents"
+- [Weekly Review: Business Central AL Development – June 28–July 4, 2026](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-07-weekly-review-business-central-al-development-june-28-july-4-2026--3ba0f69570.md) (community post): "agentic development practices, and standardized AI scaffolding for development teams"
+- [Directions EMEA 2026 Reflections](../../../../posts/freddysblog/https-freddysblog-com-2026-11-07-directions-emea-2026--4bd603011b.md) (community post): "AI agents are already giving partners efficiency and quality gains, but developers stay responsible"
 - [Copilots & Agents for BC #6: Room 3 Is Overbooked, Please Fix It](../../../../posts/katson-com/5614.md) (community post): "Production agents require AL implementation for versioning and upgrades"
 - [Designing Agents for Business Central](../../../../posts/kauffmann-nl/8436.md) (community post): "Production agents require manual conversion to AL code"
 - [Business Central 2026 release wave 1 (BC28): New template for getting started with creating agents](../../../../posts/yzhums-com/71363.md) (community post): "Agent template to the AL: New Project command in VS Code"

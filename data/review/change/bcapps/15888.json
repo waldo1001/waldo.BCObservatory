@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15888",
+  "input_hash": "2039c857322c51cb74f961832eb8c1c2d84282ad86616191fcb48b50f674570d",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-31T00:46:29.775Z",
+  "issues": [
+    "Summary and first key point invert the problem: the rejected routing price was being put back on the purchase line, not a rejected purchase price reused for routing."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.030319,
+    "changes_in_call": 6
+  }
+}

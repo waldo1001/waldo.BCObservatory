@@ -2,16 +2,16 @@
   "hub_id": "topic/dev-itpro/business-central-on-premises/upgrade/earlier-versions/business-central-2020-release-wave-2",
   "input_hash": "818bc6c4edf95cc0e0b8412145a781da58657abba3a20d15ed109f0d044b46c6",
   "summary": "Upgrading Business Central on-premises to 2020 release wave 2 (version 17) from versions 14, 15 and 16. It answers questions about upgrade paths, C/AL to AL conversion, moving tables and fields between extensions, installing version 17 updates, and the upgrade compatibility matrix.",
-  "overview": "This section covers upgrading on-premises Business Central to 2020 release wave 2 (version 17). The entry page, \"Upgrade to Business Central 2020 Wave 2\", describes the two options: a technical upgrade or application refactoring. It lists the supported source versions: 14, 15 (2019 release wave 2) and 16 (2020 release wave 1).\n\nPages are split by starting version and by whether the application is customized. From version 14 there are three routes: the technical upgrade page, a page for unmodified C/AL applications, and a page for customized C/AL applications moving to the Microsoft Base Application. From versions 15 and 16 there are a technical upgrade page and a base application upgrade page for each. Supporting pages cover C/AL to AL conversion with Txt2Al, and moving tables and fields between extensions with migration.json, both up and down the dependency graph. A page on installing version 17 cumulative updates and a compatibility matrix complete the set.\n\nStart with the overview page, then choose the page for your source version and customization level. Check the compatibility matrix if you plan to move on to later versions.",
+  "overview": "This section covers upgrading on-premises Business Central to 2020 release wave 2 (version 17). The entry page, \\\"Upgrade to Business Central 2020 Wave 2\\\", describes two options: a technical upgrade or application refactoring. It names version 15 (2019 release wave 2) and version 16 (2020 release wave 1) as starting points. Other pages in the section also cover upgrades from version 14.\\n\\nPages are split by starting version and by whether the application is customized. From version 14 there are three routes: the technical upgrade page, a page for unmodified C/AL applications, and a page for customized C/AL applications moving to the Microsoft Base Application. Versions 15 and 16 each have a technical upgrade page and a base application upgrade page. Supporting pages cover C/AL to AL conversion with Txt2Al, and moving tables and fields between extensions with migration.json, both up and down the dependency graph. The set ends with a page on installing version 17 cumulative updates and a compatibility matrix.\\n\\nStart with the overview page, then choose the page for your source version and customization level. Check the compatibility matrix if you plan to move on to later versions.",
   "key_points": [
     "Supported sources for version 17 are version 14, version 15 (2019 release wave 2) and version 16 (2020 release wave 1).",
     "Upgrade options are a technical upgrade or application refactoring.",
     "Version 16 to 17 updates the platform without converting application code. Steps include database conversion, extension recompilation, system symbols publishing, control add-in upgrade and extension reinstallation.",
-    "Version 15 to 17 may require rewriting application code for deprecated tables before database conversion.",
-    "Version 14 to 17 has separate paths for unmodified C/AL (replace the base application with System and Base Application extensions) and customized C/AL (convert code with Txt2Al and migrate data in two phases).",
+    "Version 15 to 17 includes updating application code that uses deprecated tables, along with database conversion, extension publishing and tenant synchronization.",
+    "Version 14 to 17 has separate paths for unmodified C/AL (replace the base application with System and Base Application extensions) and customized C/AL (convert code with Txt2Al and upgrade data in two phases).",
     "Customized version 14 upgrades use DestinationAppsForMigration, migration.json and a table migration extension.",
-    "Tables and fields can be moved between extensions with migration.json. Moving down the dependency graph is direct. Moving up needs a two-stage deployment with a transition extension.",
-    "The compatibility matrix covers versions 14-29 and notes that version 24 or earlier cannot upgrade directly to version 26 or later."
+    "Tables and fields can be moved between extensions with migration.json. Moving down the dependency graph uses migration.json alone. Moving up needs a two-stage deployment with a transition extension.",
+    "The compatibility matrix covers versions 14 to 29 and notes that version 24 or earlier cannot upgrade directly to version 26 or later."
   ],
   "members_used": 14,
   "subtopics_used": 0,
@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.023375
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-31T00:47:20.920Z",
+    "verdict": "fix",
+    "issues": [
+      "The overview says the entry page lists versions 14, 15 and 16 as sources. Its summary only names version 15 (2019 release wave 2) and version 16 (2020 release wave 1). The version 14 paths are supported by other pages in the hub, not by the entry page, so I changed the wording.",
+      "Key point 4 said the deprecated-table code rewrite happens 'before database conversion'. The page summary lists both steps but doesn't give their order, so I removed the ordering and kept the claim about code updates for deprecated tables.",
+      "Smaller points that stay as written: 'moving down the dependency graph is direct' is a slight inference from the page summaries. The source summary for the version 15 to 17 page has a typo that labels version 17 as '2020 release wave 1'. The narrative correctly calls version 17 2020 release wave 2."
+    ],
+    "input_hash": "818bc6c4edf95cc0e0b8412145a781da58657abba3a20d15ed109f0d044b46c6",
+    "cost_usd": 0.08
   }
 }

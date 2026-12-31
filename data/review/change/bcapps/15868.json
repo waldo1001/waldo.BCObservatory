@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15868",
+  "input_hash": "36f027b4fce7b2e0a3b5f28949da74bc6b06af34b9c04ac95a1fba049d3d3549",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-31T00:46:31.578Z",
+  "issues": [
+    "New Activity Log entries now contain masked content and sanitized errors, which is an observable behavior change; behavior_change set to true.",
+    "The shared OAuth 2.0 Mgt. codeunit in Base Application is also modified, not only the Norwegian app."
+  ],
+  "applied": [
+    "behaviour change true"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.023131,
+    "changes_in_call": 5
+  }
+}

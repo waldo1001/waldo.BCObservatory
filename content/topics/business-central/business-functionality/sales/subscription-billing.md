@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.703Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -370,6 +370,7 @@ links:
     - change/bcapps/14717
     - change/bcapps/15300
     - change/bcapps/15531
+    - change/bcapps/15675
 learn_toc_path:
   - Business functionality
   - Sales
@@ -486,6 +487,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14717 [29.x]Sales Quote for Subscription Billing report layout incorrectly includes the Quote Variant Lines in Subscription Totals in the Switzerland version.](../../../../changes/bcapps/14717.md) (code change): "Sales Quote for Subscription Billing report layout incorrectly includes"
 - [#15300 [Master]-Subscription Billing: Create Contract Invoice fails with "document is linked to a contract" when the vendor has IRS 1099 Vendor Setup (US)](../../../../changes/bcapps/15300.md) (code change): "Subscription Billing: Create Contract Invoice fails with vendor has IRS 1099 Vendor Setup"
 - [#15531 [Subscription Billing] HTML-encode the text in Text Viewer](../../../../changes/bcapps/15531.md) (code change): "Text Viewer in Subscription Billing now HTML-encodes text content"
+- [#15675 Bug 659998: [SOA] Exclude invoicing items from Item Availability quote candidates](../../../../changes/bcapps/15675.md) (code change): "Subscription Billing subscribes to the new sales quote item filter event"
 - [Business Central Launch Event 2024 Release Wave 2 - Recording of Live Opening](../../../../videos/2isrH3RcSK8.md) (video): "Subscription billing; Power BI reports expansion"
 - [20261012 - Unlocking Subscription Billing in Dynamics 365 Business Central](../../../../videos/5xeATIUFiGg.md) (video): "subscription billing recurring invoicing contract management revenue deferrals"
 - [What's New: Subscription Billing (2024 release wave 2)](../../../../videos/jJxBswIy_Xw.md) (video): "subscription billing; recurring invoicing; service commitments; deferrals; revenue recognition"

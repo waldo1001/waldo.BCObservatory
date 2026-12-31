@@ -8,11 +8,11 @@
   ],
   "summary": "Fixed RDLC rendering failures in sales invoices and credit memos when document format regions differ from the user's format region, by adding numeric columns to prevent text-to-number conversion errors during conditional display logic.",
   "key_points": [
-    "Added numeric decimal columns to datasets for VAT and invoice discount amounts to avoid format region conversion failures",
-    "RDLC layouts now compare numeric values instead of formatted text strings when deciding whether to hide zero-amount rows",
-    "Fix applied to both Standard Sales - Invoice and Standard Sales - Credit Memo reports across all localization layers",
-    "Formatted columns remain unchanged, preserving custom and Word layout output",
-    "Three new tests validate the fix for cross-format-region document rendering"
+    "Added numeric columns TotalVATAmountDecimal and TotalInvoiceDiscountAmountDecimal to the datasets",
+    "RDLC layouts compare the numeric columns with 0 instead of formatted text when hiding zero rows",
+    "Fix covers reports 1306 and 1307 in W1, ES and FR, the NO invoice, and NA gets only the new columns",
+    "Formatted columns are unchanged, so custom and Word layouts print the same output",
+    "Three new tests render documents in a different format region from the session"
   ],
   "change_kind": "fix",
   "behavior_change": true,

@@ -12,7 +12,7 @@ review:
   at: "2026-11-18T01:00:22.249Z"
   flags: []
 generated:
-  at: "2026-12-20T00:41:26.908Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -511,6 +511,7 @@ links:
     - change/bcapps/14624
     - change/bcapps/15581
     - change/bcapps/15584
+    - change/bcapps/15597
     - change/bcapps/9129
     - change/bcapps/9142
     - change/bcapps/9894
@@ -769,6 +770,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14624 missing W1 key in ES in AnalysisViewBudgetEntry](../../../../../changes/bcapps/14624.md) (code change): "speed up financial reports that read analysis view budget entries"
 - [#15581 Fix IRS Forms data permission errors](../../../../../changes/bcapps/15581.md) (code change): "Fix IRS Forms data permission errors. Fixes permission errors in IRS Forms"
 - [#15584 Bug 665921: [29.x] IRIS transmission validation fails with a User Params IRIS read-permission error](../../../../../changes/bcapps/15584.md) (code change): "IRIS transmission validation fails with a User Params IRIS read-permission error"
+- [#15597 Bug 665929: Preserve financial report cell cache across row marking](../../../../../changes/bcapps/15597.md) (code change): "Financial reports now reuse cached cell values when only row visibility changes"
 - [#9129 [Master]-Bug 641503 Financial Reporting - Duplicate Rows in Financial Report Excel Export After Adding GL Budget Dimension](../../../../../changes/bcapps/9129.md) (code change): "financial report Excel exports. Fixes issue that occurred after adding GL budget dimensions"
 - [#9142 [638695] Add Financial Report tables to always-logged list](../../../../../changes/bcapps/9142.md) (code change): "Financial Report tables are now added to the always-logged list"
 - [#9894 Suppress zero-value rows in Trial Balance by Period](../../../../../changes/bcapps/9894.md) (code change): "Trial Balance by Period Excel report now suppresses rows with zero values"

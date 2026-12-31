@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -52,7 +52,6 @@ links:
   videos: []
   posts:
     - post/duiliotacconi-com/1425
-    - post/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-may-24-30-2026--fa7b3b0afa
   guidelines: []
 learn_toc_path:
   - Business Central on-premises
@@ -65,7 +64,7 @@ coverage:
   learn: 3
   code: 0
   video: 0
-  blog: 2
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: 058bea00d9eccf8163bca3e01c4821b017c920fc8cb8f73c78958b8eb65a9717
@@ -126,6 +125,5 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Optimized Locking feature vs Dynamics 365 Business Central](../../../../posts/duiliotacconi-com/1425.md) (community post): "transaction isolation levels in both online and on-premises deployments"
-- [Weekly Review: Business Central AL Development – May 24–30, 2026](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-may-24-30-2026--fa7b3b0afa.md) (community post): "Index Management page uses SQL DMV queries to help decide which indexes to disable"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -6,13 +6,13 @@
   "systems_joined": [
     "manufacturing"
   ],
-  "summary": "Subcontracting wizard now saves the direct cost on production order routing lines before applying subcontractor pricing, ensuring rejected purchase prices don't get reused when pricing the routing cost on subsequent purchases.",
+  "summary": "The subcontracting wizard now saves the direct cost on the purchase-linked routing operation before subcontractor pricing is applied. When no purchase price qualifies, the purchase line uses that saved cost instead of reading back a routing price the purchase line had rejected.",
   "key_points": [
-    "Routing prices valid at original quantity or work date no longer override rejected purchase prices",
-    "Direct cost saved on routing line used only when no purchase price qualifies",
-    "Purchase vendor pricing and conversions remain unchanged",
-    "Two internal fields added to track saved cost and distinguish it from operations without snapshots",
-    "No change to price eligibility or non-wizard purchase pricing logic"
+    "A routing price valid on the work date or at the original quantity no longer comes back onto the purchase line after being rejected",
+    "Saved direct cost is used only when no purchase price qualifies",
+    "Routing still uses the purchase vendor's price; time, unit, currency and VAT conversions are unchanged",
+    "Two internal fields store the cost and tell a saved zero apart from older operations without a snapshot",
+    "No change to price eligibility or non-wizard purchase pricing"
   ],
   "change_kind": "fix",
   "behavior_change": true,

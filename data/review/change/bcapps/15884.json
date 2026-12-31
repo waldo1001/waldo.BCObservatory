@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/15884",
+  "input_hash": "15bc719d50e47e4d94259f70528d1538f05022c572d49e19ead7e3bc9c40d433",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-31T00:46:31.578Z",
+  "issues": [
+    "Key point says responses are no longer logged; the description says they are masked in new log entries.",
+    "Summary does not mention this is the 29.x backport of the same fix."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.023131,
+    "changes_in_call": 5
+  }
+}

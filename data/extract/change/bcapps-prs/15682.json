@@ -14,9 +14,9 @@
     "Callers relying on implicit authentication must add explicit opt-in",
     "Anonymous feeds require no changes"
   ],
-  "change_kind": "feature",
+  "change_kind": "fix",
   "behavior_change": true,
-  "breaking": false,
+  "breaking": true,
   "obsoletions": [],
   "systems": [
     "integration",

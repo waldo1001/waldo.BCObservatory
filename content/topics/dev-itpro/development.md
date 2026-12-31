@@ -12,7 +12,7 @@ review:
   at: "2026-12-19T01:06:32.003Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -404,7 +404,8 @@ links:
     - video/WU2fLjIQSuU
   posts:
     - post/aardvarklabs-blog/4177
-    - post/dvlprlife-com/https-www-dvlprlife-com-2026-07-weekly-review-business-central-al-development-june-28-july-4-2026--3ba0f69570
+    - post/demiliani-com/14098
+    - post/gerardorenteria-blog/12733
     - post/gerardorenteria-blog/14469
     - post/gerardorenteria-blog/1968
     - post/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122
@@ -413,6 +414,7 @@ links:
     - post/jeremyvyska-com/https-jeremyvyska-com-2026-03-30-agentic-development-training-beginner-recording-now-available-plus--4942197c10
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-62-vs-code-al-themes--b6e93a2c5d
     - post/thatnavguy-com/https-thatnavguy-com-projects-al-pocket-tools--9c3084464c
+    - post/yzhums-com/78094
   guidelines: []
   changes:
     - change/bcapps/10545
@@ -451,7 +453,7 @@ coverage:
   learn: 524
   code: 78
   video: 6
-  blog: 10
+  blog: 12
   guideline: 0
 bc_forms:
   - 16
@@ -613,7 +615,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9876 [Subscription Billing] Rename progress tracker](../../changes/bcapps/9876.md) (code change): "Codeunit 8035 renamed from 'Progress Tracker' to 'Sub. Billing Progress Tracker'"
 - [#87 Fix knowledge corpus integrity issues](../../changes/bcquality/87.md) (code change): "Dead knowledge and sample references in skill documentation were replaced with canonical current articles"
 - [Building the AL Exploration Tool I Always Wanted](../../posts/aardvarklabs-blog/4177.md) (community post): "A developer shares how they built a VS Code extension for exploring AL codebases visually"
-- [Weekly Review: Business Central AL Development – June 28–July 4, 2026](../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-07-weekly-review-business-central-al-development-june-28-july-4-2026--3ba0f69570.md) (community post): "This weekly review curates Business Central AL development posts"
+- [The skill gap between using AI and architecting AI.](../../posts/demiliani-com/14098.md) (community post): "The skill gap between using AI and architecting AI"
+- [New Application Ideas of Dynamics 365 Business Central (2025 OCT)](../../posts/gerardorenteria-blog/12733.md) (community post): "curated list of user-suggested feature ideas and improvements"
 - [GIT](../../posts/gerardorenteria-blog/14469.md) (community post): "git; version control; git releases; development tools"
 - [Visual Studio Code – versions](../../posts/gerardorenteria-blog/1968.md) (community post): "vs code; agents; copilot; ai; chat; editor; version history; development tools"
 - [BC Code Intelligence: Your New VS Code AI Development Partner](../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122.md) (community post): "AI-assisted development through 14 specialized domain experts, structured methodologies"
@@ -622,6 +625,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Agentic Development Training: Beginner Recording Now Available — Plus What’s Coming Next](../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-03-30-agentic-development-training-beginner-recording-now-available-plus--4942197c10.md) (community post): "building first automated Business Central development workflows"
 - [BC Friday Tips #62 VS Code AL Themes](../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-62-vs-code-al-themes--b6e93a2c5d.md) (community post): "The AL Language extension in VS Code includes built-in themes called Business Central Light and Business Central Dark"
 - [AL Pocket Tools](../../posts/thatnavguy-com/https-thatnavguy-com-projects-al-pocket-tools--9c3084464c.md) (community post): "provides utilities for Dynamics 365 Business Central developers"
+- [Blog Posts for 2026 (Dynamics 365 Lab)](../../posts/yzhums-com/78094.md) (community post): "Comprehensive collection of 200+ blog posts organized by topic including feature introductions, solution development"
 - [AI consuming AI output. #businesscentral #bc #msdyn365bc](../../videos/FUtePZVZLKs.md) (video): "extension development; business process documentation; ai-driven workflows"
 - [AL-Go for Github April Office Hour](../../videos/LDRziYUdlAg.md) (video): "AL-Go for Github; page scripting visualizer; runtime package generation"
 - [What's New: AL Language (2026 release wave 1)](../../videos/nMiLzdfidos.md) (video): "AL Language (2026 release wave 1). Topics: json support; data transfer; namespaces"

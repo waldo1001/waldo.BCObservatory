@@ -2,10 +2,10 @@
   "inputs": [
     7,
     [
-      "e66d47897914ffa7838d0fb260bbecc9d082b45d",
+      "a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46",
       "5",
       9478,
-      "e66d47897914ffa7838d0fb260bbecc9d082b45d",
+      "a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46",
       "5",
       7109
     ]
@@ -133635,6 +133635,11 @@
         "obsolete": null,
         "subs": []
       },
+      "OnCreateQualityInspectionResultLinesFromTemplateOnBeforeInsertQltyInspectionLine": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnCustomCreateInspectionBehavior": {
         "kind": "integration",
         "obsolete": null,
@@ -163477,6 +163482,11 @@
         "subs": []
       },
       "OnCheckReturnShptLineOnBeforeCollectItemLedgEntries": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnCodeOnBeforeMakeInventoryAdjustment": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -223421,6 +223431,11 @@
       }
     },
     "page/9229": {
+      "OnAfterMatrixOnAfterGetRecord": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnBeforeMatrixOnAfterGetRecord": {
         "kind": "integration",
         "obsolete": null,
@@ -243108,6 +243123,11 @@
         "subs": []
       },
       "OnFindItemVendOnAfterSetFilters": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
+      "OnGetFirstItemNoFromLookupOnBeforeShowSelectItemError": {
         "kind": "integration",
         "obsolete": null,
         "subs": []
@@ -268068,6 +268088,11 @@
         "obsolete": null,
         "subs": []
       },
+      "OnCreateServiceLinesOnBeforeAssignType": {
+        "kind": "integration",
+        "obsolete": null,
+        "subs": []
+      },
       "OnCreateServiceLinesOnBeforeCopyReservEntryFromTemp": {
         "kind": "integration",
         "obsolete": null,
@@ -285117,7 +285142,7 @@
     }
   },
   "dead_events": {
-    "count": 22527
+    "count": 22532
   },
   "unresolved": [
     {
@@ -295419,7 +295444,7 @@
     "unresolved_ambiguous": 78,
     "subscribes": 5212,
     "edges": 20736,
-    "published_events": 26373,
-    "dead_events": 22527
+    "published_events": 26378,
+    "dead_events": 22532
   }
 }

@@ -1,22 +1,23 @@
 {
   "week": "2026-W53",
-  "input_hash": "7c233ff794a7c05a31596652b028cebd89836ea6d096a3e43bd572bc5728e03d",
-  "text": "The one breaking change this week is #15792, which makes the item-data XMLports enforce demo company and sandbox restrictions themselves, so direct invocation outside those environments no longer imports. Other behaviour changes cluster in a few areas. In Expense Management, #15722 shows canceled status on the posted report and disables the reimbursement notification action, #15638 adds an Add myself action, #15623 makes approver lookups case-insensitive and obsoletes a FlowField, #14895 keeps the employee reimbursement currency on API-created reports, and #15718 changes user sync employee handling. Shopify work covers #15600, which holds refunds after five failed attempts, #15593, which lifts 50-character limits on product types and order names, #15590 on payment terms, #15591 on the default shop URL, and #15194, which moves tax matching to GPT-6 Chat. #15268 does the same for Sales Order Agent, Sales Lines Suggestions and Entity Text. Posting and reporting fixes include #15568 on deferral deletion during reversal, #15207 on date formulas in inventory adjustment, #15508 on US Inventory Valuation, and #15265 on Spanish multiple posting groups. Czech fixes are #15740, #15658 and #15438. #15413 extends the Production Definition Wizard to subcontracting purchase lines. #15733 and #15731 change no behaviour: one avoids Role Center delays from Shopify cues, the other reverts a setup reordering.",
-  "changes": 22,
+  "input_hash": "229a9ac2efcc8d8da95dc87bce9a1a9c36750a8668251d1fe1283c42d1fd090f",
+  "text": "Two breaking changes lead the week in BCApps. #15682 stops XML Buffer Writer from using default Windows credentials, so on-premises callers must now call SetUseDefaultCredentials(true) for URLs that need Windows authentication. #15792 makes the item-data import XMLports enforce demo company and sandbox limits themselves, even when invoked directly. Security and approval fixes follow: #15868 and its 29.x backport #15884 mask Norwegian electronic VAT token exchange content in the Activity Log, and #15883 blocks Make Order on a blanket purchase order pending approval. Other behaviour fixes cover undo receipt on partly invoiced lines (#15102), deferral records wrongly deleted on reversal (#15568), the date formula for back-dated inventory adjustments (#15207), sales document RDLC rendering (#15923), and the default sending profile for electronic documents (#15298). Subcontracting gets #15413, #15888, #15749 and the Italian migration in #15330. Shopify changes include held refunds after five failures (#15600), longer product type and order name fields (#15593), payment terms fixes (#15590) and GPT-6 tax matching (#15194). Sales Order Agent, Sales Lines Suggestions and Entity Text move to GPT-6 in #15268, and #15922 lets non-admins create the agent. Expense Management, Czech and Spanish localization fixes also landed. #15597, #15234 and #15733 improve performance without changing behaviour.",
+  "changes": 39,
   "model": "claude-sonnet-5-5",
-  "cost_usd": 0.031482,
-  "at": "2026-12-30T08:37:37.194Z",
+  "cost_usd": 0.047920000000000004,
+  "at": "2026-12-31T00:12:02.809Z",
   "review": {
     "state": "reviewed",
     "by": "opus",
-    "at": "2026-12-30T09:03:32.814Z",
+    "at": "2026-12-31T00:46:50.909Z",
     "verdict": "approve",
     "issues": [
-      "#15593 is summarised as lifting limits on 'order names'. The source says imported order company names (now held in 100-character order name fields), so 'order company names' would be more exact.",
-      "#15718 is described only vaguely ('changes user sync employee handling'), but that matches its source summary, which gives no further details."
+      "#15102 is narrower than 'undo receipt on partly invoiced lines': it applies only when the invoice was cancelled. Acceptable as shorthand.",
+      "#15593 lengthens product types and the order company name fields, not just 'order name'. Close enough.",
+      "Several behaviour changes go unmentioned: #15925 (Quality Management checklist), #15622 (Line No. personalization on journals), #15508 (US Inventory Valuation), #15675 (Sales Order Agent invoicing item filter), #15591 (Shopify shop URL default) and #15722/#15638/#15623/#15718/#14895 (Expense Management changes) are only covered generally. These are omissions, not errors."
     ],
-    "input_hash": "7c233ff794a7c05a31596652b028cebd89836ea6d096a3e43bd572bc5728e03d",
-    "cost_usd": 0.094224,
+    "input_hash": "229a9ac2efcc8d8da95dc87bce9a1a9c36750a8668251d1fe1283c42d1fd090f",
+    "cost_usd": 0.118872,
     "applied": [],
     "rejected_edits": []
   }

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-31T00:47:23.192Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -164,18 +164,16 @@ narrative: generated
 
 > Upgrade guidance for Business Central on-premises 2021 release wave 2 (version 19). It answers questions on upgrade paths from versions 14 to 18, C/AL to AL conversion, installing version 19 updates, permission set upgrades, moving tables and fields between extensions, and the India data migration toolkit.
 
-Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2021 release wave 2 · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2021 release wave 2 · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 
-This section covers upgrading to Business Central 2021 release wave 2 (version 19) on-premises. The entry page, "Upgrade to Business Central 2021 Wave 2", describes the two options: technical upgrade or application refactoring. The compatibility matrix shows which version paths are supported.
-The upgrade pages are split by starting point. Versions 15, 16, 17 and 18 use a technical upgrade and an application upgrade covering database conversion, extension publishing, synchronization and data upgrade. Version 14 has three routes: an unmodified C/AL application, a customized C/AL application moved to the Microsoft System and Base Application, and a technical upgrade of the C/AL customizations converted to AL.
-Supporting pages cover code conversion with Txt2Al, moving permission sets to AL objects, and moving tables and fields between extensions with migration.json (up or down the dependency graph). Other pages cover installing a version 19 cumulative update and the India data migration toolkit. Start with the overview page and the compatibility matrix, then pick the page for your source version.
+This section covers upgrading to Business Central 2021 release wave 2 (version 19) on-premises. The entry page, \"Upgrade to Business Central 2021 Wave 2\", describes the two options: technical upgrade or application refactoring. The compatibility matrix shows which version paths are supported.\nThe upgrade pages are split by starting point. A technical upgrade is available from versions 16, 17 and 18. An application upgrade from versions 15, 16, 17 or 18 covers database conversion, extension publishing, synchronization and data upgrade. Version 14 has three routes: an unmodified C/AL application, a customized C/AL application moved to the Microsoft System and Base Application, and a technical upgrade of the C/AL customizations converted to AL.\nSupporting pages cover code conversion with Txt2Al, moving permission sets to AL objects, and moving tables and fields between extensions with migration.json (up or down the dependency graph). Other pages cover installing a version 19 cumulative update and the India data migration toolkit. Start with the overview page and the compatibility matrix, then pick the page for your source version.
 
 ## Key points
 
 - Upgrade to version 19 can be a technical upgrade or an application refactoring, with paths from versions 16, 17 and 18 (and 15 for application upgrade).
-- From version 14, C/AL customizations are converted to AL with the Txt2Al tool, and the base application is replaced by Microsoft System and Base Application extensions.
+- Version 14 C/AL code is converted to AL with the Txt2Al tool. Unmodified and customized applications can move to the Microsoft System and Base Application extensions, or a technical upgrade can keep the customizations in a converted AL base application.
 - The DestinationAppsForMigration server setting and migration.json drive two-phase table migration for customized version 14 applications.
 - Table and field ownership can move between extensions. Moving down the dependency graph uses migration.json. Moving up needs a two-stage process with a transition extension.
 - Permission sets move from legacy data-based permissions to AL object-based Permission Set and Permission Set Extension objects.

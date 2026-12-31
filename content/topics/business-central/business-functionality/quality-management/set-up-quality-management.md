@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.121Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -79,6 +79,7 @@ links:
     - change/bcapps/13429
     - change/bcapps/14219
     - change/bcapps/14787
+    - change/bcapps/15925
 learn_toc_path:
   - Business functionality
   - Quality management
@@ -141,6 +142,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13429 [Quality Management] Receiving setup guide: don't offer the warehouse receipt Create trigger](../../../../changes/bcapps/13429.md) (code change): "The Receiving setup guide now prevents creating Quality Management rules with unsupported warehouse receipt triggers"
 - [#14219 [QM] Copy template doesn't ignore target description anymore](../../../../changes/bcapps/14219.md) (code change): "Report 20402 no longer ignores the target description when copying a template"
 - [#14787 [Backport 29.x] [Extensibility Request] [SCM] 2026-12-01](../../../../changes/bcapps/14787.md) (code change): "adding extensibility points in Base Application objects"
+- [#15925 Quality Management: Don't mark the company's checklist setup as done](../../../../changes/bcapps/15925.md) (code change): "Quality Management no longer marks the company's checklist setup as done"
 - [Quality Management in Business Central Version 28](../../../../posts/olofsimren-com/3696.md) (community post): "Inspection templates hold user-defined test codes with value types"
 
 ## Business Central pages and reports

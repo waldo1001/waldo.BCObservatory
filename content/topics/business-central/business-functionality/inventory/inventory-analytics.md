@@ -12,7 +12,7 @@ review:
   at: "2026-12-06T00:54:50.007Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -370,6 +370,7 @@ links:
   videos:
     - video/qCqe8uw8Od4
   posts:
+    - post/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-june-7-13-2026--e3fab4ba38
     - post/yzhums-com/71758
   guidelines: []
 learn_toc_path:
@@ -387,7 +388,7 @@ coverage:
   learn: 56
   code: 56
   video: 1
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 516
@@ -492,6 +493,7 @@ For direct work in the client, the ad-hoc analysis page explains how to use Data
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [Weekly Review: Business Central AL Development – June 7–13, 2026](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-06-weekly-review-business-central-al-development-june-7-13-2026--e3fab4ba38.md) (community post): "new Item - ABC Analysis report that classifies inventory into A, B, C categories"
 - [Business Central 2026 release wave 1 (BC28): Get item insights with advanced KPIs and Summary (new Item Statistics page)](../../../../posts/yzhums-com/71758.md) (community post): "inventory values, sales growth rates, gross margins, and return rates"
 - [What's New: Enhanced Inventory Analytics (2026 release wave 1)](../../../../videos/qCqe8uw8Od4.md) (video): "abc analysis; inventory analytics; power bi reports; excel layouts; modernization"
 

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.204Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -56,6 +56,7 @@ links:
   localizations: []
   videos:
     - video/bvGdaxC3sq8
+    - video/cc6rEVDhlzs
   posts:
     - post/yzhums-com/72442
     - post/yzhums-com/77475
@@ -69,7 +70,7 @@ children: []
 coverage:
   learn: 3
   code: 5
-  video: 1
+  video: 2
   blog: 2
   guideline: 0
 bc_forms:
@@ -116,9 +117,10 @@ Start with the page on adding companies if the hub is empty. Go to the managemen
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Dynamics 365 Business Central: Open the same list in a new tab when switching companies](../../../posts/yzhums-com/72442.md) (community post): "open the same list page in a new tab while keeping the original company context"
+- [Dynamics 365 Business Central: Open the same list in a new tab when switching companies](../../../posts/yzhums-com/72442.md) (community post): "company switcher feature in Business Central allows users to quickly switch between companies"
 - [Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365](../../../posts/yzhums-com/77475.md) (community post): "automatically populate the Company Information page by pulling organization details from Microsoft 365"
 - [Introducing: Contoso Demo Tool (2023 release wave 2)](../../../videos/bvGdaxC3sq8.md) (video): "On-demand demo data creation; Enhanced company creation wizard"
+- [Comparing Classes and Templates between Dynamics SL and Dynamics 365 Business Central](../../../videos/cc6rEVDhlzs.md) (video): "streamline setup; Creating templates from existing customer cards"
 
 ## Business Central pages and reports
 

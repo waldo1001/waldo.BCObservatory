@@ -12,7 +12,7 @@ review:
   at: "2026-12-22T00:52:55.119Z"
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -476,10 +476,10 @@ links:
     - change/bcapps/14111
     - change/bcapps/14655
     - change/bcapps/14811
-    - change/bcapps/15413
     - change/bcapps/15428
     - change/bcapps/15429
     - change/bcapps/15510
+    - change/bcapps/15622
     - change/bcapps/9067
     - change/bcapps/9075
     - change/bcapps/9087
@@ -696,10 +696,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14111 Slice 636866: [Subcontracting] Subcontracting Summary Factbox on Released Production Order Card](../../../changes/bcapps/14111.md) (code change): "New FactBox displays nine order-level indicators for subcontracting orders"
 - [#14655 Bug 654802: [Subcontracting] Changing worksheet vendor replaces the production location and leaves the routing subcontractor unchanged](../../../changes/bcapps/14655.md) (code change): "Preserves the production receiving location when changing the worksheet vendor"
 - [#14811 [main] Manufacturing – Changing Starting Date-Time on a Prod. Order Routing line fails with "The sum of setup, move and wait time exceeds the available time in the period" when Queue Time is set and Schedule Manually is enabled](../../../changes/bcapps/14811.md) (code change): "Changing Starting Date-Time on a Prod. Order Routing line"
-- [#15413 Slice 576196: Extend the Production Definition Wizard for subcontracting purchase lines](../../../changes/bcapps/15413.md) (code change): "manufacturing orders is extended to handle subcontracting purchase lines"
 - [#15428 [Manufacturing] Quantity field is now available in Production BOM lines](../../../changes/bcapps/15428.md) (code change): "Quantity field is now available in Production BOM lines"
 - [#15429 [Manufacturing] Line no. can be added to the page now.](../../../changes/bcapps/15429.md) (code change): "Line no. can be added to the page now"
 - [#15510 Bug 659213: [Subcontracting] Transfer order to subcontractor doesn't apply the SKU Flushing Method on Prod. Order Components](../../../changes/bcapps/15510.md) (code change): "Outbound subcontracting transfers now let location validation apply the destination SKU's flushing method to production order components"
+- [#15622 Journals: allow adding Line No. through personalization](../../../changes/bcapps/15622.md) (code change): "Production Journal, Output Journal, Consumption Journal, and Capacity Journal"
 - [#9067 Production Definition Wizard - Implementation](../../../changes/bcapps/9067.md) (code change): "Production Definition Wizard is introduced as a guided multi-step interface for configuring"
 - [#9075 Bug 598820: Item Availability by Event from Prod. Order ignores demand after Due Date](../../../changes/bcapps/9075.md) (code change): "Item Availability by Event from Prod. Order ignores demand after Due Date"
 - [#9087 Bug 641331: Copy Production Order Document lookup shows the current document](../../../changes/bcapps/9087.md) (code change): "Copy Production Order Document report now excludes the current production order from the document lookup"
@@ -728,7 +728,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Manufacturing Fundamentals Routing (2026)](../../../videos/Pt8LrNv_Lgc.md) (video): "routing; production order; serial operations; parallel operations; operational times"
 - [What's new in SCM: Subcontracting (2026 release wave 2)](../../../videos/QdWPlIV3Avk.md) (video): "production orders; routing; work in progress items"
 - [What's New in Manufacturing: Order Processing (2025 release wave 1)](../../../videos/SdQVQLNXVS0.md) (video): "production order; usability; bulk status change; attachments; scheduling; safety lead time"
-- [What's New: Supply Chain Management - overview (2026 release wave 1)](../../../videos/sqjb_gsXqM8.md) (video): "Routing Status Change Notification"
+- [What's New: Supply Chain Management - overview (2026 release wave 1)](../../../videos/sqjb_gsXqM8.md) (video): "production orders; item variants; inventory posting"
 - [What's New in Manufacturing: Reverse Production Order Transactions (2025 release wave 1)](../../../videos/tzX0qB9tiBs.md) (video): "reverse production order transactions; production order reopening; output reversal; consumption reversal"
 - [What's New in Manufacturing: Integration to Warehouse (2025 release wave 1)](../../../videos/vnaySMIKnp8.md) (video): "warehouse putaway; production output; directed putaway and pick; flushing methods; over-picking"
 - [Manufacturing Foundations Production Orders (2026)](../../../videos/xqFpiqmXjk0.md) (video): "production orders; bill of materials; routing; capacity planning"

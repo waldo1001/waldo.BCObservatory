@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.769Z"
   flags: []
 generated:
-  at: "2026-11-30T15:09:09.787Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -289,6 +289,7 @@ links:
   guidelines: []
   changes:
     - change/bcapps/10495
+    - change/bcapps/15923
     - change/bcapps/9879
     - change/bcapps/9960
 learn_toc_path:
@@ -410,6 +411,7 @@ Start with the overview page, then open the page for the report you need. Docume
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#10495 MSlenejennum/647454/sales internal new body layouts and obsolete current](../../../../../changes/bcapps/10495.md) (code change): "Three sales reports receive new internal Word body layouts"
+- [#15923 Sales: Fix invoice and credit memo RDLC rendering when language and region formats differ](../../../../../changes/bcapps/15923.md) (code change): "Fixed RDLC rendering failures in sales invoices and credit memos when document format regions differ"
 - [#9879 Fixes #8869: French sales reports must ignore comment lines when evaluating GetGoodsAndServicesText](../../../../../changes/bcapps/9879.md) (code change): "Standard Sales Invoice, Draft Invoice and Credit Memo reports now filter out comment lines"
 - [#9960 [Extensibility Request] issue 30396: expose sales document lookup](../../../../../changes/bcapps/9960.md) (code change): "LookupSalesDoc procedure made public in Copy Sales Document report"
 

@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:54:57.224Z"
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -213,7 +213,6 @@ links:
     - change/bcapps/14112
     - change/bcapps/14811
     - change/bcapps/15331
-    - change/bcapps/15413
     - change/bcapps/15473
     - change/bcapps/9067
     - change/bcapps/9122
@@ -374,7 +373,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14112 Slice 638981: Add default production order location to Manufacturing Setup](../../../../changes/bcapps/14112.md) (code change): "Manufacturing Setup gets a Default Location Code that fills in once on new"
 - [#14811 [main] Manufacturing – Changing Starting Date-Time on a Prod. Order Routing line fails with "The sum of setup, move and wait time exceeds the available time in the period" when Queue Time is set and Schedule Manually is enabled](../../../../changes/bcapps/14811.md) (code change): "queue time was set and manual scheduling was enabled"
 - [#15331 Skip production-order warning when Manufacturing Setup is missing](../../../../changes/bcapps/15331.md) (code change): "Skip production-order warning when Manufacturing Setup is missing"
-- [#15413 Slice 576196: Extend the Production Definition Wizard for subcontracting purchase lines](../../../../changes/bcapps/15413.md) (code change): "Subcontracting management codeunit enhanced with manufacturing setup field"
 - [#15473 Slice 574064: Add a Manufacturing category to Manual Setup](../../../../changes/bcapps/15473.md) (code change): "Manufacturing category is now available in Manual Setup"
 - [#9067 Production Definition Wizard - Implementation](../../../../changes/bcapps/9067.md) (code change): "New wizard pages and configuration fields added to Manufacturing Setup"
 - [#9122 Bug 641488: Add "Calendar Entries Available Until" FlowField to Work/Machine Center](../../../../changes/bcapps/9122.md) (code change): "new FlowField called Calendar Entries Available Until has been added to Work Center and Machine Center"

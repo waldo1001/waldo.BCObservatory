@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:38.666Z"
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -123,7 +123,8 @@ links:
   topics:
     - topic/business-central/business-functionality
   localizations: []
-  videos: []
+  videos:
+    - video/sqjb_gsXqM8
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-5164599344222477027--9edacb0c44
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7334878023159275001--89079995d0
@@ -156,7 +157,7 @@ children: []
 coverage:
   learn: 9
   code: 26
-  video: 0
+  video: 1
   blog: 5
   guideline: 0
 bc_forms:
@@ -262,6 +263,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Copilot in Planning Parameter Worksheet](../../../posts/olofsimren-com/3630.md) (community post): "suggest inventory planning parameters for items based on ABC classification"
 - [Approval Workflows in Planning Worksheet](../../../posts/olofsimren-com/3779.md) (community post): "planners carry out planning suggestions and addresses compliance requirements"
 - [Dynamics 365 Business Central – How to use the “Recurring Requisition Worksheet” for Recurring Purchase Orders](../../../posts/thedynamicsexplorer-com/7097.md) (community post): "Recurring Requisition Worksheet automates repeated purchases of the same items"
+- [What's New: Supply Chain Management - overview (2026 release wave 1)](../../../videos/sqjb_gsXqM8.md) (video): "drop shipment; purchase order matching; item tracking"
 
 ## Business Central pages and reports
 

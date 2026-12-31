@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:23:27.211Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -77,6 +77,7 @@ links:
   posts:
     - post/aardvarklabs-blog/3118
     - post/demiliani-com/13931
+    - post/demiliani-com/14031
     - post/demiliani-com/15968
     - post/gerardorenteria-blog/15725
     - post/yzhums-com/67623
@@ -98,7 +99,7 @@ coverage:
   learn: 6
   code: 0
   video: 0
-  blog: 7
+  blog: 8
   guideline: 0
 bc_forms: []
 member_hash: 3379cd754f86203aa303a146696436a67af354ae6edb858e850701c69ce460a8
@@ -164,6 +165,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13999 Intrastat export XML performance improvement](../../../../../changes/bcapps/13999.md) (code change): "Data Exch. Field rows are loaded once into a temporary record using FindSet"
 - [Leveraging RecordRef and FieldRef for Dynamic Coding](../../../../../posts/aardvarklabs-blog/3118.md) (community post): "RecordRef and FieldRef are reference objects that provide the minimal common properties"
 - [Dynamics 365 Business Central: Using Semantic Search from AL](../../../../../posts/demiliani-com/13931.md) (community post): "semantic search converts text into numerical embeddings that capture meaning"
+- [Dynamics 365 Business Central: AL transaction isolation levels and cache usage.](../../../../../posts/demiliani-com/14031.md) (community post): "Only Default and ReadUncommitted serve Get from the NST cache"
 - [Dynamics 365 Business Central: AL Query objects and the new ReadState property.](../../../../../posts/demiliani-com/15968.md) (community post): "AL query objects now support the ReadState property to control transaction isolation levels"
 - [👀 Watch List: the fields you check every day, one click away](../../../../../posts/gerardorenteria-blog/15725.md) (community post): "Implementation uses RecRef and FieldRef to dynamically access any table and field"
 - [Business Central 2025 wave 2 (BC27): RecordRef – Get/Search field by name (New overloads)](../../../../../posts/yzhums-com/67623.md) (community post): "new overloads to RecordRef Field and FieldExist methods that enable searching"

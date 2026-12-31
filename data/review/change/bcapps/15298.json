@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15298",
+  "input_hash": "c642123039707abd71769b5ddc40c4a79f720cd4e4c75b8ac5fae83e862325ed",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-31T00:46:29.775Z",
+  "issues": [
+    "Accurate: one-line change to GetDefaultForCustomer in SendXmlEmailAttachment, with a new test and no signature or event changes."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.030319,
+    "changes_in_call": 6
+  }
+}

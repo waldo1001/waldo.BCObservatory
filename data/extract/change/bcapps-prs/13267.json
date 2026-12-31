@@ -9,13 +9,12 @@
     "service",
     "purchasing"
   ],
-  "summary": "Multiple extensibility points are added to inventory, manufacturing, service, quality, and intrastat objects to allow customization through AL events and exposed procedures.",
+  "summary": "Backports a batch of SCM extensibility requests to releases/29.x. Changes touch the Item table across several localization layers, Qlty. Inspection - Create, Intrastat Report Line, Routing Lines, Undo Return Shipment Line, Res. Avail. (Service) Matrix and Service Header.",
   "key_points": [
-    "Events added to Item table in multiple localization layers for extensibility",
-    "Quality inspection creation codeunit exposes additional hooks for customization",
-    "Service and manufacturing modules gain new integration points",
-    "Return shipment and resource availability processing become more extensible",
-    "Changes support external development without core logic modification"
+    "Backport of seven earlier extensibility PRs to the 29.x release branch",
+    "Item table updated in W1 and the APAC, CH, ES, GB, IT, NA and RU layers",
+    "Quality Management inspection creation and Intrastat Report Line touched",
+    "Routing Lines, Undo Return Shipment Line, Res. Avail. (Service) Matrix and Service Header also changed"
   ],
   "change_kind": "feature",
   "behavior_change": false,

@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2026-12-31T00:47:16.399Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -164,7 +164,7 @@ narrative: generated
 
 > Business Central 2024 release wave 1 (version 24) on-premises upgrade guidance. It covers upgrade paths and compatibility, step-by-step upgrades from C/AL and AL versions, C/AL to AL conversion, moving tables between extensions, permission sets, and report changes.
 
-Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2024 release wave 1 · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2024 release wave 1 · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 

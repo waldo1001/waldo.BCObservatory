@@ -12,7 +12,7 @@ review:
   at: "2026-12-02T01:08:55.426Z"
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -428,7 +428,6 @@ links:
   localizations: []
   videos:
     - video/gBB0elWQWM8
-    - video/sqjb_gsXqM8
     - video/X3xygXmgRqU
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7926273720702299683--6e71f1cc73
@@ -471,7 +470,7 @@ children:
 coverage:
   learn: 75
   code: 101
-  video: 3
+  video: 2
   blog: 11
   guideline: 0
 bc_forms:
@@ -679,7 +678,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2026 release wave 2 (BC29): Calculate multiple excise duties per item](../../../posts/yzhums-com/76445.md) (community post): "assignment of multiple excise duty configurations to the same item"
 - [Dynamics 365 Business Central: Item substitution suggestions with Copilot are no longer available (Starting December 2, 2026)](../../../posts/yzhums-com/77838.md) (community post): "Item substitution suggestions with Copilot are no longer available"
 - [Warn Salespeople That a Product Will Soon be Out of Stock](../../../videos/gBB0elWQWM8.md) (video): "stock out warning; inventory management; sales order entry"
-- [What's New: Supply Chain Management - overview (2026 release wave 1)](../../../videos/sqjb_gsXqM8.md) (video): "Item Variants with Pictures and Attributes"
 - [How to Set Up Locations in Business Central (2025)](../../../videos/X3xygXmgRqU.md) (video): "locations; transfer orders; inventory setup; Transfer Orders; Direct Transfer"
 
 ## Business Central pages and reports

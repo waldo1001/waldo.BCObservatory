@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-30T08:37:37.194Z"
+  at: "2026-12-31T00:12:02.809Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: efac43569ff2ebea3592edcd4be549e5e64a65c2b00a0455580eec71f4ba783d
@@ -29,7 +29,10 @@ links:
   learn: []
   objects: []
   features:
+    - feature/573253
+    - feature/573254
     - feature/573255
+    - feature/573261
     - feature/573265
     - feature/573315
     - feature/573332
@@ -37,7 +40,6 @@ links:
     - feature/573338
     - feature/573362
     - feature/573363
-    - feature/573370
     - feature/578068
   topics: []
   localizations: []
@@ -125,7 +127,13 @@ footprint:
     - id: codeunit entry
       weight: 1
   features:
+    - id: feature/573253
+      weight: 1
+    - id: feature/573254
+      weight: 1
     - id: feature/573255
+      weight: 1
+    - id: feature/573261
       weight: 1
     - id: feature/573265
       weight: 1
@@ -138,12 +146,6 @@ footprint:
     - id: feature/573338
       weight: 1
     - id: feature/573362
-      weight: 1
-    - id: feature/573363
-      weight: 1
-    - id: feature/573370
-      weight: 1
-    - id: feature/578068
       weight: 1
 first_item: "2026-10-01"
 last_item: "2026-10-01"
@@ -180,6 +182,7 @@ Items per quarter, oldest first:
 
 ## Roadmap features it demonstrates
 
+- [Add date ranges and vehicle types in your mileage calculation](../features/573254.md): Expense Agent, in preview, GA 2026-10, 1 video
 - [AI-Driven Approvals](../features/573255.md): Expense Agent, in preview, GA 2026-12, 1 video
 - [Build extensible and data-driven AL test suites](../features/573333.md): Development, generally available, GA 2026-10, 1 video
 - [Developers can define indexes that span fields from a base table and its table extensions](../features/573315.md): Development, generally available, GA 2026-10, 1 video
@@ -187,9 +190,10 @@ Items per quarter, oldest first:
 - [Envision and design AI agents in Business Central](../features/578068.md): Copilot and agents, in preview, GA 2027-04, 1 video
 - [Expense Agent mobile app](../features/573265.md): generally available, GA 2026-10, 1 video
 - [Faster data loading with improved data model for table extensions](../features/573332.md): Service and platform, generally available, GA 2026-10, 1 video
-- [Manage agent permissions easier](../features/573370.md): Copilot and agents, generally available, GA 2026-10, 1 video
 - [Manage tasks from all agents in dedicated task pane](../features/573363.md): Copilot and agents, generally available, GA 2026-10, 1 video
+- [More countries and languages](../features/573253.md): Expense Agent, in preview, GA 2026-10, 1 video
 - [Use AL language intelligence from AI agents and other editors](../features/573338.md): Development, generally available, GA 2026-10, 1 video
+- [Use Expense Manager role center](../features/573261.md): Expense Agent, in preview, GA 2026-12, 1 video
 
 ## Most recent
 

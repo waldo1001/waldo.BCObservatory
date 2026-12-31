@@ -34324,122 +34324,94 @@
     "video/a1LQ3-SCtPE": {
       "kind": "video",
       "key": "video/a1LQ3-SCtPE",
-      "hash": "6f1a982f8542aa476214b26434ac0b3a2eac7f1494ccad6e87552a1ffb4757c9",
+      "hash": "d9c2871f2ecc248a720d59806208e21c6a2da2577dfa60cbcc5c29a85ca9f3a7",
       "video_id": "a1LQ3-SCtPE",
       "title": "What's New: Server and Database - A Faster Data Stack (2023 release wave 2)",
-      "at": "2026-11-30T11:11:00.109Z",
+      "at": "2026-12-31T00:43:30.159Z",
       "matches": [
         {
           "feature": 0,
           "name": "New companion table schema for table extensions",
           "t": 135,
           "roadmap_id": "573332",
-          "quote": "storing all extension fields reducing the number of database joins from n to 1"
+          "quote": "new companion table schema for table extensions"
         },
         {
           "feature": 1,
           "name": "Delete operation performance improvement",
           "t": 249,
           "roadmap_id": "573332",
-          "quote": "Delete operations are now 2 to 5 times faster with the new companion table model"
+          "quote": "Delete operations are now 2 to 5 times faster"
         },
         {
           "feature": 2,
           "name": "Insert operation performance improvement",
           "t": 249,
           "roadmap_id": "573332",
-          "quote": "Insert performance is approximately twice as fast with the new model"
+          "quote": "Insert performance is approximately twice as fast"
         },
         {
           "feature": 3,
           "name": "Modify operation performance improvement",
           "t": 249,
           "roadmap_id": "573332",
-          "quote": "Modify operations can be up to 2 times faster with the new schema"
+          "quote": "Modify operations can be up to 2 times faster"
         },
         {
           "feature": 4,
           "name": "Read operation performance improvement",
           "t": 249,
           "roadmap_id": "573332",
-          "quote": "Read performance shows the most significant improvement, with nearly flat scaling"
+          "quote": "Read performance shows the most significant improvement"
         },
         {
           "feature": 5,
           "name": "Database size reduction from new schema",
           "t": 249,
           "roadmap_id": "573332",
-          "quote": "new companion table model decreases overall database size"
+          "quote": "database size reduction from new schema"
         },
         {
           "feature": 6,
           "name": "Cloud migration support for new schema",
           "t": 536,
           "roadmap_id": "573332",
-          "quote": "Version 23 includes full cloud migration support from earlier versions to the new schema"
-        },
-        {
-          "feature": 7,
-          "name": "Database views for on-premises ETL tools",
-          "t": 596,
-          "roadmap_id": "573332",
-          "quote": "new schema can be mimicked using database views so existing queries continue to work"
-        },
-        {
-          "feature": 8,
-          "name": "SetLoadFields continuing value with new schema",
-          "t": 674,
-          "roadmap_id": "573332",
-          "quote": "SetLoadFields remains useful even with the new schema because it limits the fields loaded into memory"
+          "quote": "cloud migration support for new schema"
         },
         {
           "feature": 9,
           "name": "Set-based load fields method for base table owners",
           "t": 747,
           "roadmap_id": "573315",
-          "quote": "new method was introduced that allows owners of base tables to set loading of all base fields"
-        },
-        {
-          "feature": 13,
-          "name": "AutoIncrement Field Performance Optimization",
-          "t": 1501,
-          "roadmap_id": "573332",
-          "quote": "AutoIncrement Field Performance Optimization significantly faster even with 100 fields"
-        },
-        {
-          "feature": 14,
-          "name": "Set Range SQL Query Optimization",
-          "t": 1521,
-          "roadmap_id": "573332",
-          "quote": "Optimized SQL queries generated from set range to better enable index selection"
+          "quote": "new method was introduced that allows owners of base tables"
         }
       ]
     },
     "video/a3j6JjyWDv0": {
       "kind": "video",
       "key": "video/a3j6JjyWDv0",
-      "hash": "7be7cbba7c21127c9274baf98288fcfdc115d555273d34520b1b1e38d9c92a20",
+      "hash": "793e828e07e4e5cd4fd14032f86b3c276bb67367b800856af8ebe5784190daae",
       "video_id": "a3j6JjyWDv0",
       "title": "20261026 - The Rollback That Wasn’t Transaction & Error Handling",
-      "at": "2026-11-30T11:11:00.109Z",
+      "at": "2026-12-31T00:43:31.819Z",
       "matches": []
     },
     "video/a4DaacZvOMM": {
       "kind": "video",
       "key": "video/a4DaacZvOMM",
-      "hash": "a13060c25faa53e03352a190bdb88391f3ac34e18e4ac950d347e8702c7b6a5b",
+      "hash": "bc2a82ab80870f842cc7f9e608449e41926d62d74923c64ccaaba303f3b4dceb",
       "video_id": "a4DaacZvOMM",
       "title": "#BCTalent Stories: Sandlapper",
-      "at": "2026-11-30T11:11:00.109Z",
+      "at": "2026-12-31T00:43:29.502Z",
       "matches": []
     },
     "video/a8W1x0xwkv4": {
       "kind": "video",
       "key": "video/a8W1x0xwkv4",
-      "hash": "7b14c425a8829170a580fe864106b50deb2412a3eee5399d5e5c7be7e173f130",
+      "hash": "2ac3ad29ae3555c0225e881dd096e4cd23cbefe76d279e66dd43fe5fe27823d2",
       "video_id": "a8W1x0xwkv4",
       "title": "... but can it play DOOM? (In Business Central)",
-      "at": "2026-11-30T11:11:00.109Z",
+      "at": "2026-12-31T00:43:30.557Z",
       "matches": []
     },
     "video/adsSh_dm9BY": {
@@ -34511,73 +34483,129 @@
     "video/aNRzlbxVPWE": {
       "kind": "video",
       "key": "video/aNRzlbxVPWE",
-      "hash": "9731deb9400c27d6d6488aa9ee78e662443c13b2dcc0aeaa3079897b28ae638b",
+      "hash": "ad30f1538ba1d4075371be20c94c083811444318addc469c9084ffbbe594cfb1",
       "video_id": "aNRzlbxVPWE",
       "title": "Getting Started With Agent Testing: How to Write Agent Evals in AL (Part 2)",
-      "at": "2026-11-30T11:11:00.109Z",
+      "at": "2026-12-31T00:43:33.546Z",
       "matches": [
         {
           "feature": 2,
           "name": "Data sets and YAML-driven tests",
           "t": 252,
           "roadmap_id": "573333",
-          "quote": "AL tests driven by YAML data-driven test specifications"
+          "quote": "AL tests driven by YAML data-driven test specifications, with library agent"
         },
         {
           "feature": 4,
           "name": "YAML test definition syntax",
           "t": 347,
           "roadmap_id": "573333",
-          "quote": "YAML format with suit setup, test name, description, and turns array"
+          "quote": "YAML test definition syntax. Structured YAML format with suit setup"
+        },
+        {
+          "feature": 5,
+          "name": "Turn setup section",
+          "t": 467,
+          "roadmap_id": "573333",
+          "quote": "Turn setup section. Predefined YAML section allowing creation of test data"
+        },
+        {
+          "feature": 6,
+          "name": "Message arrival with attachments",
+          "t": 529,
+          "roadmap_id": "573333",
+          "quote": "Message arrival with attachments. YAML section allowing specification of task query"
+        },
+        {
+          "feature": 7,
+          "name": "Expected data verification",
+          "t": 625,
+          "roadmap_id": "573333",
+          "quote": "Expected data verification. YAML section for verifying agent output"
+        },
+        {
+          "feature": 8,
+          "name": "Multi-turn conversation testing",
+          "t": 669,
+          "roadmap_id": "573333",
+          "quote": "Multi-turn conversation testing. Support for multi-turn agent conversations"
+        },
+        {
+          "feature": 9,
+          "name": "Date and datetime placeholders in data-driven tests",
+          "t": 804,
+          "roadmap_id": "573333",
+          "quote": "Date and datetime placeholders in data-driven tests. Dynamic date calculation"
+        },
+        {
+          "feature": 10,
+          "name": "Agent picker in test execution",
+          "t": 966,
+          "roadmap_id": "573333",
+          "quote": "Agent picker in test execution. Functionality allowing tests to run against different agents"
         },
         {
           "feature": 11,
           "name": "Get eval suit setup data input keyword",
           "t": 1043,
           "roadmap_id": "573333",
-          "quote": "Built-in keyword in AL test library that retrieves YAML-defined setup data"
+          "quote": "Get eval suit setup data input keyword. Built-in keyword in AL test library"
         },
         {
           "feature": 12,
           "name": "Test library data creation and field defaulting",
           "t": 1095,
           "roadmap_id": "573333",
-          "quote": "Test libraries automatically default unspecified fields"
+          "quote": "Test library data creation and field defaulting. Test libraries automatically default"
         },
         {
           "feature": 13,
           "name": "Suite setup completion caching",
           "t": 1172,
           "roadmap_id": "573333",
-          "quote": "Suite setup code executes only once per test suite run"
-        },
-        {
-          "feature": 3,
-          "name": "Extensible framework with atomic functions",
-          "t": 309,
-          "roadmap_id": "573333",
-          "quote": "Building blocks designed to be fully customizable, allowing users to arrange components"
+          "quote": "Suite setup completion caching. Suite setup code executes only once per test suite"
         },
         {
           "feature": 14,
           "name": "Run turn and wait keyword",
           "t": 1254,
-          "roadmap_id": "573334",
-          "quote": "Built-in helper method that provides both the input message and user intervention"
+          "roadmap_id": "573333",
+          "quote": "Run turn and wait keyword. Built-in helper method that provides both input message"
+        },
+        {
+          "feature": 15,
+          "name": "Get expected data keyword for validation",
+          "t": 1323,
+          "roadmap_id": "573333",
+          "quote": "Get expected data keyword for validation. Built-in keyword that reads expected results"
+        },
+        {
+          "feature": 16,
+          "name": "Error reason field for test failure logging",
+          "t": 1346,
+          "roadmap_id": "573333",
+          "quote": "Error reason field for test failure logging. Alternative to traditional asserts"
+        },
+        {
+          "feature": 17,
+          "name": "Finalize turn keyword with history logging",
+          "t": 1379,
+          "roadmap_id": "573333",
+          "quote": "Finalize turn keyword with history logging. Built-in wrapper keyword that stores"
         },
         {
           "feature": 18,
           "name": "Log download with serialized task output",
           "t": 1454,
-          "roadmap_id": "573334",
-          "quote": "Downloaded log files contain serialized output including tasks, steps, inputs"
+          "roadmap_id": "573333",
+          "quote": "Log download with serialized task output. Downloaded log files contain serialized output"
         },
         {
           "feature": 19,
           "name": "Library agent public methods for customization",
           "t": 1510,
           "roadmap_id": "573333",
-          "quote": "Agent test library exposes 27 public methods supporting asynchronous operations"
+          "quote": "Library agent public methods for customization. Agent test library exposes 27 public"
         }
       ]
     },
@@ -34635,19 +34663,19 @@
     "video/asSSBl8Cj34": {
       "kind": "video",
       "key": "video/asSSBl8Cj34",
-      "hash": "dee5aa6a27c20225e824ce2b1114e307a0c27094b4a9234488a25119282633bd",
+      "hash": "01468a1ad0eeda62b0b0c810f59bfd285320de683c2ecbebfc18e3573285aea2",
       "video_id": "asSSBl8Cj34",
       "title": "What's Cooking in Business Central: Replace Permission Sets Upon Import",
-      "at": "2026-11-30T11:11:00.119Z",
+      "at": "2026-12-31T00:43:34.243Z",
       "matches": []
     },
     "video/auoHUd24Gfw": {
       "kind": "video",
       "key": "video/auoHUd24Gfw",
-      "hash": "8ac02db8cd40390ed2e91158a116247c887a143f779f5b01fe849711adce288a",
+      "hash": "df86637a66883eedd716dbe0b51875545f7c0af38f66426e1ff4b57b94f19413",
       "video_id": "auoHUd24Gfw",
       "title": "What's New: Using Power Pages with Business Central (2024 release wave 1)",
-      "at": "2026-11-30T11:11:00.119Z",
+      "at": "2026-12-31T00:43:36.628Z",
       "matches": []
     },
     "video/Ax8yXCf7BY4": {
@@ -34662,19 +34690,19 @@
     "video/aXM5Kuo3DHM": {
       "kind": "video",
       "key": "video/aXM5Kuo3DHM",
-      "hash": "362954646839f7e22dca80d40dd30dd2a38ea76b12d37bf972d619d6703a5384",
+      "hash": "d3f0ac394cd5a55fae3b5dfccc627bda0e62463e6c120a7dfdf42238d9ee2f92",
       "video_id": "aXM5Kuo3DHM",
       "title": "FTP, FTPS, SFTP, What's the difference, and what about AL and Business Central",
-      "at": "2026-11-30T11:11:00.119Z",
+      "at": "2026-12-31T00:43:30.975Z",
       "matches": []
     },
     "video/axQegcPweNY": {
       "kind": "video",
       "key": "video/axQegcPweNY",
-      "hash": "4e56e891bcaa935b56af9871a88a8e3c5bd291a1fe0635f65a47ec99294a29b1",
+      "hash": "7e12bf83222df9a591384d958526312f221d7cfb28b386d3201fe68371847aca",
       "video_id": "axQegcPweNY",
       "title": "What's New: Draft Page for Electronic Invoices (2025 release wave 2)",
-      "at": "2026-11-30T11:11:00.119Z",
+      "at": "2026-12-31T00:43:35.496Z",
       "matches": []
     },
     "video/ayXdXFyFEjY": {
@@ -34689,10 +34717,10 @@
     "video/b-ixzwDS41c": {
       "kind": "video",
       "key": "video/b-ixzwDS41c",
-      "hash": "19cada5c6ddbb89a33b5da8cfe21e4938298a24b0c206cc25a3d2b275049cb68",
+      "hash": "06f6153987e575c98d47e380b3f07200cf74a9a8468a81786dd5905d082c451b",
       "video_id": "b-ixzwDS41c",
       "title": "What's New: Customer-Managed Encryption Key (2025 release wave 1)",
-      "at": "2026-11-30T11:11:00.126Z",
+      "at": "2026-12-31T00:43:37.252Z",
       "matches": []
     },
     "video/B-pxLlb-UN0": {
@@ -34750,31 +34778,31 @@
     "video/b54ehH4AlFA": {
       "kind": "video",
       "key": "video/b54ehH4AlFA",
-      "hash": "751cfaab67383ae01e170ce656a270732c10e2dc6b8fab38942bd9ce52f5e5c7",
+      "hash": "cfe512900f5f106e69a9f3550073b7fa35d608079de5c6290f335dc39484f186",
       "video_id": "b54ehH4AlFA",
       "title": "What's Cooking in Business Central: Financial Reporting Enhancements (part 2): Telemetry",
-      "at": "2026-11-30T11:11:00.126Z",
+      "at": "2026-12-31T00:43:35.273Z",
       "matches": [
-        {
-          "feature": 3,
-          "name": "Financial Report Modification Telemetry",
-          "t": 220,
-          "roadmap_id": "573325",
-          "quote": "Telemetry events for tracking modifications to financial reports, row definitions, and column definitions, including deletion events"
-        },
         {
           "feature": 1,
           "name": "Row Definition Telemetry",
           "t": 180,
           "roadmap_id": "573325",
-          "quote": "Telemetry events that capture the creation and modification of row definitions for financial reports"
+          "quote": "Telemetry events that capture the creation and modification of row definitions"
         },
         {
           "feature": 2,
           "name": "Column Definition Telemetry",
           "t": 200,
           "roadmap_id": "573325",
-          "quote": "Telemetry events that track the creation and modification of column definitions for financial reports"
+          "quote": "Telemetry events that track the creation and modification of column definitions"
+        },
+        {
+          "feature": 3,
+          "name": "Financial Report Modification Telemetry",
+          "t": 220,
+          "roadmap_id": "573325",
+          "quote": "Telemetry events for tracking modifications to financial reports, row definitions, and column definitions"
         }
       ]
     },
@@ -34966,10 +34994,10 @@
     "video/bCIcq1zESKk": {
       "kind": "video",
       "key": "video/bCIcq1zESKk",
-      "hash": "715dda21384dcddd34d64687333ee19e5454e90a864f48ee48138ac383b63e96",
+      "hash": "d7faf2ab23e5f6b36b7448f8bdee46bbec1ab6a4285f2f286c0f7afba390521d",
       "video_id": "bCIcq1zESKk",
       "title": "What's New: Item Substitution with Copilot (2024 release wave 2)",
-      "at": "2026-11-30T11:11:00.126Z",
+      "at": "2026-12-31T00:43:39.791Z",
       "matches": []
     },
     "video/bHXEbtsx0JY": {
@@ -35001,26 +35029,11 @@
     "video/bnqxycPzbeI": {
       "kind": "video",
       "key": "video/bnqxycPzbeI",
-      "hash": "e94461632482fb798171046f49a617255438f9e84d09339c1d67b353c9f618e0",
+      "hash": "6fde383b7cb6a38a8558d791c5446d5f14b92120c6bad30d2fe30719b9f3a8a0",
       "video_id": "bnqxycPzbeI",
       "title": "What's New: Value Chain Automation with Transfer Orders (2025 release wave 1)",
-      "at": "2026-11-30T11:11:00.127Z",
-      "matches": [
-        {
-          "feature": 4,
-          "name": "Value Chain Tracking Setup",
-          "t": 262,
-          "roadmap_id": "573374",
-          "quote": "New setup field in Sustainability Setup under Procurement fast tab to enable value chain tracking"
-        },
-        {
-          "feature": 6,
-          "name": "Automatic Emission Updates from Purchase Documents",
-          "t": 360,
-          "roadmap_id": "573374",
-          "quote": "When purchase invoice is posted, sustainability value entries are automatically created"
-        }
-      ]
+      "at": "2026-12-31T00:43:39.684Z",
+      "matches": []
     },
     "video/BofJJPqgrTI": {
       "kind": "video",
@@ -35052,19 +35065,19 @@
     "video/bvGdaxC3sq8": {
       "kind": "video",
       "key": "video/bvGdaxC3sq8",
-      "hash": "bf736f767c29e21c9dae60bc3a6f71424b2787d17499bd6d87461a2274d524c2",
+      "hash": "a61d04518a67f311b711232dbb0f4e1211fe3830b8be6b52db6ddd8b7a738f45",
       "video_id": "bvGdaxC3sq8",
       "title": "Introducing: Contoso Demo Tool (2023 release wave 2)",
-      "at": "2026-11-30T11:11:00.129Z",
+      "at": "2026-12-31T00:43:40.859Z",
       "matches": []
     },
     "video/bVPFIhkvZEA": {
       "kind": "video",
       "key": "video/bVPFIhkvZEA",
-      "hash": "842f3879d19365924356e6a1db6099bb17e554a97d1af00bc7a19443b77fa016",
+      "hash": "58cc4bf7c6d89dea74ef889d6935ff7264d37370a5ce0261e04dfc45e9b88813",
       "video_id": "bVPFIhkvZEA",
       "title": "Business Central: Turn SIFT Indexes on or Off",
-      "at": "2026-11-30T11:11:00.127Z",
+      "at": "2026-12-31T00:43:38.203Z",
       "matches": [
         {
           "feature": 0,
@@ -35078,28 +35091,14 @@
           "name": "Index Management page",
           "t": 487,
           "roadmap_id": "573316",
-          "quote": "dedicated page where administrators can view all indexes for tables"
+          "quote": "A dedicated page where administrators can view all indexes for tables"
         },
         {
           "feature": 2,
           "name": "Index type classification",
           "t": 639,
           "roadmap_id": "573316",
-          "quote": "index management experience now shows the type of index"
-        },
-        {
-          "feature": 3,
-          "name": "Company-level index control",
-          "t": 727,
-          "roadmap_id": "573316",
-          "quote": "enable or disable indexes at the company level"
-        },
-        {
-          "feature": 5,
-          "name": "Immediate index disable with deferred enable",
-          "t": 1008,
-          "roadmap_id": "573316",
-          "quote": "Disabling a SIFT or index happens immediately, but enabling an index is deferred"
+          "quote": "The index management experience now shows the type of index"
         }
       ]
     },
@@ -35190,10 +35189,10 @@
     "video/c3paEbmDNmM": {
       "kind": "video",
       "key": "video/c3paEbmDNmM",
-      "hash": "c3c9c899fc2b52eb9a5d1ddcee78490800db0db407097ecb422b061ec99444df",
+      "hash": "80d66aa6d1dedff71c8422ede6b798f30e55e844dc494a3a848c4fe2a5ddff6b",
       "video_id": "c3paEbmDNmM",
       "title": "What's New: Server and Database - New Reporting Capabilities (2023 release wave 2)",
-      "at": "2026-11-30T11:11:00.129Z",
+      "at": "2026-12-31T00:43:40.415Z",
       "matches": []
     },
     "video/C5cmG3sNjUg": {
@@ -35261,10 +35260,10 @@
     "video/c91E6IykUnk": {
       "kind": "video",
       "key": "video/c91E6IykUnk",
-      "hash": "a081b0111beb3b328d328a3aa4de489597556af75ad114e910742ab451b087e6",
+      "hash": "09b17e85a907277bb061afafe9069fc2a18e8f9e38c303decec4c1412eb501ff",
       "video_id": "c91E6IykUnk",
       "title": "Episode 519: The Last Frontier: Can AI Finally Conquer BC Report Layouts?",
-      "at": "2026-11-30T14:54:55.504Z",
+      "at": "2026-12-31T00:43:46.033Z",
       "matches": []
     },
     "video/CBRjbRd7uLM": {
@@ -35279,10 +35278,10 @@
     "video/cc6rEVDhlzs": {
       "kind": "video",
       "key": "video/cc6rEVDhlzs",
-      "hash": "0972c81e12006a2b33912b469d7725e084a67f775a20e336ac74ce898d2f6e02",
+      "hash": "071dd2fa7c7cc4fbde77eae8d1484af86588e276ad9547b0d3d4d1fbaefdd9f7",
       "video_id": "cc6rEVDhlzs",
       "title": "Comparing Classes and Templates between Dynamics SL and Dynamics 365 Business Central",
-      "at": "2026-11-30T14:54:55.507Z",
+      "at": "2026-12-31T00:43:45.269Z",
       "matches": []
     },
     "video/CCIGX86ljYQ": {
@@ -35439,26 +35438,26 @@
     "video/cV_5MGGdGtQ": {
       "kind": "video",
       "key": "video/cV_5MGGdGtQ",
-      "hash": "fb4f70c17a3ea55c1f7deac6c121a8028e05ef853da395c469880cf442a4f896",
+      "hash": "780aec32392adf452fe0af63be6d741b672c86153babf800c157c3e8c12729c3",
       "video_id": "cV_5MGGdGtQ",
       "title": "Make your KPIs look sharp and dazzling in Business Central (Advanced Spreadsheets and Reporting)",
-      "at": "2026-11-30T14:54:55.504Z",
+      "at": "2026-12-31T00:43:44.425Z",
       "matches": []
     },
     "video/cVfZoDwKYpI": {
       "kind": "video",
       "key": "video/cVfZoDwKYpI",
-      "hash": "eaf903be6424c76f22cf20778b5b27de3c5c3fd1ab84d0533520c5b1183abda6",
+      "hash": "c5721fa61e29960db716188edbb2a312365e2efb63110ae5fc0044a544128989",
       "video_id": "cVfZoDwKYpI",
       "title": "Microsoft presents: Behind the scenes of how we build the new Expense Agent",
-      "at": "2026-11-30T14:54:55.507Z",
+      "at": "2026-12-31T00:43:49.136Z",
       "matches": [
         {
           "feature": 0,
           "name": "Expense Agent",
           "t": 4,
           "roadmap_id": "573265",
-          "quote": "New agent for processing employee expenses outside of traditional Business Central interface, supporting email, web app, and mobile inputs"
+          "quote": "New agent for processing employee expenses outside of traditional Business Central interface"
         },
         {
           "feature": 2,
@@ -35486,14 +35485,14 @@
           "name": "Web App for Expense Entry",
           "t": 604,
           "roadmap_id": "573265",
-          "quote": "Dedicated web-based experience for submitting and managing expenses with drag-and-drop, copy-paste, and upload capabilities"
+          "quote": "Dedicated web-based experience for submitting and managing expenses with drag-and-drop, copy-paste"
         },
         {
           "feature": 8,
           "name": "Approval Workflow",
           "t": 844,
           "roadmap_id": "573255",
-          "quote": "Managers review submitted expense reports via web interface and email notification, with ability to approve, request changes"
+          "quote": "Managers review submitted expense reports via web interface and email notification, with ability to approve"
         },
         {
           "feature": 9,
@@ -35503,11 +35502,11 @@
           "quote": "Runs company policies and rules on expenses to ensure compliance with finance department requirements"
         },
         {
-          "feature": 15,
-          "name": "Model-First LLM Approach",
-          "t": 1178,
-          "roadmap_id": "573255",
-          "quote": "Using LLM models to feed images, PDFs and data for extraction, categorization, validation, and policy validation"
+          "feature": 35,
+          "name": "Expense Users Entity",
+          "t": 3113,
+          "roadmap_id": "573265",
+          "quote": "new Business Central entity that allows creation of expense users attached to employees"
         },
         {
           "feature": 36,
@@ -35517,25 +35516,18 @@
           "quote": "Expense users can submit expenses through a shared mailbox where all submission emails are registered"
         },
         {
-          "feature": 40,
-          "name": "Expense User Approver Configuration",
-          "t": 3274,
-          "roadmap_id": "573260",
-          "quote": "Ability to designate expense users as approvers and configure which other users they can approve expenses for"
-        },
-        {
           "feature": 42,
           "name": "Expense Categories with Descriptions",
           "t": 3408,
           "roadmap_id": "573255",
-          "quote": "Configurable expense categories where detailed descriptions act as prompts for the agent to correctly categorize expenses"
+          "quote": "Configurable expense categories where detailed descriptions act as prompts for the agent to correctly categorize"
         },
         {
           "feature": 45,
           "name": "Expense Rules Configuration",
           "t": 3632,
           "roadmap_id": "573255",
-          "quote": "Hard rules based on logical and mathematical conditions such as minimum/maximum amounts, requiring justification"
+          "quote": "Hard rules based on logical and mathematical conditions such as minimum/maximum amounts"
         },
         {
           "feature": 46,
@@ -35545,25 +35537,11 @@
           "quote": "Natural language policies that allow specification of scenarios such as when business class can be booked"
         },
         {
-          "feature": 48,
-          "name": "Mileage Expense Configuration",
-          "t": 3859,
-          "roadmap_id": "573254",
-          "quote": "Configurable settings for mileage expense calculation and per diem configuration within the simplified expense agent setup"
-        },
-        {
           "feature": 51,
           "name": "Expense Report View and Adjustment",
           "t": 3962,
           "roadmap_id": "573261",
-          "quote": "Finance operator page allowing viewing all expense reports across the organization, opening individual reports"
-        },
-        {
-          "feature": 55,
-          "name": "Project Attachment to Expenses",
-          "t": 4110,
-          "roadmap_id": "573259",
-          "quote": "Ability to attach projects to individual expense lines or full reports for cost allocation"
+          "quote": "Finance operator page allowing viewing all expense reports across the organization"
         }
       ]
     },

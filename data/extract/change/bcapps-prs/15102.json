@@ -7,7 +7,7 @@
     "purchasing",
     "warehouse"
   ],
-  "summary": "Undo Receipt now reverses only the not invoiced warehouse quantity instead of all warehouse entries, fixing inventory and warehouse mismatches when a partially invoiced purchase receipt is cancelled.",
+  "summary": "Undo Receipt on a partially invoiced purchase receipt line whose invoice was cancelled now reverses only the not invoiced warehouse quantity. Before, warehouse ended below inventory on bin locations, or the undo failed with lot warehouse tracking.",
   "key_points": [
     "Undo Receipt now matches the item ledger behavior by reversing only warehouse entries corresponding to not invoiced quantities",
     "New internal overload of InsertTempWhseJnlLine takes item ledger entries to reverse and applies their exact quantities to warehouse",

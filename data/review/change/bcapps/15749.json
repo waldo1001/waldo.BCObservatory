@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15749",
+  "input_hash": "dd37313560f5150fe76e2a688b0a9dec48a5bb46789093d5d874771be2137cae",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-31T00:46:29.775Z",
+  "issues": [
+    "Summary and key points match the description and the two added regression tests."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.030319,
+    "changes_in_call": 6
+  }
+}

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: defd0492f4609b8df28918a63713a9e6e91e5111b577b9e113e0dbc1e52441a2
@@ -313,6 +313,7 @@ links:
   videos:
     - video/lofGuQRe1BM
   posts:
+    - post/gerardorenteria-blog/10701
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-47-enum-display-order--7214ec5a2f
     - post/yzhums-com/65578
   guidelines: []
@@ -332,7 +333,7 @@ coverage:
   learn: 78
   code: 0
   video: 1
-  blog: 2
+  blog: 3
   guideline: 0
 bc_forms: []
 member_hash: defd0492f4609b8df28918a63713a9e6e91e5111b577b9e113e0dbc1e52441a2
@@ -361,6 +362,7 @@ Path: [Development](../../development.md) > [Programming in the AL language](../
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [AL Language extension for Microsoft Dynamics 365 Business Central version 15.0.1433841 (New version)](../../../../posts/gerardorenteria-blog/10701.md) (community post): "implicit conversion between Record and RecordRef types allows direct assignment without explicit"
 - [BC Friday Tips #47 Enum Display Order](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-47-enum-display-order--7214ec5a2f.md) (community post): "Enum display order is determined by code sequence, not ordinal numbers"
 - [Dynamics 365 Business Central: How to quickly remove white-space characters from the current Text/String (leading, trailing and all) in AL](../../../../posts/yzhums-com/65578.md) (community post): "TrimStart() removes only leading whitespace characters. TrimEnd() removes only trailing whitespace"
 - [What's New: AL - Language (2024 release wave 2)](../../../../videos/lofGuQRe1BM.md) (video): "al language; tables; pages; interfaces; queries; date and time"

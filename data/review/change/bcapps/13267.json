@@ -1,0 +1,23 @@
+{
+  "item_id": "change/bcapps-prs/13267",
+  "input_hash": "c54c7cd41d8c8b212a34a0e93df55bc1baedde8e5ec633059892f24ea50f999a",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-31T00:46:31.578Z",
+  "issues": [
+    "Summary omits that this is a backport to releases/29.x.",
+    "Key points invent specifics (events on Item, hooks in quality inspection, exposed procedures) not stated in the description; last key point is filler."
+  ],
+  "applied": [
+    "summary rewritten",
+    "key points rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.023131,
+    "changes_in_call": 5
+  }
+}

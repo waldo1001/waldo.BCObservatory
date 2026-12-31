@@ -1,0 +1,22 @@
+{
+  "item_id": "change/bcapps-prs/15102",
+  "input_hash": "a8482fb6c69112aed0f1edcacdff284139d9051a5ef81adf89ab27af78a603bc",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2026-12-31T00:46:24.268Z",
+  "issues": [
+    "Summary said the receipt is cancelled; it is the partial invoice that is cancelled before Undo Receipt runs",
+    "Summary omitted the undo failure with lot warehouse tracking"
+  ],
+  "applied": [
+    "summary rewritten"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025003,
+    "changes_in_call": 6
+  }
+}

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3ee08ce36ed002f91ed98ef858f5a1924674bfb16cf4f0159250341b35e40911
@@ -83,7 +83,6 @@ links:
   videos:
     - video/lH2Z4xfdhmY
   posts:
-    - post/gerardorenteria-blog/11565
     - post/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122
     - post/stefanmaron-com/https-stefanmaron-com-posts-introducing-alcops--dd54d0b34f
     - post/vondervoort-be/24
@@ -125,7 +124,7 @@ coverage:
   learn: 7
   code: 0
   video: 1
-  blog: 4
+  blog: 3
   guideline: 0
 bc_forms: []
 member_hash: 3ee08ce36ed002f91ed98ef858f5a1924674bfb16cf4f0159250341b35e40911
@@ -177,7 +176,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#234 knowledge(ui): define per-record page outputs on every control-flow path](../../../../changes/bcquality/234.md) (code change): "page outputs assigned conditionally in OnAfterGetRecord might retain values from previous records"
 - [#249 Route guard-dependent and/or conditions to the short-circuit article](../../../../changes/bcquality/249.md) (code change): "AL performance review skill gains a targeted cue to worklist the boolean-operators"
 - [#273 knowledge(style): SetFilter date operands as replacement values; product name via ProductName](../../../../changes/bcquality/273.md) (code change): "Two new code style rules guide developers to use replacement values"
-- [AL Language extension for Microsoft Dynamics 365 Business Central version 16.2.1869542 (New version)](../../../../posts/gerardorenteria-blog/11565.md) (community post): "Analyzer rule additions validate field classifications (AS0138, AS0139, PTE0026)"
 - [BC Code Intelligence: Your New VS Code AI Development Partner](../../../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122.md) (community post): "code quality; performance optimization; security; testing; alguidelines"
 - [Introducing ALCops — LinterCop's Next Chapter](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-introducing-alcops--dd54d0b34f.md) (community post): "splits code analysis into six domain-specific analyzers"
 - [Rethinking LinterCop: Preparing for the Next Chapter](../../../../posts/vondervoort-be/24.md) (community post): "code analyzer for AL, faces architectural limitations that require fundamental redesign"

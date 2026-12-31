@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -56,6 +56,7 @@ links:
     - post/demiliani-com/11962
     - post/demiliani-com/12836
     - post/demiliani-com/13961
+    - post/demiliani-com/14031
     - post/duiliotacconi-com/1894
     - post/duiliotacconi-com/2149
     - post/duiliotacconi-com/2290
@@ -105,7 +106,7 @@ coverage:
   learn: 2
   code: 0
   video: 7
-  blog: 21
+  blog: 22
   guideline: 0
 bc_forms: []
 member_hash: 87e0401ecfb45548d0ce9048fe69d8ae348b7da98d89e7045ac6d9370b225de2
@@ -173,6 +174,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: compressing API responses at max.](../../../../../posts/demiliani-com/11962.md) (community post): "Brotli significantly decreases bandwidth usage and transfer times for high-volume API calls"
 - [Dynamics 365 Business Central: use sequential GUIDs when possible.](../../../../../posts/demiliani-com/12836.md) (community post): "Performance benchmarks showed 42% improvement on inserts and 31% on updates"
 - [Dynamics 365 Business Central: the mistery around the “Parallel Session Management” codeunit.](../../../../../posts/demiliani-com/13961.md) (community post): "blocking wait patterns occupy shared sessions against governance policies"
+- [Dynamics 365 Business Central: AL transaction isolation levels and cache usage.](../../../../../posts/demiliani-com/14031.md) (community post): "Record.ReadIsolation sets the isolation level for reads on a specific record instance"
 - [FlowFields with same filters and table in a single OUTER APPLY](../../../../../posts/duiliotacconi-com/1894.md) (community post): "removes duplicate data retrieval and changes the execution plan"
 - [Partial Record vs NST Caching : the strange case of Calculate Low Level Code](../../../../../posts/duiliotacconi-com/2149.md) (community post): "Partial record optimization using SetLoadFields can unexpectedly cause performance regressions"
 - [Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application](../../../../../posts/duiliotacconi-com/2290.md) (community post): "enable concurrent inventory posting and Job Queue background posting"

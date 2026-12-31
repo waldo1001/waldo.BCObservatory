@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.027892
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2026-12-31T00:47:16.399Z",
+    "verdict": "approve",
+    "issues": [
+      "Key point 5 calls moving tables down the dependency graph 'direct'. The source only says it uses migration.json, so this is a mild inference. The contrast with moving up (transition extension, two-stage deployment) is supported.",
+      "The source page titled 'Upgrade to Business Central 2024 Wave 2' describes 2024 release wave 1, and the unmodified C/AL page labels version 24 as 2024 release wave 2. The narrative correctly uses 2024 release wave 1 for version 24 throughout. These are labelling problems in the sources, not in the narrative."
+    ],
+    "input_hash": "b592e06eb0da70fa8699fc430798ac01c6872f316ae742b598da2b81f22f9dff",
+    "cost_usd": 0.06806000000000001
   }
 }

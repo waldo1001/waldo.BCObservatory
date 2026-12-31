@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T22:57:33.406Z"
   flags: []
 generated:
-  at: "2026-12-30T09:01:10.173Z"
+  at: "2026-12-31T00:44:12.629Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -249,7 +249,6 @@ links:
   features:
     - feature/573319
     - feature/573328
-    - feature/573367
     - feature/573384
     - feature/578065
     - feature/578068
@@ -380,12 +379,10 @@ features:
     verified: false
     status_source: video
   - name: Sales Order Agent PDF Preview
-    status: ga
+    status: unclear
     t: 652
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573367"
+    status_source: video
   - name: Agent Billing Capability
     status: preview
     t: 664
@@ -487,12 +484,10 @@ features:
     verified: false
     status_source: video
   - name: PDF Viewing of Attachments
-    status: ga
+    status: unclear
     t: 1677
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573367"
+    status_source: video
   - name: Resizing of Fact Boxes
     status: unclear
     t: 1677
@@ -815,7 +810,7 @@ It then goes through application features (Copilot autofill and summarize, susta
 | Sales Order Agent Item Availability Feature | generally available (roadmap [Run multiple Sales Order Agents per company with smarter item matching, relevance filtering, and streamlined setup](../features/578065.md)) | [9:15](https://www.youtube.com/watch?v=_JkZCp64jNw&t=555s) |  |
 | Sales Order Agent Email Insights | generally available (roadmap [Run multiple Sales Order Agents per company with smarter item matching, relevance filtering, and streamlined setup](../features/578065.md)) | [9:59](https://www.youtube.com/watch?v=_JkZCp64jNw&t=599s) |  |
 | Sales Order Agent Auto-Create Customer | status not stated | [10:36](https://www.youtube.com/watch?v=_JkZCp64jNw&t=636s) |  |
-| Sales Order Agent PDF Preview | generally available (roadmap [Preview images directly in web client](../features/573367.md)) | [10:52](https://www.youtube.com/watch?v=_JkZCp64jNw&t=652s) |  |
+| Sales Order Agent PDF Preview | status not stated | [10:52](https://www.youtube.com/watch?v=_JkZCp64jNw&t=652s) |  |
 | Agent Billing Capability | preview | [11:04](https://www.youtube.com/watch?v=_JkZCp64jNw&t=664s) | "this is something new which is entering into the world of business central is a is a agent billing capability while in private preview" ([11:04](https://www.youtube.com/watch?v=_JkZCp64jNw&t=664s)) |
 | Payables Agent | preview, demoed | [12:25](https://www.youtube.com/watch?v=_JkZCp64jNw&t=745s) | "So that's uh coming in business central right now. If we talk about coming uh in business central it's in private preview" ([14:58](https://www.youtube.com/watch?v=_JkZCp64jNw&t=898s)) |
 | E-Document Connector | status not stated | [14:58](https://www.youtube.com/watch?v=_JkZCp64jNw&t=898s) |  |
@@ -836,7 +831,7 @@ It then goes through application features (Copilot autofill and summarize, susta
 | Financial Reports Filtering and Layouts | status not stated | [25:34](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1534s) |  |
 | Analysis Fields from Related Pages | announced | [26:05](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1565s) | "It's coming in one of the minor releases is the capability of actually adding fields from related pages" ([26:05](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1565s)) |
 | Field Service Work Order Integration | status not stated | [26:38](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1598s) |  |
-| PDF Viewing of Attachments | generally available (roadmap [Preview images directly in web client](../features/573367.md)), demoed | [27:57](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1677s) |  |
+| PDF Viewing of Attachments | status not stated, demoed | [27:57](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1677s) |  |
 | Resizing of Fact Boxes | status not stated, demoed | [27:57](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1677s) |  |
 | Optimized Screen Estate Usage and Field Label Visibility | status not stated, demoed | [28:15](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1695s) |  |
 | Community Code Contributions | status not stated | [28:59](https://www.youtube.com/watch?v=_JkZCp64jNw&t=1739s) |  |

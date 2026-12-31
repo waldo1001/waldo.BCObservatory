@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -96,6 +96,7 @@ links:
     - change/bcapps/15374
     - change/bcapps/15380
     - change/bcapps/15699
+    - change/bcapps/15922
     - change/bcapps/8967
 learn_toc_path:
   - Copilot and agent capabilities
@@ -166,6 +167,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15374 [SOA] Fix incoming email contact warnings and sender display](../../../changes/bcapps/15374.md) (code change): "Sales Order Agent incoming email review page now displays senders correctly"
 - [#15380 Show readable troubleshooting report conversations](../../../changes/bcapps/15380.md) (code change): "Troubleshooting Session card now displays saved AI conversations as readable text with questions, answers"
 - [#15699 Fix AI consumption navigation, totals and permission coverage](../../../changes/bcapps/15699.md) (code change): "AI Consumption page and both agent-consumption pages"
+- [#15922 Slice 646380: [SOA] Let non-admins create the Sales Order Agent through Agent Creation Control](../../../changes/bcapps/15922.md) (code change): "Agent Creation Control rules can create Sales Order Agents"
 - [#8967 Ability to archive agents](../../../changes/bcapps/8967.md) (code change): "Agents can now be archived by admins from the Agent List"
 - [Dynamics 365 Business Central agents: announcing new updates.](../../../posts/demiliani-com/13755.md) (community post): "GPT-5.3-chat becomes the default Copilot model, rolling out gradually"
 - [Dynamics 365 Business Central (and friends): where does your Copilot prompt go?](../../../posts/demiliani-com/15935.md) (community post): "The Allow data movement toggle appears only when Business Central environment location differs"

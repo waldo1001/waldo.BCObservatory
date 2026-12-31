@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15925",
+  "input_hash": "5970edff42469617d42a10a9ceb59b05d2fba1b2b91be71506adc4803b293262",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-31T00:46:24.268Z",
+  "issues": [
+    "Accurate; existing companies with the flag set are not repaired, as stated"
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025003,
+    "changes_in_call": 6
+  }
+}

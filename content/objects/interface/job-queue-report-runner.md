@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-30T00:58:24.599Z"
+  at: "2026-12-31T00:37:27.119Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 77faf034f287d4d437e8e7d208ae6340a391aaf395b2f9908829d103d2e95254
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/e66d47897914ffa7838d0fb260bbecc9d082b45d/src/Layers/W1/BaseApp/Modules/System/JobQueue/JobQueueReportRunner.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46/src/Layers/W1/BaseApp/Modules/System/JobQueue/JobQueueReportRunner.Interface.al
     title: src/Layers/W1/BaseApp/Modules/System/JobQueue/JobQueueReportRunner.Interface.al (releases/29.x)
     date: null
-    commit: e66d47897914ffa7838d0fb260bbecc9d082b45d
+    commit: a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46
     t: null
     quote: null
 links:
@@ -78,7 +78,7 @@ relations:
 
 > Interface "Job Queue Report Runner" in Base Application (System.Threading). 1 public procedures. Introduced in BC27, still in BC30.
 
-Base Application · System.Threading · BC27-30 · [source at e66d4789](https://github.com/microsoft/BCApps/blob/e66d47897914ffa7838d0fb260bbecc9d082b45d/src/Layers/W1/BaseApp/Modules/System/JobQueue/JobQueueReportRunner.Interface.al) · facts from BC29
+Base Application · System.Threading · BC27-30 · [source at a3a3c72e](https://github.com/microsoft/BCApps/blob/a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46/src/Layers/W1/BaseApp/Modules/System/JobQueue/JobQueueReportRunner.Interface.al) · facts from BC29
 
 ## Procedures
 

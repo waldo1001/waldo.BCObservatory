@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.754Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -287,11 +287,13 @@ links:
     - post/waldo-be/317739
     - post/yzhums-com/67105
     - post/yzhums-com/68406
+    - post/yzhums-com/69075
     - post/yzhums-com/69209
     - post/yzhums-com/72784
     - post/yzhums-com/74541
     - post/yzhums-com/75111
     - post/yzhums-com/75370
+    - post/yzhums-com/76443
     - post/yzhums-com/76546
     - post/yzhums-com/76863
     - post/yzhums-com/77813
@@ -307,7 +309,7 @@ coverage:
   learn: 31
   code: 0
   video: 11
-  blog: 23
+  blog: 25
   guideline: 0
 bc_forms: []
 member_hash: 930971b86417f2cb2b2eec1be9a17360eecf5bc00c57b0be177b1f74f8f8c24d
@@ -491,11 +493,13 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Troubleshooting Series – Ep2 – Admin Center – Sessions](../../../posts/waldo-be/317739.md) (community post): "Sessions window in the Business Central Admin Center allows partners and delegated admins to view active sessions"
 - [Dynamics 365 Business Central: How to get database usage through API](../../../posts/yzhums-com/67105.md) (community post): "retrieve Business Central environment database usage through the Admin Center API"
 - [Major update of Dynamics 365 Business Central 2025 release wave 2 (BC27) is available for existing customers](../../../posts/yzhums-com/68406.md) (community post): "Admins can move the scheduled date within the update period through the Business Central Admin Center"
+- [Business Central 2025 wave 2 (BC27): Cancel running environment update](../../../posts/yzhums-com/69075.md) (community post): "ability to cancel running environment updates from the admin center"
 - [Dynamics 365 Business Central: Uninstall apps from Admin Center](../../../posts/yzhums-com/69209.md) (community post): "Use the Manage Apps page in Business Central Administration Center to uninstall apps"
 - [Dynamics 365 Business Central: Microsoft now displays the full name of the Country/Region when creating a new environment](../../../posts/yzhums-com/72784.md) (community post): "Business Central Admin Center now shows full country/region names during environment creation"
 - [Dynamics 365 Business Central: Upload, install, and manage PTEs in the admin center (Remove ability to upload and install PTEs from Extension Management page)](../../../posts/yzhums-com/74541.md) (community post): "Administrators can now upload and manage PTEs directly from the Business Central Admin Center"
-- [Dynamics 365 Business Central: How to navigate directly from the BC admin center to the Power Platform admin center](../../../posts/yzhums-com/75111.md) (community post): "navigate directly from the Business Central admin center to the Power Platform admin center by selecting an environment"
+- [Dynamics 365 Business Central: How to navigate directly from the BC admin center to the Power Platform admin center](../../../posts/yzhums-com/75111.md) (community post): "navigate directly from the Business Central admin center to the Power Platform admin center"
 - [Dynamics 365 Business Central: Database exports are now significantly faster and more reliable](../../../posts/yzhums-com/75370.md) (community post): "Database exports are now significantly faster and more reliable with failure rates below 1%"
+- [General Availability: Dynamics 365 Business Central 2026 release wave 2 (BC29)](../../../posts/yzhums-com/76443.md) (community post): "Dynamics 365 Business Central 2026 wave 2 is now generally available for cloud customers"
 - [Business Central 2026 release wave 2 (BC29): Cancelling a scheduled PTE update install (Next Major/Next Minor) in admin center](../../../posts/yzhums-com/76546.md) (community post): "a PTE install scheduled from the Business Central admin center"
 - [The Early Access Preview for Dynamics 365 Business Central 2027 release wave 1 (BC30) is available](../../../posts/yzhums-com/76863.md) (community post): "Sandboxes can be created in US, DE, or GB regions from the Business Central admin center"
 - [Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)](../../../posts/yzhums-com/77813.md) (community post): "Business Central Admin Center Environments page now includes filtering options for name, application family, type, and state"

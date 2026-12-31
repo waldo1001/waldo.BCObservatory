@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:16:25.040Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -415,7 +415,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to distinguish Positive and Negative Adjustments from Item Journals vs. Physical Inventory Journals in Item Ledger Entries](../../../posts/yzhums-com/75164.md) (community post): "distinguish Positive and Negative Adjustments from Item Journals versus Physical Inventory Journals"
 - [What's New: Warehouse Management (2023 release wave 2)](../../../videos/8KMcu4B_eTk.md) (video): "put-away templates; bin policy; warehouse configuration; picking by ranking"
 - [What's new in SCM: Subcontracting (2026 release wave 2)](../../../videos/QdWPlIV3Avk.md) (video): "Warehouse integration for subcontracting; Warehouse receipt for subcontracting operations"
-- [What's New: Concurrency in Warehousing (2024 release wave 1)](../../../videos/QfOgUCXg94o.md) (video): "Concurrency in Warehousing (2024 release wave 1)"
+- [What's New: Concurrency in Warehousing (2024 release wave 1)](../../../videos/QfOgUCXg94o.md) (video): "Concurrent warehouse entry posting; Number sequences for entry numbering"
 - [What's New: Project Management Receive Project Items with Receipts or Put-Aways(2025 release wave 1)](../../../videos/sVlPlmok5U8.md) (video): "warehouse receipt; put-away; project purchases; warehouse processes"
 - [What's New in Manufacturing: Integration to Warehouse (2025 release wave 1)](../../../videos/vnaySMIKnp8.md) (video): "Warehouse Putaway for Production Output; Automatic Putaway Document Generation; Putaway Creation"
 - [What's new: Business Central Mobile App and Barcode Scanning (2024 release wave 1)](../../../videos/W2yhU8eXT5w.md) (video): "barcode scanning; mobile app; warehouse pick; continuous scanning"

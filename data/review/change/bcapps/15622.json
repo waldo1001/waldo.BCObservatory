@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15622",
+  "input_hash": "e99a88b05529ee7ef4b2c395f680a98585903b78e2e67e3dde7db20d70d9e6d5",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2026-12-31T00:46:24.268Z",
+  "issues": [
+    "Accurate; hidden read-only Line No. added to five journal pages plus RU Item Journal"
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.025003,
+    "changes_in_call": 6
+  }
+}

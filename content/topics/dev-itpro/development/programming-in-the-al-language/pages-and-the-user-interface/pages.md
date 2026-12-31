@@ -12,7 +12,7 @@ review:
   at: "2026-12-25T00:47:21.260Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -299,6 +299,8 @@ links:
     - post/aardvarklabs-blog/3837
     - post/demiliani-com/12439
     - post/demiliani-com/12623
+    - post/dvlprlife-com/https-www-dvlprlife-com-2026-07-weekly-review-business-central-al-development-june-28-july-4-2026--3ba0f69570
+    - post/gerardorenteria-blog/12557
     - post/gerardorenteria-blog/14993
     - post/gerardorenteria-blog/15725
     - post/yzhums-com/25134
@@ -334,7 +336,7 @@ coverage:
   learn: 33
   code: 0
   video: 2
-  blog: 18
+  blog: 20
   guideline: 0
 bc_forms: []
 member_hash: 181f7afb514c5280b30dcfe6b295f39a7433117d6ea6eddd11fd76cbbb17916a
@@ -440,6 +442,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Background Page Tasks in Business Central Explained](../../../../../posts/aardvarklabs-blog/3837.md) (community post): "OnPageBackgroundTaskCompleted fires for any completed page background task"
 - [Dynamics 365 Business Central: controlling the Summary system part.](../../../../../posts/demiliani-com/12439.md) (community post): "Developers can control the Summary part using the DefaultSummaryPart identifier on Card, Document, and ListPlus pages"
 - [Dynamics 365 Business Central: previewing PDF files in web client using the new ExtendedDataType = Document.](../../../../../posts/demiliani-com/12623.md) (community post): "New Document ExtendedDataType available in v27 for Media and MediaSet fields"
+- [Weekly Review: Business Central AL Development – June 28–July 4, 2026](../../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-07-weekly-review-business-central-al-development-june-28-july-4-2026--3ba0f69570.md) (community post): "PageBackgroundTask is an AL-native option for timed refreshes or polling on pages"
+- [🔐 Partial Masking in Business Central: Smart Data Protection 👀](../../../../../posts/gerardorenteria-blog/12557.md) (community post): "Page extensions add calculated fields with assist buttons"
 - [🧭 Page Explorer for Business Central: everything a page hides, in plain sight](../../../../../posts/gerardorenteria-blog/14993.md) (community post): "It uses the native Page Summary Provider codeunit to parse page metadata"
 - [👀 Watch List: the fields you check every day, one click away](../../../../../posts/gerardorenteria-blog/15725.md) (community post): "view their current values in a list, Role Center part, or factbox"
 - [Dynamics 365 Business Central: How to note the records that the user has selected on the Subpage/Lines (Page.SetSelectionFilter in part)](../../../../../posts/yzhums-com/25134.md) (community post): "Page.SetSelectionFilter gets user-selected records and applies a 'marked only' filter"

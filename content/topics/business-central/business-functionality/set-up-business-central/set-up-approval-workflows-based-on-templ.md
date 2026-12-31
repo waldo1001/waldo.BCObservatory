@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:02:18.371Z"
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -107,6 +107,8 @@ links:
     - post/yzhums-com/70683
     - post/yzhums-com/72806
   guidelines: []
+  changes:
+    - change/bcapps/15883
 learn_toc_path:
   - Business functionality
   - Set up Business Central
@@ -175,10 +177,11 @@ Start with "Set up approval workflows" for the overall flow, then "How to create
   - In the observatory: [Page 1513 "Notification Schedule"](../../../../objects/page/1513.md), [Page 1521 "Workflow Responses"](../../../../objects/page/1521.md), [Page 663 "Approval User Setup"](../../../../objects/page/663.md), [Report 1320 "Notification Email"](../../../../objects/report/1320.md)
 - [Specify when and how to receive workflow notifications](https://learn.microsoft.com/dynamics365/business-central/across-how-to-specify-when-and-how-to-receive-notifications): Set up how and when approval users receive workflow notifications, including choosing email or note delivery and scheduling frequency.
 
-## Videos and posts
+## Videos, posts and code changes
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#15883 Purchases: Block Make Order on a blanket purchase order pending approval](../../../../changes/bcapps/15883.md) (code change): "preventing users from bypassing approval workflows by making orders while blanket orders are pending approval"
 - [Dynamics 365 Business Central: How to hide the confirmation message (An approval request has been sent) when sending an Approval Request?](../../../../posts/yzhums-com/70683.md) (community post): "Approval workflows in Business Central can be configured to hide the confirmation message"
 - [Business Central 2026 release wave 1 (BC28): Newly added Workflow Templates (Item Journals & Requisition Worksheets) missing in upgraded environments](../../../../posts/yzhums-com/72806.md) (community post): "Item journals and requisition worksheets now support approval workflows in BC28"
 

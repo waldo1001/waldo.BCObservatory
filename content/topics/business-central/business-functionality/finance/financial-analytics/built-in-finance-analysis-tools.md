@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:25:16.803Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -111,6 +111,7 @@ links:
     - change/bcapps/12213
     - change/bcapps/15117
     - change/bcapps/15334
+    - change/bcapps/15597
 learn_toc_path:
   - Business functionality
   - Finance
@@ -212,6 +213,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12213 [Financial Reports] Add row and column definition preview](../../../../../changes/bcapps/12213.md) (code change): "Financial report row and column definitions now include preview capability"
 - [#15117 [29.x]-Bug 662482 Calculate and Post VAT Settlement does not update analysis views with Update on Posting](../../../../../changes/bcapps/15117.md) (code change): "Calculate and Post VAT Settlement report now updates analysis views"
 - [#15334 [main] FinRep: Dimension Perspectives feature does not work with Statistical Account](../../../../../changes/bcapps/15334.md) (code change): "Dimension Perspectives in financial reports now work for statistical account rows"
+- [#15597 Bug 665929: Preserve financial report cell cache across row marking](../../../../../changes/bcapps/15597.md) (code change): "improving performance by approximately 9.5% for large reports"
 - [Dynamics GP to Business Central – How to Recreate the GL Summary Enquiry using G/L Account Balance, Analysis Mode or an Analysis View](../../../../../posts/thedynamicsexplorer-com/8821.md) (community post): "Three methods to view GL balances like Dynamics GP"
 - [What's New: Enhanced Financial Analytics (2026 release wave 1)](../../../../../videos/fxrVyBD8UoU.md) (video): "Enhanced Financial Analytics 2026 release wave 1 trial balance"
 - [Edit G/L Budgets in a Spreadsheet inside Business Central (Advanced Spreadsheets and Reporting)](../../../../../videos/WYd8Qn3wVQQ.md) (video): "gl budgets; spreadsheet editing; budget regions; formulas; dimensions"

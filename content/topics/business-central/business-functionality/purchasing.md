@@ -12,7 +12,7 @@ review:
   at: "2026-11-28T01:08:02.450Z"
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2026-12-31T00:47:23.193Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -472,6 +472,7 @@ links:
     - change/bcapps/14879
     - change/bcapps/14903
     - change/bcapps/15050
+    - change/bcapps/15102
     - change/bcapps/15124
     - change/bcapps/15127
     - change/bcapps/8959
@@ -690,6 +691,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14879 Purchases: Restore order quantities when posting a corrective credit memo from the list](../../../changes/bcapps/14879.md) (code change): "Posting a corrective purchase credit memo from the Purchase Credit Memos list now properly restores order quantities"
 - [#14903 [master] Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount from Statistics when Prices Including VAT is enabled.](../../../changes/bcapps/14903.md) (code change): "Fixed incorrect recalculation of unit cost (LCY) when VAT amount is adjusted"
 - [#15050 [29.x][ALL-E] Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount from Statistics when Prices Including VAT is enabled.](../../../changes/bcapps/15050.md) (code change): "Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount"
+- [#15102 Purchases: Undo receipt reverses only the not invoiced warehouse quantity](../../../changes/bcapps/15102.md) (code change): "fixing inventory and warehouse mismatches when a partially invoiced purchase receipt is cancelled"
 - [#15124 [master]Prevent Non-Inventory Purchase Lines from Reserving against Unrelated Production Components](../../../changes/bcapps/15124.md) (code change): "Purchase line reservation now validates the item's Reserve setting"
 - [#15127 [W1][Event Request] Codeunit 1313 "Correct Posted Purch. Invoice" - OnBeforeUpdatePurchaseOrderLinesFromCancelledInvoice](../../../changes/bcapps/15127.md) (code change): "purchase invoice correction, allowing subscribers to handle or modify the update logic"
 - [#8959 Deliverable 638799: Spend Requests in Base App](../../../changes/bcapps/8959.md) (code change): "purchase documents can reference a spend request number, which updates the request on posting"
@@ -730,7 +732,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's New: Enhanced Purchase Order Matching with Copilot (2025 release wave 1)](../../../videos/D56EVy3JgHA.md) (video): "purchase order matching; item references; invoice lines; matching rules"
 - [What's Cooking in Business Central: Edit Purchase Order Emails before Sending them to your Supplier](../../../videos/DvZd6y69sWk.md) (video): "Edit purchase order emails before sending them to your Supplier"
 - [What's New: Matching Purchase Invoices to Order and Receipt Lines (2026 release wave 1)](../../../videos/kDiDMPEaU0E.md) (video): "Match invoice line to multiple order lines; Match invoice to partial"
-- [What's New: Supply Chain Management - overview (2026 release wave 1)](../../../videos/sqjb_gsXqM8.md) (video): "Drop Shipment Process Enhancements"
+- [What's New: Supply Chain Management - overview (2026 release wave 1)](../../../videos/sqjb_gsXqM8.md) (video): "drop shipment; purchase order matching; document management"
 - [Interfrucht GmbH](../../../videos/WjF_sESaIPo.md) (video): "purchase order creation; mailbox monitoring; document extraction"
 
 ## Business Central pages and reports
