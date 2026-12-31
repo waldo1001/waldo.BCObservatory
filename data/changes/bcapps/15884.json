@@ -1,0 +1,91 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15884,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15884",
+  "base": "releases/29.x",
+  "major": "29",
+  "merged_at": "2026-12-30T08:45:51Z",
+  "merge_commit_sha": "5ecd1a711fe355066612b49ba09288d2438f62f5",
+  "author": "AleksanderGladkov",
+  "author_type": "User",
+  "labels": [
+    "Ownership: Needs Review",
+    "Team: Other"
+  ],
+  "community_contribution": false,
+  "title": "Bug 666461: [29.x] [NO] Mask VAT token exchange responses in Activity Log",
+  "body_hash": "eadc66fe74efddf4402e6d23a0a88f85ddd867f9bcb7d8ce71f3d12ce5e1900e",
+  "fixes_issues": [],
+  "work_items": [
+    666461
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Apps/NO/ElectronicVATSubmission/app/src/Connection/ElecVATOAuthMgt.Codeunit.al",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 2,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Apps/NO/ElectronicVATSubmission/test/src/ElecVATSubmissionUT.Codeunit.al",
+      "status": "modified",
+      "additions": 158,
+      "deletions": 0,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/W1/BaseApp/System/OAuth/OAuth20Mgt.Codeunit.al",
+      "status": "modified",
+      "additions": 27,
+      "deletions": 3,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "additions": 196,
+    "deletions": 5,
+    "al": 2
+  },
+  "join": {
+    "major": "29",
+    "commit": "e66d47897914ffa7838d0fb260bbecc9d082b45d",
+    "objects": [
+      {
+        "path": "src/Apps/NO/ElectronicVATSubmission/app/src/Connection/ElecVATOAuthMgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/10680",
+        "type": "codeunit",
+        "id": 10680,
+        "name": "Elec. VAT OAuth Mgt.",
+        "app": "ElectronicVATSubmission",
+        "cc": "no",
+        "page": "codeunit/10680-no"
+      },
+      {
+        "path": "src/Layers/W1/BaseApp/System/OAuth/OAuth20Mgt.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/1140",
+        "type": "codeunit",
+        "id": 1140,
+        "name": "OAuth 2.0 Mgt.",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/1140"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "administration",
+    "finance"
+  ],
+  "apps": [
+    "Base Application",
+    "ElectronicVATSubmission"
+  ]
+}

@@ -6,7 +6,7 @@
   "title": "Bug 665929: Preserve financial report cell cache across row marking",
   "url": "https://github.com/microsoft/BCApps/pull/15597",
   "published_at": "2026-12-30T13:51:26Z",
-  "state": "extracted",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-31T00:12:02.809Z"
@@ -25,6 +25,16 @@
       "kind": "fix",
       "behavior": false,
       "cost_usd": 0.00383
+    },
+    "linked": {
+      "at": "2026-12-31T00:12:47.704Z",
+      "objects": 3,
+      "unjoined": 1,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-31T00:12:47.709Z",
+      "path": "content/changes/bcapps/15597.md"
     }
   },
   "input_hash": "58b0ba704855bd2525b4f2cc263c6d7927fc56c9:c1",
@@ -46,5 +56,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "7f8a7355f367aceb106ee914e01098c57cfad0988adacaeee4370f9096fee495"
+  "output_hash": "38de3460c63675e8d71ae31187d44cf50dc8d08d4b853252505cc1f6dfcd38c3"
 }

@@ -1,0 +1,33 @@
+{
+  "item_id": "change/bcapps-prs/15682",
+  "number": 15682,
+  "title": "Harden XML URL resolution: opt-in default credentials",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "development"
+  ],
+  "summary": "XML Buffer Writer no longer uses default Windows credentials by default; callers on-premises must explicitly opt in via SetUseDefaultCredentials(true) when loading URLs requiring Windows authentication.",
+  "key_points": [
+    "Default credentials are disabled by default in XML URL resolution",
+    "New SetUseDefaultCredentials method lets on-premises callers enable Windows authentication for trusted endpoints",
+    "Existing public methods and XML parsing behavior unchanged",
+    "Callers relying on implicit authentication must add explicit opt-in",
+    "Anonymous feeds require no changes"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration",
+    "administration"
+  ],
+  "quote": "default credentials are off by default. New `SetUseDefaultCredentials(Boolean)` (OnPrem) lets callers opt in for trusted endpoints requiring Windows authentication.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003541,
+    "changes_in_call": 1
+  }
+}

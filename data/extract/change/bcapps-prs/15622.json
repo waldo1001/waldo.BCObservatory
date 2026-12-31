@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/15622",
+  "number": 15622,
+  "title": "Journals: allow adding Line No. through personalization",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "manufacturing",
+    "inventory"
+  ],
+  "summary": "Line No. field is now available for personalization on five journal pages (Item Journal, Production Journal, Output Journal, Consumption Journal, and Capacity Journal) by adding hidden, read-only controls bound to the Line No. field.",
+  "key_points": [
+    "Added Line No. field controls to five journal page repeaters with Visible=false and Editable=false properties",
+    "Controls positioned after Document No. and follow existing patterns from Item Journal Lines",
+    "ApplicationArea matches the respective system (Basic, Suite or Manufacturing)",
+    "New tests verify that each page has exactly one hidden, read-only Line No. control",
+    "RU layer Item Journal page also updated to maintain consistency"
+  ],
+  "change_kind": "feature",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "inventory",
+    "manufacturing"
+  ],
+  "quote": null,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.004519,
+    "changes_in_call": 1
+  }
+}

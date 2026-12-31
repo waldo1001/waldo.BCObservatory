@@ -6,7 +6,7 @@
   "title": "Quality Management: Don't mark the company's checklist setup as done",
   "url": "https://github.com/microsoft/BCApps/pull/15925",
   "published_at": "2026-12-30T14:01:14Z",
-  "state": "fetched",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-31T00:12:02.809Z"
@@ -18,6 +18,23 @@
       "al": 1,
       "objects": 1,
       "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-31T00:12:47.711Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.003952
+    },
+    "linked": {
+      "at": "2026-12-31T00:12:47.868Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-31T00:12:47.873Z",
+      "path": "content/changes/bcapps/15925.md"
     }
   },
   "input_hash": "c6346d3e7b338482f0afbe50ef0d3ecb7acb0657:c1",
@@ -41,5 +58,5 @@
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "dc87fc554dd251532bee5ffcb1d3acab2e1bead4dab7dc312766ea64058eb15a"
+  "output_hash": "77d1d47d88713d52875a092c89390ed417b6d4c2913d08e9948b4cb84b8c42c6"
 }

@@ -1,0 +1,63 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15682,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15682",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-30T13:51:26Z",
+  "merge_commit_sha": "53624d080f01a5484cc9d18284a5c7d26860db52",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Harden XML URL resolution: opt-in default credentials",
+  "body_hash": "afb5d5ce18432116ad53517d9e2308c4892902e27c4c8e08957554387684e01d",
+  "fixes_issues": [],
+  "work_items": [
+    666290
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/BaseApp/System/DataExchange/XMLBufferWriter.Codeunit.al",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 1,
+      "class": "al-src"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "additions": 14,
+    "deletions": 1,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/System/DataExchange/XMLBufferWriter.Codeunit.al",
+        "status": "modified",
+        "key": "codeunit/1235",
+        "type": "codeunit",
+        "id": 1235,
+        "name": "XML Buffer Writer",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "codeunit/1235"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "development"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

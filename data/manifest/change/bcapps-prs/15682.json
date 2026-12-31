@@ -6,10 +6,35 @@
   "title": "Harden XML URL resolution: opt-in default credentials",
   "url": "https://github.com/microsoft/BCApps/pull/15682",
   "published_at": "2026-12-30T13:51:26Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-31T00:12:02.809Z"
+    },
+    "fetched": {
+      "at": "2026-12-31T00:12:48.965Z",
+      "change_class": "code",
+      "files": 1,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-31T00:12:52.905Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": true,
+      "cost_usd": 0.003541
+    },
+    "linked": {
+      "at": "2026-12-31T00:12:53.066Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2026-12-31T00:12:53.071Z",
+      "path": "content/changes/bcapps/15682.md"
     }
   },
   "input_hash": "53624d080f01a5484cc9d18284a5c7d26860db52:c1",
@@ -28,5 +53,8 @@
     ],
     "community_contribution": false,
     "title_key": "harden xml url resolution opt in default credentials"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "7cc64239d4c42ec8f08bd91eeced1a6f018b6097a1aab3437c0482d348d84a54"
 }

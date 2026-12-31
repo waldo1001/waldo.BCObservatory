@@ -1,0 +1,34 @@
+{
+  "item_id": "change/bcapps-prs/15884",
+  "number": 15884,
+  "title": "Bug 666461: [29.x] [NO] Mask VAT token exchange responses in Activity Log",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "administration",
+    "finance"
+  ],
+  "summary": "Token exchange responses in Electronic VAT submission for Norway are now masked in Activity Log to prevent storing sensitive content, while error messages are limited to HTTP status and reason.",
+  "key_points": [
+    "OAuth token exchange responses no longer logged in Activity Log",
+    "Error details sanitized to show only HTTP status and reason phrase",
+    "Caller receives full response unchanged",
+    "Affects new log entries only; historical logs remain unchanged",
+    "New regression tests verify masking and error sanitization"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration",
+    "localization"
+  ],
+  "quote": "Mask token exchange content in new log entries and keep error messages limited to HTTP status and reason.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.00343,
+    "changes_in_call": 1
+  }
+}

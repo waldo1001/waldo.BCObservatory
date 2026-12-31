@@ -6,10 +6,35 @@
   "title": "Bug 666461: [29.x] [NO] Mask VAT token exchange responses in Activity Log",
   "url": "https://github.com/microsoft/BCApps/pull/15884",
   "published_at": "2026-12-30T08:45:51Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-31T00:12:02.809Z"
+    },
+    "fetched": {
+      "at": "2026-12-31T00:12:50.477Z",
+      "change_class": "code",
+      "files": 3,
+      "al": 2,
+      "objects": 2,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-31T00:12:54.283Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.00343
+    },
+    "linked": {
+      "at": "2026-12-31T00:12:54.431Z",
+      "objects": 2,
+      "unjoined": 0,
+      "commit": "e66d47897914ffa7838d0fb260bbecc9d082b45d"
+    },
+    "published": {
+      "at": "2026-12-31T00:12:54.435Z",
+      "path": "content/changes/bcapps/15884.md"
     }
   },
   "input_hash": "5ecd1a711fe355066612b49ba09288d2438f62f5:c1",
@@ -29,5 +54,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug 666461 29 x no mask vat token exchange responses in activity log"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "a15ec510724d37fe4ba27baa98482d114018495e00c5a0b648c48aef52d73451"
 }

@@ -1,0 +1,40 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15815,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15815",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-30T10:11:54Z",
+  "merge_commit_sha": "b86478baf7f43ec02166a57c6143a89103a7c1c2",
+  "author": "ChethanT",
+  "author_type": "User",
+  "labels": [
+    "AL: Apps (W1)",
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Bug 654802: Reduce repeated setup in Subcontracting vendor and WIP regression tests",
+  "body_hash": "785625c5853edf96b5e07a18090f2402c70c2fc679f174fa2c209c13d238b156",
+  "fixes_issues": [],
+  "work_items": [
+    654802
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 6,
+    "additions": 6658,
+    "deletions": 6240,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

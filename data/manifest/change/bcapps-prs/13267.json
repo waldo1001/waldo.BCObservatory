@@ -6,10 +6,35 @@
   "title": "[Backport 29.x] [Extensibility Request] [SCM] 2026-10-26",
   "url": "https://github.com/microsoft/BCApps/pull/13267",
   "published_at": "2026-12-30T12:18:39Z",
-  "state": "discovered",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-12-31T00:12:02.809Z"
+    },
+    "fetched": {
+      "at": "2026-12-31T00:12:49.026Z",
+      "change_class": "code",
+      "files": 15,
+      "al": 15,
+      "objects": 15,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2026-12-31T00:12:53.530Z",
+      "prompt": "extract-change@1",
+      "kind": "feature",
+      "behavior": false,
+      "cost_usd": 0.003997
+    },
+    "linked": {
+      "at": "2026-12-31T00:12:53.687Z",
+      "objects": 15,
+      "unjoined": 0,
+      "commit": "e66d47897914ffa7838d0fb260bbecc9d082b45d"
+    },
+    "published": {
+      "at": "2026-12-31T00:12:53.693Z",
+      "path": "content/changes/bcapps/13267.md"
     }
   },
   "input_hash": "f03fd8713cb456530c4146224f5685761df7bb48:c1",
@@ -33,5 +58,8 @@
     ],
     "community_contribution": false,
     "title_key": "backport 29 x extensibility request scm 2026 10 26"
-  }
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "f18c9b298f9546e33fc0ca1edbe8bbb737797d78638729b9d1c586d2fdce4774"
 }

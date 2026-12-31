@@ -6,7 +6,7 @@
   "title": "Bug 654802: Reduce repeated setup in Subcontracting vendor and WIP regression tests",
   "url": "https://github.com/microsoft/BCApps/pull/15815",
   "published_at": "2026-12-30T10:11:54Z",
-  "state": "discovered",
+  "state": "skipped",
   "stages": {
     "discovered": {
       "at": "2026-12-31T00:12:02.809Z"
@@ -29,5 +29,8 @@
     ],
     "community_contribution": false,
     "title_key": "bug 654802 reduce repeated setup in subcontracting vendor and wip regression tests"
-  }
+  },
+  "skip": "non-code",
+  "skipped_at": "2026-12-31T00:12:49.633Z",
+  "retry_after": null
 }
