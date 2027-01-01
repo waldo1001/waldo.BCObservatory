@@ -37,286 +37,276 @@
       "docs/learn-devitpro/dev-itpro/compliance/apptest-countries-and-translations.md@90b44bac961a4a76": {
         "verdict": "drop",
         "reason": "General Business Central country/language availability page, not specific to Expense Agent.",
-        "at": "2026-12-11T01:03:27.842Z"
+        "at": "2027-01-01T00:43:50.069Z"
       },
       "docs/learn-smb-docs/business-central/about-locale-language.md@3d7fc4f5543ca12f": {
         "verdict": "drop",
-        "reason": "General multilanguage and region settings, unrelated to the Expense Agent expansion.",
-        "at": "2026-12-11T01:03:27.842Z"
+        "reason": "General multilanguage settings for Business Central, unrelated to Expense Agent language support.",
+        "at": "2027-01-01T00:43:50.069Z"
       },
       "docs/learn-smb-docs/business-central/copilot-agents-region-language-availability.md@ee7893406918b882": {
         "verdict": "keep",
-        "reason": "Reference page for Copilot and agent country/language availability that lists Expense Agent, so it documents this feature's scope.",
-        "at": "2026-12-11T01:03:27.842Z"
+        "reason": "Documents country/region and language availability for Copilot agents including Expense Agent, which is what this feature expands.",
+        "at": "2027-01-01T00:43:50.069Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/Czech/fixed-assets.md@adbfab4b4d92d780": {
         "verdict": "drop",
         "reason": "Czech fixed assets localization, unrelated to Expense Agent.",
-        "at": "2026-12-11T01:03:27.842Z"
+        "at": "2027-01-01T00:43:50.069Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/Czech/how-to-depreciate-holidays-for-fixed-assets.md@3578c623e02c707c": {
         "verdict": "drop",
         "reason": "Czech depreciation holidays, unrelated to Expense Agent.",
-        "at": "2026-12-11T01:03:27.842Z"
+        "at": "2027-01-01T00:43:50.069Z"
       },
       "docs/learn-smb-docs/business-central/LocalFunctionality/Czech/how-to-post-disposal-of-fixed-asset.md@9f78f5d153f7c559": {
         "verdict": "drop",
-        "reason": "Czech FA disposal posting, unrelated to Expense Agent.",
-        "at": "2026-12-11T01:03:27.842Z"
+        "reason": "Czech fixed asset disposal posting, unrelated to Expense Agent.",
+        "at": "2027-01-01T00:43:50.069Z"
       },
-      "video/Ax8yXCf7BY4#8@540c7fa06cc0c991": {
+      "video/cVfZoDwKYpI#4@c5721fa61e29960d": {
         "verdict": "drop",
-        "reason": "Intrastat Czech localization, a different capability.",
-        "at": "2026-12-11T01:03:27.842Z"
-      },
-      "video/cVfZoDwKYpI#4@eaf903be6424c76f": {
-        "verdict": "drop",
-        "reason": "Reading receipts in many languages is a different capability from supporting more user-interface languages and countries.",
-        "at": "2026-12-11T01:03:27.842Z"
+        "reason": "Describes processing receipts written in various languages, a different capability from agent language/region support.",
+        "at": "2027-01-01T00:43:50.069Z"
       },
       "video/kDixaZFPYE8#0@383ecc27de286746": {
         "verdict": "drop",
-        "reason": "Covers the earlier wave 1 languages (Danish, French, German, Spanish, English), not the new ones.",
-        "at": "2026-12-11T01:03:27.842Z"
+        "reason": "Describes the earlier wave 1 languages (Danish, French, German, Spanish, English), not the new additions.",
+        "at": "2027-01-01T00:43:50.069Z"
       },
       "video/kDixaZFPYE8#1@383ecc27de286746": {
         "verdict": "drop",
-        "reason": "Covers the earlier wave 1 country expansion, not worldwide availability.",
-        "at": "2026-12-11T01:03:27.842Z"
+        "reason": "Describes the earlier wave 1 country expansion, not availability in all countries.",
+        "at": "2027-01-01T00:43:50.069Z"
       },
       "video/tj1vvsmAMVs#16@58405336054111d0": {
         "verdict": "keep",
-        "reason": "Announces the new Expense Agent languages: Czech, Dutch, Icelandic, Italian, Norwegian and Swedish.",
-        "at": "2026-12-11T01:03:27.842Z"
+        "reason": "Announces the new languages Czech, Dutch, Icelandic, Italian, Norwegian and Swedish for Expense Agent.",
+        "at": "2027-01-01T00:43:50.069Z"
       },
       "video/tj1vvsmAMVs#17@58405336054111d0": {
         "verdict": "keep",
-        "reason": "Announces Expense Agent rolling out to all countries, the regional part of this feature.",
-        "at": "2026-12-11T01:03:27.842Z"
+        "reason": "Announces the worldwide rollout of Expense Agent to all countries.",
+        "at": "2027-01-01T00:43:50.069Z"
       }
     },
     "573254": {
       "docs/learn-smb-docs/business-central/expense-management/expense-management-per-diem-mileage.md@375796313c9bf7f5": {
         "verdict": "keep",
-        "reason": "The Learn page documents mileage rates by vehicle type, which is part of this feature.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "The page text describes mileage rates by vehicle type, which is part of this feature.",
+        "at": "2027-01-01T00:43:54.253Z"
       },
       "video/4TE8uwIi91k#3@4151766ef06f91dc": {
         "verdict": "drop",
         "reason": "It covers creating mileage expenses in the mobile app, not setting up rates by date range or vehicle type.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "at": "2027-01-01T00:43:54.253Z"
       },
-      "video/cVfZoDwKYpI#2@eaf903be6424c76f": {
+      "video/cVfZoDwKYpI#2@c5721fa61e29960d": {
         "verdict": "drop",
-        "reason": "It only describes general mileage calculation, with no date ranges or vehicle types.",
-        "at": "2026-11-30T14:55:02.336Z"
-      },
-      "video/cVfZoDwKYpI#48@eaf903be6424c76f": {
-        "verdict": "drop",
-        "reason": "It only mentions mileage settings in the setup dialog in general terms.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "It describes mileage calculation in general, with no date ranges or vehicle types.",
+        "at": "2027-01-01T00:43:54.253Z"
       },
       "video/cWVhWBMbXb4#0@2f207c763f05e3eb": {
         "verdict": "keep",
-        "reason": "It shows mileage allowances with start and end dates, one of this feature's capabilities.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "It shows the new start and end dates for mileage rates.",
+        "at": "2027-01-01T00:43:54.253Z"
       },
       "video/cWVhWBMbXb4#1@2f207c763f05e3eb": {
         "verdict": "keep",
-        "reason": "It shows different mileage rates for each vehicle type being applied automatically.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "It shows separate rates per vehicle type, applied automatically during expense entry.",
+        "at": "2027-01-01T00:43:54.253Z"
       },
       "video/cWVhWBMbXb4#2@2f207c763f05e3eb": {
         "verdict": "keep",
-        "reason": "It shows the new rate setup table organized by date range and vehicle type.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "It shows the new rate setup table by date range and vehicle type.",
+        "at": "2027-01-01T00:43:54.253Z"
       },
       "video/Fz8NLByllRc#0@006d588a45bb025c": {
         "verdict": "drop",
-        "reason": "It shows basic mileage expense creation from 2026 release wave 1, an older capability.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "It shows the older wave 1 way of creating mileage expenses.",
+        "at": "2027-01-01T00:43:54.253Z"
       },
       "video/Fz8NLByllRc#2@006d588a45bb025c": {
         "verdict": "drop",
-        "reason": "It shows the basic distance-based rate calculation from 2026 release wave 1, without date or vehicle logic.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "It describes the older calculation from distance and a single configured rate.",
+        "at": "2027-01-01T00:43:54.253Z"
       },
       "video/Fz8NLByllRc#3@006d588a45bb025c": {
         "verdict": "drop",
-        "reason": "It shows the round trip toggle, which is a different capability.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "The round trip toggle is a different capability.",
+        "at": "2027-01-01T00:43:54.253Z"
       },
       "video/Fz8NLByllRc#4@006d588a45bb025c": {
         "verdict": "drop",
-        "reason": "It shows the older setting for a single rate per distance unit, not rates by date range or vehicle type.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "It covers the older flat rate per unit, with no date ranges or vehicle types.",
+        "at": "2027-01-01T00:43:54.253Z"
       },
       "video/Fz8NLByllRc#5@006d588a45bb025c": {
         "verdict": "drop",
-        "reason": "It shows the shortest-route setting, which is a different capability.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "Enforcing the shortest route is a different capability.",
+        "at": "2027-01-01T00:43:54.253Z"
       },
       "video/P1V4jy08YM8#12@1189b8c84f8b1156": {
         "verdict": "drop",
-        "reason": "It shows the older rate-per-unit configuration only.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "It covers the older rate-per-unit configuration only.",
+        "at": "2027-01-01T00:43:54.253Z"
       },
       "video/tj1vvsmAMVs#0@58405336054111d0": {
         "verdict": "keep",
-        "reason": "It announces rates set by period that are applied automatically based on the expense date.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "It announces period-based mileage rates applied by expense date.",
+        "at": "2027-01-01T00:43:54.253Z"
       },
       "video/tj1vvsmAMVs#1@58405336054111d0": {
         "verdict": "keep",
-        "reason": "It announces rates for each vehicle type combined with date ranges.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "It announces vehicle-type rates combined with date ranges.",
+        "at": "2027-01-01T00:43:54.253Z"
       }
     },
     "573255": {
       "docs/learn-smb-docs/business-central/expense-management/expense-agent-approve-reports.md@01968a33987e157f": {
         "verdict": "keep",
         "reason": "Documents approvers reviewing compliance warnings and policy flags and approving reports with policy issues.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "docs/learn-smb-docs/business-central/expense-management/expense-agent-policy-compliance.md@4e244709448ac6a1": {
         "verdict": "keep",
-        "reason": "Explains AI-assisted policy evaluation and how approvers find and act on compliance outcomes.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Explains AI-assisted policy evaluation and how approvers find and act on compliance information.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "docs/learn-smb-docs/business-central/expense-management/expense-management-categories-rules.md@b28da42debf3deac": {
         "verdict": "keep",
-        "reason": "Covers setting up AI-evaluated natural-language expense policies used for validation.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Documents setting up AI-evaluated natural-language expense policies.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "docs/learn-smb-docs/business-central/expense-management/faqs-expense-agent.md@bb51fd57eacca564": {
         "verdict": "drop",
-        "reason": "General Responsible AI overview of the agent that mentions only rule validation, not AI policy approvals.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "General Responsible AI overview of the agent that only mentions rule validation.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/4TE8uwIi91k#6@4151766ef06f91dc": {
-        "verdict": "drop",
-        "reason": "Focuses on the mobile app approval experience rather than the AI policy validation capability.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "verdict": "keep",
+        "reason": "Shows approvers checking compliance issues and overriding policy flags before approving.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/ARKckFygbWQ#6@a609e2db11d837c2": {
         "verdict": "drop",
-        "reason": "Generic compliance checking based on rules and settings, with no natural-language AI policy evaluation described.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Generic compliance check on configured rules, with no sign of AI natural-language policy evaluation.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/cVfZoDwKYpI#42@c5721fa61e29960d": {
         "verdict": "drop",
-        "reason": "About expense category configuration, which is a different capability.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "About expense category configuration, not policy-based approvals.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/cVfZoDwKYpI#45@c5721fa61e29960d": {
         "verdict": "drop",
         "reason": "Describes deterministic hard rules, not natural-language AI policies.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/cVfZoDwKYpI#46@c5721fa61e29960d": {
         "verdict": "keep",
-        "reason": "Shows natural-language policies for business class, hotel and alcohol scenarios, matching the feature.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Shows natural-language policies such as business class and hotel eligibility, which this feature evaluates.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/cVfZoDwKYpI#8@c5721fa61e29960d": {
         "verdict": "drop",
-        "reason": "Describes the general approval workflow without AI policy guidance.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Generic manager approval workflow with no AI policy guidance.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/cVfZoDwKYpI#9@c5721fa61e29960d": {
         "verdict": "drop",
-        "reason": "Too general a mention of running policies and rules to tie to AI-driven approvals.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Too general a mention of running policies and rules.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
-      "video/egE6UdOfar0#6@67389b4438580ebc": {
+      "video/egE6UdOfar0#6@0e5b1e8a5d18e453": {
         "verdict": "drop",
-        "reason": "Covers fixed compliance rules like maximum amounts, not natural-language policies.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Covers fixed-threshold compliance rules, not AI natural-language policies.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
-      "video/egE6UdOfar0#7@67389b4438580ebc": {
+      "video/egE6UdOfar0#7@0e5b1e8a5d18e453": {
         "verdict": "keep",
-        "reason": "Announces the policy-based approval mechanism for complex conditions like business class and hotel ratings.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Announces a policy-based approval mechanism for complex conditions like business class and hotel ratings.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/M0IzeLSn7qU#0@9f5cb02d6d7f5207": {
         "verdict": "keep",
-        "reason": "Directly demonstrates AI-driven approval policies that flag expenses for approvers without blocking them.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Shows AI-driven approval policies flagging expenses for approvers without blocking approval.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/o94V_lF8oNM#0@1d512c6f6ef0500e": {
         "verdict": "keep",
-        "reason": "Shows the toggle that enables AI evaluation of free-text policies to help approvers decide.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Shows the toggle for AI evaluation of free-text policies to help approvers decide.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/o94V_lF8oNM#1@1d512c6f6ef0500e": {
         "verdict": "drop",
-        "reason": "About submitters running checks before submission, which is a different capability from approval-time validation.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Pre-submission check by submitters, a different capability from evaluation after submission.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/o94V_lF8oNM#2@1d512c6f6ef0500e": {
         "verdict": "keep",
-        "reason": "Shows the flagged-policy status indicator that draws approvers' attention to possible non-compliance.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Shows the flagged-policies status that needs approver attention.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/o94V_lF8oNM#3@1d512c6f6ef0500e": {
         "verdict": "keep",
-        "reason": "Shows free-text policies that AI analyzes against submitted expenses.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Shows AI analyzing free-text category policies against submitted expenses.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/o94V_lF8oNM#4@1d512c6f6ef0500e": {
         "verdict": "drop",
-        "reason": "About a check the submitter starts before submitting, not the approval-time validation.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Submitter-run check before submission, not the approval-time validation.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/pjML7lXSsd0#0@f20771d19afa43c6": {
         "verdict": "drop",
-        "reason": "About AI categorization, not policy-based approvals.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "About AI categorization, not approvals.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/pjML7lXSsd0#2@f20771d19afa43c6": {
         "verdict": "keep",
-        "reason": "Describes the agent checking compliance against human-language policies during approval.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Shows the approval process checking compliance against company policies written in plain language.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/qZALauRY_So#0@bcb3d6ff0f8898f2": {
         "verdict": "drop",
-        "reason": "Describes the general approval workflow and notifications without AI policy validation.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Basic approval workflow with no AI policy validation.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/qZALauRY_So#1@bcb3d6ff0f8898f2": {
         "verdict": "drop",
-        "reason": "Describes AI suggestions given before submission rather than validation after submission for approvers.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Describes AI suggestions before submission, not the approver guidance after submission.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/qZALauRY_So#4@bcb3d6ff0f8898f2": {
         "verdict": "drop",
-        "reason": "About approval notifications only.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Only covers approval notifications.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/qZALauRY_So#5@bcb3d6ff0f8898f2": {
         "verdict": "drop",
-        "reason": "About rejecting and sending back reports, which is a generic approval action.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Only covers rejection and send-back.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/qZALauRY_So#6@bcb3d6ff0f8898f2": {
         "verdict": "drop",
-        "reason": "About recording the approval and posting it in Business Central.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Only covers recording the approval and posting.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/rSGCNMIBcpc#10@a5e7bc7a136aeeeb": {
-        "verdict": "drop",
-        "reason": "Vague mention of future policy enforcement, too general to tie to this feature.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "verdict": "keep",
+        "reason": "Previews enforcing a company policy written as a sentence on expense reports.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/tj1vvsmAMVs#5@58405336054111d0": {
         "verdict": "keep",
-        "reason": "Demonstrates AI checking expenses against human-readable travel policies.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Shows AI checking expenses against travel policies written as readable text.",
+        "at": "2027-01-01T00:43:46.894Z"
       },
       "video/tj1vvsmAMVs#6@58405336054111d0": {
         "verdict": "keep",
-        "reason": "Shows flagging non-compliant expenses to help approvers decide without hard blocking.",
-        "at": "2026-12-31T00:44:12.624Z"
+        "reason": "Shows policy flags helping approvers decide without hard blocking.",
+        "at": "2027-01-01T00:43:46.894Z"
       }
     },
     "573256": {
@@ -349,43 +339,43 @@
     "573257": {
       "docs/learn-smb-docs/business-central/expense-management/expense-agent-configuration-page.md@f8f3ca501a45b0e7": {
         "verdict": "drop",
-        "reason": "General setup page description that does not mention the trip-based grouping setting.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "This is a general setup page; it doesn't mention grouping expenses by trip.",
+        "at": "2027-01-01T00:43:47.927Z"
       },
       "docs/learn-smb-docs/business-central/expense-management/faqs-expense-agent.md@bb51fd57eacca564": {
         "verdict": "drop",
-        "reason": "General responsible AI FAQ listing expense grouping without describing trip-based report creation.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "This is a general FAQ about grouping and report creation; it doesn't describe trip-based reports.",
+        "at": "2027-01-01T00:43:47.927Z"
       },
-      "video/egE6UdOfar0#3@67389b4438580ebc": {
+      "video/egE6UdOfar0#3@0e5b1e8a5d18e453": {
         "verdict": "drop",
-        "reason": "Describes the existing period-based grouping, not the new trip-based grouping.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "It shows the existing period-based grouping, not the new trip-based grouping.",
+        "at": "2027-01-01T00:43:47.927Z"
       },
       "video/pjML7lXSsd0#34@f20771d19afa43c6": {
         "verdict": "drop",
-        "reason": "Generic comparison of manual and agent report workflows with no trip-based grouping.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "It describes the general expense-to-report workflow, not trip-based reports.",
+        "at": "2027-01-01T00:43:47.927Z"
       },
       "video/s3d9vW6tuT8#4@3d5e8d24c43c572f": {
         "verdict": "keep",
-        "reason": "Shows an expense report being created automatically from a travel request.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "It shows an expense report being created automatically from a travel request, which is part of trip-based report creation.",
+        "at": "2027-01-01T00:43:47.927Z"
       },
       "video/tj1vvsmAMVs#10@58405336054111d0": {
         "verdict": "keep",
-        "reason": "Shows trip expenses being assigned automatically to the expense report created from the travel request.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "It shows trip expenses being assigned automatically to the report created from the travel request.",
+        "at": "2027-01-01T00:43:47.927Z"
       },
       "video/tj1vvsmAMVs#9@58405336054111d0": {
         "verdict": "keep",
-        "reason": "Shows an approved travel request automatically creating an expense report and assigning trip receipts to it.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "It shows an expense report being created automatically once a travel request is approved, with the trip's receipts assigned to it.",
+        "at": "2027-01-01T00:43:47.927Z"
       },
       "video/vyQnSxRGJDA#5@2b7a55986f1f38f2": {
         "verdict": "drop",
-        "reason": "Per diem trip period detection is a different capability from trip-based expense report creation.",
-        "at": "2026-11-30T14:55:02.336Z"
+        "reason": "Detecting per diem trip periods is a different capability from grouping trip expenses into reports.",
+        "at": "2027-01-01T00:43:47.927Z"
       }
     },
     "573258": {
@@ -467,43 +457,43 @@
     "573261": {
       "docs/learn-devitpro/dev-itpro/developer/devenv-designing-role-centers.md@21dc507c99d098ae": {
         "verdict": "drop",
-        "reason": "General developer guidance on role center design, not the Expense Manager Role Center update.",
-        "at": "2026-12-23T00:58:50.268Z"
+        "reason": "This is a general developer guide to designing role centers and says nothing about the Expense Manager Role Center.",
+        "at": "2027-01-01T00:43:54.084Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-role-customization.md@9d8fee0d54fb3f6b": {
         "verdict": "drop",
-        "reason": "General role-based customization topic with no mention of the Expense Manager Role Center.",
-        "at": "2026-12-23T00:58:50.268Z"
+        "reason": "This page covers role-based customization in general, not the Expense Manager Role Center update.",
+        "at": "2027-01-01T00:43:54.084Z"
       },
       "docs/learn-smb-docs/business-central/company-hub.md@55f39798abe6ccbf": {
         "verdict": "drop",
-        "reason": "Describes the Company Hub, an unrelated landing page.",
-        "at": "2026-12-23T00:58:50.268Z"
+        "reason": "The Company Hub is a different landing page and has nothing to do with expense management.",
+        "at": "2027-01-01T00:43:54.084Z"
       },
-      "video/cVfZoDwKYpI#51@eaf903be6424c76f": {
+      "video/cVfZoDwKYpI#51@c5721fa61e29960d": {
         "verdict": "drop",
-        "reason": "Describes an expense report review page for finance operators, not the Expense Manager Role Center or its updates.",
-        "at": "2026-12-23T00:58:50.268Z"
+        "reason": "It shows a finance operator page for viewing expense reports, not the updated Expense Manager Role Center.",
+        "at": "2027-01-01T00:43:54.084Z"
       },
       "video/H5EuObmeF4o#27@9c72cc78eaf2706a": {
         "verdict": "drop",
-        "reason": "Covers the new Accounts Payable role center, a different capability.",
-        "at": "2026-12-23T00:58:50.268Z"
+        "reason": "It announces the new Accounts Payable Role Center, which is a different role center from Expense Manager.",
+        "at": "2027-01-01T00:43:54.084Z"
       },
       "video/Tl2B-85JQIw#0@040cbdbc820d95cc": {
         "verdict": "drop",
-        "reason": "Covers the Accounts Payable role center, not the Expense Manager Role Center.",
-        "at": "2026-12-23T00:58:50.268Z"
+        "reason": "It covers the Accounts Payable Role Center, not the Expense Manager Role Center.",
+        "at": "2027-01-01T00:43:54.084Z"
       },
       "video/Tl2B-85JQIw#1@040cbdbc820d95cc": {
         "verdict": "drop",
-        "reason": "Accounts Payable role center workflow consolidation, a different feature.",
-        "at": "2026-12-23T00:58:50.268Z"
+        "reason": "It describes accounts payable workflow consolidation in a different role center.",
+        "at": "2027-01-01T00:43:54.084Z"
       },
       "video/Tl2B-85JQIw#5@040cbdbc820d95cc": {
         "verdict": "drop",
-        "reason": "Payment and approval access in the Accounts Payable role center, not expense management.",
-        "at": "2026-12-23T00:58:50.268Z"
+        "reason": "It describes payment and approval access in the Accounts Payable Role Center, not Expense Manager.",
+        "at": "2027-01-01T00:43:54.084Z"
       }
     },
     "573262": {
@@ -556,122 +546,127 @@
       "docs/learn-smb-docs/business-central/expense-management/expense-agent-mobile-app.md@b002ff4ab3a52935": {
         "verdict": "keep",
         "reason": "Learn page documents the Expense Agent mobile app's capture, submission, approval and offline features.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/4TE8uwIi91k#0@4151766ef06f91dc": {
         "verdict": "keep",
-        "reason": "Shows automatic receipt capture from the phone camera in the mobile app.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Shows capturing receipts with the phone camera in the mobile app.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/4TE8uwIi91k#1@4151766ef06f91dc": {
         "verdict": "keep",
-        "reason": "Shows capturing and uploading multiple receipts at once in the mobile app.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Shows uploading multiple receipts at once from the mobile app.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/4TE8uwIi91k#2@4151766ef06f91dc": {
         "verdict": "keep",
-        "reason": "Shows OS share functionality sending gallery photos to the mobile app.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Shows sending receipts to the app through the phone's native share feature.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/4TE8uwIi91k#4@4151766ef06f91dc": {
         "verdict": "keep",
-        "reason": "Shows offline mode with receipts queued until the connection returns.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Shows offline capture with processing once the connection is back.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/4TE8uwIi91k#5@4151766ef06f91dc": {
         "verdict": "keep",
         "reason": "Shows submitting expense reports from the mobile app.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/cVfZoDwKYpI#0@c5721fa61e29960d": {
         "verdict": "drop",
-        "reason": "Describes the Expense Agent in general, not the mobile app capability.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "General overview of Expense Agent, not specific to the mobile app.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/cVfZoDwKYpI#35@c5721fa61e29960d": {
         "verdict": "drop",
-        "reason": "About the expense users entity, not the mobile app.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Covers the expense users entity, not the mobile app.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/cVfZoDwKYpI#36@c5721fa61e29960d": {
         "verdict": "drop",
-        "reason": "About shared mailbox submission, a different channel.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Covers submitting through a shared mailbox, a different channel.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/cVfZoDwKYpI#6@c5721fa61e29960d": {
         "verdict": "keep",
-        "reason": "Describes the mobile app's camera capture and share-to-app functionality.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Describes the mobile app's camera capture and share-to-app features.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/cVfZoDwKYpI#7@c5721fa61e29960d": {
         "verdict": "drop",
-        "reason": "About the web app, not the mobile app.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Covers the web app, not the mobile app.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/e_x5QF0vXgs#0@967003b9b7abfac9": {
         "verdict": "keep",
-        "reason": "Introduces the iOS/Android mobile app for capturing receipts with AI extraction.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Introduces the iOS/Android Expense Agent mobile app for capturing receipts.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/e_x5QF0vXgs#1@967003b9b7abfac9": {
         "verdict": "keep",
         "reason": "Shows receipt capture with edge detection in the mobile app.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/e_x5QF0vXgs#3@967003b9b7abfac9": {
         "verdict": "keep",
-        "reason": "Shows automatic extraction of expense details from receipts captured in the mobile app.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Shows AI pulling expense details from receipts captured in the mobile app.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/e_x5QF0vXgs#4@967003b9b7abfac9": {
         "verdict": "keep",
-        "reason": "Shows modifying extracted expense details in the mobile app before submission.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Shows editing extracted expense details in the mobile app before submitting.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/e_x5QF0vXgs#6@967003b9b7abfac9": {
         "verdict": "keep",
-        "reason": "Shows sharing receipts from the photo library into the app via OS sharing.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Shows sharing receipts from the phone's photo library to the app.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/e_x5QF0vXgs#7@967003b9b7abfac9": {
         "verdict": "keep",
-        "reason": "Shows offline receipt capture queued for later processing.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Shows offline receipt capture with queued processing.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/e_x5QF0vXgs#8@967003b9b7abfac9": {
         "verdict": "drop",
-        "reason": "About licensing requirements, which this feature doesn't describe.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "About licensing, which is not part of the capability this feature adds.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/e_x5QF0vXgs#9@967003b9b7abfac9": {
         "verdict": "keep",
-        "reason": "Confirms the mobile app is available on iOS and Android, which the feature names.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Confirms the mobile app is available on iOS and Android.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
-      "video/egE6UdOfar0#0@67389b4438580ebc": {
+      "video/egE6UdOfar0#0@0e5b1e8a5d18e453": {
         "verdict": "drop",
-        "reason": "About attaching receipts via email or the web app, not the mobile app.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Covers attaching receipts by email or the web app, not the mobile app.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
-      "video/egE6UdOfar0#9@67389b4438580ebc": {
+      "video/egE6UdOfar0#8@0e5b1e8a5d18e453": {
         "verdict": "drop",
-        "reason": "About the web app, not the mobile app.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Covers shared mailbox submission, a different channel.",
+        "at": "2027-01-01T00:43:41.445Z"
+      },
+      "video/egE6UdOfar0#9@0e5b1e8a5d18e453": {
+        "verdict": "drop",
+        "reason": "Covers the web app, not the mobile app.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/Hct_HE0KzEc#0@92f57be52a454799": {
         "verdict": "drop",
-        "reason": "Too general an Expense Agent mention to identify the mobile app feature.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "General mention of Expense Agent, too vague to point to the mobile app.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/q-udoJPGUKE#0@197a381908b9969f": {
         "verdict": "drop",
-        "reason": "About the web app, not the mobile app.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "reason": "Covers the web app, not the mobile app.",
+        "at": "2027-01-01T00:43:41.445Z"
       },
       "video/tj1vvsmAMVs#11@58405336054111d0": {
         "verdict": "keep",
         "reason": "Announces the new mobile app with receipt scanning and offline support.",
-        "at": "2026-12-31T00:44:04.775Z"
+        "at": "2027-01-01T00:43:41.445Z"
       }
     },
     "573304": {
@@ -1946,148 +1941,153 @@
     "573319": {
       "docs/learn-smb-docs/business-central/ad-hoc-analysis-projects.md@b7ee7138f6716f0b": {
         "verdict": "drop",
-        "reason": "General ad-hoc project data analysis; nothing about bookmarking.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "General ad-hoc project data analysis; no bookmarking.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "docs/learn-smb-docs/business-central/analysis-mode.md@675e6a4f9d6c79ee": {
         "verdict": "keep",
-        "reason": "Learn page lists bookmarking analysis views to the Role Center.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Documents bookmarking analysis views to the Role Center.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "docs/learn-smb-docs/business-central/projects-analytics-overview.md@00c75a9bad57aa97": {
         "verdict": "drop",
-        "reason": "General project analytics overview with no bookmarking capability.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "General project analytics overview.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "docs/learn-smb-docs/business-central/reports-adhoc-analysis.md@2e1e4f73c3f7a9ff": {
         "verdict": "drop",
-        "reason": "General ad-hoc analysis overview; mentions list views but not bookmarking them.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "General ad hoc analysis overview without bookmarking.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "docs/learn-smb-docs/business-central/reports-bi-reporting.md@f3dfb7a07e262e7f": {
         "verdict": "drop",
-        "reason": "Broad analytics overview, too general.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "General analytics overview.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
-      "video/_JkZCp64jNw#44@c0755ded5fa23f3c": {
+      "video/_JkZCp64jNw#44@8f6c896ac1847973": {
         "verdict": "drop",
         "reason": "Power BI immersive page type is a different capability.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/2uXVammbab0#5@0769c94bf6237fed": {
         "verdict": "drop",
-        "reason": "Copilot generating analysis tabs is a different capability.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Copilot generating analysis tabs, not bookmarking.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/6Zb7VAvLVm4#10@45c3f67a6fb3ed05": {
         "verdict": "drop",
-        "reason": "Bookmarking Power BI report pages is a different, older capability.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Bookmarking Power BI report pages, a different capability.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
-      "video/eg3FRViYFNM#22@d05e01a59a7879b6": {
+      "video/eg3FRViYFNM#22@139b3216f1d3bdbe": {
         "verdict": "drop",
-        "reason": "Analysis tabs going generally available is an older capability, not bookmarking.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "General analysis tabs GA announcement, no bookmarking.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
-      "video/fJGY6d-2lO8#3@c874b42cdab7ad7f": {
+      "video/eg3FRViYFNM#23@139b3216f1d3bdbe": {
         "verdict": "drop",
-        "reason": "Shipping analysis views with AL apps is a different capability.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Sharing analysis tab links, not bookmarking.",
+        "at": "2027-01-01T00:43:41.348Z"
+      },
+      "video/fJGY6d-2lO8#3@bb5770bb819475f6": {
+        "verdict": "drop",
+        "reason": "Shipping analysis views with AL apps, different capability.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/Fk6kWTe3f2Y#0@e6aeaa617771992b": {
         "verdict": "drop",
-        "reason": "Packaging analysis views in AL extensions is not bookmarking.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "AL packaging of analysis views, different capability.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/Fk6kWTe3f2Y#1@e6aeaa617771992b": {
         "verdict": "drop",
-        "reason": "Exporting analysis JSON is a different capability.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "JSON export of analysis views, different capability.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/Fk6kWTe3f2Y#10@e6aeaa617771992b": {
         "verdict": "drop",
-        "reason": "Export and import cycle for AL is not bookmarking.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Export/import cycle for AL, different capability.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/Fk6kWTe3f2Y#5@e6aeaa617771992b": {
         "verdict": "drop",
-        "reason": "AL syntax for analysis views is a different capability.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "AL syntax for analysis views, different capability.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/Fk6kWTe3f2Y#7@e6aeaa617771992b": {
         "verdict": "drop",
-        "reason": "Deploying analysis views via AL code is not bookmarking.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Deploying analysis views via AL, different capability.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/fxrVyBD8UoU#2@726c7ded049d3be9": {
         "verdict": "drop",
-        "reason": "Out-of-the-box finance analysis views are a different capability.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Out-of-box finance analysis views, not bookmarking.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/jqVt0hYDfz0#0@60ef0d58483cee2a": {
         "verdict": "drop",
-        "reason": "Delivering analysis views in AL extensions is not bookmarking.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Delivering analysis views in AL extensions, different capability.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/jqVt0hYDfz0#2@60ef0d58483cee2a": {
         "verdict": "drop",
-        "reason": "AL definition_file property is a different capability.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "AL definition_file property, different capability.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/jqVt0hYDfz0#3@60ef0d58483cee2a": {
         "verdict": "drop",
-        "reason": "Assigns analysis views to profiles through page customizations, not role center bookmarks.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Page customizations with analysis views for profiles, not bookmarks to role center.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/mHrY_OI0qNo#0@c0100273a04ea3b9": {
         "verdict": "drop",
-        "reason": "Copilot analysis assist is a different capability.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Copilot analysis assist, different capability.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/mHrY_OI0qNo#1@c0100273a04ea3b9": {
         "verdict": "drop",
-        "reason": "Copilot analyze list action is unrelated to bookmarking.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Copilot analyze list action, different capability.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/mHrY_OI0qNo#2@c0100273a04ea3b9": {
         "verdict": "drop",
-        "reason": "Draft tab management for Copilot is unrelated.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Draft tab management for Copilot, different capability.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/mHrY_OI0qNo#4@c0100273a04ea3b9": {
         "verdict": "drop",
-        "reason": "Prompt guide is unrelated to bookmarking.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Prompt guide, different capability.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/mHrY_OI0qNo#5@c0100273a04ea3b9": {
         "verdict": "drop",
-        "reason": "Copilot grouping and pivoting is unrelated.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Copilot grouping/pivoting, different capability.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/qmLVKyHRhNc#1@17d24da57923e110": {
         "verdict": "drop",
-        "reason": "Analysis menu state persistence is an older, different capability.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Analysis menu state persistence, not bookmarking.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/qmLVKyHRhNc#9@17d24da57923e110": {
         "verdict": "drop",
-        "reason": "Sharing analysis links is a different capability.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Sharing analysis links, not bookmarking.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/ZpzZ6El8GXY#1@0b984cdcd651aeb9": {
         "verdict": "keep",
-        "reason": "Demonstrates bookmarking an analysis tab for direct navigation from the role center.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Demonstrates bookmarking analysis tabs for role center navigation.",
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/ZpzZ6El8GXY#2@0b984cdcd651aeb9": {
         "verdict": "keep",
         "reason": "Demonstrates bookmarking list views to the role center.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "at": "2027-01-01T00:43:41.348Z"
       },
       "video/ZpzZ6El8GXY#4@0b984cdcd651aeb9": {
         "verdict": "keep",
-        "reason": "Demonstrates adding bookmarked analysis tabs and list views at the profile level.",
-        "at": "2026-12-23T00:58:51.552Z"
+        "reason": "Shows adding bookmarked analysis tabs and list views to profiles.",
+        "at": "2027-01-01T00:43:41.348Z"
       }
     },
     "573320": {
@@ -5242,148 +5242,133 @@
     "573374": {
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-27-2.md@5e2da10f7d862b6f": {
         "verdict": "drop",
-        "reason": "Release summary lists ESRS/ESG reporting, not formula-based emissions on purchase documents.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Release notes list ESRS/ESG reporting, not formulas in purchase documents.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "docs/learn-smb-docs/business-central/finance-manage-sustainability.md@96703ac81c038312": {
         "verdict": "drop",
-        "reason": "General sustainability overview; mentions formulas only generically.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "General sustainability overview; doesn't describe formulas on purchase documents.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "docs/learn-smb-docs/business-central/finance-sustainability-journal.md@e820a469c3900393": {
         "verdict": "drop",
-        "reason": "Describes journal formulas and purchase document emissions separately, not formulas on purchase lines.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Lists journal formulas and purchase document emissions as separate features; doesn't describe formulas on purchase lines.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "docs/learn-smb-docs/business-central/finance-sustainability-setup.md@260f67f783fb60ec": {
         "verdict": "drop",
-        "reason": "General setup page; does not mention the Use Formulas in Purchase Documents toggle.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "General setup page; doesn't mention the Use Formulas in Purchase Documents toggle.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "docs/learn-smb-docs/business-central/reports/report-6298.md@5e681b4dbd52ce10": {
         "verdict": "drop",
-        "reason": "Sales quote report with CO2e, unrelated capability.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Sales quote report, a different capability.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "docs/learn-smb-docs/business-central/reports/report-6299.md@79a8c58ee7eb0593": {
         "verdict": "drop",
-        "reason": "Sales invoice report with CO2e, unrelated capability.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Sales invoice report, a different capability.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "docs/learn-smb-docs/business-central/value-chain-howto-purchase.md@da7b2d1e5bcd9995": {
         "verdict": "drop",
-        "reason": "Covers value chain and purchase document emissions generally, not formula calculation on purchase lines.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Covers value chain emissions in purchasing, not formula-based calculation.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "docs/learn-smb-docs/business-central/value-chain-howto-setup.md@4b8a575964a07cd7": {
         "verdict": "drop",
-        "reason": "Value chain setup for master data, different capability.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Value chain setup, unrelated to purchase formulas.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
-      "video/_JkZCp64jNw#13@c0755ded5fa23f3c": {
+      "video/_ynMUzh956w#2@69dc0c3ccfec11c1": {
         "verdict": "drop",
-        "reason": "Copilot emission suggestions, different capability.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Older 2024 journal formula capability, not in purchase documents.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
-      "video/_ynMUzh956w#2@2275487c61d7231f": {
+      "video/_ynMUzh956w#9@69dc0c3ccfec11c1": {
         "verdict": "drop",
-        "reason": "Older journal formula capability from 2024 wave 1, not on purchase documents.",
-        "at": "2026-11-30T14:55:02.332Z"
-      },
-      "video/_ynMUzh956w#9@2275487c61d7231f": {
-        "verdict": "drop",
-        "reason": "Emission factors used in journal calculations, older capability.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Emission factors for journal calculations, an older capability.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "video/6d6iajwQQ-c#1@024dc05d4d6b6129": {
         "verdict": "drop",
-        "reason": "Value chain tracking in production, different capability.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Value chain tracking for production orders, a different capability.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "video/6d6iajwQQ-c#3@024dc05d4d6b6129": {
         "verdict": "drop",
-        "reason": "Work center emissions, different capability.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Work center emissions, a different capability.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "video/6d6iajwQQ-c#7@024dc05d4d6b6129": {
         "verdict": "drop",
-        "reason": "Routing emissions, different capability.",
-        "at": "2026-11-30T14:55:02.332Z"
-      },
-      "video/bnqxycPzbeI#4@e94461632482fb79": {
-        "verdict": "drop",
-        "reason": "Value chain tracking setup field, not formula setup.",
-        "at": "2026-11-30T14:55:02.332Z"
-      },
-      "video/bnqxycPzbeI#6@e94461632482fb79": {
-        "verdict": "drop",
-        "reason": "Value entries from posted purchase invoices, not formula calculation.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Routing emissions, a different capability.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "video/JBGuaqk5nXk#0@30787e72d8f58410": {
         "verdict": "drop",
-        "reason": "Copilot calculate CO2 action in journals, different capability.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Copilot calculation in journals, a different capability.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "video/JBGuaqk5nXk#2@30787e72d8f58410": {
         "verdict": "drop",
-        "reason": "Copilot emission factor suggestions, different capability.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Copilot emission factor suggestions, a different capability.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "video/JBGuaqk5nXk#5@30787e72d8f58410": {
         "verdict": "drop",
-        "reason": "Copilot description regeneration, different capability.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Copilot description refinement, unrelated.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "video/JBGuaqk5nXk#6@30787e72d8f58410": {
         "verdict": "drop",
-        "reason": "Copilot calculation explanations, different capability.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Copilot formula explanations, not purchase document formulas.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "video/JoGW2xlIq0I#3@8aba9c28d8594cf1": {
         "verdict": "drop",
-        "reason": "Assembly order value chain, different capability.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Assembly value chain collection from invoices, not formulas.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "video/kD8kX14VVZE#2@21785ee5131e442b": {
         "verdict": "drop",
-        "reason": "CBAM carbon pricing table, unrelated.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "CBAM carbon pricing, unrelated.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "video/NYG4pOtW-Xw#11@a46e930747af874b": {
         "verdict": "drop",
-        "reason": "Manual emission entry on purchase invoices, older capability without formulas.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Manual emission entry on purchase invoices, an older capability.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "video/NYG4pOtW-Xw#2@a46e930747af874b": {
         "verdict": "drop",
-        "reason": "Older manual entry of emissions in purchase documents, not formulas.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Manual emissions in purchase documents, the older prerequisite feature.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "video/Sc8eGyMkBTA#0@e2a5d1845dfe6b7d": {
         "verdict": "drop",
-        "reason": "Project value chain automation, different capability.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Project value chain automation, unrelated.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "video/Sc8eGyMkBTA#3@e2a5d1845dfe6b7d": {
         "verdict": "drop",
-        "reason": "Project statistics emissions, different capability.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Project statistics, unrelated.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "video/Sc8eGyMkBTA#5@e2a5d1845dfe6b7d": {
         "verdict": "drop",
-        "reason": "Value chain tracking setup, not formula setup.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Value chain tracking toggle, not the formula toggle.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "video/t_UXxbvgnHY#0@c068c5952393dba1": {
         "verdict": "keep",
-        "reason": "Directly announces sustainability formulas in purchase orders and invoices, calculated the same way as in journals.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "Directly announces sustainability formulas in purchase orders and invoices, working the same way as in journals.",
+        "at": "2027-01-01T00:43:38.926Z"
       },
       "video/uan4dV9eVCA#4@7c6a9650253ff71e": {
         "verdict": "drop",
-        "reason": "Describes formulas generally without purchase document context, older journal capability.",
-        "at": "2026-11-30T14:55:02.332Z"
+        "reason": "General emission formulas, not specific to purchase documents.",
+        "at": "2027-01-01T00:43:38.926Z"
       }
     },
     "573375": {
@@ -6821,93 +6806,88 @@
     "576815": {
       "docs/learn-devitpro/dev-itpro/administration/administration-center-api_app_management.md@12c23394d30f0b13": {
         "verdict": "keep",
-        "reason": "API reference documents PTE upload, install and scheduled installs through the admin center API.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "reason": "API reference documents PTE upload, install and scheduled installs via the admin center API.",
+        "at": "2027-01-01T00:43:43.348Z"
       },
       "docs/learn-devitpro/dev-itpro/administration/telemetry-pte-upload-validation-trace.md@18e29d033fa79328": {
         "verdict": "drop",
-        "reason": "Upload validation telemetry is a separate monitoring capability, not admin center PTE management.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "reason": "Upload validation telemetry is a separate monitoring capability, not admin center PTE upload/install.",
+        "at": "2027-01-01T00:43:43.348Z"
       },
       "docs/learn-devitpro/dev-itpro/developer/devenv-deploy-tenant-customization.md@908d4537b09f54aa": {
         "verdict": "keep",
-        "reason": "Describes uploading and scheduling PTE installs through the Admin Center.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "reason": "Describes uploading and scheduling installation of PTE .app files through the Admin Center.",
+        "at": "2027-01-01T00:43:43.348Z"
       },
-      "video/_nmA6xJXKiY#0@0680efe64da6a600": {
+      "video/_nmA6xJXKiY#0@3dc9d8ee4b0bc7eb": {
         "verdict": "drop",
-        "reason": "Viewing PTEs in admin center is the earlier 2025 wave 1 capability this feature builds on.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "reason": "Covers the earlier 2025 wave 1 capability of only viewing PTEs in the admin center.",
+        "at": "2027-01-01T00:43:43.348Z"
       },
-      "video/_nmA6xJXKiY#1@0680efe64da6a600": {
+      "video/_nmA6xJXKiY#1@3dc9d8ee4b0bc7eb": {
         "verdict": "drop",
-        "reason": "Querying installed PTEs via API is the earlier capability, not upload/install.",
-        "at": "2026-12-20T00:36:50.965Z"
-      },
-      "video/_nmA6xJXKiY#2@0680efe64da6a600": {
-        "verdict": "drop",
-        "reason": "App type filter dropdown is an older viewing capability.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "reason": "Describes earlier API querying of installed extensions, not upload/install.",
+        "at": "2027-01-01T00:43:43.348Z"
       },
       "video/22duXC6j_No#3@41ac714f11b7b7c9": {
-        "verdict": "keep",
-        "reason": "Shows installing apps directly from Admin Center with installation timing and sync mode options.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "verdict": "drop",
+        "reason": "Shows general app installation from admin center, an older capability not specific to PTE upload.",
+        "at": "2027-01-01T00:43:43.348Z"
       },
       "video/22duXC6j_No#5@41ac714f11b7b7c9": {
         "verdict": "drop",
-        "reason": "Uninstalling is the pre-existing capability, not the new upload/install feature.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "reason": "Uninstalling apps is a pre-existing capability, not the new upload/install feature.",
+        "at": "2027-01-01T00:43:43.348Z"
       },
       "video/3Xus5tm2xKI#0@0b31b5d4e23d3d97": {
         "verdict": "keep",
-        "reason": "Directly demonstrates PTE upload, install and update in the admin center.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "reason": "Demonstrates PTE upload, install and update directly in the admin center.",
+        "at": "2027-01-01T00:43:43.348Z"
       },
       "video/3Xus5tm2xKI#1@0b31b5d4e23d3d97": {
         "verdict": "keep",
-        "reason": "Shows immediate or scheduled PTE installation options.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "reason": "Shows the immediate or scheduled PTE installation options the feature adds.",
+        "at": "2027-01-01T00:43:43.348Z"
       },
       "video/3Xus5tm2xKI#2@0b31b5d4e23d3d97": {
         "verdict": "drop",
-        "reason": "Filtering apps by type is a viewing aid, not the upload/install capability.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "reason": "App type filtering is a separate UI capability, not PTE upload/install/scheduling.",
+        "at": "2027-01-01T00:43:43.348Z"
       },
       "video/3Xus5tm2xKI#3@0b31b5d4e23d3d97": {
         "verdict": "keep",
-        "reason": "Multiple scheduled PTE installs is part of the scheduling capability.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "reason": "Multiple scheduled PTE versions relates to scheduling installs and viewing upcoming versions.",
+        "at": "2027-01-01T00:43:43.348Z"
       },
       "video/3Xus5tm2xKI#4@0b31b5d4e23d3d97": {
         "verdict": "keep",
-        "reason": "Cancelling a scheduled PTE install is part of managing scheduled installations.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "reason": "Cancelling a scheduled PTE installation is part of managing scheduled installs.",
+        "at": "2027-01-01T00:43:43.348Z"
       },
       "video/3Xus5tm2xKI#5@0b31b5d4e23d3d97": {
-        "verdict": "keep",
-        "reason": "Audit page of PTE install and scheduling operations is part of the PTE lifecycle management shown.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "verdict": "drop",
+        "reason": "Environment operations audit page is a distinct auditing capability.",
+        "at": "2027-01-01T00:43:43.348Z"
       },
       "video/3Xus5tm2xKI#6@0b31b5d4e23d3d97": {
         "verdict": "keep",
-        "reason": "S2S permissions for orchestrating PTE installs via admin center API supports the API automation scenario.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "reason": "Simplified S2S permissions for admin center API PTE orchestration replaces earlier Automation API constraints.",
+        "at": "2027-01-01T00:43:43.348Z"
       },
       "video/3Xus5tm2xKI#7@0b31b5d4e23d3d97": {
         "verdict": "drop",
-        "reason": "Early hotfixes for Microsoft apps is a different capability.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "reason": "Early hotfix installation for Microsoft apps is a different capability.",
+        "at": "2027-01-01T00:43:43.348Z"
       },
       "video/3Xus5tm2xKI#8@0b31b5d4e23d3d97": {
         "verdict": "drop",
-        "reason": "Known issues tracking for hotfixes is unrelated to PTE management.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "reason": "Known issues tracking for hotfixes is unrelated to PTE upload/install.",
+        "at": "2027-01-01T00:43:43.348Z"
       },
       "video/3Xus5tm2xKI#9@0b31b5d4e23d3d97": {
         "verdict": "drop",
         "reason": "Dev extension persistence on sandboxes is a different capability.",
-        "at": "2026-12-20T00:36:50.965Z"
+        "at": "2027-01-01T00:43:43.348Z"
       }
     },
     "576832": {
@@ -7360,148 +7340,143 @@
     "578065": {
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-25-3.md@09bbc9e0701a0d94": {
         "verdict": "drop",
-        "reason": "This links to the Early Access Program in release notes and doesn't describe this feature.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Only lists the Sales Order Agent early access program, not this feature.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-3.md@ebbe721b34d39987": {
         "verdict": "drop",
-        "reason": "This release note only mentions the Sales Order Agent by name, with no detail of this feature.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "General release note listing the Sales Order Agent without describing these capabilities.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-26-4.md@29a223ba45d9b2d2": {
         "verdict": "drop",
-        "reason": "The phrase 'Sales Order Agent enhancements' in an older update is too general to tie to this feature.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Generic mention of Sales Order Agent enhancements without describing this feature.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "docs/learn-devitpro/dev-itpro/whatsnew/whatsnew-update-27-1.md@9e780ad06df78933": {
         "verdict": "drop",
-        "reason": "'Enhanced Sales Order Agent' in the 27.1 notes is too general and doesn't describe these capabilities.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Generic 'Enhanced Sales Order Agent' mention; too general to tell.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "docs/learn-smb-docs/business-central/faqs-sales-order-taker-agent.md@0e761eb3444f0b3e": {
         "verdict": "drop",
-        "reason": "This general FAQ about the agent doesn't describe multiple instances, relevance filtering or the other new capabilities.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "General FAQ about the agent, not about multi-instance, relevance filtering or the other new items.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "docs/learn-smb-docs/business-central/sales-order-agent-item-availability.md@4c9f88bbe97f5cd5": {
         "verdict": "drop",
-        "reason": "Item availability checking is a different capability.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Item availability page is a different, older capability.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
-      "video/_JkZCp64jNw#0@c0755ded5fa23f3c": {
+      "video/_JkZCp64jNw#1@8f6c896ac1847973": {
         "verdict": "drop",
-        "reason": "This is a general overview of the agent from the 2025 wave 1 launch.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Item availability feature is a different capability.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
-      "video/_JkZCp64jNw#1@c0755ded5fa23f3c": {
+      "video/_JkZCp64jNw#2@8f6c896ac1847973": {
         "verdict": "drop",
-        "reason": "Item availability is a different capability.",
-        "at": "2026-12-30T01:06:27.476Z"
-      },
-      "video/_JkZCp64jNw#2@c0755ded5fa23f3c": {
-        "verdict": "drop",
-        "reason": "Adding availability and pricing details to agent emails is a different capability.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Email insights for availability and pricing is a different capability.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/2ujWYYecA2c#1@dd3087755f6b49ef": {
         "verdict": "keep",
-        "reason": "It shows the new Try it out experience for creating test tasks without a real inbox.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Demonstrates the new Try it out experience for creating test tasks without a real email.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/2ujWYYecA2c#5@dd3087755f6b49ef": {
         "verdict": "drop",
-        "reason": "It shows inbox and folder connection as an optional setting, not the new mandatory folder selection or the per-instance setup.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "General inbox connection setup with optional folder; doesn't show mandatory folder or multi-instance.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/2ujWYYecA2c#7@dd3087755f6b49ef": {
         "verdict": "drop",
-        "reason": "Availability and capable-to-promise settings are not part of this feature.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Availability and capable-to-promise options are not part of this feature.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/4nFViDASGhg#2@f64bf532be3480c7": {
         "verdict": "drop",
-        "reason": "The custom email signature came in the earlier 2025 wave 2 release, not this one.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Custom email signature is an earlier 2025 wave 2 capability, not the per-instance change.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/4nFViDASGhg#3@f64bf532be3480c7": {
         "verdict": "drop",
-        "reason": "The attachment analysis toggle and daily limit are an older configuration, not the new page limits or skip diagnostics.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Attachment analysis configuration is older; doesn't cover the new page limits or skip reasons.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/4nFViDASGhg#4@f64bf532be3480c7": {
         "verdict": "drop",
-        "reason": "Autonomous processing levels are a different, older capability.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Autonomous processing levels are an older, different capability.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/4nFViDASGhg#8@f64bf532be3480c7": {
         "verdict": "drop",
-        "reason": "Review checkpoint settings are a different capability.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Review checkpoint configuration is an older, different capability.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/9cOdjHU15rE#1@fee18aa89031d5f0": {
         "verdict": "drop",
-        "reason": "This is a general mention of the sales agent.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Too general a mention of the sales agent.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/j6gadQyB4gM#0@ecbdfbe5ccc5b984": {
         "verdict": "drop",
-        "reason": "The custom signature is an earlier, separate capability.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Custom email signature is an earlier capability, not this feature's per-instance setup.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/Qmd6_5vYKDg#1@6e64dcbbd8acced9": {
         "verdict": "keep",
-        "reason": "It shows the agent searching items by identifiers such as GTIN, by references and by attributes, which is part of the item matching.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Describes the agent's item search across identifiers, GTIN, attributes and references, matching the multi-layer matching.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/Qmd6_5vYKDg#2@6e64dcbbd8acced9": {
         "verdict": "keep",
-        "reason": "It shows matching on attributes such as material, size and color, which is the semantic attribute matching layer.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Shows attribute-based matching on material, size and color, which matches the semantic attribute matching layer.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/Qmd6_5vYKDg#3@6e64dcbbd8acced9": {
         "verdict": "drop",
-        "reason": "Matching on item variants isn't among the matching layers this feature describes.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Variant matching isn't among the roadmap's described search layers.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/Qmd6_5vYKDg#4@6e64dcbbd8acced9": {
         "verdict": "keep",
-        "reason": "It shows search by item identifiers and vendor numbers, which is the exact identifier match layer.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Identifier search by vendor numbers and barcodes matches the exact identifier match layer.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/Qmd6_5vYKDg#5@6e64dcbbd8acced9": {
         "verdict": "keep",
-        "reason": "It shows matching through item references and vendor item numbers, which is the cross-reference identifier lookup.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Item reference matching matches the cross-reference lookup in the exact identifier layer.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/Qmd6_5vYKDg#6@6e64dcbbd8acced9": {
         "verdict": "drop",
-        "reason": "Searching extended text and translations isn't part of this feature's matching strategy.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Extended text and translations search isn't described in this feature.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/Qmd6_5vYKDg#7@6e64dcbbd8acced9": {
         "verdict": "drop",
-        "reason": "This general description of natural language item recognition is too broad to tie to the new multi-layer matching.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Generic natural language item recognition; too general to tie to the new matching strategy.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/Vq9Nk6_uxmQ#11@0e0f2b87a76d8470": {
         "verdict": "drop",
-        "reason": "The item availability search page is a different capability.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Item availability search page is an older, different capability.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/Vq9Nk6_uxmQ#12@0e0f2b87a76d8470": {
         "verdict": "drop",
-        "reason": "Smarter search on item pages is a platform UI feature, not the agent's item matching.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Platform smarter search on item pages is a different capability.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/Vq9Nk6_uxmQ#24@0e0f2b87a76d8470": {
         "verdict": "drop",
-        "reason": "Multi-language email processing is a different capability.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Multi-language email processing isn't part of this feature.",
+        "at": "2027-01-01T00:43:51.051Z"
       },
       "video/xJ8gYzvWnTI#2@9983b24cf8790b94": {
         "verdict": "drop",
-        "reason": "This is a general mention of the agent.",
-        "at": "2026-12-30T01:06:27.476Z"
+        "reason": "Only a general mention of the Sales Order Agent.",
+        "at": "2027-01-01T00:43:51.051Z"
       }
     },
     "578068": {

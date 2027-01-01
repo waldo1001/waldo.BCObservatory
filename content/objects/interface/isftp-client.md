@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-31T00:37:27.119Z"
+  at: "2027-01-01T00:39:36.600Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 59e4e7993c4212aa7e988fd7ee3d01db9c9824858cd4e9a30c5df7952a5fb037
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46/src/System%20Application/App/SFTP%20Client/src/ISFTPClient.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/ad560fb06a2a41127706c161664c1226f0a86301/src/System%20Application/App/SFTP%20Client/src/ISFTPClient.Interface.al
     title: src/System Application/App/SFTP Client/src/ISFTPClient.Interface.al (releases/29.x)
     date: null
-    commit: a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46
+    commit: ad560fb06a2a41127706c161664c1226f0a86301
     t: null
     quote: null
 links:
@@ -80,7 +80,7 @@ relations:
 
 > Interface "ISFTP Client" in System Application (System.SFTPClient). 16 public procedures. Introduced in BC28, still in BC30, changed in BC29.
 
-System Application · System.SFTPClient · BC28-30 · [source at a3a3c72e](https://github.com/microsoft/BCApps/blob/a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46/src/System%20Application/App/SFTP%20Client/src/ISFTPClient.Interface.al) · facts from BC29
+System Application · System.SFTPClient · BC28-30 · [source at ad560fb0](https://github.com/microsoft/BCApps/blob/ad560fb06a2a41127706c161664c1226f0a86301/src/System%20Application/App/SFTP%20Client/src/ISFTPClient.Interface.al) · facts from BC29
 
 ## Properties
 

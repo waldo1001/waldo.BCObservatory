@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:23:51.650Z"
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -46,6 +46,7 @@ links:
   posts:
     - post/aardvarklabs-blog/2907
     - post/demiliani-com/17748
+    - post/demiliani-com/17894
     - post/yzhums-com/65857
   guidelines: []
   changes:
@@ -71,7 +72,7 @@ coverage:
   learn: 2
   code: 0
   video: 1
-  blog: 3
+  blog: 4
   guideline: 0
 bc_forms: []
 member_hash: 7b01fcfd0114917bb1dd15f243b051ffc89de365454052135af57f304ef9685e
@@ -127,6 +128,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9603 fix: avoid webhook workflow to crash when processing user does not have required read permission on notifiable table](../../../changes/bcapps/9603.md) (code change): "Webhook notification processing now gracefully handles cases where the processing user lacks read permission"
 - [Debugging Business Event Subscriptions in Business Central](../../../posts/aardvarklabs-blog/2907.md) (community post): "Business Event Subscriptions page lists all subscriptions events and notification URLs"
 - [Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.](../../../posts/demiliani-com/17748.md) (community post): "shows how to build them on Azure using Service Bus, Cosmos DB, Functions and Logic Apps"
+- [Copilots & Agents for BC #8: who’s in charge here?](../../../posts/demiliani-com/17894.md) (community post): "A live setup would use the Business Central connector, with validation and approvals around write actions"
 - [Dynamics 365 Business Central: How to deprecate external business events (ExternalBusinessEvent)](../../../posts/yzhums-com/65857.md) (community post): "deprecate external business events predictably so that external integrations can transition"
 - [Designing Modern Integrations in Business Central](../../../videos/xqwJTCPD9tA.md) (video): "modern integrations; ai agents; integration messages; spec-driven development"
 

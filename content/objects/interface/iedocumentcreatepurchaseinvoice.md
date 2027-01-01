@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-31T00:37:27.119Z"
+  at: "2027-01-01T00:39:36.600Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 4c97e330bcec5ccbac4da760159885f325920f5f93d4f78a4c77838247d20357
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IEDocumentCreatePurchaseInvoice.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/ad560fb06a2a41127706c161664c1226f0a86301/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IEDocumentCreatePurchaseInvoice.Interface.al
     title: src/Apps/W1/EDocument/app/src/Processing/Interfaces/IEDocumentCreatePurchaseInvoice.Interface.al (releases/29.x)
     date: null
-    commit: a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46
+    commit: ad560fb06a2a41127706c161664c1226f0a86301
     t: null
     quote: null
 links:
@@ -76,7 +76,7 @@ relations:
 
 > Interface "IEDocumentCreatePurchaseInvoice" in EDocument (Microsoft.eServices.EDocument.Processing.Interfaces). 1 public procedures. Introduced in BC29, still in BC30.
 
-EDocument · Microsoft.eServices.EDocument.Processing.Interfaces · BC29-30 · [source at a3a3c72e](https://github.com/microsoft/BCApps/blob/a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IEDocumentCreatePurchaseInvoice.Interface.al) · facts from BC29
+EDocument · Microsoft.eServices.EDocument.Processing.Interfaces · BC29-30 · [source at ad560fb0](https://github.com/microsoft/BCApps/blob/ad560fb06a2a41127706c161664c1226f0a86301/src/Apps/W1/EDocument/app/src/Processing/Interfaces/IEDocumentCreatePurchaseInvoice.Interface.al) · facts from BC29
 
 ## Procedures
 

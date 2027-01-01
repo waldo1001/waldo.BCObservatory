@@ -13,7 +13,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-29T00:12:47.156Z"
+  at: "2027-01-01T00:13:40.428Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 46d7f9fa7df91f0c0158d68e47580244dc1c3b9560225b8e4198971a9d82c0b9
@@ -32,7 +32,6 @@ links:
     - feature/573315
     - feature/573332
     - feature/573336
-    - feature/576815
   topics: []
   localizations: []
   videos:
@@ -143,8 +142,6 @@ footprint:
       weight: 1
     - id: feature/573336
       weight: 1
-    - id: feature/576815
-      weight: 1
 first_item: "2026-09-21"
 last_item: "2026-12-28"
 ---
@@ -184,7 +181,6 @@ Items per quarter, oldest first:
 - [Audit AL app accessibility and debugging boundaries](../features/573336.md): Development, generally available, GA 2026-10, 1 video
 - [Developers can define indexes that span fields from a base table and its table extensions](../features/573315.md): Development, generally available, GA 2026-10, 1 video
 - [Faster data loading with improved data model for table extensions](../features/573332.md): Service and platform, generally available, GA 2026-10, 1 video
-- [Upload, install, and manage PTEs in the admin center](../features/576815.md): Governance and administration, generally available, GA 2026-07, 1 video
 
 ## Most recent
 

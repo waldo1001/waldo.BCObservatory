@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:55:53.587Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -77,6 +77,7 @@ links:
     - video/sv1utmneaXA
   posts:
     - post/demiliani-com/13215
+    - post/jeremyvyska-com/https-jeremyvyska-com-2025-08-26-from-individual-success-to-team-transformation--d5be5ceb15
   guidelines: []
   changes:
     - change/bcapps/15574
@@ -90,7 +91,7 @@ coverage:
   learn: 6
   code: 0
   video: 1
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: 8b44d3c4b42940a42001b1109b957abbe92c636ad9a0324c4e370e7b69a490f8
@@ -147,6 +148,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#15574 Bug 665960: [Document Exchange Service] Harden setup token handling](../../../changes/bcapps/15574.md) (code change): "Document Exchange Service setup now clears stored OAuth tokens"
 - [SaaS ERP misconceptions: the “on-premises thinking trap”](../../../posts/demiliani-com/13215.md) (community post): "redesign integrations using APIs and events instead of database connections"
+- [From Individual Success to Team Transformation](../../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-08-26-from-individual-success-to-team-transformation--d5be5ceb15.md) (community post): "Bootstrap system eliminates setup friction by allowing team members to access AI guidance with one VS Code task"
 - [Introducing: Extending Copilot Chat with Your App's Documentation (2025 release wave 2)](../../../videos/sv1utmneaXA.md) (video): "help links; partner support; customer self-service"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

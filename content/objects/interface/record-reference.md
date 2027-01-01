@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-31T00:37:27.119Z"
+  at: "2027-01-01T00:39:36.600Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 46e16414c8433d52ca50149e216ea2b5876bdffa73fd7f87b6550510bb91d5e6
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46/src/System%20Application/App/Record%20Reference/src/RecordReference.Interface.al
+    url: https://github.com/microsoft/BCApps/blob/ad560fb06a2a41127706c161664c1226f0a86301/src/System%20Application/App/Record%20Reference/src/RecordReference.Interface.al
     title: src/System Application/App/Record Reference/src/RecordReference.Interface.al (releases/29.x)
     date: null
-    commit: a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46
+    commit: ad560fb06a2a41127706c161664c1226f0a86301
     t: null
     quote: null
 links:
@@ -82,7 +82,7 @@ relations:
 
 > Interface "Record Reference" in System Application (System.Reflection). 28 public procedures. Present since at least BC23, still in BC30.
 
-System Application · System.Reflection · BC23-30 · [source at a3a3c72e](https://github.com/microsoft/BCApps/blob/a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46/src/System%20Application/App/Record%20Reference/src/RecordReference.Interface.al) · facts from BC29
+System Application · System.Reflection · BC23-30 · [source at ad560fb0](https://github.com/microsoft/BCApps/blob/ad560fb06a2a41127706c161664c1226f0a86301/src/System%20Application/App/Record%20Reference/src/RecordReference.Interface.al) · facts from BC29
 
 ## Properties
 

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:28:18.791Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -59,6 +59,7 @@ links:
     - post/demiliani-com/17552
     - post/kauffmann-nl/8459
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4170283845656390088--fa392893b1
+    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-5842643051210707156--c6fa25205b
     - post/stefanmaron-com/https-stefanmaron-com-posts-bcdb-restore-write-a-cloud-export-into-a-container--0d94b20d91
     - post/thinkaboutit-be/7109
     - post/thinkaboutit-be/8111
@@ -83,7 +84,7 @@ coverage:
   learn: 3
   code: 0
   video: 2
-  blog: 14
+  blog: 15
   guideline: 0
 bc_forms: []
 member_hash: 3e24d310bec806f54df5e21b2fc846769d8a24f8f718551344701ccf8111fec0
@@ -133,7 +134,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: matching Production database configuration for Sandboxes.](../../../../posts/demiliani-com/17552.md) (community post): "sandbox environment's database configuration to production-level performance for 72 hours"
 - [Install Agent Designer if it is missing](../../../../posts/kauffmann-nl/8459.md) (community post): "Agent Designer is included in the 27.4 monthly update and automatically installs in upgraded sandboxes"
 - [Extension Management Gets Two Practical Upgrades in Business Central](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4170283845656390088--fa392893b1.md) (community post): "developer extensions now persist through sandbox updates and internal moves"
-- [bcdb restore: Write a Cloud Export Into a Container](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-bcdb-restore-write-a-cloud-export-into-a-container--0d94b20d91.md) (community post): "The bcdb restore tool writes cloud exports directly into a running Docker container"
+- [Public Preview for Business Central 29.0 (2026 Release Wave 2) Is Here](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-5842643051210707156--c6fa25205b.md) (community post): "Preview environments let you test extensions, integrations, and customizations against version 29.0"
+- [bcdb restore: Write a Cloud Export Into a Container](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-bcdb-restore-write-a-cloud-export-into-a-container--0d94b20d91.md) (community post): "writes cloud exports directly into a running Docker container"
 - [Quick Tip: Public preview for Business Central 2025 release wave 2 is available.](../../../../posts/thinkaboutit-be/7109.md) (community post): "Business Central version 27 is available in public preview"
 - [Quick Tip: You Can Now Create a Business Central 29.0 (Preview) Sandbox](../../../../posts/thinkaboutit-be/8111.md) (community post): "Preview sandboxes are automatically deleted 30 days after general availability"
 - [Business Central 29: Match Production Database Configuration in Sandbox Environments](../../../../posts/thinkaboutit-be/8379.md) (community post): "Match Production Configuration, an Admin Center action that temporarily adjusts a sandbox database"

@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-31T00:37:27.119Z"
+  at: "2027-01-01T00:39:36.600Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 41995af47e50100daa94bc5d441c7da1f40116d938900e7ca4987a73780f7138
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAEDocPurchaseDraft.PageCust.al
+    url: https://github.com/microsoft/BCApps/blob/ad560fb06a2a41127706c161664c1226f0a86301/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAEDocPurchaseDraft.PageCust.al
     title: src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAEDocPurchaseDraft.PageCust.al (releases/29.x)
     date: null
-    commit: a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46
+    commit: ad560fb06a2a41127706c161664c1226f0a86301
     t: null
     quote: null
 links:
@@ -85,7 +85,7 @@ relations:
 
 > Page customization "PA E-Doc. Purchase Draft" in PayablesAgent (Microsoft.Agent.PayablesAgent). Introduced in BC29, still in BC30.
 
-PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at a3a3c72e](https://github.com/microsoft/BCApps/blob/a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAEDocPurchaseDraft.PageCust.al) · facts from BC29
+PayablesAgent · Microsoft.Agent.PayablesAgent · BC29-30 · [source at ad560fb0](https://github.com/microsoft/BCApps/blob/ad560fb06a2a41127706c161664c1226f0a86301/src/Apps/W1/PayablesAgent/app/Profile/PageCustomizations/PAEDocPurchaseDraft.PageCust.al) · facts from BC29
 
 ## Recent changes
 

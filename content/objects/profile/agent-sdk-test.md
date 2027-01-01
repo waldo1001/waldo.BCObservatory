@@ -19,16 +19,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-31T00:37:27.119Z"
+  at: "2027-01-01T00:39:36.600Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 65c4418bce2aa8c17c226832b2194e243ca38f7b102dee9b781e89fa315eff4d
+  input_hash: 2b2c0ee8534900f1686104f127a90e514105baea8a1b6610004725ea9836204a
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46/src/System%20Application/Test/Agent/src/Setup/AgentSDKTest.profile.al
+    url: https://github.com/microsoft/BCApps/blob/ad560fb06a2a41127706c161664c1226f0a86301/src/System%20Application/Test/Agent/src/Setup/AgentSDKTest.profile.al
     title: src/System Application/Test/Agent/src/Setup/AgentSDKTest.profile.al (releases/29.x)
     date: null
-    commit: a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46
+    commit: ad560fb06a2a41127706c161664c1226f0a86301
     t: null
     quote: null
 links:
@@ -68,7 +68,7 @@ counts:
 
 > Profile "Agent SDK Test" in System Application Test (System.Test.Agents): Microsoft test code, test support. Introduced in BC29, still in BC30.
 
-System Application Test · System.Test.Agents · BC29-30 · [source at a3a3c72e](https://github.com/microsoft/BCApps/blob/a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46/src/System%20Application/Test/Agent/src/Setup/AgentSDKTest.profile.al) · facts from BC29
+System Application Test · System.Test.Agents · BC29-30 · [source at ad560fb0](https://github.com/microsoft/BCApps/blob/ad560fb06a2a41127706c161664c1226f0a86301/src/System%20Application/Test/Agent/src/Setup/AgentSDKTest.profile.al) · facts from BC29
 
 Test code, not product code: part of Microsoft's own test apps, listed here so a question about a test or a library helper finds it. Procedure bodies are not stored here (D10); the line links open the source on GitHub.
 

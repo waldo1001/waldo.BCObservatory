@@ -12,7 +12,7 @@ review:
   at: "2026-12-08T01:05:57.495Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -345,7 +345,6 @@ links:
     - video/W003w36Isto
   posts:
     - post/bccaptain-com-au/https-bccaptain-com-au-2026-11-22-bc-word-layout-mcp-2-1-0--f0536bec81
-    - post/nataliekarolak-com/3995
     - post/nataliekarolak-com/4179
     - post/thinkaboutit-be/7181
     - post/thinkaboutit-be/8291
@@ -388,7 +387,7 @@ coverage:
   learn: 54
   code: 13
   video: 4
-  blog: 15
+  blog: 14
   guideline: 0
 bc_forms:
   - 21
@@ -487,7 +486,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#183 Add reporting review guidance and evaluation fixtures](../../../../changes/bcquality/183.md) (code change): "Nine reporting rules and guidance articles have been added to the BCQuality"
 - [#230 Knowledge: report layouts and dataset contract, query join and grouping defaults](../../../../changes/bcquality/230.md) (code change): "report layouts and dataset contract, query join and grouping defaults"
 - [BC Word Layout MCP 2.1.0: What changes when you print with a report theme?](../../../../posts/bccaptain-com-au/https-bccaptain-com-au-2026-11-22-bc-word-layout-mcp-2-1-0--f0536bec81.md) (community post): "Theme colours like accent1 are slots that follow the selected report theme"
-- [Docs: What’s new in BC 28 for developers](../../../../posts/nataliekarolak-com/3995.md) (community post): "new tooling covers index usage management, a Word Add-in (preview) for report layouts"
 - [Docs: What’s new in BC 29 for developers and admins](../../../../posts/nataliekarolak-com/4179.md) (community post): "reporting improvements with composite layouts and Word add-in support"
 - [Quick Tip: Deep Dive into Report Objects and Layouts @BC TechDays 2025](../../../../posts/thinkaboutit-be/7181.md) (community post): "Reports combine three layers: data dataset, presentation layout, and user input"
 - [Business Central 29: What’s New in the Word Add-in?](../../../../posts/thinkaboutit-be/8291.md) (community post): "reusable design components provide predefined formatting for addresses, field groups, amounts, signatures"

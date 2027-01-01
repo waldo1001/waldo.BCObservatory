@@ -4030,190 +4030,214 @@
       }
     },
     "topic/business-central/copilot-and-agent-capabilities/expense-agent-preview": {
+      "video/4TE8uwIi91k@ced98479041cb664": {
+        "verdict": "keep",
+        "reason": "Shows the Expense Agent mobile app, including receipt capture, mileage and approvals, which this overview section covers.",
+        "at": "2027-01-01T00:45:27.626Z",
+        "v": 2
+      },
+      "video/54uIhzZq3Os@06ff17cb2ccbfed2": {
+        "verdict": "keep",
+        "reason": "Covers Expense Agent finance controls: dimensions, posting expense reports and paying employees.",
+        "at": "2027-01-01T00:45:27.626Z",
+        "v": 2
+      },
+      "video/6rm45dSB6xg@b8aeca62ba757cab": {
+        "verdict": "keep",
+        "reason": "Shows the feedback feature built into the Expense Agent.",
+        "at": "2027-01-01T00:45:27.626Z",
+        "v": 2
+      },
       "video/ARKckFygbWQ@78a1b2081ecc7d85": {
         "verdict": "keep",
-        "reason": "Demonstrates the Expense Agent web app experience: receipt capture, extraction and categorization.",
-        "at": "2026-12-24T01:02:28.504Z",
+        "reason": "Demonstrates the Expense Agent web app, including receipt extraction and automatic categorization.",
+        "at": "2027-01-01T00:45:27.626Z",
         "v": 2
       },
       "video/cVfZoDwKYpI@3b017ef6fc08ed6c": {
         "verdict": "keep",
-        "reason": "Covers how the Expense Agent works and is set up (categories, policies, approvers, posting), along with how it was built.",
-        "at": "2026-12-24T01:02:28.504Z",
+        "reason": "Along with how it was built, it walks through Expense Agent setup, expense categories, rules, mileage and posting.",
+        "at": "2027-01-01T00:45:27.626Z",
         "v": 2
       },
       "video/cWVhWBMbXb4@78e38718a06d450c": {
         "verdict": "keep",
-        "reason": "Covers how mileage allowances are set up in the Expense Agent.",
-        "at": "2026-12-24T01:02:28.504Z",
+        "reason": "Covers mileage rate setup for the Expense Agent.",
+        "at": "2027-01-01T00:45:27.626Z",
         "v": 2
       },
       "video/e_x5QF0vXgs@81e9a49a33f01697": {
         "verdict": "keep",
-        "reason": "Demonstrates the Expense Agent mobile app for submitting expenses.",
-        "at": "2026-12-24T01:02:28.504Z",
+        "reason": "Demonstrates the Expense Agent mobile experience for employees.",
+        "at": "2027-01-01T00:45:27.626Z",
         "v": 2
       },
       "video/egE6UdOfar0@e5d0955ff84c71c4": {
         "verdict": "keep",
-        "reason": "Introduces the Expense Agent, including setup, licensing and workflow.",
-        "at": "2026-12-24T01:02:28.504Z",
+        "reason": "Introduces the Expense Agent in Business Central, including setup and licensing.",
+        "at": "2027-01-01T00:45:27.626Z",
         "v": 2
       },
       "video/Fz8NLByllRc@bb502643269d87fd": {
         "verdict": "keep",
-        "reason": "Shows how mileage allowances are created and configured in the Expense Agent.",
-        "at": "2026-12-24T01:02:28.504Z",
+        "reason": "Demonstrates how mileage allowances are set up and used in the Expense Agent.",
+        "at": "2027-01-01T00:45:27.626Z",
         "v": 2
       },
       "video/GwrMf1umTFg@0f96f4111c90fc3a": {
         "verdict": "keep",
-        "reason": "Covers project handling for expenses in the Expense Agent.",
-        "at": "2026-12-24T01:02:28.504Z",
+        "reason": "Covers linking expenses to projects in the Expense Agent.",
+        "at": "2027-01-01T00:45:27.626Z",
         "v": 2
       },
       "video/kDixaZFPYE8@fa1e3d393bb4ddf4": {
         "verdict": "keep",
         "reason": "Covers which countries and languages the Expense Agent supports.",
-        "at": "2026-12-24T01:02:28.504Z",
+        "at": "2027-01-01T00:45:27.626Z",
         "v": 2
       },
       "video/M0IzeLSn7qU@6c3a3b5914229941": {
         "verdict": "keep",
-        "reason": "Covers changes to the Expense Agent's approval process.",
-        "at": "2026-12-24T01:02:28.504Z",
+        "reason": "Covers the Expense Agent's improved approval process.",
+        "at": "2027-01-01T00:45:27.626Z",
         "v": 2
       },
-      "video/NI6WYze-JSU@517ce18e17638783": {
-        "verdict": "keep",
-        "reason": "Shows how project expenses are set up and assigned in the Expense Agent.",
-        "at": "2026-12-24T01:02:28.504Z",
+      "post/aardvarklabs-blog/3315@c4dcc931d6f2d8c5": {
+        "verdict": "drop",
+        "reason": "Covers general agent troubleshooting, not the Expense Agent specifically; a broader agent section fits it better.",
+        "at": "2027-01-01T00:45:28.293Z",
         "v": 2
       },
-      "video/o94V_lF8oNM@8517466b54df4dbf": {
-        "verdict": "keep",
-        "reason": "Covers AI checks of expenses against travel and expense policies in the Expense Agent.",
-        "at": "2026-12-24T01:02:28.504Z",
+      "post/bertverbeek-nl/1252@79dce32e256db9b0": {
+        "verdict": "drop",
+        "reason": "About limiting agent permissions and role centers in general, not about the Expense Agent.",
+        "at": "2027-01-01T00:45:28.293Z",
+        "v": 2
+      },
+      "post/bertverbeek-nl/1263@20bf41e9f431d429": {
+        "verdict": "drop",
+        "reason": "General agent troubleshooting and AL design advice; does not discuss the Expense Agent.",
+        "at": "2027-01-01T00:45:28.293Z",
         "v": 2
       },
       "post/freddysblog/https://freddysblog.com/2026/11/24/can-an-ai-model-be-brainwashed@a7e6f1a8670ed8a7": {
         "verdict": "drop",
-        "reason": "General AI model security and fraud controls; it doesn't discuss the Expense Agent.",
-        "at": "2026-12-24T01:02:33.225Z",
+        "reason": "Covers AI model integrity and fraud controls in general, with nothing on the Expense Agent.",
+        "at": "2027-01-01T00:45:28.293Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4301562050938159536@fcbff6d1b0b8aed9": {
         "verdict": "keep",
-        "reason": "Covers Expense Agent pricing and the free trial.",
-        "at": "2026-12-24T01:02:33.225Z",
+        "reason": "Covers Expense Agent pricing and its free trial directly.",
+        "at": "2027-01-01T00:45:28.293Z",
         "v": 2
       },
-      "post/thinkaboutit-be/7052@324e8232522fc852": {
+      "post/thinkaboutit-be/7052@52de2e43513541c1": {
         "verdict": "drop",
-        "reason": "Release wave roundup that doesn't mention the Expense Agent.",
-        "at": "2026-12-24T01:02:33.225Z",
+        "reason": "Release wave overview that never mentions the Expense Agent.",
+        "at": "2027-01-01T00:45:28.293Z",
         "v": 2
       },
-      "post/thinkaboutit-be/7284@8672673b06d26f9a": {
+      "post/thinkaboutit-be/7159@333a1d1d49e47ed2": {
         "verdict": "drop",
-        "reason": "Update roundup about the Payables and Sales Order agents, with no Expense Agent content.",
-        "at": "2026-12-24T01:02:33.225Z",
+        "reason": "v27 release overview with no Expense Agent content.",
+        "at": "2027-01-01T00:45:28.293Z",
         "v": 2
       },
-      "post/thinkaboutit-be/8062@9013ebbd6e77dcea": {
-        "verdict": "keep",
-        "reason": "Notes that Azure OpenAI privacy notice approval is required before using the Expense Agent, which is a setup prerequisite.",
-        "at": "2026-12-24T01:02:33.225Z",
+      "post/thinkaboutit-be/7169@dc2c182b0bc48955": {
+        "verdict": "drop",
+        "reason": "List of launch event videos that doesn't mention the Expense Agent.",
+        "at": "2027-01-01T00:45:28.293Z",
         "v": 2
       },
-      "post/thinkaboutit-be/8393@7c788c80868810fb": {
+      "post/thinkaboutit-be/7284@29323a1df8c0f02c": {
+        "verdict": "drop",
+        "reason": "Covers the Payables and Sales Order Agents, not the Expense Agent.",
+        "at": "2027-01-01T00:45:28.293Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8393@ee13b5b9fb4bf3d8": {
         "verdict": "keep",
-        "reason": "Describes new Expense Agent trip-based reports and interim approver support.",
-        "at": "2026-12-24T01:02:33.225Z",
+        "reason": "Describes new Expense Agent features: trip-based reports and interim approvers.",
+        "at": "2027-01-01T00:45:28.293Z",
         "v": 2
       },
       "post/thinkaboutit-be/8456@9ddc9c716a036bde": {
         "verdict": "keep",
-        "reason": "Details Expense Agent capabilities reaching general availability and new preview features.",
-        "at": "2026-12-24T01:02:33.225Z",
+        "reason": "Covers Expense Agent capabilities reaching general availability, plus new preview features.",
+        "at": "2027-01-01T00:45:28.293Z",
         "v": 2
       },
       "post/thinkaboutit-be/8472@25dab382c58e78ae": {
         "verdict": "keep",
-        "reason": "Announces Expense Agent general availability and describes its features.",
-        "at": "2026-12-24T01:02:33.225Z",
+        "reason": "Announces Expense Agent general availability and walks through its features.",
+        "at": "2027-01-01T00:45:28.293Z",
         "v": 2
       },
-      "video/4TE8uwIi91k@ced98479041cb664": {
+      "video/NI6WYze-JSU@517ce18e17638783": {
         "verdict": "keep",
-        "reason": "Demonstrates the Expense Agent mobile app for capturing, submitting and approving expenses.",
-        "at": "2026-12-24T01:02:33.225Z",
+        "reason": "Shows the Expense Agent's project expense tracking, which is part of the agent this section covers.",
+        "at": "2027-01-01T00:45:29.066Z",
         "v": 2
       },
-      "video/54uIhzZq3Os@06ff17cb2ccbfed2": {
+      "video/o94V_lF8oNM@8517466b54df4dbf": {
         "verdict": "keep",
-        "reason": "Demonstrates how Expense Agent expense reports flow into dimensions, ledger entries and employee payments.",
-        "at": "2026-12-24T01:02:33.225Z",
-        "v": 2
-      },
-      "video/6rm45dSB6xg@b8aeca62ba757cab": {
-        "verdict": "keep",
-        "reason": "Shows the Expense Agent's in-product feedback mechanism.",
-        "at": "2026-12-24T01:02:33.225Z",
+        "reason": "Shows the Expense Agent checking travel and expense policy compliance with AI.",
+        "at": "2027-01-01T00:45:29.066Z",
         "v": 2
       },
       "video/P1V4jy08YM8@47d56528114138b9": {
         "verdict": "keep",
-        "reason": "Walks through setting up the Expense Agent with its configuration wizard, which is part of what this section documents.",
-        "at": "2026-12-24T01:02:35.670Z",
+        "reason": "Walks through how to configure the Expense Agent.",
+        "at": "2027-01-01T00:45:29.066Z",
         "v": 2
       },
       "video/pjML7lXSsd0@d9c0810037258280": {
         "verdict": "keep",
-        "reason": "Introduces expense management with the Expense Agent at its centre: AI categorization, collecting expenses and agent-driven expense reports.",
-        "at": "2026-12-24T01:02:35.670Z",
+        "reason": "Introduces expense management with the Expense Agent's AI-driven processing at its centre.",
+        "at": "2027-01-01T00:45:29.066Z",
         "v": 2
       },
       "video/q-udoJPGUKE@773c617f815af067": {
         "verdict": "keep",
-        "reason": "Demonstrates the Expense Agent web app, which reads receipts with AI and creates expense reports.",
-        "at": "2026-12-24T01:02:35.670Z",
+        "reason": "Shows the Expense Agent web app pulling data from receipts and submitting expense reports.",
+        "at": "2027-01-01T00:45:29.066Z",
         "v": 2
       },
       "video/qZALauRY_So@055751412c87cfe4": {
         "verdict": "keep",
-        "reason": "Covers how approvals work in the Expense Agent, including AI suggestions before approval.",
-        "at": "2026-12-24T01:02:35.670Z",
+        "reason": "Covers how expense reports get approved through the Expense Agent.",
+        "at": "2027-01-01T00:45:29.066Z",
         "v": 2
       },
       "video/rSGCNMIBcpc@6dd2afb3c151c4f5": {
         "verdict": "keep",
-        "reason": "Shows the Expense Agent's approval process: setting approvers, email notifications and reminders.",
-        "at": "2026-12-24T01:02:35.670Z",
+        "reason": "Shows how approvers are set up and how approvals work in the Expense Agent.",
+        "at": "2027-01-01T00:45:29.066Z",
         "v": 2
       },
-      "video/s3d9vW6tuT8@db3f119e16215f5c": {
+      "video/s3d9vW6tuT8@bd398a70f9b71cab": {
         "verdict": "keep",
-        "reason": "Covers the new travel request capability in the Expense Agent, which feeds into expense reports.",
-        "at": "2026-12-24T01:02:35.670Z",
+        "reason": "Shows the Expense Agent's travel request feature and how it links to expense reports.",
+        "at": "2027-01-01T00:45:29.066Z",
         "v": 2
       },
       "video/tj1vvsmAMVs@7af415e06386ad5f": {
         "verdict": "keep",
-        "reason": "Gives an overview of what is new in the Expense Agent.",
-        "at": "2026-12-24T01:02:35.670Z",
+        "reason": "Gives an overview of new Expense Agent capabilities.",
+        "at": "2027-01-01T00:45:29.066Z",
         "v": 2
       },
       "video/vyQnSxRGJDA@078a6444396e96d1": {
         "verdict": "keep",
-        "reason": "Demonstrates how per diem allowances are set up and calculated in the Expense Agent.",
-        "at": "2026-12-24T01:02:35.670Z",
+        "reason": "Shows how the Expense Agent calculates and sets up per diem allowances.",
+        "at": "2027-01-01T00:45:29.066Z",
         "v": 2
       },
-      "video/Wc8WlLZUCJc@31383a919e466b7f": {
+      "video/x0XF0lBvgEE@97c4dd0b3b99f363": {
         "verdict": "drop",
-        "reason": "About a partner's internal AI transformation and supplier invoicing automation; it does not cover the Expense Agent.",
-        "at": "2026-12-24T01:02:35.670Z",
+        "reason": "It is about Microsoft ending its release plans and mentions the Expense Agent only as one roadmap example.",
+        "at": "2027-01-01T00:45:29.066Z",
         "v": 2
       }
     },
@@ -5372,40 +5396,64 @@
       }
     },
     "topic/business-central/development-and-administration/customize-business-central/customize-with-extensions": {
-      "post/aardvarklabs-blog/4234@8f384945b0e102d8": {
-        "verdict": "keep",
-        "reason": "Discusses where extensions are managed and installed, moving from the Extension Management page to the admin center, which is core to this section.",
-        "at": "2026-12-06T00:53:35.892Z",
-        "v": 2
-      },
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-1170961607735589786@f32ea2d662c4d762": {
-        "verdict": "keep",
-        "reason": "Covers installing, updating and uninstalling extensions, including the removal of client-side upload from Extension Management, which this section documents.",
-        "at": "2026-12-06T00:53:35.892Z",
-        "v": 2
-      },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-87-check-for-microsoft-apps-on-appsource/@cb4fe91e5b3ae22f": {
-        "verdict": "keep",
-        "reason": "Advises checking AppSource for Microsoft extensions before building custom ones, which matches the section's guidance on extending Business Central with apps.",
-        "at": "2026-12-06T00:53:35.892Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8428@ab16c85c603ec2a8": {
+      "post/demiliani-com/12992@95b43e0d40d32ec2": {
         "verdict": "drop",
-        "reason": "Mainly about troubleshooting a failed update (a KeyAddDelta error); deleting orphaned extension data comes up only as a fix.",
-        "at": "2026-12-06T00:53:35.892Z",
+        "reason": "Announces an open-source customer management app and an MCP admin tool; its subject is not customizing Business Central with extensions.",
+        "at": "2027-01-01T00:45:44.777Z",
         "v": 2
       },
-      "post/wingate365-com/https://blog.wingate365.com/2026/04/fixing-email-for-guest-users-in-d365.html@12c2fd8cd830c02b": {
-        "verdict": "drop",
-        "reason": "Mainly about email connectors for guest users; the extension is just how the fix is delivered, not a lesson on customizing with extensions.",
-        "at": "2026-12-06T00:53:35.892Z",
+      "post/demiliani-com/13215@5fea9fbc741239b9": {
+        "verdict": "keep",
+        "reason": "Discusses upgrade-safe extension layering and customization discipline in Business Central online.",
+        "at": "2027-01-01T00:45:44.777Z",
         "v": 2
       },
-      "post/yzhums-com/65781@c7a43bd0a11dba53": {
+      "post/gerardorenteria-blog/13537@4f81cab7a8846664": {
+        "verdict": "keep",
+        "reason": "Demonstrates customizing the HR module with an extension that extends the employee table and role center headlines.",
+        "at": "2027-01-01T00:45:44.777Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/15051@1d5f9c54b17e68eb": {
+        "verdict": "keep",
+        "reason": "Shows a reusable page extension pattern that adds an action to any record page.",
+        "at": "2027-01-01T00:45:44.777Z",
+        "v": 2
+      },
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-87-check-for-microsoft-apps-on-appsource/@e687468b6722272a": {
+        "verdict": "keep",
+        "reason": "Advises checking for Microsoft extensions on AppSource before commissioning customizations, which matches the section's topic.",
+        "at": "2027-01-01T00:45:44.777Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7197@f7d0ffeb3d72f7e0": {
         "verdict": "drop",
-        "reason": "Mainly about a Copilot chat feature that explains add-on apps, not about installing or managing extensions.",
-        "at": "2026-12-06T00:53:35.892Z",
+        "reason": "Product announcement whose subject is Power BI resource management, not customizing with extensions.",
+        "at": "2027-01-01T00:45:44.777Z",
+        "v": 2
+      },
+      "post/yzhums-com/69023@8e63288e3b974f3a": {
+        "verdict": "keep",
+        "reason": "Demonstrates customizing the Companies page with an AL page extension.",
+        "at": "2027-01-01T00:45:44.777Z",
+        "v": 2
+      },
+      "post/yzhums-com/74800@deef63804474f553": {
+        "verdict": "drop",
+        "reason": "Its subject is language support and browser translation, which other documentation covers.",
+        "at": "2027-01-01T00:45:44.777Z",
+        "v": 2
+      },
+      "video/4dCUyKyoWn8@6cce24f4d0db2ea2": {
+        "verdict": "keep",
+        "reason": "Covers how installed extensions affect tables, pages, events and performance when many apps are added.",
+        "at": "2027-01-01T00:45:44.777Z",
+        "v": 2
+      },
+      "video/FzsedSHN6iA@42d0750b2aae423e": {
+        "verdict": "keep",
+        "reason": "Covers installing AppSource extensions, dependency resolution and extension behavior and conflicts.",
+        "at": "2027-01-01T00:45:44.777Z",
         "v": 2
       }
     },
@@ -5722,74 +5770,218 @@
     "topic/dev-itpro/administration/admin-center": {
       "post/aardvarklabs-blog/3950@632cf0eee806753b": {
         "verdict": "keep",
-        "reason": "Covers authenticating with the Admin Center API and calling it, which is this section's subtopic.",
-        "at": "2026-12-31T00:45:54.479Z",
+        "reason": "Guide to authenticating and calling the Admin Center API, which is a subtopic of this section.",
+        "at": "2027-01-01T00:45:28.444Z",
         "v": 2
       },
       "post/aardvarklabs-blog/4023@591ee2a7e7f7c6a3": {
         "verdict": "keep",
-        "reason": "A PowerShell script that deploys extensions through the Admin Center API, so it automates what the section documents.",
-        "at": "2026-12-31T00:45:54.479Z",
+        "reason": "PowerShell script that automates extension deployment through the Admin Center API.",
+        "at": "2027-01-01T00:45:28.444Z",
         "v": 2
       },
       "post/demiliani-com/14163@1c84a3d2bbea3212": {
         "verdict": "keep",
-        "reason": "Covers managing per-tenant extensions (PTEs) in the admin center and the new Admin Center API version.",
-        "at": "2026-12-31T00:45:54.479Z",
+        "reason": "Covers the new ways to manage per-tenant extensions in the Admin Center and the Admin Center API.",
+        "at": "2027-01-01T00:45:28.444Z",
         "v": 2
       },
       "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-1170961607735589786@9dff37e6f6354813": {
         "verdict": "keep",
-        "reason": "Walks through the admin center's Manage Apps page.",
-        "at": "2026-12-31T00:45:54.479Z",
+        "reason": "Walks through the Admin Center's Manage Apps page.",
+        "at": "2027-01-01T00:45:28.444Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-33-restore-environment/@55e91f23df95c5cc": {
         "verdict": "keep",
-        "reason": "Shows how to restore an environment from the admin center.",
-        "at": "2026-12-31T00:45:54.479Z",
+        "reason": "Shows how to restore an environment to an earlier point in time from the Admin Center.",
+        "at": "2027-01-01T00:45:28.444Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/bc-friday-tips-85-schedule-pte-extension-updates/@7c75a9d4d16eb464": {
         "verdict": "keep",
-        "reason": "Shows how to schedule PTE updates for the update window in the admin center.",
-        "at": "2026-12-31T00:45:54.479Z",
+        "reason": "Shows how to schedule per-tenant extension updates in the Admin Center's update window.",
+        "at": "2027-01-01T00:45:28.444Z",
         "v": 2
       },
       "post/thatnavguy-com/https://thatnavguy.com/blog/2026/introducing-bc-mission-control/@6e71b78bef04bc23": {
         "verdict": "keep",
-        "reason": "A third-party tool that manages cloud environments through the Admin Center API.",
-        "at": "2026-12-31T00:45:54.479Z",
+        "reason": "Third-party tool that manages cloud environments through the Admin Center API.",
+        "at": "2027-01-01T00:45:28.444Z",
         "v": 2
       },
       "post/thinkaboutit-be/7897@d830560ce189eb67": {
         "verdict": "keep",
-        "reason": "Covers managing and postponing updates, update windows and notification recipients in the admin center.",
-        "at": "2026-12-31T00:45:54.479Z",
+        "reason": "Explains how to manage and postpone updates in the Admin Center.",
+        "at": "2027-01-01T00:45:28.444Z",
         "v": 2
       },
       "post/thinkaboutit-be/7930@ca4882fa30bfeddb": {
         "verdict": "keep",
-        "reason": "Its advice on scheduling updates and setting notification recipients refers to admin center settings.",
-        "at": "2026-12-31T00:45:54.479Z",
+        "reason": "Advice on update scheduling and notification recipients, both of which are set in the Admin Center.",
+        "at": "2027-01-01T00:45:28.444Z",
         "v": 2
       },
       "post/thinkaboutit-be/8077@0551cce490fc3dc9": {
         "verdict": "keep",
-        "reason": "Explains the Capacity page in the admin center.",
-        "at": "2026-12-31T00:45:54.479Z",
+        "reason": "Explains how to read the Admin Center's Capacity page.",
+        "at": "2027-01-01T00:45:28.444Z",
         "v": 2
       },
       "post/thinkaboutit-be/8313@b6413029bde4e931": {
         "verdict": "keep",
-        "reason": "Covers PTE management in the admin center and the API that goes with it.",
-        "at": "2026-12-31T00:45:54.479Z",
+        "reason": "Covers per-tenant extension deployment from the Admin Center and its API.",
+        "at": "2027-01-01T00:45:28.444Z",
         "v": 2
       },
       "post/thinkaboutit-be/8379@b8bab3a9dccf3787": {
         "verdict": "keep",
-        "reason": "Covers a new admin center action for sandboxes that can also be automated through the Admin Center API.",
-        "at": "2026-12-31T00:45:54.479Z",
+        "reason": "Covers an Admin Center action for sandbox database configuration, which can also be automated through the API.",
+        "at": "2027-01-01T00:45:28.444Z",
+        "v": 2
+      },
+      "post/waldo-be/317739@1cd390e9c6c48232": {
+        "verdict": "keep",
+        "reason": "Covers the Sessions page in the admin center, used to view and cancel sessions.",
+        "at": "2027-01-01T00:45:30.004Z",
+        "v": 2
+      },
+      "post/yzhums-com/67105@ceb72601e7f496f7": {
+        "verdict": "keep",
+        "reason": "Shows how to get database usage through the Admin Center API, which is a subtopic of this section.",
+        "at": "2027-01-01T00:45:30.004Z",
+        "v": 2
+      },
+      "post/yzhums-com/68406@765eb19158c64741": {
+        "verdict": "keep",
+        "reason": "Shows admins rescheduling major updates and tracking them in the operation log in the admin center.",
+        "at": "2027-01-01T00:45:30.004Z",
+        "v": 2
+      },
+      "post/yzhums-com/69075@5c87e93b1df2fccf": {
+        "verdict": "keep",
+        "reason": "Covers cancelling a running environment update from the admin center.",
+        "at": "2027-01-01T00:45:30.004Z",
+        "v": 2
+      },
+      "post/yzhums-com/69209@fa8cc8bdd14826be": {
+        "verdict": "keep",
+        "reason": "Covers uninstalling apps from the admin center's Manage Apps page.",
+        "at": "2027-01-01T00:45:30.004Z",
+        "v": 2
+      },
+      "post/yzhums-com/72784@dd45e1e2c332e8a9": {
+        "verdict": "keep",
+        "reason": "Covers a change to creating environments in the admin center (full country/region names).",
+        "at": "2027-01-01T00:45:30.004Z",
+        "v": 2
+      },
+      "post/yzhums-com/74541@4d13a795d01f82ce": {
+        "verdict": "keep",
+        "reason": "Covers uploading and managing per-tenant extensions in the admin center and through Admin Center API 2.29.",
+        "at": "2027-01-01T00:45:30.004Z",
+        "v": 2
+      },
+      "post/yzhums-com/75111@6e6509d35e8f7384": {
+        "verdict": "keep",
+        "reason": "Shows the path from the admin center's support page to the Power Platform admin center.",
+        "at": "2027-01-01T00:45:30.004Z",
+        "v": 2
+      },
+      "post/yzhums-com/75370@f8987f8ff7065fc8": {
+        "verdict": "keep",
+        "reason": "Covers database exports and the Operations page in the admin center, plus the related API changes.",
+        "at": "2027-01-01T00:45:30.004Z",
+        "v": 2
+      },
+      "post/yzhums-com/76443@f113289c5090059b": {
+        "verdict": "drop",
+        "reason": "A general release announcement for BC29 that doesn't cover any admin center feature.",
+        "at": "2027-01-01T00:45:30.004Z",
+        "v": 2
+      },
+      "post/yzhums-com/76546@4425d474a12a60fb": {
+        "verdict": "keep",
+        "reason": "Covers cancelling a scheduled per-tenant extension install with Manage updates in the admin center.",
+        "at": "2027-01-01T00:45:30.004Z",
+        "v": 2
+      },
+      "post/yzhums-com/76863@aa822ad18d30c433": {
+        "verdict": "keep",
+        "reason": "Mostly a release announcement, but it covers creating preview sandbox environments from the admin center.",
+        "at": "2027-01-01T00:45:30.004Z",
+        "v": 2
+      },
+      "post/yzhums-com/77813@6f4203f65b88ad70": {
+        "verdict": "keep",
+        "reason": "Covers new filters on the admin center's Environments page.",
+        "at": "2027-01-01T00:45:32.138Z",
+        "v": 2
+      },
+      "video/_6bYqpKzL8s@7ef6bee43dc34fc3": {
+        "verdict": "keep",
+        "reason": "Shows how to schedule a sandbox update to a preview version from the admin center.",
+        "at": "2027-01-01T00:45:32.138Z",
+        "v": 2
+      },
+      "video/_nmA6xJXKiY@9df56ac3ad272362": {
+        "verdict": "keep",
+        "reason": "Covers managing and uninstalling per-tenant extensions (PTEs) in the admin center and through the Admin Center API.",
+        "at": "2027-01-01T00:45:32.138Z",
+        "v": 2
+      },
+      "video/-uAvdZAWWwI@71b7ed389ed34441": {
+        "verdict": "keep",
+        "reason": "Covers environment transfers and the operations page, both admin center features.",
+        "at": "2027-01-01T00:45:32.138Z",
+        "v": 2
+      },
+      "video/j5XkX9mv6H8@2b1750f50867af73": {
+        "verdict": "drop",
+        "reason": "Enabling Application Insights telemetry is documented more exactly in the sibling telemetry section.",
+        "at": "2027-01-01T00:45:32.138Z",
+        "v": 2
+      },
+      "video/kAwI0EGSyls@c49c73f69cd6a4f8": {
+        "verdict": "keep",
+        "reason": "Most of its governance features, such as environment transfer, deleted-environment recovery and partner access, are administered in the admin center.",
+        "at": "2027-01-01T00:45:32.138Z",
+        "v": 2
+      },
+      "video/KNy2KujjheU@d79bf9d585b0f92b": {
+        "verdict": "keep",
+        "reason": "Covers database exports on the admin center operations page and changes to the matching Admin Center API endpoint.",
+        "at": "2027-01-01T00:45:32.138Z",
+        "v": 2
+      },
+      "video/qYW5wo0fKgA@34f10b9f9fbcd7e8": {
+        "verdict": "keep",
+        "reason": "Covers creating early access preview sandbox environments through the admin center.",
+        "at": "2027-01-01T00:45:32.138Z",
+        "v": 2
+      },
+      "video/TBBlYpwbAFk@4ca6eb8ec6d06a77": {
+        "verdict": "keep",
+        "reason": "Covers the partner access setting on the environment details page in the admin center.",
+        "at": "2027-01-01T00:45:32.138Z",
+        "v": 2
+      },
+      "video/U1dAdtUjidc@fe90da256814909e": {
+        "verdict": "keep",
+        "reason": "An MCP server built on the Admin Center API automates admin center environment, update and extension management.",
+        "at": "2027-01-01T00:45:32.138Z",
+        "v": 2
+      },
+      "video/uv2NsSD5P7U@e7cf657e2154044c": {
+        "verdict": "keep",
+        "reason": "Covers update management settings and Admin Center API changes for update scheduling.",
+        "at": "2027-01-01T00:45:32.138Z",
+        "v": 2
+      },
+      "video/wPEZ3U5j4zw@7a6601201b48c101": {
+        "verdict": "keep",
+        "reason": "Covers the admin center's update settings panel, target version selection and new API endpoints.",
+        "at": "2027-01-01T00:45:32.138Z",
         "v": 2
       }
     },

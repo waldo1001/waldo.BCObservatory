@@ -18,16 +18,16 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-31T00:37:27.119Z"
+  at: "2027-01-01T00:39:36.600Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 929ab86d31423441ff789784000c1c61150d8c7f3bc9a198d69412ebaf2faffc
 evidence:
   - kind: code
-    url: https://github.com/microsoft/BCApps/blob/a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46/src/Apps/W1/External%20File%20Storage%20-%20Azure%20Blob%20Service%20Connector/app/Entitlements/ExtBlobStorageConnector.Entitlement.al
+    url: https://github.com/microsoft/BCApps/blob/ad560fb06a2a41127706c161664c1226f0a86301/src/Apps/W1/External%20File%20Storage%20-%20Azure%20Blob%20Service%20Connector/app/Entitlements/ExtBlobStorageConnector.Entitlement.al
     title: src/Apps/W1/External File Storage - Azure Blob Service Connector/app/Entitlements/ExtBlobStorageConnector.Entitlement.al (releases/29.x)
     date: null
-    commit: a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46
+    commit: ad560fb06a2a41127706c161664c1226f0a86301
     t: null
     quote: null
 links:
@@ -75,7 +75,7 @@ relations:
 
 > Entitlement "Ext. Blob Storage Connector" in External File Storage - Azure Blob Service Connector (System.ExternalFileStorage). Introduced in BC29, still in BC30.
 
-External File Storage - Azure Blob Service Connector · System.ExternalFileStorage · BC29-30 · [source at a3a3c72e](https://github.com/microsoft/BCApps/blob/a3a3c72edfe9f971c7a6a73dbcdf2881074a0e46/src/Apps/W1/External%20File%20Storage%20-%20Azure%20Blob%20Service%20Connector/app/Entitlements/ExtBlobStorageConnector.Entitlement.al) · facts from BC29
+External File Storage - Azure Blob Service Connector · System.ExternalFileStorage · BC29-30 · [source at ad560fb0](https://github.com/microsoft/BCApps/blob/ad560fb06a2a41127706c161664c1226f0a86301/src/Apps/W1/External%20File%20Storage%20-%20Azure%20Blob%20Service%20Connector/app/Entitlements/ExtBlobStorageConnector.Entitlement.al) · facts from BC29
 
 ## Across versions
 

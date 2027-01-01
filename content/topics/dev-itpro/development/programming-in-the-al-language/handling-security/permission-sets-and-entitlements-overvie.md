@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2027-01-01T00:46:50.057Z"
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -187,7 +187,7 @@ narrative: generated
 
 > Permission sets and entitlements in Business Central AL development: defining permission set and entitlement objects, composing and extending permission sets, setting object permissions, inherent permissions, exporting to XML, upgrading to AL-based permissions, and monitoring permission telemetry. It answers how-to and troubleshooting questions on access control.
 
-Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Handling security](../handling-security.md) > Permission sets and entitlements overview · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../../development.md) > [Programming in the AL language](../../programming-in-the-al-language.md) > [Handling security](../handling-security.md) > Permission sets and entitlements overview · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -204,7 +204,7 @@ Operational pages cover moving and monitoring permissions. These are exporting p
 - Permission set extension objects add permissions to existing sets and apply automatically on install and removal on uninstall.
 - Permissions on objects use read, insert, modify, delete and execute levels, with direct and indirect permissions and wildcard support.
 - The inherentpermissions attribute grants temporary permissions to specific AL methods or events without changing user permission sets.
-- Entitlement objects (2023 release wave 2) support role-based, per-user plan, unlicensed, Entra group and application scope entitlements, and Marketplace app monetization.
+- Entitlement objects support role-based, per-user plan, unlicensed, Microsoft Entra group and application scope entitlements, and Marketplace app monetization.
 - Permission sets can be exported to XML from the Permission Sets page or with the VS Code command AL: Generate permission set as XML file.
 - Upgrading from versions before 18.0 means moving legacy data-based permissions to AL object-based permission set and extension objects.
 

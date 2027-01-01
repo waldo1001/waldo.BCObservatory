@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-22T00:52:55.120Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -65,6 +65,7 @@ links:
   videos: []
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7706250162700204847--ff7a1d395b
+    - post/nataliekarolak-com/3910
   guidelines: []
   changes:
     - change/bcapps/10341
@@ -88,7 +89,7 @@ coverage:
   learn: 5
   code: 0
   video: 0
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: 4d474caeded31ac5afc7d7c82e64c4359ea65d4a650817182d41771c8d0731c4
@@ -141,5 +142,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#322 Clarify transaction boundaries and retry safety for upgrade tags](../../../../changes/bcquality/322.md) (code change): "keep a migration's writes and its upgrade tag in one transaction"
 - [#326 Isolate the version-check defect in the upgrade example](../../../../changes/bcquality/326.md) (code change): "version-check defect in the upgrade example dispatching from OnUpgradePerCompany"
 - [NAV to Business Central: What Actually Moves, and What Needs to Change?](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7706250162700204847--ff7a1d395b.md) (community post): "customizations must be converted to AL extensions installed on both on-premises"
+- [DataTransfer type causing runtime errors](../../../../posts/nataliekarolak-com/3910.md) (community post): "DataTransfer type speeds up AL upgrade code, but two cases fail at runtime"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.850Z"
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -163,6 +163,7 @@ links:
     - video/NYG4pOtW-Xw
   posts:
     - post/thinkaboutit-be/7159
+    - post/yzhums-com/65908
   guidelines: []
   changes:
     - change/bcapps/10311
@@ -179,7 +180,7 @@ coverage:
   learn: 17
   code: 9
   video: 2
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 104
@@ -239,6 +240,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10311 [Master] - Slice 640778: [Sustainability] Sustainability Entries should be more easy to find like other entries across BC](../../../../changes/bcapps/10311.md) (code change): "Sustainability entries can now be found more easily through a Find"
 - [#12053 Remove-Sustainability-CLEAN27-tags-for-Wave2-2026](../../../../changes/bcapps/12053.md) (code change): "Removes code marked for cleanup in Sustainability Power BI embedded pages"
 - [Business Central 2025 Release Wave 2 Is Here! (v27)](../../../../posts/thinkaboutit-be/7159.md) (community post): "Sustainability system allows emissions tracking and CSRD-compliant report generation"
+- [The release plan for Dynamics 365 Business Central 2025 release wave 2 (BC27) is available now!!!](../../../../posts/yzhums-com/65908.md) (community post): "Many sustainability items cover Scope 3 value chain, ESG reporting and energy tracking"
 - [What's New: Value Chain Automation with Assembly Orders (2025 release wave 1)](../../../../videos/JoGW2xlIq0I.md) (video): "Sustainability Ledger Entry; Sustainability Value Entry on Sales Invoice"
 - [What's New in Sustainability (2024 release wave 2)](../../../../videos/NYG4pOtW-Xw.md) (video): "Sustainability Manager Role Center; Sustainability Scorecards and Goals"
 

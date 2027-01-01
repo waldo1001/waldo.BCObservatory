@@ -12,7 +12,7 @@ review:
   at: "2026-12-11T01:08:02.861Z"
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -425,7 +425,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: Why are customer pictures round and item pictures square?](../../../../posts/yzhums-com/61902.md) (community post): "ExtendedDatatype property set to Person for customer images, which the client renders"
 - [Dynamics 365 Business Central: How to preview Word (.docx) in web client without downloading (No control add-in and APIs)](../../../../posts/yzhums-com/63942.md) (community post): "preview Word (.docx) files in Business Central 2025 without downloading custom preview page"
 - [Dynamics 365 Business Central: Can we edit data directly in FactBox?](../../../../posts/yzhums-com/66037.md) (community post): "FactBoxes cannot be directly edited as they are display-only areas"
-- [Business Central 2025 wave 2 (BC27): Hide Copilot summaries (Summary System Part Support)](../../../../posts/yzhums-com/67310.md) (community post): "modify(DefaultSummaryPart) in a page extension or declare it explicitly as a systempart"
+- [Business Central 2025 wave 2 (BC27): Hide Copilot summaries (Summary System Part Support)](../../../../posts/yzhums-com/67310.md) (community post): "Developers can hide it via modify(DefaultSummaryPart) in a page extension or declare it explicitly as a systempart"
 - [Business Central 2025 wave 2 (BC27): Support for new ExtendedDataType value: Document (display/preview a PDF as a portrait image in FactBox)](../../../../posts/yzhums-com/68077.md) (community post): "ExtendedDataType value called Document for Media and MediaSet fields, enabling portrait-oriented content like PDFs to be displayed"
 - [Dynamics 365 Business Central: Add a calculator to the sales order page](../../../../posts/yzhums-com/74975.md) (community post): "Control add-ins are inserted into pages using the usercontrol keyword"
 - [Dynamics 365 Business Central: How to add a Signature Pad to the Sales Order page (Capture and Save Customer Signatures)](../../../../posts/yzhums-com/75073.md) (community post): "Adding a signature pad to the Sales Order page in Business Central using control add-in objects"

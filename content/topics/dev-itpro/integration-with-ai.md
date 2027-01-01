@@ -12,7 +12,7 @@ review:
   at: "2026-12-06T00:54:52.153Z"
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -322,6 +322,8 @@ links:
     - post/demiliani-com/13695
     - post/demiliani-com/13840
     - post/demiliani-com/17940
+    - post/demiliani-com/18005
+    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-379696658344443955--c937651bc9
     - post/olofsimren-com/3585
     - post/olofsimren-com/3630
   guidelines: []
@@ -340,7 +342,7 @@ coverage:
   learn: 56
   code: 3
   video: 4
-  blog: 7
+  blog: 9
   guideline: 0
 bc_forms:
   - 8350
@@ -391,6 +393,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Why Customer’s AI project fail? The gap between hype and reality.](../../posts/demiliani-com/13695.md) (community post): "Successful AI agents need orchestration layers handling multiple integrations"
 - [Securely accessing an Azure OpenAI model from an Azure Logic Apps Standard AI agent using a Private Endpoint.](../../posts/demiliani-com/13840.md) (community post): "Securely accessing an Azure OpenAI model from an Azure Logic Apps Standard AI agent"
 - [Copilots & Agents for BC #9: The conference is over. The learning isn’t.](../../posts/demiliani-com/17940.md) (community post): "retrieval-augmented generation and Microsoft Agent Framework"
+- [What a year of AI projects taught me.](../../posts/demiliani-com/18005.md) (community post): "ai implementation; agent design; process redesign; data quality"
+- [Happy New Year 2027](../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-379696658344443955--c937651bc9.md) (community post): "AI in Business Central evolved from demonstrations to practical implementation concerns"
 - [Copilot Inventory Queries](../../posts/olofsimren-com/3585.md) (community post): "sends the user question plus JSON inventory data to an Azure OpenAI model"
 - [Copilot in Planning Parameter Worksheet](../../posts/olofsimren-com/3630.md) (community post): "uses Copilot powered by Azure OpenAI to suggest inventory planning parameters"
 - [Use an Agent to SQL Query data inside your Spreadsheet with Business Central (Advanced Spreadsheets)](../../videos/B9VbZzC2p7E.md) (video): "AI Agent SQL Query Generation; Advanced Spreadsheets with Agent Integration"

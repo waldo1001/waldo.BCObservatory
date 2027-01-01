@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:02:46.153Z"
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -199,7 +199,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14989 [NO] Use Altinn 3 scopes for Electronic VAT submission authorization](../../../../../changes/bcapps/14989.md) (code change): "Norwegian Electronic VAT Submission now supports Altinn 3 scopes"
 - [#15078 feedback Saf-T for No collected and merge to the main branch](../../../../../changes/bcapps/15078.md) (code change): "Applies collected feedback to the Norwegian SAF-T export"
 - [#15868 Bug 666462: [NO] Mask VAT token exchange responses in Activity Log](../../../../../changes/bcapps/15868.md) (code change): "Token exchange responses for Norwegian electronic VAT submission are now masked"
-- [#15884 Bug 666461: [29.x] [NO] Mask VAT token exchange responses in Activity Log](../../../../../changes/bcapps/15884.md) (code change): "Token exchange responses in Electronic VAT submission for Norway are now masked"
+- [#15884 Bug 666461: [29.x] [NO] Mask VAT token exchange responses in Activity Log](../../../../../changes/bcapps/15884.md) (code change): "Norwegian electronic VAT submission is now masked in new Activity Log entries"
 
 ## Business Central pages and reports
 

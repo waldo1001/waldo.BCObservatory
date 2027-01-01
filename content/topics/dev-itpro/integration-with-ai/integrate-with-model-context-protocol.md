@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.108Z"
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -96,7 +96,9 @@ links:
     - post/bertverbeek-nl/1183
     - post/demiliani-com/13470
     - post/demiliani-com/17795
+    - post/demiliani-com/17894
     - post/gerardorenteria-blog/12682
+    - post/jeremyvyska-com/https-jeremyvyska-com-2026-10-25-fall-2026-agentic-development-classes--bd5f244068
     - post/katson-com/4678
     - post/katson-com/5026
     - post/thinkaboutit-be/8400
@@ -116,7 +118,7 @@ coverage:
   learn: 6
   code: 3
   video: 13
-  blog: 14
+  blog: 16
   guideline: 0
 bc_forms:
   - 8350
@@ -168,7 +170,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Microsoft Agent Framework and Business Central MCP server](../../../posts/bertverbeek-nl/1183.md) (community post): "Business Central MCP server enables AI agents to connect to Business Central"
 - [Creating MCP servers for Dynamics 365 Business Central with Azure Logic Apps.](../../../posts/demiliani-com/13470.md) (community post): "Azure Logic Apps Standard now supports Model Context Protocol (MCP) servers"
 - [MCP Events and the Business Central MCP server.](../../../posts/demiliani-com/17795.md) (community post): "MCP Events is a new Model Context Protocol extension that lets a system notify AI assistants"
+- [Copilots & Agents for BC #8: who’s in charge here?](../../../posts/demiliani-com/17894.md) (community post): "Azure Logic Apps Agent Loop manages handoffs between multiple specialized agents"
 - [🤖 AboutText: Teaching AI to Understand Your APIs ✨](../../../posts/gerardorenteria-blog/12682.md) (community post): "AboutText property tells AI systems what the API manages, what data it includes"
+- [Fall 2026 Agentic Development Classes: Copilot Refresh, Claude Code, and BCQuality](../../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-10-25-fall-2026-agentic-development-classes--bd5f244068.md) (community post): "classes cover Copilot refresh with agent mode and MCP servers"
 - [Connect Any Agent to Business Central](../../../posts/katson-com/4678.md) (community post): "Connect external AI agents to Business Central using the Model Context Protocol"
 - [How to Connect Business Central MCP to Claude Desktop](../../../posts/katson-com/5026.md) (community post): "set up Business Central's native MCP server with Claude Desktop"
 - [Business Central 29: What’s New in the MCP Server?](../../../posts/thinkaboutit-be/8400.md) (community post): "new MCP server Data Query Tools that let AI agents dynamically construct and execute AL queries"

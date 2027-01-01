@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -117,6 +117,7 @@ links:
     - video/B8cWQGwajwQ
     - video/Yy5km7Ml0_0
   posts:
+    - post/kine-cz/https-blog-kine-cz-posts-bcdevelopmentserie-02b--0078d7faba
     - post/yzhums-com/67705
   guidelines: []
 learn_toc_path:
@@ -130,7 +131,7 @@ coverage:
   learn: 11
   code: 0
   video: 2
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 149000
@@ -190,6 +191,7 @@ Other pages cover running and extending tests. These include running AL tests in
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [Business Central Development Serie - Part 2b: AI for BC Development — The Knowledge Gap That Ships to Production](../../../../posts/kine-cz/https-blog-kine-cz-posts-bcdevelopmentserie-02b--0078d7faba.md) (community post): "AI is fine for proofs of concept, learning, low-risk changes and experienced teams with guardrails"
 - [Business Central 2025 wave 2 (BC27): Record and edit easier with enhanced page scripting tool](../../../../posts/yzhums-com/67705.md) (community post): "These features make user acceptance testing easier by allowing consultants and stakeholders"
 - [In Preview: User Acceptance Testing with the Page Scripting Tool (2024 release wave 1)](../../../../videos/B8cWQGwajwQ.md) (video): "user acceptance testing; page scripting tool; script recording and playback"
 - [Business Central Under the Hood 9: The Engineering Systems Powering Business Central Development](../../../../videos/Yy5km7Ml0_0.md) (video): "Automated testing; build branches; test coverage; pull request validation"

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -136,15 +136,8 @@ links:
     - video/s3d9vW6tuT8
     - video/tj1vvsmAMVs
     - video/vyQnSxRGJDA
-    - video/x0XF0lBvgEE
   posts:
-    - post/aardvarklabs-blog/3315
-    - post/bertverbeek-nl/1263
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241
-    - post/thinkaboutit-be/7052
-    - post/thinkaboutit-be/7159
-    - post/thinkaboutit-be/7169
-    - post/thinkaboutit-be/7284
     - post/thinkaboutit-be/8393
     - post/thinkaboutit-be/8456
     - post/thinkaboutit-be/8472
@@ -238,8 +231,8 @@ children:
 coverage:
   learn: 11
   code: 3
-  video: 23
-  blog: 10
+  video: 22
+  blog: 4
   guideline: 0
 bc_forms:
   - 4400
@@ -373,13 +366,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15405 [Expense Agent] Restrict corporate card samples to evaluation companies](../../../changes/bcapps/15405.md) (code change): "Expense Agent corporate card sample creation is now restricted to evaluation companies to prevent sample data"
 - [#15516 Add Expense Agent V2 consumption and billing overview support](../../../changes/bcapps/15516.md) (code change): "Expense Agent now supports V2 AI consumption and billing overview details"
 - [#15623 [Main]-Bug 665310: [Expense management][Approver] Expense User is not visible in the Approver assist edit](../../../changes/bcapps/15623.md) (code change): "Expense approvers are now matched case-insensitively in lookups"
-- [Effective Steps for Troubleshooting Business Central Agents](../../../posts/aardvarklabs-blog/3315.md) (community post): "troubleshoot Business Central agents by examining task logs, step-by-step operations"
-- [Agents in Business Central – part 4 – troubleshooting](../../../posts/bertverbeek-nl/1263.md) (community post): "troubleshoot Business Central agents when they don't behave as expected"
 - [Expense Agent just got half as expensive, and you can now try it for free](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4301562050938159536--2f22daf241.md) (community post): "Expense Agent pricing is cut in half to 25 Copilot Credits per receipt"
-- [Quick Tip: What’s Coming in Business Central – 2025 Release Wave 2](../../../posts/thinkaboutit-be/7052.md) (community post): "Sales Order Agent, chat improvements, autofill suggestions, and AI summarization"
-- [Business Central 2025 Release Wave 2 Is Here! (v27)](../../../posts/thinkaboutit-be/7159.md) (community post): "Copilot and AI capabilities now automate reconciliation, reporting, and document creation"
-- [Quick Tip: Business Central Launch Event 2025 Wave 2: 47 Must-Watch Videos](../../../posts/thinkaboutit-be/7169.md) (community post): "Major focus on Copilot and AI integration for automation and decision-making"
-- [Quick Tip: Business Central Updates 27.1 & 27.2: A Quick Look at What’s New](../../../posts/thinkaboutit-be/7284.md) (community post): "Payables Agent and Sales Order Agent are now generally available, with preview support for MCP agent integration"
 - [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?](../../../posts/thinkaboutit-be/8393.md) (community post): "Payables Agent processes vendor credit notes; Expense Agent creates trip-based reports"
 - [Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.2?](../../../posts/thinkaboutit-be/8456.md) (community post): "Expense Agent capabilities are now generally available: AI-driven approvals, automatic expense reports"
 - [Quick Tip: The Business Central Expense Agent is now generally available!](../../../posts/thinkaboutit-be/8472.md) (community post): "general availability of the Expense Agent for Business Central, now with travel request management"
@@ -405,7 +392,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [What's new in Expense Agent: Use Travel Request (2026 release wave 2)](../../../videos/s3d9vW6tuT8.md) (video): "Travel Request; travel request; expense report; workflow; approval"
 - [What's new in Expense Agent: Overview (2026 release wave 2)](../../../videos/tj1vvsmAMVs.md) (video): "expense agent; mileage allowance; credit card feeds"
 - [Expense Agent: Per Diem Allowances (2026 release wave 1)](../../../videos/vyQnSxRGJDA.md) (video): "per diem allowances; expense agent; itinerary detection; meal reductions"
-- [Microsoft Ends Business Central Release Plans: What Changes?](../../../videos/x0XF0lBvgEE.md) (video): "Dynamics 365 Business Central Expense Agent - Withholding Taxes"
 
 ## Business Central pages and reports
 

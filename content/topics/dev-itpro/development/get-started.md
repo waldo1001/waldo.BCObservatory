@@ -12,7 +12,7 @@ review:
   at: "2026-12-25T00:47:22.928Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -253,6 +253,7 @@ links:
     - video/LDzOda1IOnE
   posts:
     - post/demiliani-com/12874
+    - post/jeremyvyska-com/1524
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4656464818096012006--003bfcdd4e
     - post/stefanmaron-com/https-stefanmaron-com-posts-how-to-set-up-a-new-business-central-development-project--cc8dba8c26
     - post/yzhums-com/70782
@@ -272,7 +273,7 @@ coverage:
   learn: 29
   code: 0
   video: 1
-  blog: 4
+  blog: 5
   guideline: 0
 bc_forms: []
 member_hash: f7fa283a2307b38645a0a6a5c070d9f11e217497e54ae695e9ce2e6e3db64c17
@@ -337,6 +338,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#174 Make BCQuality documentation easier for partners to get started](../../../changes/bcquality/174.md) (code change): "guide partners through practical first-use paths, leading with CLI prerequisites and plugin installation"
 - [“Hacking” Google Antigravity to develop AL extensions for Dynamics 365 Business Central.](../../../posts/demiliani-com/12874.md) (community post): "Google Antigravity is an agentic development platform that can be configured to develop AL extensions"
+- [Introducing Nubimancy: Where Fantasy Storytelling Meets Real Business Central Development](../../../posts/jeremyvyska-com/1524.md) (community post): "Story-based learning improves retention and accessibility compared to traditional technical documentation"
 - [AI-Part2: Setup-Vscode-al-copilot-business-central](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-4656464818096012006--003bfcdd4e.md) (community post): "Setting up Visual Studio Code, the AL Language extension, and GitHub Copilot"
 - [How to Set Up a New Business Central Development Project – The 100% Correct Way](../../../posts/stefanmaron-com/https-stefanmaron-com-posts-how-to-set-up-a-new-business-central-development-project--cc8dba8c26.md) (community post): "This guide covers the essential setup steps for creating a new Business Central AL development project"
 - [Business Central 2026 release wave 1 (BC28): Download Symbols from Global NuGet Sources (without any environment)](../../../posts/yzhums-com/70782.md) (community post): "new AL command to download symbol files directly from Microsoft's"

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:21:35.324Z"
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -187,7 +187,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [#10125 [Extensibility Request] issue 30395: expose production pick grouping number](../../../../changes/bcapps/10125.md) (code change): "New event enables extensions to modify the warehouse pick grouping number"
 - [#13102 Create putaway template bin validation](../../../../changes/bcapps/13102.md) (code change): "Put-away template bin validation now excludes receipt, shipment, and posted receipt-line bins"
-- [#15102 Purchases: Undo receipt reverses only the not invoiced warehouse quantity](../../../../changes/bcapps/15102.md) (code change): "Undo Receipt now reverses only the not invoiced warehouse quantity"
+- [#15102 Purchases: Undo receipt reverses only the not invoiced warehouse quantity](../../../../changes/bcapps/15102.md) (code change): "Undo Receipt reverses only the not invoiced warehouse quantity"
 - [What's New: Reservation Worksheet and Fulfillment Suggestions (2023 release wave 2)](../../../../videos/198d9piIoE0.md) (video): "warehouse shipments; inventory picks; Automated Create Warehouse Shipments"
 
 ## Business Central pages and reports

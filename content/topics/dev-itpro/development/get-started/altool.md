@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:57:09.736Z"
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -46,8 +46,11 @@ links:
     - video/weDf53bJOL4
   posts:
     - post/demiliani-com/13882
-    - post/nataliekarolak-com/3995
+    - post/gerardorenteria-blog/1940
     - post/sshadows-dk/https-sshadows-dk-blog-bc-toolbox-vs-microsoft-mcp--e9364890ee
+    - post/sshadows-dk/https-sshadows-dk-blog-one-parser-six-tools--f379bfadfe
+    - post/sshadows-dk/https-sshadows-dk-blog-other-peoples-code-in-my-repos--fefcc34300
+    - post/sshadows-dk/https-sshadows-dk-blog-tree-sitter-al-v2-rewrite--18455b4f15
   guidelines: []
   changes:
     - change/al-go/2304
@@ -68,7 +71,7 @@ coverage:
   learn: 2
   code: 0
   video: 2
-  blog: 3
+  blog: 6
   guideline: 0
 bc_forms: []
 member_hash: 280951ab58ff0d16566c5b5922b1480da263f6efcf002cab84ac99778cd40934
@@ -117,8 +120,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#2451 Add missing settings to JSON schema](../../../../changes/al-go/2451.md) (code change): "AL-Go settings JSON schema now defines settings that were documented"
 - [#2460 Fix non-ASCII characters in generated release notes](../../../../changes/al-go/2460.md) (code change): "Release notes generation now preserves non-ASCII characters like umlauts"
 - [Dynamics 365 Business Central: using AL MCP Server from GitHub Copilot CLI.](../../../../posts/demiliani-com/13882.md) (community post): "Install via dotnet tool install global microsoft.dynamics.businesscentral.development.tools"
-- [Docs: What’s new in BC 28 for developers](../../../../posts/nataliekarolak-com/3995.md) (community post): "MCP tooling grows, including an Admin Center API MCP server usable from VS Code"
+- [BcContainerHelper – versions](../../../../posts/gerardorenteria-blog/1940.md) (community post): "BcContainerHelper is a PowerShell module for managing Business Central containers"
 - [Microsoft Ships an AL MCP Server. So Why Did I Build My Own?](../../../../posts/sshadows-dk/https-sshadows-dk-blog-bc-toolbox-vs-microsoft-mcp--e9364890ee.md) (community post): "Microsoft's AL MCP Server covers the writing half build, compile, publish, symbols"
+- [One Parser, Six Tools](../../../../posts/sshadows-dk/https-sshadows-dk-blog-one-parser-six-tools--f379bfadfe.md) (community post): "tree-sitter-al parses AL with zero errors on all tested production files"
+- [Other People's Code in My Repos, and Mine in Theirs](../../../../posts/sshadows-dk/https-sshadows-dk-blog-other-peoples-code-in-my-repos--fefcc34300.md) (community post): "standardization of AL file support across developer tools"
+- [I Rewrote My Tree-Sitter Grammar From Scratch. It Got 10x Smaller.](../../../../posts/sshadows-dk/https-sshadows-dk-blog-tree-sitter-al-v2-rewrite--18455b4f15.md) (community post): "tree-sitter-al grammar reduced parser.c from 106 MB to 10.6 MB"
 - [What's New: Smarter Pipelines (2025 release wave 2)](../../../../videos/4mD9R50V134.md) (video): "AL command line tool via dotnet tools"
 - [What's New in AL: Go for GitHub (2024 release wave 2)](../../../../videos/weDf53bJOL4.md) (video): "GitHub actions referenced by commit SHA; Pre-commit for file consistency; Federated credentials"
 

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:20:34.661Z"
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -220,7 +220,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14907 [Item Tracking] Address review feedback on tracking code change validation](../../../../changes/bcapps/14907.md) (code change): "Follow-up fixes to the item tracking code change validation: expiration checks now run only in advanced validation"
 - [#14981 [29.x][ALL-E] [BC 29.1 Regression] Item Tracking Lines on Consumption Journal fails with "Reservation Entry already exists (Entry No. 2147483646, Positive = No)" when an unregistered pick exists for the same item, variant, and location](../../../../changes/bcapps/14981.md) (code change): "Item tracking on consumption journal no longer fails with duplicate reservation entry errors"
 - [#14994 [Main]-Bug 662045-Item Tracking Lines on Consumption Journal fails with "Reservation Entry already exists](../../../../changes/bcapps/14994.md) (code change): "Item tracking lines now show correct availability on consumption journals"
-- [#15234 Inventory: Issue order tracking action messages once per item tracking change](../../../../changes/bcapps/15234.md) (code change): "Issue order tracking action messages once per item tracking change"
+- [#15234 Inventory: Issue order tracking action messages once per item tracking change](../../../../changes/bcapps/15234.md) (code change): "after all reservation entries of an item tracking change are modified"
 - [#15545 [Item Tracking] Audit tracking code changes on save with indirect insert permission](../../../../changes/bcapps/15545.md) (code change): "Item tracking code changes are now audited at save time"
 - [#8905 [Master] Different source reference on reservation entries created directly from Job Planning Line and via a warehouse pick.](../../../../changes/bcapps/8905.md) (code change): "source reference on reservation entries created from Job Planning Line"
 - [#9464 [Extensibility Request] issue 30349: add OnBeforeCheckTrackingIfRequired event to Item Journal Line](../../../../changes/bcapps/9464.md) (code change): "perform custom item tracking validation and raise more meaningful error"

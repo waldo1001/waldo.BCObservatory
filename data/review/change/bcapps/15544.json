@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15544",
+  "input_hash": "793315dc3c965ec7e96a577265fa41796010b11aea2fc23fb14eb6a547d6b474",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2027-01-01T00:46:06.550Z",
+  "issues": [
+    "The file count of 45, the per-layer counts and the total of 42,086 removed lines all match the file list. Describing it as a refactor with no behaviour change fits, since the files are compiler-token equivalent to W1."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022371,
+    "changes_in_call": 3
+  }
+}

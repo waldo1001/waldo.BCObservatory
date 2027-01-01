@@ -12,7 +12,7 @@ review:
   at: "2026-12-23T01:03:40.847Z"
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -358,7 +358,10 @@ links:
   videos: []
   posts:
     - post/thinkaboutit-be/7977
+    - post/yzhums-com/65908
+    - post/yzhums-com/67675
     - post/yzhums-com/69476
+    - post/yzhums-com/69681
   guidelines: []
   changes:
     - change/bcapps/12894
@@ -392,7 +395,7 @@ coverage:
   learn: 53
   code: 33
   video: 0
-  blog: 2
+  blog: 5
   guideline: 0
 bc_forms:
   - 16
@@ -494,7 +497,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#15101 removing PA-adhoc assigning of permissionsets](../../changes/bcapps/15101.md) (code change): "Removed custom permission set assignment code from Payables Agent"
 - [#15145 PA V2 fixes to some failure modes](../../changes/bcapps/15145.md) (code change): "Payables Agent V2 fixes agent confusion about external document numbers"
 - [Quick Tip: What’s in Business Central Update 28.2](../../posts/thinkaboutit-be/7977.md) (community post): "Sales Order Agent now supports Belgium and Switzerland with optimized text search language settings"
-- [Dynamics 365 Business Central: All Copilot and agent capabilities](../../posts/yzhums-com/69476.md) (community post): "Business Central offers multiple AI-powered Copilot features for productivity"
+- [The release plan for Dynamics 365 Business Central 2025 release wave 2 (BC27) is available now!!!](../../posts/yzhums-com/65908.md) (community post): "Copilot and agent items include an enhanced Sales Order Agent, enhanced chat, autofill, summaries"
+- [Business Central 2025 wave 2 (BC27): Adjust width of Copilot, help, and page scripting panes](../../posts/yzhums-com/67675.md) (community post): "allows users to resize side panes for Copilot, help, and page scripting by dragging dividers"
+- [Dynamics 365 Business Central: All Copilot and agent capabilities](../../posts/yzhums-com/69476.md) (community post): "Business Central offers multiple AI-powered Copilot features for productivity, including marketing text suggestions"
+- [Blog Posts for 2025 (Dynamics 365 Lab)](../../posts/yzhums-com/69681.md) (community post): "Recurring themes are Copilot and agents, SharePoint and Graph API, report layouts"
 
 ## Business Central pages and reports
 

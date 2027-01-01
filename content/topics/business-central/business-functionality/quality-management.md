@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.961Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -131,6 +131,7 @@ links:
     - change/bcapps/13111
     - change/bcapps/13200
     - change/bcapps/13261
+    - change/bcapps/13267
     - change/bcapps/13325
     - change/bcapps/13427
     - change/bcapps/13428
@@ -212,6 +213,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13111 [Backport 29.x] #11046: [Extensibility Request] issue 10889: expose large text modal helper](../../../changes/bcapps/13111.md) (code change): "large text modal helper on page 20441 Qlty. Edit Large Text in Quality Management is exposed"
 - [#13200 [Backport 29.x] Batch SCM extensibility requests](../../../changes/bcapps/13200.md) (code change): "Quality Management generation rules and result evaluation"
 - [#13261 [Backport 29.x] [Extensibility Request] [SCM] 2026-10-26](../../../changes/bcapps/13261.md) (code change): "Modifies Qlty. Result Condition Mgmt. and Qlty. Filter Helpers in Quality Management"
+- [#13267 [Backport 29.x] [Extensibility Request] [SCM] 2026-10-26](../../../changes/bcapps/13267.md) (code change): "Quality Management inspection creation and Intrastat Report Line touched"
 - [#13325 [Quality Management] Certificate of analysis shows now full name instead of the ID.](../../../changes/bcapps/13325.md) (code change): "Quality Management Certificate of Analysis, General Purpose Inspection and Non-Conformance reports"
 - [#13427 [Quality Management] Confirm before finishing on Create Re-inspection](../../../changes/bcapps/13427.md) (code change): "Quality inspections now ask for confirmation before finishing when creating a re-inspection"
 - [#13428 [Quality Management] Keep Sample Size and Pass/Fail Quantity within Quantity (Base)](../../../changes/bcapps/13428.md) (code change): "Quality Management inspections now enforce that Sample Size and Pass/Fail Quantity cannot exceed Quantity"

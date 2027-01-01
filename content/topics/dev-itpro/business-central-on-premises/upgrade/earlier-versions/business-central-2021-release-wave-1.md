@@ -7,12 +7,12 @@ tier: official
 language: en
 system: platform
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2027-01-01T00:46:54.302Z"
   flags: []
 generated:
-  at: "2026-12-15T01:01:40.444Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -155,23 +155,23 @@ narrative: generated
 
 > Business Central 2021 release wave 1 (version 18) on-premises upgrade documentation. It covers upgrade paths from versions 14, 15, 16 and 17, C/AL to AL conversion, moving tables between extensions, permission set upgrades, and the compatibility matrix.
 
-Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2021 release wave 1 · tier official · system platform · narrative **unreviewed** (model text not yet checked)
+Path: [Business Central on-premises](../../../business-central-on-premises.md) > [Upgrade](../../upgrade.md) > [Earlier versions](../earlier-versions.md) > Business Central 2021 release wave 1 · tier official · system platform · narrative reviewed (checked by Opus)
 
 ## Overview
 
 This section documents how to move an on-premises Business Central installation to version 18 (2021 release wave 1). The entry page, "Upgrade to Business Central 2021 Wave 1", describes the upgrade paths: a technical upgrade, or application refactoring to the system application. The right procedure depends on the version you start from.
 
-For versions 15, 16 or 17, use the technical upgrade page and the base application upgrade page. They cover database conversion, extension recompilation, publishing and synchronizing the System and Base Application, data upgrade, control add-ins and license import. For version 14 there are separate procedures. One is for unmodified C/AL applications. One is for customized C/AL applications moving to the Microsoft Base Application. One is a technical upgrade from version 14 to 18. Customized solutions also need the C/AL to AL conversion page, which uses the Txt2Al tool.
+For versions 15, 16 or 17 there are two paths. The technical upgrade page covers database conversion, extension recompilation, permission set migration and control add-ins. The full base application upgrade page covers publishing and synchronizing the System and Base Application, data upgrade, control add-ins and license import. For version 14 there are separate procedures. One is for unmodified C/AL applications. One is for customized C/AL applications moving to the Microsoft Base Application. One is a technical upgrade from version 14 to 18. Customized solutions also need the C/AL to AL conversion page, which uses the Txt2Al tool.
 
 Supporting pages cover tasks shared by several paths. They explain moving tables and fields between extensions, up or down the dependency graph, using migration.json. They also explain converting permission sets to AL object-based permissions. The compatibility matrix and the "Install a version 18 update" page help you check that a path is supported and apply updates. Start with the upgrade overview, then pick the page for your source version.
 
 ## Key points
 
 - The entry page lists the upgrade paths to version 18: technical upgrade, or application refactoring to the system application.
-- Versions 15, 16 and 17 upgrade to version 18 through a technical upgrade and a base application upgrade. These cover extension publishing, tenant synchronization, data upgrade, control add-ins and license import.
+- Versions 15, 16 and 17 can take either a technical upgrade (database conversion, extension recompilation, permission sets, control add-ins) or a full base application upgrade (extension publishing, tenant synchronization, data upgrade, control add-ins, license import).
 - Version 14 has three procedures: unmodified C/AL, customized C/AL moving to the Microsoft Base Application, and a technical upgrade from 14 to 18.
 - Customized C/AL code from version 14 is converted to AL with the Txt2Al tool. The conversion page also covers .NET interoperability and test library conversion.
-- Table and field data can move between extensions using migration.json. Moving down the dependency graph is a direct move. Moving up needs a transition extension and a two-stage deployment.
+- Table and field data can move between extensions using migration.json. Moving down the dependency graph transfers table ownership with migration.json. Moving up needs a transition extension and a two-stage deployment.
 - Permission sets move from legacy data-based permissions to AL objects (Permission Set and Permission Set Extension).
 - The upgrade compatibility matrix covers versions 14 to 29. It notes that version 24 or earlier cannot upgrade directly to version 26 or later.
 - Installing a version 18 update requires converting the database to the new platform and recompiling extensions. Updating the application with new System Application, Base Application and extension versions is optional.

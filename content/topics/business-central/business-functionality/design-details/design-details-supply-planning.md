@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:21:00.486Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -107,6 +107,7 @@ links:
     - change/bcapps/13562
     - change/bcapps/14020
     - change/bcapps/14505
+    - change/bcapps/15234
     - change/bcapps/15408
     - change/bcapps/9522
     - change/bcapps/9523
@@ -190,6 +191,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#13562 [29.X]-Production Order Fails to Finish Due to Quantity Rounding Difference Between Component Consumption and Item Tracking Quantity - Copy](../../../../changes/bcapps/13562.md) (code change): "production order can now be finished when the component consumption and the item tracking quantity differ only by rounding"
 - [#14020 Bug 650215: Direct Transfer route does not populate configured In-Transit Code on transfer order](../../../../changes/bcapps/14020.md) (code change): "Transfer orders using routes now correctly apply the configured In-Transit Code"
 - [#14505 [main] Bug 649010: Transfer Route bypasses Direct Transfer validation and creates orders that fail during posting](../../../../changes/bcapps/14505.md) (code change): "Transfer Route bypasses Direct Transfer validation and creates orders"
+- [#15234 Inventory: Issue order tracking action messages once per item tracking change](../../../../changes/bcapps/15234.md) (code change): "order tracking action messages once per item tracking change"
 - [#15408 Bug 659694: Prevent Order Planning batch collisions and line number overflow](../../../../changes/bcapps/15408.md) (code change): "Order Planning now prevents batch collisions from sorting issues"
 - [#9522 Issue #9473 OnAfterIncreaseQty](../../../../changes/bcapps/9522.md) (code change): "Extensions can hook in after a quantity increase during planning"
 - [#9523 Issue #9474 OnBeforeDecreaseQtyForMaxQty](../../../../changes/bcapps/9523.md) (code change): "Raised before the quantity is decreased for the maximum quantity"

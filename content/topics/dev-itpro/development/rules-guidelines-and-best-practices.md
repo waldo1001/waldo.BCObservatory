@@ -12,7 +12,7 @@ review:
   at: "2026-12-27T00:45:50.687Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -157,8 +157,14 @@ links:
   videos: []
   posts:
     - post/duiliotacconi-com/2117
+    - post/jeremyvyska-com/1524
+    - post/jeremyvyska-com/1732
     - post/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122
     - post/jeremyvyska-com/https-jeremyvyska-com-2025-10-22-introducing-nubimancy-where-fantasy-storytelling-meets-real-busines--aa3832556d
+    - post/kine-cz/https-blog-kine-cz-posts-bcdevelopmentserie-02--7a4a42e0cc
+    - post/kine-cz/https-blog-kine-cz-posts-bcdevelopmentserie-02b--0078d7faba
+    - post/sshadows-dk/https-sshadows-dk-blog-benchmark-llms-al-code--ced3c15285
+    - post/stefanmaron-com/https-stefanmaron-com-posts-al-development-claude-code-multi-agent-workflow--a7e0cfef9c
   guidelines: []
   changes:
     - change/bcapps/11260
@@ -181,7 +187,7 @@ coverage:
   learn: 18
   code: 0
   video: 0
-  blog: 3
+  blog: 9
   guideline: 0
 bc_forms: []
 member_hash: 4979a3896af56c53fabbbd3034128fe2c3944b724b622cdae25f374405683066
@@ -235,7 +241,13 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#276 Minor consistency fixes: bc-version format, CI permissions, community skill retrieval](../../../changes/bcquality/276.md) (code change): "Minor consistency improvements to quality rules documentation"
 - [#281 fix: align READ domain examples and the event parameter addition article](../../../changes/bcquality/281.md) (code change): "corrected guidance on event parameter additions to align with AppSourceCop"
 - [Optimized Base64 file handling in Dynamics 365 Business Central 2026 Wave 1](../../../posts/duiliotacconi-com/2117.md) (community post): "New System.Runtime.Base64Convert codeunit provides optimized native Base64 methods"
+- [Introducing Nubimancy: Where Fantasy Storytelling Meets Real Business Central Development](../../../posts/jeremyvyska-com/1524.md) (community post): "Real, production-quality AL code and multi-app architecture are built to solve actual business problems"
+- [Building at Scale: Long-Running AI Agents for Real Development](../../../posts/jeremyvyska-com/1732.md) (community post): "Pattern-based review across nine architectural dimensions scales better than line-by-line code review"
 - [BC Code Intelligence: Your New VS Code AI Development Partner](../../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122.md) (community post): "guidance for performance optimization, architecture review, security audits"
 - [Introducing Nubimancy: Where Fantasy Storytelling Meets Real Business Central Development](../../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-10-22-introducing-nubimancy-where-fantasy-storytelling-meets-real-busines--aa3832556d.md) (community post): "working AL code following ALGuidelines and BC standards across multiple domains"
+- [Business Central Development Serie - Part 2: Using AI for BC development](../../../posts/kine-cz/https-blog-kine-cz-posts-bcdevelopmentserie-02--7a4a42e0cc.md) (community post): "AI tools can accelerate Business Central development when used responsibly with clear guidelines"
+- [Business Central Development Serie - Part 2b: AI for BC Development — The Knowledge Gap That Ships to Production](../../../posts/kine-cz/https-blog-kine-cz-posts-bcdevelopmentserie-02b--0078d7faba.md) (community post): "Developers must validate AI output across architecture, performance, standard processes, testing, security, and localization before production use"
+- [How I Benchmark LLMs on AL Code](../../../posts/sshadows-dk/https-sshadows-dk-blog-benchmark-llms-al-code--ced3c15285.md) (community post): "CentralGauge is an open source benchmark designed to evaluate Large Language Models on AL code generation"
+- [AL Development with Claude Code: A Multi-Agent Workflow](../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-development-claude-code-multi-agent-workflow--a7e0cfef9c.md) (community post): "AL development with Claude Code works best using a multi-agent workflow"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -12,7 +12,7 @@ review:
   at: "2026-10-28T11:04:00.152Z"
   flags: []
 generated:
-  at: "2026-12-26T00:41:10.079Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -46,6 +46,7 @@ links:
   guidelines: []
   changes:
     - change/bcapps/14124
+    - change/bcapps/15330
 learn_toc_path:
   - Business functionality
   - Local functionality
@@ -100,5 +101,6 @@ Start with the fiscal inventory valuation page to set the methods and costing se
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#14124 [main] Bug 658242 IT Report 12135 "Fiscal Inventory Valuation" shows prior-year value for an item first posted in a later year](../../../../../changes/bcapps/14124.md) (code change): "Italian localization, report 12135 Fiscal Inventory Valuation no longer shows a prior-year value"
+- [#15330 Slice 658782: [Subcontracting] Complete IT Legacy Subcontracting data migration for existing transactions and historical data](../../../../../changes/bcapps/15330.md) (code change): "Italian Legacy Subcontracting migration now handles existing transactions and historical data"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

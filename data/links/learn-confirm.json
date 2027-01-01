@@ -15731,6 +15731,36 @@
         }
       ]
     },
+    "change/bcapps/15927": {
+      "kind": "change",
+      "hash": "5d22ead87152aa33dd15f10c6d3ebc878e1f94a08ef39e741a001075975137d0",
+      "at": "2027-01-01T00:45:19.210Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/across-how-to-set-up-a-document-exchange-service",
+          "reason": "L1 documents Document Exchange service setup, directly related to Doc. Exch. Service Setup page and secrets management."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-secret-text",
+          "reason": "L2 explains SecretText data type protecting sensitive credentials, directly applicable to keeping secrets out of page fields."
+        }
+      ]
+    },
+    "change/bcapps/15934": {
+      "kind": "change",
+      "hash": "e96a0fd447745429ed07841b50644160fda25f71336caa9753d0d53f24bcccd5",
+      "at": "2027-01-01T00:45:19.210Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/across-how-to-set-up-a-document-exchange-service",
+          "reason": "L1 documents Document Exchange service setup, directly related to Doc. Exch. Service Setup page and secrets management."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-secret-text",
+          "reason": "L2 explains SecretText data type protecting sensitive credentials, directly applicable to keeping secrets out of page fields."
+        }
+      ]
+    },
     "change/bcapps/5833": {
       "kind": "change",
       "hash": "9174c78b72b811b1eb60a7dd851f6c85ca9335445b45b25e5a7a2648aeb53d5c",
@@ -24317,16 +24347,16 @@
     },
     "object/codeunit/20404": {
       "kind": "object",
-      "hash": "4be8e7332240cc404ac5b489b1c4ea416824204b1e8931a7838ac7deae3e3d7e",
-      "at": "2026-11-30T14:57:39.900Z",
+      "hash": "6df5a20c38d826478bcd3f1b29232dcca57963753f434f6c5c9ec20ad226c1fe",
+      "at": "2027-01-01T00:45:19.210Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/qms-manual-test-creation",
-          "reason": "Documents creating inspections from templates and source records with passing/failing quantities and reinspections."
+          "reason": "L9 documents working with quality inspections including creation from templates, matching the inspection creation codeunit."
         },
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/qms-purchase-receipt-testing-warehouse",
-          "reason": "Documents automatic inspection creation from warehouse receipts and reinspection after inspection failures."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/qms-quality-templates",
+          "reason": "L7 documents quality inspection templates which the Create codeunit uses to generate inspection results and lines."
         }
       ]
     },
@@ -25914,134 +25944,162 @@
     },
     "object/codeunit/30106": {
       "kind": "object",
-      "hash": "fff2e3fcda4f4babae7af696d68c8a83a75dfd68e254d88cb21561cdc3c5d0c3",
-      "at": "2026-11-30T14:57:51.278Z",
+      "hash": "2064e34d552cbf2253e82ad3e28f07a09e94db43cfe38d67028be26e90da23b2",
+      "at": "2027-01-01T00:45:19.210Z",
+      "picks": []
+    },
+    "object/codeunit/30110": {
+      "kind": "object",
+      "hash": "b695ac2ebbed2bff52a65b36828d9493258c62eec8878de87f091061bbe6dcf4",
+      "at": "2027-01-01T00:45:19.210Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/appmanagement/app-management-updating-with-forcesync",
-          "reason": "Explains app version updates and ForceSync migration, relevant to upgrade management functionality."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-connector-overview",
+          "reason": "L18 documents the Shopify Connector synchronizing customers between Shopify and Business Central."
         }
       ]
     },
     "object/codeunit/30113": {
       "kind": "object",
-      "hash": "8fbae3080118eef539b0a1168104a87bfd4789be4a24cfdce4b424f3e76055ea",
-      "at": "2026-11-30T14:57:51.278Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-email",
-          "reason": "Documents email address book lookups and email integration, relevant to customer identification by email/phone."
-        }
-      ]
+      "hash": "1eb25266efb2a3716c92a01dbf43affb490688e1f2069eeeebeccd3893e4f2ff",
+      "at": "2027-01-01T00:45:19.210Z",
+      "picks": []
     },
     "object/codeunit/30114": {
       "kind": "object",
-      "hash": "b29687b699aca1cbdc64048eec12bd34a55f099615fe36588948de35a6697611",
-      "at": "2026-10-24T00:28:50.554Z",
+      "hash": "cea44305a09295d27a1c0119917d713df768be2d847ca428b6eca71f40f63005",
+      "at": "2027-01-01T00:45:19.210Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/get-started",
-          "reason": "Shopify Customer API handles customer data synchronization between Shopify and Business Central as setup process."
+          "reason": "L17 documents setting up the Shopify Connector including customer synchronization and API connections."
         }
       ]
     },
     "object/codeunit/30124": {
       "kind": "object",
-      "hash": "145771a056365263e96299cb3b0b20d528007cd4d08eadb9d17644a6ef5b9099",
-      "at": "2026-10-24T00:28:50.554Z",
+      "hash": "070939aee16182dc55c0f79e291f2cc2710802e58e073b615541f64b745341d5",
+      "at": "2027-01-01T00:45:19.210Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-connector-overview",
-          "reason": "Update Customer handles customer information synchronization between Shopify and Business Central systems."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/walkthrough-setting-up-and-using-shopify",
+          "reason": "L25 documents customer management in Shopify Connector walkthrough including customer updates and synchronization."
         }
       ]
     },
     "object/codeunit/30153": {
       "kind": "object",
-      "hash": "65a45f7dc220ca61c13ff8c04a64e1756f45df542269de116bfb87bf2078948c",
-      "at": "2026-10-24T00:28:52.290Z",
+      "hash": "3f2f0efd5ef330dc9f190ea40cf5b34d36fa6e929cbe8c922706384f12fa24e9",
+      "at": "2027-01-01T00:45:18.687Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/api-reference/v2.0/dynamics-rate-limits",
-          "reason": "Explains GraphQL rate limiting, throttling, retry strategies, and handling API limits."
+          "reason": "Documents rate limiting and throttling strategies for Business Central APIs, directly applicable to GraphQL rate limit handling."
         }
       ]
     },
     "object/codeunit/30154": {
       "kind": "object",
-      "hash": "047e6abcf49ee12a448c4efe70c55f5018b957a5f727acef262f735b010fb8de",
-      "at": "2026-11-30T14:57:51.278Z",
+      "hash": "c100a93d91153f889f3be3a3183fc4effd3ff27572d223c2f13d4966f6ae58fe",
+      "at": "2027-01-01T00:45:18.687Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/integration-overview",
-          "reason": "Overview of integration architecture and APIs used by GraphQL queries for Business Central integration."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify",
+          "reason": "Explains how to extend Shopify integration through custom code, covering GraphQL queries for order processing and data retrieval."
+        }
+      ]
+    },
+    "object/codeunit/30159": {
+      "kind": "object",
+      "hash": "c9fb2d76311b5a63398d29928191e77a775f1b05b117f598668b77e46f6a94a6",
+      "at": "2027-01-01T00:45:18.687Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/adopt-business-central",
+          "reason": "Covers Shopify integration adoption and order processing workflows that use draft orders API functionality."
         }
       ]
     },
     "object/codeunit/30160": {
       "kind": "object",
-      "hash": "a8bbd3867adb7404c3659f2eef7c97a4e06b7eba1f9dcc987127418c6d1e2d1e",
-      "at": "2026-10-24T00:28:52.290Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-orders",
-          "reason": "Documents order fulfillment, shipment processing, and returns/refunds handling with Shopify."
-        }
-      ]
+      "hash": "970877708f8714e3d903e911cb5ada89677e41b7a7ea7f8fd4558a4e6686ef02",
+      "at": "2027-01-01T00:45:18.687Z",
+      "picks": []
     },
     "object/codeunit/30161": {
       "kind": "object",
-      "hash": "037ddaa1bca9b542f8ec77dcf6c32ef2d6a15146c9b42eb1216e550d726625cb",
-      "at": "2026-10-24T00:28:52.290Z",
+      "hash": "a3df989bbceef11da3d8a9463f2cd628efd977af6593864d484e23e172b1929a",
+      "at": "2027-01-01T00:45:18.687Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-orders",
-          "reason": "Covers Shopify sales order import settings, location mapping, and payment handling."
+          "reason": "Describes Shopify order import into Business Central sales documents with currency and payment mapping."
         }
       ]
     },
     "object/codeunit/30163": {
       "kind": "object",
-      "hash": "ea7b534b9d7b06815121cd7878ade50e2655b54c176cefd53fef025e16a3c719",
-      "at": "2026-10-24T00:28:52.290Z",
+      "hash": "155620ed29b4d6921e9539f1348db991cc7d675d731d339c595c5fdf591dbfaa",
+      "at": "2027-01-01T00:45:18.687Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-orders",
-          "reason": "Explains order mapping configuration including location and payment mapping for orders."
+          "reason": "Documents order mapping including currency handling, shipment and payment mapping for Shopify orders."
         }
       ]
     },
     "object/codeunit/30166": {
       "kind": "object",
-      "hash": "5183054c6fcd7790f5b8063b2038b3a92138e0c7c16658191288c1f1622ae291",
-      "at": "2026-10-24T00:28:52.290Z",
-      "picks": []
+      "hash": "5232a72b200ac9cdcc0306db2103bfc446366fd26fd78fd3e7b34319b28b7a5c",
+      "at": "2027-01-01T00:45:18.687Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-connector-overview",
+          "reason": "Explains how Shopify Connector synchronizes orders and fulfillments between Shopify stores and Business Central."
+        }
+      ]
     },
     "object/codeunit/30167": {
       "kind": "object",
-      "hash": "a1d769485e2f4d9258a08eac81354ca698a42b4e1429824e3c2779177621a621",
-      "at": "2026-10-24T00:28:52.290Z",
-      "picks": []
+      "hash": "1d4fcc487a060c4cf44ab7b96a45244986e8d2e463b833b9fb807640cf248433",
+      "at": "2027-01-01T00:45:18.687Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-connector-overview",
+          "reason": "Describes order processing and synchronization between Shopify and Business Central, core connector functionality."
+        }
+      ]
     },
     "object/codeunit/30171": {
       "kind": "object",
-      "hash": "22a04ddbabdcfe106635b0d755f3f2750235c51e746396bf8fed531b3a1967a2",
-      "at": "2026-10-24T00:28:52.290Z",
+      "hash": "eb3680731b16cb8872e8aa6962044ce21a6f45474d6355cf38a0fe74ae5b76ae",
+      "at": "2027-01-01T00:45:18.175Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-items",
-          "reason": "Documents item creation and synchronization of products, variants, and pricing with Shopify."
+          "reason": "L2 documents item synchronization and auto-creation rules for products between Business Central and Shopify."
+        }
+      ]
+    },
+    "object/codeunit/30176": {
+      "kind": "object",
+      "hash": "65c71920de1bdf2fd0a86dd71748a52ea7428925c7bb1b66be39e5f48cd897c3",
+      "at": "2027-01-01T00:45:18.175Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-items",
+          "reason": "L2 covers product data management including variants, pricing, and inventory synchronization via API."
         }
       ]
     },
     "object/codeunit/30178": {
       "kind": "object",
-      "hash": "63aaa12693a14eceb4badf389c9740460a3c4025fcd1ca526ba0fdae54b7ccc3",
-      "at": "2026-10-24T00:28:51.658Z",
+      "hash": "853057a8a59d4eda2cc712b67d1596db3ab8931d611eb1681b3c7857cb3a7286",
+      "at": "2027-01-01T00:45:18.175Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-items",
-          "reason": "Codeunit exports products to Shopify; page documents item synchronization between systems."
+          "reason": "L2 documents product export and synchronization configuration between Business Central and Shopify."
         }
       ]
     },
@@ -26058,116 +26116,121 @@
     },
     "object/codeunit/30185": {
       "kind": "object",
-      "hash": "dcafb927da7f8dfef6cc0ea931330de31115f6b463c230463f540017990e3cc4",
-      "at": "2026-11-30T14:57:51.278Z",
+      "hash": "5b6befff480619c25eea9114452434946af5bf68fbed5d887715e8d814bdefa0",
+      "at": "2027-01-01T00:45:18.175Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-items",
-          "reason": "Documents item synchronization between Business Central and Shopify, core to sync products functionality."
+          "reason": "L2 explains product synchronization setup and direction configuration for syncing items with Shopify."
         }
       ]
     },
     "object/codeunit/30188": {
       "kind": "object",
-      "hash": "11595eba9d685c74a68f6fc89636c0a6b79c739ba41eb8e5c0246541c4936490",
-      "at": "2026-11-30T14:57:51.278Z",
+      "hash": "52ec942213b7ab74e6a3279a41c07518eeca8505fbb0357074ddbaef655e8d21",
+      "at": "2027-01-01T00:45:18.175Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-items",
-          "reason": "Documents item data synchronization and field mapping between Business Central and Shopify systems."
+          "reason": "L2 covers item update synchronization and field synchronization configuration between systems."
         }
       ]
     },
     "object/codeunit/30189": {
       "kind": "object",
-      "hash": "f02446d58649d8d167b3204c81e3bdd32bf226e9d35e7725bb3d661b39d353d7",
-      "at": "2026-10-24T00:28:51.658Z",
+      "hash": "8b968d9d36b6c99e095930218f8e40b2ab697cdce1201c30f3954f42e28ff48e",
+      "at": "2027-01-01T00:45:18.175Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-items",
-          "reason": "Codeunit handles variant API operations; page documents variant synchronization between systems."
+          "reason": "L2 documents product variants and variant synchronization between Business Central and Shopify."
         }
       ]
     },
     "object/codeunit/30191": {
       "kind": "object",
-      "hash": "5a06b3bd5b8f6800918b7067690c544eeb712cad76b09cefc71587865f37530f",
-      "at": "2026-11-30T14:57:51.278Z",
+      "hash": "371a02e0df9d77ef49e207a3a08977b2393a4debb9613cb77a1f5d4c8c8a4950",
+      "at": "2027-01-01T00:45:18.175Z",
       "picks": []
     },
     "object/codeunit/30193": {
       "kind": "object",
-      "hash": "3a6e8fcdee5ac7d5e0a22005a2a68ab9a33d2a529b82aa21ed29eca754d49719",
-      "at": "2026-11-30T14:57:51.278Z",
+      "hash": "4c28f3a8a81e8fa1332784e91e99415416305d87e54483d99a1a1b4ee4f0c486",
+      "at": "2027-01-01T00:45:18.175Z",
       "picks": []
     },
     "object/codeunit/30194": {
       "kind": "object",
-      "hash": "8deafbdf9a55343387be9e87217ab985dfccc880599598934b5e0033bf6aa2ca",
-      "at": "2026-11-30T14:57:51.278Z",
+      "hash": "32bcd8c56990e211694636952603f3bf2874ad6238a521c52528abd1528ece1a",
+      "at": "2027-01-01T00:45:18.454Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-connector-overview",
-          "reason": "Shopify Connector overview documents transaction synchronization including payouts and order data."
+          "reason": "Synchronizes transactions between Shopify and Business Central as part of connector operations."
         }
       ]
     },
     "object/codeunit/30205": {
       "kind": "object",
-      "hash": "2fc90b4daf53276337643a1bf396e3e391b69dc50e7e0671d30ab92d0f7de92d",
-      "at": "2026-11-30T14:57:52.302Z",
+      "hash": "45a8ca91cc816df793659d02b5ba181beb2123877b7616737ef9188965eac1da",
+      "at": "2027-01-01T00:45:18.454Z",
       "picks": []
     },
     "object/codeunit/30211": {
       "kind": "object",
-      "hash": "8f14716695bd259f6a46112be6019db1112d8fab3ddb2f6732d4e3ecada9c192",
-      "at": "2026-11-30T14:57:52.302Z",
+      "hash": "2fcc153744882505ef4e0059d2028e11c257233b681bbd32772ddb761f985a98",
+      "at": "2027-01-01T00:45:18.454Z",
       "picks": []
     },
     "object/codeunit/30228": {
       "kind": "object",
-      "hash": "aac0c642ccd258096dddb1ff55f707c256562385a33b10ca9b7767b8fbfd77ff",
-      "at": "2026-11-30T14:57:52.302Z",
+      "hash": "e30847580b505722cebde075caeb2b905cc75debc5f34126e4cf0cd1bebbed6b",
+      "at": "2027-01-01T00:45:18.454Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-orders",
-          "reason": "Refunds API manages refund processing and returns/refunds synchronization"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-faq",
+          "reason": "API management for refunds; technical details page covers extensibility surface and public codeunits."
         }
       ]
     },
     "object/codeunit/30236": {
       "kind": "object",
-      "hash": "217cbce53ed8dde312cfbfbfe93924061bcb976ed199a935c1a31b006c56085f",
-      "at": "2026-11-30T14:57:52.302Z",
+      "hash": "405d6e7b9f444d0043e7b3368df684f3c1befdaf0addc71fd733e604f8dab4c2",
+      "at": "2027-01-01T00:45:18.454Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-connector-overview",
-          "reason": "Auto post transactions handles Shopify transaction posting and data synchronization"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-pos",
+          "reason": "Auto-posts transactions from Shopify POS retail sales channel into Business Central documents."
         }
       ]
     },
     "object/codeunit/30243": {
       "kind": "object",
-      "hash": "09fa77fe02f872c2484095cc099df3bafdbedcc10c56b71b221f2a46bfe7dc55",
-      "at": "2026-11-30T14:57:52.302Z",
+      "hash": "d8978f3e0ceb986445df1fc9064012ea589860298d370fbe32d696950ad164bb",
+      "at": "2027-01-01T00:45:18.454Z",
       "picks": []
     },
     "object/codeunit/30246": {
       "kind": "object",
-      "hash": "8ef5dcc2c4697824e5ecbf0cd56e0902b15e4cb954705b262afcb11a77012e9b",
-      "at": "2026-11-30T14:57:52.302Z",
+      "hash": "36561922d28d637595c9c6688750f4bad6bd93a4d88cb5cc099fa18e7c0b6265",
+      "at": "2027-01-01T00:45:18.454Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-orders",
-          "reason": "Creates sales documents for Shopify refunds and return order handling"
+          "reason": "Creates sales documents for Shopify refunds; documents refund and returns processing workflow."
         }
       ]
     },
     "object/codeunit/30250": {
       "kind": "object",
-      "hash": "37ad526fc0d521a3a3e2f4c659a61c6c02e0777ddcb0db265cf9945a581f455e",
-      "at": "2026-11-30T14:57:52.302Z",
-      "picks": []
+      "hash": "1f0063add6f4da68a2cdefaa7ef595b092d670e952ab435d57ebabd408ed9a86",
+      "at": "2027-01-01T00:45:18.454Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-faq",
+          "reason": "API management for returns; technical details page covers extensibility surface and public codeunits."
+        }
+      ]
     },
     "object/codeunit/30251": {
       "kind": "object",
@@ -26186,12 +26249,12 @@
     },
     "object/codeunit/30262": {
       "kind": "object",
-      "hash": "7705486536c4c8fe196c29be2774ecf8fb9b504f8a8edd56f8b96e3b7df8f5d4",
-      "at": "2026-11-30T14:57:52.302Z",
+      "hash": "5655ac728d9e98e98f7b3d33c79a9f017aa0bc195a7be49ee41e2d4d2523c255",
+      "at": "2027-01-01T00:45:18.121Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/ui-how-add-link-to-record",
-          "reason": "Document link management handles attachments and document linking functionality"
+          "reason": "Manages document links and attachments on Business Central cards and documents."
         }
       ]
     },
@@ -26208,23 +26271,23 @@
     },
     "object/codeunit/30270": {
       "kind": "object",
-      "hash": "92ed888b90ae9e35a8b24020c100385ce38377b7cfc4d91e1b39ec8357ae0561",
-      "at": "2026-11-30T14:57:53.890Z",
+      "hash": "7424b2784b7beb24be003a68dbe498c4d960f26b71fb064bbc77698311ca98be",
+      "at": "2027-01-01T00:45:18.121Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/optimize-sql-bulk-inserts",
-          "reason": "Bulk Operation Management aligns with bulk inserts buffering multiple operations to reduce server calls."
+          "reason": "Bulk operation management uses buffered operations to reduce server calls efficiently."
         }
       ]
     },
     "object/codeunit/30272": {
       "kind": "object",
-      "hash": "b5ca2d16599021f371afe430aeae0512f71223e434ed590d3a993d8a82340abc",
-      "at": "2026-10-24T00:28:54.942Z",
+      "hash": "56d379bba7a6ce4083e3c2da5ce5ec0a6a56599e439d0c4bb40adff9a776e18c",
+      "at": "2027-01-01T00:45:18.121Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-best-price-calculations",
-          "reason": "Updates price sources; extensible price calculation architecture enables custom implementations."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-prices",
+          "reason": "Updates price sources to synchronize prices with Shopify."
         }
       ]
     },
@@ -26239,6 +26302,28 @@
         }
       ]
     },
+    "object/codeunit/30284": {
+      "kind": "object",
+      "hash": "bb17e13c2f54b42b88fba686765a62ccc94624104489be7f4f3c010a1a282f27",
+      "at": "2027-01-01T00:45:18.121Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify",
+          "reason": "Exports company data as part of Shopify connector extension and integration."
+        }
+      ]
+    },
+    "object/codeunit/30286": {
+      "kind": "object",
+      "hash": "b59264fcafaaa63a1a247a13d770e4f53a6a3b9a06bb6da72641bff846969f0c",
+      "at": "2027-01-01T00:45:18.121Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-faq",
+          "reason": "Provides API access for Shopify connector technical extensibility and implementation."
+        }
+      ]
+    },
     "object/codeunit/30295": {
       "kind": "object",
       "hash": "5fdc5183da6de03446a4c6ea0667182f9da2f0244fe7d47c601a22e0d1ee786b",
@@ -26247,6 +26332,17 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-prices",
           "reason": "Sync Catalog Prices implements the synchronization of product prices from Business Central to Shopify."
+        }
+      ]
+    },
+    "object/codeunit/30362": {
+      "kind": "object",
+      "hash": "e3a2ef4e6dc837ed43109a06719e4c1eb2f9bbabbf709d6aa7869bdc6e063f8f",
+      "at": "2027-01-01T00:45:18.121Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify",
+          "reason": "Exports posted invoices through Shopify connector integration framework."
         }
       ]
     },
@@ -26263,23 +26359,23 @@
     },
     "object/codeunit/30408": {
       "kind": "object",
-      "hash": "45ec3f7b5341a293eb40d3cfdad962fe00b8d72077692b43094bf283907bb266",
-      "at": "2026-11-30T14:57:53.890Z",
+      "hash": "41b526cf3a4a80f91eb7fec48df631b8e19423aa392152b5f6cbb8618af79421",
+      "at": "2027-01-01T00:45:18.121Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-pos",
-          "reason": "Copy Sales Document handles Shopify POS retail transactions and order fulfillment processing."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/adopt-business-central",
+          "reason": "Copies sales documents during Shopify integration and adoption process."
         }
       ]
     },
     "object/codeunit/30422": {
       "kind": "object",
-      "hash": "8283d926888f3dc866df4817e03d2e674c4defd10b5076613db04015a75c8f72",
-      "at": "2026-11-30T14:57:53.890Z",
+      "hash": "1217b822067c750372786a17e56a2156ba1242480887fe3a6a3074f8592a78dd",
+      "at": "2027-01-01T00:45:18.121Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-20-1",
-          "reason": "Auto Generate Journal Post handles automated Shopify order posting covered in Business Central update 20.1."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/synchronize-items",
+          "reason": "Auto-generates and posts journals for item synchronization with Shopify."
         }
       ]
     },

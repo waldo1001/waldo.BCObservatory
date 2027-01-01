@@ -8,11 +8,10 @@
   ],
   "summary": "The Document Exchange service setup page now displays a placeholder for stored client secrets instead of loading the actual secret value, preventing accidental exposure while preserving the secret when unchanged.",
   "key_points": [
-    "Stored secrets are now hidden behind a placeholder on the setup page",
-    "Secrets are preserved when the placeholder remains unchanged or other fields are edited",
-    "Users can still explicitly replace or clear secrets with confirmation",
-    "Four new regression tests cover preservation, validation, replacement, and clearing scenarios",
-    "Security improvement prevents secrets from being visible in the UI"
+    "Stored client secrets now show as a placeholder on the setup page instead of the real value",
+    "The secret is kept when the placeholder is left unchanged or when other fields are edited",
+    "Users can still replace or clear the secret explicitly, and the placeholder refreshes afterwards",
+    "Four new regression tests cover preservation, placeholder validation, replacement and clearing"
   ],
   "change_kind": "fix",
   "behavior_change": true,

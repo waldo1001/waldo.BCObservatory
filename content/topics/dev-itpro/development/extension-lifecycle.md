@@ -12,7 +12,7 @@ review:
   at: "2026-12-24T01:04:45.658Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -285,6 +285,7 @@ links:
     - post/demiliani-com/12116
     - post/demiliani-com/12123
     - post/demiliani-com/17843
+    - post/jeremyvyska-com/1524
     - post/yzhums-com/76570
   guidelines: []
   changes:
@@ -312,7 +313,7 @@ coverage:
   learn: 35
   code: 0
   video: 0
-  blog: 4
+  blog: 5
   guideline: 0
 bc_forms:
   - 149000
@@ -383,6 +384,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: automatic PTE unpublishing after update.](../../../posts/demiliani-com/12116.md) (community post): "automatically unpublishes PTE versions that are no longer installed once a newer version"
 - [Dynamics 365 Business Central on-prem: be careful when referencing .NET assemblies across versions.](../../../posts/demiliani-com/12123.md) (community post): "Extensions must be compiled with .NET Standard assemblies when published to service tiers"
 - [Dynamics 365 Business Central: sharing packaged resources between apps in AL.](../../../posts/demiliani-com/17843.md) (community post): "apps can now share packaged resource files with other apps through publicResourceFolders"
+- [Introducing Nubimancy: Where Fantasy Storytelling Meets Real Business Central Development](../../../posts/jeremyvyska-com/1524.md) (community post): "Five hero characters each run businesses showcasing specific BC domains"
 - [Business Central 2026 release wave 2 (BC29): Retained DEV extensions (DEV extensions remain installed during environment update)](../../../posts/yzhums-com/76570.md) (community post): "DEV extensions published from VS Code are no longer uninstalled when an environment is updated"
 
 ## Business Central pages and reports

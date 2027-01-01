@@ -12,7 +12,7 @@ review:
   at: "2026-11-29T00:47:14.563Z"
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -359,6 +359,7 @@ links:
     - change/bcapps/10735
     - change/bcapps/12290
     - change/bcapps/12715
+    - change/bcapps/13267
     - change/bcapps/15039
     - change/bcquality/294
 learn_toc_path:
@@ -461,6 +462,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10735 [Slice-631381] Add Mark as Accepted in posted documents for Spanish SII](../../../changes/bcapps/10735.md) (code change): "posted sales, purchase, and service invoice and credit memo pages for Spanish localization"
 - [#12290 Remove CLEAN27 from Service Management](../../../changes/bcapps/12290.md) (code change): "Remove CLEAN27 from Service Management across W1 and many localization"
 - [#12715 Remove duplicate IT layer files](../../../changes/bcapps/12715.md) (code change): "Removed five duplicate IT layer files in Finance, Inventory and Service areas"
+- [#13267 [Backport 29.x] [Extensibility Request] [SCM] 2026-10-26](../../../changes/bcapps/13267.md) (code change): "Service Header also changed"
 - [#15039 Fix service consumption undo and tracking validation test setup](../../../changes/bcapps/15039.md) (code change): "Service consumption undo logic now properly checks line type before accessing"
 - [#294 Add AL guidance for Service, Subscription Billing and Shopify](../../../changes/bcquality/294.md) (code change): "Adds AL development guidance for Service, Subscription Billing, and Shopify"
 - [Business Central 2026 release wave 1 (BC28): Filter receipt and shipment lines to quickly find documents you want to invoice (New filters on the Get Receipt Lines, Get Shipment Lines, and Get Service Shipment Lines pages)](../../../posts/yzhums-com/71648.md) (community post): "Get Service Shipment Lines pages to help users quickly locate"

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:22:53.100Z"
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -92,6 +92,7 @@ links:
     - post/yzhums-com/71039
   guidelines: []
   changes:
+    - change/bcapps/15883
     - change/bcapps/8959
 learn_toc_path:
   - Business functionality
@@ -163,6 +164,7 @@ Start with "Using approval workflows" for the concepts, then go to "Approve or r
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [#15883 Purchases: Block Make Order on a blanket purchase order pending approval](../../../../../changes/bcapps/15883.md) (code change): "preventing users from bypassing approval workflows by making orders"
 - [#8959 Deliverable 638799: Spend Requests in Base App](../../../../../changes/bcapps/8959.md) (code change): "Still incomplete: approvals, an amount check at posting and a report layout are missing"
 - [Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.](../../../../../posts/demiliani-com/17748.md) (community post): "Date changes and line splits always need the buyer's approval"
 - [Approval Workflows for Item Journals and Requisition Worksheets](../../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-5164599344222477027--9edacb0c44.md) (community post): "approval workflows for item journals, requisition worksheets, and planning worksheets"

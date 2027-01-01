@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T23:12:39.542Z"
   flags: []
 generated:
-  at: "2026-10-24T00:06:36.600Z"
+  at: "2027-01-01T00:43:54.257Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -175,7 +175,8 @@ evidence:
 links:
   learn: []
   objects: []
-  features: []
+  features:
+    - feature/573371
   topics: []
   localizations: []
   videos: []
@@ -251,10 +252,12 @@ features:
     verified: false
     status_source: video
   - name: Company Data Search via Tell Me
-    status: unclear
+    status: ga
     t: 182
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573371"
   - name: Smart Search Results Page
     status: unclear
     t: 441
@@ -477,7 +480,7 @@ It also covers shared link readability, browser tab naming with a company switch
 |---|---|---|---|
 | Show Details in Lookup Dialogues | status not stated, demoed | [1:40](https://www.youtube.com/watch?v=eg3FRViYFNM&t=100s) |  |
 | Control Alt Down Keyboard Shortcut | status not stated, demoed | [2:00](https://www.youtube.com/watch?v=eg3FRViYFNM&t=120s) |  |
-| Company Data Search via Tell Me | status not stated, demoed | [3:02](https://www.youtube.com/watch?v=eg3FRViYFNM&t=182s) |  |
+| Company Data Search via Tell Me | generally available (roadmap [Show recently searched in Tell Me](../features/573371.md)), demoed | [3:02](https://www.youtube.com/watch?v=eg3FRViYFNM&t=182s) |  |
 | Smart Search Results Page | status not stated, demoed | [7:21](https://www.youtube.com/watch?v=eg3FRViYFNM&t=441s) |  |
 | Explore Reports Link | status not stated, demoed | [7:55](https://www.youtube.com/watch?v=eg3FRViYFNM&t=475s) |  |
 | Improved Link Sharing with Readable Naming | status not stated, demoed | [9:07](https://www.youtube.com/watch?v=eg3FRViYFNM&t=547s) |  |
@@ -500,6 +503,8 @@ It also covers shared link readability, browser tab naming with a company switch
 | Analysis Tabs | generally available | [28:24](https://www.youtube.com/watch?v=eg3FRViYFNM&t=1704s) | "without the need for development in wave two this is now generally available for all of our customers" ([28:34](https://www.youtube.com/watch?v=eg3FRViYFNM&t=1714s)) |
 | Analysis Tab Sharing with Hyperlinks | status not stated | [28:54](https://www.youtube.com/watch?v=eg3FRViYFNM&t=1734s) |  |
 | Mobile Barcode Scanning | status not stated | [29:54](https://www.youtube.com/watch?v=eg3FRViYFNM&t=1794s) |  |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

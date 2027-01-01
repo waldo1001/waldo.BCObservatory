@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.754Z"
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -263,7 +263,6 @@ links:
     - video/_6bYqpKzL8s
     - video/_nmA6xJXKiY
     - video/-uAvdZAWWwI
-    - video/j5XkX9mv6H8
     - video/kAwI0EGSyls
     - video/KNy2KujjheU
     - video/qYW5wo0fKgA
@@ -293,7 +292,6 @@ links:
     - post/yzhums-com/74541
     - post/yzhums-com/75111
     - post/yzhums-com/75370
-    - post/yzhums-com/76443
     - post/yzhums-com/76546
     - post/yzhums-com/76863
     - post/yzhums-com/77813
@@ -308,8 +306,8 @@ children:
 coverage:
   learn: 31
   code: 0
-  video: 11
-  blog: 25
+  video: 10
+  blog: 24
   guideline: 0
 bc_forms: []
 member_hash: 930971b86417f2cb2b2eec1be9a17360eecf5bc00c57b0be177b1f74f8f8c24d
@@ -499,14 +497,12 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: Upload, install, and manage PTEs in the admin center (Remove ability to upload and install PTEs from Extension Management page)](../../../posts/yzhums-com/74541.md) (community post): "Administrators can now upload and manage PTEs directly from the Business Central Admin Center"
 - [Dynamics 365 Business Central: How to navigate directly from the BC admin center to the Power Platform admin center](../../../posts/yzhums-com/75111.md) (community post): "navigate directly from the Business Central admin center to the Power Platform admin center"
 - [Dynamics 365 Business Central: Database exports are now significantly faster and more reliable](../../../posts/yzhums-com/75370.md) (community post): "Database exports are now significantly faster and more reliable with failure rates below 1%"
-- [General Availability: Dynamics 365 Business Central 2026 release wave 2 (BC29)](../../../posts/yzhums-com/76443.md) (community post): "Dynamics 365 Business Central 2026 wave 2 is now generally available for cloud customers"
 - [Business Central 2026 release wave 2 (BC29): Cancelling a scheduled PTE update install (Next Major/Next Minor) in admin center](../../../posts/yzhums-com/76546.md) (community post): "a PTE install scheduled from the Business Central admin center"
 - [The Early Access Preview for Dynamics 365 Business Central 2027 release wave 1 (BC30) is available](../../../posts/yzhums-com/76863.md) (community post): "Sandboxes can be created in US, DE, or GB regions from the Business Central admin center"
 - [Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)](../../../posts/yzhums-com/77813.md) (community post): "Business Central Admin Center Environments page now includes filtering options for name, application family, type, and state"
 - [Upgrade Business Central Sandbox to Preview Version](../../../videos/_6bYqpKzL8s.md) (video): "sandbox upgrade; preview environment; environment management; admin center"
 - [Introducing: PTEs in Admin Center (2025 release wave 1)](../../../videos/_nmA6xJXKiY.md) (video): "PTEs visible in Admin Center; Uninstall Apps from Admin Center"
 - [Transfer Environments](../../../videos/-uAvdZAWWwI.md) (video): "environment transfers; tenant admin center; entra tenant consolidation; environment operations"
-- [Enable Telemetry in Online Business Central Environments](../../../videos/j5XkX9mv6H8.md) (video): "Enable Telemetry in Online Business Central Environments"
 - [What's new: Governance & Administration (2024 release wave 1)](../../../videos/kAwI0EGSyls.md) (video): "environment transfer between tenants; Deleted environment recovery; administrator role"
 - [What's new: Database Export Enhancements (2026 release wave 2)](../../../videos/KNy2KujjheU.md) (video): "Database export; admin center; operations page; reliability; visibility"
 - [What's Cooking in Business Central: Early Access Preview](../../../videos/qYW5wo0fKgA.md) (video): "sandbox environments; admin center; version 28.0; environment creation"

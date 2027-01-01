@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-28T01:08:52.586Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -107,7 +107,7 @@ Start with the how-to page to see the controls, then read the FAQ if you need to
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Business Central 2025 wave 2 (BC27): Hide Copilot summaries (Summary System Part Support)](../../../posts/yzhums-com/67310.md) (community post): "Summary system part that allows developers to hide or configure Copilot summary FactBoxes"
+- [Business Central 2025 wave 2 (BC27): Hide Copilot summaries (Summary System Part Support)](../../../posts/yzhums-com/67310.md) (community post): "allows developers to hide or configure Copilot summary FactBoxes on card, document, and ListPlus pages"
 - [Business Central 2026 release wave 1 (BC28): Get item insights with advanced KPIs and Summary (new Item Statistics page)](../../../posts/yzhums-com/71758.md) (community post): "Copilot can summarize these insights automatically when enabled"
 - [Business Central Under the Hood 11: New Data-Driven Copilot Experiences – Summarize with Copilot](../../../videos/fgWFOMPJd6U.md) (video): "Summarize with Copilot; Multi-Prompt Pipeline for Summarization"
 - [What's New: Summarize with Copilot (2025 release wave 1)](../../../videos/HjsOuhThGKk.md) (video): "Summarize with Copilot; summary fact box; customer card; posted invoice"

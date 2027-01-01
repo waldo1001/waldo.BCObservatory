@@ -12,7 +12,7 @@ review:
   at: "2026-12-19T01:06:32.003Z"
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -625,7 +625,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Agentic Development Training: Beginner Recording Now Available — Plus What’s Coming Next](../../posts/jeremyvyska-com/https-jeremyvyska-com-2026-03-30-agentic-development-training-beginner-recording-now-available-plus--4942197c10.md) (community post): "building first automated Business Central development workflows"
 - [BC Friday Tips #62 VS Code AL Themes](../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-62-vs-code-al-themes--b6e93a2c5d.md) (community post): "The AL Language extension in VS Code includes built-in themes called Business Central Light and Business Central Dark"
 - [AL Pocket Tools](../../posts/thatnavguy-com/https-thatnavguy-com-projects-al-pocket-tools--9c3084464c.md) (community post): "provides utilities for Dynamics 365 Business Central developers"
-- [Blog Posts for 2026 (Dynamics 365 Lab)](../../posts/yzhums-com/78094.md) (community post): "Comprehensive collection of 200+ blog posts organized by topic including feature introductions, solution development"
+- [Blog Posts for 2026 (Dynamics 365 Lab)](../../posts/yzhums-com/78094.md) (community post): "AL development guides, UI customization methods and troubleshooting tips"
 - [AI consuming AI output. #businesscentral #bc #msdyn365bc](../../videos/FUtePZVZLKs.md) (video): "extension development; business process documentation; ai-driven workflows"
 - [AL-Go for Github April Office Hour](../../videos/LDRziYUdlAg.md) (video): "AL-Go for Github; page scripting visualizer; runtime package generation"
 - [What's New: AL Language (2026 release wave 1)](../../videos/nMiLzdfidos.md) (video): "AL Language (2026 release wave 1). Topics: json support; data transfer; namespaces"

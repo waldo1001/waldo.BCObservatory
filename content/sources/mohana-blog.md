@@ -2,7 +2,7 @@
 id: source/mohana-blog
 type: source
 title: Mohana's Dynamics NAV & BC blog
-summary: "Mohana's Dynamics NAV & BC blog (Mohana Yadav): 30 posts in the knowledge base, 2026-02-11 to 2026-12-09, mostly about administration, development, platform."
+summary: "Mohana's Dynamics NAV & BC blog (Mohana Yadav): 31 posts in the knowledge base, 2026-02-11 to 2026-12-31, mostly about administration, development, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-10T00:15:07.672Z"
+  at: "2027-01-01T00:13:40.428Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 0ca427a0dbeffb99fdc4a03338d78e5bde8e686e7bd0fe8132e01598168c2b56
+  input_hash: d4bbb879c8fd3a4db5e20623545987959371742f2f236b87ea51e6cf80d61d6b
 evidence:
   - kind: blog
     url: https://mohana-dynamicsnav.blogspot.com
@@ -63,6 +63,7 @@ links:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-8858724149942666914--7e2682363b
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-6599711385738349777--4f78d5017d
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4170283845656390088--fa392893b1
+    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-379696658344443955--c937651bc9
   guidelines: []
 source_id: mohana-blog
 kind: blog
@@ -70,7 +71,7 @@ url: https://mohana-dynamicsnav.blogspot.com
 author: Mohana Yadav
 mvp: false
 full_text: false
-item_count: 30
+item_count: 31
 footprint:
   systems:
     - id: administration
@@ -78,7 +79,7 @@ footprint:
     - id: development
       weight: 15
     - id: platform
-      weight: 13
+      weight: 15
     - id: integration
       weight: 12
     - id: inventory
@@ -86,9 +87,11 @@ footprint:
     - id: purchasing
       weight: 7
   topics:
+    - id: migration
+      weight: 4
     - id: mcp server
       weight: 3
-    - id: migration
+    - id: performance
       weight: 3
     - id: vendor management
       weight: 3
@@ -103,8 +106,6 @@ footprint:
     - id: custom api pages
       weight: 2
     - id: deployment
-      weight: 2
-    - id: extension management
       weight: 2
   objects:
     - id: table Customer
@@ -133,12 +134,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2026-02-11"
-last_item: "2026-12-09"
+last_item: "2026-12-31"
 ---
 
 # Mohana's Dynamics NAV & BC blog
 
-> Mohana's Dynamics NAV & BC blog (Mohana Yadav): 30 posts in the knowledge base, 2026-02-11 to 2026-12-09, mostly about administration, development, platform.
+> Mohana's Dynamics NAV & BC blog (Mohana Yadav): 31 posts in the knowledge base, 2026-02-11 to 2026-12-31, mostly about administration, development, platform.
 
 [https://mohana-dynamicsnav.blogspot.com](https://mohana-dynamicsnav.blogspot.com) · blog · tier community
 
@@ -146,16 +147,16 @@ last_item: "2026-12-09"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| administration (21) | mcp server (3) | table Customer (2) |
-| development (15) | migration (3) | api contacts (1) |
-| platform (13) | vendor management (3) | api countriesRegions (1) |
-| integration (12) | admin center (2) | api currencies (1) |
-| inventory (9) | al development (2) | api customers (1) |
-| purchasing (7) | automation (2) | api employees (1) |
-|  | claude desktop (2) | api Item API page (1) |
-|  | custom api pages (2) | api itemCategories (1) |
-|  | deployment (2) | api paymentMethods (1) |
-|  | extension management (2) | api paymentTerms (1) |
+| administration (21) | migration (4) | table Customer (2) |
+| development (15) | mcp server (3) | api contacts (1) |
+| platform (15) | performance (3) | api countriesRegions (1) |
+| integration (12) | vendor management (3) | api currencies (1) |
+| inventory (9) | admin center (2) | api customers (1) |
+| purchasing (7) | al development (2) | api employees (1) |
+|  | automation (2) | api Item API page (1) |
+|  | claude desktop (2) | api itemCategories (1) |
+|  | custom api pages (2) | api paymentMethods (1) |
+|  | deployment (2) | api paymentTerms (1) |
 |  |  | api Project API page (1) |
 |  |  | api shipmentMethods (1) |
 
@@ -165,10 +166,11 @@ Items per quarter, oldest first:
 
 - 2026-Q1: ********* 9
 - 2026-Q3: ************* 13
-- 2026-Q4: ******** 8
+- 2026-Q4: ********* 9
 
 ## Most recent
 
+- [Happy New Year 2027](../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-379696658344443955--c937651bc9.md) (2026-12-31)
 - [Extension Management Gets Two Practical Upgrades in Business Central](../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4170283845656390088--fa392893b1.md) (2026-12-09)
 - [BC28.5 Upgrade: Fixing the OpenTelemetry Error in Invoke-NAVApplicationDatabaseConversion](../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-6599711385738349777--4f78d5017d.md) (2026-11-27)
 - [Business Central is transitioning to .NET 10](../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-8858724149942666914--7e2682363b.md) (2026-11-11)
@@ -188,6 +190,5 @@ Items per quarter, oldest first:
 - [Recently Used Lookup Values Improve Everyday Productivity (BC29)](../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-8684128894807176700--1c15d5bf7d.md) (2026-09-07)
 - [Public Preview for Business Central 29.0 (2026 Release Wave 2) Is Here](../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-5842643051210707156--c6fa25205b.md) (2026-09-03)
 - [Dynamics NAV, GP and SL: Why I Think Customers Should Start Planning Now](../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-6059752303506296242--09a61c77e2.md) (2026-09-01)
-- [Analysis Mode killed half the Excel exports on your client's shared drive](../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2404641747766690790--5e5cc51257.md) (2026-08-16)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

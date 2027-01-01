@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:23:23.659Z"
   flags: []
 generated:
-  at: "2026-12-21T00:47:53.246Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -46,6 +46,8 @@ links:
     - video/TY82NR2hGEg
   posts:
     - post/aardvarklabs-blog/3255
+    - post/nataliekarolak-com/3995
+    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2146591606221133853--27de9e092a
     - post/yzhums-com/68087
     - post/yzhums-com/70588
     - post/yzhums-com/71262
@@ -63,7 +65,7 @@ coverage:
   learn: 2
   code: 0
   video: 2
-  blog: 5
+  blog: 7
   guideline: 0
 bc_forms: []
 member_hash: f4f9f021b50d52006b83b0a058e00599e1c04b536d7c283a84d69050106c3516
@@ -105,6 +107,8 @@ Start with "Namespaces in AL" for the concepts and scoping rules. Then read "Ado
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Navigating Namespace Changes in Business Central 28](../../../../../posts/aardvarklabs-blog/3255.md) (community post): "Fully qualified names enable direct object reference without using statements"
+- [Docs: What’s new in BC 28 for developers](../../../../../posts/nataliekarolak-com/3995.md) (community post): "support for fully qualified names and namespaces in AL"
+- [New ModuleInfo Properties in Business Central 29](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-2146591606221133853--27de9e092a.md) (community post): "Four new ModuleInfo properties retrieve Help links, EULA, privacy statements, and localized context-sensitive Help URLs"
 - [Business Central 2025 wave 2 (BC27): New field “AL Namespace” has been added to object metadata record (AllObj, AllObjWithCaption, Page Metadata, Report Metadata, and Codeunit Metadata)](../../../../../posts/yzhums-com/68087.md) (community post): "new AL Namespace field in object metadata tables enabling developers to discover and filter namespace information"
 - [Dynamics 365 Business Central: Where to find all standard AL namespaces? (Download all AL namespaces)](../../../../../posts/yzhums-com/70588.md) (community post): "Namespaces organize code into logical groups and prevent naming conflicts"
 - [Business Central 2026 release wave 1 (BC28): Run AL objects and open record references using fully qualified names (Support for namespaces and fully qualified names)](../../../../../posts/yzhums-com/71262.md) (community post): "support for namespaces and fully qualified names in AL"

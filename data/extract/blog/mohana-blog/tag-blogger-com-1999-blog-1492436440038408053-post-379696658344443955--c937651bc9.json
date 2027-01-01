@@ -5,15 +5,13 @@
   "source": "mohana-blog",
   "published_at": "2026-12-31T18:05:08.000Z",
   "words": 433,
-  "summary": "A retrospective on 2026 in the Business Central community highlighting that AI conversations matured beyond demos to include serious implementation questions, migrations remain data-intensive projects focused on business decisions, and performance fundamentals continue to drive real production fixes.",
+  "summary": "A year-end look back at 2026 from a Business Central blogger. AI talk moved from demos to practical questions about data sources, agent mistakes and who reviews output. Moves from NAV, GP and SL are hard because of choices about what to keep, not because of the data. Production issues still come from basics like SQL round trips, filters missing keys and wasteful loops.",
   "key_points": [
     "AI in Business Central evolved from demonstrations to practical implementation concerns about data sourcing, error handling, and review processes",
     "Migration projects from NAV, GP, and SL remain challenging not because of data transfer but because of deciding what to keep and what customizations are still valid",
     "Core performance optimization principles like minimizing SQL round trips, proper filtering on keys, and efficient loops remain critical for solving production issues"
   ],
   "systems": [
-    "copilot",
-    "integration",
     "platform"
   ],
   "topics": [
@@ -29,8 +27,7 @@
     "AI agents",
     "data migration",
     "SQL optimization",
-    "filtering",
-    "client interactions"
+    "filtering"
   ],
   "versions": [],
   "language": "en",

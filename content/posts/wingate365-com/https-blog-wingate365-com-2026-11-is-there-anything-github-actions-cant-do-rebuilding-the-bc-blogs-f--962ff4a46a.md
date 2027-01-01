@@ -19,7 +19,7 @@ review:
   at: "2026-12-01T01:07:01.907Z"
   flags: []
 generated:
-  at: "2026-12-01T00:17:57.990Z"
+  at: "2027-01-01T00:13:40.428Z"
   pipeline: 0.2.0
   prompts:
     extract-post: 1
@@ -89,7 +89,7 @@ preview:
   image_h: null
   site_name: Wingate365
   favicon: https://blog.wingate365.com/favicon.svg
-  probed_at: "2026-12-01T01:04:20.644Z"
+  probed_at: "2027-01-01T00:42:57.919Z"
 ---
 
 # Is There Anything GitHub Actions Can't Do? Rebuilding the BC Blogs Feed

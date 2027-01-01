@@ -12,7 +12,7 @@ review:
   at: "2026-11-28T01:08:02.450Z"
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -475,6 +475,7 @@ links:
     - change/bcapps/15102
     - change/bcapps/15124
     - change/bcapps/15127
+    - change/bcapps/15883
     - change/bcapps/8959
     - change/bcapps/9044
     - change/bcapps/9084
@@ -691,9 +692,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14879 Purchases: Restore order quantities when posting a corrective credit memo from the list](../../../changes/bcapps/14879.md) (code change): "Posting a corrective purchase credit memo from the Purchase Credit Memos list now properly restores order quantities"
 - [#14903 [master] Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount from Statistics when Prices Including VAT is enabled.](../../../changes/bcapps/14903.md) (code change): "Fixed incorrect recalculation of unit cost (LCY) when VAT amount is adjusted"
 - [#15050 [29.x][ALL-E] Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount from Statistics when Prices Including VAT is enabled.](../../../changes/bcapps/15050.md) (code change): "Unit Cost (LCY) is recalculated incorrectly after adjusting VAT Amount"
-- [#15102 Purchases: Undo receipt reverses only the not invoiced warehouse quantity](../../../changes/bcapps/15102.md) (code change): "fixing inventory and warehouse mismatches when a partially invoiced purchase receipt is cancelled"
+- [#15102 Purchases: Undo receipt reverses only the not invoiced warehouse quantity](../../../changes/bcapps/15102.md) (code change): "Undo Receipt reverses only the not invoiced warehouse quantity"
 - [#15124 [master]Prevent Non-Inventory Purchase Lines from Reserving against Unrelated Production Components](../../../changes/bcapps/15124.md) (code change): "Purchase line reservation now validates the item's Reserve setting"
 - [#15127 [W1][Event Request] Codeunit 1313 "Correct Posted Purch. Invoice" - OnBeforeUpdatePurchaseOrderLinesFromCancelledInvoice](../../../changes/bcapps/15127.md) (code change): "purchase invoice correction, allowing subscribers to handle or modify the update logic"
+- [#15883 Purchases: Block Make Order on a blanket purchase order pending approval](../../../changes/bcapps/15883.md) (code change): "Block Make Order on a blanket purchase order pending approval"
 - [#8959 Deliverable 638799: Spend Requests in Base App](../../../changes/bcapps/8959.md) (code change): "purchase documents can reference a spend request number, which updates the request on posting"
 - [#9044 [Master] Contact email is no validated during creation purchase documents_New](../../../changes/bcapps/9044.md) (code change): "Contact email validation is restored during purchase document creation"
 - [#9084 Bug 640321: Blanket Purch. Order to Order drops extended text for later items](../../../changes/bcapps/9084.md) (code change): "Fixes a bug where extended text lines are dropped when converting blanket purchase orders"

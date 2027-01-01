@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:22:09.958Z"
   flags: []
 generated:
-  at: "2026-12-30T09:04:08.828Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -73,6 +73,7 @@ links:
     - video/ofq4OBTuPvE
   posts:
     - post/yzhums-com/68492
+    - post/yzhums-com/69476
   guidelines: []
 learn_toc_path:
   - Copilot and agent capabilities
@@ -84,7 +85,7 @@ coverage:
   learn: 2
   code: 24
   video: 5
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 16
@@ -149,6 +150,7 @@ Start with the analyze data in lists page to understand what you can ask for, th
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [Business Central 2025 wave 2 (BC27): Use enhanced analysis assist with Copilot](../../../posts/yzhums-com/68492.md) (community post): "Copilot analysis assist enables users to request data analysis views using natural language descriptions"
+- [Dynamics 365 Business Central: All Copilot and agent capabilities](../../../posts/yzhums-com/69476.md) (community post): "Analysis assist uses prompts to create data analysis views with filtering, sorting, and field grouping"
 - [What's New: Excel Layouts For Developers (2024 release wave 1)](../../../videos/BofJJPqgrTI.md) (video): "Excel Copilot for Data Analysis; Open in Excel from List Pages"
 - [Everything Coming to Business Central 2025 Wave 2 (You Need to Know This)](../../../videos/H5EuObmeF4o.md) (video): "analysis assist with Copilot; Enhanced analysis assist with Copilot"
 - [What's New: E-Documents (2024 release wave 1)](../../../videos/kAFdLxb2ghc.md) (video): "Copilot-assisted purchase order matching; Copilot support for e-document extensions"

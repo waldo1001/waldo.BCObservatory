@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T22:57:33.406Z"
   flags: []
 generated:
-  at: "2026-12-31T00:44:12.629Z"
+  at: "2027-01-01T00:43:54.257Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -247,10 +247,8 @@ links:
   objects:
     - object/page/21
   features:
-    - feature/573319
     - feature/573328
     - feature/573384
-    - feature/578065
     - feature/578068
   topics: []
   localizations: []
@@ -360,19 +358,15 @@ features:
     roadmap_ids:
       - "578068"
   - name: Sales Order Agent Item Availability Feature
-    status: ga
+    status: unclear
     t: 555
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "578065"
+    status_source: video
   - name: Sales Order Agent Email Insights
-    status: ga
+    status: unclear
     t: 599
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "578065"
+    status_source: video
   - name: Sales Order Agent Auto-Create Customer
     status: unclear
     t: 636
@@ -581,12 +575,10 @@ features:
     verified: false
     status_source: video
   - name: PowerBI Immersive Page Type
-    status: ga
+    status: unclear
     t: 2616
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573319"
+    status_source: video
   - name: Direct Jump from Apps List to Source Code
     status: unclear
     t: 2698
@@ -807,8 +799,8 @@ It then goes through application features (Copilot autofill and summarize, susta
 | Feature | Status | At | Evidence |
 |---|---|---|---|
 | Sales Order Agent | preview (roadmap [Envision and design AI agents in Business Central](../features/578068.md)) | [7:23](https://www.youtube.com/watch?v=_JkZCp64jNw&t=443s) | "all of this is now available for you to try in the priv in the public preview and we have expanded this p public" ([8:25](https://www.youtube.com/watch?v=_JkZCp64jNw&t=505s)) |
-| Sales Order Agent Item Availability Feature | generally available (roadmap [Run multiple Sales Order Agents per company with smarter item matching, relevance filtering, and streamlined setup](../features/578065.md)) | [9:15](https://www.youtube.com/watch?v=_JkZCp64jNw&t=555s) |  |
-| Sales Order Agent Email Insights | generally available (roadmap [Run multiple Sales Order Agents per company with smarter item matching, relevance filtering, and streamlined setup](../features/578065.md)) | [9:59](https://www.youtube.com/watch?v=_JkZCp64jNw&t=599s) |  |
+| Sales Order Agent Item Availability Feature | status not stated | [9:15](https://www.youtube.com/watch?v=_JkZCp64jNw&t=555s) |  |
+| Sales Order Agent Email Insights | status not stated | [9:59](https://www.youtube.com/watch?v=_JkZCp64jNw&t=599s) |  |
 | Sales Order Agent Auto-Create Customer | status not stated | [10:36](https://www.youtube.com/watch?v=_JkZCp64jNw&t=636s) |  |
 | Sales Order Agent PDF Preview | status not stated | [10:52](https://www.youtube.com/watch?v=_JkZCp64jNw&t=652s) |  |
 | Agent Billing Capability | preview | [11:04](https://www.youtube.com/watch?v=_JkZCp64jNw&t=664s) | "this is something new which is entering into the world of business central is a is a agent billing capability while in private preview" ([11:04](https://www.youtube.com/watch?v=_JkZCp64jNw&t=664s)) |
@@ -850,7 +842,7 @@ It then goes through application features (Copilot autofill and summarize, susta
 | Resource Packaging with App Code | status not stated | [41:53](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2513s) |  |
 | JSON and YAML Tooling | status not stated | [42:21](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2541s) |  |
 | API Call Mocking for Testing | status not stated | [42:34](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2554s) |  |
-| PowerBI Immersive Page Type | generally available (roadmap [Bookmark list views and analysis tabs](../features/573319.md)), demoed | [43:36](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2616s) |  |
+| PowerBI Immersive Page Type | status not stated, demoed | [43:36](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2616s) |  |
 | Direct Jump from Apps List to Source Code | status not stated | [44:58](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2698s) |  |
 | Automatic Launch Configuration Generation | status not stated | [45:13](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2713s) |  |
 | One-Click App Dependency Listing | status not stated | [45:30](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2730s) |  |

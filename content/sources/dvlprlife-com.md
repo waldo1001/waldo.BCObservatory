@@ -2,7 +2,7 @@
 id: source/dvlprlife-com
 type: source
 title: DvlprLife
-summary: "DvlprLife (Brad Prendergast): 30 posts in the knowledge base, 2026-05-26 to 2026-12-14, mostly about development, platform, administration."
+summary: "DvlprLife (Brad Prendergast): 31 posts in the knowledge base, 2026-05-26 to 2026-12-31, mostly about development, platform, administration."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-15T00:16:07.874Z"
+  at: "2027-01-01T00:13:40.428Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 60915b3932eab30959fcb8fd5f18e53172a00e84a3815c16168c38e94362f927
+  input_hash: 1ff2c0796093ffc206bf747aa92297da83c8e1153d6a93cec2d1be744d0d4b06
 evidence:
   - kind: blog
     url: https://www.dvlprlife.com
@@ -63,6 +63,7 @@ links:
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-11-november-2026-cumulative-updates-for-dynamics-365-business-central--702bed97e1
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-11-business-central-trivia-recap-november-16-20-2026--559e69ed72
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-12-december-2026-cumulative-updates-for-dynamics-365-business-central--b77399cd82
+    - post/dvlprlife-com/https-www-dvlprlife-com-2026-12-business-central-trivia-whats-new-for-2027--9a44d86e38
   guidelines: []
 source_id: dvlprlife-com
 kind: blog
@@ -70,7 +71,7 @@ url: https://www.dvlprlife.com
 author: Brad Prendergast
 mvp: false
 full_text: false
-item_count: 30
+item_count: 31
 footprint:
   systems:
     - id: development
@@ -95,13 +96,13 @@ footprint:
     - id: al development
       weight: 6
     - id: engagement
-      weight: 5
+      weight: 6
     - id: learning
+      weight: 6
+    - id: gamification
       weight: 5
     - id: on-premises
       weight: 5
-    - id: gamification
-      weight: 4
     - id: github copilot
       weight: 3
     - id: knowledge assessment
@@ -133,12 +134,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2026-05-26"
-last_item: "2026-12-14"
+last_item: "2026-12-31"
 ---
 
 # DvlprLife
 
-> DvlprLife (Brad Prendergast): 30 posts in the knowledge base, 2026-05-26 to 2026-12-14, mostly about development, platform, administration.
+> DvlprLife (Brad Prendergast): 31 posts in the knowledge base, 2026-05-26 to 2026-12-31, mostly about development, platform, administration.
 
 [https://www.dvlprlife.com](https://www.dvlprlife.com) · blog · tier community
 
@@ -150,10 +151,10 @@ last_item: "2026-12-14"
 | platform (16) | cumulative updates (8) | other Unit of Measure (1) |
 | administration (13) | community (7) | page 9110 (1) |
 | copilot (5) | al development (6) | page ABC Analysis Setup (1) |
-| fixed-assets (3) | engagement (5) | page Agents (1) |
-| finance (2) | learning (5) | page Index Management (1) |
-|  | on-premises (5) | page Item Ledger Entries (1) |
-|  | gamification (4) | page Report Layouts (1) |
+| fixed-assets (3) | engagement (6) | page Agents (1) |
+| finance (2) | learning (6) | page Index Management (1) |
+|  | gamification (5) | page Item Ledger Entries (1) |
+|  | on-premises (5) | page Report Layouts (1) |
 |  | github copilot (3) | report Item – ABC Analysis (1) |
 |  | knowledge assessment (3) | table General Journal Templates (1) |
 |  |  | table General Ledger Setup (1) |
@@ -165,10 +166,11 @@ Items per quarter, oldest first:
 
 - 2026-Q2: ******* 7
 - 2026-Q3: ************ 12
-- 2026-Q4: *********** 11
+- 2026-Q4: ************ 12
 
 ## Most recent
 
+- [Business Central Trivia: What’s New for 2027](../posts/dvlprlife-com/https-www-dvlprlife-com-2026-12-business-central-trivia-whats-new-for-2027--9a44d86e38.md) (2026-12-31)
 - [December 2026 Cumulative Updates for Dynamics 365 Business Central](../posts/dvlprlife-com/https-www-dvlprlife-com-2026-12-december-2026-cumulative-updates-for-dynamics-365-business-central--b77399cd82.md) (2026-12-14)
 - [Business Central Trivia Recap: November 16–20, 2026](../posts/dvlprlife-com/https-www-dvlprlife-com-2026-11-business-central-trivia-recap-november-16-20-2026--559e69ed72.md) (2026-11-23)
 - [November 2026 Cumulative Updates for Dynamics 365 Business Central](../posts/dvlprlife-com/https-www-dvlprlife-com-2026-11-november-2026-cumulative-updates-for-dynamics-365-business-central--702bed97e1.md) (2026-11-09)
@@ -188,6 +190,5 @@ Items per quarter, oldest first:
 - [Business Central Trivia Recap: August 10–14, 2026](../posts/dvlprlife-com/https-www-dvlprlife-com-2026-08-business-central-trivia-recap-august-10-14-2026--cdc8387650.md) (2026-08-17)
 - [August 2026 Cumulative Updates for Dynamics 365 Business Central](../posts/dvlprlife-com/https-www-dvlprlife-com-2026-08-august-2026-cumulative-updates-for-dynamics-365-business-central--6c6d521699.md) (2026-08-07)
 - [I Finally Fixed My Note-Taking (It Wasn't a Note-Taking Problem)](../posts/dvlprlife-com/https-www-dvlprlife-com-2026-08-i-finally-fixed-my-note-taking--bb0593bedf.md) (2026-08-02)
-- [AL EventLens 0.1.6: the handler lens, and a fix that needed fixing](../posts/dvlprlife-com/https-www-dvlprlife-com-2026-07-al-eventlens-0-1-6-the-handler-lens-and-a-fix-that-needed-fixing--1510616044.md) (2026-07-27)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

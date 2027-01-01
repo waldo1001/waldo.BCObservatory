@@ -12,7 +12,7 @@ review:
   at: "2026-12-02T01:08:55.426Z"
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -446,6 +446,7 @@ links:
     - change/bcapps/10876
     - change/bcapps/10903
     - change/bcapps/10988
+    - change/bcapps/13267
     - change/bcapps/13855
     - change/bcapps/13898
     - change/bcapps/13926
@@ -454,6 +455,7 @@ links:
     - change/bcapps/14639
     - change/bcapps/15092
     - change/bcapps/15231
+    - change/bcapps/15234
     - change/bcapps/15508
     - change/bcapps/9447
     - change/bcapps/9582
@@ -652,6 +654,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#10876 [29.x]When Intrastat line is added manually the "Intrastat Country/Region Code" is not automatically populated after adding the "Country/Region Code"](../../../changes/bcapps/10876.md) (code change): "Intrastat Country/Region Code is not automatically populated after adding the Country/Region Code"
 - [#10903 [Extensibility Request] issue 30442: allow filtering item units during weight updates](../../../changes/bcapps/10903.md) (code change): "Extensions can now filter item units of measure during weight recalculation"
 - [#10988 [Event Request] Codeunit 730 "Copy Item": Add price-specific before event](../../../changes/bcapps/10988.md) (code change): "New event OnBeforeCopyItemPriceListLines2 fires before copying price list lines"
+- [#13267 [Backport 29.x] [Extensibility Request] [SCM] 2026-10-26](../../../changes/bcapps/13267.md) (code change): "Item table updated in W1 and the APAC, CH, ES, GB, IT, NA and RU layers"
 - [#13855 [Main][ALL-E] Item Attributes (Decimal): Unable to Enter 0 After Clearing the Attribute Value to blank](../../../changes/bcapps/13855.md) (code change): "Fixed decimal item attribute lookup to correctly distinguish"
 - [#13898 [29.x][ALL-E] Item Attributes (Decimal): Unable to Enter 0 After Clearing the Attribute Value to blank](../../../changes/bcapps/13898.md) (code change): "Decimal item attributes now correctly handle entering 0 after clearing"
 - [#13926 Bug 648938: Transfer Routes matrix does not indicate configured direct routes](../../../changes/bcapps/13926.md) (code change): "Transfer Routes matrix does not indicate configured direct routes"
@@ -660,6 +663,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14639 [29.x]- Item Journal approval link fails after approver switches batches](../../../changes/bcapps/14639.md) (code change): "Item Journal approval link fails after approver switches batches"
 - [#15092 Inventory: Reject off-precision Qty. to Ship and Qty. to Receive on transfer lines](../../../changes/bcapps/15092.md) (code change): "Transfer lines now validate Qty. to Ship and Qty. to Receive against the unit of measure's quantity rounding precision"
 - [#15231 Bug 663934: [IcM] Race condition issue in concurrent inventory posting](../../../changes/bcapps/15231.md) (code change): "Item Jnl.-Post Line no longer uses a ReadUncommitted read that could pick up a dirty record"
+- [#15234 Inventory: Issue order tracking action messages once per item tracking change](../../../changes/bcapps/15234.md) (code change): "Assigning lots or serial numbers to heavily order-tracked lines slow"
 - [#15508 [MAIN]US Inventory Valuation shows remaining quantity after drop shipments are fully reversed](../../../changes/bcapps/15508.md) (code change): "The report no longer shows remaining quantity after drop shipments are fully reversed"
 - [#9447 [Extensibility Request] issue 30239: add OnBeforeOnRunOnCheckWarehouse event in Mfg. Item Jnl. Check Line](../../../changes/bcapps/9447.md) (code change): "manufacturing warehouse validation for specific item journal transactions"
 - [#9582 636017 Move Inventory report action tooltips to report objects](../../../changes/bcapps/9582.md) (code change): "11 inventory reports now define their tooltip on the report object"

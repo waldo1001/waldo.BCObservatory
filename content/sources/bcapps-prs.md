@@ -2,7 +2,7 @@
 id: source/bcapps-prs
 type: source
 title: microsoft/BCApps pull requests
-summary: "microsoft/BCApps pull requests: 1799 code changes in the knowledge base, 2026-07-07 to 2026-12-30, mostly about finance, development, integration."
+summary: "microsoft/BCApps pull requests: 1802 code changes in the knowledge base, 2026-07-07 to 2026-12-31, mostly about finance, development, integration."
 tier: official
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-31T00:12:02.809Z"
+  at: "2027-01-01T00:13:40.428Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 3532084f998223bc900caa43e20b5506ffa01f13ab22207b52c19569efbaa1a0
+  input_hash: adfeffc40ff17e5152f6cec86de5b7af7ae5f80c9b2720e55b0409fd472672e2
 evidence:
   - kind: code
     url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
@@ -1834,42 +1834,45 @@ links:
     - change/bcapps/15675
     - change/bcapps/15888
     - change/bcapps/15234
+    - change/bcapps/15544
+    - change/bcapps/15927
+    - change/bcapps/15934
 source_id: bcapps-prs
 kind: github-pr
 url: https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged
 author: null
 mvp: false
 full_text: false
-item_count: 1799
+item_count: 1802
 footprint:
   systems:
     - id: finance
-      weight: 702
+      weight: 704
     - id: development
       weight: 693
     - id: integration
-      weight: 538
+      weight: 542
     - id: inventory
-      weight: 363
+      weight: 364
     - id: copilot
       weight: 347
     - id: sales
       weight: 316
   topics:
     - id: bc30
-      weight: 1624
+      weight: 1626
     - id: main
-      weight: 1624
+      weight: 1626
     - id: fix
-      weight: 1135
+      weight: 1137
     - id: feature
       weight: 484
     - id: bc29
-      weight: 175
+      weight: 176
     - id: releases/29.x
-      weight: 175
+      weight: 176
     - id: refactor
-      weight: 83
+      weight: 84
     - id: performance
       weight: 48
     - id: codeunit gen. jnl.-post line
@@ -1903,12 +1906,12 @@ footprint:
       weight: 23
   features: []
 first_item: "2026-07-07"
-last_item: "2026-12-30"
+last_item: "2026-12-31"
 ---
 
 # microsoft/BCApps pull requests
 
-> microsoft/BCApps pull requests: 1799 code changes in the knowledge base, 2026-07-07 to 2026-12-30, mostly about finance, development, integration.
+> microsoft/BCApps pull requests: 1802 code changes in the knowledge base, 2026-07-07 to 2026-12-31, mostly about finance, development, integration.
 
 [https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged](https://github.com/microsoft/BCApps/pulls?q=is%3Apr+is%3Amerged) · repository · tier official
 
@@ -1916,13 +1919,13 @@ last_item: "2026-12-30"
 
 | Systems | Topics | AL objects named |
 |---|---|---|
-| finance (702) | bc30 (1624) | codeunit Gen. Jnl.-Post Line (39) |
-| development (693) | main (1624) | page Expense Agent Setup Wizard (33) |
-| integration (538) | fix (1135) | table Expense Report Header (28) |
-| inventory (363) | feature (484) | codeunit Export XRechnung Document (27) |
-| copilot (347) | bc29 (175) | table Expense Agent Setup (27) |
-| sales (316) | releases/29.x (175) | table Expense Report Line (27) |
-|  | refactor (83) | page Expense Agent Setup (26) |
+| finance (704) | bc30 (1626) | codeunit Gen. Jnl.-Post Line (39) |
+| development (693) | main (1626) | page Expense Agent Setup Wizard (33) |
+| integration (542) | fix (1137) | table Expense Report Header (28) |
+| inventory (364) | feature (484) | codeunit Export XRechnung Document (27) |
+| copilot (347) | bc29 (176) | table Expense Agent Setup (27) |
+| sales (316) | releases/29.x (176) | table Expense Report Line (27) |
+|  | refactor (84) | page Expense Agent Setup (26) |
 |  | performance (48) | codeunit Export ZUGFeRD Document (25) |
 |  | codeunit gen. jnl.-post line (33) | permissionset Expense Management - Objects (25) |
 |  | other (28) | permissionset Expense Agent - Objects (24) |
@@ -1934,10 +1937,13 @@ last_item: "2026-12-30"
 Items per quarter, oldest first:
 
 - 2026-Q3: **************************************** 882
-- 2026-Q4: **************************************** 917
+- 2026-Q4: **************************************** 920
 
 ## Most recent
 
+- [#15934 Bug 667029: [29.x] Keep stored Document Exchange client secrets out of page fields](../changes/bcapps/15934.md) (2026-12-31)
+- [#15927 Keep stored Document Exchange client secrets out of page fields](../changes/bcapps/15927.md) (2026-12-31)
+- [#15544 Remove remaining duplicate country-layer files](../changes/bcapps/15544.md) (2026-12-31)
 - [#15234 Inventory: Issue order tracking action messages once per item tracking change](../changes/bcapps/15234.md) (2026-12-30)
 - [#15888 Slice 576196: [Subcontracting] Avoid reusing rejected wizard prices on purchase lines](../changes/bcapps/15888.md) (2026-12-30)
 - [#15675 Bug 659998: [SOA] Exclude invoicing items from Item Availability quote candidates](../changes/bcapps/15675.md) (2026-12-30)
@@ -1955,8 +1961,5 @@ Items per quarter, oldest first:
 - [#13267 [Backport 29.x] [Extensibility Request] [SCM] 2026-10-26](../changes/bcapps/13267.md) (2026-12-30)
 - [#15868 Bug 666462: [NO] Mask VAT token exchange responses in Activity Log](../changes/bcapps/15868.md) (2026-12-30)
 - [#15884 Bug 666461: [29.x] [NO] Mask VAT token exchange responses in Activity Log](../changes/bcapps/15884.md) (2026-12-30)
-- [#15792 [main] Restrict item-data XMLport imports to demo companies and sandbox environments](../changes/bcapps/15792.md) (2026-12-29)
-- [#15658 [main] bug 661264 - Fix Payment Method retrieval in Cash Desk Management to handle missing entries](../changes/bcapps/15658.md) (2026-12-29)
-- [#15722 [Main] - Bug 665305: [Expense Management] [UX] Canceled Posted Expense Report - Disable an action and consider showing the status in General tab](../changes/bcapps/15722.md) (2026-12-29)
 
 Source: code changes of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

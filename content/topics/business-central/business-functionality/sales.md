@@ -12,7 +12,7 @@ review:
   at: "2026-11-27T01:05:12.073Z"
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-01T00:46:54.303Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -843,7 +843,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14490 [Master]-Repeated partial return posting reuses first credit memo and corrupts original order quantities](../../../changes/bcapps/14490.md) (code change): "Repeated partial returns reused the first credit memo instead of the latest posted one"
 - [#14534 Fix Sales FR feature activation data migration](../../../changes/bcapps/14534.md) (code change): "Sales FR feature activation now uses RecordRef-based copying instead of DataTransfer"
 - [#14916 [Main]- Final sales invoice uses item Gen. Prod. Posting Group on prepayment deduction line](../../../changes/bcapps/14916.md) (code change): "Final sales invoice uses item Gen. Prod. Posting Group on prepayment deduction line"
-- [#15923 Sales: Fix invoice and credit memo RDLC rendering when language and region formats differ](../../../changes/bcapps/15923.md) (code change): "Sales invoices and credit memos when document format regions differ from the user's format region"
+- [#15923 Sales: Fix invoice and credit memo RDLC rendering when language and region formats differ](../../../changes/bcapps/15923.md) (code change): "Fixed RDLC rendering failures in sales invoices and credit memos when document format"
 - [#8914 [Master]- Changing Sales Order Line Description on a Sales Order unexpectedly changes the invoice total amounts.Changes](../../../changes/bcapps/8914.md) (code change): "Fixed an issue where editing a sales order line's description would unexpectedly change"
 - [#9096 Align Bill-to Name 2 editability with the other bill-to address fields on sales documents](../../../changes/bcapps/9096.md) (code change): "Bill-to Name 2 field on sales documents is now editable under the same conditions"
 - [#9143 Move French sales specifics to the new Sales FR first-party app](../../../changes/bcapps/9143.md) (code change): "French sales-specific functionality including SIREN No. fields and localized sales reports"

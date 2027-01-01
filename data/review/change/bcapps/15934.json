@@ -1,0 +1,19 @@
+{
+  "item_id": "change/bcapps-prs/15934",
+  "input_hash": "daa250bd925c6f7faa7f8b66efed63208b22044beb47aa90a905aaf1db51d52f",
+  "verdict": "approve",
+  "by": "opus",
+  "at": "2027-01-01T00:46:06.550Z",
+  "issues": [
+    "Summary, key points and flags all match the description and the changed files. Saying it prevents exposure is a reasonable reading of the stated purpose."
+  ],
+  "applied": [],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.022371,
+    "changes_in_call": 3
+  }
+}

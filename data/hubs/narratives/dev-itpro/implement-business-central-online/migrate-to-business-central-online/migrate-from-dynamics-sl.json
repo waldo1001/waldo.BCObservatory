@@ -20,5 +20,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.012605000000000002
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2027-01-01T00:46:47.188Z",
+    "verdict": "approve",
+    "issues": [
+      "Minor: the Complete page lists 'integration runtime' as a feature, but the narrative does not mention it in the completion step. The page summary does not say how the page uses it, so leaving it out is acceptable.",
+      "Minor: the overview repeats some upgrade and completion details that also appear in key points 5 to 7. This is acceptable."
+    ],
+    "input_hash": "baf183fe6b916b24edc9fd704f3d076d589a641d2f781f6e9fcb81396523073c",
+    "cost_usd": 0.041048
   }
 }
