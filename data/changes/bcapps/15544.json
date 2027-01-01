@@ -1,0 +1,546 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15544,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15544",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-31T01:22:05Z",
+  "merge_commit_sha": "439be684a9bfe5a375b02c3fd3361389b10e2f2d",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "Team: Finance"
+  ],
+  "community_contribution": false,
+  "title": "Remove remaining duplicate country-layer files",
+  "body_hash": "39bbf73add7cda9ee5baf8e27f2830e7da24d98c41816941ec35536e9ecb7bc2",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/BE/BaseApp/Bank/DirectDebit/SEPADDExportFile.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 150,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/BE/Tests/ERM/EditPostedDocuments.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 1892,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/CH/BaseApp/Bank/DirectDebit/SEPADDExportFile.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 150,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Bank/DirectDebit/SEPADDExportFile.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 150,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Finance/AllocationAccount/Purchase/PurchaseAllocAccMgt.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 902,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Finance/GeneralLedger/Ledger/GLRegister.Table.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 273,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/ES/BaseApp/Sales/Pricing/CustInvoiceDisc.Table.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 138,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/Bank/DirectDebit/SEPADDExportFile.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 150,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/FixedAssets/Depreciation/DepreciationCalculation.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 722,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/CopyFAEntriestoGLBudget.Report.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 252,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/FAAllocationType.Enum.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 25,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/FAGetGLAccountNo.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 134,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/FAJournalLineFAPostingType.Enum.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 58,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/FALedgerEntryFAPostingType.Enum.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 62,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/FAPostingGroupAccountType.Enum.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 64,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/GenJournalLineFAPostingType.Enum.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 57,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/MakeFALedgerEntry.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 158,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/FR/BaseApp/Foundation/Shipping/ShipmentMethod.Table.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 99,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Finance/VAT/Reporting/ECSLReport.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 409,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Finance/VAT/Reporting/ECSalesList.Report.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 371,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Finance/VAT/Reporting/EUVATEntries.Query.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 68,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Finance/VAT/Reporting/VATReport.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 551,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Finance/VAT/Reporting/VATReportLog.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 132,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Finance/VAT/Reporting/VATReportRequestPage.Report.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 251,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Finance/VAT/Reporting/VATReportsConfiguration.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 82,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/FixedAssets/Depreciation/DepreciationBookCard.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 331,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Inventory/Item/ItemCard.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 2913,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Inventory/Item/ItemList.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 2464,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Inventory/Item/ItemTemplCard.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 655,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Purchases/Posting/PurchPost.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 11622,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Purchases/Reports/PurchaseDocumentTest.Report.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 2435,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Purchases/Setup/PurchasesPayablesSetup.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 444,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/RoleCenters/SmallBusinessOwnerRC.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 1056,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Sales/Customer/ShiptoAddress.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 256,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Sales/History/PostedSalesShipmentUpdate.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 114,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Sales/Reports/SalesDocumentTest.Report.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 2429,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/BaseApp/Sales/Setup/SalesReceivablesSetup.Page.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 620,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/GB/DemoTool/CreateVATReportConfigs.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 69,
+      "class": "other"
+    },
+    {
+      "path": "src/Layers/GB/Tests/ApplicationTestLibrary/LibraryERM.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 3223,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/GB/Tests/TestLibraries/TestVATContent.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 16,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/GB/Tests/VAT/ERMVATReportsArchive.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 78,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/IT/BaseApp/Bank/DirectDebit/SEPADDExportFile.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 150,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/BaseApp/Foundation/Navigate/DocumentEntries.Report.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 1781,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/NA/Tests/ERM/ERMMultiplePostingGroups.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 2065,
+      "class": "al-test"
+    },
+    {
+      "path": "src/Layers/NL/Tests/ERM/ERMMultiplePostingGroups.Codeunit.al",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 2065,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 45,
+    "additions": 0,
+    "deletions": 42086,
+    "al": 38
+  },
+  "join": {
+    "major": "30",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
+    "objects": [],
+    "unjoined": [
+      {
+        "path": "src/Layers/BE/BaseApp/Bank/DirectDebit/SEPADDExportFile.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/CH/BaseApp/Bank/DirectDebit/SEPADDExportFile.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Bank/DirectDebit/SEPADDExportFile.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Finance/AllocationAccount/Purchase/PurchaseAllocAccMgt.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Finance/GeneralLedger/Ledger/GLRegister.Table.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/ES/BaseApp/Sales/Pricing/CustInvoiceDisc.Table.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/Bank/DirectDebit/SEPADDExportFile.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/FixedAssets/Depreciation/DepreciationCalculation.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/CopyFAEntriestoGLBudget.Report.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/FAAllocationType.Enum.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/FAGetGLAccountNo.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/FAJournalLineFAPostingType.Enum.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/FALedgerEntryFAPostingType.Enum.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/FAPostingGroupAccountType.Enum.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/GenJournalLineFAPostingType.Enum.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/FixedAssets/FixedAsset/MakeFALedgerEntry.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/FR/BaseApp/Foundation/Shipping/ShipmentMethod.Table.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Finance/VAT/Reporting/ECSLReport.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Finance/VAT/Reporting/ECSalesList.Report.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Finance/VAT/Reporting/EUVATEntries.Query.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Finance/VAT/Reporting/VATReport.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Finance/VAT/Reporting/VATReportLog.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Finance/VAT/Reporting/VATReportRequestPage.Report.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Finance/VAT/Reporting/VATReportsConfiguration.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/FixedAssets/Depreciation/DepreciationBookCard.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Inventory/Item/ItemCard.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Inventory/Item/ItemList.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Inventory/Item/ItemTemplCard.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Purchases/Posting/PurchPost.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Purchases/Reports/PurchaseDocumentTest.Report.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Purchases/Setup/PurchasesPayablesSetup.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/RoleCenters/SmallBusinessOwnerRC.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Sales/Customer/ShiptoAddress.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Sales/History/PostedSalesShipmentUpdate.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Sales/Reports/SalesDocumentTest.Report.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/GB/BaseApp/Sales/Setup/SalesReceivablesSetup.Page.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/IT/BaseApp/Bank/DirectDebit/SEPADDExportFile.Codeunit.al",
+        "status": "removed",
+        "reason": "removed"
+      },
+      {
+        "path": "src/Layers/NA/BaseApp/Foundation/Navigate/DocumentEntries.Report.al",
+        "status": "removed",
+        "reason": "removed"
+      }
+    ]
+  },
+  "systems": [],
+  "apps": []
+}

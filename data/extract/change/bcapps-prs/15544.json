@@ -1,0 +1,32 @@
+{
+  "item_id": "change/bcapps-prs/15544",
+  "number": 15544,
+  "title": "Remove remaining duplicate country-layer files",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [],
+  "summary": "Duplicate country-layer AL files that were compiler-token equivalent to W1 were removed from multiple country layers (BE, CH, ES, FR, GB, IT, NA, NL), reducing maintenance overhead while preserving layer inheritance and view exclusions.",
+  "key_points": [
+    "Removed 45 duplicate files across 8 country layers that were redundant with W1 sources",
+    "Eliminated 42,086 lines of code through this cleanup",
+    "32 files were exact matches and 13 differed only in formatting",
+    "Layer inheritance structure is preserved; country layers now inherit from W1 automatically",
+    "No functional changes; this is a structural reorganization of the codebase"
+  ],
+  "change_kind": "refactor",
+  "behavior_change": false,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "finance",
+    "fixed-assets",
+    "inventory"
+  ],
+  "quote": "Removing these redundant copies reduces maintenance and lets the layers inherit the W1 sources.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005304,
+    "changes_in_call": 1
+  }
+}

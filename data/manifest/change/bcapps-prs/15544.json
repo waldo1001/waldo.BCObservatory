@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15544",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Remove remaining duplicate country-layer files",
+  "url": "https://github.com/microsoft/BCApps/pull/15544",
+  "published_at": "2026-12-31T01:22:05Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2027-01-01T00:13:40.428Z"
+    },
+    "fetched": {
+      "at": "2027-01-01T00:14:04.896Z",
+      "change_class": "code",
+      "files": 45,
+      "al": 38,
+      "objects": 0,
+      "unjoined": 38
+    },
+    "extracted": {
+      "at": "2027-01-01T00:14:10.987Z",
+      "prompt": "extract-change@1",
+      "kind": "refactor",
+      "behavior": false,
+      "cost_usd": 0.005304
+    },
+    "linked": {
+      "at": "2027-01-01T00:14:11.136Z",
+      "objects": 0,
+      "unjoined": 38,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2027-01-01T00:14:11.147Z",
+      "path": "content/changes/bcapps/15544.md"
+    }
+  },
+  "input_hash": "439be684a9bfe5a375b02c3fd3361389b10e2f2d:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15544,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "439be684a9bfe5a375b02c3fd3361389b10e2f2d",
+    "author": "djukicmilica",
+    "author_type": "User",
+    "labels": [
+      "Team: Finance"
+    ],
+    "community_contribution": false,
+    "title_key": "remove remaining duplicate country layer files"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "5f3e7143d5ea2462e80913b7425e100cb06dafbc3392d3caf55454898c02a76c"
+}

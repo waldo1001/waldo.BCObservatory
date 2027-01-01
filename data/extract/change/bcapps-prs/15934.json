@@ -1,0 +1,31 @@
+{
+  "item_id": "change/bcapps-prs/15934",
+  "number": 15934,
+  "title": "Bug 667029: [29.x] Keep stored Document Exchange client secrets out of page fields",
+  "repo": "microsoft/BCApps",
+  "systems_joined": [
+    "integration"
+  ],
+  "summary": "The Document Exchange client secret is now displayed as a placeholder on the setup page instead of loading the stored value, preventing accidental exposure while preserving the existing secret when other fields are edited.",
+  "key_points": [
+    "Stored Document Exchange client secret replaced with placeholder display",
+    "Existing secret preserved when placeholder unchanged or other fields edited",
+    "Explicit secret replacement and clearing operations still supported",
+    "Four regression tests added for preservation, validation, replacement, and clearing scenarios"
+  ],
+  "change_kind": "fix",
+  "behavior_change": true,
+  "breaking": false,
+  "obsoletions": [],
+  "systems": [
+    "integration"
+  ],
+  "quote": "Display a placeholder for an existing Document Exchange client secret instead of loading its stored value into the setup page.",
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.003409,
+    "changes_in_call": 1
+  }
+}

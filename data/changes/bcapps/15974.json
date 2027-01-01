@@ -1,0 +1,39 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15974,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15974",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-31T12:59:49Z",
+  "merge_commit_sha": "facc257a49c9242c5cf47f5ba02181de3bb07b22",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "Team: SCM"
+  ],
+  "community_contribution": false,
+  "title": "Remove duplicate CZ inventory valuation WIP test",
+  "body_hash": "3e7137d35b013a5292ef14bb4ae506ef9980d1aacbb7e45ca74d8d44a5d0131a",
+  "fixes_issues": [],
+  "work_items": [
+    653944
+  ],
+  "change_class": "test-only",
+  "files": [],
+  "totals": {
+    "files": 1,
+    "additions": 0,
+    "deletions": 634,
+    "al": 0
+  },
+  "join": {
+    "major": "30",
+    "commit": null,
+    "objects": [],
+    "unjoined": []
+  },
+  "systems": [],
+  "apps": []
+}

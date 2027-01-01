@@ -1,0 +1,46 @@
+{
+  "item_id": "blog/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-379696658344443955",
+  "url": "http://mohana-dynamicsnav.blogspot.com/2026/12/happy-new-year-2027.html",
+  "title": "Happy New Year 2027",
+  "source": "mohana-blog",
+  "published_at": "2026-12-31T18:05:08.000Z",
+  "words": 433,
+  "summary": "A retrospective on 2026 in the Business Central community highlighting that AI conversations matured beyond demos to include serious implementation questions, migrations remain data-intensive projects focused on business decisions, and performance fundamentals continue to drive real production fixes.",
+  "key_points": [
+    "AI in Business Central evolved from demonstrations to practical implementation concerns about data sourcing, error handling, and review processes",
+    "Migration projects from NAV, GP, and SL remain challenging not because of data transfer but because of deciding what to keep and what customizations are still valid",
+    "Core performance optimization principles like minimizing SQL round trips, proper filtering on keys, and efficient loops remain critical for solving production issues"
+  ],
+  "systems": [
+    "copilot",
+    "integration",
+    "platform"
+  ],
+  "topics": [
+    "ai implementation",
+    "migration",
+    "performance",
+    "optimization",
+    "community",
+    "best practices"
+  ],
+  "objects": [],
+  "features": [
+    "AI agents",
+    "data migration",
+    "SQL optimization",
+    "filtering",
+    "client interactions"
+  ],
+  "versions": [],
+  "language": "en",
+  "quotes": [],
+  "trimmed_for_policy": 0,
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-haiku-4-5-20251001",
+    "cached": false,
+    "cost_usd": 0.005293,
+    "posts_in_call": 1
+  }
+}

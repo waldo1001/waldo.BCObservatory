@@ -1,0 +1,60 @@
+{
+  "id": "change/bcapps-prs/15927",
+  "pillar": "change",
+  "source": "bcapps-prs",
+  "tier": "official",
+  "title": "Keep stored Document Exchange client secrets out of page fields",
+  "url": "https://github.com/microsoft/BCApps/pull/15927",
+  "published_at": "2026-12-31T07:52:31Z",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2027-01-01T00:13:40.428Z"
+    },
+    "fetched": {
+      "at": "2027-01-01T00:14:04.548Z",
+      "change_class": "code",
+      "files": 2,
+      "al": 1,
+      "objects": 1,
+      "unjoined": 0
+    },
+    "extracted": {
+      "at": "2027-01-01T00:14:10.214Z",
+      "prompt": "extract-change@1",
+      "kind": "fix",
+      "behavior": true,
+      "cost_usd": 0.00328
+    },
+    "linked": {
+      "at": "2027-01-01T00:14:10.370Z",
+      "objects": 1,
+      "unjoined": 0,
+      "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf"
+    },
+    "published": {
+      "at": "2027-01-01T00:14:10.377Z",
+      "path": "content/changes/bcapps/15927.md"
+    }
+  },
+  "input_hash": "2298f16456eca5d7f9e54c0e88e280e8e10b2355:c1",
+  "attempts": 0,
+  "flags": [],
+  "meta": {
+    "number": 15927,
+    "repo": "microsoft/BCApps",
+    "base": "main",
+    "major": "30",
+    "merge_commit_sha": "2298f16456eca5d7f9e54c0e88e280e8e10b2355",
+    "author": "djukicmilica",
+    "author_type": "User",
+    "labels": [
+      "Team: Integrations"
+    ],
+    "community_contribution": false,
+    "title_key": "keep stored document exchange client secrets out of page fields"
+  },
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "7e56788773a56a3ff3e4fca468c3a0be13911bb505c906156c6daae351c33872"
+}

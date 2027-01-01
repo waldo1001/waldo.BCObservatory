@@ -1,0 +1,70 @@
+{
+  "schema": "bcobs-change@1",
+  "number": 15927,
+  "repo": "microsoft/BCApps",
+  "source": "bcapps-prs",
+  "url": "https://github.com/microsoft/BCApps/pull/15927",
+  "base": "main",
+  "major": "30",
+  "merged_at": "2026-12-31T07:52:31Z",
+  "merge_commit_sha": "2298f16456eca5d7f9e54c0e88e280e8e10b2355",
+  "author": "djukicmilica",
+  "author_type": "User",
+  "labels": [
+    "Team: Integrations"
+  ],
+  "community_contribution": false,
+  "title": "Keep stored Document Exchange client secrets out of page fields",
+  "body_hash": "f54bc69193a5fd1b0ee7f4d619fc03c1cca0f080865ba054756c0021d82308bb",
+  "fixes_issues": [],
+  "work_items": [
+    667009
+  ],
+  "change_class": "code",
+  "files": [
+    {
+      "path": "src/Layers/W1/BaseApp/eServices/EDocument/DocExchServiceSetup.Page.al",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 1,
+      "class": "al-src"
+    },
+    {
+      "path": "src/Layers/W1/Tests/Integration/TestDocExchServiceSetup.Codeunit.al",
+      "status": "modified",
+      "additions": 136,
+      "deletions": 0,
+      "class": "al-test"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "additions": 142,
+    "deletions": 1,
+    "al": 1
+  },
+  "join": {
+    "major": "30",
+    "commit": "37d70ff7fcd5cb420af4847fde981b3b84c10fcf",
+    "objects": [
+      {
+        "path": "src/Layers/W1/BaseApp/eServices/EDocument/DocExchServiceSetup.Page.al",
+        "status": "modified",
+        "key": "page/1275",
+        "type": "page",
+        "id": 1275,
+        "name": "Doc. Exch. Service Setup",
+        "app": "Base Application",
+        "cc": "w1",
+        "page": "page/1275"
+      }
+    ],
+    "unjoined": []
+  },
+  "systems": [
+    "integration"
+  ],
+  "apps": [
+    "Base Application"
+  ]
+}

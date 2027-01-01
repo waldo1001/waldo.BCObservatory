@@ -1,0 +1,45 @@
+{
+  "id": "blog/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-379696658344443955",
+  "pillar": "blog",
+  "source": "mohana-blog",
+  "tier": "community",
+  "title": "Happy New Year 2027",
+  "url": "http://mohana-dynamicsnav.blogspot.com/2026/12/happy-new-year-2027.html",
+  "published_at": "2026-12-31T18:05:08.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2027-01-01T00:13:40.428Z"
+    },
+    "fetched": {
+      "at": "2027-01-01T00:14:04.361Z",
+      "path": "vault:posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-379696658344443955--c937651bc9.md",
+      "words": 433
+    },
+    "extracted": {
+      "at": "2027-01-01T00:14:12.742Z",
+      "prompt": "extract-post@1",
+      "quotes": 0,
+      "trimmed": 0,
+      "cost_usd": 0.005293
+    },
+    "summarized": {
+      "at": "2027-01-01T00:14:12.743Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2027-01-01T00:14:12.744Z"
+    },
+    "published": {
+      "at": "2027-01-01T00:14:12.750Z",
+      "path": "content/posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-379696658344443955--c937651bc9.md"
+    }
+  },
+  "input_hash": "2026-12-31T18:05:08.156Z",
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "834d861b2b1bb3bd4fef55baddcea64a475789a3e1b0cdb02b959740166ea4eb"
+}
