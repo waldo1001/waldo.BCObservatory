@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -59,6 +59,7 @@ links:
     - post/stefanmaron-com/https-stefanmaron-com-posts-al-runner-autonomous-agent-weekend--030ecee688
     - post/stefanmaron-com/https-stefanmaron-com-posts-al-runner-coverage-execute-and-a-guard-that-worked--6c4b521103
     - post/stefanmaron-com/https-stefanmaron-com-posts-al-runner-tests-against-cronus--822317b971
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-finding-mistakes-is-how-you-learn-ai--b9d0d3ec19
   guidelines: []
   changes:
     - change/bcapps/13326
@@ -81,7 +82,7 @@ coverage:
   learn: 3
   code: 0
   video: 3
-  blog: 5
+  blog: 6
   guideline: 0
 bc_forms: []
 member_hash: 75d4b13edabb094c6bfaa4d84768e2b4ed6400d134dd3b0ffd88e878640ecc56
@@ -137,6 +138,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [AL Runner: A Weekend of Autonomous Agents, a Windows Cross-Check, and 59% of Microsoft's Tests Passing](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-autonomous-agent-weekend--030ecee688.md) (community post): "AL Runner shipped v2.11.0 after 351 merged PRs. The companion test"
 - [AL Runner v2.2 and v2.3: Coverage, Quick Scripts, and a Watch Mode You Can Trust](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-coverage-execute-and-a-guard-that-worked--6c4b521103.md) (community post): "code coverage reporting, a quick-script execute command for testing snippets"
 - [AL Runner: Testing Against Real Cronus Data, Debugging Restored, and Mutation-Ready Coverage](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-tests-against-cronus--822317b971.md) (community post): "testing against real Cronus data, debugging restored, and mutation-ready coverage"
+- [Finding the Mistakes Is How You Learn AI](../../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-finding-mistakes-is-how-you-learn-ai--b9d0d3ec19.md) (community post): "Early verification through questioning, comparison, and testing saves effort"
 - [20260601 - From No Tests to Safe Refactors Debug Logging + AI Agents for Legacy AL](../../../../../videos/Q-oazDEucLE.md) (video): "AI agents for Legacy AL test-driven development refactoring"
 - [Getting Started With Agent Testing: Why Are Evaluations Important? (Part 1)](../../../../../videos/xB9kszf93hE.md) (video): "agent testing; ai evaluations; test automation; data-driven testing"
 - [Episode 515: Stop Coding, Start Architecting: How AI Is Reshaping the BC Developer Role](../../../../../videos/xWOddQt1GUM.md) (video): "AI-generated test suggestions and creation; Automated testing for production code safety"

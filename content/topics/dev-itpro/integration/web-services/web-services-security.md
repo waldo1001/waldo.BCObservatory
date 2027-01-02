@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:22:43.200Z"
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -161,7 +161,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12133 Block file scheme in Web Request Helper](../../../../changes/bcapps/12133.md) (code change): "Security fix that stops crafted URLs from reading files"
 - [#12194 Harden web request helpers: opt-in default credentials](../../../../changes/bcapps/12194.md) (code change): "default credentials by default and require callers to opt in"
 - [#12620 Migrate SOAP Web Service Request Mgt. off DotNet HTTP (GetWebResponse/GetWebResponseError callers)](../../../../changes/bcapps/12620.md) (code change): "Preserves SOAP envelope, authentication, and error fault parsing"
-- [#15927 Keep stored Document Exchange client secrets out of page fields](../../../../changes/bcapps/15927.md) (code change): "Security improvement prevents secrets from being visible in the UI"
+- [#15927 Keep stored Document Exchange client secrets out of page fields](../../../../changes/bcapps/15927.md) (code change): "Stored client secrets now show as a placeholder on the setup page instead of the real value"
 - [#15934 Bug 667029: [29.x] Keep stored Document Exchange client secrets out of page fields](../../../../changes/bcapps/15934.md) (code change): "preventing accidental exposure while preserving the existing secret"
 - [Dynamics 365 Business Central Blog Series: REST API web services (APIs)](../../../../posts/yzhums-com/63801.md) (community post): "OAuth 2.0 authentication is required for API access"
 

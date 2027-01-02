@@ -12,7 +12,7 @@ review:
   at: "2026-12-25T00:47:21.260Z"
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -308,7 +308,6 @@ links:
     - post/yzhums-com/65156
     - post/yzhums-com/65320
     - post/yzhums-com/66542
-    - post/yzhums-com/67761
     - post/yzhums-com/71582
     - post/yzhums-com/74335
     - post/yzhums-com/74858
@@ -336,7 +335,7 @@ coverage:
   learn: 33
   code: 0
   video: 2
-  blog: 20
+  blog: 19
   guideline: 0
 bc_forms: []
 member_hash: 181f7afb514c5280b30dcfe6b295f39a7433117d6ea6eddd11fd76cbbb17916a
@@ -451,11 +450,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to change Zero (0) of Flowfield field to Dash (-) on the page](../../../../../posts/yzhums-com/65156.md) (community post): "BlankZero property set to true hides zero values and displays them as blank or dash"
 - [Dynamics 365 Business Central: About the size of the value displayed on the card/document page (textbox too small to read?)](../../../../../posts/yzhums-com/65320.md) (community post): "Text fields in Business Central support up to 2048 characters but may appear truncated on small textbox areas"
 - [Dynamics 365 Business Central: What does the category (Lists, Tasks, Administration, Archive……) mean when searching from Tell Me? (Usage Category)](../../../../../posts/yzhums-com/66542.md) (community post): "The UsageCategory property in AL determines how pages, reports, and queries appear when users search"
-- [Business Central 2025 wave 2 (BC27): ‘Concealed’ text field type for sensitive data (New field-level property: MaskType)](../../../../../posts/yzhums-com/67761.md) (community post): "MaskType is a new enum property with values None and Concealed"
 - [Dynamics 365 Business Central: How to show or hide subform fields based on a value in the main page](../../../../../posts/yzhums-com/71582.md) (community post): "dynamically show or hide subform fields based on a value"
 - [Dynamics 365 Business Central: Make the same column editable or non-editable based on different conditions on the list page (Dynamic Editable Control for the Same Column)](../../../../../posts/yzhums-com/74335.md) (community post): "Make a column editable or non-editable on a list page based on row-specific conditions"
 - [Dynamics 365 Business Central: How to hide the header and footer on a worksheet page to display more lines](../../../../../posts/yzhums-com/74858.md) (community post): "Boolean variables control the visibility state of header and footer groups dynamically"
-- [Business Central 2026 release wave 2 (BC29): ToolTip and ToolTipML properties are now available on pages](../../../../../posts/yzhums-com/75931.md) (community post): "ToolTip and ToolTipML properties are now available at the page object level in BC29"
+- [Business Central 2026 release wave 2 (BC29): ToolTip and ToolTipML properties are now available on pages](../../../../../posts/yzhums-com/75931.md) (community post): "ToolTip and ToolTipML properties are now available at the page object level"
 - [What's new: Productivity features in the web client (2023 release wave 2)](../../../../../videos/eg3FRViYFNM.md) (video): "keyboard shortcuts; company data search; link sharing; inline validation"
 - [Business Central: ToolTip Property Now Available on Pages](../../../../../videos/Z0K38pXvjWk.md) (video): "ToolTip property on page objects"
 

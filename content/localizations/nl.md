@@ -14,7 +14,7 @@ review:
   at: "2026-10-28T10:35:54.099Z"
   flags: []
 generated:
-  at: "2027-01-01T00:39:36.600Z"
+  at: "2027-01-02T00:27:34.261Z"
   pipeline: 0.2.0
   prompts:
     hub-localization: 2
@@ -469,7 +469,7 @@ Objects: [codeunit/11400 "Local Functionality Mgt."](../objects/codeunit/11400-n
 
 ## Other versions
 
-- BC28: 194 objects differ from W1 (81 fields, 9 events added)
+- BC28: 196 objects differ from W1 (81 fields, 9 events added)
 - BC30: 203 objects differ from W1 (80 fields, 9 events added)
 
 Source: country layer of the Base Application compared with W1 of the same version (data/code/diffs/country/).

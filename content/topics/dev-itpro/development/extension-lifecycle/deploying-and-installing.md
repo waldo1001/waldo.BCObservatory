@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -78,7 +78,6 @@ links:
   posts:
     - post/demiliani-com/12422
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2501623073598492643--ce507d65a8
-    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-85-schedule-pte-extension-updates--b3aee1ab46
   guidelines: []
   changes:
     - change/al-go/2407
@@ -98,7 +97,7 @@ coverage:
   learn: 6
   code: 0
   video: 1
-  blog: 3
+  blog: 2
   guideline: 0
 bc_forms: []
 member_hash: 659e40a27cf83dd47d095cf06e5ddc91324a34d494c1df16216ce90809e92d5d
@@ -150,7 +149,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14619 [Fabric] Fix installation with an existing upgrade tag](../../../../changes/bcapps/14619.md) (code change): "Fabric installation now guards the database upgrade tag insert to prevent duplicate-key errors"
 - [Dynamics 365 Business Central on-premises: accessing embedded in-app resources from runtime packages.](../../../../posts/demiliani-com/12422.md) (community post): "Extensions can declare resource folders using the resourceFolders property in app.json"
 - [How I Recreated the Extension Upload Experience in Business Central](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-2501623073598492643--ce507d65a8.md) (community post): "The PTE Extension Management app provides an upload page with deployment scheduling"
-- [BC Friday Tips #85 Schedule PTE Extension Updates from the Admin Centre](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-85-schedule-pte-extension-updates--b3aee1ab46.md) (community post): "Business Central automatically deploys extensions during the scheduled window"
 - [What's New in AL: Dependency Publishing (2024 release wave 2)](../../../../videos/JKsLjwSh0SQ.md) (video): "Dependency Publishing; Extension restore on failed deployment"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

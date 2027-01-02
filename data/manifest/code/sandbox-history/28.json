@@ -6,19 +6,19 @@
   "title": "StefanMaron/MSDyn365BC.Sandbox.Code.History w1-28 (BC28)",
   "url": "https://github.com/StefanMaron/MSDyn365BC.Sandbox.Code.History/tree/w1-28",
   "published_at": null,
-  "state": "stale",
+  "state": "published",
   "stages": {
     "discovered": {
       "at": "2026-10-06T11:15:53.411Z"
     },
     "fetched": {
-      "at": "2026-12-30T08:38:55.998Z",
-      "commit": "d51d981c6082bc3832a8f1a6bf849980c50b9f21",
+      "at": "2027-01-02T00:11:54.931Z",
+      "commit": "50f8c6f5b1f013b389addd8bc4641fa007658fb4",
       "branch": "w1-28"
     },
     "extracted": {
-      "at": "2026-12-30T08:42:32.283Z",
-      "commit": "d51d981c6082bc3832a8f1a6bf849980c50b9f21",
+      "at": "2027-01-02T00:14:08.608Z",
+      "commit": "50f8c6f5b1f013b389addd8bc4641fa007658fb4",
       "w1_objects": 9419,
       "app_objects": 0,
       "test_objects": 2069,
@@ -32,36 +32,36 @@
         },
         "nl": {
           "added": 144,
-          "replaced": 50,
+          "replaced": 52,
           "absent": 0
         }
       }
     },
     "linked": {
-      "at": "2026-12-30T08:53:33.935Z",
+      "at": "2027-01-02T00:26:06.311Z",
       "graph": {
         "major": "28",
         "written": true,
         "edges": 10876,
         "unresolved": 1255,
         "key": "1:8ee3d6ba8dd0:apps:7ef7110d",
-        "ms": 661637
+        "ms": 717687
       },
       "graph_key": "1:8ee3d6ba8dd0:apps:7ef7110d"
     },
     "published": {
-      "at": "2026-12-30T08:53:33.936Z"
+      "at": "2027-01-02T00:26:06.312Z"
     }
   },
-  "input_hash": "b4b48c23fd3947cf995af35ac21ef26053c83bb9:x5:c007a153a",
+  "input_hash": "50f8c6f5b1f013b389addd8bc4641fa007658fb4:x5:c007a153a",
   "attempts": 0,
   "flags": [],
   "meta": {
     "major": "28",
     "branch": "w1-28",
-    "sha": "b4b48c23fd3947cf995af35ac21ef26053c83bb9"
+    "sha": "50f8c6f5b1f013b389addd8bc4641fa007658fb4"
   },
   "last_error": null,
   "retry_after": null,
-  "output_hash": "5b3cb1b0736f202786e02daae9f708a3b21efac6f45482370e36525f4aedaa70"
+  "output_hash": "afcf56b9fad2a88ea70b2d022c21c1abec216261c48169dfa9c90c32e7538365"
 }

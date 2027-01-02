@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:23:14.345Z"
   flags: []
 generated:
-  at: "2026-12-24T01:04:48.187Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -108,7 +108,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#9193 Lock Code labels on default Transformation Rule records](../../../../changes/bcapps/9193.md) (code change): "Transformation Rule record codes are now locked to prevent translation"
 - [🚫 Never Publish an AL Extension with Missing Translations Again](../../../../posts/gerardorenteria-blog/14381.md) (community post): "A VS Code extension that validates translation files are present before publishing AL extensions"
 - [Still locking strings on table (field) removal?](../../../../posts/nataliekarolak-com/4242.md) (community post): "removed fields and tables are automatically excluded from translation files"
-- [Dynamics 365 Business Central: How to use Custom Translator (D365 Translation Service support ends)](../../../../posts/yzhums-com/64982.md) (community post): "Custom Translator is an Azure AI service that builds customized neural machine translation systems"
+- [Dynamics 365 Business Central: How to use Custom Translator (D365 Translation Service support ends)](../../../../posts/yzhums-com/64982.md) (community post): "step-by-step guide to set up Custom Translator for translating Business Central solutions"
 - [Business Central 2026 release wave 2 (BC29): Translate objects with the same name in different namespaces (Translations with namespaces)](../../../../posts/yzhums-com/76334.md) (community post): "Translate objects with the same name in different namespaces"
 - [Dynamics 365 Business Central Blog Series: Working with Translations and Languages](../../../../posts/yzhums-com/76355.md) (community post): "Blog series covering translations, multilingual development, and language features in Dynamics 365 Business Central"
 - [Translate your app with an LLM in Business Central](../../../../videos/fWBehdiuDpE.md) (video): "Translate your app with an LLM in Business Central. Topics: app translation; llm integration"

@@ -1,0 +1,23 @@
+{
+  "item_id": "blog/thatnavguy-com/https://thatnavguy.com/blog/2027/2026-a-year-of-wonder/",
+  "input_hash": "52074fdf28bff150c1f63c53ba7bc1e58817155ab4395b4ab99d274c3b1d77df",
+  "verdict": "fix",
+  "by": "opus",
+  "at": "2027-01-02T00:32:42.551Z",
+  "issues": [
+    "The system 'sales' has no support in the post. It is a personal year-in-review and never mentions sales or any other functional area, so I dropped it.",
+    "The summary and key points match the post. The author also spoke at Days of Knowledge ANZ, not just attended, but the key point is still accurate as written.",
+    "I kept BC Mission Control. The post names it as the author's AI experiment, but it does not say what the tool does."
+  ],
+  "applied": [
+    "dropped 1 system(s)"
+  ],
+  "rejected_edits": [],
+  "prompt_version": 1,
+  "llm": {
+    "model": "claude-opus-5-5",
+    "cached": false,
+    "cost_usd": 0.032476,
+    "posts_in_call": 1
+  }
+}

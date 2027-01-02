@@ -12,7 +12,7 @@ review:
   at: "2026-12-26T00:41:09.092Z"
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -219,14 +219,8 @@ links:
     - post/aardvarklabs-blog/2759
     - post/aardvarklabs-blog/2965
     - post/demiliani-com/13611
-    - post/demiliani-com/17741
-    - post/demiliani-com/17867
-    - post/jeremyvyska-com/https-jeremyvyska-com-2025-08-18-from-ai-skeptic-to-believer-in-5-days--f2ff9c874f
     - post/katson-com/5556
     - post/olofsimren-com/3605
-    - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-7674654517960739875--1e3bc4a2a9
-    - post/tine-staric-net/https-tine-staric-net-blog-2026-copilot-to-claude-code--b9d049c181
-    - post/vondervoort-be/84
   guidelines: []
   changes:
     - change/al-go/2402
@@ -249,7 +243,7 @@ coverage:
   learn: 24
   code: 0
   video: 6
-  blog: 16
+  blog: 10
   guideline: 0
 bc_forms: []
 member_hash: aeabb0e354c64dab6f26c0a75a3b42f75aacb52e074d17031f180db246dc234e
@@ -319,14 +313,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Using CoPilot to Upgrade Service Notes for Invoices in Business Central AL](../../../posts/aardvarklabs-blog/2759.md) (community post): "automatically upgrade raw service technician notes into professional customer-facing text for invoices"
 - [Step-by-Step Guide to AI Campaigns in Business Central](../../../posts/aardvarklabs-blog/2965.md) (community post): "Uses two sequential AI agents: one for grounded search to find postal codes"
 - [From Chat Completions to Responses API: why Azure OpenAI’s new paradigm changes everything.](../../../posts/demiliani-com/13611.md) (community post): "Azure OpenAI's Responses API replaces Chat Completions as the recommended approach for new AI projects"
-- [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](../../../posts/demiliani-com/17741.md) (community post): "tools used in each chapter Copilot Studio, the BC MCP server, the AI Development Toolkit"
-- [Skills over MCP: shipping agent know-how with your tools.](../../../posts/demiliani-com/17867.md) (community post): "Skills Extension over MCP, lets an MCP server publish Agent Skills as resources"
-- [From AI Skeptic to Believer in 90 Days](../../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-08-18-from-ai-skeptic-to-believer-in-5-days--f2ff9c874f.md) (community post): "GitHub Copilot as fancy autocomplete to treating it as a junior developer teammate"
 - [Copilots & Agents for BC #3: The Agenda Won’t Build Itself](../../../posts/katson-com/5556.md) (community post): "AI Development Toolkit provides direct access to tables and code"
 - [Copilot in Planning Worksheet](../../../posts/olofsimren-com/3605.md) (community post): "Copilot extension for Planning Worksheet analyzes multiple suggestions"
-- [🚀 Exploring Vibe Coding with GitHub Copilot for Business Central.](../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-7674654517960739875--1e3bc4a2a9.md) (community post): "GitHub Copilot's Agent mode can analyze multiple files and workspace context to understand requirements holistically"
-- [Copilot is agent-first, Claude Code is skill-first](../../../posts/tine-staric-net/https-tine-staric-net-blog-2026-copilot-to-claude-code--b9d049c181.md) (community post): "agent-first, Claude Code is skill-first. Summary withheld"
-- [Dutch Dynamics Community Event 10 February 2026](../../../posts/vondervoort-be/84.md) (community post): "using Copilot for AI pair programming in AL development"
 - [Business Central Under the Hood episode 4: How we built Copilot Chat in Business Central](../../../videos/06vgkq2EXmA.md) (video): "prompt engineering; ai architecture; intent detection; data grounding"
 - [What's New: Business Central AI Resources (2025 release wave 1)](../../../videos/7SSNcUMFtCw.md) (video): "ai resources; copilot; azure openai; content safety; developer tools"
 - [What's New: Designing and Developing Generative AI Experiences for Your Apps (2023 Release Wave 2)](../../../videos/lNASlydCidI.md) (video): "Generative AI Developer Toolkit; Prompt Dialogue Page Type; System Actions for Generate"

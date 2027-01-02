@@ -12,7 +12,7 @@ review:
   at: "2026-12-06T00:54:52.153Z"
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -323,9 +323,9 @@ links:
     - post/demiliani-com/13840
     - post/demiliani-com/17940
     - post/demiliani-com/18005
-    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-379696658344443955--c937651bc9
     - post/olofsimren-com/3585
     - post/olofsimren-com/3630
+    - post/yzhums-com/65164
   guidelines: []
   changes:
     - change/bcapps/10205
@@ -394,9 +394,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Securely accessing an Azure OpenAI model from an Azure Logic Apps Standard AI agent using a Private Endpoint.](../../posts/demiliani-com/13840.md) (community post): "Securely accessing an Azure OpenAI model from an Azure Logic Apps Standard AI agent"
 - [Copilots & Agents for BC #9: The conference is over. The learning isn’t.](../../posts/demiliani-com/17940.md) (community post): "retrieval-augmented generation and Microsoft Agent Framework"
 - [What a year of AI projects taught me.](../../posts/demiliani-com/18005.md) (community post): "ai implementation; agent design; process redesign; data quality"
-- [Happy New Year 2027](../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-379696658344443955--c937651bc9.md) (community post): "AI in Business Central evolved from demonstrations to practical implementation concerns"
 - [Copilot Inventory Queries](../../posts/olofsimren-com/3585.md) (community post): "sends the user question plus JSON inventory data to an Azure OpenAI model"
 - [Copilot in Planning Parameter Worksheet](../../posts/olofsimren-com/3630.md) (community post): "uses Copilot powered by Azure OpenAI to suggest inventory planning parameters"
+- [Dynamics 365 Business Central: Using Ask Learn (AI assistant) on Microsoft Learn (Technical documentation)](../../posts/yzhums-com/65164.md) (community post): "Ask Learn is an AI assistant in preview on Microsoft Learn that answers questions"
 - [Use an Agent to SQL Query data inside your Spreadsheet with Business Central (Advanced Spreadsheets)](../../videos/B9VbZzC2p7E.md) (video): "AI Agent SQL Query Generation; Advanced Spreadsheets with Agent Integration"
 - [Use a reporting skill to create complex Spreadsheets in Business Central (Advanced Spreadsheets)](../../videos/eDi32pS8eMo.md) (video): "AI-powered Reporting Skills; Agent-driven Spreadsheet Building"
 - [Business Central Under the Hood Special Edition: The Future of AL with Vibe Coding](../../videos/K8nFVw5M-Po.md) (video): "ai-assisted development; agent mode; github copilot; specification-driven development"

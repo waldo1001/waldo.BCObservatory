@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.097Z"
   flags: []
 generated:
-  at: "2026-12-14T00:44:21.067Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -145,6 +145,6 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#207 2 AL/BC UI patterns: client-expression in-list (AL0573) and Role Center AccessByPermission](../../../../../changes/bcquality/207.md) (code change): "using AccessByPermission for permission gating on Role Centers"
-- [Dynamics 365 Business Central Blog Series: Customize the Role Center](../../../../../posts/yzhums-com/69067.md) (community post): "Customize the Role Center. Index page for a yzhums series on customizing"
+- [Dynamics 365 Business Central Blog Series: Customize the Role Center](../../../../../posts/yzhums-com/69067.md) (community post): "One linked article covers the error raised when an OnAction trigger is added to a Role Center page."
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

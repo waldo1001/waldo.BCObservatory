@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:57:09.736Z"
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -51,6 +51,9 @@ links:
     - post/sshadows-dk/https-sshadows-dk-blog-one-parser-six-tools--f379bfadfe
     - post/sshadows-dk/https-sshadows-dk-blog-other-peoples-code-in-my-repos--fefcc34300
     - post/sshadows-dk/https-sshadows-dk-blog-tree-sitter-al-v2-rewrite--18455b4f15
+    - post/stefanmaron-com/https-stefanmaron-com-posts-bcdb-read-business-central-backups-without-sql-server--d242a45ab1
+    - post/stefanmaron-com/https-stefanmaron-com-posts-fixing-al-debugger-linux-wayland--13617af244
+    - post/yzhums-com/76037
   guidelines: []
   changes:
     - change/al-go/2304
@@ -71,7 +74,7 @@ coverage:
   learn: 2
   code: 0
   video: 2
-  blog: 6
+  blog: 9
   guideline: 0
 bc_forms: []
 member_hash: 280951ab58ff0d16566c5b5922b1480da263f6efcf002cab84ac99778cd40934
@@ -125,6 +128,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [One Parser, Six Tools](../../../../posts/sshadows-dk/https-sshadows-dk-blog-one-parser-six-tools--f379bfadfe.md) (community post): "tree-sitter-al parses AL with zero errors on all tested production files"
 - [Other People's Code in My Repos, and Mine in Theirs](../../../../posts/sshadows-dk/https-sshadows-dk-blog-other-peoples-code-in-my-repos--fefcc34300.md) (community post): "standardization of AL file support across developer tools"
 - [I Rewrote My Tree-Sitter Grammar From Scratch. It Got 10x Smaller.](../../../../posts/sshadows-dk/https-sshadows-dk-blog-tree-sitter-al-v2-rewrite--18455b4f15.md) (community post): "tree-sitter-al grammar reduced parser.c from 106 MB to 10.6 MB"
+- [Introducing bcdb: Read a Business Central Backup Without SQL Server](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-bcdb-read-business-central-backups-without-sql-server--d242a45ab1.md) (community post): "Ships as a .NET global tool, a NuGet library"
+- [Fixing AL Language Extension Debugger on Linux with Wayland/Hyprland](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-fixing-al-debugger-linux-wayland--13617af244.md) (community post): "run the AL extension in an Ubuntu Dev Container while the VS Code UI stays on the host"
+- [Business Central 2026 release wave 2 (BC29): Restrict global symbol downloads to a specific minor version](../../../../posts/yzhums-com/76037.md) (community post): "Global Sources Enforce Minor Version setting that lets developers restrict global symbol downloads"
 - [What's New: Smarter Pipelines (2025 release wave 2)](../../../../videos/4mD9R50V134.md) (video): "AL command line tool via dotnet tools"
 - [What's New in AL: Go for GitHub (2024 release wave 2)](../../../../videos/weDf53bJOL4.md) (video): "GitHub actions referenced by commit SHA; Pre-commit for file consistency; Federated credentials"
 

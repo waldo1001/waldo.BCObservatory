@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:34.651Z"
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -61,8 +61,8 @@ links:
   posts:
     - post/demiliani-com/17538
     - post/gerardorenteria-blog/13195
-    - post/thinkaboutit-be/7073
     - post/thinkaboutit-be/7650
+    - post/yzhums-com/67399
     - post/yzhums-com/67988
     - post/yzhums-com/68239
   guidelines: []
@@ -122,9 +122,9 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Dynamics 365 Business Central: introducing the new “Recent Record” virtual table](../../../../posts/demiliani-com/17538.md) (community post): "Business Central 2026 Wave 2 introduces a new Recent Record virtual table"
 - [(2025 DEC) Cumulative Updates for Business Central](../../../../posts/gerardorenteria-blog/13195.md) (community post): "Update 27.2 released for v27. Update 26.8 released for v26 (2025 release wave 1)"
-- [Quick Tip: Get Ready: Upcoming Mandatory Features in Business Central Release Wave 27.0](../../../../posts/thinkaboutit-be/7073.md) (community post): "Release Wave 27.0 of Dynamics 365 Business Central introduces mandatory features"
-- [Quick Tip: Business Central Update 27.5 Released and Version 28 Preview Sandboxes Available](../../../../posts/thinkaboutit-be/7650.md) (community post): "Business Central update 27.5 was released as the latest monthly update"
-- [General Available: Dynamics 365 Business Central 2025 release wave 2 (BC27)](../../../../posts/yzhums-com/67988.md) (community post): "Business Central 2025 release wave 2 (BC27) is now generally available for cloud and on-premises deployments"
-- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (October, 2025)](../../../../posts/yzhums-com/68239.md) (community post): "Business Central 2025 release wave 2 (BC27) is now generally available with platform version 27.0.39966.0"
+- [Quick Tip: Business Central Update 27.5 Released and Version 28 Preview Sandboxes Available](../../../../posts/thinkaboutit-be/7650.md) (community post): "version 28 preview sandboxes are now available for partners and developers"
+- [Business Central 2025 wave 2 (BC27): Find pages and reports with advanced Tell Me search (AI-powered feature)](../../../../posts/yzhums-com/67399.md) (community post): "Advanced Tell Me search in Business Central 2025 wave 2 uses AI and semantic meaning"
+- [General Available: Dynamics 365 Business Central 2025 release wave 2 (BC27)](../../../../posts/yzhums-com/67988.md) (community post): "BC27 (2025 release wave 2) is now generally available"
+- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (October, 2025)](../../../../posts/yzhums-com/68239.md) (community post): "Business Central 2025 release wave 2 (BC27) is now generally available"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

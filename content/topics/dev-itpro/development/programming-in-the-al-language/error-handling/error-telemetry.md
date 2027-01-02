@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.193Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -58,7 +58,8 @@ links:
     - topic/dev-itpro/development/programming-in-the-al-language/error-handling
   localizations: []
   videos: []
-  posts: []
+  posts:
+    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-379696658344443955--c937651bc9
   guidelines: []
   changes:
     - change/bcapps/15347
@@ -74,7 +75,7 @@ coverage:
   learn: 4
   code: 0
   video: 0
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: dbb22af324790e4cc9e32a802778f0b7eb24e9f4cbf05d770f836f67619cf2cd
@@ -140,5 +141,6 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#15347 Fix Root Folder lookup by loading external storage contents when the picker opens](../../../../../changes/bcapps/15347.md) (code change): "preventing transaction errors when setting up document attachments"
+- [Happy New Year 2027](../../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-379696658344443955--c937651bc9.md) (community post): "practical questions about data sources, agent mistakes and who reviews output"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

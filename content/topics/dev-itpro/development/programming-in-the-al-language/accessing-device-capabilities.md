@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T05:23:13.287Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -42,7 +42,8 @@ links:
     - topic/dev-itpro/development/programming-in-the-al-language
   localizations: []
   videos: []
-  posts: []
+  posts:
+    - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1483211802825342389--e55e2cf3f2
   guidelines: []
 learn_toc_path:
   - Development
@@ -55,7 +56,7 @@ coverage:
   learn: 2
   code: 0
   video: 0
-  blog: 0
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: 9976ea24e7f620532bad3b7fb91eba90502a577dc1e3ce920491d3dd5092710c
@@ -91,5 +92,11 @@ Start with whichever capability you need. The two pages are independent, and the
 
 - [Implementing Location in AL for Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-implement-location-al): Learn how to implement location access in AL for Dynamics 365 Business Central. Enhance your app with GPS capabilities for better customer service.
 - [Implementing the Camera in AL for Business Central](https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-implement-camera-al): Learn how to implement the camera capability on a Business Central page in AL, so users can take pictures and handle them directly from the same device.
+
+## Videos and posts
+
+Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
+
+- [Business Central 2026 Wave 2: Preview Images Directly in the Web Client](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1483211802825342389--e55e2cf3f2.md) (community post): "Developers can implement custom image previews using File.ViewFromStream() method"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

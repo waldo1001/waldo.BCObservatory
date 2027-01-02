@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -63,7 +63,9 @@ links:
     - video/q2Fu_dqn2qo
   posts:
     - post/thinkaboutit-be/7443
+    - post/yzhums-com/70933
     - post/yzhums-com/72433
+    - post/yzhums-com/75271
   guidelines: []
 learn_toc_path:
   - Administration
@@ -77,7 +79,7 @@ coverage:
   learn: 4
   code: 2
   video: 1
-  blog: 2
+  blog: 4
   guideline: 0
 bc_forms:
   - 2500
@@ -151,7 +153,9 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [How Do I: Create a Business Central Trial From Scratch](../../../../../posts/thinkaboutit-be/7443.md) (community post): "Trial timer activates only when creating a new company beyond the default Cronus demo company"
+- [The public preview for Dynamics 365 Business Central 2026 release wave 1 (BC28) is available](../../../../../posts/yzhums-com/70933.md) (community post): "Public preview for BC28 (W1 28.0) can be created in the Business Central admin center"
 - [How to create a new Demo & Trial Business Central tenant via Microsoft Demo eXperiences (MDX) – formerly CDX](../../../../../posts/yzhums-com/72433.md) (community post): "Creating a trial Business Central tenant via Microsoft Demo eXperiences"
+- [The Early Access Preview for Dynamics 365 Business Central 2026 release wave 2 (BC29) is available](../../../../../posts/yzhums-com/75271.md) (community post): "Early Access Preview sandboxes for BC29 can only be created with the US, DE or GB localization"
 - [What's New: Enhanced Demo Data (2026 release wave 1)](../../../../../videos/q2Fu_dqn2qo.md) (video): "Enhanced Demo Data; Fixed Assets Transaction Demo Data; demo tool"
 
 ## Business Central pages and reports

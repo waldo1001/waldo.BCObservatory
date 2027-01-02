@@ -1,0 +1,50 @@
+{
+  "id": "blog/thatnavguy-com/https://thatnavguy.com/blog/2027/2026-a-year-of-wonder/",
+  "pillar": "blog",
+  "source": "thatnavguy-com",
+  "tier": "community",
+  "title": "Finding Wonder in Ordinary Things",
+  "url": "https://thatnavguy.com/blog/2027/2026-a-year-of-wonder/",
+  "published_at": "2027-01-01T00:00:00.000Z",
+  "language": "en",
+  "state": "published",
+  "stages": {
+    "discovered": {
+      "at": "2027-01-02T00:11:22.130Z"
+    },
+    "fetched": {
+      "at": "2027-01-02T00:11:51.860Z",
+      "path": "vault:posts/thatnavguy-com/https-thatnavguy-com-blog-2027-2026-a-year-of-wonder--089e0a927b.md",
+      "words": 472
+    },
+    "extracted": {
+      "at": "2027-01-02T00:12:02.494Z",
+      "prompt": "extract-post@1",
+      "quotes": 0,
+      "trimmed": 0,
+      "cost_usd": 0.008249
+    },
+    "summarized": {
+      "at": "2027-01-02T00:12:02.496Z",
+      "from": "extract-post"
+    },
+    "linked": {
+      "at": "2027-01-02T00:12:02.496Z"
+    },
+    "published": {
+      "at": "2027-01-02T00:12:02.666Z",
+      "path": "content/posts/thatnavguy-com/https-thatnavguy-com-blog-2027-2026-a-year-of-wonder--089e0a927b.md"
+    }
+  },
+  "input_hash": null,
+  "attempts": 0,
+  "flags": [],
+  "last_error": null,
+  "retry_after": null,
+  "output_hash": "32d249c0261133d727a0e5dd321dfae54bc39e619a409965985473d7866323c2",
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2027-01-02T00:32:42.551Z"
+  }
+}

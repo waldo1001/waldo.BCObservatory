@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -125,7 +125,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#12307 Make UpgradeDefaultDimensions ParentId backfill set-based (via DataTransfer)](../../../../../changes/bcapps/12307.md) (code change): "significantly reducing upgrade runtime on large tables"
 - [#12907 Fix direct transfer upgrade without Inventory Setup](../../../../../changes/bcapps/12907.md) (code change): "Direct transfer order upgrade now handles missing Inventory Setup"
 - [#12939 Bug 654493: [29.x] ICM 51000002285173: Fix direct transfer upgrade](../../../../../changes/bcapps/12939.md) (code change): "Skip Inventory Setup access when no direct transfer orders need migration"
-- [Happy New Year 2027](../../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-379696658344443955--c937651bc9.md) (community post): "Migration projects from NAV, GP, and SL remain challenging"
+- [Happy New Year 2027](../../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-379696658344443955--c937651bc9.md) (community post): "Moves from NAV, GP and SL are hard because of choices about what to keep"
 - [GP Assessment Tool - Optimize Your Migration to Dynamics 365 Business Central (2024)](../../../../../videos/2430rfEywuI.md) (video): "GP assessment tool optimize your migration to business central"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

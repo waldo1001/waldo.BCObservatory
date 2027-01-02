@@ -7,12 +7,12 @@ tier: official
 language: en
 system: development
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2027-01-02T00:33:06.421Z"
   flags: []
 generated:
-  at: "2026-12-08T01:06:00.792Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -161,7 +161,7 @@ narrative: generated
 
 > Worked examples for extending the Business Central base application in AL. They cover pages on buffer tables, exchange rate adjustments, templates, document sharing, email, error messages, invoice posting, item charges, price calculation, Shopify, Data Archive and e-documents.
 
-Path: [Development](../../../development.md) > [Extensibility](../../extensibility.md) > [Extending the base application](../extending-the-base-application.md) > Examples · tier official · system development · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../../development.md) > [Extensibility](../../extensibility.md) > [Extending the base application](../extending-the-base-application.md) > Examples · tier official · system development · narrative reviewed (checked by Opus)
 
 ## Overview
 

@@ -12,7 +12,7 @@ review:
   at: "2026-10-24T00:55:53.587Z"
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -81,6 +81,7 @@ links:
   guidelines: []
   changes:
     - change/bcapps/15574
+    - change/bcapps/15927
 learn_toc_path:
   - Integration
   - Connect apps
@@ -147,6 +148,7 @@ Key facts from Microsoft Learn (CC BY 4.0), in our own words (D106); open the pa
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#15574 Bug 665960: [Document Exchange Service] Harden setup token handling](../../../changes/bcapps/15574.md) (code change): "Document Exchange Service setup now clears stored OAuth tokens"
+- [#15927 Keep stored Document Exchange client secrets out of page fields](../../../changes/bcapps/15927.md) (code change): "Keep stored Document Exchange client secrets out of page fields"
 - [SaaS ERP misconceptions: the “on-premises thinking trap”](../../../posts/demiliani-com/13215.md) (community post): "redesign integrations using APIs and events instead of database connections"
 - [From Individual Success to Team Transformation](../../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-08-26-from-individual-success-to-team-transformation--d5be5ceb15.md) (community post): "Bootstrap system eliminates setup friction by allowing team members to access AI guidance with one VS Code task"
 - [Introducing: Extending Copilot Chat with Your App's Documentation (2025 release wave 2)](../../../videos/sv1utmneaXA.md) (video): "help links; partner support; customer self-service"

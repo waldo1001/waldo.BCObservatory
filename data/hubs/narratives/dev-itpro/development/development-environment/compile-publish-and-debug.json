@@ -21,5 +21,17 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.020031
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2027-01-02T00:33:12.257Z",
+    "verdict": "approve",
+    "issues": [
+      "Overview line 'The debugging pages build on each other' is a reading-order framing the page summaries don't state. It's harmless as guidance.",
+      "The signing key point pairs managed identity and service principal authentication with both signing methods. These probably apply to Azure Key Vault only, so the wording could be tightened, but it isn't wrong enough to need a fix."
+    ],
+    "input_hash": "9c6201ba9eefe26ba77ab4b13013eefcc255a1cbff588decb02ada3fe722c0ae",
+    "cost_usd": 0.058016
   }
 }

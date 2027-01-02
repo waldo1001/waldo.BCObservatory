@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 8c438475be31a82b5ecc70dd46ca9a719ca65424fa05e1169543a2730c6789d0
@@ -151,6 +151,7 @@ links:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-75-dynamics-bc-excel-reports--cd3c716212
     - post/yzhums-com/74458
     - post/yzhums-com/74858
+    - post/yzhums-com/75873
   guidelines: []
   changes:
     - change/bcapps/10540
@@ -167,7 +168,7 @@ coverage:
   learn: 15
   code: 7
   video: 2
-  blog: 7
+  blog: 8
   guideline: 0
 bc_forms:
   - 4500
@@ -212,6 +213,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [BC Friday Tips #75 Dynamics BC Excel Reports](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-75-dynamics-bc-excel-reports--cd3c716212.md) (community post): "developers to add it as a dependency when extending these objects"
 - [Dynamics 365 Business Central: How to add Filter by item attributes to the Item Ledger Entries page](../../../../posts/yzhums-com/74458.md) (community post): "page extension that adds the FilterByAttributes and ClearAttributes actions"
 - [Dynamics 365 Business Central: How to hide the header and footer on a worksheet page to display more lines](../../../../posts/yzhums-com/74858.md) (community post): "Worksheet pages can be extended to dynamically hide and show headers and footers"
+- [Business Central 2026 release wave 2 (BC29): Developers can define indexes that span fields from a base table and its ...](../../../../posts/yzhums-com/75873.md) (community post): "Table extension keys now support mixing base table fields and extension fields"
 - [What's New: Introducing the Business Foundation and the No. Series Module (2024 release wave 1)](../../../../videos/kbRTIWH-nio.md) (video): "Business Foundation; Number Series Module; Non-breaking Table Movement Between Apps"
 - [20260209 - Chaos to Clarity - Visualizing AL architecture for scalable Business Central solutions](../../../../videos/reUoIdQZaNM.md) (video): "AL interfaces; Bridge App Pattern for System Integration; architecture diagram documentation"
 

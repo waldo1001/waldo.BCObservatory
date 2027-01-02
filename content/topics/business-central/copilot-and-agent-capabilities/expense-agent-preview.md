@@ -7,12 +7,12 @@ tier: official
 language: en
 system: copilot
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2027-01-02T00:33:04.828Z"
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -246,7 +246,7 @@ narrative: generated
 
 > Expense Agent (preview) in Business Central is an AI-powered app for capturing receipts, creating expenses, building and submitting expense reports and travel requests, and approving them. This section answers setup, daily-use, approval and mobile app questions.
 
-Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Expense Agent (preview) · tier official · system copilot · narrative **unreviewed** (model text not yet checked)
+Path: [Copilot and agent capabilities](../copilot-and-agent-capabilities.md) > Expense Agent (preview) · tier official · system copilot · narrative reviewed (checked by Opus)
 
 ## Overview
 

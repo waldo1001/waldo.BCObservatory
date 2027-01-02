@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.754Z"
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -293,7 +293,6 @@ links:
     - post/yzhums-com/75111
     - post/yzhums-com/75370
     - post/yzhums-com/76546
-    - post/yzhums-com/76863
     - post/yzhums-com/77813
   guidelines: []
 learn_toc_path:
@@ -307,7 +306,7 @@ coverage:
   learn: 31
   code: 0
   video: 10
-  blog: 24
+  blog: 23
   guideline: 0
 bc_forms: []
 member_hash: 930971b86417f2cb2b2eec1be9a17360eecf5bc00c57b0be177b1f74f8f8c24d
@@ -481,7 +480,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: important changes in PTE management.](../../../posts/demiliani-com/14163.md) (community post): "administrators to upload, schedule installation, and uninstall per-tenant extensions directly"
 - [Managing Apps in the Business Central Admin Center](../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-1170961607735589786--c4e7aa9368.md) (community post): "The Manage Apps page in the Business Central admin center controls the stack of apps"
 - [BC Friday Tips #34 Restore Environment](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-33-restore-environment--42bac06f08.md) (community post): "restore an environment from a previous point in time using the Admin Center"
-- [BC Friday Tips #85 Schedule PTE Extension Updates from the Admin Centre](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-85-schedule-pte-extension-updates--b3aee1ab46.md) (community post): "schedule PTE extension updates from the Business Central Admin Centre"
+- [BC Friday Tips #85 Schedule PTE Extension Updates from the Admin Centre](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-85-schedule-pte-extension-updates--b3aee1ab46.md) (community post): "Schedule PTE extension updates from the Business Central Admin Centre"
 - [Introducing BC Mission Control](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-introducing-bc-mission-control--6418abfaea.md) (community post): "Uses Business Central Admin Center and Automation APIs for cloud management"
 - [How Do I: Manage and Postpone BC Updates in the Admin Center](../../../posts/thinkaboutit-be/7897.md) (community post): "Managing Business Central SaaS updates in the Admin Center allows you to schedule, delay, and respond to rollout pauses"
 - [Quick Tip: Almost Every BC Major Release Gets Paused. Are Your Environments Ready?](../../../posts/thinkaboutit-be/7930.md) (community post): "Business Central major release rollouts get paused frequently due to discovered issues"
@@ -498,7 +497,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central: How to navigate directly from the BC admin center to the Power Platform admin center](../../../posts/yzhums-com/75111.md) (community post): "navigate directly from the Business Central admin center to the Power Platform admin center"
 - [Dynamics 365 Business Central: Database exports are now significantly faster and more reliable](../../../posts/yzhums-com/75370.md) (community post): "Database exports are now significantly faster and more reliable with failure rates below 1%"
 - [Business Central 2026 release wave 2 (BC29): Cancelling a scheduled PTE update install (Next Major/Next Minor) in admin center](../../../posts/yzhums-com/76546.md) (community post): "a PTE install scheduled from the Business Central admin center"
-- [The Early Access Preview for Dynamics 365 Business Central 2027 release wave 1 (BC30) is available](../../../posts/yzhums-com/76863.md) (community post): "Sandboxes can be created in US, DE, or GB regions from the Business Central admin center"
 - [Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)](../../../posts/yzhums-com/77813.md) (community post): "Business Central Admin Center Environments page now includes filtering options for name, application family, type, and state"
 - [Upgrade Business Central Sandbox to Preview Version](../../../videos/_6bYqpKzL8s.md) (video): "sandbox upgrade; preview environment; environment management; admin center"
 - [Introducing: PTEs in Admin Center (2025 release wave 1)](../../../videos/_nmA6xJXKiY.md) (video): "PTEs visible in Admin Center; Uninstall Apps from Admin Center"

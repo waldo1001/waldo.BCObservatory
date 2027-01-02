@@ -12,7 +12,7 @@ review:
   at: "2026-12-04T01:08:30.434Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -471,7 +471,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central Online Wait Statistics in Telemetry: the AI boost](../../../posts/duiliotacconi-com/1925.md) (community post): "Wait Statistics in Dynamics 365 Business Central Online provides telemetry data"
 - [Use sqlServerSessionId to spot on blocking sessions in Dynamics 365 Business Central 2026 Wave 1](../../../posts/duiliotacconi-com/2074.md) (community post): "sqlServerSessionId to Long Running Queries telemetry"
 - [Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta](../../../posts/thinkaboutit-be/8428.md) (community post): "From the admin center Operations log, save the full error, the operation ID"
-- [BC Telemetry Buddy – 84 commits later..](../../../posts/waldo-be/318423.md) (community post): "production-ready tool for analyzing Business Central telemetry"
+- [BC Telemetry Buddy – 84 commits later..](../../../posts/waldo-be/318423.md) (community post): "evolved from a proof of concept to a production-ready tool"
 - [I built the tool .. but forgot the skill..](../../../posts/waldo-be/318571.md) (community post): "Building effective AI tools for telemetry analysis requires more than access to data"
 - [Dynamics 365 Business Central: How to easily check who created an environment, company and record and when](../../../posts/yzhums-com/63913.md) (community post): "Tracking who created environments, companies, and records in Business Central can be done through audit fields"
 - [What's New: Telemetry (2023 release wave 2)](../../../videos/7rIHz0zrgWU.md) (video): "telemetry; performance analysis; ai insights; error troubleshooting"

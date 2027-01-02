@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:41.768Z"
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -312,7 +312,6 @@ links:
   posts:
     - post/aardvarklabs-blog/2523
     - post/yzhums-com/66714
-    - post/yzhums-com/69067
     - post/yzhums-com/75960
   guidelines: []
 learn_toc_path:
@@ -326,7 +325,7 @@ coverage:
   learn: 30
   code: 65
   video: 3
-  blog: 4
+  blog: 3
   guideline: 0
 bc_forms:
   - 1
@@ -496,7 +495,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Step-by-Step Guide to Page Customizations for Business Central in AL](../../../posts/aardvarklabs-blog/2523.md) (community post): "Page customizations in Business Central allow developers to tailor page layouts to specific user profiles"
 - [Dynamics 365 Business Central: How to add custom pages, reports, and queries to Role Explorer (Customizing Role Explorer)](../../../posts/yzhums-com/66714.md) (community post): "Enabling 'Show in Role Explorer' on a profile makes its role center content visible"
-- [Dynamics 365 Business Central Blog Series: Customize the Role Center](../../../posts/yzhums-com/69067.md) (community post): "AL Role Center customization, the error caused by OnAction triggers"
 - [Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)](../../../posts/yzhums-com/75960.md) (community post): "clear all customized pages for a Business Central profile"
 - [What's new: Add existing table fields to pages (2023 release wave 2)](../../../videos/iHgaNJucyvI.md) (video): "Add existing table fields to pages; role customization; personalization; page design"
 - [Guidelines for Using the Welcome Banner](../../../videos/KQRT25igPTk.md) (video): "Welcome banner; User checklist; Evaluation and trial checklist"

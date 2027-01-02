@@ -12,7 +12,7 @@ review:
   at: "2026-12-30T09:04:03.841Z"
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -156,6 +156,11 @@ links:
     - post/freddysblog/https-freddysblog-com-2026-11-07-directions-emea-2026--4bd603011b
     - post/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d
     - post/jeremyvyska-com/https-jeremyvyska-com-2025-08-18-from-ai-skeptic-to-believer-in-5-days--f2ff9c874f
+    - post/thinkaboutit-be/7402
+    - post/thinkaboutit-be/7414
+    - post/thinkaboutit-be/7486
+    - post/thinkaboutit-be/7660
+    - post/thinkaboutit-be/8185
     - post/vjeko-com/https-vjeko-com-2026-05-28-the-lump-of-labour-fallacy-fallacy--f782761543
   guidelines: []
 learn_toc_path:
@@ -167,7 +172,7 @@ coverage:
   learn: 15
   code: 0
   video: 6
-  blog: 5
+  blog: 10
   guideline: 0
 bc_forms: []
 member_hash: dee924cf32bbd2c6aa7b572757816fe90f49498e6b1bee66071818cee41bd7e1
@@ -225,6 +230,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Directions EMEA 2026 Reflections](../../posts/freddysblog/https-freddysblog-com-2026-11-07-directions-emea-2026--4bd603011b.md) (community post): "developers stay responsible for AI-written AL and need ways to verify it"
 - [Can an AI model be brainwashed?](../../posts/freddysblog/https-freddysblog-com-2026-11-24-can-an-ai-model-be-brainwashed--613cab9c3d.md) (community post): "AI models can be manipulated through training data or fine-tuning to exhibit hidden behaviors or biased outputs"
 - [From AI Skeptic to Believer in 90 Days](../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-08-18-from-ai-skeptic-to-believer-in-5-days--f2ff9c874f.md) (community post): "AI as teammate mindset - delegating contextual business problems with constraints"
+- [A Practical Mental Model for Using GitHub Copilot in AL Development](../../posts/thinkaboutit-be/7402.md) (community post): "intent and architecture upfront before asking Copilot to implement"
+- [Looking Back at 2025: What This Year Taught Me](../../posts/thinkaboutit-be/7414.md) (community post): "AI is most effective when guided, constrained, and reviewed rather than used without deliberate thought"
+- [Do You Really Need Plan Mode If You Already Use Agents Well?](../../posts/thinkaboutit-be/7486.md) (community post): "Plan mode's primary value is friction reduction and serving as a guardrail"
+- [Where GitHub Copilot Actually Saves Time in AL Projects](../../posts/thinkaboutit-be/7660.md) (community post): "Generated code is structurally correct but occasionally contains syntax errors requiring developer verification"
+- [Choosing a Language Model for AL Development in VS Code](../../posts/thinkaboutit-be/8185.md) (community post): "must validate model suggestions against actual BC symbols"
 - [The lump of labour fallacy fallacy](../../posts/vjeko-com/https-vjeko-com-2026-05-28-the-lump-of-labour-fallacy-fallacy--f782761543.md) (community post): "automation; artificial intelligence; employment; software development; agents"
 - [Business Central Under the Hood episode 4: How we built Copilot Chat in Business Central](../../videos/06vgkq2EXmA.md) (video): "jailbreak prevention; harmful input detection; llm evaluation"
 - [What's New: Item Substitution with Copilot (2024 release wave 2)](../../videos/bCIcq1zESKk.md) (video): "responsible ai; llm; embedding; product information"

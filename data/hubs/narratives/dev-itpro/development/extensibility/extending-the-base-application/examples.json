@@ -21,5 +21,18 @@
     "model": "claude-sonnet-5-5",
     "cached": false,
     "cost_usd": 0.023379999999999998
+  },
+  "review": {
+    "state": "reviewed",
+    "by": "opus",
+    "at": "2027-01-02T00:33:06.421Z",
+    "verdict": "approve",
+    "issues": [
+      "The overview says each page names the objects, interfaces, codeunits or events to use. The templates page summary doesn't name specific objects, so this slightly overgeneralizes.",
+      "'The pages are independent' is an inference from the structure. No source summary says it, but it is harmless.",
+      "'Several pages tie a capability to a specific release' is loose. Only the exchange rate adjustment page clearly ties a capability to a release (2023 release wave 2). The other versions are just mentions."
+    ],
+    "input_hash": "3f5521b316c253f6ca9e83542584fe1c8e93b9f5fdd9bd51e1b32c4838c0b583",
+    "cost_usd": 0.053784
   }
 }

@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: 3ee08ce36ed002f91ed98ef858f5a1924674bfb16cf4f0159250341b35e40911
@@ -87,6 +87,7 @@ links:
     - post/sshadows-dk/https-sshadows-dk-blog-centralgauge-benchmark-update--5f5ba99f0c
     - post/stefanmaron-com/https-stefanmaron-com-posts-introducing-alcops--dd54d0b34f
     - post/vondervoort-be/24
+    - post/yzhums-com/76053
   guidelines: []
   changes:
     - change/al-go/2323
@@ -125,7 +126,7 @@ coverage:
   learn: 7
   code: 0
   video: 1
-  blog: 4
+  blog: 5
   guideline: 0
 bc_forms: []
 member_hash: 3ee08ce36ed002f91ed98ef858f5a1924674bfb16cf4f0159250341b35e40911
@@ -180,7 +181,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [BC Code Intelligence: Your New VS Code AI Development Partner](../../../../posts/jeremyvyska-com/https-jeremyvyska-com-2025-09-22-bc-code-intelligence-launch-announcement--0dbc276122.md) (community post): "code quality; performance optimization; security; testing; alguidelines"
 - [CentralGauge Benchmark Update: Why the Numbers Changed](../../../../posts/sshadows-dk/https-sshadows-dk-blog-centralgauge-benchmark-update--5f5ba99f0c.md) (community post): "AL code generation; benchmark; llm evaluation; code extraction"
 - [Introducing ALCops — LinterCop's Next Chapter](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-introducing-alcops--dd54d0b34f.md) (community post): "splits code analysis into six domain-specific analyzers"
-- [Rethinking LinterCop: Preparing for the Next Chapter](../../../../posts/vondervoort-be/24.md) (community post): "code analyzer for AL, faces architectural limitations that require fundamental redesign"
+- [Rethinking LinterCop: Preparing for the Next Chapter](../../../../posts/vondervoort-be/24.md) (community post): "LinterCop, a code analyzer for AL, faces architectural limitations"
+- [Business Central 2026 release wave 2 (BC29): Detect tables approaching SQL column limits (New warning)](../../../../posts/yzhums-com/76053.md) (community post): "New compiler warnings flag tables and table extensions that declare a large number"
 - [What’s New: Data Search Improvements (For Developers) (2024 release wave 2)](../../../../videos/lH2Z4xfdhmY.md) (video): "al development; set filter method; double and operator"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

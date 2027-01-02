@@ -7,12 +7,12 @@ tier: official
 language: en
 system: reporting
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2027-01-02T00:33:05.867Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -123,6 +123,7 @@ links:
     - video/2N2NhNH7dsk
   posts:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-58-spotting-report-with-savevalues--5715116553
+    - post/thinkaboutit-be/7117
   guidelines: []
 learn_toc_path:
   - Analytics, business intelligence, and reporting
@@ -136,7 +137,7 @@ coverage:
   learn: 12
   code: 7
   video: 1
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 9650
@@ -154,7 +155,7 @@ narrative: generated
 
 > Developing Business Central reports: report objects with datasets and layouts (Word, Excel, RDLC, external). It answers questions about building and designing report layouts, setting which layout a report uses, themes, header/footer layouts, fonts, and dataset and AL performance.
 
-Path: [Analytics, business intelligence, and reporting](../analytics-business-intelligence-and-repo.md) > Develop reports · tier official · system reporting · narrative **unreviewed** (model text not yet checked)
+Path: [Analytics, business intelligence, and reporting](../analytics-business-intelligence-and-repo.md) > Develop reports · tier official · system reporting · narrative reviewed (checked by Opus)
 
 ## Overview
 
@@ -189,6 +190,7 @@ Start with the overview page to understand the layout types and how datasets rel
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [BC Friday Tips #58 Spotting Report with SaveValues](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-58-spotting-report-with-savevalues--5715116553.md) (community post): "The SaveValues property in Business Central reports remembers user-selected options on the request page"
+- [Business Central 2025 Wave 2: Are We Losing Sight of What Matters?](../../../posts/thinkaboutit-be/7117.md) (community post): "Wave 2 2025 includes incremental improvements like cancel build in VS Code, enhanced financial reporting"
 - [What's new in reporting: Layout Management and Report Inbox API's (2026 release wave 2)](../../../videos/2N2NhNH7dsk.md) (video): "Layout management; layout status; report layouts; report inbox"
 
 ## Business Central pages and reports

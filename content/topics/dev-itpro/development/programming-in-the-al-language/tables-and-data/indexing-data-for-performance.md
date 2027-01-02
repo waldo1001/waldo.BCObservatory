@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -107,6 +107,7 @@ links:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-483274250682537951--01a78739b7
     - post/nataliekarolak-com/3995
     - post/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97
+    - post/yzhums-com/74921
   guidelines: []
   changes:
     - change/bcapps/13952
@@ -126,7 +127,7 @@ coverage:
   learn: 9
   code: 0
   video: 3
-  blog: 5
+  blog: 6
   guideline: 0
 bc_forms: []
 member_hash: 35d16713950930e7d6df2a51e27b0d618b69b36f632ac1361932d9d0e629cddb
@@ -184,6 +185,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [BC 29 lets a single index span base table and table extension fields](../../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-483274250682537951--01a78739b7.md) (community post): "table extension keys to span both base table and extension fields in a single index"
 - [Docs: What’s new in BC 28 for developers](../../../../../posts/nataliekarolak-com/3995.md) (community post): "improved database index management"
 - [Planning Table Indexes for the Best Performance](../../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-planning-table-indexes-bc-performance--d30e727e97.md) (community post): "table indexes in Business Central: clustered and non-clustered indexes, covering indexes"
+- [Dynamics 365 Business Central: Configure text search language for multilingual environments (Text Search Language Optimizer)](../../../../../posts/yzhums-com/74921.md) (community post): "Text search language optimization improves search result relevance when data is primarily in one language"
 - [Microsoft presents: Index management](../../../../../videos/1x3QyBX3swg.md) (video): "index management; sql server indexes; storage optimization; index usage statistics"
 - [Business Central: Turn SIFT Indexes on or Off](../../../../../videos/bVPFIhkvZEA.md) (video): "Turn SIFT Indexes on or off from Business Central client"
 - [What’s New: Data Search Improvements (For Developers) (2024 release wave 2)](../../../../../videos/lH2Z4xfdhmY.md) (video): "Modern search; full-text search; optimized for text search property"

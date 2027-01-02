@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -66,6 +66,8 @@ links:
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7706250162700204847--ff7a1d395b
     - post/nataliekarolak-com/3910
+    - post/yzhums-com/67809
+    - post/yzhums-com/71894
   guidelines: []
   changes:
     - change/bcapps/10341
@@ -89,7 +91,7 @@ coverage:
   learn: 5
   code: 0
   video: 0
-  blog: 2
+  blog: 4
   guideline: 0
 bc_forms: []
 member_hash: 4d474caeded31ac5afc7d7c82e64c4359ea65d4a650817182d41771c8d0731c4
@@ -143,5 +145,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#326 Isolate the version-check defect in the upgrade example](../../../../changes/bcquality/326.md) (code change): "version-check defect in the upgrade example dispatching from OnUpgradePerCompany"
 - [NAV to Business Central: What Actually Moves, and What Needs to Change?](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-7706250162700204847--ff7a1d395b.md) (community post): "customizations must be converted to AL extensions installed on both on-premises"
 - [DataTransfer type causing runtime errors](../../../../posts/nataliekarolak-com/3910.md) (community post): "DataTransfer type speeds up AL upgrade code, but two cases fail at runtime"
+- [Business Central 2025 wave 2 (BC27): UpdateAuditFields Method on DataTransfer is now in Cloud scope](../../../../posts/yzhums-com/67809.md) (community post): "DataTransfer is a language construct for fast upgrade code that moves or copies field data between tables"
+- [Business Central 2026 release wave 1 (BC28): New Method for DataTransfer data type (AddDestinationFilter Method)](../../../../posts/yzhums-com/71894.md) (community post): "AddDestinationFilter method allows filtering the destination table during bulk data transfers, complementing the existing AddSourceFilter method."
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

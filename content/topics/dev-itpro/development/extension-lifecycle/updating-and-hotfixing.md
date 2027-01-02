@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -76,7 +76,6 @@ links:
   videos: []
   posts:
     - post/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4170283845656390088--fa392893b1
-    - post/yzhums-com/67809
   guidelines: []
   changes:
     - change/al-go/2327
@@ -94,7 +93,7 @@ coverage:
   learn: 6
   code: 0
   video: 0
-  blog: 2
+  blog: 1
   guideline: 0
 bc_forms: []
 member_hash: f3e7286da03b9ac244c0a2da0047e0e967fb5517a08c592a5e38bde95aa4b2a9
@@ -145,6 +144,5 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#14616 [MCP] Repair orphaned configuration tools during upgrade](../../../../changes/bcapps/14616.md) (code change): "Repair orphaned configuration tools during upgrade"
 - [#210 knowledge(upgrade): upgrade code must not use ChangeCompany](../../../../changes/bcquality/210.md) (code change): "upgrade code must not use ChangeCompany. New quality rule and knowledge article prevent upgrade code from using ChangeCompany"
 - [Extension Management Gets Two Practical Upgrades in Business Central](../../../../posts/mohana-blog/tag-blogger-com-1999-blog-1492436440038408053-post-4170283845656390088--fa392893b1.md) (community post): "application hotfixes now appear as available updates in the Admin Center"
-- [Business Central 2025 wave 2 (BC27): UpdateAuditFields Method on DataTransfer is now in Cloud scope](../../../../posts/yzhums-com/67809.md) (community post): "UpdateAuditFields method on DataTransfer was previously OnPrem-only, now available in Cloud scope"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

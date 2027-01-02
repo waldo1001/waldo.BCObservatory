@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts: {}
   input_hash: d4267e15f9f94d7855fa46b178b2b257bd0a228598657f0f87aa90b3a2357688
@@ -364,8 +364,9 @@ links:
     - post/yzhums-com/68082
     - post/yzhums-com/68433
     - post/yzhums-com/68755
+    - post/yzhums-com/70129
+    - post/yzhums-com/70630
     - post/yzhums-com/74473
-    - post/yzhums-com/75853
   guidelines: []
   changes:
     - change/bcapps/9045
@@ -381,7 +382,7 @@ coverage:
   learn: 46
   code: 0
   video: 0
-  blog: 14
+  blog: 15
   guideline: 0
 bc_forms: []
 member_hash: d4267e15f9f94d7855fa46b178b2b257bd0a228598657f0f87aa90b3a2357688
@@ -460,7 +461,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central 2025 wave 2 (BC27): TextConst Data Type now have manipulation methods (Contains, ToUpper, Replace, etc.)](../../../../../posts/yzhums-com/68082.md) (community post): "TextConst data type now supports 20+ string manipulation methods for operations on text constants"
 - [Business Central 2025 wave 2 (BC27): Create a new sequential unique GUID (Guid.CreateSequentialGuid Method)](../../../../../posts/yzhums-com/68433.md) (community post): "Guid.CreateSequentialGuid method which generates sequential unique GUIDs"
 - [Dynamics 365 Business Central: How to add or subtract hours from a DateTime field](../../../../../posts/yzhums-com/68755.md) (community post): "Adding or subtracting hours from DateTime fields in Business Central"
+- [Dynamics 365 Business Central: How to check if the time zone supports daylight saving time (DST) via AL](../../../../../posts/yzhums-com/70129.md) (community post): "demonstrates using the TimeZoneSupportsDaylightSavingTime method from codeunit 8720"
+- [Dynamics 365 Business Central: A universal method to check if a Field has a value in AL](../../../../../posts/yzhums-com/70630.md) (community post): "provides the HasValue procedure in codeunit 423 Change Log Management as a standard method for checking field values."
 - [Dynamics 365 Business Central: Formatting Boolean Values (Yes/No, true/false, and 1/0)](../../../../../posts/yzhums-com/74473.md) (community post): "Boolean fields in Business Central display as checkboxes by default"
-- [Business Central 2026 release wave 2 (BC29): Access application links (Help, EULA, PrivacyStatement, and ContextSensitiveHelpUrl) through ModuleInfo – New properties on ModuleInfo](../../../../../posts/yzhums-com/75853.md) (community post): "BC29 adds Help, EULA, PrivacyStatement and ContextSensitiveHelpUrl properties to the ModuleInfo data type"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

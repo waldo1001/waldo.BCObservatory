@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T21:13:11.962Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -89,13 +89,14 @@ links:
     - post/duiliotacconi-com/2201
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3697577773817687094--e070102696
     - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-55-captionclass--dc79ed3961
-    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-71-blankzero-property--af92693663
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-78-initvalue-property--a9c6523eb4
     - post/yzhums-com/22035
     - post/yzhums-com/57334
     - post/yzhums-com/63766
     - post/yzhums-com/67560
+    - post/yzhums-com/67761
     - post/yzhums-com/68658
+    - post/yzhums-com/75873
     - post/yzhums-com/76388
   guidelines: []
   changes:
@@ -121,7 +122,7 @@ coverage:
   learn: 7
   code: 0
   video: 3
-  blog: 11
+  blog: 12
   guideline: 0
 bc_forms: []
 member_hash: f4fef1b2446c586c258d687af1fd453a03d9d093168b44db9f072869a19e2480
@@ -180,13 +181,14 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Debunking Myths related to Table Structure in Dynamics 365 Business Central 2026 Wave 2](../../../../../posts/duiliotacconi-com/2201.md) (community post): "field count limits (1018 fields), SQL Server 8KB record size constraints"
 - [How to Migrate Business Central Table Fields from Integer to BigInteger.](../../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3697577773817687094--e070102696.md) (community post): "migrate table fields from Integer to BigInteger without data loss during upgrades"
 - [BC Friday Tips #55 CaptionClass](../../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-55-captionclass--dc79ed3961.md) (community post): "CaptionClass property enables dynamic captions that adapt based on data"
-- [BC Friday Tips #71 BlankZero Property](../../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-71-blankzero-property--af92693663.md) (community post): "The BlankZero property on numeric fields can be set to true"
 - [BC Friday Tips #78 InitValue Property](../../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-78-initvalue-property--a9c6523eb4.md) (community post): "The InitValue property sets a default value for new table fields"
 - [Dynamics 365 Business Central: Do users really need permissions for Temporary Tables? (Permissions and temporary tables)](../../../../../posts/yzhums-com/22035.md) (community post): "Setting SourceTableTemporary property to true on a page allows users without Table Data"
 - [Dynamics 365 Business Central: Why are the newly added fields in drop-down not displayed? (e.g., adding item Search Description to DropDown fieldgroup)](../../../../../posts/yzhums-com/57334.md) (community post): "Field groups define which fields appear in drop-down controls"
 - [Dynamics 365 Business Central Blog Series: TableRelation](../../../../../posts/yzhums-com/63766.md) (community post): "TableRelation, Enum/Option, Lookup and AssistEdit differ in the page UI"
 - [Business Central 2025 wave 2 (BC27): New values (AsReadOnly & AsReadWrite) for the AllowInCustomizations property](../../../../../posts/yzhums-com/67560.md) (community post): "AllowInCustomizations property to give AL developers finer control"
+- [Business Central 2025 wave 2 (BC27): ‘Concealed’ text field type for sensitive data (New field-level property: MaskType)](../../../../../posts/yzhums-com/67761.md) (community post): "MaskType is a new enum property with values None (default) and Concealed that hides field values"
 - [Dynamics 365 Business Central: How to set the minimum and maximum numeric values ​​for a field](../../../../../posts/yzhums-com/68658.md) (community post): "MinValue and MaxValue properties on table or page fields"
+- [Business Central 2026 release wave 2 (BC29): Developers can define indexes that span fields from a base table and its ...](../../../../../posts/yzhums-com/75873.md) (community post): "developers to define database indexes that span fields from both base tables"
 - [Business Central 2026 release wave 2 (BC29): Migrate table fields from Integer to BigInteger (Support for BigInteger field migration)](../../../../../posts/yzhums-com/76388.md) (community post): "migrating table fields from Integer to BigInteger data types with compiler warnings"
 - [Creating TableExtensions in BC29 like we're back in NAV (But Business Central)](../../../../../videos/PZVTTem-nZw.md) (video): "table extensions; cross-app keys; sql performance; extension storage"
 - [Business Central 29.0: Major Change to Table Extensions & SQL.](../../../../../videos/qABlX4AL3GM.md) (video): "table extensions; sql storage model; database performance; unified table storage"

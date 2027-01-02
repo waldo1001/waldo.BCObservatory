@@ -12,7 +12,7 @@ review:
   at: "2026-12-14T00:44:19.733Z"
   flags: []
 generated:
-  at: "2026-12-19T01:06:39.737Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -327,7 +327,6 @@ links:
     - video/QGIr_XPp8lk
   posts:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-75-dynamics-bc-excel-reports--cd3c716212
-    - post/yzhums-com/53887
   guidelines: []
   changes:
     - change/bcapps/10058
@@ -351,7 +350,7 @@ coverage:
   learn: 42
   code: 9
   video: 1
-  blog: 2
+  blog: 1
   guideline: 0
 bc_forms:
   - 4500
@@ -417,7 +416,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#8634 [MCP] Register MCP server as a Copilot capability](../../../changes/bcapps/8634.md) (code change): "MCP server is now registered as a Copilot capability"
 - [#9272 Fix duplicate in-transit location in localized Contoso demo data](../../../changes/bcapps/9272.md) (code change): "Replaced the warehousing module's independent in-transit location definition"
 - [BC Friday Tips #75 Dynamics BC Excel Reports](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-75-dynamics-bc-excel-reports--cd3c716212.md) (community post): "Excel Reports objects in Business Central belong to the Dynamics BC Excel Reports extension"
-- [Dynamics 365 Business Central: How to quickly check whether the table is a system table in AL](../../../posts/yzhums-com/53887.md) (community post): "how to check if a table is a system table using the IsSystemTable procedure"
 - [What's New: Extending E-Documents with New Interface (2025 release wave 1)](../../../videos/QGIr_XPp8lk.md) (video): "I document sender interface; I document response handler interface; I document receiver interface"
 
 ## Business Central pages and reports

@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:28:14.151Z"
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -57,6 +57,8 @@ links:
     - post/freddysblog/https-freddysblog-com-2026-08-06-accessing-fkh-containers-using-a-terminal--97f2673eb6
     - post/freddysblog/https-freddysblog-com-2026-08-13-the-fkh-web-client--508665c781
     - post/olofsimren-com/3653
+    - post/stefanmaron-com/https-stefanmaron-com-posts-bcdb-read-business-central-backups-without-sql-server--d242a45ab1
+    - post/vjeko-com/https-vjeko-com-2025-12-15-ninja-v3-is-live-where-we-are-and-what-comes-next--072b649d73
     - post/waldo-be/318581
     - post/wingate365-com/https-blog-wingate365-com-2026-04-trying-out-github-copilot-agent-for-html--9cac8e5838
   guidelines: []
@@ -74,7 +76,7 @@ coverage:
   learn: 3
   code: 0
   video: 0
-  blog: 8
+  blog: 10
   guideline: 0
 bc_forms: []
 member_hash: 65eebd9af81fd595dc18bdf793e4c9ef9821938e8715db9823a8cfbad8615fa7
@@ -124,6 +126,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Accessing Fkh containers using a terminal](../../../../posts/freddysblog/https-freddysblog-com-2026-08-06-accessing-fkh-containers-using-a-terminal--97f2673eb6.md) (community post): "Fkh provides secure, just-in-time terminal access to Business Central containers"
 - [The Fkh Web Client](../../../../posts/freddysblog/https-freddysblog-com-2026-08-13-the-fkh-web-client--508665c781.md) (community post): "web-based interface that allows developers to manage Kubernetes containers"
 - [Business Central Configuration Audit using Vibe Coding](../../../../posts/olofsimren-com/3653.md) (community post): "AI agent generated over 5400 lines of code in basic structures"
+- [Introducing bcdb: Read a Business Central Backup Without SQL Server](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-bcdb-read-business-central-backups-without-sql-server--d242a45ab1.md) (community post): "bcdb is a tool that reads SQL Server backup files"
+- [Ninja v3 Is Live — Where We Are and What Comes Next](../../../../posts/vjeko-com/https-vjeko-com-2025-12-15-ninja-v3-is-live-where-we-are-and-what-comes-next--072b649d73.md) (community post): "AL Object ID Ninja v3 backend and VS Code extension"
 - [BC Telemetry Buddy .. now with (community) knowledge](../../../../posts/waldo-be/318581.md) (community post): "BC Telemetry Buddy now includes a two-layer knowledge base that shares telemetry troubleshooting patterns"
 - [Trying out GitHub Copilot Agent for a Functional Task?](../../../../posts/wingate365-com/https-blog-wingate365-com-2026-04-trying-out-github-copilot-agent-for-html--9cac8e5838.md) (community post): "GitHub Copilot Agent can validate large numbers of CSV schema files"
 

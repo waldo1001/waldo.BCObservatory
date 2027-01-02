@@ -25,7 +25,7 @@ review:
   at: "2026-10-07T22:57:33.406Z"
   flags: []
 generated:
-  at: "2027-01-01T00:43:54.257Z"
+  at: "2027-01-02T00:30:42.611Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -247,7 +247,6 @@ links:
   objects:
     - object/page/21
   features:
-    - feature/573328
     - feature/573384
     - feature/578068
   topics: []
@@ -538,12 +537,10 @@ features:
     verified: false
     status_source: video
   - name: Word-Based Report Customization Add-on
-    status: ga
+    status: unclear
     t: 2251
     verified: false
-    status_source: roadmap
-    roadmap_ids:
-      - "573328"
+    status_source: video
   - name: Iterative Inventory Cost Adjustments
     status: unclear
     t: 2343
@@ -835,7 +832,7 @@ It then goes through application features (Copilot autofill and summarize, susta
 | Unified Extensions Management in Admin Center | status not stated, demoed | [34:10](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2050s) |  |
 | Tenant Discovery Endpoint | status not stated, demoed | [35:07](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2107s) |  |
 | Customer-Managed Encryption Keys | status not stated | [36:55](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2215s) |  |
-| Word-Based Report Customization Add-on | generally available (roadmap [Design document reports with the updated Word add-in](../features/573328.md)), demoed | [37:31](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2251s) |  |
+| Word-Based Report Customization Add-on | status not stated, demoed | [37:31](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2251s) |  |
 | Iterative Inventory Cost Adjustments | status not stated | [39:03](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2343s) |  |
 | Cost Adjustment Self-Diagnostics and Insights | status not stated | [40:23](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2423s) |  |
 | Moving Fields and Tables Between Extensions | status not stated | [40:53](https://www.youtube.com/watch?v=_JkZCp64jNw&t=2453s) |  |

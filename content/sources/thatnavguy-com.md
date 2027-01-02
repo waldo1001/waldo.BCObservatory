@@ -2,7 +2,7 @@
 id: source/thatnavguy-com
 type: source
 title: That NAV Guy
-summary: "That NAV Guy (Teddy Herryanto, MVP): 78 posts in the knowledge base, 2025-04-11 to 2026-12-23, mostly about development, administration, platform."
+summary: "That NAV Guy (Teddy Herryanto, MVP): 79 posts in the knowledge base, 2025-04-11 to 2027-01-01, mostly about development, administration, platform."
 tier: community
 language: en
 tags:
@@ -13,10 +13,10 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-24T00:12:12.002Z"
+  at: "2027-01-02T00:11:22.130Z"
   pipeline: 0.2.0
   prompts: {}
-  input_hash: 2d1f29a7c92c89744faf40d324e0c611f74cca74ba6ead039429cb085f6855cf
+  input_hash: db6c3a0438ccf206fce6f2e995c4152a0fa81a6e082cc85dde077fd6a9705bb7
 evidence:
   - kind: blog
     url: https://thatnavguy.com
@@ -111,6 +111,7 @@ links:
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-88-extract-apps-from-docker-container--81ac3df1ac
     - post/thatnavguy-com/https-thatnavguy-com-blog-2026-finding-mistakes-is-how-you-learn-ai--b9d0d3ec19
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2027-2026-a-year-of-wonder--089e0a927b
   guidelines: []
 source_id: thatnavguy-com
 kind: blog
@@ -118,7 +119,7 @@ url: https://thatnavguy.com
 author: Teddy Herryanto
 mvp: true
 full_text: false
-item_count: 78
+item_count: 79
 footprint:
   systems:
     - id: development
@@ -181,12 +182,12 @@ footprint:
       weight: 1
   features: []
 first_item: "2025-04-11"
-last_item: "2026-12-23"
+last_item: "2027-01-01"
 ---
 
 # That NAV Guy
 
-> That NAV Guy (Teddy Herryanto, MVP): 78 posts in the knowledge base, 2025-04-11 to 2026-12-23, mostly about development, administration, platform.
+> That NAV Guy (Teddy Herryanto, MVP): 79 posts in the knowledge base, 2025-04-11 to 2027-01-01, mostly about development, administration, platform.
 
 [https://thatnavguy.com](https://thatnavguy.com) · blog · tier community
 
@@ -218,9 +219,11 @@ Items per quarter, oldest first:
 - 2026-Q2: *********** 11
 - 2026-Q3: ********** 10
 - 2026-Q4: ********* 9
+- 2027-Q1: * 1
 
 ## Most recent
 
+- [Finding Wonder in Ordinary Things](../posts/thatnavguy-com/https-thatnavguy-com-blog-2027-2026-a-year-of-wonder--089e0a927b.md) (2027-01-01)
 - [Finding the Mistakes Is How You Learn AI](../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-finding-mistakes-is-how-you-learn-ai--b9d0d3ec19.md) (2026-12-23)
 - [BC Friday Tips #88 Extract Apps from a Docker Container](../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-88-extract-apps-from-docker-container--81ac3df1ac.md) (2026-11-13)
 - [BC Friday Tips #87 Check for Microsoft Apps on AppSource](../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-87-check-for-microsoft-apps-on-appsource--f7b48b4e88.md) (2026-11-06)
@@ -240,6 +243,5 @@ Items per quarter, oldest first:
 - [BC Friday Tips #77 TestField Show Record Action](../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-77-testfield-show-record-action--16034e644a.md) (2026-07-31)
 - [BC Friday Tips #76 Barcode Fonts in RDL Reports](../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-76-barcode-fonts-in-rdl--2785e5dd8e.md) (2026-07-24)
 - [BC Friday Tips #75 Dynamics BC Excel Reports](../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-75-dynamics-bc-excel-reports--cd3c716212.md) (2026-07-17)
-- [BC Friday Tips #74 Copy Document and Custom Field](../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-74-copy-document--70de705561.md) (2026-06-26)
 
 Source: posts of this source in BC Observatory, derived pages only (CONTENT-NOTICE.md).

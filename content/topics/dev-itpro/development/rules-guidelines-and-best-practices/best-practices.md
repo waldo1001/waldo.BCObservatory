@@ -12,7 +12,7 @@ review:
   at: "2026-12-29T01:10:15.717Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -150,6 +150,7 @@ links:
     - post/nataliekarolak-com/4271
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3697577773817687094--e070102696
     - post/stefanmaron-com/https-stefanmaron-com-posts-introducing-the-no-shortcuts-series-the-100-correct-way-to-develop-for-b--ea07ff0b07
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-implement-bcquality-agentic-workflow-business-central--a50c85b96a
     - post/yzhums-com/75344
   guidelines: []
   changes:
@@ -180,7 +181,7 @@ coverage:
   learn: 16
   code: 0
   video: 0
-  blog: 5
+  blog: 6
   guideline: 0
 bc_forms: []
 member_hash: d54dbc1a2d56ac92cf9e30a1282d4f9552789eb1ca150bc791a53e6f6698fc2e
@@ -243,6 +244,7 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Get the new BCQuality plugin for VS Code!](../../../../posts/nataliekarolak-com/4271.md) (community post): "helps AI agents and AL developers generate better code for Business Central"
 - [How to Migrate Business Central Table Fields from Integer to BigInteger.](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-3697577773817687094--e070102696.md) (community post): "compiler warns when a BigInteger field is narrowed to Integer"
 - [Introducing the “No Shortcuts” Series: The 100% Correct Way to Develop for Business Central](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-introducing-the-no-shortcuts-series-the-100-correct-way-to-develop-for-b--ea07ff0b07.md) (community post): "best practices for Business Central AL development that prioritizes maintainability"
+- [How to implement Microsoft BCQuality in your GitHub Pull Request](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-implement-bcquality-agentic-workflow-business-central--a50c85b96a.md) (community post): "BCQuality is a reference library covering AL code quality best practices"
 - [Dynamics 365 Business Central: Suggested Abbreviations](../../../../posts/yzhums-com/75344.md) (community post): "Gives file-naming abbreviations for AL object types"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -12,7 +12,7 @@ review:
   at: "2026-12-27T00:45:50.687Z"
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -165,6 +165,7 @@ links:
     - post/kine-cz/https-blog-kine-cz-posts-bcdevelopmentserie-02b--0078d7faba
     - post/sshadows-dk/https-sshadows-dk-blog-benchmark-llms-al-code--ced3c15285
     - post/stefanmaron-com/https-stefanmaron-com-posts-al-development-claude-code-multi-agent-workflow--a7e0cfef9c
+    - post/thinkaboutit-be/8132
   guidelines: []
   changes:
     - change/bcapps/11260
@@ -187,7 +188,7 @@ coverage:
   learn: 18
   code: 0
   video: 0
-  blog: 9
+  blog: 10
   guideline: 0
 bc_forms: []
 member_hash: 4979a3896af56c53fabbbd3034128fe2c3944b724b622cdae25f374405683066
@@ -249,5 +250,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Business Central Development Serie - Part 2b: AI for BC Development — The Knowledge Gap That Ships to Production](../../../posts/kine-cz/https-blog-kine-cz-posts-bcdevelopmentserie-02b--0078d7faba.md) (community post): "Developers must validate AI output across architecture, performance, standard processes, testing, security, and localization before production use"
 - [How I Benchmark LLMs on AL Code](../../../posts/sshadows-dk/https-sshadows-dk-blog-benchmark-llms-al-code--ced3c15285.md) (community post): "CentralGauge is an open source benchmark designed to evaluate Large Language Models on AL code generation"
 - [AL Development with Claude Code: A Multi-Agent Workflow](../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-development-claude-code-multi-agent-workflow--a7e0cfef9c.md) (community post): "AL development with Claude Code works best using a multi-agent workflow"
+- [BCQuality: A Shared Quality Bar for AL Code, Built for Agents](../../../posts/thinkaboutit-be/8132.md) (community post): "quality knowledge for AL code designed to guide"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

@@ -12,7 +12,7 @@ review:
   at: "2026-12-24T01:04:45.658Z"
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -286,6 +286,11 @@ links:
     - post/demiliani-com/12123
     - post/demiliani-com/17843
     - post/jeremyvyska-com/1524
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-61-check-appsource-app-update-history--80e649fed7
+    - post/thinkaboutit-be/8037
+    - post/vjeko-com/https-vjeko-com-2026-03-09-al-object-id-ninja-3-2-1-a-lot-has-happened-in-four-days--fb9c8e152a
+    - post/yzhums-com/75746
+    - post/yzhums-com/76103
     - post/yzhums-com/76570
   guidelines: []
   changes:
@@ -313,7 +318,7 @@ coverage:
   learn: 35
   code: 0
   video: 0
-  blog: 5
+  blog: 10
   guideline: 0
 bc_forms:
   - 149000
@@ -385,6 +390,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Dynamics 365 Business Central on-prem: be careful when referencing .NET assemblies across versions.](../../../posts/demiliani-com/12123.md) (community post): "Extensions must be compiled with .NET Standard assemblies when published to service tiers"
 - [Dynamics 365 Business Central: sharing packaged resources between apps in AL.](../../../posts/demiliani-com/17843.md) (community post): "apps can now share packaged resource files with other apps through publicResourceFolders"
 - [Introducing Nubimancy: Where Fantasy Storytelling Meets Real Business Central Development](../../../posts/jeremyvyska-com/1524.md) (community post): "Five hero characters each run businesses showcasing specific BC domains"
+- [BC Friday Tips #61 Check AppSource App Update History](../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-61-check-appsource-app-update-history--80e649fed7.md) (community post): "Check when an AppSource app was last updated before installing"
+- [Quick Tip: Runtime Version and Business Central Version Are Not the Same Thing](../../../posts/thinkaboutit-be/8037.md) (community post): "An extension can only be published to environments whose runtime is the same as or newer than its own"
+- [AL Object ID Ninja 3.2.1: A Lot Has Happened in Four Days](../../../posts/vjeko-com/https-vjeko-com-2026-03-09-al-object-id-ninja-3-2-1-a-lot-has-happened-in-four-days--fb9c8e152a.md) (community post): "App pools now display accurate pool-wide consumption"
+- [Business Central 2026 release wave 2 (BC29): Preview images directly in web client](../../../posts/yzhums-com/75746.md) (community post): "Extensions must opt in by calling File.ViewFromStream"
+- [Business Central 2026 release wave 2 (BC29): Share packaged resources between apps (publicResourceFolders)](../../../posts/yzhums-com/76103.md) (community post): "publicResourceFolders, allowing apps to expose packaged resources to other apps"
 - [Business Central 2026 release wave 2 (BC29): Retained DEV extensions (DEV extensions remain installed during environment update)](../../../posts/yzhums-com/76570.md) (community post): "DEV extensions published from VS Code are no longer uninstalled when an environment is updated"
 
 ## Business Central pages and reports

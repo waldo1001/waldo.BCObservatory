@@ -12,7 +12,7 @@ review:
   at: "2026-10-07T02:26:42.546Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -115,7 +115,7 @@ Both procedures follow the same broad flow: convert the database, publish extens
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
-- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (July, 2025)](../../../../posts/yzhums-com/65710.md) (community post): "cumulative updates for Microsoft Dynamics 365 Business Central across multiple versions"
+- [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (July, 2025)](../../../../posts/yzhums-com/65710.md) (community post): "BC26 CU03 released with platform and application builds for both cloud SaaS and on-premises"
 - [Cumulative Update Summary for Microsoft Dynamics 365 Business Central (March, 2026)](../../../../posts/yzhums-com/71227.md) (community post): "BC28 (2026 release wave 1) is available as public preview for testing"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

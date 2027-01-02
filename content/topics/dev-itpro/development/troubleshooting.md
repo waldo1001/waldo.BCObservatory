@@ -12,7 +12,7 @@ review:
   at: "2026-12-25T00:47:21.345Z"
   flags: []
 generated:
-  at: "2026-12-25T00:47:23.464Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -287,8 +287,7 @@ links:
     - topic/dev-itpro/development/troubleshooting/troubleshooting-guides-tsgs
   localizations: []
   videos: []
-  posts:
-    - post/stefanmaron-com/https-stefanmaron-com-posts-fixing-al-debugger-linux-wayland--13617af244
+  posts: []
   guidelines: []
   changes:
     - change/bcquality/260
@@ -306,7 +305,7 @@ coverage:
   learn: 32
   code: 32
   video: 0
-  blog: 1
+  blog: 0
   guideline: 0
 bc_forms:
   - 119
@@ -387,7 +386,6 @@ Start with the overview page to pick a tool. Use the client pages for quick insp
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
 - [#260 Fix al-knowledge follow-ups and document the skill](../../../changes/bcquality/260.md) (code change): "Updated documentation to include al-knowledge skill in capability lists and troubleshooting guidance"
-- [Fixing AL Language Extension Debugger on Linux with Wayland/Hyprland](../../../posts/stefanmaron-com/https-stefanmaron-com-posts-fixing-al-debugger-linux-wayland--13617af244.md) (community post): "The AL Language Extension debugger fails on Linux with Wayland/Hyprland"
 
 ## Business Central pages and reports
 

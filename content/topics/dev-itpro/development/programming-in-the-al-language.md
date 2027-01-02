@@ -12,7 +12,7 @@ review:
   at: "2026-12-18T01:07:15.824Z"
   flags: []
 generated:
-  at: "2026-12-27T00:45:54.706Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -367,8 +367,11 @@ links:
     - post/aardvarklabs-blog/3120
     - post/nataliekarolak-com/1855
     - post/nataliekarolak-com/4184
+    - post/thinkaboutit-be/7402
+    - post/thinkaboutit-be/7414
+    - post/thinkaboutit-be/7486
+    - post/thinkaboutit-be/7660
     - post/yzhums-com/65768
-    - post/yzhums-com/70129
     - post/yzhums-com/70325
     - post/yzhums-com/77663
   guidelines: []
@@ -403,7 +406,7 @@ coverage:
   learn: 340
   code: 37
   video: 3
-  blog: 7
+  blog: 10
   guideline: 0
 bc_forms:
   - 16
@@ -506,8 +509,11 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Understanding Dimension Set Id in AL for Business Central](../../../posts/aardvarklabs-blog/3120.md) (community post): "AL code must create temporary Dimension Set Entry records, populate them with dimension codes"
 - [Snippet: StrMenu from Enum list](../../../posts/nataliekarolak-com/1855.md) (community post): "AL code snippet that uses StrMenu to let users select from a filtered"
 - [Using Substring to replace CopyStr](../../../posts/nataliekarolak-com/4184.md) (community post): "Using Substring to replace CopyStr for improved code readability"
+- [A Practical Mental Model for Using GitHub Copilot in AL Development](../../../posts/thinkaboutit-be/7402.md) (community post): "mental model for using GitHub Copilot effectively in AL development"
+- [Looking Back at 2025: What This Year Taught Me](../../../posts/thinkaboutit-be/7414.md) (community post): "Intent and choosing the right interaction mode matters more than feature count"
+- [Do You Really Need Plan Mode If You Already Use Agents Well?](../../../posts/thinkaboutit-be/7486.md) (community post): "Plan mode makes intent explicit as a durable artifact"
+- [Where GitHub Copilot Actually Saves Time in AL Projects](../../../posts/thinkaboutit-be/7660.md) (community post): "GitHub Copilot saves time in AL development through deliberate use of Chat, Agent, Ask, and Edit modes"
 - [Dynamics 365 Business Central: A simple Date Formula testing tool](../../../posts/yzhums-com/65768.md) (community post): "Date formulas use letters (C, D, W, M, Q, Y) to represent calendar units and can be combined with numbers"
-- [Dynamics 365 Business Central: How to check if the time zone supports daylight saving time (DST) via AL](../../../posts/yzhums-com/70129.md) (community post): "how to check whether a time zone supports daylight saving time (DST) in Business Central using AL code"
 - [Dynamics 365 Business Central: How to split a string on a fixed character (delimiter or separator) via AL](../../../posts/yzhums-com/70325.md) (community post): "String splitting in AL using the Text.Split method to parse delimited data"
 - [Dynamics 365 Business Central: How to pad a string to a specified length with a character (GetPaddedString)](../../../posts/yzhums-com/77663.md) (community post): "GetPaddedString pads strings by adding a character to reach a target length"
 - [What's New: AL Language (2025 release wave 1)](../../../videos/eUkx_VCcyoU.md) (video): "What's New: AL Language (2025 release wave 1). Topics: al language"

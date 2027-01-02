@@ -12,7 +12,7 @@ review:
   at: "2026-12-11T01:08:02.861Z"
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -324,10 +324,13 @@ links:
     - post/miljan-rs/866
     - post/nataliekarolak-com/3494
     - post/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-9167085598395012736--e9edbb4eee
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-49-page-scripting-and-ai--52c2f18ee7
+    - post/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-71-blankzero-property--af92693663
     - post/yzhums-com/61902
     - post/yzhums-com/63942
     - post/yzhums-com/66037
     - post/yzhums-com/67310
+    - post/yzhums-com/67552
     - post/yzhums-com/68077
     - post/yzhums-com/74975
     - post/yzhums-com/75073
@@ -357,7 +360,7 @@ coverage:
   learn: 69
   code: 0
   video: 0
-  blog: 13
+  blog: 16
   guideline: 0
 bc_forms: []
 member_hash: 4b85c5a961bfa013683b351bf15cdd48537c4ed457c3eb55957b8da3fe6729b7
@@ -422,10 +425,13 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Simple Text Editor for Business Central](../../../../posts/miljan-rs/866.md) (community post): "modal dialog for BLOB field text storage. Minimal design"
 - [How to write good tooltips as a BC developer](../../../../posts/nataliekarolak-com/3494.md) (community post): "write good tooltips as a BC developer"
 - [Business Central ToolTip and ToolTipML Properties Are Now Available on Pages](../../../../posts/sauravdhyani-com/tag-blogger-com-1999-blog-3122193036149030463-post-9167085598395012736--e9edbb4eee.md) (community post): "ToolTip and ToolTipML properties directly on page objects"
+- [BC Friday Tips #49 Page Scripting and AI](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2025-bc-friday-tips-49-page-scripting-and-ai--52c2f18ee7.md) (community post): "Page Scripting records and replays user actions in Business Central"
+- [BC Friday Tips #71 BlankZero Property](../../../../posts/thatnavguy-com/https-thatnavguy-com-blog-2026-bc-friday-tips-71-blankzero-property--af92693663.md) (community post): "BlankZero property controls whether numeric fields display 0 or remain empty"
 - [Dynamics 365 Business Central: Why are customer pictures round and item pictures square?](../../../../posts/yzhums-com/61902.md) (community post): "ExtendedDatatype property set to Person for customer images, which the client renders"
 - [Dynamics 365 Business Central: How to preview Word (.docx) in web client without downloading (No control add-in and APIs)](../../../../posts/yzhums-com/63942.md) (community post): "preview Word (.docx) files in Business Central 2025 without downloading custom preview page"
 - [Dynamics 365 Business Central: Can we edit data directly in FactBox?](../../../../posts/yzhums-com/66037.md) (community post): "FactBoxes cannot be directly edited as they are display-only areas"
 - [Business Central 2025 wave 2 (BC27): Hide Copilot summaries (Summary System Part Support)](../../../../posts/yzhums-com/67310.md) (community post): "Developers can hide it via modify(DefaultSummaryPart) in a page extension or declare it explicitly as a systempart"
+- [Dynamics 365 Business Central: How to quickly get User Experience/Experience Tier (Essential or Premium) in AL](../../../../posts/yzhums-com/67552.md) (community post): "Retrieving the user experience tier (Essential or Premium) in Business Central AL code using the Application Area Management"
 - [Business Central 2025 wave 2 (BC27): Support for new ExtendedDataType value: Document (display/preview a PDF as a portrait image in FactBox)](../../../../posts/yzhums-com/68077.md) (community post): "ExtendedDataType value called Document for Media and MediaSet fields, enabling portrait-oriented content like PDFs to be displayed"
 - [Dynamics 365 Business Central: Add a calculator to the sales order page](../../../../posts/yzhums-com/74975.md) (community post): "Control add-ins are inserted into pages using the usercontrol keyword"
 - [Dynamics 365 Business Central: How to add a Signature Pad to the Sales Order page (Capture and Save Customer Signatures)](../../../../posts/yzhums-com/75073.md) (community post): "Adding a signature pad to the Sales Order page in Business Central using control add-in objects"

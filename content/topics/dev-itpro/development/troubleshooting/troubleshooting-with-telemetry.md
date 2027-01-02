@@ -12,7 +12,7 @@ review:
   at: "2026-11-30T15:08:42.072Z"
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -191,6 +191,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta](../../../../posts/thinkaboutit-be/8428.md) (community post): "capture the failure details from the Operations log, reproduce the error in a sandbox"
 - [Troubleshooting Series – Ep3 – Missing Indexes](../../../../posts/waldo-be/318212.md) (community post): "Sending daily snapshots of missing indexes to telemetry"
 - [Analyzing BC Telemetry with AI with the “BC Telemetry Buddy”](../../../../posts/waldo-be/318371.md) (community post): "query Business Central telemetry data through natural conversation using GitHub Copilot"
-- [BC Telemetry Buddy – When Your 12-Year-Old Accidentally Helps You Find a Problem](../../../../posts/waldo-be/318461.md) (community post): "lets you question Business Central telemetry in natural language instead of writing KQL"
+- [BC Telemetry Buddy – When Your 12-Year-Old Accidentally Helps You Find a Problem](../../../../posts/waldo-be/318461.md) (community post): "about 19,946 slow queries ran each morning at 3.4 s on average"
 
 Source: Microsoft Learn (CC BY 4.0). Descriptions are Learn's own.

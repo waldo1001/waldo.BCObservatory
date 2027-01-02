@@ -26381,139 +26381,133 @@
     },
     "object/codeunit/30423": {
       "kind": "object",
-      "hash": "856837afd9b42bf8bbe008ea5f3384aefeefde1d1df28ac2e011bc3557c573ac",
-      "at": "2026-11-30T14:57:53.890Z",
+      "hash": "9ef28dcf913a9a06d97f9e13611e9c9d4d2c4ba9ec78bb42008bbce7c65008bb",
+      "at": "2027-01-02T00:32:05.075Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-20-1",
-          "reason": "Auto Post Finalize handles automated Shopify order finalization covered in Business Central update 20.1."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify",
+          "reason": "Codeunit for auto-posting orders, part of Shopify connector extension code examples."
         }
       ]
     },
     "object/codeunit/30424": {
       "kind": "object",
-      "hash": "29b11a255f7875d7a2657d8e2a3f4703db1fd03029b7860d84a58584cc5eeee9",
-      "at": "2026-11-30T14:57:53.890Z",
+      "hash": "c7b2aa4792a70ec0bb1aee09001ffef5e31e45bad013bbc3b6c9e70b0fb9edd3",
+      "at": "2027-01-02T00:32:05.075Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-20-1",
-          "reason": "Auto Post Eligibility checks automation eligibility for Shopify orders covered in Business Central update 20.1."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify",
+          "reason": "Codeunit for order eligibility checks, part of Shopify connector extension implementation."
         }
       ]
     },
     "object/codeunit/30461-be": {
       "kind": "object",
-      "hash": "cceafed9edfb691e8af43b11a1c9c12e7b7f0ad01025c0e8dba137c23690ad88",
-      "at": "2026-11-30T14:57:53.890Z",
+      "hash": "dd94f5573aafbb3d1228ce832ade2cd78b8542b9ccfb6c06ac121e17ebfbb2fc",
+      "at": "2027-01-02T00:32:05.075Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/integration-overview",
-          "reason": "BE layer Enterprise Number codeunit relates to integration architecture and design for Business Central integrations."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify",
+          "reason": "Belgium layer codeunit for enterprise numbers, part of localized Shopify integration extension."
         }
       ]
     },
     "object/codeunit/30470-ca": {
       "kind": "object",
-      "hash": "506f1bf700eafbdfcfa6f4beada686ce563bd50cbf137d727a352902940ebbd3",
-      "at": "2026-11-30T14:57:53.976Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/integration-overview",
-          "reason": "Shopify integration codeunit; page documents integration architecture and design patterns."
-        }
-      ]
+      "hash": "b2e0cad1dce7c858824551074e1909f11524244e6e8ad44b174c2c8bd0be038d",
+      "at": "2027-01-02T00:32:05.075Z",
+      "picks": []
     },
     "object/codeunit/30471-ca": {
       "kind": "object",
-      "hash": "ad9e5ae835ab09a2c4ab57cb4a8be9bfb1109e5ec031ebed997ef100d55f8a7f",
-      "at": "2026-11-30T14:57:53.976Z",
+      "hash": "6175b0d7c422ca8e85d87253ebdd65802a89a144dee18ba4b4fd85109b2f9380",
+      "at": "2027-01-02T00:32:05.075Z",
       "picks": []
     },
     "object/codeunit/30472-ca": {
       "kind": "object",
-      "hash": "05325bfac3756828a0058f3af85c01e288e13a0269c43c473c072525198d6af6",
-      "at": "2026-11-30T14:57:53.976Z",
+      "hash": "4f6b50586d77ef212f70a8da6bc6301f04fa12b9dd2b1c09bcc2619355a14af2",
+      "at": "2027-01-02T00:32:05.075Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/shopify/shopify-tax-matching",
-          "reason": "Builds tax areas for Shopify Tax Matching; page explains tax matching workflow and implementation."
+          "reason": "Canada layer codeunit for tax area building in Shopify Tax Matching workflow."
         }
       ]
     },
     "object/codeunit/30473-ca": {
       "kind": "object",
-      "hash": "2f283821aac76809f1b6c923fb12a4268067dcfdc65b7be2f222101ab58abc50",
-      "at": "2026-11-30T14:57:53.976Z",
+      "hash": "704ef210b62af07195984491d1f91520d26da0cc9ed83b0491bffd39311ecb2d",
+      "at": "2027-01-02T00:32:05.075Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/auditing/audit-events-in-purview",
-          "reason": "Events codeunit; page documents auditable business events emitted to external systems."
+          "reason": "Canada layer codeunit for auditable events, documents integration events in Microsoft Purview."
         }
       ]
     },
     "object/codeunit/30474-ca": {
       "kind": "object",
-      "hash": "8da500343c14e81b5f0c39f2e32cb18fce8e8ef724550801e89e4052e963653e",
-      "at": "2026-10-24T00:28:55.786Z",
+      "hash": "51222e637a58c61717e3eafb9ba4027d97c0fa386222a1c9794c0f4832c7db19",
+      "at": "2027-01-02T00:32:05.075Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/telemetry-azure-function-integration-trace",
-          "reason": "Codeunit calls Azure Functions for tax matching, implements Azure Function integration from Business Central."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/shopify-tax-matching-application-card",
+          "reason": "Canada layer codeunit for AI-based tax matching function, documents Shopify Tax Matching capabilities."
         }
       ]
     },
     "object/codeunit/30475-ca": {
       "kind": "object",
-      "hash": "4774fc3344f41dfd6e973808fb11810679f7c93c3bb87e14ee90f3b99da1ca1a",
-      "at": "2026-10-24T00:28:56.117Z",
+      "hash": "f24d2ffb202483d84e87c593bc2d235225eedd1f85d3a45c757690cc5c70c366",
+      "at": "2027-01-02T00:32:05.242Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/ui-extensions-install-uninstall",
-          "reason": "Documents installation and management of Business Central extensions/apps"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify",
+          "reason": "Codeunit handles Shopify connector installation, extending Shopify integration."
         }
       ]
     },
     "object/codeunit/30476-ca": {
       "kind": "object",
-      "hash": "5b9a1fd0f0bebbc46f257408c17778f274ad920f3792f3415a388f5822a604db",
-      "at": "2026-11-30T14:57:53.976Z",
+      "hash": "16de3221d4886a6396d927ced1635ba6e1f0a59ac22e89f1835875ace8634e49",
+      "at": "2027-01-02T00:32:05.242Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/integration-overview",
-          "reason": "Notification codeunit for Shopify integration; page covers integration messaging patterns."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-extending-shopify",
+          "reason": "Codeunit manages Shopify integration notifications and activity as part of extending Shopify."
         }
       ]
     },
     "object/codeunit/30477-ca": {
       "kind": "object",
-      "hash": "309f1091a498e2066f1e9d7fd761026e873f0c5e336b37934066383ac69a1208",
-      "at": "2026-11-30T14:57:53.976Z",
+      "hash": "ce7a2d92c7ae11aae83e1401c891d91beb00fda88f2520334aa797340af30811",
+      "at": "2027-01-02T00:32:05.242Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/across-log-changes",
-          "reason": "Activity logging codeunit; page documents tracking and auditing changes in Business Central."
+          "reason": "Activity log codeunit tracks changes to Business Central data and audit information."
         }
       ]
     },
     "object/codeunit/30478-ca": {
       "kind": "object",
-      "hash": "f5adb2faf90d2d7350f8f910be9923117356a7c9d9e59799d9af6be3551864cd",
-      "at": "2026-11-30T14:57:53.976Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/appmanagement/app-management-updating-with-forcesync",
-          "reason": "Upgrade codeunit; page explains app version updates and upgrade handling."
-        }
-      ]
+      "hash": "133702e86c509a32815ec17ecba406ff0ddf91cf89c8fe515afbc7c7ee7b3c35",
+      "at": "2027-01-02T00:32:05.242Z",
+      "picks": []
     },
     "object/codeunit/30479-ca": {
       "kind": "object",
-      "hash": "0988458589c4e1a2c06ba5d58595e0592eabc97874125797bf01d6649bd3f9c1",
-      "at": "2026-10-24T00:28:56.117Z",
+      "hash": "3a4a8a9ba42a0e1139b7c121f8f0ccec02d51bf68e09d73d3ddff06849510e17",
+      "at": "2027-01-02T00:32:05.242Z",
       "picks": [
         {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/api-reference/v1.0/dynamics-rate-limits",
+          "reason": "Processing limits codeunit handles rate limiting and API throttling for Shopify integration."
+        },
+        {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-async-overview",
-          "reason": "Processing limits relate to operational limits for background sessions in Business Central"
+          "reason": "Codeunit manages processing limits and asynchronous operations for Shopify connector."
         }
       ]
     },
@@ -26533,6 +26527,21 @@
       "hash": "220be9db77d54fc1e9ff56a8468a099cdb78d12cfedd81743c232d8ae1b1f218",
       "at": "2026-10-24T00:28:56.117Z",
       "picks": []
+    },
+    "object/codeunit/31002-cz": {
+      "kind": "object",
+      "hash": "5c66bef8a8f2b3406e282f840819a1d36df236d51f3b91cabaec93eddbb0a9e4",
+      "at": "2027-01-02T00:32:05.242Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/adv-payments-how-to-create-invoice-from-order",
+          "reason": "Codeunit manages sales advance letters, supporting creation from orders and processing."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/adv-payments-how-to-create-tax-document",
+          "reason": "Codeunit handles VAT documents for advance letters in Czech localization."
+        }
+      ]
     },
     "object/codeunit/31016-cz": {
       "kind": "object",
@@ -26569,14 +26578,9 @@
     },
     "object/codeunit/31031-cz": {
       "kind": "object",
-      "hash": "8e8710a4781a2460ba25f9e5026ad046cc8713d515fdc0edad7c1a53dc9e225f",
-      "at": "2026-11-30T14:57:56.556Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/developer/devenv-using-namespaces-with-xmlports",
-          "reason": "SOAP WS Request Management handles XML integration, namespaces align with XMLport namespace functionality."
-        }
-      ]
+      "hash": "6795449d21f2315f6e3a7a10b727f57302f5e0c0546c2e5ea014b9b8be6679c4",
+      "at": "2027-01-02T00:32:05.242Z",
+      "picks": []
     },
     "object/codeunit/31038-cz": {
       "kind": "object",
@@ -26586,6 +26590,51 @@
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/ui-post-sales",
           "reason": "Sales Posting Handler CZL processes sales document posting and ledger entry creation."
+        }
+      ]
+    },
+    "object/codeunit/31068-cz": {
+      "kind": "object",
+      "hash": "54fca4e75eb6333132bae38b4f647fe4444741990d3b969635d9fbf323c06130",
+      "at": "2027-01-02T00:32:05.242Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/advances",
+          "reason": "Post preview handler for advance payments manages invoice and payment processing workflow."
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/adv-payments-additional-functions",
+          "reason": "Codeunit handles correction features for advance payments in Czech localization."
+        }
+      ]
+    },
+    "object/codeunit/31069-cz": {
+      "kind": "object",
+      "hash": "66c1b5224ffefa97d21e2e9a447b15a57d61e607fbeae764735110fea82bdec0",
+      "at": "2027-01-02T00:32:05.997Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/advances",
+          "reason": "Advance payments and invoices feature in Czech localization, including payment processing"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Czech/adv-payments-how-to-create-tax-document",
+          "reason": "VAT document creation for advance letters with payment posting scenarios"
+        }
+      ]
+    },
+    "object/codeunit/31073-cz": {
+      "kind": "object",
+      "hash": "b1edf4708413d115fbf3e68cc0799028690450ae29d36fe2e9ae621cc4067827",
+      "at": "2027-01-02T00:32:05.997Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/design-details-inventory-costing",
+          "reason": "Inventory costing records operating costs using costing methods and cost adjustment"
+        },
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/inventory-how-setup-general",
+          "reason": "Inventory setup configures cost posting and cost adjustment for inventory transactions"
         }
       ]
     },
@@ -26679,6 +26728,17 @@
         }
       ]
     },
+    "object/codeunit/31102-cz": {
+      "kind": "object",
+      "hash": "014155ae1cdb9622d9f024501be58a21f5a85f7c8bca879e3eb2281ea8c0d98f",
+      "at": "2027-01-02T00:32:05.997Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/finance-reports",
+          "reason": "Built-in finance reports including VAT and receivables/payables reports"
+        }
+      ]
+    },
     "object/codeunit/31114-cz": {
       "kind": "object",
       "hash": "c92a812648cc636adb0a6dfc3bb5af2c628a5e9f5763e2975e24313e2f79f823",
@@ -26710,12 +26770,12 @@
     },
     "object/codeunit/31144-cz": {
       "kind": "object",
-      "hash": "5d35dd79219911697c1d1ba7bd11aa580caf2c9e1312aa8e9d271caccfb4d2b1",
-      "at": "2026-11-30T14:57:56.556Z",
+      "hash": "b49c4d4259f0d284e4b4dbfd0e8640b2f304c10f98e4d3da2debb7f26190ae7b",
+      "at": "2027-01-02T00:32:05.997Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/about-locale-language",
-          "reason": "Format Address Handler CZL customizes address formatting by country and localization."
+          "reason": "Configure address formats by country for different localization regions"
         }
       ]
     },
@@ -26771,12 +26831,12 @@
     },
     "object/codeunit/31170-cz": {
       "kind": "object",
-      "hash": "bfdf3ea1ea8baa74424070418b9302d1ac8d38968775fc8575ee2decef1aa4f4",
-      "at": "2026-11-30T14:57:56.364Z",
+      "hash": "80d91acf80a6dae9c8be1bad8e8f5705e50caefbc3e05c88f788377148100054",
+      "at": "2027-01-02T00:32:05.997Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/finance-how-report-vat",
-          "reason": "VAT Report Submit CZL handles electronic VAT report submission to tax authorities."
+          "reason": "VAT reporting features and submission processes for tax authorities"
         }
       ]
     },
@@ -26900,6 +26960,17 @@
         }
       ]
     },
+    "object/codeunit/31350-cz": {
+      "kind": "object",
+      "hash": "0b7a9fa70dd6998ce642e1fc0e1d31c61f6e612a58b3f34cedd80f8601b4bf68",
+      "at": "2027-01-02T00:32:05.997Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/across-use-workflows",
+          "reason": "Using approval workflows to automate business logic with document approval"
+        }
+      ]
+    },
     "object/codeunit/31353-cz": {
       "kind": "object",
       "hash": "1f7b5b135aeba37d808b0fa01c5aa9442b9f5055bf53153252010a6dda72b2d6",
@@ -26983,6 +27054,28 @@
         }
       ]
     },
+    "object/codeunit/325": {
+      "kind": "object",
+      "hash": "9ba75c1435fef58b1b2751b607278a17fdae70f5908763477ac3c77b35a6c17e",
+      "at": "2027-01-02T00:32:05.997Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/upgrade/deleted-objects-25w1",
+          "reason": "Base Application objects and their lifecycle in v26 release wave"
+        }
+      ]
+    },
+    "object/codeunit/330": {
+      "kind": "object",
+      "hash": "51c189f3d5c0535b2c898d1fb8d03cdcb96324418f8d491ee927bd88838d6493",
+      "at": "2027-01-02T00:32:05.997Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/LocalFunctionality/Italy/how-to-set-up-journal-templates-and-batches",
+          "reason": "Journal template and batch setup for requisition and Intrastat management"
+        }
+      ]
+    },
     "object/codeunit/3303": {
       "kind": "object",
       "hash": "5af074475fc51aea5cb47cc35b818f3fb46a590efe0d36f7b0f5e9208378bd0c",
@@ -27033,9 +27126,14 @@
     },
     "object/codeunit/3308": {
       "kind": "object",
-      "hash": "34c7b26f843b159ce50adf66d9ba1a7e69230b0b7b5940b1f6d39f1607efac10",
-      "at": "2026-11-30T14:57:56.824Z",
-      "picks": []
+      "hash": "ebdb7bc51d1e767a975bbed83da134f36d6678ccaa1754b65959db7ac40fef69",
+      "at": "2027-01-02T00:32:04.975Z",
+      "picks": [
+        {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
+          "reason": "Describes opening and processing e-documents within the Payables Agent workflow"
+        }
+      ]
     },
     "object/codeunit/3309": {
       "kind": "object",
@@ -27072,12 +27170,12 @@
     },
     "object/codeunit/3312": {
       "kind": "object",
-      "hash": "7256eb6d71666f0bffdcb0c82df396885e44cdbb8b0e21f5cd5388e66c5c3924",
-      "at": "2026-11-30T14:57:57.746Z",
+      "hash": "bfc595bcf6210af6f996fcbb672bc20276487e7b02084edba82a6489a4cbd70a",
+      "at": "2027-01-02T00:32:04.975Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
-          "reason": "Codeunit handles draft-based subscription events in the core Payables Agent workflow"
+          "reason": "Handles subscriber events for draft purchase documents in Payables Agent processing"
         }
       ]
     },
@@ -27094,12 +27192,12 @@
     },
     "object/codeunit/3314": {
       "kind": "object",
-      "hash": "d0c4e53f86e73d0c1f42ae89573e0fcd6ef5edc5b0088e76796891cd4fb933bc",
-      "at": "2026-11-30T14:57:57.746Z",
+      "hash": "62d8ee4091c44e6d75e776d63c4bf8bb4b5c089bf60792e574cb3ed171650860",
+      "at": "2027-01-02T00:32:04.975Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-sdk-overview",
-          "reason": "Codeunit executes agent tasks; page documents coding custom agents and task execution in AL"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/ai/ai-agent-sdk-define-register",
+          "reason": "Implements agent task execution interface for programmatic agent registration and execution"
         }
       ]
     },
@@ -27149,14 +27247,9 @@
     },
     "object/codeunit/3320": {
       "kind": "object",
-      "hash": "f315de3d58834f18a79cca8bb5b73cdcbe440ce534f0d7f69dfda5a09ce3c2e6",
-      "at": "2026-11-30T14:57:57.746Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
-          "reason": "Codeunit handles draft-based setup configuration for Payables Agent implementation"
-        }
-      ]
+      "hash": "0a61f569f12c1b463d14a544eeee790e09c8de87a9b3aa47c613e50079a8e9c9",
+      "at": "2027-01-02T00:32:04.975Z",
+      "picks": []
     },
     "object/codeunit/3321": {
       "kind": "object",
@@ -27171,34 +27264,34 @@
     },
     "object/codeunit/3322": {
       "kind": "object",
-      "hash": "6bd2e7d18e68f79c6bce1288c1059881961180c56d721f99ce7cdb3a31582bb6",
-      "at": "2026-10-24T00:29:00.977Z",
+      "hash": "f378edfabf5c55ef30c26b68c1490be18b987c455b40eb33d5f3c97a6106b38c",
+      "at": "2027-01-02T00:32:04.975Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
-          "reason": "Email cleanup supporting Payables Agent's email monitoring configuration."
+          "reason": "Manages email cleanup as part of Payables Agent setup and configuration"
         }
       ]
     },
     "object/codeunit/3323": {
       "kind": "object",
-      "hash": "0d94dd979d56716d0abbce73bde023f9ff3b3461d11a2f53a729f1ab27096e72",
-      "at": "2026-10-24T00:29:00.977Z",
+      "hash": "4a8a220216a3fa19ecaa64d835ff1f1f38e066b9c0a0364c21df8788c91d02a5",
+      "at": "2027-01-02T00:32:04.975Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
-          "reason": "Runs email cleanup tasks for Payables Agent setup and maintenance."
+          "reason": "Executes email cleanup operations for Payables Agent document processing workflows"
         }
       ]
     },
     "object/codeunit/3324": {
       "kind": "object",
-      "hash": "a2306d1405a8a09983a3e295e2d12030f9ad3ba29be8cf672c016694415314ae",
-      "at": "2026-10-24T00:29:00.977Z",
+      "hash": "fbdfead32878b02c9293f1199c0e93f3339817db0963411520afd79037bfaa9a",
+      "at": "2027-01-02T00:32:04.975Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
-          "reason": "Schedules email cleanup for Payables Agent's email monitoring system."
+          "reason": "Schedules automated email cleanup for Payables Agent processing automation"
         }
       ]
     },
@@ -27226,53 +27319,49 @@
     },
     "object/codeunit/3327": {
       "kind": "object",
-      "hash": "5c43916ca5c10b3809742317694f80e42c6ebd9ed75e12a4b1b2a8f86aa174d3",
-      "at": "2026-11-30T14:58:00.237Z",
+      "hash": "fd288d7f3c78ddeba81b95cfb318187bf2b72c8a2351083a494622445605a356",
+      "at": "2027-01-02T00:32:04.975Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
-          "reason": "Work item upload handles ingestion of vendor documents during Payables Agent configuration and setup."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
+          "reason": "Uploads work items related to vendor document processing in Payables Agent"
         }
       ]
     },
     "object/codeunit/3328": {
       "kind": "object",
-      "hash": "e3d274890b75099fb3b4c80e4c4b0ac785da517350bd1c43314160bd92f08c12",
-      "at": "2026-10-24T00:29:02.294Z",
+      "hash": "9c20b636165d7802d1fc9018bc8825bf984bd31ed431060ce477ca02fd20680e",
+      "at": "2027-01-02T00:32:05.919Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
-          "reason": "Documents Payables Agent workflow and capabilities including email inbox processing"
-        },
-        {
           "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
-          "reason": "Documents Payables Agent setup and configuration for invoice processing automation"
+          "reason": "Deletion of email inbox rows relates to email monitoring configuration in Payables Agent setup."
         }
       ]
     },
     "object/codeunit/3329": {
       "kind": "object",
-      "hash": "b34cb7c4227c746b5219fdab9f67de4cf574fc02f8f27d7de887ad896730b23c",
-      "at": "2026-11-30T14:58:00.237Z",
+      "hash": "512726c164f42884c13f906f1fbe9019bfdf026efbb4f7c912e4b5e357ce207f",
+      "at": "2027-01-02T00:32:05.919Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/match-purchase-invoice-drafts-to-orders",
-          "reason": "Draft-based Copilot caller performs AI analysis to match purchase invoices to purchase orders and receipts."
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
+          "reason": "Copilot caller for drafts relates to Payables Agent's draft purchase document creation process."
         },
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-manage-consumption-billing",
-          "reason": "Copilot caller consumes Copilot credits for AI-powered agent operations in Payables Agent."
+          "reason": "Copilot credit consumption is managed by draft-based copilot callers for billing purposes."
         }
       ]
     },
     "object/codeunit/333": {
       "kind": "object",
-      "hash": "c4024079df73ae478b4ff9fc509ff691cddf0c62cd12268f730a0824e6eada5f",
-      "at": "2026-10-24T00:29:02.294Z",
+      "hash": "8105829b804594563715727d92a29d504c6ab11dcd507635bf9f8855b2b55f67",
+      "at": "2027-01-02T00:32:05.919Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/contoso-coffee/manufacturing/order-planning-create-reserve-supply",
-          "reason": "Documents creating and reserving supply through order planning and requisition processes"
+          "reason": "Requisition worksheet conversion to orders implements order planning and reservation logic."
         }
       ]
     },
@@ -27300,12 +27389,16 @@
     },
     "object/codeunit/3332": {
       "kind": "object",
-      "hash": "dc03016401d1ff61d3553d78c0c0420ba8f11d86a310c143232e3266535273e0",
-      "at": "2026-11-30T14:58:00.237Z",
+      "hash": "79a92d3ccb38034568129f06577ee96ad455ddf0f4879c6e0db6a7d6a8df7456",
+      "at": "2027-01-02T00:32:05.919Z",
       "picks": [
         {
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
+          "reason": "Work item management for drafts relates to Payables Agent's draft document presentation workflow."
+        },
+        {
           "url": "https://learn.microsoft.com/dynamics365/business-central/match-purchase-invoice-drafts-to-orders",
-          "reason": "Draft-based work item manages purchase invoice draft matching to purchase orders during agent processing."
+          "reason": "Work items manage matching purchase invoice drafts to purchase orders and receipts."
         }
       ]
     },
@@ -27344,45 +27437,40 @@
     },
     "object/codeunit/3336": {
       "kind": "object",
-      "hash": "50c4fd0e39c34c1bc2325d9a59cc8567557b1f0446aa22f6eb339439189373cc",
-      "at": "2026-11-30T14:57:59.364Z",
+      "hash": "0ea9bace34c0f88078928d63c91e84634f89a99e6caa3800a035904229c49727",
+      "at": "2027-01-02T00:32:05.919Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
-          "reason": "PDF text extraction implements document data extraction from vendor invoices and credit notes"
+          "reason": "PDF text extraction is core to Payables Agent's document data extraction process."
         }
       ]
     },
     "object/codeunit/3338": {
       "kind": "object",
-      "hash": "a12cf6677f9745237fd384acea86848eeabedcb41bdd6abf3a6471035aba2b77",
-      "at": "2026-11-30T14:57:59.364Z",
-      "picks": [
-        {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
-          "reason": "Setup store manages configuration and rules for Payables Agent document processing"
-        }
-      ]
+      "hash": "8d9bece89ee74755dddc7a708ac3df9a590efe412b0f96c8d85b3c6db62ae373",
+      "at": "2027-01-02T00:32:05.919Z",
+      "picks": []
     },
     "object/codeunit/3339": {
       "kind": "object",
-      "hash": "8293b71d27d12bcfea2a54a01f3449bcf96bd406f7429a89f2974bf4314f432e",
-      "at": "2026-11-30T14:57:59.364Z",
+      "hash": "b9764e48882d072ce6056c701434f24676bc5a465c1ec44c0857cc1de3ccf23a",
+      "at": "2027-01-02T00:32:05.919Z",
       "picks": [
         {
-          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
-          "reason": "Version flag manages feature behavior and processing logic for Payables Agent operations"
+          "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent-setup",
+          "reason": "Version flag for Payables Agent relates to setup and configuration management."
         }
       ]
     },
     "object/codeunit/3340": {
       "kind": "object",
-      "hash": "2e2739cbd309c650ec166efc9d361e381b5b8b3814491405d14a4bab1a7ebf2b",
-      "at": "2026-11-30T14:57:59.364Z",
+      "hash": "bc1cb417d228b0d3549284f0dccb2fd11460f7ea8e945964f7b955114b454c2a",
+      "at": "2027-01-02T00:32:05.919Z",
       "picks": [
         {
           "url": "https://learn.microsoft.com/dynamics365/business-central/payables-agent",
-          "reason": "Purchase outcomes manages results and decisions from agent's invoice processing workflow"
+          "reason": "Purchase outcomes tracking relates to Payables Agent's document processing outcomes."
         }
       ]
     },

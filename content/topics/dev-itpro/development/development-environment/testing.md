@@ -7,12 +7,12 @@ tier: official
 language: en
 system: administration
 review:
-  state: unreviewed
-  by: null
-  at: null
+  state: reviewed
+  by: opus
+  at: "2027-01-02T00:33:10.100Z"
   flags: []
 generated:
-  at: "2027-01-01T00:46:54.303Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -151,7 +151,7 @@ narrative: generated
 
 > Testing in Business Central development covers writing AL test codeunits, test methods, handlers, test pages and test runners, plus running tests in VS Code, mocking HttpClient calls, performance testing, and page scripting for acceptance tests. It answers how to build, run and structure automated tests and what Marketplace apps should test.
 
-Path: [Development](../../development.md) > [Development environment](../development-environment.md) > Testing · tier official · system administration · narrative **unreviewed** (model text not yet checked)
+Path: [Development](../../development.md) > [Development environment](../development-environment.md) > Testing · tier official · system administration · narrative reviewed (checked by Opus)
 
 ## Overview
 

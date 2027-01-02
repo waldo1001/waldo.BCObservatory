@@ -1,23 +1,23 @@
 {
   "schema": "bcobs-index@1",
-  "pages": 33901,
+  "pages": 33902,
   "shards": [
     {
-      "file": "pages-hubs-4fa9b0f6aa6a.json",
+      "file": "pages-hubs-7cf614c2c0a9.json",
       "count": 1618,
-      "sha256": "4fa9b0f6aa6a41af371411083c255d9817eaa12512fb4393e23bfbcc18e71b4c",
+      "sha256": "7cf614c2c0a94e43ff39c397e7df085122d57ba52f985144d559b29b92fd1f06",
       "kind": "hubs"
     },
     {
-      "file": "pages-media-572521510a08.json",
-      "count": 3890,
-      "sha256": "572521510a08958cc25189edf4a61397885e875a0521c2764f7f840ff0b21ff4",
+      "file": "pages-media-06dfa28dc286.json",
+      "count": 3891,
+      "sha256": "06dfa28dc2864a338319f58cdc796755e2e734e63058974d65e1b46e006a9073",
       "kind": "media"
     },
     {
-      "file": "pages-objects-1-582a1be7aad4.json",
+      "file": "pages-objects-1-bbd360e36042.json",
       "count": 14436,
-      "sha256": "582a1be7aad469bfe92ac97018819b5b7dd08a956ca9dd5c2f70c121feac42b3",
+      "sha256": "bbd360e36042e979c371822e754da1ec70eebe2e93f6023c9f3115bae622695d",
       "kind": "objects"
     },
     {
@@ -46,7 +46,7 @@
     "hotfix": 3,
     "localization": 22,
     "object": 28393,
-    "post": 1245,
+    "post": 1246,
     "release": 64,
     "source": 41,
     "topic": 611,

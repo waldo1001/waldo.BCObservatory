@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-31T00:47:23.193Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -98,7 +98,6 @@ links:
     - video/JI9OpaBx0nk
     - video/KnyS6ZKI_2c
   posts:
-    - post/aardvarklabs-blog/3214
     - post/dvlprlife-com/https-www-dvlprlife-com-2026-07-al-eventlens-0-1-6-the-handler-lens-and-a-fix-that-needed-fixing--1510616044
     - post/katson-com/5562
     - post/sshadows-dk/https-sshadows-dk-blog-your-tests-all-pass--ed8005b620
@@ -107,8 +106,9 @@ links:
     - post/stefanmaron-com/https-stefanmaron-com-posts-al-runner-tests-against-cronus--822317b971
     - post/stefanmaron-com/https-stefanmaron-com-posts-al-runner-v2-emit-through-bc--e1f81e05ab
     - post/stefanmaron-com/https-stefanmaron-com-posts-weekly-recap-2026-08-14--fcd92522cc
+    - post/stefanmaron-com/https-stefanmaron-com-posts-weekly-recap-2026-08-28--d2fed15c7a
+    - post/thinkaboutit-be/7650
     - post/thinkaboutit-be/8418
-    - post/wingate365-com/https-blog-wingate365-com-2025-10-south-coast-summit-2025-ai-driven-page-html--8f5384bed0
   guidelines: []
   changes:
     - change/al-go/2343
@@ -220,7 +220,6 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [#159 3 AL/BC testing patterns from an external BC testing expert's blog (Luc van Vugt, fluxxus.nl)](../../../../changes/bcquality/159.md) (code change): "AL testing patterns from an external BC testing expert's blog"
 - [#280 knowledge(testing): ExpectedError must identify the intended error](../../../../changes/bcquality/280.md) (code change): "ExpectedError must identify the intended error. The testing knowledge article"
 - [#292 Refactor review fixtures into article-local registrations](../../../../changes/bcquality/292.md) (code change): "Review fixtures can now be registered in article-local JSON files"
-- [Streamline AL Development Using Copilot Code Review](../../../../posts/aardvarklabs-blog/3214.md) (community post): "assist with AL code reviews by checking code against detailed standards"
 - [AL EventLens 0.1.6: the handler lens, and a fix that needed fixing](../../../../posts/dvlprlife-com/https-www-dvlprlife-com-2026-07-al-eventlens-0-1-6-the-handler-lens-and-a-fix-that-needed-fixing--1510616044.md) (community post): "Handler lens shows test usage counts above handler functions such as MessageHandler, ConfirmHandler and PageHandler"
 - [Copilots & Agents for BC #4: Trust, but Test](../../../../posts/katson-com/5562.md) (community post): "Testing copilots in Business Central requires a different approach than traditional AL code testing"
 - [Your Tests All Pass. I Have Bad News.](../../../../posts/sshadows-dk/https-sshadows-dk-blog-your-tests-all-pass--ed8005b620.md) (community post): "Mutation testing is a technique that validates test quality by intentionally breaking code"
@@ -228,9 +227,10 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 - [AL Runner v2.2 and v2.3: Coverage, Quick Scripts, and a Watch Mode You Can Trust](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-coverage-execute-and-a-guard-that-worked--6c4b521103.md) (community post): "Watch mode now waits until file changes settle instead of a fixed"
 - [AL Runner: Testing Against Real Cronus Data, Debugging Restored, and Mutation-Ready Coverage](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-tests-against-cronus--822317b971.md) (community post): "breakpoint debugging via a Debug Adapter Protocol server, per-test coverage for mutation"
 - [AL Runner v2: What Feedback Told Me v1 Was Missing](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-al-runner-v2-emit-through-bc--e1f81e05ab.md) (community post): "enables integration testing against real Microsoft and third-party dependencies"
-- [Weekly Recap: August 7-14](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-weekly-recap-2026-08-14--fcd92522cc.md) (community post): "AL Runner shipped 85 PRs fixing emulation-to-real-BC divergences in rename propagation"
+- [Weekly Recap: August 7-14](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-weekly-recap-2026-08-14--fcd92522cc.md) (community post): "AL Runner shipped 85 PRs fixing emulation-to-real-BC divergences"
+- [Weekly Recap: August 21-28](../../../../posts/stefanmaron-com/https-stefanmaron-com-posts-weekly-recap-2026-08-28--d2fed15c7a.md) (community post): "AL Runner CI tooling fixes, Linux fast lane pipeline bugs"
+- [Quick Tip: Business Central Update 27.5 Released and Version 28 Preview Sandboxes Available](../../../../posts/thinkaboutit-be/7650.md) (community post): "Preview environments help developers identify breaking changes, validate extension compatibility"
 - [Business Central 29: What’s New in Page Scripting?](../../../../posts/thinkaboutit-be/8418.md) (community post): "Page Scripting integrates with CI/CD pipelines and complements AL automated tests"
-- [South Coast Summit 2025 - AI-Driven Page Scripting: Practical Use Cases for Dynamics 365](../../../../posts/wingate365-com/https-blog-wingate365-com-2025-10-south-coast-summit-2025-ai-driven-page-html--8f5384bed0.md) (community post): "structured approach to using AI for creating and scaling page scripting test automation"
 - [What's New: Run Page Scripts in CICD Pipelines (2024 release wave 2)](../../../../videos/5GoAzII20L0.md) (video): "Page scripting; automated testing; ci/cd pipelines"
 - [What's Next: AL-Go for GitHub (2025 release wave 1)](../../../../videos/6B6F38AswE8.md) (video): "AL-Go for GitHub security indirect templates nuget testing devops"
 - [What's new in Page Scripting (2026 release wave 2)](../../../../videos/Aqi8Uq2bQyI.md) (video): "user acceptance testing; test recording; localization"

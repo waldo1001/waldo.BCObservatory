@@ -22,7 +22,7 @@ review:
   at: "2026-10-07T23:04:22.913Z"
   flags: []
 generated:
-  at: "2026-10-24T00:06:36.600Z"
+  at: "2027-01-02T00:30:42.611Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -74,7 +74,8 @@ evidence:
 links:
   learn: []
   objects: []
-  features: []
+  features:
+    - feature/573318
   topics: []
   localizations: []
   videos: []
@@ -138,10 +139,12 @@ features:
     verified: false
     status_source: video
   - name: Set Report Filename Event
-    status: unclear
+    status: ga
     t: 513
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573318"
   - name: VS Code Data Item Snippet
     status: unclear
     t: 553
@@ -219,9 +222,11 @@ It also shows named formulas that simplify Excel reports, lifecycle telemetry fo
 | Update and Export Layout | status not stated, demoed | [4:01](https://www.youtube.com/watch?v=hn92Al_x-s8&t=241s) |
 | Named Formulas for Excel | status not stated, demoed | [5:02](https://www.youtube.com/watch?v=hn92Al_x-s8&t=302s) |
 | Report Layout Lifecycle Telemetry | status not stated, demoed | [7:42](https://www.youtube.com/watch?v=hn92Al_x-s8&t=462s) |
-| Set Report Filename Event | status not stated, demoed | [8:33](https://www.youtube.com/watch?v=hn92Al_x-s8&t=513s) |
+| Set Report Filename Event | generally available (roadmap [Automate report outputs](../features/573318.md)), demoed | [8:33](https://www.youtube.com/watch?v=hn92Al_x-s8&t=513s) |
 | VS Code Data Item Snippet | status not stated, demoed | [9:13](https://www.youtube.com/watch?v=hn92Al_x-s8&t=553s) |
 | Report Layout Property Deprecation | status not stated | [9:38](https://www.youtube.com/watch?v=hn92Al_x-s8&t=578s) |
+
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

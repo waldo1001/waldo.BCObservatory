@@ -12,7 +12,7 @@ review:
   at: null
   flags: []
 generated:
-  at: "2026-12-30T01:10:58.009Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -89,6 +89,8 @@ links:
   posts:
     - post/duiliotacconi-com/1748
     - post/yzhums-com/68813
+    - post/yzhums-com/75718
+    - post/yzhums-com/76863
   guidelines: []
 learn_toc_path:
   - Administration
@@ -102,7 +104,7 @@ coverage:
   learn: 7
   code: 2
   video: 5
-  blog: 2
+  blog: 4
   guideline: 0
 bc_forms:
   - 2500
@@ -177,6 +179,8 @@ Linked by a Haiku matcher with a grounding quote from the item's summary (link/t
 
 - [Cloud Customer Management System (CCMS): to avoid reinventing the wheel](../../../../posts/duiliotacconi-com/1748.md) (community post): "environment lists, rescheduling updates, installed apps and available updates"
 - [Dynamics 365 Business Central: How to determine whether the current environment is Sandbox or Production](../../../../posts/yzhums-com/68813.md) (community post): "Determining whether a Business Central environment is Sandbox or Production"
+- [The public preview for Dynamics 365 Business Central 2026 release wave 2 (BC29) is available](../../../../posts/yzhums-com/75718.md) (community post): "preview sandboxes are created from the Business Central admin center"
+- [The Early Access Preview for Dynamics 365 Business Central 2027 release wave 1 (BC30) is available](../../../../posts/yzhums-com/76863.md) (community post): "Sandboxes can be created in US, DE, or GB regions from the Business Central admin center"
 - [What's New: Upgrade to Preview (2025 release wave 2)](../../../../videos/42adOzECiA0.md) (video): "preview upgrade; sandbox environment; admin center; version management"
 - [What's new: Match Production Database Configuration (2026 release wave 2)](../../../../videos/HixajKEd-A4.md) (video): "sandbox configuration; production database matching; environment management"
 - [Use Company Badges to Identify the Company](../../../../videos/q7ZokiKuhcw.md) (video): "sandbox environments; production environments; company information"

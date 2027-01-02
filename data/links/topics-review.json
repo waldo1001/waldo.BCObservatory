@@ -7803,130 +7803,64 @@
       }
     },
     "topic/dev-itpro/development/extension-lifecycle/testing": {
-      "video/9CW5mydS9Vs@690dc16b8ea38dd7": {
-        "verdict": "keep",
-        "reason": "It covers the AL testing tools this section documents: test libraries, the test runner, test isolation, test permissions and Test Explorer.",
-        "at": "2026-12-11T01:05:44.059Z",
-        "v": 2
-      },
-      "video/Aqi8Uq2bQyI@b5974153f305ed28": {
-        "verdict": "keep",
-        "reason": "The page scripting tool for user acceptance testing is part of the testing documentation.",
-        "at": "2026-12-11T01:05:44.059Z",
-        "v": 2
-      },
-      "video/EurgqGU1jG0@34e58894552ecfbf": {
-        "verdict": "keep",
-        "reason": "It teaches patterns for writing fast automated AL tests with test doubles, aiming for full code coverage.",
-        "at": "2026-12-11T01:05:44.059Z",
-        "v": 2
-      },
-      "video/Hdp4KbbGpQA@59483189c6971aa7": {
+      "post/aardvarklabs-blog/3214@8b568001e32a7c66": {
         "verdict": "drop",
-        "reason": "It is about benchmarking AI coding agents on AL tasks, not about testing extensions.",
-        "at": "2026-12-11T01:05:44.059Z",
-        "v": 2
-      },
-      "video/hNom9ZZuca0@a0273f33cef1d527": {
-        "verdict": "keep",
-        "reason": "It covers AL testing framework features such as data-driven tests and test handlers.",
-        "at": "2026-12-11T01:05:44.059Z",
-        "v": 2
-      },
-      "video/JI9OpaBx0nk@195f0edaa8426d26": {
-        "verdict": "keep",
-        "reason": "It shows how to mock outbound HTTP calls in AL tests and set test HTTP request policies.",
-        "at": "2026-12-11T01:05:44.059Z",
-        "v": 2
-      },
-      "video/kCTYPb5t5XQ@9c21ecb372cb332c": {
-        "verdict": "drop",
-        "reason": "It is mostly about AL-Go productivity features (deployment, warnings, settings); the test visualizer is only a small part.",
-        "at": "2026-12-11T01:05:44.059Z",
-        "v": 2
-      },
-      "video/KnyS6ZKI_2c@c50773fc07a4ae52": {
-        "verdict": "keep",
-        "reason": "It covers page scripting enhancements for user acceptance testing, such as test suites and headless replay.",
-        "at": "2026-12-11T01:05:44.059Z",
-        "v": 2
-      },
-      "video/xB9kszf93hE@928b67b6a7122643": {
-        "verdict": "drop",
-        "reason": "Evaluating AI agents and Copilot features belongs to the Copilot development documentation, not general extension testing.",
-        "at": "2026-12-11T01:05:44.059Z",
-        "v": 2
-      },
-      "video/xr8C3c6WhOI@e9e8ed3d1b5f4c07": {
-        "verdict": "keep",
-        "reason": "It shows automated running of page scripting tests and deployment of test apps in AL-Go pipelines, which automates extension testing.",
-        "at": "2026-12-11T01:05:44.059Z",
-        "v": 2
-      },
-      "post/aardvarklabs-blog/3214@fecc63e0187e92da": {
-        "verdict": "drop",
-        "reason": "About AI-assisted code review on pull requests, not testing extensions.",
-        "at": "2026-12-11T01:05:44.372Z",
+        "reason": "About AI-assisted code review of pull requests, not testing extensions.",
+        "at": "2027-01-02T00:32:35.301Z",
         "v": 2
       },
       "post/dvlprlife-com/https://www.dvlprlife.com/2026/07/al-eventlens-0-1-6-the-handler-lens-and-a-fix-that-needed-fixing/@cc8830a1e4f346cb": {
         "verdict": "keep",
-        "reason": "VS Code tool that shows how test handler functions (MessageHandler, ConfirmHandler, PageHandler) are used in test codeunits.",
-        "at": "2026-12-11T01:05:44.372Z",
+        "reason": "The handler lens shows which tests use test handler functions (MessageHandler, ConfirmHandler, PageHandler), so it works directly with AL test codeunits.",
+        "at": "2027-01-02T00:32:35.301Z",
         "v": 2
       },
-      "post/gerardorenteria-blog/11565@a1adbb44bfa791e6": {
+      "post/katson-com/5562@0b574be9b3369111": {
         "verdict": "keep",
-        "reason": "Changelog that includes testing features such as TestHttpRequestPolicy, the TestType property and test isolation.",
-        "at": "2026-12-11T01:05:44.372Z",
-        "v": 2
-      },
-      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-5842643051210707156@69ccb232a21793b0": {
-        "verdict": "drop",
-        "reason": "About preview environments for a new release and finding breaking changes, not the testing practices this section documents.",
-        "at": "2026-12-11T01:05:44.372Z",
+        "reason": "Covers writing and running AL test codeunits against datasets to test copilot features, which extends extension testing.",
+        "at": "2027-01-02T00:32:35.301Z",
         "v": 2
       },
       "post/sshadows-dk/https://sshadows.dk/blog/your-tests-all-pass/@f03044501f502b0e": {
         "verdict": "keep",
-        "reason": "Mutation-testing tool that measures the quality of AL test suites.",
-        "at": "2026-12-11T01:05:44.372Z",
+        "reason": "Mutation testing tool that measures how good AL test suites are, beyond code coverage.",
+        "at": "2027-01-02T00:32:35.301Z",
         "v": 2
       },
-      "post/stefanmaron-com/https://stefanmaron.com/posts/weekly-recap-2026-08-14/@6872a93d4693ded8": {
+      "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-autonomous-agent-weekend/@a8a79082076a865d": {
         "verdict": "keep",
-        "reason": "Covers AL Runner, a tool that runs AL tests, and improvements to its test fidelity.",
-        "at": "2026-12-11T01:05:44.372Z",
+        "reason": "AL Runner is an AL test runner; covers the TestPermissions property on test codeunits and running Microsoft's BaseApp tests.",
+        "at": "2027-01-02T00:32:35.301Z",
         "v": 2
       },
-      "post/thinkaboutit-be/8418@43db9ab96dbfd0af": {
+      "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-coverage-execute-and-a-guard-that-worked/@a99ac156f350d0c0": {
         "verdict": "keep",
-        "reason": "Page Scripting is a testing tool that complements AL automated tests.",
-        "at": "2026-12-11T01:05:44.372Z",
+        "reason": "AL Runner releases adding code coverage and watch mode for running AL tests.",
+        "at": "2027-01-02T00:32:35.301Z",
         "v": 2
       },
-      "post/waldo-be/318755@62d8c4b8300aea40": {
+      "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-tests-against-cronus/@2addd658b4d4416c": {
         "verdict": "keep",
-        "reason": "AL Runner runs AL test suites outside Business Central.",
-        "at": "2026-12-11T01:05:44.372Z",
+        "reason": "AL test runner features: testing with demo data, per-test coverage and TDD mode.",
+        "at": "2027-01-02T00:32:35.301Z",
         "v": 2
       },
-      "post/wingate365-com/https://blog.wingate365.com/2025/10/south-coast-summit-2025-ai-driven-page.html@3da485c48e946087": {
+      "post/stefanmaron-com/https://stefanmaron.com/posts/al-runner-v2-emit-through-bc/@6b752bcc4847755a": {
         "verdict": "keep",
-        "reason": "Uses AI to create and scale page scripting test automation.",
-        "at": "2026-12-11T01:05:44.372Z",
+        "reason": "AL Runner v2 makes integration testing of AL code possible against real dependencies.",
+        "at": "2027-01-02T00:32:35.301Z",
         "v": 2
       },
-      "video/5GoAzII20L0@1eaf06413ecf31ae": {
+      "post/stefanmaron-com/https://stefanmaron.com/posts/weekly-recap-2026-08-14/@1e4e88966780707f": {
         "verdict": "keep",
-        "reason": "Shows how to run page scripts as automated tests in CI/CD pipelines.",
-        "at": "2026-12-11T01:05:44.372Z",
+        "reason": "Recap mostly about AL Runner fixes for test pages and safeguards against tests silently disappearing, which concerns AL test tooling.",
+        "at": "2027-01-02T00:32:35.301Z",
         "v": 2
       },
-      "video/6B6F38AswE8@4b7b6c24ae60d08c": {
-        "verdict": "keep",
-        "reason": "Includes running tests on online environments with AL-Go.",
-        "at": "2026-12-11T01:05:44.372Z",
+      "post/stefanmaron-com/https://stefanmaron.com/posts/weekly-recap-2026-08-21/@b16ee5058cfc7d5b": {
+        "verdict": "drop",
+        "reason": "Mostly about build pipelines, dependency resolution and parser tools; its AL Runner testing content is thin and covered better elsewhere.",
+        "at": "2027-01-02T00:32:35.301Z",
         "v": 2
       }
     },
@@ -11882,292 +11816,322 @@
       }
     },
     "topic/dev-itpro/integration-with-ai/integrate-ai-using-developer-tools-for-c": {
-      "video/LuAHCXiwYn4@f0e92facc94629cd": {
-        "verdict": "drop",
-        "reason": "Covers setting up Claude profiles and containers for AI-assisted AL coding, not building Copilot features into Business Central.",
-        "at": "2026-12-31T00:45:46.671Z",
-        "v": 2
-      },
       "video/mBU2Iu0urw8@e0fe5ed3c14eab04": {
         "verdict": "drop",
-        "reason": "Covers agentic coding tools and the AL MCP server for AL developers, not the Copilot toolkit for building Copilot features.",
-        "at": "2026-12-31T00:45:46.671Z",
+        "reason": "About AI-assisted AL coding (agent modes, skills, the ALMCP server), not about building Copilot features in Business Central.",
+        "at": "2027-01-02T00:32:20.272Z",
         "v": 2
       },
       "video/nMiLzdfidos@7de923170320d356": {
         "verdict": "drop",
-        "reason": "A general overview of what's new in the AL language and its GitHub Copilot coding tools, not extending Copilot in Business Central.",
-        "at": "2026-12-31T00:45:46.671Z",
+        "reason": "General AL language release notes; the Copilot items are about GitHub Copilot helping with coding, not building Copilot capabilities.",
+        "at": "2027-01-02T00:32:20.272Z",
         "v": 2
       },
       "video/Rvgt_VXFr1I@16393ef18981559a": {
         "verdict": "drop",
-        "reason": "About running tests in VS Code, which this section does not document.",
-        "at": "2026-12-31T00:45:46.671Z",
+        "reason": "About running tests in VS Code and coding agents that fix tests, not about developing Copilot features.",
+        "at": "2027-01-02T00:32:20.272Z",
         "v": 2
       },
       "video/sv1utmneaXA@67684cb5af077074": {
         "verdict": "keep",
-        "reason": "Shows how to extend Business Central Copilot Chat with an app's documentation, which is part of extending Copilot.",
-        "at": "2026-12-31T00:45:46.671Z",
+        "reason": "Shows how to extend Copilot Chat with an app's documentation, which fits the 'Extend Copilot in Business Central' subtopic.",
+        "at": "2027-01-02T00:32:20.272Z",
         "v": 2
       },
       "video/Ty6ZvzJYAvI@1381a16c1f65be7c": {
         "verdict": "drop",
-        "reason": "A leadership discussion about developer teams adopting AI, not the Copilot developer toolkit.",
-        "at": "2026-12-31T00:45:46.671Z",
+        "reason": "A leadership and team-governance talk about AI adoption, not the Copilot developer toolkit.",
+        "at": "2027-01-02T00:32:20.272Z",
         "v": 2
       },
       "video/UFLo2XGGS14@24ac972591e9c2b3": {
         "verdict": "drop",
-        "reason": "Covers MCP-based debugging and profiling for AI coding agents, not building Copilot features.",
-        "at": "2026-12-31T00:45:46.671Z",
+        "reason": "About the agentic developer loop with MCP debugging and profiling tools, not building Copilot features.",
+        "at": "2027-01-02T00:32:20.272Z",
         "v": 2
       },
       "video/UgagVZVKCso@b06cdb3a7f55461d": {
         "verdict": "keep",
-        "reason": "Partners share lessons from building Copilot features in Business Central, including prompt engineering and testing.",
-        "at": "2026-12-31T00:45:46.671Z",
+        "reason": "Partner lessons on building Copilot features, including prompt engineering and automated testing for Copilot.",
+        "at": "2027-01-02T00:32:20.272Z",
         "v": 2
       },
       "video/XGEDwzIZQj4@cdf3502dd232f37b": {
         "verdict": "drop",
-        "reason": "Introduces a benchmark for AI coding agents, not the toolkit for extending Copilot.",
-        "at": "2026-12-31T00:45:46.671Z",
+        "reason": "About benchmarking AI coding agents on AL bug fixing, not the Copilot developer tools.",
+        "at": "2027-01-02T00:32:20.272Z",
         "v": 2
       },
       "video/xWOddQt1GUM@c5863a91300a796e": {
         "verdict": "drop",
-        "reason": "A podcast about AI-assisted AL development and developer roles, not building Copilot features.",
-        "at": "2026-12-31T00:45:46.671Z",
+        "reason": "About AI-assisted AL development and how the developer role is changing, not building Copilot capabilities.",
+        "at": "2027-01-02T00:32:20.272Z",
         "v": 2
       },
       "video/yIYUCSK0Bh4@2c93a11e658d878c": {
         "verdict": "drop",
-        "reason": "Mainly about benchmarking coding agents on AL tasks, not building Copilot features with the toolkit.",
-        "at": "2026-12-31T00:45:46.671Z",
+        "reason": "About evaluating coding agents with BC-Bench, not the Copilot extensibility toolkit.",
+        "at": "2027-01-02T00:32:20.272Z",
         "v": 2
       },
       "video/ytYKvn2MiGs@8d19f5b048dab7c9": {
         "verdict": "keep",
-        "reason": "Directly covers extending Copilot with AL code: the prompt dialog, function calling, token counting and the AI module.",
-        "at": "2026-12-31T00:45:46.671Z",
-        "v": 2
-      },
-      "post/vondervoort-be/84@76d6c845b8b82118": {
-        "verdict": "drop",
-        "reason": "Covers creating agents (sibling section) and AI pair programming for AL coding, not the Copilot developer toolkit.",
-        "at": "2026-12-31T00:45:47.320Z",
-        "v": 2
-      },
-      "video/06vgkq2EXmA@528ea01754622423": {
-        "verdict": "keep",
-        "reason": "Explains how a Copilot feature was built: prompt engineering, meta prompts, safety and Copilot developer tools.",
-        "at": "2026-12-31T00:45:47.320Z",
-        "v": 2
-      },
-      "video/7SSNcUMFtCw@d5490bdb669b3523": {
-        "verdict": "keep",
-        "reason": "Covers AI Resources, the Azure OpenAI codeunit, authorization and system prompts used when building Copilot features in AL.",
-        "at": "2026-12-31T00:45:47.320Z",
-        "v": 2
-      },
-      "video/9zQZHfXK-PQ@cb8838f490722c3c": {
-        "verdict": "drop",
-        "reason": "About using GitHub Copilot to generate documentation, not building Copilot features in Business Central.",
-        "at": "2026-12-31T00:45:47.320Z",
-        "v": 2
-      },
-      "video/c91E6IykUnk@fc4e59277e76e2d3": {
-        "verdict": "drop",
-        "reason": "About AI-assisted AL coding and report layouts with GitHub Copilot, not the Copilot developer toolkit.",
-        "at": "2026-12-31T00:45:47.320Z",
-        "v": 2
-      },
-      "video/e4S2LXKAARs@e784f55627dba144": {
-        "verdict": "drop",
-        "reason": "About AI-generated test plans, which this section does not document.",
-        "at": "2026-12-31T00:45:47.320Z",
-        "v": 2
-      },
-      "video/ecYXnXULijI@37f5942c3cf1d189": {
-        "verdict": "drop",
-        "reason": "About a Claude Code dev container setup for AL coding, not building Copilot capabilities.",
-        "at": "2026-12-31T00:45:47.320Z",
-        "v": 2
-      },
-      "video/FUtePZVZLKs@e152330b9f15d187": {
-        "verdict": "drop",
-        "reason": "Vague clip about AI documentation generation with no link to the Copilot developer tools.",
-        "at": "2026-12-31T00:45:47.320Z",
-        "v": 2
-      },
-      "video/gd2TycVywv4@1638e67468f00ec6": {
-        "verdict": "drop",
-        "reason": "About agentic AI coding practices for developers, not building Copilot features in extensions.",
-        "at": "2026-12-31T00:45:47.320Z",
-        "v": 2
-      },
-      "video/GlY_e-jH0V0@da88d21d723f8259": {
-        "verdict": "drop",
-        "reason": "About adopting GitHub Copilot instructions and skills, not the Business Central Copilot toolkit.",
-        "at": "2026-12-31T00:45:47.320Z",
-        "v": 2
-      },
-      "video/jfvUkNa4gyg@ee059fdf0a23745c": {
-        "verdict": "drop",
-        "reason": "About AL development using Claude Code agents, not building Copilot features.",
-        "at": "2026-12-31T00:45:47.320Z",
-        "v": 2
-      },
-      "video/lNASlydCidI@2788aa3736ab7ba6": {
-        "verdict": "keep",
-        "reason": "Directly demonstrates the generative AI developer toolkit: PromptDialog page, AI module, capability registration and Azure OpenAI.",
-        "at": "2026-12-31T00:45:47.320Z",
-        "v": 2
-      },
-      "post/dvlprlife-com/https://www.dvlprlife.com/2026/06/weekly-review-business-central-al-development-june-21-27-2026/@6b79d868306c086a": {
-        "verdict": "drop",
-        "reason": "Its Copilot topic is token costs in GitHub Copilot coding modes (Ask vs Agent), not building Copilot features in Business Central.",
-        "at": "2026-12-31T00:45:47.666Z",
-        "v": 2
-      },
-      "post/gerardorenteria-blog/11354@95a9076de78c9f79": {
-        "verdict": "drop",
-        "reason": "About connecting GitHub Copilot to the Microsoft Learn Docs MCP server, not the Business Central Copilot developer toolkit.",
-        "at": "2026-12-31T00:45:47.666Z",
-        "v": 2
-      },
-      "post/gerardorenteria-blog/14522@bad4b76377204575": {
-        "verdict": "drop",
-        "reason": "Covers VS Code agent hooks for GitHub Copilot, which this section doesn't document.",
-        "at": "2026-12-31T00:45:47.666Z",
-        "v": 2
-      },
-      "post/gerardorenteria-blog/14663@1b6ca2e438286ef2": {
-        "verdict": "drop",
-        "reason": "Covers memory settings for the VS Code Copilot agent, not building Copilot capabilities in Business Central.",
-        "at": "2026-12-31T00:45:47.666Z",
-        "v": 2
-      },
-      "post/gerardorenteria-blog/14730@291342724016cef4": {
-        "verdict": "drop",
-        "reason": "Covers how to spend fewer GitHub Copilot credits, which is unrelated to the Business Central AI developer tools.",
-        "at": "2026-12-31T00:45:47.666Z",
-        "v": 2
-      },
-      "post/katson-com/5556@529e50336d29a05b": {
-        "verdict": "keep",
-        "reason": "Shows how to build Business Central copilots with the AI Development Toolkit: PromptDialog, System.AI, capability registration and tool calling.",
-        "at": "2026-12-31T00:45:47.666Z",
-        "v": 2
-      },
-      "post/olofsimren-com/3605@c2507f324ffdb285": {
-        "verdict": "keep",
-        "reason": "Describes a Copilot extension that adds AI explanations to the Planning Worksheet, an example of extending Copilot in Business Central.",
-        "at": "2026-12-31T00:45:47.666Z",
-        "v": 2
-      },
-      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-7674654517960739875@6f73990c21cad57e": {
-        "verdict": "drop",
-        "reason": "About using GitHub Copilot to write AL code (vibe coding), not about building Copilot features.",
-        "at": "2026-12-31T00:45:47.666Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/7299@a66c13e9f08239bf": {
-        "verdict": "drop",
-        "reason": "Introduces the GitHub Copilot modes in VS Code for AL coding, not the Business Central Copilot developer toolkit.",
-        "at": "2026-12-31T00:45:47.666Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/7352@e3c58f6b35d5bd05": {
-        "verdict": "drop",
-        "reason": "About using the GitHub Copilot agent to write AL code, not about building Copilot capabilities.",
-        "at": "2026-12-31T00:45:47.666Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8170@6cd846f0c8e7de59": {
-        "verdict": "drop",
-        "reason": "Covers changes to VS Code Copilot Chat roles and session targets, a developer IDE tool rather than this section's subject.",
-        "at": "2026-12-31T00:45:47.666Z",
-        "v": 2
-      },
-      "post/thinkaboutit-be/8331@9aace12bc41bce82": {
-        "verdict": "drop",
-        "reason": "BC-Bench measures AI coding agents on AL tasks, not Copilot features built in Business Central.",
-        "at": "2026-12-31T00:45:47.666Z",
+        "reason": "Covers extending Copilot with AL directly: prompt dialog, token counting, function calling and the AI module.",
+        "at": "2027-01-02T00:32:20.272Z",
         "v": 2
       },
       "post/aardvarklabs-blog/1609@b4585a6b729f5024": {
         "verdict": "keep",
-        "reason": "Walks through building a Copilot feature with Azure OpenAI in AL, including registering the Copilot capability, which this section documents.",
-        "at": "2026-12-31T00:45:48.010Z",
+        "reason": "Walks through building a Copilot feature in AL with Azure OpenAI, capability registration and prompts.",
+        "at": "2027-01-02T00:32:21.619Z",
         "v": 2
       },
       "post/aardvarklabs-blog/1816@2950bf61bf4cfaa2": {
         "verdict": "keep",
-        "reason": "Builds a Copilot that generates text using the AL Azure OpenAI toolkit and prompt settings.",
-        "at": "2026-12-31T00:45:48.010Z",
+        "reason": "Builds a Copilot in AL that uses the Azure OpenAI chat completion and temperature settings covered by the developer tools.",
+        "at": "2027-01-02T00:32:21.619Z",
         "v": 2
       },
       "post/aardvarklabs-blog/1891@886a6c996cd2a236": {
         "verdict": "keep",
-        "reason": "Shows a multi-step AI feature built in AL with the Azure OpenAI developer tools.",
-        "at": "2026-12-31T00:45:48.010Z",
+        "reason": "Shows a multi-step AI feature built in AL with the Copilot developer tools, including managing token counts.",
+        "at": "2027-01-02T00:32:21.619Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2467@848efaa7afe2cec5": {
         "verdict": "keep",
-        "reason": "Uses Azure OpenAI from AL, driven by a system prompt, to match addresses: an example of extending Copilot.",
-        "at": "2026-12-31T00:45:48.010Z",
+        "reason": "Builds an AL Copilot feature that calls Azure OpenAI with system prompts and JSON output.",
+        "at": "2027-01-02T00:32:21.619Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2663@29abab31c1c19877": {
         "verdict": "keep",
-        "reason": "Compares the SetAuthorization and SetManagedResourceAuthorization methods of the AL Azure OpenAI toolkit.",
-        "at": "2026-12-31T00:45:48.010Z",
+        "reason": "Compares the SetAuthorization and SetManagedResourceAuthorization options in the AL Azure OpenAI codeunit.",
+        "at": "2027-01-02T00:32:21.619Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2759@5080d2061f00297c": {
         "verdict": "keep",
-        "reason": "Builds a Copilot prompt dialog page that calls Azure OpenAI chat completion, which is core to this section.",
-        "at": "2026-12-31T00:45:48.010Z",
+        "reason": "Builds a Copilot feature with a PromptDialog page and Azure OpenAI chat completion in AL.",
+        "at": "2027-01-02T00:32:21.619Z",
         "v": 2
       },
       "post/aardvarklabs-blog/2965@5bd4eae84d5f69e5": {
         "verdict": "keep",
-        "reason": "Its 'agents' are two chained AI calls through the managed AI resource from AL, so it is developer-tools Copilot work, not the agent designer.",
-        "at": "2026-12-31T00:45:48.010Z",
+        "reason": "Builds AL AI features on the managed AI resource with grounded search, using the Copilot developer tools.",
+        "at": "2027-01-02T00:32:21.619Z",
         "v": 2
       },
       "post/aardvarklabs-blog/3564@f900ad469ae547e1": {
         "verdict": "drop",
-        "reason": "Covers VS Code skills for AI-assisted AL coding, not building Copilot features into Business Central.",
-        "at": "2026-12-31T00:45:48.010Z",
+        "reason": "Covers VS Code skills for GitHub Copilot-assisted coding, not building Copilot features into Business Central.",
+        "at": "2027-01-02T00:32:21.619Z",
         "v": 2
       },
       "post/aardvarklabs-blog/4198@6b4087b24bff0f75": {
         "verdict": "drop",
-        "reason": "Topics are managing GitHub Copilot agents to speed up development, which this section does not document.",
-        "at": "2026-12-31T00:45:48.010Z",
+        "reason": "About managing GitHub Copilot agents to speed up development, not the Business Central Copilot developer tools.",
+        "at": "2027-01-02T00:32:21.619Z",
         "v": 2
       },
       "post/demiliani-com/13611@686b4f57a9dc5057": {
         "verdict": "keep",
-        "reason": "Discusses how the System.AI chat completions wrapper works and where it could go next.",
-        "at": "2026-12-31T00:45:48.010Z",
+        "reason": "Discusses how Business Central's System.AI wraps Chat Completions and how it could change.",
+        "at": "2027-01-02T00:32:21.619Z",
         "v": 2
       },
       "post/demiliani-com/17741@972408c184aad975": {
-        "verdict": "keep",
-        "reason": "Borderline: a hub series on copilots and agents in Business Central that includes the AI Development Toolkit, so it is related enough to keep.",
-        "at": "2026-12-31T00:45:48.010Z",
+        "verdict": "drop",
+        "reason": "A hub post about agents, MCP and Copilot Studio, which the sibling agent and MCP sections cover better.",
+        "at": "2027-01-02T00:32:21.619Z",
+        "v": 2
+      },
+      "post/demiliani-com/17867@680b632f7fa25105": {
+        "verdict": "drop",
+        "reason": "About publishing skills over MCP, which belongs to the sibling MCP section.",
+        "at": "2027-01-02T00:32:21.619Z",
         "v": 2
       },
       "post/dvlprlife-com/https://www.dvlprlife.com/2026/05/weekly-review-business-central-al-development-may-17-23-2026/@1a1e7f8c1befdbe7": {
         "verdict": "drop",
-        "reason": "A weekly roundup on VS Code security, container MCP and AI-assisted development workflows, not on extending Copilot.",
-        "at": "2026-12-31T00:45:48.010Z",
+        "reason": "A weekly roundup about AI tooling for developers and container management, not building Copilot in Business Central.",
+        "at": "2027-01-02T00:32:21.619Z",
+        "v": 2
+      },
+      "post/dvlprlife-com/https://www.dvlprlife.com/2026/06/weekly-review-business-central-al-development-june-21-27-2026/@6b79d868306c086a": {
+        "verdict": "drop",
+        "reason": "Its Copilot cost tips concern GitHub Copilot modes during development, not Business Central Copilot development.",
+        "at": "2027-01-02T00:32:21.619Z",
+        "v": 2
+      },
+      "post/waldo-be/318627@0de58cadf4ebd83b": {
+        "verdict": "drop",
+        "reason": "About team adoption of AI coding tools, not the Business Central Copilot developer toolkit.",
+        "at": "2027-01-02T00:32:21.971Z",
+        "v": 2
+      },
+      "post/yzhums-com/67990@22f0c52e60defbe7": {
+        "verdict": "drop",
+        "reason": "GitHub Copilot agent tools for AL coding help developers write code; they aren't the toolkit for building Copilot features.",
+        "at": "2027-01-02T00:32:21.971Z",
+        "v": 2
+      },
+      "video/06vgkq2EXmA@528ea01754622423": {
+        "verdict": "keep",
+        "reason": "Shows how a Business Central Copilot feature was built, including prompt engineering, safety and Copilot developer tools.",
+        "at": "2027-01-02T00:32:21.971Z",
+        "v": 2
+      },
+      "video/7SSNcUMFtCw@d5490bdb669b3523": {
+        "verdict": "keep",
+        "reason": "Covers AI Resources, the Azure OpenAI codeunits and authorization used when building Copilot features in AL.",
+        "at": "2027-01-02T00:32:21.971Z",
+        "v": 2
+      },
+      "video/9zQZHfXK-PQ@cb8838f490722c3c": {
+        "verdict": "drop",
+        "reason": "About using GitHub Copilot to automate documentation, not building Copilot features in Business Central.",
+        "at": "2027-01-02T00:32:21.971Z",
+        "v": 2
+      },
+      "video/c91E6IykUnk@fc4e59277e76e2d3": {
+        "verdict": "drop",
+        "reason": "About AI-assisted AL development workflows and report layouts, not the Copilot developer toolkit.",
+        "at": "2027-01-02T00:32:21.971Z",
+        "v": 2
+      },
+      "video/e4S2LXKAARs@e784f55627dba144": {
+        "verdict": "drop",
+        "reason": "About AI-generated test plans, which this section doesn't document.",
+        "at": "2027-01-02T00:32:21.971Z",
+        "v": 2
+      },
+      "video/ecYXnXULijI@37f5942c3cf1d189": {
+        "verdict": "drop",
+        "reason": "About a Claude Code dev container setup for AL coding, not building Copilot features.",
+        "at": "2027-01-02T00:32:21.971Z",
+        "v": 2
+      },
+      "video/FUtePZVZLKs@e152330b9f15d187": {
+        "verdict": "drop",
+        "reason": "Vague item on AI-generated documentation with no link to the Copilot developer toolkit.",
+        "at": "2027-01-02T00:32:21.971Z",
+        "v": 2
+      },
+      "video/gd2TycVywv4@1638e67468f00ec6": {
+        "verdict": "drop",
+        "reason": "About the mindset for agentic coding with GitHub Copilot, not building Copilot features in Business Central.",
+        "at": "2027-01-02T00:32:21.971Z",
+        "v": 2
+      },
+      "video/GlY_e-jH0V0@da88d21d723f8259": {
+        "verdict": "drop",
+        "reason": "About GitHub Copilot instructions and skills for personal use, not the Business Central Copilot toolkit.",
+        "at": "2027-01-02T00:32:21.971Z",
+        "v": 2
+      },
+      "video/jfvUkNa4gyg@ee059fdf0a23745c": {
+        "verdict": "drop",
+        "reason": "About using Claude Code agents for AL development, not building Copilot features.",
+        "at": "2027-01-02T00:32:21.971Z",
+        "v": 2
+      },
+      "video/lNASlydCidI@2788aa3736ab7ba6": {
+        "verdict": "keep",
+        "reason": "Walks through the generative AI developer toolkit: the PromptDialog page, the AI module and capability registration.",
+        "at": "2027-01-02T00:32:21.971Z",
+        "v": 2
+      },
+      "video/LuAHCXiwYn4@f0e92facc94629cd": {
+        "verdict": "drop",
+        "reason": "About Claude Code profile configuration for coding, not the Copilot developer toolkit.",
+        "at": "2027-01-02T00:32:21.971Z",
+        "v": 2
+      },
+      "post/gerardorenteria-blog/11354@95a9076de78c9f79": {
+        "verdict": "drop",
+        "reason": "About the Microsoft Learn Docs MCP server feeding GitHub Copilot in VS Code, not building Copilot features in Business Central.",
+        "at": "2027-01-02T00:32:23.472Z",
+        "v": 2
+      },
+      "post/jeremyvyska-com/https://jeremyvyska.com/2025/08/18/from-ai-skeptic-to-believer-in-5-days/@571bfd4896a2f838": {
+        "verdict": "drop",
+        "reason": "About adopting GitHub Copilot as a coding assistant, not the AI Development Toolkit for extending Copilot in Business Central.",
+        "at": "2027-01-02T00:32:23.472Z",
+        "v": 2
+      },
+      "post/katson-com/5556@529e50336d29a05b": {
+        "verdict": "keep",
+        "reason": "Shows how to build copilots with the AI Development Toolkit: PromptDialog, System.AI, capability registration and tool calling.",
+        "at": "2027-01-02T00:32:23.472Z",
+        "v": 2
+      },
+      "post/olofsimren-com/3605@c2507f324ffdb285": {
+        "verdict": "keep",
+        "reason": "A partner Copilot extension that adds AI explanations to the Planning Worksheet, which extends Copilot in Business Central.",
+        "at": "2027-01-02T00:32:23.472Z",
+        "v": 2
+      },
+      "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-7674654517960739875@1b2cde9c4f81545a": {
+        "verdict": "drop",
+        "reason": "About vibe coding with GitHub Copilot agent mode, not building Copilot capabilities in Business Central.",
+        "at": "2027-01-02T00:32:23.472Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7299@79bb938bd7e3bc9f": {
+        "verdict": "drop",
+        "reason": "Introduces GitHub Copilot modes in VS Code for AL development, a coding-assistant topic this section doesn't document.",
+        "at": "2027-01-02T00:32:23.472Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/7352@d0af38d9a1bcccc2": {
+        "verdict": "drop",
+        "reason": "About using GitHub Copilot Agent mode for AL coding, not the developer tools for Copilot in Business Central.",
+        "at": "2027-01-02T00:32:23.472Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8132@f3c89cfcf91a0c6f": {
+        "verdict": "drop",
+        "reason": "About BCQuality coding standards for AI coding agents, not extending Copilot in Business Central.",
+        "at": "2027-01-02T00:32:23.472Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8170@6cd846f0c8e7de59": {
+        "verdict": "drop",
+        "reason": "About changes to VS Code Copilot Chat (roles, custom agents, session target), not the Business Central AI toolkit.",
+        "at": "2027-01-02T00:32:23.472Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8185@e30fe9696ea0f534": {
+        "verdict": "drop",
+        "reason": "About picking language models in VS Code Copilot Chat, not building Copilot features in Business Central.",
+        "at": "2027-01-02T00:32:23.472Z",
+        "v": 2
+      },
+      "post/thinkaboutit-be/8331@24a3069cfa7953ce": {
+        "verdict": "drop",
+        "reason": "About BC-Bench, which benchmarks AI coding agents on AL tasks, not the developer tools for Copilot.",
+        "at": "2027-01-02T00:32:23.472Z",
+        "v": 2
+      },
+      "post/tine-staric-net/https://tine.staric.net/blog/2026/copilot-harness-default/@0a8668f93ce7fa2f": {
+        "verdict": "drop",
+        "reason": "Its topics point to the VS Code Copilot harness and personal setup, not Copilot extensibility in Business Central.",
+        "at": "2027-01-02T00:32:23.472Z",
+        "v": 2
+      },
+      "post/tine-staric-net/https://tine.staric.net/blog/2026/copilot-to-claude-code/@c920a419fd497ad5": {
+        "verdict": "drop",
+        "reason": "Its topics point to comparing Copilot and Claude Code coding agents, not the Business Central AI Development Toolkit.",
+        "at": "2027-01-02T00:32:23.472Z",
+        "v": 2
+      },
+      "post/vondervoort-be/84@01c3af48ccd8f2a5": {
+        "verdict": "drop",
+        "reason": "Covers building agents (a sibling section) and GitHub Copilot pair programming, neither of which is the Copilot developer tools this section documents.",
+        "at": "2027-01-02T00:32:23.472Z",
         "v": 2
       }
     },
@@ -13412,124 +13376,166 @@
       }
     },
     "topic/dev-itpro/performance": {
-      "post/demiliani-com/12820@141c1dafbaf6b046": {
-        "verdict": "keep",
-        "reason": "It covers improvements in SQL Server 2025 that affect how Business Central on-premises performs, such as locking, query optimization and indexes.",
-        "at": "2026-12-20T00:39:12.343Z",
-        "v": 2
-      },
-      "post/demiliani-com/13096@a8c832a33637b107": {
-        "verdict": "keep",
-        "reason": "It explains how network latency, the browser and local hardware affect UI performance, and how to measure them.",
-        "at": "2026-12-20T00:39:12.343Z",
-        "v": 2
-      },
-      "post/demiliani-com/13254@66f52196f1762923": {
-        "verdict": "keep",
-        "reason": "It explains how to read the Database Wait Statistics page to find performance bottlenecks.",
-        "at": "2026-12-20T00:39:12.343Z",
-        "v": 2
-      },
-      "post/demiliani-com/13369@0810f1bf204aca75": {
-        "verdict": "keep",
-        "reason": "It uses page view telemetry to tell slow networks apart from slow code.",
-        "at": "2026-12-20T00:39:12.343Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/1457@4876ff8966589696": {
-        "verdict": "keep",
-        "reason": "It reports results from real performance features: less-locking inventory posting and FlowField optimization.",
-        "at": "2026-12-20T00:39:12.343Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/1624@a371d282bf3e4643": {
-        "verdict": "keep",
-        "reason": "It reviews the performance improvements in version 27, including SQL optimization and new AL functions.",
-        "at": "2026-12-20T00:39:12.343Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/2001@03f77c45ce380b75": {
-        "verdict": "keep",
-        "reason": "It explains index management, a feature for tuning database performance.",
-        "at": "2026-12-20T00:39:12.343Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/2074@6fa17ac89cad59bd": {
-        "verdict": "keep",
-        "reason": "It shows how to use telemetry to find blocking sessions and fix lock timeouts.",
-        "at": "2026-12-20T00:39:12.343Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/2238@915382d137016084": {
-        "verdict": "keep",
-        "reason": "It looks at why upgrades run slowly and how wide tables and BLOB storage hurt performance.",
-        "at": "2026-12-20T00:39:12.343Z",
-        "v": 2
-      },
-      "post/duiliotacconi-com/2290@e8d26bfd71d27c26": {
-        "verdict": "keep",
-        "reason": "It reviews the application performance improvements in v29, covering concurrent posting and locking.",
-        "at": "2026-12-20T00:39:12.343Z",
+      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-4940750630260972824@3d1e88d30c3b7f27": {
+        "verdict": "drop",
+        "reason": "Generic SQL Server backup/restore progress monitoring, not Business Central performance.",
+        "at": "2027-01-02T00:32:20.349Z",
         "v": 2
       },
       "post/sauravdhyani-com/tag:blogger.com,1999:blog-3122193036149030463.post-4052415603111434126@dc48e1bcbe3932d1": {
         "verdict": "keep",
-        "reason": "Covers managing and disabling database indexes to improve write performance, a database performance topic.",
-        "at": "2026-12-20T00:39:14.208Z",
+        "reason": "Managing database indexes to improve write performance is a Business Central performance topic.",
+        "at": "2027-01-02T00:32:20.349Z",
         "v": 2
       },
-      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-53-areopa-webinars/@e53839ec71b426d1": {
-        "verdict": "drop",
-        "reason": "A general promotion of a webinar series; performance appears only as one listed topic.",
-        "at": "2026-12-20T00:39:14.208Z",
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-30-dataaccessintent/@4793a9a825b8b0b8": {
+        "verdict": "keep",
+        "reason": "DataAccessIntent ReadOnly sends reads to the replica to improve performance.",
+        "at": "2027-01-02T00:32:20.349Z",
         "v": 2
       },
-      "post/yzhums-com/67105@2b7fc6b65db7d5da": {
+      "post/thatnavguy-com/https://thatnavguy.com/blog/2025/bc-friday-tips-53-areopa-webinars/@b8981fcc7dcfb0ac": {
         "verdict": "drop",
-        "reason": "About getting storage capacity figures through the Admin Center API, which is administration rather than performance.",
-        "at": "2026-12-20T00:39:14.208Z",
+        "reason": "General promotion of webinars that mentions performance only in passing.",
+        "at": "2027-01-02T00:32:20.349Z",
         "v": 2
       },
       "post/yzhums-com/68765@203e835e6027b1df": {
         "verdict": "keep",
-        "reason": "Covers the Performance Profiler and profiler schedules, which are core performance tooling.",
-        "at": "2026-12-20T00:39:14.208Z",
+        "reason": "Covers the performance profiler tools used to analyze Business Central performance.",
+        "at": "2027-01-02T00:32:20.349Z",
+        "v": 2
+      },
+      "post/yzhums-com/70070@69e3a9f67e039d5d": {
+        "verdict": "keep",
+        "reason": "Uses the page inspector to diagnose how much time extensions add to a page.",
+        "at": "2027-01-02T00:32:20.349Z",
         "v": 2
       },
       "post/yzhums-com/71379@0f6af1b96816a567": {
         "verdict": "keep",
-        "reason": "Covers viewing index details and turning off indexes to improve write performance.",
-        "at": "2026-12-20T00:39:14.208Z",
+        "reason": "Turning indexes off per company to improve write performance and cut storage.",
+        "at": "2027-01-02T00:32:20.349Z",
         "v": 2
       },
       "post/yzhums-com/75894@764282841ea271bf": {
         "verdict": "keep",
-        "reason": "Covers managing SIFT indexes, which affect FlowField and query performance.",
-        "at": "2026-12-20T00:39:14.208Z",
+        "reason": "Managing SIFT indexes affects FlowField and write performance.",
+        "at": "2027-01-02T00:32:20.349Z",
         "v": 2
       },
-      "video/LW2JNV01sJo@f498c3ed6e27ea82": {
+      "video/9PWBpwv4LhQ@a93c7d90634469e8": {
         "verdict": "keep",
-        "reason": "Discusses a performance optimization initiative for Business Central.",
-        "at": "2026-12-20T00:39:14.208Z",
+        "reason": "Resource governance and operational limits shape online performance and throughput.",
+        "at": "2027-01-02T00:32:20.349Z",
+        "v": 2
+      },
+      "video/IAacWsvav1E@baa348866731857c": {
+        "verdict": "keep",
+        "reason": "Index management for database performance.",
+        "at": "2027-01-02T00:32:20.349Z",
+        "v": 2
+      },
+      "video/LW2JNV01sJo@8fca04d223ce2b4e": {
+        "verdict": "keep",
+        "reason": "Microsoft initiative focused on optimizing Business Central performance.",
+        "at": "2027-01-02T00:32:20.349Z",
         "v": 2
       },
       "video/qTZ3g75n9lk@d29e2c4588cf7d22": {
         "verdict": "keep",
-        "reason": "Mostly about infrastructure, but it also covers read-only replicas, database access intent, auto-scaling and automatic indexing, which are performance topics.",
-        "at": "2026-12-20T00:39:14.208Z",
+        "reason": "Covers scaling, read-only replicas, automatic indexing and performance improvements in the online service, not only data centers.",
+        "at": "2027-01-02T00:32:20.349Z",
         "v": 2
       },
-      "video/snVsG69X-kw@96bf3633cbaa6ef7": {
+      "video/snVsG69X-kw@e123a6f0d79f93eb": {
         "verdict": "keep",
-        "reason": "Covers scalability, the in-client profiler, the database locks page, the missing indexes page and telemetry for performance.",
-        "at": "2026-12-20T00:39:14.208Z",
+        "reason": "Covers cloud scalability, the performance profiler, the missing indexes page and the performance toolkit.",
+        "at": "2027-01-02T00:32:20.349Z",
         "v": 2
       },
-      "video/XcQFvNnKpxk@41bd29e0fe59a068": {
+      "post/demiliani-com/12820@141c1dafbaf6b046": {
         "verdict": "keep",
-        "reason": "Shows performance testing with the Performance Toolkit, which is documented under performance.",
-        "at": "2026-12-20T00:39:14.208Z",
+        "reason": "Covers SQL Server 2025 improvements to locking, query optimization and indexes that affect how Business Central on-premises performs.",
+        "at": "2027-01-02T00:32:23.054Z",
+        "v": 2
+      },
+      "post/demiliani-com/13096@a8c832a33637b107": {
+        "verdict": "keep",
+        "reason": "Discusses how the browser, network latency and hardware affect UI performance, and how to measure them.",
+        "at": "2027-01-02T00:32:23.054Z",
+        "v": 2
+      },
+      "post/demiliani-com/13254@66f52196f1762923": {
+        "verdict": "keep",
+        "reason": "Explains how to use the Database Wait Statistics page to find performance bottlenecks.",
+        "at": "2027-01-02T00:32:23.054Z",
+        "v": 2
+      },
+      "post/demiliani-com/13369@0810f1bf204aca75": {
+        "verdict": "keep",
+        "reason": "Uses network and hardware telemetry to work out whether slow pages come from the client or the code.",
+        "at": "2027-01-02T00:32:23.054Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/1457@82155e7e9a5d5714": {
+        "verdict": "keep",
+        "reason": "Covers 26.x features that cut locking and FlowField load, with results from a real environment.",
+        "at": "2027-01-02T00:32:23.054Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/1624@fff22007b6c6371e": {
+        "verdict": "keep",
+        "reason": "Reviews the performance enhancements in version 27, including SQL optimization of FlowFields.",
+        "at": "2027-01-02T00:32:23.054Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/1717@cf0f7fd2f39d9d1a": {
+        "verdict": "keep",
+        "reason": "Covers lock timeout control, which is central to troubleshooting locking and concurrency performance.",
+        "at": "2027-01-02T00:32:23.054Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/1983@7c85bd7828728581": {
+        "verdict": "keep",
+        "reason": "Covers turning indexes on and off from the UI to improve database performance.",
+        "at": "2027-01-02T00:32:23.054Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/2001@03f77c45ce380b75": {
+        "verdict": "keep",
+        "reason": "Explains how to use index management statistics to tune read and write performance.",
+        "at": "2027-01-02T00:32:23.054Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/2074@6fa17ac89cad59bd": {
+        "verdict": "keep",
+        "reason": "Shows how to find blocking sessions behind lock timeouts using telemetry.",
+        "at": "2027-01-02T00:32:23.054Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/2117@ba52b3204fed9d46": {
+        "verdict": "keep",
+        "reason": "Covers a platform change that improves Base64 speed and memory use, with telemetry warnings for large strings.",
+        "at": "2027-01-02T00:32:23.054Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/2238@915382d137016084": {
+        "verdict": "drop",
+        "reason": "Mainly about online upgrade duration and mechanics, which the Administration section covers more exactly.",
+        "at": "2027-01-02T00:32:23.054Z",
+        "v": 2
+      },
+      "post/duiliotacconi-com/2290@e8d26bfd71d27c26": {
+        "verdict": "keep",
+        "reason": "Reviews performance-related application changes in v29, including locking and concurrent posting.",
+        "at": "2027-01-02T00:32:23.054Z",
+        "v": 2
+      },
+      "post/mohana-blog/tag:blogger.com,1999:blog-1492436440038408053.post-379696658344443955@b00175a6802b7e07": {
+        "verdict": "drop",
+        "reason": "A year-end retrospective that mentions performance basics only in passing.",
+        "at": "2027-01-02T00:32:23.054Z",
         "v": 2
       }
     },

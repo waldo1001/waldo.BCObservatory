@@ -21,7 +21,7 @@ review:
   at: "2026-10-07T22:58:35.182Z"
   flags: []
 generated:
-  at: "2026-10-24T00:06:36.600Z"
+  at: "2027-01-02T00:30:42.611Z"
   pipeline: 0.2.0
   prompts:
     extract-video: 1
@@ -73,7 +73,8 @@ evidence:
 links:
   learn: []
   objects: []
-  features: []
+  features:
+    - feature/573325
   topics: []
   localizations: []
   videos: []
@@ -116,10 +117,12 @@ features:
     verified: false
     status_source: video
   - name: Financial Reporting Definition Changes Telemetry
-    status: unclear
+    status: ga
     t: 169
     verified: false
-    status_source: video
+    status_source: roadmap
+    roadmap_ids:
+      - "573325"
   - name: Client Add-ins Exception Telemetry
     status: unclear
     t: 287
@@ -193,15 +196,15 @@ The SOAP telemetry is meant to help find integrations that must stop using SOAP 
 
 ## Features
 
-Every feature below: status not stated, demoed.
+| Feature | Status | At |
+|---|---|---|
+| Financial Reporting Usage Telemetry | status not stated, demoed | [1:08](https://www.youtube.com/watch?v=hS8yWS3bxWE&t=68s) |
+| Financial Reporting Definition Changes Telemetry | generally available (roadmap [Financial report changes are now always logged](../features/573325.md)), demoed | [2:49](https://www.youtube.com/watch?v=hS8yWS3bxWE&t=169s) |
+| Client Add-ins Exception Telemetry | status not stated, demoed | [4:47](https://www.youtube.com/watch?v=hS8yWS3bxWE&t=287s) |
+| Server-side Certificate Validation Telemetry | status not stated, demoed | [6:29](https://www.youtube.com/watch?v=hS8yWS3bxWE&t=389s) |
+| Deprecated SOAP Protocol Detection | status not stated, demoed | [7:31](https://www.youtube.com/watch?v=hS8yWS3bxWE&t=451s) |
 
-| Feature | At |
-|---|---|
-| Financial Reporting Usage Telemetry | [1:08](https://www.youtube.com/watch?v=hS8yWS3bxWE&t=68s) |
-| Financial Reporting Definition Changes Telemetry | [2:49](https://www.youtube.com/watch?v=hS8yWS3bxWE&t=169s) |
-| Client Add-ins Exception Telemetry | [4:47](https://www.youtube.com/watch?v=hS8yWS3bxWE&t=287s) |
-| Server-side Certificate Validation Telemetry | [6:29](https://www.youtube.com/watch?v=hS8yWS3bxWE&t=389s) |
-| Deprecated SOAP Protocol Detection | [7:31](https://www.youtube.com/watch?v=hS8yWS3bxWE&t=451s) |
+A status with a roadmap link comes from the Microsoft 365 roadmap feature this part of the video covers (matched by Haiku; links Opus dropped are not used); other statuses need a status word in the video itself.
 
 ## AL objects mentioned
 

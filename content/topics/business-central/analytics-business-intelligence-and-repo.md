@@ -12,7 +12,7 @@ review:
   at: "2026-12-21T00:47:50.207Z"
   flags: []
 generated:
-  at: "2026-12-29T01:10:26.683Z"
+  at: "2027-01-02T00:33:12.258Z"
   pipeline: 0.2.0
   prompts:
     hub-topic: 1
@@ -632,6 +632,7 @@ links:
     - video/6dEZQlmBlyI
     - video/VuULbBjzPcs
   posts:
+    - post/wingate365-com/https-blog-wingate365-com-2025-12-bc-community-2025-wrapped-blogs-videos-html--2d9bff194b
     - post/yzhums-com/68975
   guidelines: []
 learn_toc_path:
@@ -649,7 +650,7 @@ coverage:
   learn: 69
   code: 315
   video: 3
-  blog: 1
+  blog: 2
   guideline: 0
 bc_forms:
   - 1
@@ -1006,6 +1007,7 @@ Start with the overview page to see the options, then move to the subtopic that 
 
 Linked by a Haiku matcher with a grounding quote from the item's summary (link/topics.ts); machine-generated.
 
+- [BC Community 2025 Wrapped - Blogs, Videos, etc](../../posts/wingate365-com/https-blog-wingate365-com-2025-12-bc-community-2025-wrapped-blogs-videos-html--2d9bff194b.md) (community post): "analysis of Business Central community blogging activity"
 - [Business Central 2025 wave 2 (BC27.1): Demo analytics with new enhanced demo data](../../posts/yzhums-com/68975.md) (community post): "provides enhanced sample data for sales and purchasing documents"
 - [What's New: Demo Data for Analytics (2025 release wave 2)](../../videos/_1onqwZz4rA.md) (video): "Enhanced Demo Data Tool for Analytics"
 - [Use Data from a Report inside your Spreadsheet with Business Central (Advanced Spreadsheets)](../../videos/6dEZQlmBlyI.md) (video): "advanced spreadsheets; report regions; live data; charting"
